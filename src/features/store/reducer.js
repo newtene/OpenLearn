@@ -503,7 +503,6 @@ export function reduceStudyAction(state, action, { now = new Date(), catalog = n
         'equationMode',
         'followSpeech',
         'goalDays',
-        'showMascot',
         'motion',
       ])
       if (!allowed.has(key)) return { state, events, changed: false }
@@ -595,7 +594,7 @@ export function reduceStudyAction(state, action, { now = new Date(), catalog = n
           accent: state.preferences?.accent,
           fontScale: state.preferences?.fontScale,
           measure: state.preferences?.measure,
-          showMascot: state.preferences?.showMascot,
+          showMascot: true,
           motion: state.preferences?.motion,
         })
       }

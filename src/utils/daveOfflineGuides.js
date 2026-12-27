@@ -122,7 +122,7 @@ export const DAVE_OFFLINE_GUIDES = [
       'Quick toggle: click the sun or moon icon in the top-right header to switch instantly between Light mode and Dark mode.',
       'For more options, go to Settings > Appearance to choose System, Light, or Dark theme and pick an accent color (Royal blue, Teal, Indigo, Forest green, Amber, or Rose).',
       'Go to Settings > Reading to change text size (90%, 100%, 115%, 130%) and line width (Narrow or Wide).',
-      'Show Pip the newt, Reduce animations, and Restore appearance defaults are all under Settings > Appearance.',
+      'Reduce animations and Restore appearance defaults are under Settings > Appearance.',
     ],
   },
   {
@@ -185,11 +185,11 @@ export const DAVE_OFFLINE_GUIDES = [
     route: '/',
     title: 'Pip the Newt Mascot',
     summary:
-      'Pip is the small line-art newt mascot shown on Home, Review, and Progress. You can hide Pip in Settings > Appearance.',
+      'Pip is the small line-art newt mascot shown on Home, Review, and Progress.',
     keywords:
-      'pip newt mascot illustration show mascot hide appearance settings',
+      'pip newt mascot illustration appearance',
     snippets: [
-      'Pip appears on Home, Review, and Progress as a small line-art illustration. Toggle Show Pip the newt in Settings > Appearance.',
+      'Pip appears on Home, Review, and Progress as a small line-art illustration.',
       'Pip is separate from Dave: Pip is the quiet study mascot, while Dave is the Ask Dave assistant.',
     ],
   },

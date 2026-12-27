@@ -3,20 +3,20 @@ import { Monitor, Sun, Moon, Check } from 'lucide-react'
 import { ACCENT_PRESETS, DEFAULT_ACCENT } from '@/features/appearance/theme.js'
 
 const OPTIONS = [
-  { value: 'system', label: 'System', description: 'Follow device setting', Icon: Monitor },
-  { value: 'light', label: 'Light', description: 'Warm paper surfaces', Icon: Sun },
-  { value: 'dark', label: 'Dark', description: 'Low-glare charcoal', Icon: Moon },
+  { value: 'system', label: 'System', Icon: Monitor },
+  { value: 'light', label: 'Light', Icon: Sun },
+  { value: 'dark', label: 'Dark', Icon: Moon },
 ]
 
 export function AppearanceRadioGroup({ value = 'system', onChange, name = 'appearance-theme' }) {
   return (
     <div role="radiogroup" aria-label="Theme preference" className="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
-      {OPTIONS.map(({ value: optValue, label, description, Icon }) => {
+      {OPTIONS.map(({ value: optValue, label, Icon }) => {
         const checked = value === optValue
         return (
           <label
             key={optValue}
-            className={`relative flex items-start gap-3 rounded-lg border px-3.5 py-3 cursor-pointer min-h-[44px] transition-colors focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-[var(--focus)] ${
+            className={`relative flex items-center gap-3 rounded-lg border px-3.5 py-3 cursor-pointer min-h-[44px] transition-colors focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-[var(--focus)] ${
               checked
                 ? 'border-[var(--accent)] bg-[var(--hover)] text-[var(--text)]'
                 : 'border-[var(--line-strong)] bg-[var(--inset)] text-[var(--text-secondary)] hover:bg-[var(--hover)]'
@@ -30,11 +30,8 @@ export function AppearanceRadioGroup({ value = 'system', onChange, name = 'appea
               onChange={() => onChange(optValue)}
               className="sr-only"
             />
-            <Icon className="w-4 h-4 mt-0.5 shrink-0" aria-hidden="true" />
-            <span className="min-w-0">
-              <span className="block text-sm font-medium text-[var(--text)]">{label}</span>
-              <span className="block text-xs text-[var(--muted)]">{description}</span>
-            </span>
+            <Icon className="w-4 h-4 shrink-0" aria-hidden="true" />
+            <span className="text-sm font-medium text-[var(--text)] truncate">{label}</span>
           </label>
         )
       })}

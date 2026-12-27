@@ -80,7 +80,7 @@ export default function SpeechPlayer({
   dispatchRef.current = dispatch
 
   const [ctrlState, setCtrlState] = useState({
-    preferredSource: prefs.speechEngine || 'auto',
+    preferredSource: prefs.speechEngine || 'piper',
     activeSource: null,
     pendingSource: null,
     transport: 'idle',
@@ -146,7 +146,7 @@ export default function SpeechPlayer({
     let cancelled = false
     ;(async () => {
       await controller.initSession({
-        preferredSource: prefs.speechEngine || 'auto',
+        preferredSource: prefs.speechEngine || 'piper',
         voiceBySource: {
           system: prefs.voiceURI || '',
           piper: prefs.piperVoice || 'en_US-amy-low',

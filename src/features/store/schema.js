@@ -70,7 +70,7 @@ export const DEFAULT_PREFERENCES = {
   kittenVoice: 'expr-voice-2-f',
   geminiVoice: 'Kore',
   geminiModel: 'gemini-3.8-flash-tts',
-  speechEngine: 'auto', // 'auto' | 'system' | 'piper' | 'kitten' | 'kokoro' | 'gemini'
+  speechEngine: 'piper', // 'auto' | 'system' | 'piper' | 'kitten' | 'kokoro' | 'gemini'
   rate: 1,
   equationMode: 'natural',
   followSpeech: true,
@@ -154,12 +154,12 @@ export function sanitizePreferences(raw) {
         : 'gemini-3.8-flash-tts',
     speechEngine: VALID_SPEECH_ENGINES.has(src.speechEngine)
       ? src.speechEngine
-      : 'auto',
+      : 'piper',
     rate,
     equationMode: ['natural', 'detailed', 'skip'].includes(src.equationMode) ? src.equationMode : 'natural',
     followSpeech: typeof src.followSpeech === 'boolean' ? src.followSpeech : true,
     goalDays,
-    showMascot: typeof src.showMascot === 'boolean' ? src.showMascot : true,
+    showMascot: true,
     motion: src.motion === 'reduced' ? 'reduced' : 'system',
     hiddenTasks,
   }

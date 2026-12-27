@@ -105,7 +105,7 @@ export function buildHomeModel(snapshot, catalog, now = new Date(), { reviewEnab
         eyebrow: 'Quiz complete',
         lesson,
         title: lesson.title,
-        subtitle: 'Open notes when you are ready to mark this lesson read',
+        subtitle: null,
         href: `/learn/${encodeURIComponent(lesson.id)}`,
         ctaLabel: 'Open notes',
         secondaryHref: nextUnreadInChapter ? `/learn/${encodeURIComponent(nextUnreadInChapter.id)}` : null,

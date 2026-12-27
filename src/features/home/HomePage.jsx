@@ -47,7 +47,7 @@ export default function HomePage({
     [snapshot, catalog, nowDate]
   )
 
-  const showMascot = Boolean(Mascot && snapshot?.preferences?.showMascot !== false)
+  const showMascot = Boolean(Mascot)
   const momentumEnabled = FEATURE_FLAGS.momentum && momentum.state.enabled
 
   const todayBucket = {
@@ -219,9 +219,11 @@ export default function HomePage({
                 >
                   {model.primary.title}
                 </h1>
-                <p className="text-sm text-[var(--muted)] mt-1.5">
-                  {model.primary.subtitle}
-                </p>
+                {model.primary.subtitle && (
+                  <p className="text-sm text-[var(--muted)] mt-1.5">
+                    {model.primary.subtitle}
+                  </p>
+                )}
 
                 <div className="flex flex-wrap items-center gap-3 mt-6">
                   <Link

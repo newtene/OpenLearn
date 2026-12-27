@@ -73,7 +73,7 @@ export default function ProgressPage({ Mascot = null }) {
   const overall = useMemo(() => computeAllChapterMastery(snapshot, catalog), [snapshot, catalog])
 
   const milestones = snapshot?.milestones || {}
-  const showMascot = Boolean(Mascot && snapshot?.preferences?.showMascot !== false)
+  const showMascot = Boolean(Mascot)
 
   const chapterStamps = useMemo(
     () =>
@@ -103,11 +103,11 @@ export default function ProgressPage({ Mascot = null }) {
           >
             Progress
           </h1>
-          <p className="text-sm text-[var(--muted)] mt-1">
-            {snapshot?.migratedFromV1
-              ? 'Since tracking began. Stored on this device.'
-              : 'Mastery, practice attempts, and retries on this device.'}
-          </p>
+          {snapshot?.migratedFromV1 && (
+            <p className="text-sm text-[var(--muted)] mt-1">
+              Since tracking began. Stored on this device.
+            </p>
+          )}
         </div>
         {FEATURE_FLAGS.weeklyGoals && (
           <Link

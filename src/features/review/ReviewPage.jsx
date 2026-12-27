@@ -183,7 +183,7 @@ export default function ReviewPage({ Mascot = null }) {
                 {skipped > 0 ? `, ${skipped} skipped` : ''}
               </p>
             </div>
-            {Mascot && snapshot?.preferences?.showMascot && (
+            {Mascot && (
               <Mascot pose="review" size={56} />
             )}
           </div>
@@ -408,11 +408,8 @@ export default function ReviewPage({ Mascot = null }) {
           <h1 className="text-2xl sm:text-3xl font-semibold text-[var(--text-strong)] tracking-tight">
             Review
           </h1>
-          <p className="text-sm text-[var(--muted)] mt-1">
-            Retry missed questions from a short set of up to five items. Original quiz scores stay unchanged.
-          </p>
         </div>
-        {Mascot && snapshot?.preferences?.showMascot && (
+        {Mascot && (
           <Mascot pose="review" size={64} />
         )}
       </div>

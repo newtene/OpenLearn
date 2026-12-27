@@ -33,7 +33,7 @@ test('preferences accept piper and kitten engines and validate independent per-s
     piperVoice: 'unknown-voice',
     kittenVoice: 'invalid-id',
   })
-  assert.equal(sanitized.speechEngine, 'auto')
+  assert.equal(sanitized.speechEngine, 'piper')
   assert.equal(sanitized.piperVoice, DEFAULT_PREFERENCES.piperVoice)
   assert.equal(sanitized.kittenVoice, DEFAULT_PREFERENCES.kittenVoice)
 })

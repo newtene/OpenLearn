@@ -168,9 +168,6 @@ export default function SettingsPage() {
         <h1 className="text-2xl sm:text-3xl font-semibold text-[var(--text-strong)] tracking-tight">
           Settings
         </h1>
-        <p className="text-sm text-[var(--muted)] mt-1">
-          Saved on this device. NewtLearn has no account system or automatic cross-device sync — export a backup to move or keep your study data.
-        </p>
       </div>
 
       {storageStatus !== 'ok' && (
@@ -261,23 +258,7 @@ export default function SettingsPage() {
 
         <div className="space-y-2.5 pt-2">
           <label className="flex items-center justify-between gap-4 py-2 cursor-pointer">
-            <span>
-              <span className="block text-sm text-[var(--text-strong)]">Show Pip the newt</span>
-              <span className="block text-xs text-[var(--muted)]">Small line-art illustrations on Home, Review, and Progress.</span>
-            </span>
-            <input
-              type="checkbox"
-              checked={prefs.showMascot !== false}
-              onChange={(e) => dispatch({ type: 'SET_PREFERENCE', key: 'showMascot', value: e.target.checked })}
-              className="w-5 h-5 accent-[var(--accent)]"
-            />
-          </label>
-
-          <label className="flex items-center justify-between gap-4 py-2 cursor-pointer">
-            <span>
-              <span className="block text-sm text-[var(--text-strong)]">Reduce animations</span>
-              <span className="block text-xs text-[var(--muted)]">Minimize UI transitions regardless of system setting.</span>
-            </span>
+            <span className="block text-sm text-[var(--text-strong)]">Reduce animations</span>
             <input
               type="checkbox"
               checked={prefs.motion === 'reduced'}
@@ -353,14 +334,9 @@ export default function SettingsPage() {
       {/* Read aloud / Voice engine */}
       {FEATURE_FLAGS.speech && (
         <section id="voice" aria-labelledby="settings-voice" className="pt-6 border-t border-[var(--line)] space-y-4 scroll-mt-24">
-          <div>
-            <h2 id="settings-voice" className="text-base font-semibold text-[var(--text-strong)]">
-              Read aloud
-            </h2>
-            <p className="text-xs text-[var(--muted)] mt-1">
-              Choose on-device Kokoro-82M neural TTS (local Web Worker, ~92 MB Q8 or ~326 MB WebGPU FP32), optional Gemini API (bring your own key), or built-in system voices.
-            </p>
-          </div>
+          <h2 id="settings-voice" className="text-base font-semibold text-[var(--text-strong)]">
+            Read aloud
+          </h2>
           <VoiceEngineSettings />
         </section>
       )}
@@ -371,9 +347,6 @@ export default function SettingsPage() {
           <h2 id="settings-goals" className="text-base font-semibold text-[var(--text-strong)]">
             Weekly goal
           </h2>
-          <p className="text-xs text-[var(--muted)]">
-            Optional target for active study days per week (Monday to Sunday). A day counts when you mark a lesson read, submit an answer, or finish a graded review.
-          </p>
           <div className="flex flex-wrap gap-2">
             {GOAL_OPTIONS.map((g) => {
               const selected = (prefs.goalDays ?? null) === g
@@ -502,14 +475,9 @@ export default function SettingsPage() {
       {/* Data ownership */}
       {FEATURE_FLAGS.backup && (
         <section aria-labelledby="settings-data" className="pt-6 border-t border-[var(--line)] space-y-5">
-          <div>
-            <h2 id="settings-data" className="text-base font-semibold text-[var(--text-strong)]">
-              Data &amp; backup
-            </h2>
-            <p className="text-xs text-[var(--muted)] mt-1">
-              Exports include your read progress, quiz answers, review schedule, saved sections, personal notes, and preferences (no lesson text or images).
-            </p>
-          </div>
+          <h2 id="settings-data" className="text-base font-semibold text-[var(--text-strong)]">
+            Data &amp; backup
+          </h2>
 
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs">
             <div className="rounded-lg border border-[var(--line)] bg-[var(--panel)] p-3">
@@ -661,20 +629,12 @@ export default function SettingsPage() {
       {/* Ask Dave */}
       {FEATURE_FLAGS.dave && (
         <section aria-labelledby="settings-dave" className="pt-6 border-t border-[var(--line)] space-y-4">
-          <div>
-            <h2 id="settings-dave" className="text-base font-semibold text-[var(--text-strong)]">
-              Ask Dave
-            </h2>
-            <p className="text-xs text-[var(--muted)] mt-1">
-              Optional BYOK study assistant. Without a Gemini API key, Dave falls back to local offline search over NewtLearn help and lesson titles.
-            </p>
-          </div>
+          <h2 id="settings-dave" className="text-base font-semibold text-[var(--text-strong)]">
+            Ask Dave
+          </h2>
 
           <label className="flex items-center justify-between gap-4 py-2 cursor-pointer">
-            <span>
-              <span className="block text-sm text-[var(--text-strong)]">Show Dave assistant</span>
-              <span className="block text-xs text-[var(--muted)]">Floating Dave button and side panel on every page. Right-click or long-press opens the quick menu.</span>
-            </span>
+            <span className="block text-sm text-[var(--text-strong)]">Show Dave assistant</span>
             <input
               type="checkbox"
               checked={!daveHidden}
@@ -707,10 +667,6 @@ export default function SettingsPage() {
               </button>
             )}
           </div>
-
-          <p className="text-xs text-[var(--muted)]">
-            Your Gemini key is stored only in this browser under newtlearn_custom_key and sent directly to Google Gemini. It is separate from the Read aloud Gemini TTS key. Saved Dave chats stay in local IndexedDB on this device.
-          </p>
         </section>
       )}
 

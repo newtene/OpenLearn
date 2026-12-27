@@ -199,9 +199,6 @@ export default function CatalogPage() {
           >
             Library
           </h1>
-          <p className="text-sm text-[var(--muted)] mt-1">
-            Browse every chapter in teaching order, filter by status, and jump right into notes.
-          </p>
         </div>
 
         {!loading && !error && (

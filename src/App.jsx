@@ -198,7 +198,7 @@ function AppShell() {
           items={milestoneNotice}
           onDismiss={dismissMilestoneNotice}
           Mascot={Mascot}
-          showMascot={snapshot?.preferences?.showMascot !== false}
+          showMascot={true}
         />
       )}
 
