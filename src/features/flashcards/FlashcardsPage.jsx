@@ -5,12 +5,9 @@ import {
   ArrowRight,
   BookOpen,
   Check,
-  ChevronLeft,
-  ChevronRight,
   Filter,
   Keyboard,
   Layers,
-  Lightbulb,
   RefreshCw,
   RotateCcw,
   Shuffle,
@@ -397,17 +394,6 @@ export default function FlashcardsPage() {
     [queue.length, cursor, exitDirection, reducedMotion]
   )
 
-  const handleJump = useCallback(
-    (targetIdx) => {
-      if (targetIdx < 0 || targetIdx >= queue.length || targetIdx === cursor || exitDirection) return
-      setCursor(targetIdx)
-      setFlipped(false)
-      setShowHint(false)
-      setSessionComplete(false)
-    },
-    [queue.length, cursor, exitDirection]
-  )
-
   const handleRate = useCallback(
     (rating) => {
       if (!activeCard || exitDirection || sessionComplete) return
@@ -679,11 +665,6 @@ export default function FlashcardsPage() {
     ? availableDecks.find((d) => d.n === currentDeckNumber + 1) || null
     : null
 
-  const deckMasteredCount = filteredCards.filter((c) => {
-    const r = getOwn(state.cards, c.id)?.rating
-    return r === 'good' || r === 'easy'
-  }).length
-  const deckAgainCount = filteredCards.filter((c) => getOwn(state.cards, c.id)?.rating === 'again').length
   const firstTryIds = Object.keys(sessionStats.firstTrySeen)
   const firstTryGood = firstTryIds.filter((id) => {
     const r = sessionStats.firstTrySeen[id]
@@ -699,7 +680,7 @@ export default function FlashcardsPage() {
       </div>
 
       {/* Top Studio Header */}
-      <div className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-line mb-5">
+      <div className="flex flex-wrap items-center justify-between gap-3 pb-3.5 border-b border-line mb-5">
         <div className="min-w-0 flex-1">
           <div className="flex flex-wrap items-center gap-1.5 text-xs text-[var(--muted)] mb-1">
             <Link
@@ -961,66 +942,10 @@ export default function FlashcardsPage() {
         </div>
       )}
 
-      {/* Segmented Live Deck Progress Rail */}
-      {!deckLoading && !deckError && queue.length > 0 && (
-        <div className="max-w-[720px] mx-auto mb-5 space-y-2">
-          <div className="flex flex-wrap items-center justify-between gap-2 text-xs tabular-nums">
-            <div className="flex items-center gap-3 text-[var(--muted)]">
-              <span className="font-medium text-[var(--text-strong)]">
-                {sessionComplete ? 'Complete' : `Card ${cursor + 1} of ${queue.length}`}
-              </span>
-              {!isChapterMode && loadedDeckMeta?.t && (
-                <span className="hidden sm:inline truncate max-w-[260px]">
-                  {loadedDeckMeta.t}
-                </span>
-              )}
-            </div>
-            <div className="flex items-center gap-3">
-              <span className="text-[var(--success)]">{deckMasteredCount} mastered</span>
-              {deckAgainCount > 0 && (
-                <span className="text-[var(--error)]">{deckAgainCount} retry</span>
-              )}
-              <span className="text-[var(--muted)]">{remainingCount} left</span>
-            </div>
-          </div>
-
-          {queue.length <= 44 ? (
-            <div className="flex items-center gap-[3px]" role="tablist" aria-label="Deck cards progress">
-              {queue.map((cid, idx) => {
-                const isCurrent = !sessionComplete && idx === cursor
-                const rating = getOwn(state.cards, cid)?.rating
-                const segState = isCurrent ? 'current' : rating || 'unseen'
-                return (
-                  <button
-                    key={`${cid}-${idx}`}
-                    type="button"
-                    role="tab"
-                    aria-selected={isCurrent}
-                    aria-label={`Jump to card ${idx + 1}${rating ? ` (${rating})` : ''}`}
-                    data-state={segState}
-                    onClick={() => handleJump(idx)}
-                    className="fc-segment"
-                  />
-                )
-              })}
-            </div>
-          ) : (
-            <div className="h-1.5 w-full rounded-full bg-inset overflow-hidden">
-              <div
-                className="h-full rounded-full bg-[var(--accent)] transition-[width] duration-200"
-                style={{
-                  width: `${Math.min(100, Math.round(((sessionComplete ? queue.length : cursor) / queue.length) * 100))}%`,
-                }}
-              />
-            </div>
-          )}
-        </div>
-      )}
-
       {/* Deck Loading / Error / Empty */}
       {deckLoading && (
-        <div className="max-w-[720px] mx-auto">
-          <div className="h-[430px] rounded-[20px] bg-panel border border-line animate-pulse" role="status" aria-label="Loading flashcards" />
+        <div className="max-w-[460px] mx-auto">
+          <div className="h-[510px] rounded-[22px] bg-panel border-none animate-pulse" role="status" aria-label="Loading flashcards" />
         </div>
       )}
 
@@ -1155,19 +1080,7 @@ export default function FlashcardsPage() {
 
       {/* ================= ACTIVE 3D CARD STAGE ================= */}
       {!deckLoading && !deckError && !sessionComplete && activeCard && (
-        <div className="space-y-5">
-          {isChapterMode && activeCard._lessonTitle && (
-            <div className="max-w-[720px] mx-auto flex items-center justify-between gap-2 text-xs text-[var(--muted)]">
-              <span className="truncate">From: {activeCard._lessonTitle}</span>
-              <Link
-                to={`/learn/${encodeURIComponent(activeCard.lessonId)}`}
-                className="shrink-0 text-[var(--accent)] hover:underline underline-offset-2"
-              >
-                Notes
-              </Link>
-            </div>
-          )}
-
+        <div className="max-w-[460px] mx-auto space-y-4">
           <FlashcardCard
             card={activeCard}
             index={cursor}
@@ -1187,140 +1100,65 @@ export default function FlashcardsPage() {
             onFigureClick={FEATURE_FLAGS.figureZoom ? setZoomFigure : null}
           />
 
-          {/* Tactile Control & Rating Dock */}
-          <div className="max-w-[720px] mx-auto">
-            {!flipped ? (
-              <div className="flex items-center justify-between gap-2.5 sm:gap-3">
+          {flipped && (
+            <div className="space-y-2.5">
+              <div className="grid grid-cols-4 gap-2">
                 <button
                   type="button"
-                  onClick={() => handleMove(-1)}
-                  disabled={cursor === 0}
-                  aria-label="Previous card"
-                  className="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-panel border border-line text-[var(--text-strong)] hover:bg-hover disabled:opacity-35 transition-colors shrink-0"
+                  onClick={() => handleRate('again')}
+                  className="fc-rate-btn fc-rate-again"
                 >
-                  <ChevronLeft className="w-5 h-5" aria-hidden="true" />
+                  <span className="text-sm font-semibold">Again</span>
+                  <span className="text-[11px] text-[var(--muted)] tabular-nums">
+                    {getIntervalLabel(activeCardState, 'again')}
+                  </span>
                 </button>
-
-                {activeCard.hint && (
-                  <button
-                    type="button"
-                    onClick={handleToggleHint}
-                    className={`hidden sm:inline-flex items-center justify-center gap-1.5 px-4 h-12 rounded-xl border text-sm font-medium transition-colors shrink-0 ${
-                      showHint
-                        ? 'bg-[var(--warning-soft)] border-[var(--warning)] text-[var(--warning)]'
-                        : 'bg-panel border-line text-[var(--text)] hover:bg-hover'
-                    }`}
-                  >
-                    <Lightbulb className="w-4 h-4" aria-hidden="true" />
-                    {showHint ? 'Hide hint' : 'Hint'}
-                  </button>
-                )}
-
                 <button
                   type="button"
-                  onClick={handleFlip}
-                  className="flex-1 h-12 rounded-xl bg-[var(--text-strong)] text-[var(--canvas)] text-sm font-semibold hover:opacity-90 active:scale-[0.99] transition-all inline-flex items-center justify-center gap-2"
+                  onClick={() => handleRate('hard')}
+                  className="fc-rate-btn fc-rate-hard"
                 >
-                  Reveal answer
-                  <kbd className="hidden sm:inline font-mono text-[10px] px-1.5 py-0.5 rounded bg-[var(--canvas)]/15 opacity-80">
-                    Space
-                  </kbd>
+                  <span className="text-sm font-semibold">Hard</span>
+                  <span className="text-[11px] text-[var(--muted)] tabular-nums">
+                    {getIntervalLabel(activeCardState, 'hard')}
+                  </span>
                 </button>
-
                 <button
                   type="button"
-                  onClick={() => handleMove(1)}
-                  disabled={cursor >= queue.length - 1}
-                  aria-label="Next card"
-                  className="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-panel border border-line text-[var(--text-strong)] hover:bg-hover disabled:opacity-35 transition-colors shrink-0"
+                  onClick={() => handleRate('good')}
+                  className="fc-rate-btn fc-rate-good"
                 >
-                  <ChevronRight className="w-5 h-5" aria-hidden="true" />
+                  <span className="text-sm font-semibold">Good</span>
+                  <span className="text-[11px] text-[var(--muted)] tabular-nums">
+                    {getIntervalLabel(activeCardState, 'good')}
+                  </span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => handleRate('easy')}
+                  className="fc-rate-btn fc-rate-easy"
+                >
+                  <span className="text-sm font-semibold">Easy</span>
+                  <span className="text-[11px] text-[var(--muted)] tabular-nums">
+                    {getIntervalLabel(activeCardState, 'easy')}
+                  </span>
                 </button>
               </div>
-            ) : (
-              <div className="space-y-2.5">
-                <div className="grid grid-cols-4 gap-2 sm:gap-2.5">
+
+              {history.length > 0 && (
+                <div className="flex justify-end">
                   <button
                     type="button"
-                    onClick={() => handleRate('again')}
-                    className="fc-rate-btn fc-rate-again"
+                    onClick={handleUndo}
+                    className="inline-flex items-center gap-1 text-xs text-[var(--muted)] hover:text-[var(--text-strong)] transition-colors cursor-pointer"
                   >
-                    <span className="inline-flex items-center gap-1.5 text-sm font-semibold">
-                      <kbd className="hidden sm:inline font-mono text-[10px] opacity-60">1</kbd>
-                      Again
-                    </span>
-                    <span className="text-[11px] text-[var(--muted)] tabular-nums">
-                      {getIntervalLabel(activeCardState, 'again')}
-                    </span>
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => handleRate('hard')}
-                    className="fc-rate-btn fc-rate-hard"
-                  >
-                    <span className="inline-flex items-center gap-1.5 text-sm font-semibold">
-                      <kbd className="hidden sm:inline font-mono text-[10px] opacity-60">2</kbd>
-                      Hard
-                    </span>
-                    <span className="text-[11px] text-[var(--muted)] tabular-nums">
-                      {getIntervalLabel(activeCardState, 'hard')}
-                    </span>
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => handleRate('good')}
-                    className="fc-rate-btn fc-rate-good"
-                  >
-                    <span className="inline-flex items-center gap-1.5 text-sm font-semibold">
-                      <kbd className="hidden sm:inline font-mono text-[10px] opacity-60">3</kbd>
-                      Good
-                    </span>
-                    <span className="text-[11px] text-[var(--muted)] tabular-nums">
-                      {getIntervalLabel(activeCardState, 'good')}
-                    </span>
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => handleRate('easy')}
-                    className="fc-rate-btn fc-rate-easy"
-                  >
-                    <span className="inline-flex items-center gap-1.5 text-sm font-semibold">
-                      <kbd className="hidden sm:inline font-mono text-[10px] opacity-60">4</kbd>
-                      Easy
-                    </span>
-                    <span className="text-[11px] text-[var(--muted)] tabular-nums">
-                      {getIntervalLabel(activeCardState, 'easy')}
-                    </span>
+                    <Undo2 className="w-3.5 h-3.5" aria-hidden="true" />
+                    Undo
                   </button>
                 </div>
-
-                <div className="flex items-center justify-between text-xs text-[var(--muted)] px-1">
-                  <span className="hidden sm:inline">Swipe card left for Again, right for Good</span>
-                  <span className="sm:hidden">Swipe left: Again · right: Good</span>
-                  {history.length > 0 && (
-                    <button
-                      type="button"
-                      onClick={handleUndo}
-                      className="inline-flex items-center gap-1 text-[var(--muted)] hover:text-[var(--text-strong)] transition-colors"
-                    >
-                      <Undo2 className="w-3.5 h-3.5" aria-hidden="true" />
-                      Undo <kbd className="hidden sm:inline font-mono text-[10px] opacity-70">Z</kbd>
-                    </button>
-                  )}
-                </div>
-              </div>
-            )}
-
-            {/* Quiet desktop keyboard hint */}
-            <div className="hidden md:flex items-center justify-center gap-4 text-[11px] text-[var(--muted)] pt-4 opacity-80">
-              <span><kbd className="font-mono">Space</kbd> flip</span>
-              <span><kbd className="font-mono">H</kbd> hint</span>
-              <span><kbd className="font-mono">1–4</kbd> rate</span>
-              <span><kbd className="font-mono">← / →</kbd> step</span>
-              <span><kbd className="font-mono">B</kbd> star</span>
-              <span><kbd className="font-mono">?</kbd> shortcuts</span>
+              )}
             </div>
-          </div>
+          )}
         </div>
       )}
 
