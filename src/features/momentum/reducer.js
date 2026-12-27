@@ -6,12 +6,15 @@ import {
   DEFAULT_SPRINT_MINUTES,
   MAX_INVENTORY,
   MAX_REWARDS,
-  ROLL_COST,
+  MAX_ROLL_COST,
+  MAX_SPRINT_MINUTES,
   STREAK_MILESTONES,
   clampInt,
   createEmptyDailyBucket,
   createEmptyMomentumState,
   getFlowPace,
+  getRollCost,
+  getSprintCoins,
   rollWeightedReward,
 } from '@/features/momentum/schema.js'
 
@@ -153,11 +156,14 @@ export function reduceMomentumAction(state, action, { now = new Date(), rng = Ma
           ? clampInt(patch.flowMinutes, 1, 30, state.settings.flowMinutes)
           : state.settings.flowMinutes,
         sprintMinutes: patch.sprintMinutes !== undefined
-          ? clampInt(patch.sprintMinutes, 1, 90, state.settings.sprintMinutes)
+          ? clampInt(patch.sprintMinutes, 1, MAX_SPRINT_MINUTES, state.settings.sprintMinutes)
           : state.settings.sprintMinutes,
         dailyGoal: patch.dailyGoal !== undefined
           ? clampInt(patch.dailyGoal, 1, 200, state.settings.dailyGoal)
           : state.settings.dailyGoal,
+        rollCost: patch.rollCost !== undefined
+          ? clampInt(patch.rollCost, 1, MAX_ROLL_COST, getRollCost(state))
+          : getRollCost(state),
       }
       return { state: { ...state, settings: nextSettings }, events: [], changed: true }
     }
@@ -422,7 +428,7 @@ export function reduceMomentumAction(state, action, { now = new Date(), rng = Ma
       const durationMin = clampInt(
         action.durationMin ?? state.settings?.sprintMinutes,
         1,
-        90,
+        MAX_SPRINT_MINUTES,
         DEFAULT_SPRINT_MINUTES
       )
       return {
@@ -460,6 +466,7 @@ export function reduceMomentumAction(state, action, { now = new Date(), rng = Ma
 
     case 'COMPLETE_SPRINT': {
       if (!state.sprint?.running) return { state, events: [], changed: false }
+      const sprintCoins = getSprintCoins(state.sprint.durationMin)
       const nextState = {
         ...state,
         sprint: {
@@ -472,7 +479,7 @@ export function reduceMomentumAction(state, action, { now = new Date(), rng = Ma
       const res = applyMomentumGain(
         nextState,
         {
-          coins: 3,
+          coins: sprintCoins,
           kind: 'sprint',
           label: 'Sprint complete',
           dailyField: 'sprints',
@@ -481,14 +488,15 @@ export function reduceMomentumAction(state, action, { now = new Date(), rng = Ma
       )
       return {
         state: res.state,
-        events: [...res.events, { type: 'SPRINT_COMPLETE', coins: 3 }],
+        events: [...res.events, { type: 'SPRINT_COMPLETE', coins: sprintCoins }],
         changed: true,
       }
     }
 
     case 'ROLL_REWARD': {
       const useFree = state.freeRolls > 0
-      if (!useFree && state.coins < ROLL_COST) {
+      const rollCost = getRollCost(state)
+      if (!useFree && state.coins < rollCost) {
         return { state, events: [], changed: false }
       }
       const won = action.forcedReward || rollWeightedReward(state.rewards, {
@@ -511,7 +519,7 @@ export function reduceMomentumAction(state, action, { now = new Date(), rng = Ma
       return {
         state: {
           ...state,
-          coins: useFree ? state.coins : state.coins - ROLL_COST,
+          coins: useFree ? state.coins : state.coins - rollCost,
           freeRolls: useFree ? state.freeRolls - 1 : state.freeRolls,
           lifetimeRolls: state.lifetimeRolls + 1,
           spinsSinceRare: nextSpinsSinceRare,

@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react'
 import { Check, Plus, RotateCw, Trash2 } from 'lucide-react'
 import { useMomentum } from '@/features/momentum/momentumContext.jsx'
-import { RARITY_CONFIG, ROLL_COST } from '@/features/momentum/schema.js'
+import { RARITY_CONFIG, getRollCost } from '@/features/momentum/schema.js'
 import { playReward, playSpinTick } from '@/features/momentum/sfx.js'
 
 const TILE_WIDTH = 168
@@ -37,7 +37,8 @@ export default function BreakSpinner() {
   const [newLabel, setNewLabel] = useState('')
   const [newRarity, setNewRarity] = useState('common')
 
-  const canRoll = !spinning && (state.freeRolls > 0 || state.coins >= ROLL_COST)
+  const rollCost = getRollCost(state)
+  const canRoll = !spinning && (state.freeRolls > 0 || state.coins >= rollCost)
 
   useEffect(() => () => {
     if (rafRef.current) cancelAnimationFrame(rafRef.current)
@@ -163,7 +164,7 @@ export default function BreakSpinner() {
               ? 'Rolling'
               : state.freeRolls > 0
                 ? `Free roll (${state.freeRolls})`
-                : `Roll (${ROLL_COST} coins)`}
+                : `Roll (${rollCost} ${rollCost === 1 ? 'coin' : 'coins'})`}
           </button>
         </div>
       </div>
@@ -294,7 +295,7 @@ export default function BreakSpinner() {
 
         {state.inventory.length === 0 ? (
           <p className="text-xs text-[var(--muted)] py-2">
-            No rolls yet. Earn 3 coins from lessons, quizzes, or reviews.
+            No rolls yet. Earn {rollCost} {rollCost === 1 ? 'coin' : 'coins'} from lessons, quizzes, or reviews.
           </p>
         ) : (
           <ul className="divide-y divide-line">

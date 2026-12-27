@@ -13,7 +13,7 @@ import {
   computeChapterMastery,
   computeSubjectMastery,
 } from '@/features/momentum/chapterMastery.js'
-import { ROLL_COST } from '@/features/momentum/schema.js'
+import { getRollCost } from '@/features/momentum/schema.js'
 import MasteryBar from '@/features/momentum/MasteryBar.jsx'
 
 export default function HomePage({
@@ -59,7 +59,7 @@ export default function HomePage({
   }
   const dailyGoal = momentum.state.settings?.dailyGoal || 8
   const dailyPct = Math.min(100, Math.round((todayBucket.actions / dailyGoal) * 100))
-  const canRoll = momentum.state.freeRolls > 0 || momentum.state.coins >= ROLL_COST
+  const canRoll = momentum.state.freeRolls > 0 || momentum.state.coins >= getRollCost(momentum.state)
 
   const subjectMastery = useMemo(
     () => computeSubjectMastery(model.subjects, snapshot, todayKey),

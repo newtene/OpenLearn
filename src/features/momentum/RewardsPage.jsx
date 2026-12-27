@@ -14,7 +14,7 @@ import { useCatalog } from '@/features/content/contentContext.jsx'
 import { useStudy } from '@/features/store/studyContext.jsx'
 import { computeAllChapterMastery } from '@/features/momentum/chapterMastery.js'
 import { useMomentum } from '@/features/momentum/momentumContext.jsx'
-import { ROLL_COST } from '@/features/momentum/schema.js'
+import { DEFAULT_SPRINT_MINUTES, MAX_SPRINT_MINUTES, getRollCost, getSprintCoins } from '@/features/momentum/schema.js'
 import BreakSpinner from '@/features/momentum/BreakSpinner.jsx'
 
 function formatClock(ms) {
@@ -51,15 +51,19 @@ export default function RewardsPage() {
     [mastery.list]
   )
 
+  const sprintMinutes = state.settings?.sprintMinutes || DEFAULT_SPRINT_MINUTES
+  const sprintCoins = getSprintCoins(sprintMinutes)
+
   const handleSprintToggle = () => {
     if (state.sprint?.running) {
       dispatch({ type: 'STOP_SPRINT' })
     } else {
-      dispatch({ type: 'START_SPRINT', durationMin: state.settings?.sprintMinutes || 15 })
+      dispatch({ type: 'START_SPRINT', durationMin: sprintMinutes })
     }
   }
 
-  const coinsToNextRoll = Math.max(0, ROLL_COST - state.coins)
+  const rollCost = getRollCost(state)
+  const coinsToNextRoll = Math.max(0, rollCost - state.coins)
 
   return (
     <main className="max-w-[920px] mx-auto px-4 sm:px-6 py-8 sm:py-10 pb-28 md:pb-14 space-y-8">
@@ -139,7 +143,7 @@ export default function RewardsPage() {
             <div className="text-3xl font-mono font-semibold text-[var(--text-strong)] tabular-nums">
               {state.sprint?.running
                 ? formatClock(sprintRemainingMs)
-                : `${String(state.settings?.sprintMinutes || 15).padStart(2, '0')}:00`}
+                : `${String(sprintMinutes).padStart(2, '0')}:00`}
             </div>
 
             <button
@@ -159,7 +163,9 @@ export default function RewardsPage() {
               ) : (
                 <>
                   <Play className="w-3.5 h-3.5" aria-hidden="true" />
-                  Start (+3 coins)
+                  {sprintCoins > 0
+                    ? `Start (+${sprintCoins} ${sprintCoins === 1 ? 'coin' : 'coins'})`
+                    : 'Start'}
                 </>
               )}
             </button>
@@ -172,8 +178,8 @@ export default function RewardsPage() {
                 <input
                   type="number"
                   min={1}
-                  max={90}
-                  value={state.settings?.sprintMinutes || 15}
+                  max={MAX_SPRINT_MINUTES}
+                  value={sprintMinutes}
                   onChange={(e) => dispatch({ type: 'UPDATE_SETTINGS', settings: { sprintMinutes: e.target.value } })}
                   aria-label="Sprint duration in minutes"
                   className="w-16 bg-transparent border border-line focus:border-[var(--line-strong)] rounded-lg px-2 py-1 font-mono text-xs text-center text-[var(--text-strong)] outline-none"

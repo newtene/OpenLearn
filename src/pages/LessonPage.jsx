@@ -330,7 +330,35 @@ export default function LessonPage({
     return () => window.removeEventListener('keydown', onKey)
   }, [showMobileToc, showReadingMenu])
 
-  const checkpointHeadings = useMemo(() => headings.filter((h) => h.element), [headings])
+  const tocGroups = useMemo(() => {
+    const groups = []
+    for (let i = 0; i < headings.length; i += 1) {
+      const h = headings[i]
+      if (h.level === 2 || groups.length === 0) {
+        groups.push({ heading: h, children: [] })
+      } else {
+        groups[groups.length - 1].children.push(h)
+      }
+    }
+    return groups
+  }, [headings])
+
+  const leafHeadingIds = useMemo(() => {
+    const ids = new Set()
+    for (const group of tocGroups) {
+      if (group.children.length > 0) {
+        for (const child of group.children) ids.add(child.id)
+      } else {
+        ids.add(group.heading.id)
+      }
+    }
+    return ids
+  }, [tocGroups])
+
+  const checkpointHeadings = useMemo(
+    () => headings.filter((h) => h.element && leafHeadingIds.has(h.id)),
+    [headings, leafHeadingIds]
+  )
   const clearedCheckpointMap = useMemo(
     () => (lesson ? getOwn(momentum.state.checkpoints, lesson.id) : null) || {},
     [lesson, momentum.state.checkpoints]
@@ -339,6 +367,7 @@ export default function LessonPage({
 
   const handleClearCheckpoint = useCallback((headingId) => {
     if (!FEATURE_FLAGS.momentum || !lesson || !momentum.state.enabled) return
+    if (!leafHeadingIds.has(headingId)) return
     momentum.dispatch({
       type: 'CLEAR_CHECKPOINT',
       lessonId: lesson.id,
@@ -348,71 +377,104 @@ export default function LessonPage({
       chapterKey: nav.chapter?.key || '',
       chapterName: nav.chapter?.chapter || lesson.chapter || '',
     })
-  }, [lesson, checkpointHeadings.length, nav.chapter, momentum])
+  }, [lesson, leafHeadingIds, checkpointHeadings.length, nav.chapter, momentum])
 
-  // Inject clean inline topic checkpoint footers at the BOTTOM of each heading section
-  // (H2 and H3) so every item in "On this page" can be marked done inline.
+  // Inject clean inline topic checkpoint footers ONLY at the bottom of leaf sections
+  // (never on parent H2 headings that contain H3 subsections), and mark nested H3
+  // subsection siblings with a continuous left nesting rail.
   useEffect(() => {
     if (notesLoading || !markdown || !articleRef.current) return undefined
-    const checkpointItems = headings.filter((h) => h.element)
+    const article = articleRef.current
     const injected = []
+    const threadNodes = []
 
-    // Clean any previously injected checkpoint footers first
-    articleRef.current.querySelectorAll('[data-checkpoint-ui="true"]').forEach((el) => el.remove())
+    // Clean any previously injected checkpoint footers & thread attributes first
+    article.querySelectorAll('[data-checkpoint-ui="true"]').forEach((el) => el.remove())
+    article.querySelectorAll('[data-thread-child="true"]').forEach((el) => {
+      el.removeAttribute('data-thread-child')
+      el.removeAttribute('data-thread-heading')
+      el.removeAttribute('data-thread-last')
+    })
 
-    if (!FEATURE_FLAGS.momentum || !momentum.state.enabled || !lesson || checkpointItems.length === 0) return undefined
+    if (FEATURE_FLAGS.momentum && momentum.state.enabled && lesson && checkpointHeadings.length > 0) {
+      const total = checkpointHeadings.length
+      // Insert from the bottom up to preserve DOM ordering across consecutive sections.
+      for (let idx = total - 1; idx >= 0; idx -= 1) {
+        const h = checkpointHeadings[idx]
+        const el = h.element
+        const parent = el.parentElement
+        if (!parent) continue
 
-    const total = checkpointItems.length
-    // Insert from the bottom up so nested H3 footers stay above their parent H2 footer.
-    for (let idx = total - 1; idx >= 0; idx -= 1) {
-      const h = checkpointItems[idx]
-      const el = h.element
-      const parent = el.parentElement
-      if (!parent) continue
+        const cleared = hasOwn(clearedCheckpointMap, h.id)
+        const footer = document.createElement('div')
+        footer.setAttribute('data-checkpoint-ui', 'true')
+        footer.className = 'section-checkpoint-footer no-print'
 
-      const cleared = hasOwn(clearedCheckpointMap, h.id)
-      const footer = document.createElement('div')
-      footer.setAttribute('data-checkpoint-ui', 'true')
-      footer.className = 'section-checkpoint-footer no-print'
+        const bar = document.createElement('div')
+        bar.className = 'section-checkpoint-bar'
 
-      const label = document.createElement('span')
-      label.className = 'section-checkpoint-label'
-      label.textContent = `Section ${idx + 1} of ${total} · ${h.text}`
+        const label = document.createElement('span')
+        label.className = 'section-checkpoint-label'
+        label.textContent = `Section ${idx + 1} of ${total}: ${h.text}`
 
-      const btn = document.createElement('button')
-      btn.type = 'button'
-      btn.setAttribute('data-cleared', cleared ? 'true' : 'false')
-      btn.setAttribute('aria-pressed', cleared ? 'true' : 'false')
-      btn.setAttribute('aria-label', cleared ? `${h.text} done` : `Mark ${h.text} done`)
-      btn.className = 'section-checkpoint-btn'
-      btn.disabled = cleared
-      btn.textContent = cleared ? '✓ Done' : 'Mark done (+1)'
+        const btn = document.createElement('button')
+        btn.type = 'button'
+        btn.setAttribute('data-cleared', cleared ? 'true' : 'false')
+        btn.setAttribute('aria-pressed', cleared ? 'true' : 'false')
+        btn.setAttribute('aria-label', cleared ? `${h.text} done` : `Mark ${h.text} done`)
+        btn.className = 'section-checkpoint-btn'
+        btn.disabled = cleared
+        btn.textContent = cleared ? 'Done' : 'Mark done (+1)'
 
-      const onClick = (ev) => {
-        ev.preventDefault()
-        ev.stopPropagation()
-        handleClearCheckpoint(h.id)
-      }
-      btn.addEventListener('click', onClick)
-
-      footer.appendChild(label)
-      footer.appendChild(btn)
-
-      // Place footer before the next heading at the same or higher level,
-      // or at the end of the current container for the final heading in a section.
-      let nextBoundary = null
-      for (let j = idx + 1; j < checkpointItems.length; j += 1) {
-        if (checkpointItems[j].level <= h.level) {
-          nextBoundary = checkpointItems[j].element
-          break
+        const onClick = (ev) => {
+          ev.preventDefault()
+          ev.stopPropagation()
+          handleClearCheckpoint(h.id)
         }
+        btn.addEventListener('click', onClick)
+
+        bar.appendChild(label)
+        bar.appendChild(btn)
+        footer.appendChild(bar)
+
+        // Place footer right before the next heading at the same or higher level.
+        const hIdx = headings.findIndex((item) => item.id === h.id)
+        let nextBoundary = null
+        for (let j = hIdx + 1; j < headings.length; j += 1) {
+          if (headings[j].level <= h.level) {
+            nextBoundary = headings[j].element
+            break
+          }
+        }
+        if (nextBoundary && nextBoundary.parentElement === parent) {
+          parent.insertBefore(footer, nextBoundary)
+        } else {
+          parent.appendChild(footer)
+        }
+        injected.push({ footer, btn, onClick })
       }
-      if (nextBoundary && nextBoundary.parentElement === parent) {
-        parent.insertBefore(footer, nextBoundary)
-      } else {
-        parent.appendChild(footer)
+    }
+
+    // Mark nested H3 subsections under parent H2s with a continuous left nesting rail.
+    for (let g = 0; g < tocGroups.length; g += 1) {
+      const group = tocGroups[g]
+      if (group.children.length === 0) continue
+      const firstChild = group.children[0].element
+      const parent = firstChild?.parentElement
+      if (!firstChild || !parent) continue
+      const nextBoundary = tocGroups[g + 1]?.heading?.element || null
+      let lastNode = null
+      let node = firstChild
+      while (node && node !== nextBoundary && node.parentElement === parent) {
+        node.setAttribute('data-thread-child', 'true')
+        if (node.tagName === 'H3') {
+          node.setAttribute('data-thread-heading', 'true')
+        }
+        threadNodes.push(node)
+        lastNode = node
+        node = node.nextElementSibling
       }
-      injected.push({ footer, btn, onClick })
+      if (lastNode) lastNode.setAttribute('data-thread-last', 'true')
     }
 
     return () => {
@@ -420,8 +482,13 @@ export default function LessonPage({
         item.btn.removeEventListener('click', item.onClick)
         item.footer.remove()
       }
+      for (const node of threadNodes) {
+        node.removeAttribute('data-thread-child')
+        node.removeAttribute('data-thread-heading')
+        node.removeAttribute('data-thread-last')
+      }
     }
-  }, [markdown, notesLoading, headings, lesson, momentum.state.enabled, clearedCheckpointMap, handleClearCheckpoint])
+  }, [markdown, notesLoading, headings, tocGroups, checkpointHeadings, lesson, momentum.state.enabled, clearedCheckpointMap, handleClearCheckpoint])
 
   const handleToggleRead = () => {
     if (!lesson) return
@@ -973,62 +1040,135 @@ export default function LessonPage({
                     />
                   </div>
                 </div>
-                <ul className="min-h-0 flex-1 overflow-y-auto divide-y divide-line px-2 pb-2">
-                  {headings.map((h) => {
+                <ul className="min-h-0 flex-1 overflow-y-auto px-2 pb-3 space-y-2">
+                  {tocGroups.map((group) => {
+                    const h = group.heading
+                    const isParent = group.children.length > 0
                     const isSaved = hasOwn(savedAnchors, h.id)
                     const isActive = activeHeadingId === h.id
-                    const isCleared = hasOwn(clearedCheckpointMap, h.id)
+                    const isCleared = !isParent && hasOwn(clearedCheckpointMap, h.id)
+                    const childDone = isParent
+                      ? group.children.filter((c) => hasOwn(clearedCheckpointMap, c.id)).length
+                      : 0
                     return (
-                      <li key={h.id} className="heading-with-action flex items-center justify-between gap-1 rounded-lg px-1.5 hover:bg-hover">
-                        {FEATURE_FLAGS.momentum && momentum.state.enabled && (
+                      <li key={h.id} className="pt-0.5 first:pt-0">
+                        <div className="heading-with-action flex items-center justify-between gap-1 rounded-lg px-1.5 hover:bg-hover">
+                          {FEATURE_FLAGS.momentum && momentum.state.enabled && !isParent && (
+                            <button
+                              type="button"
+                              disabled={isCleared}
+                              onClick={() => handleClearCheckpoint(h.id)}
+                              aria-label={isCleared ? `${h.text} cleared` : `Clear ${h.text}`}
+                              className={`shrink-0 p-1 rounded transition-colors ${
+                                isCleared
+                                  ? 'text-[var(--success)] cursor-default'
+                                  : 'text-[var(--muted)] hover:text-[var(--text-strong)] cursor-pointer'
+                              }`}
+                            >
+                              {isCleared ? (
+                                <Check className="w-3.5 h-3.5" aria-hidden="true" />
+                              ) : (
+                                <Circle className="w-3 h-3" aria-hidden="true" />
+                              )}
+                            </button>
+                          )}
+                          <Link
+                            to={`#${encodeURIComponent(h.id)}`}
+                            aria-current={isActive ? 'location' : undefined}
+                            className={`flex-1 min-w-0 wrap-break-word text-[13px] leading-snug py-2 transition-colors ${
+                              isParent
+                                ? 'font-semibold text-[var(--text-strong)] hover:text-[var(--accent)]'
+                                : isActive
+                                  ? 'text-[var(--accent)] font-semibold'
+                                  : isCleared
+                                    ? 'text-[var(--text)] hover:text-[var(--text-strong)]'
+                                    : 'text-[var(--muted)] hover:text-[var(--text-strong)]'
+                            } ${isActive && isParent ? 'text-[var(--accent)]' : ''}`}
+                          >
+                            {h.text}
+                          </Link>
+                          {FEATURE_FLAGS.momentum && momentum.state.enabled && isParent && (
+                            <span className="shrink-0 font-mono text-[11px] tabular-nums text-[var(--muted)] px-1">
+                              {childDone}/{group.children.length}
+                            </span>
+                          )}
                           <button
                             type="button"
-                            disabled={isCleared}
-                            onClick={() => handleClearCheckpoint(h.id)}
-                            aria-label={isCleared ? `${h.text} cleared` : `Clear ${h.text}`}
-                            className={`shrink-0 p-1 rounded transition-colors ${
-                              isCleared
-                                ? 'text-[var(--success)] cursor-default'
-                                : 'text-[var(--muted)] hover:text-[var(--text-strong)] cursor-pointer'
+                            onClick={() => handleToggleSave(h.id, h.text)}
+                            aria-pressed={isSaved}
+                            aria-label={isSaved ? `Remove bookmark for ${h.text}` : `Bookmark ${h.text}`}
+                            className={`heading-save-btn p-1 rounded text-[var(--muted)] hover:text-[var(--accent)] ${
+                              isSaved ? 'text-[var(--accent)]' : ''
                             }`}
                           >
-                            {isCleared ? (
-                              <Check className="w-3.5 h-3.5" aria-hidden="true" />
+                            {isSaved ? (
+                              <BookmarkCheck className="w-3.5 h-3.5" aria-hidden="true" />
                             ) : (
-                              <Circle className="w-3 h-3" aria-hidden="true" />
+                              <Bookmark className="w-3.5 h-3.5" aria-hidden="true" />
                             )}
                           </button>
+                        </div>
+
+                        {isParent && (
+                          <ul className="ml-3 pl-2 border-l-2 border-line space-y-0.5 mb-1.5">
+                            {group.children.map((child) => {
+                              const childSaved = hasOwn(savedAnchors, child.id)
+                              const childActive = activeHeadingId === child.id
+                              const childCleared = hasOwn(clearedCheckpointMap, child.id)
+                              return (
+                                <li key={child.id} className="heading-with-action flex items-center justify-between gap-1 rounded-lg px-1.5 hover:bg-hover">
+                                  {FEATURE_FLAGS.momentum && momentum.state.enabled && (
+                                    <button
+                                      type="button"
+                                      disabled={childCleared}
+                                      onClick={() => handleClearCheckpoint(child.id)}
+                                      aria-label={childCleared ? `${child.text} cleared` : `Clear ${child.text}`}
+                                      className={`shrink-0 p-1 rounded transition-colors ${
+                                        childCleared
+                                          ? 'text-[var(--success)] cursor-default'
+                                          : 'text-[var(--muted)] hover:text-[var(--text-strong)] cursor-pointer'
+                                      }`}
+                                    >
+                                      {childCleared ? (
+                                        <Check className="w-3.5 h-3.5" aria-hidden="true" />
+                                      ) : (
+                                        <Circle className="w-3 h-3" aria-hidden="true" />
+                                      )}
+                                    </button>
+                                  )}
+                                  <Link
+                                    to={`#${encodeURIComponent(child.id)}`}
+                                    aria-current={childActive ? 'location' : undefined}
+                                    className={`flex-1 min-w-0 wrap-break-word text-[12.5px] leading-snug py-1.5 transition-colors ${
+                                      childActive
+                                        ? 'text-[var(--accent)] font-semibold'
+                                        : childCleared
+                                          ? 'text-[var(--text)] hover:text-[var(--text-strong)]'
+                                          : 'text-[var(--muted)] hover:text-[var(--text-strong)]'
+                                    }`}
+                                  >
+                                    {child.text}
+                                  </Link>
+                                  <button
+                                    type="button"
+                                    onClick={() => handleToggleSave(child.id, child.text)}
+                                    aria-pressed={childSaved}
+                                    aria-label={childSaved ? `Remove bookmark for ${child.text}` : `Bookmark ${child.text}`}
+                                    className={`heading-save-btn p-1 rounded text-[var(--muted)] hover:text-[var(--accent)] ${
+                                      childSaved ? 'text-[var(--accent)]' : ''
+                                    }`}
+                                  >
+                                    {childSaved ? (
+                                      <BookmarkCheck className="w-3.5 h-3.5" aria-hidden="true" />
+                                    ) : (
+                                      <Bookmark className="w-3.5 h-3.5" aria-hidden="true" />
+                                    )}
+                                  </button>
+                                </li>
+                              )
+                            })}
+                          </ul>
                         )}
-                        <Link
-                          to={`#${encodeURIComponent(h.id)}`}
-                          aria-current={isActive ? 'location' : undefined}
-                          className={`flex-1 min-w-0 wrap-break-word text-[13px] leading-snug py-2.5 transition-colors ${
-                            h.level === 3 ? 'pl-3' : ''
-                          } ${
-                            isActive
-                              ? 'text-[var(--accent)] font-semibold'
-                              : isCleared
-                                ? 'text-[var(--text)] hover:text-[var(--text-strong)]'
-                                : 'text-[var(--muted)] hover:text-[var(--text-strong)]'
-                          }`}
-                        >
-                          {h.text}
-                        </Link>
-                        <button
-                          type="button"
-                          onClick={() => handleToggleSave(h.id, h.text)}
-                          aria-pressed={isSaved}
-                          aria-label={isSaved ? `Remove bookmark for ${h.text}` : `Bookmark ${h.text}`}
-                          className={`heading-save-btn p-1 rounded text-[var(--muted)] hover:text-[var(--accent)] ${
-                            isSaved ? 'text-[var(--accent)]' : ''
-                          }`}
-                        >
-                          {isSaved ? (
-                            <BookmarkCheck className="w-3.5 h-3.5" aria-hidden="true" />
-                          ) : (
-                            <Bookmark className="w-3.5 h-3.5" aria-hidden="true" />
-                          )}
-                        </button>
                       </li>
                     )
                   })}
@@ -1096,52 +1236,114 @@ export default function LessonPage({
                 <X className="w-4 h-4" aria-hidden="true" />
               </button>
             </div>
-            <ul className="divide-y divide-line">
-              {headings.map((h) => {
-                const isCleared = hasOwn(clearedCheckpointMap, h.id)
+            <ul className="space-y-2.5">
+              {tocGroups.map((group) => {
+                const h = group.heading
+                const isParent = group.children.length > 0
+                const isCleared = !isParent && hasOwn(clearedCheckpointMap, h.id)
+                const childDone = isParent
+                  ? group.children.filter((c) => hasOwn(clearedCheckpointMap, c.id)).length
+                  : 0
                 return (
-                <li key={h.id} className="flex items-center justify-between gap-2">
-                  {FEATURE_FLAGS.momentum && momentum.state.enabled && (
-                    <button
-                      type="button"
-                      disabled={isCleared}
-                      onClick={() => handleClearCheckpoint(h.id)}
-                      aria-label={isCleared ? `${h.text} cleared` : `Clear ${h.text}`}
-                      className={`p-2 min-h-[40px] min-w-[40px] flex items-center justify-center ${
-                        isCleared ? 'text-[var(--success)]' : 'text-[var(--muted)]'
-                      }`}
-                    >
-                      {isCleared ? (
-                        <Check className="w-4 h-4" aria-hidden="true" />
-                      ) : (
-                        <Circle className="w-3.5 h-3.5" aria-hidden="true" />
+                  <li key={h.id} className="pt-0.5 first:pt-0">
+                    <div className="flex items-center justify-between gap-2">
+                      {FEATURE_FLAGS.momentum && momentum.state.enabled && !isParent && (
+                        <button
+                          type="button"
+                          disabled={isCleared}
+                          onClick={() => handleClearCheckpoint(h.id)}
+                          aria-label={isCleared ? `${h.text} cleared` : `Clear ${h.text}`}
+                          className={`p-2 min-h-[40px] min-w-[40px] flex items-center justify-center ${
+                            isCleared ? 'text-[var(--success)]' : 'text-[var(--muted)]'
+                          }`}
+                        >
+                          {isCleared ? (
+                            <Check className="w-4 h-4" aria-hidden="true" />
+                          ) : (
+                            <Circle className="w-3.5 h-3.5" aria-hidden="true" />
+                          )}
+                        </button>
                       )}
-                    </button>
-                  )}
-                  <Link
-                    to={`#${encodeURIComponent(h.id)}`}
-                    aria-current={activeHeadingId === h.id ? 'location' : undefined}
-                    onClick={() => setShowMobileToc(false)}
-                    className={`flex-1 py-2 text-sm text-[var(--text)] hover:text-[var(--accent)] ${
-                      h.level === 3 ? 'pl-4 text-xs text-[var(--muted)]' : ''
-                    }`}
-                  >
-                    {h.text}
-                  </Link>
-                  <button
-                    type="button"
-                    onClick={() => handleToggleSave(h.id, h.text)}
-                    aria-pressed={hasOwn(savedAnchors, h.id)}
-                    aria-label={`Bookmark ${h.text}`}
-                    className="p-2 min-h-[44px] min-w-[44px] flex items-center justify-center text-[var(--muted)]"
-                  >
-                    {hasOwn(savedAnchors, h.id) ? (
-                      <BookmarkCheck className="w-4 h-4 text-[var(--accent)]" aria-hidden="true" />
-                    ) : (
-                      <Bookmark className="w-4 h-4" aria-hidden="true" />
+                      <Link
+                        to={`#${encodeURIComponent(h.id)}`}
+                        aria-current={activeHeadingId === h.id ? 'location' : undefined}
+                        onClick={() => setShowMobileToc(false)}
+                        className={`flex-1 py-2 text-sm hover:text-[var(--accent)] ${
+                          isParent ? 'font-semibold text-[var(--text-strong)]' : 'text-[var(--text)]'
+                        }`}
+                      >
+                        {h.text}
+                      </Link>
+                      {FEATURE_FLAGS.momentum && momentum.state.enabled && isParent && (
+                        <span className="shrink-0 font-mono text-xs tabular-nums text-[var(--muted)] px-1">
+                          {childDone}/{group.children.length}
+                        </span>
+                      )}
+                      <button
+                        type="button"
+                        onClick={() => handleToggleSave(h.id, h.text)}
+                        aria-pressed={hasOwn(savedAnchors, h.id)}
+                        aria-label={`Bookmark ${h.text}`}
+                        className="p-2 min-h-[44px] min-w-[44px] flex items-center justify-center text-[var(--muted)]"
+                      >
+                        {hasOwn(savedAnchors, h.id) ? (
+                          <BookmarkCheck className="w-4 h-4 text-[var(--accent)]" aria-hidden="true" />
+                        ) : (
+                          <Bookmark className="w-4 h-4" aria-hidden="true" />
+                        )}
+                      </button>
+                    </div>
+
+                    {isParent && (
+                      <ul className="ml-3 pl-2.5 border-l-2 border-line space-y-0.5 mb-2">
+                        {group.children.map((child) => {
+                          const childCleared = hasOwn(clearedCheckpointMap, child.id)
+                          return (
+                            <li key={child.id} className="flex items-center justify-between gap-2">
+                              {FEATURE_FLAGS.momentum && momentum.state.enabled && (
+                                <button
+                                  type="button"
+                                  disabled={childCleared}
+                                  onClick={() => handleClearCheckpoint(child.id)}
+                                  aria-label={childCleared ? `${child.text} cleared` : `Clear ${child.text}`}
+                                  className={`p-2 min-h-[40px] min-w-[40px] flex items-center justify-center ${
+                                    childCleared ? 'text-[var(--success)]' : 'text-[var(--muted)]'
+                                  }`}
+                                >
+                                  {childCleared ? (
+                                    <Check className="w-4 h-4" aria-hidden="true" />
+                                  ) : (
+                                    <Circle className="w-3.5 h-3.5" aria-hidden="true" />
+                                  )}
+                                </button>
+                              )}
+                              <Link
+                                to={`#${encodeURIComponent(child.id)}`}
+                                aria-current={activeHeadingId === child.id ? 'location' : undefined}
+                                onClick={() => setShowMobileToc(false)}
+                                className="flex-1 py-1.5 text-xs text-[var(--muted)] hover:text-[var(--accent)]"
+                              >
+                                {child.text}
+                              </Link>
+                              <button
+                                type="button"
+                                onClick={() => handleToggleSave(child.id, child.text)}
+                                aria-pressed={hasOwn(savedAnchors, child.id)}
+                                aria-label={`Bookmark ${child.text}`}
+                                className="p-2 min-h-[44px] min-w-[44px] flex items-center justify-center text-[var(--muted)]"
+                              >
+                                {hasOwn(savedAnchors, child.id) ? (
+                                  <BookmarkCheck className="w-4 h-4 text-[var(--accent)]" aria-hidden="true" />
+                                ) : (
+                                  <Bookmark className="w-4 h-4" aria-hidden="true" />
+                                )}
+                              </button>
+                            </li>
+                          )
+                        })}
+                      </ul>
                     )}
-                  </button>
-                </li>
+                  </li>
                 )
               })}
               {quizState.questions.length > 0 && (

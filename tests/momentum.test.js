@@ -12,7 +12,9 @@ const {
   DEFAULT_FLOW_MINUTES,
   LEGACY_ARCADE_STORAGE_KEY,
   MOMENTUM_STORAGE_KEY,
+  DEFAULT_SPRINT_MINUTES,
   ROLL_COST,
+  getSprintCoins,
   createEmptyMomentumState,
   getFlowPace,
   loadMomentumState,
@@ -492,6 +494,18 @@ test('ROLL_REWARD prioritizes free rolls, respects pity, and toggles inventory c
 
   const rarePity = rollWeightedReward(state.rewards, { rng: fixedRng(0.99), spinsSinceRare: 4 })
   assert.equal(rarePity.rarity, 'rare')
+
+  // Default ROLL_COST is 50 and custom rollCost setting is respected
+  assert.equal(ROLL_COST, 50)
+  const custom = reduceMomentumAction(
+    { ...createEmptyMomentumState(), coins: 10 },
+    { type: 'UPDATE_SETTINGS', settings: { rollCost: 10 } },
+    { now: NOW }
+  )
+  assert.equal(custom.state.settings.rollCost, 10)
+  const customRoll = reduceMomentumAction(custom.state, { type: 'ROLL_REWARD' }, { now: NOW, rng: fixedRng(0.2) })
+  assert.equal(customRoll.changed, true)
+  assert.equal(customRoll.state.coins, 0)
 })
 
 test('migrateLegacyArcadeState and loadMomentumState migrate cleanly from newtlearn_arcade_v1', () => {
@@ -591,4 +605,19 @@ test('sanitizeMomentumState enforces bounds, defaults, and prototype key safety'
   assert.deepEqual(clean.daily['2026-12-26'].subjects, ['Physics'])
   assert.equal(clean.daily['bad-day'], undefined)
   assert.ok(clean.masteredChapters['JEE::Physics::Optics'])
+})
+
+test('focus sprint defaults to 60 mins and scales coins at 1 per 20 mins', () => {
+  assert.equal(DEFAULT_SPRINT_MINUTES, 60)
+  assert.equal(getSprintCoins(60), 3)
+  assert.equal(getSprintCoins(180), 9)
+  assert.equal(getSprintCoins(240), 9)
+  assert.equal(getSprintCoins(40), 2)
+  assert.equal(getSprintCoins(20), 1)
+  assert.equal(getSprintCoins(15), 0)
+
+  const started = reduceMomentumAction(createEmptyMomentumState(), { type: 'START_SPRINT', durationMin: 40 }, { now: NOW })
+  const finished = reduceMomentumAction(started.state, { type: 'COMPLETE_SPRINT' }, { now: NOW })
+  assert.equal(finished.state.coins, 2)
+  assert.equal(finished.events.find((e) => e.type === 'SPRINT_COMPLETE')?.coins, 2)
 })

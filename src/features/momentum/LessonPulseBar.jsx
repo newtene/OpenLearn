@@ -2,7 +2,7 @@ import React from 'react'
 import { Link } from 'react-router-dom'
 import { Check, Coins, Flame } from 'lucide-react'
 import { useMomentum } from '@/features/momentum/momentumContext.jsx'
-import { ROLL_COST } from '@/features/momentum/schema.js'
+import { getRollCost } from '@/features/momentum/schema.js'
 import MasteryBar from '@/features/momentum/MasteryBar.jsx'
 
 /**
@@ -22,7 +22,7 @@ export default function LessonPulseBar({
   const isHitForThisChapter = Boolean(
     pulseEvent && pulseEvent.chapterKey && pulseEvent.chapterKey === chapterMastery.key
   )
-  const canRoll = state.freeRolls > 0 || state.coins >= ROLL_COST
+  const canRoll = state.freeRolls > 0 || state.coins >= getRollCost(state)
 
   return (
     <section className={`no-print ${className}`} aria-label="Chapter progress">

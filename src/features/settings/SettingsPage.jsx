@@ -15,6 +15,7 @@ import {
 import { getLocalDay } from '@/features/shared/calendar.js'
 import { FEATURE_FLAGS } from '@/features/shared/flags.js'
 import { useMomentum } from '@/features/momentum/momentumContext.jsx'
+import { DEFAULT_SPRINT_MINUTES, MAX_ROLL_COST, MAX_SPRINT_MINUTES, ROLL_COST } from '@/features/momentum/schema.js'
 import CustomApiKeyDrawer from '@/components/CustomApiKeyDrawer.jsx'
 
 const FONT_SCALES = [90, 100, 115, 130]
@@ -405,6 +406,21 @@ export default function SettingsPage() {
               />
             </label>
             <div className="py-3.5 flex items-center justify-between gap-4">
+              <span className="text-sm text-[var(--text-strong)]">Coins per roll</span>
+              <div className="inline-flex items-center gap-2">
+                <input
+                  type="number"
+                  min={1}
+                  max={MAX_ROLL_COST}
+                  value={momentum.state.settings?.rollCost ?? ROLL_COST}
+                  onChange={(e) => momentum.dispatch({ type: 'UPDATE_SETTINGS', settings: { rollCost: e.target.value } })}
+                  aria-label="Coins per roll"
+                  className="w-18 bg-transparent border border-line focus:border-[var(--line-strong)] rounded-lg px-2.5 py-1.5 font-mono text-sm text-center text-[var(--text-strong)] outline-none"
+                />
+                <span className="text-xs text-[var(--muted)]">coins</span>
+              </div>
+            </div>
+            <div className="py-3.5 flex items-center justify-between gap-4">
               <span className="text-sm text-[var(--text-strong)]">Daily action target</span>
               <div className="inline-flex items-center gap-2">
                 <input
@@ -425,8 +441,8 @@ export default function SettingsPage() {
                 <input
                   type="number"
                   min={1}
-                  max={90}
-                  value={momentum.state.settings?.sprintMinutes || 15}
+                  max={MAX_SPRINT_MINUTES}
+                  value={momentum.state.settings?.sprintMinutes || DEFAULT_SPRINT_MINUTES}
                   onChange={(e) => momentum.dispatch({ type: 'UPDATE_SETTINGS', settings: { sprintMinutes: e.target.value } })}
                   aria-label="Focus sprint duration in minutes"
                   className="w-18 bg-transparent border border-line focus:border-[var(--line-strong)] rounded-lg px-2.5 py-1.5 font-mono text-sm text-center text-[var(--text-strong)] outline-none"

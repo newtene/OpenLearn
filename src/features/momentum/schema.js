@@ -4,11 +4,14 @@ import { isPlainObject, isSafeKey } from '@/features/store/schema.js'
 export const MOMENTUM_STORAGE_KEY = 'newtlearn_momentum_v1'
 export const LEGACY_ARCADE_STORAGE_KEY = 'newtlearn_arcade_v1'
 export const MOMENTUM_VERSION = 1
-export const ROLL_COST = 3
+export const ROLL_COST = 50
+export const MAX_ROLL_COST = 1000
 export const MAX_REWARDS = 40
 export const MAX_INVENTORY = 200
 export const DEFAULT_FLOW_MINUTES = 8
-export const DEFAULT_SPRINT_MINUTES = 15
+export const DEFAULT_SPRINT_MINUTES = 60
+export const MAX_SPRINT_MINUTES = 180
+export const SPRINT_MINUTES_PER_COIN = 20
 export const DEFAULT_DAILY_GOAL = 8
 
 export const DEFAULT_REWARDS = [
@@ -58,6 +61,15 @@ export function clampInt(value, min, max, fallback) {
   return Math.min(max, Math.max(min, n))
 }
 
+export function getRollCost(state) {
+  return clampInt(state?.settings?.rollCost, 1, MAX_ROLL_COST, ROLL_COST)
+}
+
+export function getSprintCoins(durationMin) {
+  const mins = clampInt(durationMin, 1, MAX_SPRINT_MINUTES, DEFAULT_SPRINT_MINUTES)
+  return Math.floor(mins / SPRINT_MINUTES_PER_COIN)
+}
+
 export function createEmptyDailyBucket() {
   return {
     actions: 0,
@@ -96,6 +108,7 @@ export function createEmptyMomentumState() {
       flowMinutes: DEFAULT_FLOW_MINUTES,
       sprintMinutes: DEFAULT_SPRINT_MINUTES,
       dailyGoal: DEFAULT_DAILY_GOAL,
+      rollCost: ROLL_COST,
     },
     checkpoints: {},
     clearedLessons: {},
@@ -185,8 +198,9 @@ export function sanitizeMomentumState(raw) {
   if (isPlainObject(raw.settings)) {
     base.settings = {
       flowMinutes: clampInt(raw.settings.flowMinutes, 1, 30, DEFAULT_FLOW_MINUTES),
-      sprintMinutes: clampInt(raw.settings.sprintMinutes, 1, 90, DEFAULT_SPRINT_MINUTES),
+      sprintMinutes: clampInt(raw.settings.sprintMinutes, 1, MAX_SPRINT_MINUTES, DEFAULT_SPRINT_MINUTES),
       dailyGoal: clampInt(raw.settings.dailyGoal, 1, 200, DEFAULT_DAILY_GOAL),
+      rollCost: clampInt(raw.settings.rollCost, 1, MAX_ROLL_COST, ROLL_COST),
     }
   }
 
@@ -273,7 +287,7 @@ export function sanitizeMomentumState(raw) {
       endsAt: typeof raw.sprint.endsAt === 'number' && Number.isFinite(raw.sprint.endsAt)
         ? raw.sprint.endsAt
         : null,
-      durationMin: clampInt(raw.sprint.durationMin, 1, 90, base.settings.sprintMinutes),
+      durationMin: clampInt(raw.sprint.durationMin, 1, MAX_SPRINT_MINUTES, base.settings.sprintMinutes),
       completedCount: clampInt(raw.sprint.completedCount, 0, 100_000, 0),
     }
   }
