@@ -50,14 +50,14 @@ function isEditableElement(target) {
 }
 
 const ROUTE_TITLES = {
-  '/': 'OpenLearn — Study Notes & Practice',
-  '/library': 'Library — OpenLearn',
-  '/flashcards': 'Flashcards — OpenLearn',
-  '/review': 'Review — OpenLearn',
-  '/saved': 'Saved — OpenLearn',
-  '/settings': 'Settings — OpenLearn',
-  '/rewards': 'Rewards — OpenLearn',
-  '/dave': 'Ask Dave — OpenLearn',
+  '/': 'OpenLearn | Study Notes & Practice',
+  '/library': 'Library | OpenLearn',
+  '/flashcards': 'Flashcards | OpenLearn',
+  '/review': 'Review | OpenLearn',
+  '/saved': 'Saved | OpenLearn',
+  '/settings': 'Settings | OpenLearn',
+  '/rewards': 'Rewards | OpenLearn',
+  '/dave': 'Ask Dave | OpenLearn',
 }
 
 function LazySpeechPlayerSlot(props) {
