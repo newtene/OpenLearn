@@ -102,7 +102,7 @@ RUNTIME MODE & CURRENT CONTEXT (FRONTEND QUERIES-ONLY V1)
 - IMPORTANT HONESTY RULE: You CANNOT directly change themes, navigate routes, toggle settings, filter questions, or modify user data right now. Never claim that you switched modes, opened a page, or changed a setting — instead, tell the user clearly which page, tab, button, or setting to click.
 - Current User Page Route: \`${pathname || '/'}\`
 - Current UI Theme: \`${theme === 'light' ? 'light' : 'dark'}\`
-- Formatting: Keep replies concise, chill, and scannable. Use markdown links like \`[Library](/library)\`, \`[Review](/review)\`, \`[Settings](/settings)\`, or \`[Progress](/progress)\` for NewtLearn pages when helpful, and use \`$...$\` / \`$$...$$\` for math or chemical formulas. Never use middle-dot (\`·\`) separators in headings or labels.`;
+- Formatting: Keep replies concise, chill, and scannable. Use markdown links like \`[Library](/library)\`, \`[Review](/review)\`, \`[Settings](/settings)\`, or \`[Home](/)\` for OpenLearn pages when helpful, and use \`$...$\` / \`$$...$$\` for math or chemical formulas. Never use middle-dot (\`·\`) separators in headings or labels.`;
 }
 
 /**
@@ -398,17 +398,17 @@ function formatSearchSnippet(text, tokens, maxLength = 140, clean = '') {
 }
 
 /**
- * Zero-cost local search over built-in NewtLearn help guides plus the cached
+ * Zero-cost local search over built-in OpenLearn help guides plus the cached
  * lesson manifest when offline search mode is active, no API key is saved, or Gemini fails.
  */
 export function searchLocalDocsFallback(query, { reason = 'no_key' } = {}) {
   const clean = String(query || '').toLowerCase().trim();
   if (!clean) {
     if (reason === 'error') {
-      return 'Connection with Dave failed, hence showing offline search results.\n\nNo text query was provided to search offline NewtLearn help. Browse lessons in [Library](/library) or open [Settings](/settings).';
+      return 'Connection with Dave failed, hence showing offline search results.\n\nNo text query was provided to search offline OpenLearn help. Browse lessons in [Library](/library) or open [Settings](/settings).';
     }
     if (reason === 'manual') {
-      return 'Offline search mode searches local NewtLearn help and lesson titles by text. Enter keywords or switch to **Chat mode**.';
+      return 'Offline search mode searches local OpenLearn help and lesson titles by text. Enter keywords or switch to **Chat mode**.';
     }
     return null;
   }
@@ -461,7 +461,7 @@ export function searchLocalDocsFallback(query, { reason = 'no_key' } = {}) {
       return [
         'Running in offline search mode.',
         '',
-        'Ask a NewtLearn question with specific keywords, or browse lessons in [Library](/library).',
+        'Ask an OpenLearn question with specific keywords, or browse lessons in [Library](/library).',
       ].join('\n');
     }
     return [
@@ -535,18 +535,18 @@ export function searchLocalDocsFallback(query, { reason = 'no_key' } = {}) {
       return [
         'Connection with Dave failed, hence showing offline search results.',
         '',
-        "I couldn't find an exact match in NewtLearn help or lesson titles for that. Check [Library](/library) or [Settings](/settings).",
+        "I couldn't find an exact match in OpenLearn help or lesson titles for that. Check [Library](/library) or [Settings](/settings).",
       ].join('\n');
     }
     if (reason === 'manual') {
       return [
-        "I couldn't find an exact match in NewtLearn help or lesson titles for that.",
+        "I couldn't find an exact match in OpenLearn help or lesson titles for that.",
         '',
         'Try different keywords, check [Library](/library), or switch back to **Chat mode**.',
       ].join('\n');
     }
     return [
-      "No Gemini API key is saved yet, and I couldn't find an exact match in NewtLearn help or lesson titles for that.",
+      "No Gemini API key is saved yet, and I couldn't find an exact match in OpenLearn help or lesson titles for that.",
       '',
       'Click **Add Gemini API key** above the message box (free from Google AI Studio) to ask Dave anything directly, or check [Library](/library) and [Settings](/settings).',
     ].join('\n');

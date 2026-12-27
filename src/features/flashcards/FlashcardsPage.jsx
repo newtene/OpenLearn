@@ -316,11 +316,11 @@ export default function FlashcardsPage() {
 
   useEffect(() => {
     if (lesson) {
-      document.title = `Flashcards: ${lesson.title} | NewtLearn`
+      document.title = `Flashcards: ${lesson.title} | OpenLearn`
     } else if (chapter) {
-      document.title = `Flashcards: ${chapter.chapter} | NewtLearn`
+      document.title = `Flashcards: ${chapter.chapter} | OpenLearn`
     } else {
-      document.title = 'Flashcards | NewtLearn'
+      document.title = 'Flashcards | OpenLearn'
     }
   }, [lesson, chapter])
 

@@ -3,7 +3,7 @@ import { resolveAutoLocalSource } from '@/features/speech/engineRegistry.js'
 
 /**
  * Single owner of playback state, sessionId fencing, switch transactions,
- * and audio/native callbacks for NewtLearn Read Aloud.
+ * and audio/native callbacks for OpenLearn Read Aloud.
  *
  * Strictly separates:
  * - preferredSource: saved default ('auto' | 'system' | 'piper' | 'kitten' | 'kokoro' | 'gemini')

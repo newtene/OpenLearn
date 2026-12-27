@@ -1123,7 +1123,7 @@ html.dave-global-storm #root {
 
 
 /* ==========================================================================
-   Dave UI Helpers (NewtLearn)
+   Dave UI Helpers (OpenLearn)
    ========================================================================== */
 .custom-scrollbar {
   overflow-y: auto;
@@ -1267,7 +1267,7 @@ html.dave-global-storm #root {
 html[data-motion="reduced"] .animate-in { animation: none !important; }
 
 /* ==========================================================================
-   NewtLearn Tactile 3D Flashcards Studio
+   OpenLearn Tactile 3D Flashcards Studio
    ========================================================================== */
 .fc-stage-wrap {
   position: relative;

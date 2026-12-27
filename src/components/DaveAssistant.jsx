@@ -1398,7 +1398,7 @@ export default function DaveAssistant() {
                     >
                       {stormLevel >= 3
                         ? 'Type "sorry dave" below to stabilize.'
-                        : 'Ask about NewtLearn features, study flow, or JEE and NEET doubts.'}
+                        : 'Ask about OpenLearn features, study flow, or JEE and NEET doubts.'}
                     </p>
                   )}
                 </div>

@@ -609,7 +609,7 @@ export default function SettingsPage() {
                   Delete {currentCounts.readLessons} read lessons, {currentCounts.answeredQuestions} quiz answers, {currentCounts.savedItems} saved items, and {currentCounts.pendingReviews} pending reviews from this browser?
                 </p>
                 <p className="text-xs text-[var(--text)]">
-                  This removes NewtLearn study keys only (including legacy v1 so old data is not re-imported).
+                  This removes OpenLearn study keys only (including legacy v1 so old data is not re-imported).
                 </p>
                 <label className="flex items-center gap-2 text-xs text-[var(--text-strong)] cursor-pointer">
                   <input

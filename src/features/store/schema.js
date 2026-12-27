@@ -560,7 +560,7 @@ function findUnsafeKey(value, depth = 0) {
 
 export function buildExportPayload(snapshot, now = new Date()) {
   return {
-    app: 'NewtLearn',
+    app: 'OpenLearn',
     schemaVersion: SCHEMA_VERSION,
     exportedAt: now.toISOString(),
     snapshot,

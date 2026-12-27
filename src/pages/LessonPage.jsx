@@ -201,9 +201,9 @@ export default function LessonPage({
 
   useEffect(() => {
     if (lesson) {
-      document.title = `${lesson.title} | NewtLearn`
+      document.title = `${lesson.title} | OpenLearn`
     } else if (!catalogLoading) {
-      document.title = 'Lesson not found | NewtLearn'
+      document.title = 'Lesson not found | OpenLearn'
     }
   }, [lesson, catalogLoading])
 
