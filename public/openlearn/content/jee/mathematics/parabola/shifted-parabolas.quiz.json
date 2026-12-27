@@ -1,0 +1,158 @@
+[
+  {
+    "id": "shp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the vertex and the length of the latus rectum of the parabola $y^2 - 6y - 8x + 25 = 0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vertex $(2, 3)$, length of latus rectum $8$"
+      },
+      {
+        "id": "B",
+        "text": "Vertex $(3, 2)$, length of latus rectum $8$"
+      },
+      {
+        "id": "C",
+        "text": "Vertex $(2, 3)$, length of latus rectum $2$"
+      },
+      {
+        "id": "D",
+        "text": "Vertex $(-2, 3)$, length of latus rectum $4$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Completing the square in $y$: $(y - 3)^2 - 9 - 8x + 25 = 0 \\implies (y - 3)^2 = 8x - 16 = 8(x - 2)$. Comparing with $(y - k)^2 = 4a(x - h)$, the vertex is $(2, 3)$ and the length of the latus rectum is $4a = 8$."
+  },
+  {
+    "id": "shp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Find the equation of the parabola whose vertex is $(1, -2)$ and focus is $(1, 1)$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(x - 1)^2 = -12(y + 2)$"
+      },
+      {
+        "id": "B",
+        "text": "$(y + 2)^2 = 12(x - 1)$"
+      },
+      {
+        "id": "C",
+        "text": "$(x - 1)^2 = 12(y + 2)$"
+      },
+      {
+        "id": "D",
+        "text": "$(x + 1)^2 = 12(y - 2)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Both vertex $(1, -2)$ and focus $(1, 1)$ lie on the vertical line $x = 1$, so the axis is parallel to the $y$-axis. Since the focus is above the vertex, the parabola opens upward with $a = 1 - (-2) = 3$. Thus, $(x - 1)^2 = 4(3)(y + 2) = 12(y + 2)$."
+  },
+  {
+    "id": "shp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the equation of the directrix of the parabola $x^2 + 4x + 12y - 8 = 0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$y = -2$"
+      },
+      {
+        "id": "B",
+        "text": "$y = 4$"
+      },
+      {
+        "id": "C",
+        "text": "$y = 1$"
+      },
+      {
+        "id": "D",
+        "text": "$x = -5$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Completing the square in $x$: $(x + 2)^2 - 4 + 12y - 8 = 0 \\implies (x + 2)^2 = -12(y - 1)$. Here $X = x + 2$, $Y = y - 1$, and $X^2 = -4aY$ with $4a = 12 \\implies a = 3$. The directrix is $Y = a \\implies y - 1 = 3 \\implies y = 4$."
+  },
+  {
+    "id": "shp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A parabola has vertex $(3, -1)$, directrix parallel to the $y$-axis, and passes through $(5, 3)$. What is its equation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(y + 1)^2 = 8(x - 3)$"
+      },
+      {
+        "id": "B",
+        "text": "$(x - 3)^2 = 2(y + 1)$"
+      },
+      {
+        "id": "C",
+        "text": "$(y + 1)^2 = 4(x - 3)$"
+      },
+      {
+        "id": "D",
+        "text": "$(y - 1)^2 = 8(x + 3)$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Because the directrix is parallel to the $y$-axis, the axis of symmetry is parallel to the $x$-axis: $(y + 1)^2 = 4a(x - 3)$. Substituting $(5, 3)$ gives $(3 + 1)^2 = 4a(5 - 3) \\implies 16 = 8a \\implies a = 2$. Therefore, $(y + 1)^2 = 8(x - 3)$."
+  },
+  {
+    "id": "shp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A parabola has axis $3x + 4y - 2 = 0$, tangent at vertex $4x - 3y + 1 = 0$, and latus rectum of length $5$. If the focus lies in the region $4x - 3y + 1 > 0$, what is its equation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(3x + 4y - 2)^2 = 5(4x - 3y + 1)$"
+      },
+      {
+        "id": "B",
+        "text": "$(4x - 3y + 1)^2 = 25(3x + 4y - 2)$"
+      },
+      {
+        "id": "C",
+        "text": "$(3x + 4y - 2)^2 = 25(4x - 3y + 1)$"
+      },
+      {
+        "id": "D",
+        "text": "$(3x + 4y - 2)^2 = -25(4x - 3y + 1)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "By the alternate definition of a parabola, $\\frac{(3x + 4y - 2)^2}{3^2 + 4^2} = 5 \\cdot \\frac{4x - 3y + 1}{\\sqrt{4^2 + (-3)^2}}$. Since $3^2 + 4^2 = 25$ and $\\sqrt{4^2 + (-3)^2} = 5$, this simplifies to $\\frac{(3x + 4y - 2)^2}{25} = 4x - 3y + 1$, or $(3x + 4y - 2)^2 = 25(4x - 3y + 1)$."
+  },
+  {
+    "id": "shp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Find the equation of the parabola whose focus is $(1, 1)$ and vertex is $(2, 3)$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4x^2 + y^2 - 4xy + 16x + 42y - 159 = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$x^2 + 4y^2 - 4xy + 16x + 42y - 159 = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$4x^2 + y^2 + 4xy - 16x - 42y + 159 = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$4x^2 + y^2 - 4xy - 10x - 10y + 10 = 0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Let $K(x_1, y_1)$ be the foot of the directrix. Since the vertex $(2, 3)$ is the midpoint of $S(1, 1)$ and $K$, we have $\\left(\\frac{1 + x_1}{2}, \\frac{1 + y_1}{2}\\right) = (2, 3) \\implies K = (3, 5)$. The slope of $SK$ is $\\frac{5 - 1}{3 - 1} = 2$, so the directrix has slope $-\\frac{1}{2}$ and passes through $(3, 5)$: $y - 5 = -\\frac{1}{2}(x - 3) \\implies x + 2y - 13 = 0$. Using $SP^2 = PM^2$, $(x - 1)^2 + (y - 1)^2 = \\frac{(x + 2y - 13)^2}{5}$. Multiplying by $5$ and simplifying gives $4x^2 + y^2 - 4xy + 16x + 42y - 159 = 0$."
+  }
+]

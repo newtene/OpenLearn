@@ -1,0 +1,158 @@
+[
+  {
+    "id": "fdr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Let $A = \\{1, 2, 3\\}$ and $B = \\{4, 5, 6\\}$. Which of the following subsets of $A \\times B$ represents a function from $A$ to $B$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\{(1, 4), (2, 5), (3, 5)\\}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\{(1, 4), (1, 5), (2, 6), (3, 4)\\}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\{(1, 4), (2, 5)\\}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\{(1, 4), (2, 5), (2, 6), (3, 4)\\}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "A function from $A$ to $B$ must assign every element of $A$ to a unique element of $B$. In option A, each of $1, 2, 3$ appears in exactly one ordered pair. Options B and D violate uniqueness, and option C leaves $3 \\in A$ without an image."
+  },
+  {
+    "id": "fdr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the domain of the real-valued function $f(x) = \\sqrt{5 - 2x}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(-\\infty, \\frac{5}{2})$"
+      },
+      {
+        "id": "B",
+        "text": "$(-\\infty, \\frac{5}{2}]$"
+      },
+      {
+        "id": "C",
+        "text": "$[\\frac{5}{2}, \\infty)$"
+      },
+      {
+        "id": "D",
+        "text": "$(\\frac{5}{2}, \\infty)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $\\sqrt{5 - 2x}$ to be real, we require $5 - 2x \\ge 0$, which gives $x \\le \\frac{5}{2}$. Thus, the domain is $(-\\infty, \\frac{5}{2}]$."
+  },
+  {
+    "id": "fdr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the domain of the function $y = \\frac{1}{\\sqrt{x - |x|}}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(0, \\infty)$"
+      },
+      {
+        "id": "B",
+        "text": "$(-\\infty, 0)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\mathbb{R} - \\{0\\}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\phi$"
+      }
+    ],
+    "answer": "D",
+    "solution": "For $\\frac{1}{\\sqrt{x - |x|}}$ to be defined, we need $x - |x| > 0$, i.e., $|x| < x$. Since $|x| \\ge x$ for all $x \\in \\mathbb{R}$, no real value satisfies $|x| < x$. Hence the domain is $\\phi$."
+  },
+  {
+    "id": "fdr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the range of the function $f(x) = \\frac{x^2 - 4}{x - 2}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\mathbb{R}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\mathbb{R} - \\{2\\}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\mathbb{R} - \\{4\\}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\mathbb{R} - \\{2, 4\\}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For $x \\ne 2$, $f(x) = \\frac{(x - 2)(x + 2)}{x - 2} = x + 2$. As $x$ varies over $\\mathbb{R} - \\{2\\}$, $x + 2$ takes all real values except $2 + 2 = 4$. Thus, the range is $\\mathbb{R} - \\{4\\}$."
+  },
+  {
+    "id": "fdr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For the function $f(x) = \\frac{\\sqrt{x^3 - x}}{4 - x^2}$ restricted to the region where $x^3 - x > 0$ and $4 - x^2 \\ne 0$, what is the valid set of $x$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(1, 2) \\cup (2, \\infty)$"
+      },
+      {
+        "id": "B",
+        "text": "$(-1, 0) \\cup (1, 2)$"
+      },
+      {
+        "id": "C",
+        "text": "$(-1, 0) \\cup (1, 2) \\cup (2, \\infty)$"
+      },
+      {
+        "id": "D",
+        "text": "$(-\\infty, -2) \\cup (-2, -1) \\cup (0, 1)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "We need $4 - x^2 \\ne 0 \\implies x \\ne \\pm 2$, and $x(x - 1)(x + 1) > 0$. By sign analysis around $-1, 0, 1$, the inequality holds on $(-1, 0) \\cup (1, \\infty)$. Excluding $x = 2$ gives $(-1, 0) \\cup (1, 2) \\cup (2, \\infty)$."
+  },
+  {
+    "id": "fdr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the range of $f(x) = \\log_2\\left((x - 1)^2 + 4\\right)$ for $x \\in \\mathbb{R}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[2, \\infty)$"
+      },
+      {
+        "id": "B",
+        "text": "$(2, \\infty)$"
+      },
+      {
+        "id": "C",
+        "text": "$[4, \\infty)$"
+      },
+      {
+        "id": "D",
+        "text": "$[0, \\infty)$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Since $(x - 1)^2 \\ge 0$ for all $x \\in \\mathbb{R}$, we have $4 \\le (x - 1)^2 + 4 < \\infty$. Because $\\log_2$ is strictly increasing, $\\log_2 4 \\le \\log_2\\left((x - 1)^2 + 4\\right) < \\infty$, which gives $[2, \\infty)$."
+  }
+]

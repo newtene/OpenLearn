@@ -1,0 +1,158 @@
+[
+  {
+    "id": "rad-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A beam of thermal radiation of energy $Q$ falls on a body. If $Q_r$ is reflected, $Q_a$ is absorbed, and $Q_t$ is transmitted, which relation holds for an ideal blackbody?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$r = 1$, $a = 0$, $t = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$a = 1$, $r = 0$, $t = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$t = 1$, $a = 0$, $r = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$r = 0.5$, $a = 0.5$, $t = 0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "An ideal blackbody absorbs all electromagnetic waves falling on it, so $Q_a = Q$, giving $a = \\frac{Q_a}{Q} = 1$ with $r = 0$ and $t = 0$."
+  },
+  {
+    "id": "rad-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why does Prevost's theory of heat energy exchange fail at $0\\text{ K}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Radiation cannot travel through a vacuum at $0\\text{ K}$."
+      },
+      {
+        "id": "B",
+        "text": "All atoms remain in their ground state, so emission of radiation is impossible."
+      },
+      {
+        "id": "C",
+        "text": "The absorptive coefficient $a$ becomes greater than $1$."
+      },
+      {
+        "id": "D",
+        "text": "Conduction replaces radiation completely at $0\\text{ K}$."
+      }
+    ],
+    "answer": "B",
+    "solution": "At absolute zero ($0\\text{ K}$), all atoms of a substance remain in their ground state, making emission of thermal radiation impossible. Thus $0\\text{ K}$ is the limiting temperature of Prevost's theory."
+  },
+  {
+    "id": "rad-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A translucent sheet receives $500\\text{ J}$ of radiant energy. It transmits $40\\%$ of the energy and reflects $125\\text{ J}$. What is its absorptive coefficient $a$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.25$"
+      },
+      {
+        "id": "B",
+        "text": "$0.35$"
+      },
+      {
+        "id": "C",
+        "text": "$0.40$"
+      },
+      {
+        "id": "D",
+        "text": "$0.65$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The transmittive coefficient is $t = 0.40$, and the reflection coefficient is $r = \\frac{125}{500} = 0.25$. From $r + a + t = 1$, we get $a = 1 - (0.25 + 0.40) = 0.35$."
+  },
+  {
+    "id": "rad-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement correctly describes a body at temperature $T_b$ placed in surroundings at temperature $T_s$ when $T_b = T_s > 0\\text{ K}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The body stops emitting radiation but continues absorbing it."
+      },
+      {
+        "id": "B",
+        "text": "The body neither emits nor absorbs any thermal radiation."
+      },
+      {
+        "id": "C",
+        "text": "The body's rate of emission equals its rate of absorption, so $T_b$ stays constant."
+      },
+      {
+        "id": "D",
+        "text": "The body's rate of emission exceeds its rate of absorption."
+      }
+    ],
+    "answer": "C",
+    "solution": "According to Prevost's theory, emission and absorption occur continuously at all temperatures above $0\\text{ K}$. When $T_b = T_s$, the energy radiated per unit time equals the energy absorbed per unit time, so the temperature remains constant."
+  },
+  {
+    "id": "rad-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "At a fixed temperature $T$ and wavelength $\\lambda$, an ideal blackbody has spectral emissive power $E_\\lambda = 6.0 \\times 10^5\\text{ W/m}^3$. A surface at the same temperature $T$ has spectral emissive power $e_\\lambda = 1.8 \\times 10^5\\text{ W/m}^3$ at wavelength $\\lambda$. If $200\\text{ J}$ of radiation of wavelength $\\lambda$ falls on this surface, how much energy is absorbed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$30\\text{ J}$"
+      },
+      {
+        "id": "B",
+        "text": "$60\\text{ J}$"
+      },
+      {
+        "id": "C",
+        "text": "$120\\text{ J}$"
+      },
+      {
+        "id": "D",
+        "text": "$140\\text{ J}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By Kirchhoff's law at temperature $T$, $\\frac{e_\\lambda}{a_\\lambda} = E_\\lambda$, so $a_\\lambda = \\frac{1.8 \\times 10^5}{6.0 \\times 10^5} = 0.30$. Therefore, the absorbed energy is $Q_a = a_\\lambda Q = 0.30 \\times 200\\text{ J} = 60\\text{ J}$."
+  },
+  {
+    "id": "rad-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A flat plate of area $0.20\\text{ m}^2$ at temperature $T$ emits $720\\text{ J}$ of radiant energy in $6\\text{ s}$. If an ideal blackbody at the same temperature $T$ has emissive power $E_0 = 1000\\text{ W/m}^2$, what are the emissive power $E$ and emissivity $e$ of the plate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$E = 600\\text{ W/m}^2$, $e = 0.60$"
+      },
+      {
+        "id": "B",
+        "text": "$E = 600\\text{ W/m}^2$, $e = 0.72$"
+      },
+      {
+        "id": "C",
+        "text": "$E = 120\\text{ W/m}^2$, $e = 0.12$"
+      },
+      {
+        "id": "D",
+        "text": "$E = 720\\text{ W/m}^2$, $e = 0.72$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The emissive power is $E = \\frac{\\Delta Q}{\\Delta t \\, A} = \\frac{720\\text{ J}}{(6\\text{ s})(0.20\\text{ m}^2)} = 600\\text{ W/m}^2$. The emissivity is $e = \\frac{E}{E_0} = \\frac{600}{1000} = 0.60$."
+  }
+]

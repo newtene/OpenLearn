@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ant-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why are a mixture of aluminium hydroxide ($\\text{Al(OH)}_3$) and magnesium hydroxide ($\\text{Mg(OH)}_2$) preferred over sodium hydrogen carbonate ($\\text{NaHCO}_3$) as pre-1970 antacids?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are insoluble and do not raise the stomach $\\text{pH}$ above neutrality"
+      },
+      {
+        "id": "B",
+        "text": "They make the stomach alkaline to permanently stop acid secretion"
+      },
+      {
+        "id": "C",
+        "text": "They block histamine receptors in the stomach wall"
+      },
+      {
+        "id": "D",
+        "text": "They directly inhibit pepsin synthesis in the liver"
+      }
+    ],
+    "answer": "A",
+    "solution": "Excess sodium hydrogen carbonate can make the stomach alkaline and trigger the production of even more acid. Insoluble metal hydroxides like $\\text{Al(OH)}_3$ and $\\text{Mg(OH)}_2$ do not increase the $\\text{pH}$ above neutrality."
+  },
+  {
+    "id": "ant-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which pair correctly matches the generic drug with its brand name as an antacid that blocks histamine receptors in the stomach wall?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Brompheniramine (Zantac)"
+      },
+      {
+        "id": "B",
+        "text": "Cimetidine (Tegamet)"
+      },
+      {
+        "id": "C",
+        "text": "Terfenadine (Dimetapp)"
+      },
+      {
+        "id": "D",
+        "text": "Ranitidine (Seldane)"
+      }
+    ],
+    "answer": "B",
+    "solution": "Cimetidine (Tegamet) and ranitidine (Zantac) prevent the interaction of histamine with receptors in the stomach wall, whereas brompheniramine (Dimetapp, Dimetane) and terfenadine (Seldane) are synthetic antihistamines used for allergies."
+  },
+  {
+    "id": "ant-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following accurately describes the physiological effects of histamine in the body?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It relaxes smooth muscles in the bronchi and contracts fine blood vessel walls"
+      },
+      {
+        "id": "B",
+        "text": "It contracts smooth muscles in the bronchi and gut, and relaxes muscles in fine blood vessel walls"
+      },
+      {
+        "id": "C",
+        "text": "It acts as a vasoconstrictor and inhibits pepsin secretion"
+      },
+      {
+        "id": "D",
+        "text": "It raises stomach $\\text{pH}$ above neutrality and prevents nasal congestion"
+      }
+    ],
+    "answer": "B",
+    "solution": "Histamine is a potent vasodilator that contracts the smooth muscles in the bronchi and gut, relaxes muscles in the walls of fine blood vessels, and causes nasal congestion in the common cold and allergic response to pollen."
+  },
+  {
+    "id": "ant-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How do synthetic antihistamines such as brompheniramine and terfenadine interfere with the natural action of histamine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They neutralize histamine through an acid-base reaction in the bloodstream"
+      },
+      {
+        "id": "B",
+        "text": "They destroy histamine-producing cells in the stomach wall"
+      },
+      {
+        "id": "C",
+        "text": "They compete with histamine for the binding sites of the receptor where histamine exerts its effect"
+      },
+      {
+        "id": "D",
+        "text": "They act as agonists that mimic histamine and increase vasodilation"
+      }
+    ],
+    "answer": "C",
+    "solution": "Synthetic antihistamines like brompheniramine (Dimetapp, Dimetane) and terfenadine (Seldane) act as antagonists by competing with histamine for the binding sites of the receptor where histamine exerts its effect."
+  },
+  {
+    "id": "ant-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why do antiallergic antihistamines such as terfenadine (Seldane) not affect the secretion of hydrochloric acid ($\\text{HCl}$) in the stomach?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Terfenadine is insoluble in stomach acid and cannot reach the stomach wall"
+      },
+      {
+        "id": "B",
+        "text": "Antiallergic and antacid drugs work on different receptors"
+      },
+      {
+        "id": "C",
+        "text": "Stomach acid secretion is controlled only by sodium hydrogen carbonate levels"
+      },
+      {
+        "id": "D",
+        "text": "Histamine does not play any role in stomach acid secretion"
+      }
+    ],
+    "answer": "B",
+    "solution": "Even though histamine stimulates pepsin and $\\text{HCl}$ secretion in the stomach, antiallergic drugs (like terfenadine and brompheniramine) and antacid drugs (like cimetidine and ranitidine) work on different receptors."
+  },
+  {
+    "id": "ant-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly describes the limitation of pre-1970 antacid treatments and the consequence of untreated advanced stomach ulcers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pre-1970 antacids controlled only symptoms rather than the cause, and life-threatening advanced ulcers required surgical removal of the affected part of the stomach"
+      },
+      {
+        "id": "B",
+        "text": "Pre-1970 antacids cured the root cause of ulcers, making surgery unnecessary even in advanced stages"
+      },
+      {
+        "id": "C",
+        "text": "Cimetidine was used before 1970 to neutralize $\\text{HCl}$ directly without interacting with any receptors"
+      },
+      {
+        "id": "D",
+        "text": "Insoluble metal hydroxides triggered excess acid production by raising $\\text{pH}$ above $7$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Pre-1970 antacids ($ext{NaHCO}_3$ and $\\text{Al(OH)}_3$/$\\text{Mg(OH)}_2$ mixtures) controlled only symptoms and not the cause, so patients could not be treated easily; in advanced stages, life-threatening ulcers required removal of the affected part of the stomach."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ulg-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which pair of logic gates is known as the universal building blocks of all digital circuits?",
+    "options": [
+      {
+        "id": "A",
+        "text": "AND and OR"
+      },
+      {
+        "id": "B",
+        "text": "XOR and XNOR"
+      },
+      {
+        "id": "C",
+        "text": "NAND and NOR"
+      },
+      {
+        "id": "D",
+        "text": "NOT and XOR"
+      }
+    ],
+    "answer": "C",
+    "solution": "NAND and NOR are universal gates because repeated use of either NAND gates alone or NOR gates alone can realize NOT, AND, OR, and therefore any digital circuit."
+  },
+  {
+    "id": "ulg-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the output $Y$ of a 2-input Exclusive-OR (XOR) gate when the inputs are $A = 1$ and $B = 1$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$A$"
+      },
+      {
+        "id": "D",
+        "text": "Undefined"
+      }
+    ],
+    "answer": "A",
+    "solution": "For an XOR gate, $Y = A \\oplus B = \\bar{A} \\cdot B + A \\cdot \\bar{B}$. When $A = 1$ and $B = 1$, $Y = 0 \\cdot 1 + 1 \\cdot 0 = 0$."
+  },
+  {
+    "id": "ulg-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the minimum number of 2-input NAND gates required to realize a 2-input OR gate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$3$"
+      },
+      {
+        "id": "D",
+        "text": "$4$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Two NAND gates with tied inputs invert $A$ and $B$ to $\\bar{A}$ and $\\bar{B}$, and a third NAND gate combines them to give $\\overline{\\bar{A} \\cdot \\bar{B}} = A + B$. Thus, $3$ NAND gates are required."
+  },
+  {
+    "id": "ulg-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which Boolean expression correctly represents an Exclusive-NOR (XNOR) gate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$Y = \\bar{A} \\cdot B + A \\cdot \\bar{B}$"
+      },
+      {
+        "id": "B",
+        "text": "$Y = A \\cdot B + \\bar{A} \\cdot \\bar{B}$"
+      },
+      {
+        "id": "C",
+        "text": "$Y = \\overline{A \\cdot B}$"
+      },
+      {
+        "id": "D",
+        "text": "$Y = \\overline{A + B}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "An XNOR gate outputs $1$ when both inputs are equal ($0,0$ or $1,1$), which corresponds to $Y = A \\odot B = A \\cdot B + \\bar{A} \\cdot \\bar{B} = \\overline{A \\oplus B}$."
+  },
+  {
+    "id": "ulg-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Inputs $A$ and $B$ are inverted using two separate NOR-based NOT gates, and their outputs are fed into a third NOR gate. What single logic gate is equivalent to this 3-NOR-gate network?",
+    "options": [
+      {
+        "id": "A",
+        "text": "OR gate"
+      },
+      {
+        "id": "B",
+        "text": "NAND gate"
+      },
+      {
+        "id": "C",
+        "text": "AND gate"
+      },
+      {
+        "id": "D",
+        "text": "XOR gate"
+      }
+    ],
+    "answer": "C",
+    "solution": "The first two NOR gates produce $\\bar{A}$ and $\\bar{B}$. The third NOR gate outputs $Y = \\overline{\\bar{A} + \\bar{B}}$. By De Morgan's theorem, $\\overline{\\bar{A} + \\bar{B}} = \\overline{\\bar{A}} \\cdot \\overline{\\bar{B}} = A \\cdot B$, which is an AND gate."
+  },
+  {
+    "id": "ulg-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the electrical switch analogue of a NOR gate, how are two switches $A$ and $B$ connected relative to the output lamp?",
+    "options": [
+      {
+        "id": "A",
+        "text": "In series with the lamp"
+      },
+      {
+        "id": "B",
+        "text": "In parallel with each other and in series with the lamp"
+      },
+      {
+        "id": "C",
+        "text": "In series with each other and in parallel across the lamp"
+      },
+      {
+        "id": "D",
+        "text": "In parallel with each other and in parallel across the lamp"
+      }
+    ],
+    "answer": "D",
+    "solution": "For a NOR gate, the lamp must glow ($Y = 1$) only when both switches are open ($A = 0, B = 0$). Connecting switches $A$ and $B$ in parallel with each other and in parallel across the lamp ensures that closing either switch ($1$) short-circuits the lamp and turns it OFF ($0$)."
+  }
+]

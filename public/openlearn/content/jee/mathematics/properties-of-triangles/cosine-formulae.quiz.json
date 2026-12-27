@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cos-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In any $\\triangle ABC$ with sides $a, b, c$ opposite angles $A, B, C$ respectively, which expression is equal to $\\cos C$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{a^2 + b^2 - c^2}{2ab}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{b^2 + c^2 - a^2}{2bc}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{c^2 + a^2 - b^2}{2ca}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{a^2 + b^2 + c^2}{2ab}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "By the cosine formula for angle $C$, the squares of the two adjacent sides $a$ and $b$ are added and the square of the opposite side $c$ is subtracted: $$\\cos C = \\frac{a^2 + b^2 - c^2}{2ab}$$."
+  },
+  {
+    "id": "cos-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In $\\triangle ABC$, if the side lengths satisfy $a^2 = b^2 + c^2 - bc$, then what is the measure of angle $A$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$30^\\circ$"
+      },
+      {
+        "id": "B",
+        "text": "$45^\\circ$"
+      },
+      {
+        "id": "C",
+        "text": "$60^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "$120^\\circ$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Compare $a^2 = b^2 + c^2 - bc$ with the cosine formula $a^2 = b^2 + c^2 - 2bc \\cos A$. Equating the last terms gives $2bc \\cos A = bc \\implies \\cos A = \\frac{1}{2}$. Since $0^\\circ < A < 180^\\circ$, we get $A = 60^\\circ$."
+  },
+  {
+    "id": "cos-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In $\\triangle ABC$, if $B = 30^\\circ$ and $c = \\sqrt{3}b$, then what are all possible values of angle $A$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$60^\\circ$ only"
+      },
+      {
+        "id": "B",
+        "text": "$30^\\circ$ or $90^\\circ$"
+      },
+      {
+        "id": "C",
+        "text": "$45^\\circ$ or $90^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "$30^\\circ$ or $120^\\circ$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $\\cos B = \\frac{c^2 + a^2 - b^2}{2ca}$ with $B = 30^\\circ$ and $c = \\sqrt{3}b$: $$\\frac{\\sqrt{3}}{2} = \\frac{3b^2 + a^2 - b^2}{2\\sqrt{3}ab} \\implies 3ab = a^2 + 2b^2 \\implies (a - 2b)(a - b) = 0$$. If $a = b$, then $A = B = 30^\\circ$ (valid since $C = 120^\\circ$). If $a = 2b$, then $a^2 = 4b^2 = b^2 + c^2$, so $A = 90^\\circ$ (valid since $C = 60^\\circ$)."
+  },
+  {
+    "id": "cos-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In any $\\triangle ABC$, what is $(a^2 - b^2 - c^2)$ equal to?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2bc \\cos A$"
+      },
+      {
+        "id": "B",
+        "text": "$-2bc \\cos A$"
+      },
+      {
+        "id": "C",
+        "text": "$2ac \\cos B$"
+      },
+      {
+        "id": "D",
+        "text": "$-2ab \\cos C$"
+      }
+    ],
+    "answer": "B",
+    "solution": "From the cosine formula $\\cos A = \\frac{b^2 + c^2 - a^2}{2bc}$, we have $b^2 + c^2 - a^2 = 2bc \\cos A$. Multiplying both sides by $-1$ gives $a^2 - b^2 - c^2 = -2bc \\cos A$."
+  },
+  {
+    "id": "cos-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a non-right $\\triangle ABC$, what is the value of $(a^2 - b^2 - c^2)\\tan A + (a^2 - b^2 + c^2)\\tan B$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(a^2 + b^2 - c^2)\\tan C$"
+      },
+      {
+        "id": "B",
+        "text": "$(a^2 + b^2 + c^2)\\tan C$"
+      },
+      {
+        "id": "C",
+        "text": "$(b^2 + c^2 - a^2)\\tan C$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "D",
+    "solution": "By the cosine formulae, $a^2 - b^2 - c^2 = -2bc \\cos A$ and $a^2 - b^2 + c^2 = 2ac \\cos B$. Substituting gives $-2bc \\cos A \\tan A + 2ac \\cos B \\tan B = -2bc \\sin A + 2ac \\sin B = 2abc\\left(-\\frac{\\sin A}{a} + \\frac{\\sin B}{b}\\right) = 0$ by the Sine Law."
+  },
+  {
+    "id": "cos-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In $\\triangle ABC$, if $a = 2$, $b = \\sqrt{6}$, and $c = \\sqrt{3} + 1$, what is the measure of angle $A$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$30^\\circ$"
+      },
+      {
+        "id": "B",
+        "text": "$45^\\circ$"
+      },
+      {
+        "id": "C",
+        "text": "$60^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "$75^\\circ$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Apply the cosine formula for $\\cos A$: $$\\cos A = \\frac{b^2 + c^2 - a^2}{2bc} = \\frac{6 + (\\sqrt{3} + 1)^2 - 4}{2(\\sqrt{6})(\\sqrt{3} + 1)} = \\frac{6 + 4 + 2\\sqrt{3} - 4}{2\\sqrt{6}(\\sqrt{3} + 1)} = \\frac{6 + 2\\sqrt{3}}{2\\sqrt{6}(\\sqrt{3} + 1)}$$. Factor $2\\sqrt{3}$ in the numerator: $\\frac{2\\sqrt{3}(\\sqrt{3} + 1)}{2\\sqrt{6}(\\sqrt{3} + 1)} = \\frac{\\sqrt{3}}{\\sqrt{6}} = \\frac{1}{\\sqrt{2}}$. Thus $A = 45^\\circ$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "clss-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why are alkanes traditionally called paraffins?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They react rapidly with halogens to form oily liquids."
+      },
+      {
+        "id": "B",
+        "text": "They show little reactivity due to the absence of $\\pi$-bonds."
+      },
+      {
+        "id": "C",
+        "text": "They always contain at least one closed carbon ring."
+      },
+      {
+        "id": "D",
+        "text": "They have more $\\pi$-bonds than $\\sigma$-bonds."
+      }
+    ],
+    "answer": "B",
+    "solution": "The name paraffin comes from *parum + affins*, meaning little reactivity. Alkanes are saturated hydrocarbons containing only single ($\\sigma$) bonds and no $\\pi$-bonds, making them relatively unreactive."
+  },
+  {
+    "id": "clss-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Successive members of a homologous series always differ in molecular formula by which unit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-\\text{CH}_3$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\text{CH}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\text{CH}-$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\text{C}_2\\text{H}_4-$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By definition, members of a homologous series (homologues) share a characteristic functional group and a general molecular formula, and consecutive members differ by a single $-\\text{CH}_2$ unit."
+  },
+  {
+    "id": "clss-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following pairs correctly matches an alicyclic heterocyclic compound and an aromatic heterocyclic compound?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pentahydropyran and Pyridine"
+      },
+      {
+        "id": "B",
+        "text": "Cyclohexane and Benzene"
+      },
+      {
+        "id": "C",
+        "text": "Cyclobutene and Naphthalene"
+      },
+      {
+        "id": "D",
+        "text": "Furan and Thiophene"
+      }
+    ],
+    "answer": "A",
+    "solution": "Pentahydropyran is a saturated six-membered ring with an oxygen heteroatom (alicyclic heterocyclic), whereas pyridine is a planar conjugated six-membered ring with a nitrogen heteroatom (aromatic heterocyclic)."
+  },
+  {
+    "id": "clss-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "According to Hückel's Rule, which set of $\\pi$-electron counts corresponds to $n = 0, 1, 2, 3$ in an aromatic ring?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4, 8, 12, 16$"
+      },
+      {
+        "id": "B",
+        "text": "$2, 6, 10, 14$"
+      },
+      {
+        "id": "C",
+        "text": "$2, 4, 6, 8$"
+      },
+      {
+        "id": "D",
+        "text": "$6, 12, 18, 24$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Hückel's Rule requires $(4n + 2)\\ \\pi$ electrons. Substituting $n = 0, 1, 2, 3$ gives $2, 6, 10,$ and $14\\ \\pi$ electrons (which correspond to $1, 3, 5,$ and $7$ $\\pi$-electron pairs)."
+  },
+  {
+    "id": "clss-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly explains why $[18]$-annulene is classified differently from naphthalene, even though both are homocyclic aromatic compounds?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[18]$-annulene is heterocyclic whereas naphthalene is homocyclic."
+      },
+      {
+        "id": "B",
+        "text": "$[18]$-annulene is non-benzenoid (lacks a benzene ring), whereas naphthalene is benzenoid (contains fused benzene rings)."
+      },
+      {
+        "id": "C",
+        "text": "$[18]$-annulene is alicyclic and does not obey Hückel's Rule."
+      },
+      {
+        "id": "D",
+        "text": "Naphthalene has an even number of $\\pi$-electron pairs whereas $[18]$-annulene has an odd number."
+      }
+    ],
+    "answer": "B",
+    "solution": "Both naphthalene and $[18]$-annulene are homocyclic aromatic compounds. Naphthalene is benzenoid because it contains benzene rings, whereas $[18]$-annulene is non-benzenoid because it is aromatic without containing any benzene ring."
+  },
+  {
+    "id": "clss-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which set of conditions is both necessary and sufficient for a carbocyclic compound to be aromatic?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Open chain, $sp^3$ hybridised carbons, and $(4n + 2)\\ \\pi$ electrons"
+      },
+      {
+        "id": "B",
+        "text": "Cyclic, planar with $sp^2$ hybridised ring carbons, $(4n + 2)\\ \\pi$ electrons, and cyclic resonance"
+      },
+      {
+        "id": "C",
+        "text": "Cyclic, non-planar, $4n\\ \\pi$ electrons, and at least one heteroatom"
+      },
+      {
+        "id": "D",
+        "text": "Cyclic, at least one double bond, and a benzene ring"
+      }
+    ],
+    "answer": "B",
+    "solution": "The four conditions for aromaticity are: (1) cyclic structure, (2) planarity (all ring carbons $sp^2$ hybridised), (3) Hückel's Rule with $(4n + 2)\\ \\pi$ electrons (odd number of $\\pi$-electron pairs), and (4) cyclic resonance."
+  }
+]

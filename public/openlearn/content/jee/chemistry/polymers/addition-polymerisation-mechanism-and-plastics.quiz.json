@@ -1,0 +1,158 @@
+[
+  {
+    "id": "apm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is NOT listed as a free radical generating initiator for addition polymerisation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Benzoyl peroxide"
+      },
+      {
+        "id": "B",
+        "text": "Acetyl peroxide"
+      },
+      {
+        "id": "C",
+        "text": "tert-Butyl peroxide"
+      },
+      {
+        "id": "D",
+        "text": "Sodium hydroxide"
+      }
+    ],
+    "answer": "D",
+    "solution": "Alkenes, dienes, and their derivatives are polymerised by a free radical mechanism in the presence of free radical generating initiators such as benzoyl peroxide, acetyl peroxide, and tert-butyl peroxide. Sodium hydroxide is not a free radical initiator."
+  },
+  {
+    "id": "apm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which polymer is used as a substitute for wool in making commercial fibres such as Orlon or Acrilan?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Polystyrene"
+      },
+      {
+        "id": "B",
+        "text": "Polyacrylonitrile"
+      },
+      {
+        "id": "C",
+        "text": "Polypropylene"
+      },
+      {
+        "id": "D",
+        "text": "Polyvinylacetate"
+      }
+    ],
+    "answer": "B",
+    "solution": "Polyacrylonitrile (PAN), obtained by polymerising acrylonitrile ($\\text{CH}_2\\text{=CHCN}$), is used as a substitute for wool in commercial fibres like Orlon or Acrilan."
+  },
+  {
+    "id": "apm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the free radical polymerisation of ethylene initiated by benzoyl peroxide, what is the radical formed immediately after $\\text{C}_6\\text{H}_5^\\bullet$ adds to $\\text{CH}_2\\text{=CH}_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{C}_6\\text{H}_5\\text{ CH}_2\\text{ CH}_2^\\bullet$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{C}_6\\text{H}_5\\text{ C(=O) O CH}_2^\\bullet$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CH}_3\\text{ CH}_2^\\bullet$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{C}_6\\text{H}_5\\text{ CH=CH}_2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In the chain initiation step, the phenyl radical $\\text{C}_6\\text{H}_5^\\bullet$ attacks ethylene ($\\text{CH}_2\\text{=CH}_2$) to form $\\text{C}_6\\text{H}_5\\text{ CH}_2\\text{ CH}_2^\\bullet$."
+  },
+  {
+    "id": "apm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which set of uses corresponds specifically to Low Density Polythene (LDPE) rather than High Density Polythene (HDPE)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Buckets and dustbins"
+      },
+      {
+        "id": "B",
+        "text": "Squeeze bottles, flexible pipes, film wrap, and plastic bags"
+      },
+      {
+        "id": "C",
+        "text": "Non-stick surface coated utensils and oil seals"
+      },
+      {
+        "id": "D",
+        "text": "Radio and television cabinets"
+      }
+    ],
+    "answer": "B",
+    "solution": "Low density polythene (LDPE) is used in the insulation of electricity-carrying wires, squeeze bottles, toys, flexible pipes, film wrap, and plastic bags. Buckets and dustbins are made from HDPE."
+  },
+  {
+    "id": "apm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the correct repeating unit of Polymethylmethacrylate (PMMA)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{ (CH}_2\\text{ CH(OCOCH}_3\\text{)) }_n$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{ (CH}_2\\text{ C(CH}_3\\text{)(COOCH}_3\\text{)) }_n$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{ (CF}_2\\text{ CF}_2\\text{) }_n$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{ (CH}_2\\text{ CH(CN)) }_n$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Methylmethacrylate has the formula $\\text{CH}_2\\text{=C(CH}_3\\text{)(COOCH}_3\\text{)}$. Opening the double bond during addition polymerisation gives the repeating unit $\\text{ (CH}_2\\text{ C(CH}_3\\text{)(COOCH}_3\\text{)) }_n$."
+  },
+  {
+    "id": "apm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which polymer is used for oil seals, valves, gaskets, non-stick cookware, and electrical insulation due to its low chemical reactivity, toughness, and heat resistance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Polyvinyl Chloride (PVC)"
+      },
+      {
+        "id": "B",
+        "text": "Polystyrene"
+      },
+      {
+        "id": "C",
+        "text": "Teflon (PTFE)"
+      },
+      {
+        "id": "D",
+        "text": "Polypropylene (PP)"
+      }
+    ],
+    "answer": "C",
+    "solution": "Teflon (PTFE), made from tetrafluoroethylene ($\\text{CF}_2\\text{=CF}_2$), is used for oil seals, valves, gaskets, non-stick surface coated utensils, and electrical insulation because of its low chemical reactivity, excellent toughness, and electrical and heat resistance."
+  }
+]

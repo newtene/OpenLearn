@@ -1,0 +1,158 @@
+[
+  {
+    "id": "scc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the capacitance of an isolated spherical conductor of radius $R$ placed in vacuum?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4\\pi\\varepsilon_0 R$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\pi\\varepsilon_0 R$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{4\\pi\\varepsilon_0}{R}$"
+      },
+      {
+        "id": "D",
+        "text": "$4\\pi\\varepsilon_0 R^2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The potential on the surface of an isolated sphere of radius $R$ with charge $Q$ is $V = \\frac{KQ}{R} = \\frac{Q}{4\\pi\\varepsilon_0 R}$. Using $C = \\frac{Q}{V}$ gives $C = 4\\pi\\varepsilon_0 R$."
+  },
+  {
+    "id": "scc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A spherical capacitor consists of an inner sphere of radius $a$ given charge $+Q$ and an earthed outer sphere of radius $b$. In which region(s) is the electric field $E$ equal to zero?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only for $r < a$"
+      },
+      {
+        "id": "B",
+        "text": "Only for $a < r < b$"
+      },
+      {
+        "id": "C",
+        "text": "Only for $r > b$"
+      },
+      {
+        "id": "D",
+        "text": "Both $r < a$ and $r > b$"
+      }
+    ],
+    "answer": "D",
+    "solution": "The charge $+Q$ resides on the outer surface of the inner sphere ($r = a$), and $-Q$ is induced on the inner surface of the outer sphere ($r = b$), while the outer surface charge flows to Earth. Thus, the enclosed charge is zero for both $r < a$ and $r > b$, making $E = 0$ in both regions."
+  },
+  {
+    "id": "scc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A spherical capacitor has inner radius $a$ and outer radius $b$. What is the ratio of its capacitance when the inner sphere is earthed to its capacitance when the outer sphere is earthed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{a}{b}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{b}{a}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{b}{b - a}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{a}{b - a}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "When the outer sphere is earthed, $C_{\\text{outer}} = \\frac{4\\pi\\varepsilon_0 ab}{b - a}$. When the inner sphere is earthed, $C_{\\text{inner}} = \\frac{4\\pi\\varepsilon_0 b^2}{b - a}$. Taking the ratio gives $\\frac{C_{\\text{inner}}}{C_{\\text{outer}}} = \\frac{b^2}{ab} = \\frac{b}{a}$."
+  },
+  {
+    "id": "scc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a spherical capacitor of inner radius $a$ and outer radius $b$, the inner sphere is earthed and a total charge $Q$ is given to the outer sphere. What is the charge on the outer surface of the outer sphere?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{Qa}{b}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{(b - a)Q}{b}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{Qb}{a}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{Q}{2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The charge $Q$ given to the outer sphere splits into $Q' = \\frac{Qa}{b}$ on the inner surface (facing the earthed inner sphere) and $Q - Q' = Q - \\frac{Qa}{b} = \\frac{(b - a)Q}{b}$ on the outer surface."
+  },
+  {
+    "id": "scc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A coaxial cylindrical capacitor of length $\\ell$ has inner radius $a$ and outer radius $b = e\\,a$ (where $e$ is Euler's number). If the outer radius is increased to $b' = e^2 a$ while keeping $\\ell$ and $a$ unchanged, what happens to the capacitance per unit length?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It becomes half of its original value"
+      },
+      {
+        "id": "B",
+        "text": "It doubles"
+      },
+      {
+        "id": "C",
+        "text": "It becomes one-fourth of its original value"
+      },
+      {
+        "id": "D",
+        "text": "It remains unchanged"
+      }
+    ],
+    "answer": "A",
+    "solution": "The capacitance per unit length is $\\frac{C}{\\ell} = \\frac{2\\pi\\varepsilon_0}{\\ln(b/a)}$. Initially $\\ln(b/a) = \\ln(e) = 1$. When $b' = e^2 a$, $\\ln(b'/a) = \\ln(e^2) = 2$, so the capacitance per unit length becomes $\\frac{1}{2}$ of its original value."
+  },
+  {
+    "id": "scc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A spherical capacitor with an earthed outer sphere (inner radius $a$, outer radius $b$) has relative permittivity $\\varepsilon_{r1}$ in the region $r < a$, $\\varepsilon_{r2}$ in the gap $a < r < b$, and $\\varepsilon_{r3}$ in the region $r > b$. What is its capacitance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{4\\pi\\varepsilon_0 \\varepsilon_{r1} ab}{b - a}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{4\\pi\\varepsilon_0 \\varepsilon_{r2} ab}{b - a}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{4\\pi\\varepsilon_0 (\\varepsilon_{r2} + \\varepsilon_{r3}) ab}{b - a}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{4\\pi\\varepsilon_0 \\varepsilon_{r2} \\varepsilon_{r3} ab}{b - a}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Because $E = 0$ for $r < a$ and $r > b$, the dielectric media $\\varepsilon_{r1}$ and $\\varepsilon_{r3}$ do not experience any electric field. Only the medium $\\varepsilon_{r2}$ in the gap $a < r < b$ affects the capacitance, giving $C = \\frac{4\\pi\\varepsilon_0 \\varepsilon_{r2} ab}{b - a}$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "scr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why is a screw gauge preferred over Vernier callipers when measuring the thickness of a very thin sheet?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vernier callipers can only measure up to $0.01\\text{ cm}$, whereas micrometer screw devices achieve greater accuracy."
+      },
+      {
+        "id": "B",
+        "text": "A screw gauge does not require any main scale."
+      },
+      {
+        "id": "C",
+        "text": "A screw gauge never suffers from zero error."
+      },
+      {
+        "id": "D",
+        "text": "Vernier callipers cannot measure flat surfaces."
+      }
+    ],
+    "answer": "A",
+    "solution": "In general, Vernier callipers can measure accurately up to $0.01\\text{ cm}$. For greater accuracy, micrometer screw devices such as a screw gauge or spherometer are used."
+  },
+  {
+    "id": "scr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a screw gauge, $5$ complete rotations of the cap move the screw by $2.5\\text{ mm}$. What is the pitch of the instrument?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.25\\text{ mm}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.5\\text{ mm}$"
+      },
+      {
+        "id": "C",
+        "text": "$2.5\\text{ mm}$"
+      },
+      {
+        "id": "D",
+        "text": "$1.0\\text{ mm}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Pitch is the translational distance moved in one complete rotation of the cap: $\\text{Pitch} = \\frac{2.5\\text{ mm}}{5} = 0.5\\text{ mm}$."
+  },
+  {
+    "id": "scr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A screw gauge has a pitch of $0.5\\text{ mm}$ and $100$ divisions on its circular cap scale, with no zero error. When measuring a thin sheet, the main scale reading is $3$ divisions and the $24\\text{th}$ cap division coincides with the line of graduation. What is the thickness of the sheet?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.240\\text{ mm}$"
+      },
+      {
+        "id": "B",
+        "text": "$1.620\\text{ mm}$"
+      },
+      {
+        "id": "C",
+        "text": "$3.120\\text{ mm}$"
+      },
+      {
+        "id": "D",
+        "text": "$1.740\\text{ mm}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Least count is $\\text{LC} = \\frac{0.5\\text{ mm}}{100} = 0.005\\text{ mm}$. Using $L = n \\times \\text{Pitch} + f \\times \\text{LC}$, we get $L = 3 \\times 0.5\\text{ mm} + 24 \\times 0.005\\text{ mm} = 1.5\\text{ mm} + 0.120\\text{ mm} = 1.620\\text{ mm}$."
+  },
+  {
+    "id": "scr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When the stud and spindle of a screw gauge ($\\text{LC} = 0.001\\text{ cm}$) are brought into contact, the zero of the cap scale lies $2$ divisions below the line of graduation. What are the zero error and zero correction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Zero error $= -0.002\\text{ cm}$, Zero correction $= +0.002\\text{ cm}$"
+      },
+      {
+        "id": "B",
+        "text": "Zero error $= +0.002\\text{ cm}$, Zero correction $= +0.002\\text{ cm}$"
+      },
+      {
+        "id": "C",
+        "text": "Zero error $= +0.002\\text{ cm}$, Zero correction $= -0.002\\text{ cm}$"
+      },
+      {
+        "id": "D",
+        "text": "Zero error $= -0.002\\text{ cm}$, Zero correction $= -0.002\\text{ cm}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "When the zero line of the cap lies below the line of graduation, the zero error is positive: $+2 \\times 0.001\\text{ cm} = +0.002\\text{ cm}$. The zero correction is opposite in sign, so it is $-0.002\\text{ cm}$."
+  },
+  {
+    "id": "scr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A screw gauge has a pitch of $1\\text{ mm}$ and $100$ divisions on the circular scale. When the gap is closed, the zero of the circular scale lies above the line of graduation and the $97\\text{th}$ division coincides with the line of graduation. While measuring a wire, the main scale reads $2\\text{ mm}$ and the $42\\text{nd}$ circular division coincides. What is the true diameter of the wire?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.239\\text{ cm}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.242\\text{ cm}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.245\\text{ cm}$"
+      },
+      {
+        "id": "D",
+        "text": "$0.339\\text{ cm}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "$\\text{LC} = \\frac{1\\text{ mm}}{100} = 0.01\\text{ mm} = 0.001\\text{ cm}$. Since the circular zero lies $100 - 97 = 3$ divisions above the line of graduation, $\\text{Zero Error} = -0.003\\text{ cm}$. The observed reading is $2\\text{ mm} + 42 \\times 0.01\\text{ mm} = 2.42\\text{ mm} = 0.242\\text{ cm}$. Therefore, $L_{\\text{true}} = 0.242\\text{ cm} - (-0.003\\text{ cm}) = 0.245\\text{ cm}$."
+  },
+  {
+    "id": "scr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a screw gauge, $10$ complete rotations of the cap move the screw by $5\\text{ mm}$. How many equal divisions must be marked on the circular cap scale so that the least count of the instrument is $0.0025\\text{ mm}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$50$"
+      },
+      {
+        "id": "B",
+        "text": "$100$"
+      },
+      {
+        "id": "C",
+        "text": "$200$"
+      },
+      {
+        "id": "D",
+        "text": "$250$"
+      }
+    ],
+    "answer": "C",
+    "solution": "First find the pitch: $\\text{Pitch} = \\frac{5\\text{ mm}}{10} = 0.5\\text{ mm}$. Using $\\text{LC} = \\frac{\\text{Pitch}}{N}$, we get $N = \\frac{\\text{Pitch}}{\\text{LC}} = \\frac{0.5\\text{ mm}}{0.0025\\text{ mm}} = 200$ divisions."
+  }
+]

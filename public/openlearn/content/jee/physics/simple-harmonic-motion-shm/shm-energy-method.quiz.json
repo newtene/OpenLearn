@@ -1,0 +1,158 @@
+[
+  {
+    "id": "enm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the Energy Method for finding the time period of an undamped SHM system, why do we set $\\frac{dE}{dt} = 0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because the kinetic energy is always zero at the mean position"
+      },
+      {
+        "id": "B",
+        "text": "Because the total mechanical energy $E = K + U$ remains constant throughout the motion"
+      },
+      {
+        "id": "C",
+        "text": "Because the potential energy is independent of displacement $x$"
+      },
+      {
+        "id": "D",
+        "text": "Because velocity $v$ is constant during SHM"
+      }
+    ],
+    "answer": "B",
+    "solution": "In an undamped, conservative oscillating system, energy continuously transforms between kinetic energy $K$ and potential energy $U$, while the total mechanical energy $E = K + U$ remains constant. Differentiating a constant with respect to time gives $\\frac{dE}{dt} = 0$."
+  },
+  {
+    "id": "enm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A block of mass $m$ attached to a horizontal spring of spring constant $k$ has total mechanical energy $E = \\frac{1}{2}mv^2 + \\frac{1}{2}kx^2$ at displacement $x$. Differentiating with respect to time gives $mva + kxv = 0$. What is the time period $T$ of oscillation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\pi\\sqrt{\\frac{k}{m}}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\pi\\sqrt{\\frac{m}{k}}$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\pi\\sqrt{\\frac{m}{k}}$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\pi\\sqrt{\\frac{2m}{k}}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "From $mva + kxv = 0$, dividing by $mv$ yields $a = -\\frac{k}{m}x$. Comparing with $a = -\\omega^2 x$ gives $\\omega = \\sqrt{\\frac{k}{m}}$, so $T = \\frac{2\\pi}{\\omega} = 2\\pi\\sqrt{\\frac{m}{k}}$."
+  },
+  {
+    "id": "enm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A uniform ring of mass $m$ and radius $R$ is attached to a horizontal spring of spring constant $k$ and performs pure rolling on a rough horizontal surface. What is its time period of oscillation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\pi\\sqrt{\\frac{m}{k}}$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\pi\\sqrt{\\frac{2m}{k}}$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\pi\\sqrt{\\frac{m}{2k}}$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\pi\\sqrt{\\frac{3m}{2k}}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For pure rolling of a ring ($I = mR^2$ and $\\omega_{\\text{rot}} = \\frac{v}{R}$), the total energy is $E = \\frac{1}{2}kx^2 + \\frac{1}{2}mv^2 + \\frac{1}{2}(mR^2)\\left(\\frac{v}{R}\\right)^2 = \\frac{1}{2}kx^2 + mv^2$. Differentiating gives $kxv + 2mva = 0 \\implies a = -\\frac{k}{2m}x$, so $T = 2\\pi\\sqrt{\\frac{2m}{k}}$."
+  },
+  {
+    "id": "enm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A wooden cube of density $\\frac{\\rho}{3}$ and side $l$ floats in a liquid of density $\\rho$ with its upper and lower surfaces horizontal. If pushed slightly down and released, what is the period $T$ of its vertical SHM?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\pi\\sqrt{\\frac{l}{2g}}$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\pi\\sqrt{\\frac{l}{3g}}$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\pi\\sqrt{\\frac{2l}{g}}$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\pi\\sqrt{\\frac{l}{g}}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The mass of the cube is $m = \\frac{\\rho}{3}Al$ (where $A = l^2$). When displaced downward by $x$, the extra buoyant restoring force is $\\rho A x g$, giving $E = \\frac{1}{2}\\left(\\frac{\\rho}{3}Al\\right)v^2 + \\frac{1}{2}\\rho A g x^2$. Differentiating yields $a = -\\frac{3g}{l}x$, so $T = 2\\pi\\sqrt{\\frac{l}{3g}}$."
+  },
+  {
+    "id": "enm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a massive pulley–spring–block system without slipping, a block of mass $m$ hangs from a string over a pulley of radius $r$ and moment of inertia $I$, connected to a vertical spring of constant $k$ stretched by $h$ at equilibrium. Which expression gives the total mechanical energy $E_T$ at a downward displacement $x$ from equilibrium?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2}mv^2 + \\frac{1}{2}I\\omega_{\\text{rot}}^2 + \\frac{1}{2}kx^2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{2}mv^2 + \\frac{1}{2}I\\omega_{\\text{rot}}^2 + \\frac{1}{2}k(x + h)^2 + mgx$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{2}mv^2 + \\frac{1}{2}I\\omega_{\\text{rot}}^2 + \\frac{1}{2}k(x + h)^2 - mgx$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{2}mv^2 + \\frac{1}{2}k(x + h)^2 - mgx$"
+      }
+    ],
+    "answer": "C",
+    "solution": "At downward displacement $x$ below the equilibrium position (taken as gravitational reference $U_g = 0$), the block has kinetic energy $\\frac{1}{2}mv^2$, the pulley has rotational kinetic energy $\\frac{1}{2}I\\omega_{\\text{rot}}^2$ with $\\omega_{\\text{rot}} = \\frac{v}{r}$, the spring has total extension $(x+h)$ giving elastic potential energy $\\frac{1}{2}k(x+h)^2$, and gravitational potential energy is $-mgx$."
+  },
+  {
+    "id": "enm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the massive pulley–spring–block system without slipping (spring constant $k$, block mass $m$, pulley radius $r$), the pulley is a uniform disc of mass $2m$ so that $I = \\frac{1}{2}(2m)r^2 = mr^2$. What is the time period of small oscillations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\pi\\sqrt{\\frac{m}{k}}$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\pi\\sqrt{\\frac{3m}{2k}}$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\pi\\sqrt{\\frac{2m}{k}}$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\pi\\sqrt{\\frac{3m}{k}}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "From the Energy Method for the massive pulley–spring–block system, $T = 2\\pi\\sqrt{\\frac{m + I/r^2}{k}}$. Substituting $I = mr^2$ gives $\\frac{I}{r^2} = m$, so $T = 2\\pi\\sqrt{\\frac{m + m}{k}} = 2\\pi\\sqrt{\\frac{2m}{k}}$."
+  }
+]

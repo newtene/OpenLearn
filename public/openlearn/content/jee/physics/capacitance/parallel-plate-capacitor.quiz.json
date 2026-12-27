@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ppc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A capacitor (condenser) consists of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A single isolated conductor carrying a net positive charge"
+      },
+      {
+        "id": "B",
+        "text": "Two conductors separated by an insulator or dielectric, carrying opposite charges"
+      },
+      {
+        "id": "C",
+        "text": "Two conductors directly welded together to share equal potential"
+      },
+      {
+        "id": "D",
+        "text": "Two insulators separated by a metallic sheet"
+      }
+    ],
+    "answer": "B",
+    "solution": "By definition, a capacitor consists of two conductors separated by an insulator or dielectric, having opposite charges, on which a sufficient quantity of charge may be accommodated."
+  },
+  {
+    "id": "ppc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "The capacitance of a parallel plate capacitor with air between its plates is $10\\ \\mu\\text{F}$ when the plate separation is $8\\text{ cm}$. If the separation is reduced to $4\\text{ cm}$, the new capacitance will be:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5\\ \\mu\\text{F}$"
+      },
+      {
+        "id": "B",
+        "text": "$10\\ \\mu\\text{F}$"
+      },
+      {
+        "id": "C",
+        "text": "$20\\ \\mu\\text{F}$"
+      },
+      {
+        "id": "D",
+        "text": "$40\\ \\mu\\text{F}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since $C = \\frac{\\varepsilon_0 A}{d}$, reducing $d$ from $8\\text{ cm}$ to $4\\text{ cm}$ means $d' = \\frac{d}{2}$. Thus, $C' = \\frac{\\varepsilon_0 A}{d/2} = 2C = 2 \\times 10\\ \\mu\\text{F} = 20\\ \\mu\\text{F}$."
+  },
+  {
+    "id": "ppc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the principle of a capacitor, an uncharged identical conducting plate $N$ is placed near a positively charged plate $M$ (with initial potential $V$ and capacitance $C$). If $C'$ is the capacitance before earthing $N$ and $C''$ is the capacitance after earthing the outer side of $N$, which relation holds?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$C'' < C' < C$"
+      },
+      {
+        "id": "B",
+        "text": "$C' > C > C''$"
+      },
+      {
+        "id": "C",
+        "text": "$C'' \\gg C' > C$"
+      },
+      {
+        "id": "D",
+        "text": "$C'' = C' = C$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Before earthing $N$, $V' = V + V_+ - V_- < V$ because the induced negative charge on $N$ is closer to $M$ than the induced positive charge, giving $C' > C$. After earthing $N$, the positive charge flows to earth ($V_+ = 0$), so $V'' = V - V_- \\ll V'$, giving $C'' \\gg C' > C$."
+  },
+  {
+    "id": "ppc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The capacitance of a parallel plate capacitor is $12\\ \\mu\\text{F}$. If the distance between its plates is reduced to half and the area of the plates is doubled, the new capacitance will be:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$12\\ \\mu\\text{F}$"
+      },
+      {
+        "id": "B",
+        "text": "$24\\ \\mu\\text{F}$"
+      },
+      {
+        "id": "C",
+        "text": "$36\\ \\mu\\text{F}$"
+      },
+      {
+        "id": "D",
+        "text": "$48\\ \\mu\\text{F}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Using $C = \\frac{\\varepsilon_0 A}{d}$, we have $d' = \\frac{d}{2}$ and $A' = 2A$. Therefore, $\\frac{C'}{C} = \\left(\\frac{A'}{A}\\right)\\left(\\frac{d}{d'}\\right) = 2 \\times 2 = 4$, which gives $C' = 4 \\times 12\\ \\mu\\text{F} = 48\\ \\mu\\text{F}$."
+  },
+  {
+    "id": "ppc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A parallel plate capacitor has plate area $A$, plate separation $d$, and a medium of relative permittivity $\\varepsilon_r$ between the plates. If the plates carry charges $+q$ and $-q$ and the edge effect is negligible, which statement is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The electric field between the plates is $\\frac{q}{2 A \\varepsilon_0 \\varepsilon_r}$ and $d$ must be much larger than the plate length."
+      },
+      {
+        "id": "B",
+        "text": "The electric field between the plates is $\\frac{q}{A \\varepsilon_0 \\varepsilon_r}$ and $d$ must be much smaller than the plate length."
+      },
+      {
+        "id": "C",
+        "text": "The potential difference between the plates is $\\frac{qd}{2 A \\varepsilon_0 \\varepsilon_r}$ and is independent of $\\varepsilon_r$."
+      },
+      {
+        "id": "D",
+        "text": "The capacitance is $\\frac{\\varepsilon_0 A}{\\varepsilon_r d}$ and increases linearly with $d$."
+      }
+    ],
+    "answer": "B",
+    "solution": "The fields from both plates add to give $E = \\frac{\\sigma}{2\\varepsilon} + \\frac{\\sigma}{2\\varepsilon} = \\frac{\\sigma}{\\varepsilon_0 \\varepsilon_r} = \\frac{q}{A \\varepsilon_0 \\varepsilon_r}$. Non-uniformity of the electric field at the plate boundaries (edge effect) is negligible only when $d$ is very small compared to the plate length."
+  },
+  {
+    "id": "ppc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The small plates of a parallel plate capacitor carry charges $+Q$ and $-Q$ and are separated by distance $d$. What is the magnitude of the electrostatic force on a point charge $q$ placed at an axial distance $\\ell$ from the capacitor, assuming $d \\ll \\ell$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{Qqd}{4\\pi\\varepsilon_0 \\ell^2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{Qqd}{2\\pi\\varepsilon_0 \\ell^3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{Qqd}{4\\pi\\varepsilon_0 \\ell^3}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{Qq}{2\\pi\\varepsilon_0 d^2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Because the plates are small and $d \\ll \\ell$, the two plates act as an electric dipole of dipole moment $p = Qd$. At an axial distance $\\ell$, the electric field magnitude is $|\\vec{E}| = \\frac{2kp}{\\ell^3} = \\frac{2kQd}{\\ell^3}$, where $k = \\frac{1}{4\\pi\\varepsilon_0}$. Thus, $|\\vec{F}| = |\\vec{E}|q = \\frac{2Qd q}{4\\pi\\varepsilon_0 \\ell^3} = \\frac{Qqd}{2\\pi\\varepsilon_0 \\ell^3}$."
+  }
+]

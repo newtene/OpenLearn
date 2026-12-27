@@ -1,0 +1,158 @@
+[
+  {
+    "id": "mdmd-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the median of the observations $12, 5, 18, 9, 14, 7, 21$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$12$"
+      },
+      {
+        "id": "B",
+        "text": "$9$"
+      },
+      {
+        "id": "C",
+        "text": "$14$"
+      },
+      {
+        "id": "D",
+        "text": "$13$"
+      }
+    ],
+    "answer": "A",
+    "solution": "First arrange the $n = 7$ observations in ascending order: $5, 7, 9, 12, 14, 18, 21$. Since $n = 7$ is odd, the median is the $\\left(\\frac{7+1}{2}\\right)^{\\text{th}} = 4^{\\text{th}}$ term, which is $12$."
+  },
+  {
+    "id": "mdmd-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For the frequency distribution below, what is the mode?\n\n| $x_i$ | $10$ | $15$ | $20$ | $25$ | $30$ |\n| :---: | :---: | :---: | :---: | :---: | :---: |\n| $f_i$ | $4$ | $9$ | $14$ | $11$ | $6$ |",
+    "options": [
+      {
+        "id": "A",
+        "text": "$14$"
+      },
+      {
+        "id": "B",
+        "text": "$20$"
+      },
+      {
+        "id": "C",
+        "text": "$25$"
+      },
+      {
+        "id": "D",
+        "text": "$30$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The mode of an ungrouped frequency distribution is the variate $x_i$ with the maximum frequency. Here the maximum frequency is $14$, which corresponds to $x_i = 20$."
+  },
+  {
+    "id": "mdmd-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a moderately asymmetric distribution, if the mode is $32$ and the mean is $26$, what is the median?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$27$"
+      },
+      {
+        "id": "B",
+        "text": "$28$"
+      },
+      {
+        "id": "C",
+        "text": "$29$"
+      },
+      {
+        "id": "D",
+        "text": "$30$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using the empirical relation $\\text{Mode} = 3\\,\\text{Median} - 2\\,\\text{Mean}$, we get $32 = 3\\,\\text{Median} - 2(26) = 3\\,\\text{Median} - 52$. Thus $3\\,\\text{Median} = 84$, giving $\\text{Median} = 28$."
+  },
+  {
+    "id": "mdmd-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Find the mode of a continuous grouped frequency distribution whose modal class is $10\\text{--}20$ with frequency $25$, preceding class frequency $15$, and succeeding class frequency $15$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$12.5$"
+      },
+      {
+        "id": "B",
+        "text": "$15$"
+      },
+      {
+        "id": "C",
+        "text": "$16$"
+      },
+      {
+        "id": "D",
+        "text": "$17.5$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Here $l = 10$, $f_0 = 25$, $f_1 = 15$, $f_2 = 15$, and $h = 10$. Using $\\text{Mode} = l + \\frac{f_0 - f_1}{2f_0 - f_1 - f_2} \\times h$, we obtain $\\text{Mode} = 10 + \\frac{25 - 15}{2(25) - 15 - 15} \\times 10 = 10 + \\frac{10}{20} \\times 10 = 15$."
+  },
+  {
+    "id": "mdmd-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A grouped distribution with inclusive classes $1\\text{--}10, 11\\text{--}20, 21\\text{--}30, 31\\text{--}40$ has frequencies $4, 8, 10, 6$ respectively. What is its median?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$22.5$"
+      },
+      {
+        "id": "B",
+        "text": "$23.0$"
+      },
+      {
+        "id": "C",
+        "text": "$23.5$"
+      },
+      {
+        "id": "D",
+        "text": "$24.5$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Convert to continuous boundaries: $0.5\\text{--}10.5$ ($c.f. = 4$), $10.5\\text{--}20.5$ ($c.f. = 12$), $20.5\\text{--}30.5$ ($c.f. = 22$), $30.5\\text{--}40.5$ ($c.f. = 28$). Here $N = 28$, so $\\frac{N}{2} = 14$. The median class is $20.5\\text{--}30.5$ with $l = 20.5$, $F = 12$, $f = 10$, $h = 10$. Thus $\\text{Median} = 20.5 + \\frac{14 - 12}{10} \\times 10 = 22.5$."
+  },
+  {
+    "id": "mdmd-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A dataset of $80$ observations is grouped into continuous classes of width $10$. Its median is $34$, the median class is $30\\text{--}40$, and $32$ observations lie below $30$. What is the frequency $f$ of the median class?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$16$"
+      },
+      {
+        "id": "B",
+        "text": "$18$"
+      },
+      {
+        "id": "C",
+        "text": "$20$"
+      },
+      {
+        "id": "D",
+        "text": "$24$"
+      }
+    ],
+    "answer": "C",
+    "solution": "We have $N = 80 \\implies \\frac{N}{2} = 40$, $l = 30$, $h = 10$, $F = 32$, and $\\text{Median} = 34$. Substituting into $\\text{Median} = l + \\frac{\\frac{N}{2} - F}{f} \\times h$ gives $34 = 30 + \\frac{40 - 32}{f} \\times 10 \\implies 4 = \\frac{80}{f} \\implies f = 20$."
+  }
+]

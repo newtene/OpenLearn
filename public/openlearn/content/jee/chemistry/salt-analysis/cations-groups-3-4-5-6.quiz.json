@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cg2-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Before precipitating Group III cations with solid $\\text{NH}_4\\text{Cl}$ and excess $\\text{NH}_4\\text{OH}$, why is the original solution heated with 2–3 drops of concentrated $\\text{HNO}_3$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To dissolve any Group V carbonates present"
+      },
+      {
+        "id": "B",
+        "text": "To oxidise $\\text{Fe}^{2+}$ ions to $\\text{Fe}^{3+}$ ions"
+      },
+      {
+        "id": "C",
+        "text": "To precipitate $\\text{Al}^{3+}$ as aluminium nitrate"
+      },
+      {
+        "id": "D",
+        "text": "To convert $\\text{NiS}$ into $\\text{NiCl}_2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Heating the original solution with concentrated $\\text{HNO}_3$ oxidises ferrous ions ($\\text{Fe}^{2+}$) to ferric ions ($\\text{Fe}^{3+}$) via $2\\text{FeCl}_2 + 2\\text{HCl} + [\\text{O}] \\rightarrow 2\\text{FeCl}_3 + \\text{H}_2\\text{O}$, ensuring iron precipitates as $\\text{Fe}(\\text{OH})_3$ in Group III."
+  },
+  {
+    "id": "cg2-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which Group IV cation produces a flesh-coloured sulphide precipitate when $\\text{H}_2\\text{S}$ is passed through an ammoniacal ($ext{NH}_4\\text{OH}$) solution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Zn}^{2+}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Ni}^{2+}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Mn}^{2+}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Co}^{2+}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In Group IV, $\\text{Mn}^{2+}$ precipitates as flesh-coloured $\\text{MnS}$, whereas $\\text{ZnS}$ is white and $\\text{NiS}$/$\\text{CoS}$ are black."
+  },
+  {
+    "id": "cg2-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the lake test for $\\text{Al}^{3+}$, a blue floating mass appears in a colourless solution when $\\text{NH}_4\\text{OH}$ is added dropwise to an acidic $\\text{AlCl}_3$ solution containing blue litmus. What causes this blue floating mass?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Formation of a blue $\\text{Al}(\\text{NO}_3)_3$ complex"
+      },
+      {
+        "id": "B",
+        "text": "Precipitation of $\\text{Al}(\\text{OH})_3$ which adsorbs the blue litmus dye"
+      },
+      {
+        "id": "C",
+        "text": "Formation of soluble Prussian blue $\\text{KFe}[\\text{Fe}(\\text{CN})_6]$"
+      },
+      {
+        "id": "D",
+        "text": "Oxidation of litmus by $\\text{NH}_4\\text{OH}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "As $\\text{NH}_4\\text{OH}$ makes the acidic solution alkaline, $\\text{Al}(\\text{OH})_3$ precipitates and adsorbs the blue colour from the solution, forming an insoluble adsorption complex called a 'lake' that floats in the colourless solution."
+  },
+  {
+    "id": "cg2-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A Group V carbonate precipitate is dissolved by boiling in dilute $\\text{CH}_3\\text{COOH}$. On adding $(\\text{NH}_4)_2\\text{SO}_4$, heating, scratching the test tube walls, and cooling (with $\\text{Ba}^{2+}$ absent), a white precipitate forms. What is the formula of this white precipitate and its flame colour?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{SrSO}_4$; crimson-red flame"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{BaCrO}_4$; grassy green flame"
+      },
+      {
+        "id": "C",
+        "text": "$(\\text{COO})_2\\text{Ca}$; brick-red flame"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{SrCO}_3$; brick-red flame"
+      }
+    ],
+    "answer": "A",
+    "solution": "When $\\text{Ba}^{2+}$ is absent, $\\text{Sr}^{2+}$ (as strontium acetate in dil. $\\text{CH}_3\\text{COOH}$) reacts with $(\\text{NH}_4)_2\\text{SO}_4$ upon heating and scratching to form white $\\text{SrSO}_4$ precipitate, and $\\text{Sr}^{2+}$ imparts a crimson-red colour to the flame."
+  },
+  {
+    "id": "cg2-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why does $\\text{Mg}^{2+}$ not precipitate as $\\text{MgCO}_3$ in Group V when solid $(\\text{NH}_4)_2\\text{CO}_3$ is added in the presence of $\\text{NH}_4\\text{Cl}$ and $\\text{NH}_4\\text{OH}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Mg}^{2+}$ forms a soluble ammine complex $[\\text{Mg}(\\text{NH}_3)_6]^{2+}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{NH}_4^+$ reacts with $\\text{CO}_3^{2-}$ to form $\\text{NH}_3$ and $\\text{HCO}_3^-$, preventing the required $\\text{CO}_3^{2-}$ concentration from being reached"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{MgCO}_3$ is oxidised by $\\text{NH}_4\\text{OH}$ into soluble $\\text{Mg}(\\text{OH})_2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Mg}^{2+}$ precipitates earlier in Group III as $\\text{Mg}(\\text{OH})_2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the presence of ammonium salts, the equilibrium $\\text{NH}_4^+ + \\text{CO}_3^{2-} \\rightarrow \\text{NH}_3 + \\text{HCO}_3^-$ shifts to the right, so the concentration of $\\text{CO}_3^{2-}$ ions required to precipitate $\\text{MgCO}_3$ is not attained."
+  },
+  {
+    "id": "cg2-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A black Group IV sulphide precipitate is dissolved in aqua regia, evaporated to dryness, and dissolved in water. One part gives no red precipitate with $\\text{NH}_4\\text{OH}$ and dimethylglyoxime, while the second part is neutralised with $\\text{NH}_4\\text{OH}$, acidified with dil. $\\text{CH}_3\\text{COOH}$, and treated with solid $\\text{KNO}_2$ to give a yellow precipitate. What is the yellow precipitate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Zn}_2[\\text{Fe}(\\text{CN})_6]$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{BaCrO}_4$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{K}_3[\\text{Co}(\\text{NO}_2)_6]$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Fe}_4[\\text{Fe}(\\text{CN})_6]_3$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The negative dimethylglyoxime test rules out $\\text{Ni}^{2+}$. With $\\text{Co}^{2+}$, $\\text{CoCl}_2$ reacts with $\\text{KNO}_2$ in dilute acetic acid according to $\\text{CoCl}_2 + 7\\text{KNO}_2 + 2\\text{CH}_3\\text{COOH} \\rightarrow \\text{K}_3[\\text{Co}(\\text{NO}_2)_6]\\downarrow + 2\\text{KCl} + 2\\text{CH}_3\\text{COOK} + \\text{NO} + \\text{H}_2\\text{O}$, forming yellow potassium hexanitritocobaltate(III)."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "car-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is a true carbohydrate that does NOT obey the classical general formula $C_x(H_2O)_y$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acetic acid ($C_2(H_2O)_2$)"
+      },
+      {
+        "id": "B",
+        "text": "Formaldehyde ($CH_2O$)"
+      },
+      {
+        "id": "C",
+        "text": "2-Deoxyribose ($C_5H_{10}O_4$)"
+      },
+      {
+        "id": "D",
+        "text": "Lactic acid ($C_3(H_2O)_3$)"
+      }
+    ],
+    "answer": "C",
+    "solution": "2-Deoxyribose ($C_5H_{10}O_4$) exhibits the chemical behaviour of a carbohydrate (it is a pentose present in DNA) even though it has one fewer oxygen atom than $C_5(H_2O)_5$. Formaldehyde, acetic acid, and lactic acid fit $C_x(H_2O)_y$ but are not carbohydrates."
+  },
+  {
+    "id": "car-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the simplest aldose and the simplest ketose, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glucose and Fructose"
+      },
+      {
+        "id": "B",
+        "text": "Glyceraldehyde and Dihydroxyacetone"
+      },
+      {
+        "id": "C",
+        "text": "Ribose and Ribulose"
+      },
+      {
+        "id": "D",
+        "text": "D-Erythrose and L-Threose"
+      }
+    ],
+    "answer": "B",
+    "solution": "Monosaccharides generally contain 3 to 7 carbon atoms. The simplest 3-carbon aldose (aldotriose) is glyceraldehyde, and the simplest 3-carbon ketose (ketotriose) is dihydroxyacetone."
+  },
+  {
+    "id": "car-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which pair of monosaccharides consists of C-3 epimers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "D-Glucose and D-Mannose"
+      },
+      {
+        "id": "B",
+        "text": "D-Glucose and D-Galactose"
+      },
+      {
+        "id": "C",
+        "text": "D-Glucose and D-Allose"
+      },
+      {
+        "id": "D",
+        "text": "D-Mannose and D-Galactose"
+      }
+    ],
+    "answer": "C",
+    "solution": "D-Glucose and D-Allose differ in configuration only at C-3 (D-glucose has $-OH$ on the left at C-3, while D-allose has $-OH$ on the right at C-3), making them C-3 epimers. D-Glucose and D-Mannose are C-2 epimers, D-Glucose and D-Galactose are C-4 epimers, and D-Mannose and D-Galactose differ at two carbons (C-2 and C-4)."
+  },
+  {
+    "id": "car-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Raffinose is classified as a:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Monosaccharide"
+      },
+      {
+        "id": "B",
+        "text": "Disaccharide"
+      },
+      {
+        "id": "C",
+        "text": "Trisaccharide"
+      },
+      {
+        "id": "D",
+        "text": "Polysaccharide"
+      }
+    ],
+    "answer": "C",
+    "solution": "Oligosaccharides yield 2 to 10 monosaccharide units on hydrolysis. Raffinose yields three monosaccharide units on hydrolysis, so it is a trisaccharide."
+  },
+  {
+    "id": "car-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the commercial preparation of glucose from starch using dilute $H_2SO_4$, what reaction conditions are required, and what is the alternative enzymatic sequence?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Boiling at $393\\text{ K}$ under pressure; or diastase (to maltose) followed by maltase (to glucose)"
+      },
+      {
+        "id": "B",
+        "text": "Boiling at $298\\text{ K}$ at $1\\text{ atm}$; or invertase (to maltose) followed by zymase (to glucose)"
+      },
+      {
+        "id": "C",
+        "text": "Boiling at $393\\text{ K}$ under pressure; or invertase (to fructose) followed by diastase (to glucose)"
+      },
+      {
+        "id": "D",
+        "text": "Heating with concentrated $HCl$ at $373\\text{ K}$; or maltase (to maltose) followed by diastase (to glucose)"
+      }
+    ],
+    "answer": "A",
+    "solution": "Glucose is obtained by boiling starch with dilute $H_2SO_4$ at $393\\text{ K}$ under pressure: $(C_6H_{10}O_5)_n + nH_2O \\rightarrow nC_6H_{12}O_6$. Enzymatically, diastase converts starch into maltose, and maltase converts maltose into glucose."
+  },
+  {
+    "id": "car-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement accurately compares the open-chain Fischer projections of D(+)-glucose and D(-)-fructose?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both have $-CHO$ at C-1, but differ in $-OH$ orientation at C-3 and C-4."
+      },
+      {
+        "id": "B",
+        "text": "Both have identical configurations from C-3 to C-6, differing only at C-1 and C-2 where glucose has $-CHO$ and $H-C-OH$ while fructose has $-CH_2OH$ and $C=O$."
+      },
+      {
+        "id": "C",
+        "text": "D(-)-Fructose has $-OH$ on the right at C-3, whereas D(+)-glucose has $-OH$ on the left at C-3."
+      },
+      {
+        "id": "D",
+        "text": "D(-)-Fructose has $-OH$ on the left at C-5, whereas D(+)-glucose has $-OH$ on the right at C-5."
+      }
+    ],
+    "answer": "B",
+    "solution": "In open-chain Fischer projections, D(+)-glucose has $-CHO$ at C-1 and $H-C-OH$ at C-2, while D(-)-fructose has $-CH_2OH$ at C-1 and a ketone ($C=O$) at C-2. From C-3 to C-6, both have $-OH$ on the left at C-3, $-OH$ on the right at C-4 and C-5, and $-CH_2OH$ at C-6."
+  }
+]

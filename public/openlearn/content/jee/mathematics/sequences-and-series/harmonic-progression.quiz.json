@@ -1,0 +1,158 @@
+[
+  {
+    "id": "hpg-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If the first two terms of a Harmonic Progression are $\\frac{1}{3}$ and $\\frac{1}{7}$, what is its $5$-th term?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{15}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{19}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{23}$"
+      },
+      {
+        "id": "D",
+        "text": "$19$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Taking reciprocals gives the corresponding A.P. with first term $a = 3$ and second term $7$, so common difference $d = 7 - 3 = 4$. The $5$-th term of the A.P. is $a + 4d = 3 + 4(4) = 19$. Taking the reciprocal gives the $5$-th term of the H.P. as $\\frac{1}{19}$."
+  },
+  {
+    "id": "hpg-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $6, b, 3$ are in Harmonic Progression, what is the value of $b$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4$"
+      },
+      {
+        "id": "B",
+        "text": "$4.5$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{9}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{4}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "By the three-term condition for H.P., $b = \\frac{2ac}{a + c} = \\frac{2(6)(3)}{6 + 3} = \\frac{36}{9} = 4$."
+  },
+  {
+    "id": "hpg-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $a, b, c$ are distinct non-zero numbers in H.P., which of the following relations is always true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{a}{c} = \\frac{a - b}{b - c}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{a}{c} = \\frac{b - c}{a - b}$"
+      },
+      {
+        "id": "C",
+        "text": "$b = \\frac{a + c}{2ac}$"
+      },
+      {
+        "id": "D",
+        "text": "$b^2 = ac$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Since $a, b, c$ are in H.P., $\\frac{1}{b} - \\frac{1}{a} = \\frac{1}{c} - \\frac{1}{b}$, which gives $\\frac{a - b}{ab} = \\frac{b - c}{bc}$. Multiplying by $b \\neq 0$ yields $\\frac{a - b}{a} = \\frac{b - c}{c}$, and rearranging gives $\\frac{a}{c} = \\frac{a - b}{b - c}$."
+  },
+  {
+    "id": "hpg-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If the $3$-rd term of an H.P. is $\\frac{1}{7}$ and the $7$-th term is $\\frac{1}{15}$, what is its $10$-th term?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{19}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{21}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{23}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{25}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the reciprocal A.P., $T'_3 = a + 2d = 7$ and $T'_7 = a + 6d = 15$. Subtracting gives $4d = 8 \\implies d = 2$, so $a = 7 - 4 = 3$. Then $T'_{10} = 3 + 9(2) = 21$, so the $10$-th term of the H.P. is $\\frac{1}{21}$."
+  },
+  {
+    "id": "hpg-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Suppose $p, q, r$ are distinct non-zero numbers in A.P. and $\\frac{2 - x}{px} = \\frac{2 - y}{qy} = \\frac{2 - z}{rz}$ for non-zero $x, y, z$. Then $x, y, z$ are in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A.P."
+      },
+      {
+        "id": "B",
+        "text": "G.P."
+      },
+      {
+        "id": "C",
+        "text": "H.P."
+      },
+      {
+        "id": "D",
+        "text": "None of these"
+      }
+    ],
+    "answer": "C",
+    "solution": "Rewriting the given relation gives $\\frac{\\frac{2}{x} - 1}{p} = \\frac{\\frac{2}{y} - 1}{q} = \\frac{\\frac{2}{z} - 1}{r}$. Since $p, q, r$ are in A.P., $p - q = q - r = k \\neq 0$. By the law of proportion, $\\frac{\\frac{2}{x} - \\frac{2}{y}}{k} = \\frac{\\frac{2}{y} - \\frac{2}{z}}{k}$, so $\\frac{1}{x} - \\frac{1}{y} = \\frac{1}{y} - \\frac{1}{z}$, meaning $\\frac{1}{x}, \\frac{1}{y}, \\frac{1}{z}$ are in A.P. Hence $x, y, z$ are in H.P."
+  },
+  {
+    "id": "hpg-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $a, b, c$ are distinct non-zero numbers in H.P., then $\\frac{b + a}{b - a} + \\frac{b + c}{b - c}$ equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$2$"
+      },
+      {
+        "id": "D",
+        "text": "$4$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since $a, b, c$ are in H.P., $b = \\frac{2ac}{a + c}$. Substituting $b$ into the first term gives $\\frac{\\frac{2ac}{a+c} + a}{\\frac{2ac}{a+c} - a} = \\frac{3ac + a^2}{ac - a^2} = \\frac{3c + a}{c - a}$. Similarly, the second term is $\\frac{3a + c}{a - c} = -\\frac{3a + c}{c - a}$. Adding them yields $\\frac{(3c + a) - (3a + c)}{c - a} = \\frac{2(c - a)}{c - a} = 2$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pph-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following statements about the physical properties of monohydric alcohols is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{C}_1$ to $\\text{C}_{11}$ alcohols are colourless liquids, and their density is less than that of water."
+      },
+      {
+        "id": "B",
+        "text": "$\\text{C}_1$ to $\\text{C}_{11}$ alcohols are solids, and their density is greater than that of water."
+      },
+      {
+        "id": "C",
+        "text": "Only $\\text{C}_1$ to $\\text{C}_3$ alcohols are liquids, and density decreases with molecular weight."
+      },
+      {
+        "id": "D",
+        "text": "Monohydric alcohols are denser than water and insoluble in water regardless of chain length."
+      }
+    ],
+    "answer": "A",
+    "solution": "Alcohols from $\\text{C}_1$ to $\\text{C}_{11}$ are colourless liquids while higher alcohols are solids. The density of monohydric alcohols is less than $\\text{H}_2\\text{O}$ and increases proportionally with molecular weight."
+  },
+  {
+    "id": "pph-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the products when $3\\text{ moles}$ of an alcohol $\\text{R}-\\text{OH}$ react with $1\\text{ mole}$ of $\\text{PCl}_3$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3\\,\\text{RCl} + \\text{POCl}_3 + \\text{HCl}$"
+      },
+      {
+        "id": "B",
+        "text": "$3\\,\\text{RCl} + \\text{H}_3\\text{PO}_3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{RCl} + \\text{H}_3\\text{PO}_4$"
+      },
+      {
+        "id": "D",
+        "text": "$3\\,\\text{RCl} + \\text{H}_2\\text{O}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The balanced reaction of an alcohol with phosphorus trichloride is $3\\,\\text{R}-\\text{OH} + \\text{PCl}_3 \\rightarrow 3\\,\\text{RCl} + \\text{H}_3\\text{PO}_3$, proceeding via an $\\text{S}_\\text{N}2$ mechanism with inversion of configuration."
+  },
+  {
+    "id": "pph-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which order correctly represents the water solubility of the isomeric butyl alcohols?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$tert\\text{-butyl alcohol} < sec\\text{-butyl alcohol} < n\\text{-butyl alcohol}$"
+      },
+      {
+        "id": "B",
+        "text": "$sec\\text{-butyl alcohol} < n\\text{-butyl alcohol} < tert\\text{-butyl alcohol}$"
+      },
+      {
+        "id": "C",
+        "text": "$n\\text{-butyl alcohol} < sec\\text{-butyl alcohol} < tert\\text{-butyl alcohol}$"
+      },
+      {
+        "id": "D",
+        "text": "$n\\text{-butyl alcohol} < tert\\text{-butyl alcohol} < sec\\text{-butyl alcohol}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For alcohols of the same molecular weight, solubility is proportional to branching (number of side chains) because branching reduces the hydrophobic surface area. Thus, $n\\text{-butyl} < sec\\text{-butyl} < tert\\text{-butyl alcohol}$."
+  },
+  {
+    "id": "pph-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is the boiling point of an alcohol lower than that of the corresponding carboxylic acid of similar molecular mass?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alcohols cannot form hydrogen bonds, whereas carboxylic acids can."
+      },
+      {
+        "id": "B",
+        "text": "Carboxylic acids form stable hydrogen-bonded dimers."
+      },
+      {
+        "id": "C",
+        "text": "Alcohols have lower density than water."
+      },
+      {
+        "id": "D",
+        "text": "Carboxylic acids undergo $\\text{S}_\\text{N}1$ dissociation in the liquid phase."
+      }
+    ],
+    "answer": "B",
+    "solution": "Carboxylic acids form cyclic dimers held together by two strong intermolecular hydrogen bonds per pair of molecules, which makes their boiling points higher than those of corresponding alcohols."
+  },
+  {
+    "id": "pph-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement about the reaction of alcohols with $\\text{HX}$ is INCORRECT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The reactivity order of hydrogen halides is $\\text{HI} > \\text{HBr} > \\text{HCl}$."
+      },
+      {
+        "id": "B",
+        "text": "Tertiary ($3^\\circ$) alcohols react with $\\text{HCl}$ without requiring anhydrous $\\text{ZnCl}_2$."
+      },
+      {
+        "id": "C",
+        "text": "Primary ($1^\\circ$) alcohols react with $\\text{HCl}$ at room temperature without $\\text{ZnCl}_2$ or rearrangement."
+      },
+      {
+        "id": "D",
+        "text": "Secondary ($2^\\circ$) and tertiary ($3^\\circ$) alcohols react via an $\\text{S}_\\text{N}1$ pathway where carbocation rearrangement is possible."
+      }
+    ],
+    "answer": "C",
+    "solution": "Because $\\text{Cl}^-$ is a weak nucleophile and $1^\\circ$ alcohols are the least reactive, $1^\\circ$ alcohols require both anhydrous $\\text{ZnCl}_2$ (a Lewis acid) and heat to react with $\\text{HCl}$, and alkyl rearrangement occurs."
+  },
+  {
+    "id": "pph-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why does Fischer esterification of a carboxylic acid with an alcohol fail in the presence of a strong base instead of an acid catalyst?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Base protonates the alcohol, preventing nucleophilic attack."
+      },
+      {
+        "id": "B",
+        "text": "Base converts the carboxylic acid into a carboxylate anion, which does not react with an electron-rich nucleophile."
+      },
+      {
+        "id": "C",
+        "text": "Base reacts with water to shift the equilibrium completely toward the reactants."
+      },
+      {
+        "id": "D",
+        "text": "Base converts the alcohol into an alkyl halide before esterification can begin."
+      }
+    ],
+    "answer": "B",
+    "solution": "A base removes the acidic proton from the carboxylic acid to form a carboxylate anion ($\\text{R}-\\text{COO}^-$), which is negatively charged and unreactive toward an electron-rich alcohol nucleophile."
+  }
+]

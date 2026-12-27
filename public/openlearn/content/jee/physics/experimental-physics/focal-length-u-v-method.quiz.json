@@ -1,0 +1,158 @@
+[
+  {
+    "id": "uvm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In an optical bench experiment, the actual distance between a needle tip and the pole of a concave mirror is $18.0\\text{ cm}$, whereas the observed bench scale distance is $18.5\\text{ cm}$. What is the index correction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-0.5\\text{ cm}$"
+      },
+      {
+        "id": "B",
+        "text": "$+0.5\\text{ cm}$"
+      },
+      {
+        "id": "C",
+        "text": "$-1.0\\text{ cm}$"
+      },
+      {
+        "id": "D",
+        "text": "$+1.0\\text{ cm}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Index Correction is defined as $\\text{Actual distance} - \\text{Observed distance} = 18.0\\text{ cm} - 18.5\\text{ cm} = -0.5\\text{ cm}$."
+  },
+  {
+    "id": "uvm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "How is the systematic error caused by an improper position of the object on its holder eliminated in the $u$-$v$ method?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By using a white screen instead of a needle"
+      },
+      {
+        "id": "B",
+        "text": "By rotating the holder by $180^\\circ$ about the vertical axis, retaking readings, and averaging"
+      },
+      {
+        "id": "C",
+        "text": "By placing the object inside the focal point $F$"
+      },
+      {
+        "id": "D",
+        "text": "By doubling the least count of the optical bench"
+      }
+    ],
+    "answer": "B",
+    "solution": "Systematic error due to improper object position on the holder is eliminated by reversing the holder (rotating it by $180^\\circ$ about the vertical), taking the readings again, and taking the average."
+  },
+  {
+    "id": "uvm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the convex lens $u$-$v$ experiment, if the optical bench has a least count of $1\\text{ mm}$, what is the random error $\\delta u$ in the object distance $u$ (calculated by subtracting the object upright position from the lens upright position)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.25\\text{ mm}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.5\\text{ mm}$"
+      },
+      {
+        "id": "C",
+        "text": "$1.0\\text{ mm}$"
+      },
+      {
+        "id": "D",
+        "text": "$2.0\\text{ mm}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "With a least count of $1\\text{ mm}$, the uncertainty in each individual position reading is $0.5\\text{ mm}$. Since $u$ is found by subtracting two positions, the absolute errors add: $\\delta u = 0.5\\text{ mm} + 0.5\\text{ mm} = 1.0\\text{ mm}$."
+  },
+  {
+    "id": "uvm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When checking for parallax between two upright pins $P_1$ and $P_2$, if you displace your eye to the left and pin $P_2$ appears to shift to the right relative to $P_1$, which statement is true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$P_2$ is farther from your eye than $P_1$"
+      },
+      {
+        "id": "B",
+        "text": "$P_1$ is farther from your eye than $P_2$"
+      },
+      {
+        "id": "C",
+        "text": "$P_1$ and $P_2$ are at the exact same position"
+      },
+      {
+        "id": "D",
+        "text": "Both pins are at infinity"
+      }
+    ],
+    "answer": "A",
+    "solution": "The more distant object apparently moves in the direction opposite to the displacement of the observer's eye with respect to the nearer object. Since $P_2$ shifts right when the eye moves left, $P_2$ is farther from the eye."
+  },
+  {
+    "id": "uvm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a $u$-$v$ experiment for a convex lens, $|u| = 40.0\\text{ cm}$ and $|v| = 40.0\\text{ cm}$, with $\\delta u = \\delta v = 0.1\\text{ cm}$. What is the focal length $f$ and its maximum random error $\\delta f$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$20.0 \\pm 0.025\\text{ cm}$"
+      },
+      {
+        "id": "B",
+        "text": "$20.0 \\pm 0.05\\text{ cm}$"
+      },
+      {
+        "id": "C",
+        "text": "$20.0 \\pm 0.10\\text{ cm}$"
+      },
+      {
+        "id": "D",
+        "text": "$20.0 \\pm 0.20\\text{ cm}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "From $\\frac{1}{f} = \\frac{1}{40.0} + \\frac{1}{40.0} = \\frac{2}{40.0}$, we get $f = 20.0\\text{ cm}$. Using $\\frac{\\delta f}{f^2} = \\frac{\\delta u}{u^2} + \\frac{\\delta v}{v^2}$, we have $\\frac{\\delta f}{400} = \\frac{0.1}{1600} + \\frac{0.1}{1600} = \\frac{0.2}{1600}$, so $\\delta f = \\frac{400 \\times 0.2}{1600} = 0.05\\text{ cm}$."
+  },
+  {
+    "id": "uvm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which pair of graphical relations for determining the focal length $f$ of a convex lens is completely correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Method I ($|u|$ vs. $|v|$): $f = QP$; Method III ($1/v$ vs. $1/u$): $f = OA$"
+      },
+      {
+        "id": "B",
+        "text": "Method I ($|u|$ vs. $|v|$): $f = QP/2$; Method III ($1/v$ vs. $1/u$): $f = 1/OA$"
+      },
+      {
+        "id": "C",
+        "text": "Method II ($u$-$v$ lines): $f = QP/2$; Method III ($1/v$ vs. $1/u$): $f = 1/OB$"
+      },
+      {
+        "id": "D",
+        "text": "Method I ($|u|$ vs. $|v|$): $f = -QP$; Method II ($u$-$v$ lines): $f = QP/2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In Method I ($|u|$ vs. $|v|$ rectangular hyperbola), the $45^\\circ$ line meets the curve at $Q$ with $QP = 2f$, so $f = QP/2$. In Method III ($1/v$ vs. $1/u$ straight line), the intercepts $OA$ and $OB$ equal $1/f$, so $f = 1/OA = 1/OB$."
+  }
+]

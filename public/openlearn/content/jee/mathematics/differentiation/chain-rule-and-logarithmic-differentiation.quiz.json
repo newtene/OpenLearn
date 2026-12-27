@@ -1,0 +1,158 @@
+[
+  {
+    "id": "chlg-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For $x > 0$ (and $\\ln x \\neq (2k+1)\\frac{\\pi}{2}$), what is $\\frac{d}{dx}[\\tan(\\ln x)]$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\sec^2(\\ln x)}{x}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sec^2\\left(\\frac{1}{x}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sec^2(\\ln x)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\tan(\\ln x)}{x}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using the Chain Rule with outer function $\\tan u$ and inner function $u = \\ln x$, we get $\\frac{d}{dx}[\\tan(\\ln x)] = \\sec^2(\\ln x) \\cdot \\frac{d}{dx}(\\ln x) = \\frac{\\sec^2(\\ln x)}{x}$."
+  },
+  {
+    "id": "chlg-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is $\\frac{d}{dx}[\\sin(x^2)]$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\cos(x^2)$"
+      },
+      {
+        "id": "B",
+        "text": "$2x\\cos(x^2)$"
+      },
+      {
+        "id": "C",
+        "text": "$2x\\sin(x^2)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\cos(2x)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By the Chain Rule, differentiate the outer function $\\sin u$ to get $\\cos u$, then multiply by the derivative of the inner function $u = x^2$, which is $2x$: $\\frac{d}{dx}[\\sin(x^2)] = 2x\\cos(x^2)$."
+  },
+  {
+    "id": "chlg-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "On the domain where $\\sin(x^2) > 0$, what is $\\frac{d}{dx}[\\ln(\\sin x^2)]$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{\\sin x^2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\cot(x^2)$"
+      },
+      {
+        "id": "C",
+        "text": "$2x\\cot(x^2)$"
+      },
+      {
+        "id": "D",
+        "text": "$2x\\tan(x^2)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Apply the three-layer Chain Rule: $\\frac{d}{dx}[\\ln(\\sin x^2)] = \\frac{1}{\\sin x^2} \\cdot \\cos(x^2) \\cdot 2x = 2x\\cot(x^2)$."
+  },
+  {
+    "id": "chlg-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If a curve passes through $(1, 2)$ and the slope of the tangent to the curve at $x = 1$ is $1 + e$, what is the equation of the tangent line at $x = 1$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$y = x(1 + e) + (1 + e)$"
+      },
+      {
+        "id": "B",
+        "text": "$y = x(1 + e) + (1 - e)$"
+      },
+      {
+        "id": "C",
+        "text": "$y = x(1 - e) + (1 + e)$"
+      },
+      {
+        "id": "D",
+        "text": "$y = (1 + e)x - 2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using the point-slope form $y - y_1 = m(x - x_1)$ with $(x_1, y_1) = (1, 2)$ and $m = 1 + e$, we get $y - 2 = (1 + e)(x - 1) = x - 1 + ex - e$, so $y = x(1 + e) + (1 - e)$."
+  },
+  {
+    "id": "chlg-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $f(x) = (x+1)(x+2)(x+3)\\dots(x+n)$, what is $f'(0)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$n!$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{n(n+1)}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$(n!)(\\ln n!)$"
+      },
+      {
+        "id": "D",
+        "text": "$n!\\left(1 + \\frac{1}{2} + \\frac{1}{3} + \\dots + \\frac{1}{n}\\right)$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Taking the natural logarithm near $x = 0$ gives $\\ln f(x) = \\sum_{k=1}^n \\ln(x+k)$. Differentiating yields $\\frac{f'(x)}{f(x)} = \\sum_{k=1}^n \\frac{1}{x+k}$. At $x = 0$, $f(0) = n!$, so $f'(0) = n!\\left(1 + \\frac{1}{2} + \\frac{1}{3} + \\dots + \\frac{1}{n}\\right)$."
+  },
+  {
+    "id": "chlg-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $y = (\\sin x)^{(\\sin x)^{(\\sin x)^{\\dots\\infty}}}$ where $\\sin x > 0$ and $1 - y\\ln(\\sin x) \\neq 0$, what is $\\frac{dy}{dx}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{y^2\\cot x}{1 - y\\ln(\\sin x)}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{y\\cot x}{1 - y\\ln(\\sin x)}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{y^2\\tan x}{1 + y\\ln(\\sin x)}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{y^2\\cot x}{1 + y\\ln(\\sin x)}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Rewrite the infinite tower as $y = (\\sin x)^y$ and take $\\ln$ on both sides: $\\ln y = y\\ln(\\sin x)$. Differentiating gives $\\frac{1}{y}\\frac{dy}{dx} = \\frac{dy}{dx}\\ln(\\sin x) + y\\cot x$. Isolating $\\frac{dy}{dx}$ gives $\\frac{dy}{dx}\\left(\\frac{1 - y\\ln(\\sin x)}{y}\\right) = y\\cot x$, hence $\\frac{dy}{dx} = \\frac{y^2\\cot x}{1 - y\\ln(\\sin x)}$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "msc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "To evaluate $\\int \\frac{\\cos^4 x}{\\sin^3 x (\\sin^5 x + \\cos^5 x)^{3/5}}\\,dx$, which substitution is used after factoring $\\sin^5 x$ out of $(\\sin^5 x + \\cos^5 x)^{3/5}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1 + \\cot^5 x = t$"
+      },
+      {
+        "id": "B",
+        "text": "$1 + \\tan^5 x = t$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sin x + \\cos x = t$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sin^5 x = t$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Factoring $\\sin^5 x$ out of $(\\sin^5 x + \\cos^5 x)^{3/5}$ gives $\\sin^3 x (1 + \\cot^5 x)^{3/5}$, so the integral becomes $\\int \\frac{\\cot^4 x \\operatorname{cosec}^2 x}{(1 + \\cot^5 x)^{3/5}}\\,dx$. Putting $1 + \\cot^5 x = t$ gives $5\\cot^4 x (-\\operatorname{cosec}^2 x)\\,dx = dt$."
+  },
+  {
+    "id": "msc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the linear-over-quadratic splitting of $\\int \\frac{4t - 1}{t^2 - 4t + 5}\\,dt$ as $\\lambda \\int \\frac{2t - 4}{t^2 - 4t + 5}\\,dt + \\mu \\int \\frac{dt}{t^2 - 4t + 5}$, what are the values of $\\lambda$ and $\\mu$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\lambda = 2, \\mu = 7$"
+      },
+      {
+        "id": "B",
+        "text": "$\\lambda = 2, \\mu = -7$"
+      },
+      {
+        "id": "C",
+        "text": "$\\lambda = 4, \\mu = 15$"
+      },
+      {
+        "id": "D",
+        "text": "$\\lambda = 1, \\mu = 3$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Setting $4t - 1 = \\lambda(2t - 4) + \\mu$ and comparing coefficients gives $2\\lambda = 4 \\implies \\lambda = 2$ and $-4\\lambda + \\mu = -1 \\implies -8 + \\mu = -1 \\implies \\mu = 7$."
+  },
+  {
+    "id": "msc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following is equal to $\\int \\frac{dx}{\\cos^6 x + \\sin^6 x}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\ln|\\tan x - \\cot x| + C$"
+      },
+      {
+        "id": "B",
+        "text": "$\\ln|\\cot x - \\tan x| + C$"
+      },
+      {
+        "id": "C",
+        "text": "$\\tan^{-1}(-2\\cot 2x) + C$"
+      },
+      {
+        "id": "D",
+        "text": "$\\tan^{-1}(2\\cot 2x) + C$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Dividing by $\\cos^6 x$ and putting $\\tan x = p$ gives $\\int \\frac{1 + p^2}{p^4 - p^2 + 1}\\,dp = \\int \\frac{1 + 1/p^2}{(p - 1/p)^2 + 1}\\,dp = \\tan^{-1}(\\tan x - \\cot x) + C$. Since $\\tan x - \\cot x = -2\\cot 2x$, this equals $\\tan^{-1}(-2\\cot 2x) + C$."
+  },
+  {
+    "id": "msc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is $\\int \\frac{\\cos^4 x}{\\sin^3 x (\\sin^5 x + \\cos^5 x)^{3/5}}\\,dx$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-\\frac{1}{2}(1 + \\cot^5 x)^{2/5} + C$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{2}(1 + \\cot^5 x)^{2/5} + C$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\frac{1}{5}(1 + \\cot^5 x)^{2/5} + C$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{1}{2}(1 + \\tan^5 x)^{2/5} + C$"
+      }
+    ],
+    "answer": "A",
+    "solution": "With $1 + \\cot^5 x = t$, we have $\\cot^4 x \\operatorname{cosec}^2 x\\,dx = -\\frac{dt}{5}$, so the integral becomes $-\\frac{1}{5}\\int t^{-3/5}\\,dt = -\\frac{1}{5}\\cdot\\frac{t^{2/5}}{2/5} + C = -\\frac{1}{2}(1 + \\cot^5 x)^{2/5} + C$."
+  },
+  {
+    "id": "msc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is $\\int \\frac{2\\sin 2x - \\cos x}{6 - \\cos^2 x - 4\\sin x}\\,dx$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\ln|\\sin^2 x - 4\\sin x + 5| + 7\\tan^{-1}(\\sin x - 2) + C$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\ln|\\sin^2 x - 4\\sin x + 5| - 7\\tan^{-1}(\\sin x - 2) + C$"
+      },
+      {
+        "id": "C",
+        "text": "$\\ln|\\sin^2 x - 4\\sin x + 5| + 7\\tan^{-1}(\\sin x - 2) + C$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\ln|\\cos^2 x - 4\\sin x + 5| + 7\\tan^{-1}(\\sin x - 2) + C$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Rewriting $\\sin 2x = 2\\sin x\\cos x$ and $\\cos^2 x = 1 - \\sin^2 x$ and substituting $\\sin x = t$ gives $\\int \\frac{4t - 1}{t^2 - 4t + 5}\\,dt = 2\\int \\frac{2t - 4}{t^2 - 4t + 5}\\,dt + 7\\int \\frac{dt}{(t - 2)^2 + 1} = 2\\ln|\\sin^2 x - 4\\sin x + 5| + 7\\tan^{-1}(\\sin x - 2) + C$."
+  },
+  {
+    "id": "msc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is $\\int \\frac{\\tan\\left(\\frac{\\pi}{4} - x\\right)}{\\cos^2 x \\sqrt{\\tan^3 x + \\tan^2 x + \\tan x}}\\,dx$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-2\\tan^{-1}\\left(\\sqrt{\\tan x + 1 + \\frac{1}{\\tan x}}\\right) + C$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\tan^{-1}\\left(\\sqrt{\\tan x + 1 + \\frac{1}{\\tan x}}\\right) + C$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\tan^{-1}\\left(\\sqrt{\\tan x + 1 + \\frac{1}{\\tan x}}\\right) + C$"
+      },
+      {
+        "id": "D",
+        "text": "$-2\\ln\\left|\\sqrt{\\tan x + 1 + \\frac{1}{\\tan x}}\\right| + C$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Writing $\\tan\\left(\\frac{\\pi}{4} - x\\right) = \\frac{1 - \\tan^2 x}{(1 + \\tan x)^2}$ and dividing numerator and denominator by $\\tan^2 x$, then substituting $y = \\sqrt{\\tan x + 1 + \\frac{1}{\\tan x}}$, gives $\\int \\frac{-2y\\,dy}{(y^2 + 1)y} = -2\\int \\frac{dy}{1 + y^2} = -2\\tan^{-1}\\left(\\sqrt{\\tan x + 1 + \\frac{1}{\\tan x}}\\right) + C$."
+  }
+]

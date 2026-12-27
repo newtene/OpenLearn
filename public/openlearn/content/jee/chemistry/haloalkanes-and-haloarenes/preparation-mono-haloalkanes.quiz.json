@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pmh-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the direct halogenation of alkanes ($\\text{R}-\\text{H} + \\text{X}_2 \\xrightarrow{h\\nu} \\text{R}-\\text{X} + \\text{HX}$), what is the correct reactivity order of halogens?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{I}_2 > \\text{Br}_2 > \\text{Cl}_2 > \\text{F}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{F}_2 > \\text{Cl}_2 > \\text{Br}_2 > \\text{I}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Cl}_2 > \\text{F}_2 > \\text{Br}_2 > \\text{I}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Br}_2 > \\text{Cl}_2 > \\text{F}_2 > \\text{I}_2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In direct halogenation of alkanes, $\\text{F}_2$ is the most reactive halogen and $\\text{I}_2$ is the least reactive, giving the reactivity order $\\text{F}_2 > \\text{Cl}_2 > \\text{Br}_2 > \\text{I}_2$."
+  },
+  {
+    "id": "pmh-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which set of reagents is used in the Swarts reaction to convert $\\text{CH}_3-\\text{X}$ into $\\text{CH}_3-\\text{F}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{NaI}$ in acetone"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{HCl} + \\text{ZnCl}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{AgF}$, $\\text{Hg}_2\\text{F}_2$, $\\text{CoF}_2$, or $\\text{SbF}_3$"
+      },
+      {
+        "id": "D",
+        "text": "Red $\\text{P} + \\text{Br}_2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The Swarts reaction synthesizes alkyl fluorides by heating an alkyl chloride, bromide, or iodide with metallic fluorides such as $\\text{AgF}$, $\\text{Hg}_2\\text{F}_2$, $\\text{CoF}_2$, or $\\text{SbF}_3$ via an $\\text{S}_\\text{N}2$ mechanism."
+  },
+  {
+    "id": "pmh-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is anhydrous $\\text{ZnCl}_2$ required in the Lucas reagent ($ext{HCl} + \\text{ZnCl}_2$) when converting a primary alcohol such as ethanol into chloroethane?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It precipitates $\\text{ZnCl}_3^-$ to drive an $\\text{S}_\\text{N}2$ reaction"
+      },
+      {
+        "id": "B",
+        "text": "It acts as a dehydrating agent to absorb $\\text{H}_2\\text{O}$ and generates $\\text{H}^+$ from $\\text{HCl}$"
+      },
+      {
+        "id": "C",
+        "text": "It oxidises $\\text{HCl}$ to $\\text{Cl}_2$ in situ"
+      },
+      {
+        "id": "D",
+        "text": "It prevents carbocation formation so no rearrangement occurs"
+      }
+    ],
+    "answer": "B",
+    "solution": "$\\text{HCl}$ and $1^\\circ$ alcohols are less reactive, so anhydrous $\\text{ZnCl}_2$ is needed. It acts as a dehydrating agent by absorbing $\\text{H}_2\\text{O}$ to improve yield and generates $\\text{H}^+$ via $\\text{HCl} + \\text{ZnCl}_2 \\rightarrow \\text{ZnCl}_3^- + \\text{H}^+$."
+  },
+  {
+    "id": "pmh-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement correctly describes the reaction of an alcohol with $\\text{PCl}_3$ compared to its reaction with $\\text{HCl}/\\text{ZnCl}_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both reactions proceed through a carbocation intermediate and show $\\text{H}^-$ shifts"
+      },
+      {
+        "id": "B",
+        "text": "Reaction with $\\text{PCl}_3$ produces $\\text{POCl}_3$ and $\\text{HCl}$ as byproducts"
+      },
+      {
+        "id": "C",
+        "text": "Reaction with $\\text{PCl}_3$ does not involve a carbocation intermediate and is free from rearrangement"
+      },
+      {
+        "id": "D",
+        "text": "Reaction with $\\text{PCl}_3$ reduces the alkyl chloride to an alkane"
+      }
+    ],
+    "answer": "C",
+    "solution": "Reaction of alcohols with phosphorus halides ($\\text{PCl}_3$, $\\text{PBr}_3$, $\\text{PI}_3$) forms $\\text{H}_3\\text{PO}_3$ as the byproduct and does not involve a carbocation intermediate, so it is free from rearrangement."
+  },
+  {
+    "id": "pmh-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When $3$-methylbut-$1$-ene is treated with $\\text{HCl}$, what is the major product and why?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$-Chloro-$3$-methylbutane, via anti-Markovnikov addition"
+      },
+      {
+        "id": "B",
+        "text": "$2$-Chloro-$3$-methylbutane, because the $2^\\circ$ carbocation cannot rearrange"
+      },
+      {
+        "id": "C",
+        "text": "$2$-Chloro-$2$-methylbutane, because the initially formed $2^\\circ$ carbocation undergoes a $1,2$-hydride shift to a more stable $3^\\circ$ carbocation"
+      },
+      {
+        "id": "D",
+        "text": "$2$-Chloro-$2$-methylbutane, because $\\text{H}^+$ adds directly to the $3^\\circ$ carbon"
+      }
+    ],
+    "answer": "C",
+    "solution": "Protonation of $3$-methylbut-$1$-ene first forms a $2^\\circ$ carbocation. A $1,2$-hydride ($\\text{H}^-$) shift then converts it into a more stable $3^\\circ$ carbocation, which reacts with $\\text{Cl}^-$ to give $2$-chloro-$2$-methylbutane."
+  },
+  {
+    "id": "pmh-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An optically active secondary alcohol is treated with $\\text{SOCl}_2$ in the absence of pyridine, and the resulting alkyl chloride is then treated with $\\text{NaI}$ in acetone. What are the stereochemical outcomes of the first and second steps respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inversion in the first step; retention in the second step"
+      },
+      {
+        "id": "B",
+        "text": "Retention in the first step; inversion in the second step"
+      },
+      {
+        "id": "C",
+        "text": "Retention in both steps"
+      },
+      {
+        "id": "D",
+        "text": "Inversion in both steps"
+      }
+    ],
+    "answer": "B",
+    "solution": "Without pyridine, $\\text{SOCl}_2$ converts the alcohol to an alkyl chloride via the $\\text{S}_\\text{N}\\text{i}$ mechanism, giving retention of configuration. The Finkelstein reaction with $\\text{NaI}$ in acetone proceeds via $\\text{S}_\\text{N}2$ (allowed for $1^\\circ$ and $2^\\circ$ $\\text{RX}$), giving inversion of configuration."
+  }
+]

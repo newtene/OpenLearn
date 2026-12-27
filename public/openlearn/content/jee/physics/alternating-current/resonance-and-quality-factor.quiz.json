@@ -1,0 +1,158 @@
+[
+  {
+    "id": "res-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which combination of components is strictly required for electrical resonance to occur in an AC circuit, and what is the phase difference $\\phi$ between voltage and current at series resonance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only $R$ and $L$; $\\phi = 90^\\circ$"
+      },
+      {
+        "id": "B",
+        "text": "Both $L$ and $C$; $\\phi = 0^\\circ$"
+      },
+      {
+        "id": "C",
+        "text": "Only $R$ and $C$; $\\phi = 0^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "Both $L$ and $C$; $\\phi = 90^\\circ$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For electrical resonance to occur, both an inductor ($L$) and a capacitor ($C$) must be present in the circuit. At series resonance, $X_L = X_C$, so $\\tan\\phi = \\frac{X_L - X_C}{R} = 0$, giving $\\phi = 0^\\circ$."
+  },
+  {
+    "id": "res-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a series $L$-$C$-$R$ circuit, if the applied AC frequency $f$ is less than the resonant frequency $f_r$, what is the nature of the circuit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Purely resistive"
+      },
+      {
+        "id": "B",
+        "text": "Inductive, with voltage leading current"
+      },
+      {
+        "id": "C",
+        "text": "Capacitive, with current leading voltage"
+      },
+      {
+        "id": "D",
+        "text": "Purely inductive"
+      }
+    ],
+    "answer": "C",
+    "solution": "When $f < f_r$, $X_L < X_C$ because $X_L \\propto f$ and $X_C \\propto \\frac{1}{f}$. Therefore, the capacitive reactance dominates, the phase angle $\\phi$ is negative, and the circuit behaves as capacitive (current leads voltage)."
+  },
+  {
+    "id": "res-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A series $L$-$C$-$R$ circuit has $L = 0.4\\text{ H}$, $C = 10\\ \\mu\\text{F}$, and $R = 20\\ \\Omega$. What are its quality factor $Q$ and bandwidth $\\Delta f$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$Q = 10$, $\\Delta f = \\frac{25}{\\pi}\\text{ Hz}$"
+      },
+      {
+        "id": "B",
+        "text": "$Q = 10$, $\\Delta f = \\frac{250}{\\pi}\\text{ Hz}$"
+      },
+      {
+        "id": "C",
+        "text": "$Q = 20$, $\\Delta f = \\frac{12.5}{\\pi}\\text{ Hz}$"
+      },
+      {
+        "id": "D",
+        "text": "$Q = 5$, $\\Delta f = \\frac{50}{\\pi}\\text{ Hz}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "First calculate $Q$:\\n$$Q = \\frac{1}{R}\\sqrt{\\frac{L}{C}} = \\frac{1}{20}\\sqrt{\\frac{0.4}{10 \\times 10^{-6}}} = \\frac{1}{20}\\sqrt{40000} = \\frac{200}{20} = 10$$\\nNext find $f_r$:\\n$$f_r = \\frac{1}{2\\pi\\sqrt{LC}} = \\frac{1}{2\\pi\\sqrt{0.4 \\times 10^{-5}}} = \\frac{1}{2\\pi \\times 2 \\times 10^{-3}} = \\frac{250}{\\pi}\\text{ Hz}$$\\nThus, the bandwidth is $\\Delta f = \\frac{f_r}{Q} = \\frac{250/\\pi}{10} = \\frac{25}{\\pi}\\text{ Hz}$."
+  },
+  {
+    "id": "res-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A series $L$-$C$-$R$ circuit with quality factor $Q = 15$ is connected to a $20\\text{ V}$ RMS AC source at resonance. What are the RMS voltages across the resistor ($V_R$) and across the capacitor ($V_C$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$V_R = 20\\text{ V}$, $V_C = 20\\text{ V}$"
+      },
+      {
+        "id": "B",
+        "text": "$V_R = 300\\text{ V}$, $V_C = 20\\text{ V}$"
+      },
+      {
+        "id": "C",
+        "text": "$V_R = 20\\text{ V}$, $V_C = 300\\text{ V}$"
+      },
+      {
+        "id": "D",
+        "text": "$V_R = 0\\text{ V}$, $V_C = 300\\text{ V}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "At series resonance, $V_L$ and $V_C$ cancel each other out, so the entire applied voltage drops across the resistor: $V_R = E = 20\\text{ V}$. Because the magnification factor equals $Q$, the voltage across the capacitor is $V_C = Q E = 15 \\times 20 = 300\\text{ V}$."
+  },
+  {
+    "id": "res-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A parallel tank circuit has an inductive branch of inductance $L = 0.1\\text{ H}$ and series resistance $R = 50\\ \\Omega$, connected in parallel with a capacitor $C = 10\\ \\mu\\text{F}$. What are the resonant frequency $f_r$ and maximum impedance $Z_{\\max}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$f_r = \\frac{500}{\\pi}\\text{ Hz}$, $Z_{\\max} = 50\\ \\Omega$"
+      },
+      {
+        "id": "B",
+        "text": "$f_r = \\frac{250\\sqrt{3}}{\\pi}\\text{ Hz}$, $Z_{\\max} = 200\\ \\Omega$"
+      },
+      {
+        "id": "C",
+        "text": "$f_r = \\frac{500\\sqrt{3}}{\\pi}\\text{ Hz}$, $Z_{\\max} = 200\\ \\Omega$"
+      },
+      {
+        "id": "D",
+        "text": "$f_r = \\frac{250\\sqrt{3}}{\\pi}\\text{ Hz}$, $Z_{\\max} = 50\\ \\Omega$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For a tank circuit with resistance $R$ in the inductive branch:\\n$$f_r = \\frac{1}{2\\pi}\\sqrt{\\frac{1}{LC} - \\frac{R^2}{L^2}} = \\frac{1}{2\\pi}\\sqrt{\\frac{1}{0.1 \\times 10^{-5}} - \\frac{50^2}{0.1^2}} = \\frac{1}{2\\pi}\\sqrt{10^6 - 2.5 \\times 10^5}$$\\n$$f_r = \\frac{1}{2\\pi}\\sqrt{7.5 \\times 10^5} = \\frac{500\\sqrt{3}}{2\\pi} = \\frac{250\\sqrt{3}}{\\pi}\\text{ Hz}$$\\nThe maximum impedance is:\\n$$Z_{\\max} = \\frac{L}{RC} = \\frac{0.1}{50 \\times 10^{-5}} = 200\\ \\Omega$$"
+  },
+  {
+    "id": "res-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If the resistance $R$ in a series $L$-$C$-$R$ circuit is halved while keeping $L$, $C$, and the supply voltage $V$ constant, which of the following occurs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$f_r$ doubles, $Q$ doubles, and bandwidth $\\Delta f$ halves"
+      },
+      {
+        "id": "B",
+        "text": "$f_r$ remains unchanged, $Q$ doubles, and bandwidth $\\Delta f$ halves"
+      },
+      {
+        "id": "C",
+        "text": "$f_r$ remains unchanged, $Q$ halves, and bandwidth $\\Delta f$ doubles"
+      },
+      {
+        "id": "D",
+        "text": "$f_r$ halves, $Q$ doubles, and $I_{\\max}$ doubles"
+      }
+    ],
+    "answer": "B",
+    "solution": "The resonant frequency $f_r = \\frac{1}{2\\pi\\sqrt{LC}}$ is independent of $R$, so it remains unchanged. Since $Q = \\frac{1}{R}\\sqrt{\\frac{L}{C}}$, halving $R$ doubles $Q$. Because $\\Delta f = \\frac{f_r}{Q}$, doubling $Q$ halves the bandwidth $\\Delta f$, making the resonance curve sharper."
+  }
+]

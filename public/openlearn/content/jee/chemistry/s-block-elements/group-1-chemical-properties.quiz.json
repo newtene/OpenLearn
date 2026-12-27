@@ -1,0 +1,158 @@
+[
+  {
+    "id": "g1c-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which products are mainly formed when lithium and sodium burn in excess air, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Li}_2\\text{O}$ and $\\text{Na}_2\\text{O}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Li}_2\\text{O}_2$ and $\\text{NaO}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{LiO}_2$ and $\\text{Na}_2\\text{O}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Li}_2\\text{O}$ and $\\text{Na}_2\\text{O}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "On combustion in excess air, lithium forms mainly the monoxide $\\text{Li}_2\\text{O}$ (plus some $\\text{Li}_2\\text{O}_2$), whereas sodium forms mainly the peroxide $\\text{Na}_2\\text{O}_2$ (plus some $\\text{NaO}_2$)."
+  },
+  {
+    "id": "g1c-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which alkali metal compound is used as an excellent absorbent of carbon dioxide and in the manufacture of soft soap?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{KCl}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{KOH}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Li}_3\\text{N}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Na}_2\\text{O}_2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Potassium hydroxide ($\\text{KOH}$) is used in the manufacture of soft soap and is also an excellent absorbent of carbon dioxide. $\\text{KCl}$ is used as a fertilizer."
+  },
+  {
+    "id": "g1c-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why does lithium react less vigorously with water than sodium, even though lithium has the most negative standard electrode potential ($E^\\ominus = -3.04\\text{ V}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lithium forms an insoluble nitride layer in water"
+      },
+      {
+        "id": "B",
+        "text": "Lithium has a small size and very high hydration energy"
+      },
+      {
+        "id": "C",
+        "text": "Lithium has a lower ionization enthalpy than sodium"
+      },
+      {
+        "id": "D",
+        "text": "Lithium does not liberate $\\text{H}_2$ gas from water"
+      }
+    ],
+    "answer": "B",
+    "solution": "Although lithium has the most negative $E^\\ominus$ value ($-3.04\\text{ V}$) among the alkali metals, its reaction with water is less vigorous than that of sodium ($E^\\ominus = -2.714\\text{ V}$) due to its small size and very high hydration energy."
+  },
+  {
+    "id": "g1c-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Among the lithium halides, which one has the greatest covalent character and why?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{LiF}$, because $\\text{F}^-$ is the most electronegative anion"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{LiCl}$, because $\\text{Cl}^-$ has intermediate size"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{LiI}$, because the large $\\text{I}^-$ electron cloud is most easily distorted by small $\\text{Li}^+$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{LiBr}$, because $\\text{Br}_2$ is a liquid at room temperature"
+      }
+    ],
+    "answer": "C",
+    "solution": "The small $\\text{Li}^+$ ion has a high polarisation capability. Because an anion with a large size can be easily distorted, $\\text{I}^-$ is polarised the most among halide ions, making $\\text{LiI}$ the most covalent lithium halide."
+  },
+  {
+    "id": "g1c-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly describes an alkali metal dissolved in liquid ammonia as its concentration increases from dilute to concentrated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It changes from colourless to deep blue and becomes paramagnetic"
+      },
+      {
+        "id": "B",
+        "text": "It changes from deep blue to bronze and becomes diamagnetic"
+      },
+      {
+        "id": "C",
+        "text": "It changes from bronze to deep blue and stops conducting electricity"
+      },
+      {
+        "id": "D",
+        "text": "It immediately precipitates $\\text{M}_3\\text{N}$ without forming ammoniated electrons"
+      }
+    ],
+    "answer": "B",
+    "solution": "Dilute solutions of alkali metals in liquid ammonia are deep blue and paramagnetic due to ammoniated electrons $[e(\\text{NH}_3)_y]^-$. In concentrated solutions, the blue colour changes to bronze and the solution becomes diamagnetic."
+  },
+  {
+    "id": "g1c-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Consider the following statements about Group 1 elements: (I) Only $\\text{Li}$ reacts directly with $\\text{N}_2$ to form $\\text{Li}_3\\text{N}$. (II) Alkali metals react with $\\text{H}_2$ at $673\\text{ K}$ ($1073\\text{ K}$ for $\\text{Li}$) to form ionic hydrides. (III) $\\text{Na}$ is the strongest reducing agent in aqueous solution. Which statements are correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "I and II only"
+      },
+      {
+        "id": "B",
+        "text": "II and III only"
+      },
+      {
+        "id": "C",
+        "text": "I and III only"
+      },
+      {
+        "id": "D",
+        "text": "I, II, and III"
+      }
+    ],
+    "answer": "A",
+    "solution": "Statements I and II are correct. Statement III is incorrect because lithium is the strongest reducing agent ($E^\\ominus = -3.04\\text{ V}$ due to its very high hydration enthalpy of $-506\\text{ kJ mol}^{-1}$), whereas sodium is the least powerful reducing agent among the alkali metals ($E^\\ominus = -2.714\\text{ V}$)."
+  }
+]

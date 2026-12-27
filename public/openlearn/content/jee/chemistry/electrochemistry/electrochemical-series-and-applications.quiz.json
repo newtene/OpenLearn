@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ecs-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which metal from the following list cannot evolve $\\text{H}_2$ gas when placed in dilute $\\text{H}_2\\text{SO}_4$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Na}$ ($E^\\circ = -2.71\\text{ V}$)"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Zn}$ ($E^\\circ = -0.76\\text{ V}$)"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Cu}$ ($E^\\circ = +0.34\\text{ V}$)"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Fe}$ ($E^\\circ = -0.44\\text{ V}$)"
+      }
+    ],
+    "answer": "C",
+    "solution": "Metals placed below hydrogen in the electrochemical series have positive standard reduction potentials ($E^\\circ_{\\text{red}} > 0$), so they are weaker reducing agents than $\\text{H}_2$ and cannot donate electrons to $\\text{H}^+$ ions. Therefore, $\\text{Cu}$ ($+0.34\\text{ V}$) cannot evolve $\\text{H}_2$ gas."
+  },
+  {
+    "id": "ecs-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the electrochemical series at $298\\text{ K}$, which species is the strongest reducing agent among the following?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Li}$ ($E^\\circ_{\\text{Li}^+/\\text{Li}} = -3.05\\text{ V}$)"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{K}$ ($E^\\circ_{\\text{K}^+/\\text{K}} = -2.93\\text{ V}$)"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{F}_2$ ($E^\\circ_{\\text{F}_2/\\text{F}^-} = +2.87\\text{ V}$)"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Ag}$ ($E^\\circ_{\\text{Ag}^+/\\text{Ag}} = +0.80\\text{ V}$)"
+      }
+    ],
+    "answer": "A",
+    "solution": "A more negative standard reduction potential corresponds to a greater oxidation potential ($E^\\circ_{\\text{oxi}} = -E^\\circ_{\\text{red}}$) and a stronger reducing agent. Since $\\text{Li}^+/\\text{Li}$ has the most negative $E^\\circ$ ($-3.05\\text{ V}$), $\\text{Li}$ is the strongest reducing agent."
+  },
+  {
+    "id": "ecs-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A galvanic cell is constructed using a $\\text{Ni} \\mid \\text{Ni}^{2+}(1\\text{ M})$ half-cell ($E^\\circ = -0.25\\text{ V}$) and a $\\text{Cu}^{2+}(1\\text{ M}) \\mid \\text{Cu}$ half-cell ($E^\\circ = +0.34\\text{ V}$). What is the standard EMF ($E^\\circ_{\\text{cell}}$) and which electrode acts as the anode?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$+0.09\\text{ V}$, $\\text{Cu}$ is anode"
+      },
+      {
+        "id": "B",
+        "text": "$+0.59\\text{ V}$, $\\text{Ni}$ is anode"
+      },
+      {
+        "id": "C",
+        "text": "$-0.59\\text{ V}$, $\\text{Ni}$ is anode"
+      },
+      {
+        "id": "D",
+        "text": "$+0.59\\text{ V}$, $\\text{Cu}$ is anode"
+      }
+    ],
+    "answer": "B",
+    "solution": "The electrode with the smaller $E^\\circ_{\\text{red}}$ ($\\text{Ni}$ at $-0.25\\text{ V}$) acts as the anode, and $\\text{Cu}$ ($+0.34\\text{ V}$) acts as the cathode. Thus, $$E^\\circ_{\\text{cell}} = E^\\circ_{\\text{cathode}} - E^\\circ_{\\text{anode}} = (+0.34) - (-0.25) = +0.59\\text{ V}.$$"
+  },
+  {
+    "id": "ecs-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following displacement reactions will occur spontaneously in aqueous solution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CuSO}_4(aq) + \\text{Ag}(s) \\rightarrow \\text{Ag}_2\\text{SO}_4 + \\text{Cu}(s)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{ZnSO}_4(aq) + \\text{Cu}(s) \\rightarrow \\text{CuSO}_4(aq) + \\text{Zn}(s)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Cl}_2(g) + 2\\text{KI}(aq) \\rightarrow 2\\text{KCl}(aq) + \\text{I}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{I}_2 + 2\\text{KCl}(aq) \\rightarrow 2\\text{KI}(aq) + \\text{Cl}_2(g)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "A non-metal with a higher standard reduction potential displaces one with a lower reduction potential from its salt solution. Since $E^\\circ_{\\text{Cl}_2/\\text{Cl}^-} = +1.36\\text{ V} > E^\\circ_{\\text{I}_2/\\text{I}^-} = +0.54\\text{ V}$, $\\text{Cl}_2$ displaces $\\text{I}_2$ from $\\text{KI}(aq)$."
+  },
+  {
+    "id": "ecs-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Given $E^\\circ_{\\text{I}_2/2\\text{I}^-} = +0.54\\text{ V}$, $E^\\circ_{\\text{Fe}^{3+}/\\text{Fe}^{2+}} = +0.77\\text{ V}$, and $E^\\circ_{\\text{Sn}^{4+}/\\text{Sn}^{2+}} = +0.10\\text{ V}$, which reaction is spontaneous under standard conditions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Sn}^{4+} + 2\\text{Fe}^{2+} \\rightarrow \\text{Sn}^{2+} + 2\\text{Fe}^{3+}$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\text{Fe}^{2+} + \\text{I}_2 \\rightarrow 2\\text{Fe}^{3+} + 2\\text{I}^-$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Sn}^{4+} + 2\\text{I}^- \\rightarrow \\text{Sn}^{2+} + \\text{I}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Sn}^{2+} + \\text{I}_2 \\rightarrow \\text{Sn}^{4+} + 2\\text{I}^-$"
+      }
+    ],
+    "answer": "D",
+    "solution": "For $\\text{Sn}^{2+} + \\text{I}_2 \\rightarrow \\text{Sn}^{4+} + 2\\text{I}^-$, $\\text{Sn}^{2+}$ is oxidised ($E^\\circ_{\\text{oxi}} = -0.10\\text{ V}$) and $\\text{I}_2$ is reduced ($E^\\circ_{\\text{red}} = +0.54\\text{ V}$). Thus $$E^\\circ_{\\text{cell}} = -0.10 + 0.54 = +0.44\\text{ V} > 0,$$ making it spontaneous. All other options yield negative $E^\\circ_{\\text{cell}}$ values."
+  },
+  {
+    "id": "ecs-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why is $\\text{Co}^{3+}$ unstable in aqueous solution given $E^\\circ_{\\text{Co}^{3+}/\\text{Co}^{2+}} = +1.82\\text{ V}$ and $2\\text{H}_2\\text{O} \\rightarrow \\text{O}_2 + 4\\text{H}^+ + 4e^-$ ($E^\\circ = -1.23\\text{ V}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Co}^{3+}$ spontaneously reduces $\\text{H}^+$ to $\\text{H}_2$ with $E^\\circ_{\\text{cell}} = +1.82\\text{ V}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Co}^{3+}$ spontaneously oxidises water to $\\text{O}_2$ with $E^\\circ_{\\text{cell}} = +0.59\\text{ V}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Co}^{3+}$ spontaneously oxidises water to $\\text{O}_2$ with $E^\\circ_{\\text{cell}} = +6.05\\text{ V}$"
+      },
+      {
+        "id": "D",
+        "text": "Water spontaneously oxidises $\\text{Co}^{2+}$ to $\\text{Co}^{3+}$ with $E^\\circ_{\\text{cell}} = +0.59\\text{ V}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Combining $4(\\text{Co}^{3+} + e^- \\rightarrow \\text{Co}^{2+})$ ($E^\\circ = +1.82\\text{ V}$) with $2\\text{H}_2\\text{O} \\rightarrow \\text{O}_2 + 4\\text{H}^+ + 4e^-$ ($E^\\circ = -1.23\\text{ V}$) gives $$E^\\circ_{\\text{cell}} = 1.82 + (-1.23) = +0.59\\text{ V} > 0.$$ Since $E^\\circ$ is an intensive property, it is not multiplied by 4, and the positive $E^\\circ_{\\text{cell}}$ confirms $\\text{Co}^{3+}$ spontaneously oxidises water."
+  }
+]

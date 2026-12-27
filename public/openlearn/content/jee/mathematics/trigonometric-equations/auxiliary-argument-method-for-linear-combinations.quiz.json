@@ -1,0 +1,158 @@
+[
+  {
+    "id": "aux-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For the trigonometric equation $a\\sin\\theta + b\\cos\\theta = c$ (with $a, b$ not both zero) to have at least one real solution, what condition must $c$ satisfy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$|c| \\le \\sqrt{a^2 + b^2}$"
+      },
+      {
+        "id": "B",
+        "text": "$|c| \\ge \\sqrt{a^2 + b^2}$"
+      },
+      {
+        "id": "C",
+        "text": "$|c| \\le |a| + |b|$"
+      },
+      {
+        "id": "D",
+        "text": "$c^2 = a^2 + b^2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Dividing $a\\sin\\theta + b\\cos\\theta = c$ by $\\sqrt{a^2 + b^2}$ and introducing the auxiliary argument $\\phi$ reduces the equation to $\\sin(\\theta + \\phi) = \\frac{c}{\\sqrt{a^2 + b^2}}$. Since $|\\sin(\\theta + \\phi)| \\le 1$, a real solution exists if and only if $|c| \\le \\sqrt{a^2 + b^2}$."
+  },
+  {
+    "id": "aux-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following equations has NO real solution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3\\sin\\theta + 4\\cos\\theta = 5$"
+      },
+      {
+        "id": "B",
+        "text": "$5\\sin\\theta + 2\\cos\\theta = 5$"
+      },
+      {
+        "id": "C",
+        "text": "$\\cos\\theta + \\sqrt{3}\\sin\\theta = \\sqrt{3}$"
+      },
+      {
+        "id": "D",
+        "text": "$3\\sin\\theta - 4\\cos\\theta = 6$"
+      }
+    ],
+    "answer": "D",
+    "solution": "For $3\\sin\\theta - 4\\cos\\theta = 6$, we have $\\sqrt{3^2 + (-4)^2} = 5$. Since $|6| > 5$, the solvability condition $|c| \\le \\sqrt{a^2 + b^2}$ fails, so there is no real solution."
+  },
+  {
+    "id": "aux-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the general solution of $\\cos x + \\sqrt{3}\\sin x = \\sqrt{3}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x = n\\pi + (-1)^n\\frac{\\pi}{3} - \\frac{\\pi}{6}, \\; n \\in I$"
+      },
+      {
+        "id": "B",
+        "text": "$x = n\\pi + (-1)^n\\frac{\\pi}{6} - \\frac{\\pi}{3}, \\; n \\in I$"
+      },
+      {
+        "id": "C",
+        "text": "$x = 2n\\pi \\pm \\frac{\\pi}{3}, \\; n \\in I$"
+      },
+      {
+        "id": "D",
+        "text": "$x = n\\pi + \\frac{\\pi}{6}, \\; n \\in I$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Dividing $\\sqrt{3}\\sin x + \\cos x = \\sqrt{3}$ by $\\sqrt{(\\sqrt{3})^2 + 1^2} = 2$ gives $\\frac{\\sqrt{3}}{2}\\sin x + \\frac{1}{2}\\cos x = \\frac{\\sqrt{3}}{2}$, which simplifies to $\\sin\\left(x + \\frac{\\pi}{6}\\right) = \\sin\\frac{\\pi}{3}$. Thus $x + \\frac{\\pi}{6} = n\\pi + (-1)^n\\frac{\\pi}{3}$, giving $x = n\\pi + (-1)^n\\frac{\\pi}{3} - \\frac{\\pi}{6}$ for $n \\in I$."
+  },
+  {
+    "id": "aux-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $a > 0$ and we rewrite $a\\sin\\theta + b\\cos\\theta = c$ as $\\sin(\\theta + \\phi) = \\frac{c}{\\sqrt{a^2 + b^2}}$, which definition of the auxiliary argument $\\phi$ is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\cos\\phi = \\frac{b}{\\sqrt{a^2+b^2}}, \\; \\sin\\phi = \\frac{a}{\\sqrt{a^2+b^2}}, \\; \\phi = \\tan^{-1}\\left(\\frac{a}{b}\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\cos\\phi = \\frac{a}{\\sqrt{a^2+b^2}}, \\; \\sin\\phi = \\frac{b}{\\sqrt{a^2+b^2}}, \\; \\phi = \\tan^{-1}\\left(\\frac{b}{a}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\cos\\phi = \\frac{a}{b}, \\; \\sin\\phi = \\frac{b}{a}, \\; \\phi = \\tan^{-1}\\left(\\frac{b}{a}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\cos\\phi = \\frac{c}{\\sqrt{a^2+b^2}}, \\; \\sin\\phi = \\frac{b}{\\sqrt{a^2+b^2}}, \\; \\phi = \\tan^{-1}\\left(\\frac{c}{a}\\right)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "To match $\\sin\\theta\\cos\\phi + \\cos\\theta\\sin\\phi = \\sin(\\theta + \\phi)$, we must set $\\cos\\phi = \\frac{a}{\\sqrt{a^2+b^2}}$ and $\\sin\\phi = \\frac{b}{\\sqrt{a^2+b^2}}$, so $\\tan\\phi = \\frac{b}{a}$ and $\\phi = \\tan^{-1}\\left(\\frac{b}{a}\\right)$ for $a > 0$."
+  },
+  {
+    "id": "aux-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Find the number of distinct solutions of $\\sec x + \\tan x = \\sqrt{3}$ in the interval $0 \\le x \\le 3\\pi$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$3$"
+      },
+      {
+        "id": "D",
+        "text": "$4$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Excluding $\\cos x = 0$ ($x \\neq \\frac{\\pi}{2}, \\frac{3\\pi}{2}, \\frac{5\\pi}{2}$), multiply by $\\cos x$ to get $\\sqrt{3}\\cos x - \\sin x = 1$. Dividing by $2$ yields $\\cos\\left(x + \\frac{\\pi}{6}\\right) = \\frac{1}{2}$, so $x + \\frac{\\pi}{6} = 2n\\pi \\pm \\frac{\\pi}{3}$. The $+$ branch gives $x = \\frac{\\pi}{6}, \\frac{13\\pi}{6}$ in $[0, 3\\pi]$, while the $-$ branch gives $x = \\frac{3\\pi}{2}$, which is rejected because $\\sec x$ and $\\tan x$ are undefined there. Thus there are $2$ distinct solutions."
+  },
+  {
+    "id": "aux-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The general solution of $5\\sin\\theta + 2\\cos\\theta = 5$ is $\\theta = 2n\\pi + \\frac{\\pi}{2}$ or $\\theta = 2n\\pi + 2\\alpha$ ($n \\in I$), where $\\alpha$ equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\tan^{-1}\\left(\\frac{5}{2}\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\tan^{-1}\\left(\\frac{2}{5}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\tan^{-1}\\left(\\frac{3}{7}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\tan^{-1}\\left(\\frac{7}{3}\\right)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Dividing by $\\sqrt{29}$ and setting $\\sin\\phi = \\frac{5}{\\sqrt{29}}$, $\\cos\\phi = \\frac{2}{\\sqrt{29}}$ ($\\phi = \\tan^{-1}\\frac{5}{2}$) gives $\\cos(\\theta - \\phi) = \\sin\\phi = \\cos\\left(\\frac{\\pi}{2} - \\phi\\right)$. Thus $\\theta = 2n\\pi + \\frac{\\pi}{2}$ or $\\theta = 2n\\pi - \\frac{\\pi}{2} + 2\\phi = 2n\\pi + 2\\left(\\tan^{-1}\\frac{5}{2} - \\tan^{-1}1\\right) = 2n\\pi + 2\\tan^{-1}\\left(\\frac{\\frac{5}{2} - 1}{1 + \\frac{5}{2}}\\right) = 2n\\pi + 2\\tan^{-1}\\left(\\frac{3}{7}\\right)$."
+  }
+]

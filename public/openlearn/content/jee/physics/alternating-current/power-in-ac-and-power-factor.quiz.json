@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pwr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the average power dissipated over one complete cycle in a pure capacitive AC circuit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$V_{\\text{rms}} I_{\\text{rms}}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{2} V_0 I_0$"
+      },
+      {
+        "id": "C",
+        "text": "$0$"
+      },
+      {
+        "id": "D",
+        "text": "$V_0 I_0$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In a pure capacitor, the phase difference between voltage and current is $\\phi = -\\frac{\\pi}{2}$. Therefore, the power factor is $\\cos\\left(-\\frac{\\pi}{2}\\right) = 0$, giving $P_{\\text{av}} = V_{\\text{rms}} I_{\\text{rms}} \\cos\\phi = 0$."
+  },
+  {
+    "id": "pwr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following statements about average power $P_{\\text{av}}$ and rms (apparent) power $P_{\\text{rms}}$ in an AC circuit is always true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$P_{\\text{av}} \\le P_{\\text{rms}}$"
+      },
+      {
+        "id": "B",
+        "text": "$P_{\\text{av}} > P_{\\text{rms}}$"
+      },
+      {
+        "id": "C",
+        "text": "$P_{\\text{av}} = P_{\\text{rms}}$ for all circuits"
+      },
+      {
+        "id": "D",
+        "text": "The power factor can exceed $1$ at resonance"
+      }
+    ],
+    "answer": "A",
+    "solution": "Since $P_{\\text{av}} = P_{\\text{rms}} \\cos\\phi$ and the power factor $\\cos\\phi$ varies from $0$ to $1$, the average power can never exceed the rms power: $P_{\\text{av}} \\le P_{\\text{rms}}$."
+  },
+  {
+    "id": "pwr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An AC circuit connected to a $220\\text{ V}$ rms supply draws a current of $5\\text{ A}$ and consumes $660\\text{ W}$ of average power. What is the wattless current in the circuit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3\\text{ A}$"
+      },
+      {
+        "id": "B",
+        "text": "$4\\text{ A}$"
+      },
+      {
+        "id": "C",
+        "text": "$2.5\\text{ A}$"
+      },
+      {
+        "id": "D",
+        "text": "$5\\text{ A}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Apparent power is $P_{\\text{rms}} = 220 \\times 5 = 1100\\text{ W}$. Thus $\\cos\\phi = \\frac{660}{1100} = 0.6$. Then $\\sin\\phi = \\sqrt{1 - (0.6)^2} = 0.8$, so the wattless current is $I_{\\text{rms}} \\sin\\phi = 5 \\times 0.8 = 4\\text{ A}$."
+  },
+  {
+    "id": "pwr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In an AC circuit, the voltage and current are given by $V = 200 \\sin(100t)\\text{ V}$ and $I = 4 \\sin\\left(100t + \\frac{\\pi}{3}\\right)\\text{ A}$. What is the average power dissipated and the nature of the power factor?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$200\\text{ W}$, leading"
+      },
+      {
+        "id": "B",
+        "text": "$200\\text{ W}$, lagging"
+      },
+      {
+        "id": "C",
+        "text": "$400\\text{ W}$, leading"
+      },
+      {
+        "id": "D",
+        "text": "$200\\sqrt{3}\\text{ W}$, lagging"
+      }
+    ],
+    "answer": "A",
+    "solution": "Here $V_0 = 200\\text{ V}$, $I_0 = 4\\text{ A}$, and current leads voltage by $\\frac{\\pi}{3}$ ($\\phi = -\\frac{\\pi}{3}$, so the power factor is leading). The average power is $P_{\\text{av}} = \\frac{V_0 I_0 \\cos\\phi}{2} = \\frac{200 \\times 4 \\times \\cos(60^\\circ)}{2} = \\frac{800 \\times 0.5}{2} = 200\\text{ W}$."
+  },
+  {
+    "id": "pwr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A series RL circuit has $R = 300\\ \\Omega$ and inductive reactance $X_L = 400\\ \\Omega$ connected to a $100\\text{ V}$ rms AC source. What is the average power dissipated in the circuit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$20\\text{ W}$"
+      },
+      {
+        "id": "B",
+        "text": "$16\\text{ W}$"
+      },
+      {
+        "id": "C",
+        "text": "$12\\text{ W}$"
+      },
+      {
+        "id": "D",
+        "text": "$8\\text{ W}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The impedance is $Z = \\sqrt{R^2 + X_L^2} = \\sqrt{300^2 + 400^2} = 500\\ \\Omega$. The rms current is $I_{\\text{rms}} = \\frac{100}{500} = 0.2\\text{ A}$, and the power factor is $\\cos\\phi = \\frac{R}{Z} = \\frac{300}{500} = 0.6$. Therefore, $P_{\\text{av}} = V_{\\text{rms}} I_{\\text{rms}} \\cos\\phi = 100 \\times 0.2 \\times 0.6 = 12\\text{ W}$."
+  },
+  {
+    "id": "pwr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A coil has a power factor of $\\frac{1}{\\sqrt{2}}$ at an AC frequency $f$. If the frequency is doubled to $2f$, what will be its new power factor?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{\\sqrt{5}}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2}{\\sqrt{5}}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{\\sqrt{3}}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At frequency $f$, $\\cos\\phi = \\frac{R}{\\sqrt{R^2 + X_L^2}} = \\frac{1}{\\sqrt{2}}$, which implies $X_L = R$. When the frequency is doubled to $2f$, the inductive reactance doubles to $X_L' = 2X_L = 2R$. The new impedance is $Z' = \\sqrt{R^2 + (2R)^2} = \\sqrt{5}R$, so the new power factor is $\\cos\\phi' = \\frac{R}{Z'} = \\frac{1}{\\sqrt{5}}$."
+  }
+]

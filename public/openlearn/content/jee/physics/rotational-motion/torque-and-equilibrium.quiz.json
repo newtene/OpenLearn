@@ -1,0 +1,158 @@
+[
+  {
+    "id": "teq-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A force $\\vec{F}$ acts on a rigid body such that its line of action intersects the axis of rotation $AB$. What is the torque of $\\vec{F}$ about the axis $AB$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$r F$"
+      },
+      {
+        "id": "C",
+        "text": "$F \\cdot OS$"
+      },
+      {
+        "id": "D",
+        "text": "$r F \\cos\\theta$"
+      }
+    ],
+    "answer": "A",
+    "solution": "When the line of action of $\\vec{F}$ intersects the axis of rotation $AB$ at a point $O$, the position vector $\\vec{r}$ from $O$ to the point of application and the force $\\vec{F}$ are collinear, so $\\vec{\\tau}_O = \\vec{r} \\times \\vec{F} = 0$. Therefore, its component along $AB$ is also $0$."
+  },
+  {
+    "id": "teq-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Two equal and opposite parallel forces of magnitude $F$ act on a rigid body with a perpendicular distance $d$ between their lines of action. Which statement is true about the torque of this force couple?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is zero about the midpoint between the two forces."
+      },
+      {
+        "id": "B",
+        "text": "It equals $Fd$ only about a point lying between the two forces."
+      },
+      {
+        "id": "C",
+        "text": "It equals $Fd$ and is independent of the choice of reference point."
+      },
+      {
+        "id": "D",
+        "text": "It produces a net linear acceleration of $2F/m$."
+      }
+    ],
+    "answer": "C",
+    "solution": "A force couple has $\\vec{F}_{\\text{net}} = 0$, so it produces no linear acceleration. Because the net force is zero, the net torque $\\tau = Fd$ is identical about every reference point."
+  },
+  {
+    "id": "teq-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A uniform rod of length $\\ell$ and mass $m$ is suspended horizontally from a ceiling by two vertical strings attached at one end $A$ and at a point $B$ located at distance $\\frac{3\\ell}{4}$ from $A$. What are the tensions $T_A$ and $T_B$ in the two strings?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$T_A = \\frac{mg}{2},\\; T_B = \\frac{mg}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$T_A = \\frac{mg}{3},\\; T_B = \\frac{2mg}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$T_A = \\frac{2mg}{3},\\; T_B = \\frac{mg}{3}$"
+      },
+      {
+        "id": "D",
+        "text": "$T_A = \\frac{mg}{4},\\; T_B = \\frac{3mg}{4}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For translational equilibrium, $T_A + T_B = mg$. Taking torque about $A$ gives $T_B \\left(\\frac{3\\ell}{4}\\right) = mg \\left(\\frac{\\ell}{2}\\right)$, so $T_B = \\frac{2mg}{3}$ and $T_A = mg - T_B = \\frac{mg}{3}$."
+  },
+  {
+    "id": "teq-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A uniform rectangular block of mass $m$, width $a$, and height $b$ rests on a rough horizontal surface with coefficient of friction $\\mu$. A horizontal force $F$ is applied at its center of mass. Under what condition will the block slide before toppling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\mu < \\frac{a}{b}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\mu > \\frac{a}{b}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\mu < \\frac{a}{2b}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\mu > \\frac{2a}{b}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The maximum force before toppling (assuming no sliding) is $F_{\\max} = mg\\frac{a}{b}$. Limiting friction is $f_{\\text{limiting}} = \\mu mg$. The block slides before toppling if $F_{\\max} > f_{\\text{limiting}}$, which gives $mg\\frac{a}{b} > \\mu mg \\implies \\mu < \\frac{a}{b}$."
+  },
+  {
+    "id": "teq-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A uniform cylinder of radius $r = 15\\text{ cm}$ and height $h = 60\\text{ cm}$ rests with its circular face on a rough inclined plane whose angle $\\theta$ is gradually increased. What is the minimum value of the coefficient of friction $\\mu$ for the cylinder to topple before sliding?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.25$"
+      },
+      {
+        "id": "B",
+        "text": "$0.50$"
+      },
+      {
+        "id": "C",
+        "text": "$0.75$"
+      },
+      {
+        "id": "D",
+        "text": "$1.00$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The cylinder slides when $\\tan\\theta > \\mu$ and topples when $\\tan\\theta > \\frac{2r}{h}$. For toppling to occur before sliding, $\\mu > \\frac{2r}{h} = \\frac{2(15\\text{ cm})}{60\\text{ cm}} = 0.50$."
+  },
+  {
+    "id": "teq-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A uniform block of mass $M$, width $a$, and height $b$ rests on a rough floor. A horizontal force $F$ is applied at the top-right corner of the block. Assuming no sliding, what is the ratio of the minimum force needed to topple the block when pulled at the top corner to the maximum force before toppling when pulled at the center of mass?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1 : 1$"
+      },
+      {
+        "id": "B",
+        "text": "$1 : 2$"
+      },
+      {
+        "id": "C",
+        "text": "$2 : 1$"
+      },
+      {
+        "id": "D",
+        "text": "$a : b$"
+      }
+    ],
+    "answer": "B",
+    "solution": "When pulled at the top-right corner, taking torque about the bottom-right edge gives $F_{\\min} b = Mg\\frac{a}{2} \\implies F_{\\min} = \\frac{Mga}{2b}$. When pulled at the center of mass, the toppling threshold is $F_{\\max} = \\frac{Mga}{b}$. Thus, the ratio is $\\frac{F_{\\min}}{F_{\\max}} = \\frac{1}{2}$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pwp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to Ostwald's dilution law, when is the approximation $\\alpha = \\sqrt{K_a / C}$ valid for a monoprotic weak acid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only when $\\alpha < 0.1$ (less than $10\\%$ dissociated)"
+      },
+      {
+        "id": "B",
+        "text": "Only when $\\alpha > 0.5$ (more than $50\\%$ dissociated)"
+      },
+      {
+        "id": "C",
+        "text": "At infinite dilution where $\\alpha$ approaches $1$"
+      },
+      {
+        "id": "D",
+        "text": "Only when $C < 10^{-6}\\text{ M}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The approximation $1 - \\alpha \\approx 1$ in $K_a = \\frac{C\\alpha^2}{1 - \\alpha}$ is valid when $\\alpha < 0.1$ ($10\\%$). At very low concentrations or infinite dilution, $\\alpha$ approaches $1$ and the exact quadratic must be used."
+  },
+  {
+    "id": "pwp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the degree of dissociation $\\alpha$ of $0.05\\text{ M NH}_4\\text{OH}$ at $25^\\circ\\text{C}$ if the solution has $\\text{pH} = 10$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2 \\times 10^{-2}$ ($2\\%$)"
+      },
+      {
+        "id": "B",
+        "text": "$2 \\times 10^{-3}$ ($0.2\\%$)"
+      },
+      {
+        "id": "C",
+        "text": "$5 \\times 10^{-3}$ ($0.5\\%$)"
+      },
+      {
+        "id": "D",
+        "text": "$1 \\times 10^{-4}$ ($0.01\\%$)"
+      }
+    ],
+    "answer": "B",
+    "solution": "At $\\text{pH} = 10$, $[\\text{H}^+] = 10^{-10}\\text{ M}$, so $[\\text{OH}^-] = \\frac{10^{-14}}{10^{-10}} = 10^{-4}\\text{ M}$. Since $[\\text{OH}^-] = C\\alpha$, we get $\\alpha = \\frac{10^{-4}}{0.05} = 2 \\times 10^{-3}$ ($0.2\\%$)."
+  },
+  {
+    "id": "pwp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A $0.1\\text{ M}$ solution of acetic acid has a degree of dissociation $\\alpha = 1.32 \\times 10^{-2}$. Which expression gives its exact $K_a$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{0.1 \\times (0.0132)^2}{1 - 0.0132} = 1.76 \\times 10^{-5}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{(0.0132)^2}{0.1} = 1.74 \\times 10^{-3}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.1 \\times 0.0132 = 1.32 \\times 10^{-3}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{0.1 \\times 0.0132}{1 - 0.0132} = 1.34 \\times 10^{-3}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using Ostwald's dilution law $K_a = \\frac{C\\alpha^2}{1 - \\alpha}$ with $C = 0.1\\text{ M}$ and $\\alpha = 0.0132$ gives $K_a = \\frac{0.1 \\times (0.0132)^2}{1 - 0.0132} = 1.76 \\times 10^{-5}$."
+  },
+  {
+    "id": "pwp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two monoprotic weak acids $\\text{HA}_1$ ($K_{a1} = 2 \\times 10^{-4}$, $C_1 = 0.01\\text{ M}$) and $\\text{HA}_2$ ($K_{a2} = 2 \\times 10^{-5}$, $C_2 = 0.1\\text{ M}$) are present together in a solution. What is $[\\text{H}^+]$ in the mixture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1 \\times 10^{-3}\\text{ M}$"
+      },
+      {
+        "id": "B",
+        "text": "$2 \\times 10^{-3}\\text{ M}$"
+      },
+      {
+        "id": "C",
+        "text": "$4 \\times 10^{-3}\\text{ M}$"
+      },
+      {
+        "id": "D",
+        "text": "$2 \\times 10^{-6}\\text{ M}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $[\\text{H}^+] = \\sqrt{K_{a1}C_1 + K_{a2}C_2} = \\sqrt{(2 \\times 10^{-4} \\times 0.01) + (2 \\times 10^{-5} \\times 0.1)} = \\sqrt{2 \\times 10^{-6} + 2 \\times 10^{-6}} = \\sqrt{4 \\times 10^{-6}} = 2 \\times 10^{-3}\\text{ M}$."
+  },
+  {
+    "id": "pwp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a solution that is $0.1\\text{ M HCl}$ and $0.1\\text{ M H}_2\\text{S}$ ($K_{a1} = 10^{-7}$, $K_{a2} = 10^{-14}$), what is $[\\text{S}^{2-}]$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10^{-14}\\text{ M}$"
+      },
+      {
+        "id": "B",
+        "text": "$10^{-18}\\text{ M}$"
+      },
+      {
+        "id": "C",
+        "text": "$10^{-20}\\text{ M}$"
+      },
+      {
+        "id": "D",
+        "text": "$10^{-21}\\text{ M}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "With $[\\text{H}^+] = 0.1\\text{ M}$ from $\\text{HCl}$, $K_{a1} = \\alpha_1 \\times 10^{-1} \\implies \\alpha_1 = 10^{-6}$ and $K_{a2} = 0.1\\alpha_2 \\implies \\alpha_2 = 10^{-13}$. Thus $[\\text{S}^{2-}] = C\\alpha_1\\alpha_2 = 0.1 \\times 10^{-6} \\times 10^{-13} = 10^{-20}\\text{ M}$."
+  },
+  {
+    "id": "pwp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For a diprotic weak acid $\\text{H}_2\\text{A}$ of concentration $c$ with first and second degrees of ionization $\\alpha_1$ and $\\alpha_2$, which expression represents the exact total hydronium ion concentration $[\\text{H}_3\\text{O}^+]_T$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$c\\alpha_1 + c\\alpha_2$"
+      },
+      {
+        "id": "B",
+        "text": "$c\\alpha_1 + c\\alpha_1\\alpha_2$"
+      },
+      {
+        "id": "C",
+        "text": "$c\\alpha_1(1 - \\alpha_2)$"
+      },
+      {
+        "id": "D",
+        "text": "$c(1 - \\alpha_1) + c\\alpha_1\\alpha_2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Step I produces $c\\alpha_1$ of $\\text{H}_3\\text{O}^+$, and Step II ionizes a fraction $\\alpha_2$ of the resulting $c\\alpha_1$ of $\\text{HA}^-$ to produce an additional $c\\alpha_1\\alpha_2$ of $\\text{H}_3\\text{O}^+$, giving $[\\text{H}_3\\text{O}^+]_T = c\\alpha_1 + c\\alpha_1\\alpha_2$."
+  }
+]

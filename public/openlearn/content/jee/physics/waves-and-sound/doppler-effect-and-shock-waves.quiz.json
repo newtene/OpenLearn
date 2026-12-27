@@ -1,0 +1,158 @@
+[
+  {
+    "id": "des-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A source of sound emitting frequency $f$ moves toward a stationary observer with speed $v_s$, while the speed of sound in air is $v$. What is the apparent wavelength $\\lambda'$ of the waves reaching the observer?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{v}{f}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{v - v_s}{f}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{v + v_s}{f}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{v - v_s}{v}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In $1\\text{ s}$, the source emits $f$ waves and advances a distance $v_s$ toward the observer, compressing those $f$ waves into a distance $(v - v_s)$. Therefore, $\\lambda' = \\frac{v - v_s}{f}$."
+  },
+  {
+    "id": "des-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A supersonic aircraft travels at a speed $v_s = 2v$, where $v$ is the speed of sound. What is the half-angle $\\theta$ of the conical shock wavefront?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$15^\\circ$"
+      },
+      {
+        "id": "B",
+        "text": "$30^\\circ$"
+      },
+      {
+        "id": "C",
+        "text": "$45^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "$60^\\circ$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The Mach number is $v_s / v = 2$. The half-angle of the shock-wave cone is $\\theta = \\sin^{-1}(v/v_s) = \\sin^{-1}(1/2) = 30^\\circ$."
+  },
+  {
+    "id": "des-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In which of the following situations is there NO Doppler shift ($f' = f$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Source and observer both move toward each other with equal speed $u$"
+      },
+      {
+        "id": "B",
+        "text": "Source moves in a circle at uniform speed with the observer at the center"
+      },
+      {
+        "id": "C",
+        "text": "Source is stationary and observer moves away at speed $u$"
+      },
+      {
+        "id": "D",
+        "text": "Source moves toward a stationary observer while wind blows from source to observer"
+      }
+    ],
+    "answer": "B",
+    "solution": "When one object is at the center of a circle and the other moves on the circumference, the velocity is perpendicular to the radius (line of sight), so $u\\cos 90^\\circ = 0$ and $f' = f$."
+  },
+  {
+    "id": "des-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A train approaches a stationary listener at constant speed $v_s$ along a straight track. Compared to when the train is $1\\text{ km}$ away, how do the apparent frequency $f'$ and sound intensity $I$ compare when the train is $10\\text{ m}$ away?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both $f'$ and $I$ are greater at $10\\text{ m}$"
+      },
+      {
+        "id": "B",
+        "text": "$f'$ is the same at both distances, while $I$ is greater at $10\\text{ m}$"
+      },
+      {
+        "id": "C",
+        "text": "$f'$ is greater at $10\\text{ m}$, while $I$ is the same"
+      },
+      {
+        "id": "D",
+        "text": "Both $f'$ and $I$ remain constant"
+      }
+    ],
+    "answer": "B",
+    "solution": "The Doppler shift $f' = f\\frac{v}{v - v_s}$ depends only on the velocities of the source and observer, not on the distance between them. Intensity, however, increases as $I \\propto 1/r^2$."
+  },
+  {
+    "id": "des-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A band playing frequency $f$ moves toward a wall at speed $v_B$, and a motorist follows the band at speed $v_m$. If $v$ is the speed of sound, what is the beat frequency heard by the motorist between the direct sound and the wall-reflected sound?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{2f v_B (v + v_m)}{v^2 - v_B^2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2f v_m (v + v_B)}{v^2 - v_m^2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{f (v_B + v_m)}{v - v_B}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2f v_B (v - v_m)}{v^2 - v_B^2}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The direct sound frequency is $f_1 = f\\frac{v + v_m}{v + v_B}$. The reflected sound frequency is $f_2 = f\\frac{v + v_m}{v - v_B}$. Their difference is $\\Delta f = f_2 - f_1 = f(v + v_m)\\left(\\frac{1}{v - v_B} - \\frac{1}{v + v_B}\\right) = \\frac{2f v_B (v + v_m)}{v^2 - v_B^2}$."
+  },
+  {
+    "id": "des-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A train approaching a hill at $40\\text{ km/hr}$ sounds a whistle of $580\\text{ Hz}$ when $1\\text{ km}$ from the hill. A wind of $40\\text{ km/hr}$ blows in the direction of the train's motion, and the speed of sound in still air is $1200\\text{ km/hr}$. What is the frequency of the echo heard by the train driver?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$580\\text{ Hz}$"
+      },
+      {
+        "id": "B",
+        "text": "$599.3\\text{ Hz}$"
+      },
+      {
+        "id": "C",
+        "text": "$620\\text{ Hz}$"
+      },
+      {
+        "id": "D",
+        "text": "$640\\text{ Hz}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Toward the hill, wind adds to sound speed ($v + w = 1240\\text{ km/hr}$), so the hill receives $f_A = 580\\left(\\frac{1240}{1240 - 40}\\right) = 580\\left(\\frac{1240}{1200}\\right) \\approx 599.33\\text{ Hz}$. On the return leg, sound travels against the wind ($v - w = 1160\\text{ km/hr}$), so the driver approaching at $40\\text{ km/hr}$ hears $f_2 = f_A\\left(\\frac{1160 + 40}{1160}\\right) = 580\\left(\\frac{1240}{1160}\\right) = 620\\text{ Hz}$."
+  }
+]

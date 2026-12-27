@@ -1,0 +1,158 @@
+[
+  {
+    "id": "mfl-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the SI unit of magnetic flux?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tesla"
+      },
+      {
+        "id": "B",
+        "text": "Weber"
+      },
+      {
+        "id": "C",
+        "text": "Volt"
+      },
+      {
+        "id": "D",
+        "text": "Henry"
+      }
+    ],
+    "answer": "B",
+    "solution": "The SI unit of magnetic flux is the Weber ($\\text{Wb}$), where $1\\text{ Wb} = 1\\text{ T}\\cdot\\text{m}^2$."
+  },
+  {
+    "id": "mfl-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A flat coil of area $A$ is placed in a constant uniform magnetic field $B$ such that the magnetic field is parallel to the plane of the coil. What are the magnetic flux $\\phi$ through the coil and the induced emf $E$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\phi = BA$, $E = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\phi = 0$, $E = BA$"
+      },
+      {
+        "id": "C",
+        "text": "$\\phi = 0$, $E = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$\\phi = BA$, $E = BA$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since the magnetic field is parallel to the plane of the coil, the area vector $\\vec{A}$ is perpendicular to $\\vec{B}$ ($\\theta = 90^\\circ$). Thus $\\phi = BA\\cos 90^\\circ = 0$ at all times, which gives $E = -\\frac{d\\phi}{dt} = 0$."
+  },
+  {
+    "id": "mfl-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A coil of area $2\\text{ m}^2$ and resistance $5\\ \\Omega$ is placed with its plane perpendicular to a magnetic field pointing out of the page. If the magnetic field decreases at a rate of $10\\text{ T/s}$, what is the magnitude and direction of the induced current?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4\\text{ A}$, anticlockwise"
+      },
+      {
+        "id": "B",
+        "text": "$4\\text{ A}$, clockwise"
+      },
+      {
+        "id": "C",
+        "text": "$20\\text{ A}$, anticlockwise"
+      },
+      {
+        "id": "D",
+        "text": "$2\\text{ A}$, clockwise"
+      }
+    ],
+    "answer": "A",
+    "solution": "The magnitude of the induced emf is $|E| = A\\left|\\frac{dB}{dt}\\right| = 2 \\times 10 = 20\\text{ V}$, so the current is $i = \\frac{20}{5} = 4\\text{ A}$. Because the outward magnetic field is decreasing, Lenz's law states that the induced current must produce an outward magnetic field to oppose the decrease, which corresponds to an anticlockwise current."
+  },
+  {
+    "id": "mfl-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A bar magnet is given an initial velocity toward a stationary conducting ring and then released, with its north pole approaching the ring. Why does the magnet slow down?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The ring induces a south pole on its near face, pulling the magnet backward"
+      },
+      {
+        "id": "B",
+        "text": "The induced current produces heat in the ring, which must come from a decrease in the magnet's kinetic energy"
+      },
+      {
+        "id": "C",
+        "text": "The magnetic flux through the ring decreases as the magnet approaches"
+      },
+      {
+        "id": "D",
+        "text": "A constant magnetic field always exerts a drag force on moving conductors"
+      }
+    ],
+    "answer": "B",
+    "solution": "By Lenz's law, the near face of the ring acts like a north pole to oppose the magnet's approach, exerting a repulsive force. Because the induced current produces heat in the ring, conservation of energy requires an equal decrease in the magnet's kinetic energy, so the magnet slows down."
+  },
+  {
+    "id": "mfl-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A long straight wire carries a constant upward current $i$. Two coplanar rectangular loops lie to the right of the wire: loop (i) moves upward parallel to the wire, and loop (ii) moves to the right directly away from the wire. What is true about the induced currents in the two loops?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Loop (i) has a clockwise current; loop (ii) has no current"
+      },
+      {
+        "id": "B",
+        "text": "Loop (i) has no current; loop (ii) has an anticlockwise current"
+      },
+      {
+        "id": "C",
+        "text": "Loop (i) has no current; loop (ii) has a clockwise current"
+      },
+      {
+        "id": "D",
+        "text": "Both loops have clockwise currents"
+      }
+    ],
+    "answer": "C",
+    "solution": "To the right of the upward current-carrying wire, the magnetic field is directed into the page and weakens with distance. Loop (i) moves parallel to the wire at a constant distance, so its flux does not change and no emf is induced. Loop (ii) moves away into a weaker field, so its inward flux decreases; to oppose this decrease, the induced current produces an inward magnetic field, which requires a clockwise current."
+  },
+  {
+    "id": "mfl-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A circular loop of area $0.4\\text{ m}^2$ is placed in a uniform magnetic field of $5\\text{ T}$ such that the plane of the loop makes an angle of $30^\\circ$ with the magnetic field. If the magnetic field is suddenly reduced to zero in $0.1\\text{ s}$ at a uniform rate, what is the magnitude of the induced emf?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10\\text{ V}$"
+      },
+      {
+        "id": "B",
+        "text": "$10\\sqrt{3}\\text{ V}$"
+      },
+      {
+        "id": "C",
+        "text": "$20\\text{ V}$"
+      },
+      {
+        "id": "D",
+        "text": "$20\\sqrt{3}\\text{ V}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The plane of the loop makes an angle of $30^\\circ$ with $\\vec{B}$, so the area vector $\\vec{A}$ makes an angle $\\theta = 90^\\circ - 30^\\circ = 60^\\circ$ with $\\vec{B}$. The initial flux is $\\phi_i = BA\\cos 60^\\circ = 5 \\times 0.4 \\times \\frac{1}{2} = 1\\text{ Wb}$. Since $\\phi_f = 0$, the magnitude of the induced emf is $|E| = \\left|\\frac{\\Delta\\phi}{\\Delta t}\\right| = \\frac{1}{0.1} = 10\\text{ V}$."
+  }
+]

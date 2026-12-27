@@ -1,0 +1,158 @@
+[
+  {
+    "id": "aapp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which reagent is used with heating to prepare an acid anhydride directly by dehydrating two molecules of a carboxylic acid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{P}_2\\text{O}_5$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{NaOH} + \\text{CaO}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{KMnO}_4 / \\text{H}^+$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{SOCl}_2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Heating two molecules of a carboxylic acid with $\\text{P}_2\\text{O}_5$ removes a molecule of $\\text{H}_2\\text{O}$ to form the acid anhydride: $2\\,\\text{RCOOH} \\xrightarrow{\\text{P}_2\\text{O}_5, \\Delta} (\\text{RCO})_2\\text{O} + \\text{H}_2\\text{O}$."
+  },
+  {
+    "id": "aapp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Hydrolysis of an acid anhydride $(\\text{RCO})_2\\text{O}$ with neutral water ($\\text{H}_2\\text{O}$) produces:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Two molecules of carboxylic acid ($2\\,\\text{RCOOH}$)"
+      },
+      {
+        "id": "B",
+        "text": "One ester and one alcohol"
+      },
+      {
+        "id": "C",
+        "text": "Two molecules of aldehyde"
+      },
+      {
+        "id": "D",
+        "text": "One amide and one carboxylic acid"
+      }
+    ],
+    "answer": "A",
+    "solution": "Adding water to $(\\text{RCO})_2\\text{O}$ reverses the dehydration process and yields two molecules of carboxylic acid: $(\\text{RCO})_2\\text{O} + \\text{H}_2\\text{O} \\rightarrow 2\\,\\text{RCOOH}$."
+  },
+  {
+    "id": "aapp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the reaction $2\\,\\text{RCOONa} + \\text{RCOCl} \\rightarrow \\text{R–CO–O–CO–R} + \\text{NaCl}$, what role does the carboxylate ion play?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It acts as a nucleophile attacking the acyl carbon of the acyl chloride"
+      },
+      {
+        "id": "B",
+        "text": "It acts as an electrophile attacked by chloride ion"
+      },
+      {
+        "id": "C",
+        "text": "It acts as a dehydrating agent removing water"
+      },
+      {
+        "id": "D",
+        "text": "It acts as an oxidizing agent"
+      }
+    ],
+    "answer": "A",
+    "solution": "The carboxylate ion ($\\text{RCOO}^-$) acts as a nucleophile and carries out a nucleophilic acyl substitution at the carbonyl carbon of the acyl chloride, displacing $\\text{Cl}^-$."
+  },
+  {
+    "id": "aapp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Heating phthalic acid at $230^\\circ\\text{C}$ yields phthalic anhydride. What is the ring size of the newly formed anhydride ring?",
+    "options": [
+      {
+        "id": "A",
+        "text": "4-membered ring"
+      },
+      {
+        "id": "B",
+        "text": "5-membered ring"
+      },
+      {
+        "id": "C",
+        "text": "6-membered ring"
+      },
+      {
+        "id": "D",
+        "text": "7-membered ring"
+      }
+    ],
+    "answer": "B",
+    "solution": "Phthalic acid (benzene-1,2-dicarboxylic acid) undergoes intramolecular dehydration at $230^\\circ\\text{C}$ to form phthalic anhydride, which contains a 5-membered cyclic anhydride ring fused to the benzene ring."
+  },
+  {
+    "id": "aapp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why are acid anhydrides less vigorous acylating agents than the corresponding acyl chlorides?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{RCOO}^-$ is a stronger base and poorer leaving group than $\\text{Cl}^-$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{RCOO}^-$ is a weaker base and better leaving group than $\\text{Cl}^-$"
+      },
+      {
+        "id": "C",
+        "text": "Acid anhydrides lack a carbonyl group"
+      },
+      {
+        "id": "D",
+        "text": "Acyl chlorides cannot undergo nucleophilic substitution"
+      }
+    ],
+    "answer": "A",
+    "solution": "Leaving group ability increases as basicity decreases. Since the basicity order is $\\text{H}_2\\text{N}^- > \\text{RO}^- > \\text{RCOO}^- > \\text{Cl}^-$, $\\text{Cl}^-$ is a weaker base and better leaving group than $\\text{RCOO}^-$, making acyl chlorides more reactive than acid anhydrides."
+  },
+  {
+    "id": "aapp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which set correctly matches the products obtained when $(\\text{RCO})_2\\text{O}$ reacts separately with $\\text{ROH}$, $\\text{NH}_3$, and $\\text{OH}^-/\\text{H}_2\\text{O}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{RCOOR}$, $\\text{RCONH}_2$, and $2\\,\\text{RCOO}^-$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{RCOOH}$, $\\text{RCN}$, and $2\\,\\text{RCOOH}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{RCOOR}$, $\\text{RNH}_2$, and $2\\,\\text{RCOOH}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{ROR}$, $\\text{RCONH}_2$, and $2\\,\\text{RCOO}^-$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Anhydrides react with $\\text{ROH}$ to give esters ($\\text{RCOOR}$), with $\\text{NH}_3$ to give amides ($\\text{RCONH}_2$), and with $\\text{OH}^-/\\text{H}_2\\text{O}$ (alkaline hydrolysis) to give carboxylate ions ($2\\,\\text{RCOO}^-$)."
+  }
+]

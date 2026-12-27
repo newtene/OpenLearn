@@ -1,0 +1,158 @@
+[
+  {
+    "id": "auc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If a continuous curve $y = f(x)$ lies completely below the $x$-axis on the interval $[a, b]$ with $b > a$, which formula gives the geometric area bounded by the curve, the $x$-axis, and the ordinates $x = a$ and $x = b$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\int_{a}^{b} f(x) \\, dx$"
+      },
+      {
+        "id": "B",
+        "text": "$\\left| \\int_{a}^{b} f(x) \\, dx \\right|$"
+      },
+      {
+        "id": "C",
+        "text": "$\\int_{a}^{b} f(y) \\, dy$"
+      },
+      {
+        "id": "D",
+        "text": "$\\int_{b}^{a} f(x) \\, dx + 1$"
+      }
+    ],
+    "answer": "B",
+    "solution": "When $f(x) \\le 0$ on $[a, b]$, the definite integral $\\int_a^b f(x) \\, dx$ is negative or zero. Since geometric area must be non-negative, we take the absolute value: $A = \\left| \\int_a^b y \\, dx \\right|$."
+  },
+  {
+    "id": "auc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the area bounded by the curve $y = \\sec^2 x$, the $x$-axis, and the lines $x = \\frac{\\pi}{6}$ and $x = \\frac{\\pi}{3}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{\\sqrt{3}}$ sq. units"
+      },
+      {
+        "id": "B",
+        "text": "$\\sqrt{3}$ sq. units"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2}{\\sqrt{3}}$ sq. units"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{4}{\\sqrt{3}}$ sq. units"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since $y = \\sec^2 x > 0$ on $\\left[\\frac{\\pi}{6}, \\frac{\\pi}{3}\\right]$, the area is $A = \\int_{\\pi/6}^{\\pi/3} \\sec^2 x \\, dx = [\\tan x]_{\\pi/6}^{\\pi/3} = \\tan\\frac{\\pi}{3} - \\tan\\frac{\\pi}{6} = \\sqrt{3} - \\frac{1}{\\sqrt{3}} = \\frac{2}{\\sqrt{3}}$ sq. units."
+  },
+  {
+    "id": "auc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The area of the region bounded by the curve $y = |x - 2|$, the lines $x = 1$, $x = 3$, and the $x$-axis is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$3$"
+      },
+      {
+        "id": "D",
+        "text": "$1$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Splitting the integral at $x = 2$: $A = \\int_1^2 (2 - x) \\, dx + \\int_2^3 (x - 2) \\, dx = \\left[2x - \\frac{x^2}{2}\\right]_1^2 + \\left[\\frac{x^2}{2} - 2x\\right]_2^3 = \\frac{1}{2} + \\frac{1}{2} = 1$ sq. unit."
+  },
+  {
+    "id": "auc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When finding the area bounded by a curve $x = g(y)$, the $y$-axis, and the horizontal lines $y = c$ and $y = d$ ($d > c$) using horizontal strips of thickness $dy$, which integral gives the correct area?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\int_{c}^{d} |g(y)| \\, dy$"
+      },
+      {
+        "id": "B",
+        "text": "$\\int_{c}^{d} g(x) \\, dx$"
+      },
+      {
+        "id": "C",
+        "text": "$\\int_{c}^{d} y \\, dx$"
+      },
+      {
+        "id": "D",
+        "text": "$\\left| \\int_{c}^{d} \\frac{1}{g(y)} \\, dy \\right|$"
+      }
+    ],
+    "answer": "A",
+    "solution": "A horizontal strip of thickness $dy$ at height $y$ has length $|x| = |g(y)|$, so its area is $|g(y)| \\, dy$. Integrating from $y = c$ to $y = d$ gives $A = \\int_c^d |g(y)| \\, dy$."
+  },
+  {
+    "id": "auc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the larger area bounded by the curve $y = 4 + 3x - x^2$ and the coordinate axes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{13}{6}$ sq. units"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{56}{3}$ sq. units"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{125}{6}$ sq. units"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{28}{3}$ sq. units"
+      }
+    ],
+    "answer": "B",
+    "solution": "Setting $y = 0$ gives $4 + 3x - x^2 = 0 \\implies (4 - x)(1 + x) = 0$, so the $x$-intercepts are $x = -1$ and $x = 4$. The $y$-axis ($x = 0$) splits the region above the $x$-axis into $[-1, 0]$ and $[1]$. The larger area is $A = \\int_0^4 (4 + 3x - x^2) \\, dx = \\left[4x + \\frac{3x^2}{2} - \\frac{x^3}{3}\\right]_0^4 = 16 + 24 - \\frac{64}{3} = \\frac{56}{3}$ sq. units."
+  },
+  {
+    "id": "auc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A curve $y = f(x)$ crosses the $x$-axis at $x = c$, where $a < c < b$, with $f(x) < 0$ on $(a, c)$ and $f(x) > 0$ on $(c, b)$. If $\\int_a^c f(x) \\, dx = -4$ and $\\int_c^b f(x) \\, dx = 9$, what is the total area bounded by the curve, the $x$-axis, and the lines $x = a$ and $x = b$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5$ sq. units"
+      },
+      {
+        "id": "B",
+        "text": "$13$ sq. units"
+      },
+      {
+        "id": "C",
+        "text": "$36$ sq. units"
+      },
+      {
+        "id": "D",
+        "text": "$-5$ sq. units"
+      }
+    ],
+    "answer": "B",
+    "solution": "Because the curve crosses the $x$-axis at $x = c$, we must split the integral and sum the absolute values: $A = \\left|\\int_a^c f(x) \\, dx\\right| + \\left|\\int_c^b f(x) \\, dx\\right| = |-4| + |9| = 4 + 9 = 13$ sq. units."
+  }
+]

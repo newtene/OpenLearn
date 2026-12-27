@@ -1,0 +1,158 @@
+[
+  {
+    "id": "alum-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following monovalent cations does NOT form an alum of the general formula $M_2\\text{SO}_4 \\cdot M'_2(\\text{SO}_4)_3 \\cdot 24\\text{H}_2\\text{O}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Li}^+$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Na}^+$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Ag}^+$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{NH}_4^+$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In the general alum formula $M_2\\text{SO}_4 \\cdot M'_2(\\text{SO}_4)_3 \\cdot 24\\text{H}_2\\text{O}$, $M$ can be $\\text{Na}^+, \\text{K}^+, \\text{Rb}^+, \\text{Cs}^+, \\text{Ag}^+, \\text{Tl}^+, \\text{or } \\text{NH}_4^+$, with $\\text{Li}^+$ being the exception that does not form alums."
+  },
+  {
+    "id": "alum-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is the correct chemical formula for Chrome alum?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(\\text{NH}_4)_2\\text{SO}_4 \\cdot \\text{Cr}_2(\\text{SO}_4)_3 \\cdot 24\\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{K}_2\\text{SO}_4 \\cdot \\text{Cr}_2(\\text{SO}_4)_3 \\cdot 24\\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{K}_2\\text{SO}_4 \\cdot \\text{Al}_2(\\text{SO}_4)_3 \\cdot 24\\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "D",
+        "text": "$(\\text{NH}_4)_2\\text{SO}_4 \\cdot \\text{Fe}_2(\\text{SO}_4)_3 \\cdot 24\\text{H}_2\\text{O}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Chrome alum is $\\text{K}_2\\text{SO}_4 \\cdot \\text{Cr}_2(\\text{SO}_4)_3 \\cdot 24\\text{H}_2\\text{O}$. Option C is potash alum, and option D is ferric alum."
+  },
+  {
+    "id": "alum-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the preparation of potash alum from $\\text{Al}_2\\text{O}_3$, what is the balanced first step before crystallising with $\\text{K}_2\\text{SO}_4$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Al}_2\\text{O}_3 + \\text{H}_2\\text{SO}_4 \\rightarrow \\text{Al}_2(\\text{SO}_4)_3 + \\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Al}_2\\text{O}_3 + 3\\text{H}_2\\text{SO}_4 \\rightarrow \\text{Al}_2(\\text{SO}_4)_3 + 3\\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\text{Al}_2\\text{O}_3 + 3\\text{H}_2\\text{SO}_4 \\rightarrow 2\\text{Al}_2(\\text{SO}_4)_3 + 3\\text{H}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Al}_2\\text{O}_3 + 2\\text{H}_2\\text{SO}_4 \\rightarrow \\text{Al}_2(\\text{SO}_4)_3 + 2\\text{H}_2\\text{O}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Aluminium oxide reacts with sulfuric acid in a $1:3$ molar ratio: $\\text{Al}_2\\text{O}_3 + 3\\text{H}_2\\text{SO}_4 \\rightarrow \\text{Al}_2(\\text{SO}_4)_3 + 3\\text{H}_2\\text{O}$, followed by crystallisation with $\\text{K}_2\\text{SO}_4$ in aqueous solution."
+  },
+  {
+    "id": "alum-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which set of trivalent cations ($M'$) can occupy the trivalent position in alums?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Al}^{3+}, \\text{Cr}^{3+}, \\text{Fe}^{3+}, \\text{Mn}^{3+}, \\text{Co}^{3+}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Al}^{3+}, \\text{B}^{3+}, \\text{Cr}^{3+}, \\text{Fe}^{3+}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Al}^{3+}, \\text{Ca}^{2+}, \\text{Fe}^{3+}, \\text{Co}^{3+}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Cr}^{3+}, \\text{Fe}^{3+}, \\text{Li}^+, \\text{Mn}^{3+}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In the general formula $M_2\\text{SO}_4 \\cdot M'_2(\\text{SO}_4)_3 \\cdot 24\\text{H}_2\\text{O}$, the allowed trivalent cations are $M' = \\text{Al}^{3+}, \\text{Cr}^{3+}, \\text{Fe}^{3+}, \\text{Mn}^{3+}, \\text{Co}^{3+}$."
+  },
+  {
+    "id": "alum-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which pair correctly matches a named alum with its formula and a known property/use of alums?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ferric alum: $\\text{K}_2\\text{SO}_4 \\cdot \\text{Fe}_2(\\text{SO}_4)_3 \\cdot 24\\text{H}_2\\text{O}$; shrinks on heating"
+      },
+      {
+        "id": "B",
+        "text": "Potash alum: $\\text{K}_2\\text{SO}_4 \\cdot \\text{Al}_2(\\text{SO}_4)_3 \\cdot 24\\text{H}_2\\text{O}$; swelling characteristics on heating and acts as a coagulant"
+      },
+      {
+        "id": "C",
+        "text": "Ammonium alum: $(\\text{NH}_4)_2\\text{SO}_4 \\cdot \\text{Fe}_2(\\text{SO}_4)_3 \\cdot 24\\text{H}_2\\text{O}$; used as a mordant in dyeing"
+      },
+      {
+        "id": "D",
+        "text": "Chrome alum: $(\\text{NH}_4)_2\\text{SO}_4 \\cdot \\text{Cr}_2(\\text{SO}_4)_3 \\cdot 24\\text{H}_2\\text{O}$; used in leather tanning"
+      }
+    ],
+    "answer": "B",
+    "solution": "Potash alum is $\\text{K}_2\\text{SO}_4 \\cdot \\text{Al}_2(\\text{SO}_4)_3 \\cdot 24\\text{H}_2\\text{O}$. Alums exhibit swelling characteristics on heating and are used as coagulants (as well as in water purification, leather tanning, as a mordant in dyeing, and as an antiseptic). Ferric alum has $\\text{NH}_4^+$, ammonium alum has $\\text{Al}^{3+}$, and chrome alum has $\\text{K}^+$."
+  },
+  {
+    "id": "alum-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $3\\text{ mol}$ of $\\text{Al}_2\\text{O}_3$ are completely converted to potash alum using $\\text{H}_2\\text{SO}_4$ and $\\text{K}_2\\text{SO}_4$, how many moles of $\\text{H}_2\\text{SO}_4$ are consumed and how many moles of $\\text{SO}_4^{2-}$ ions are present in the crystallised potash alum?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3\\text{ mol}$ of $\\text{H}_2\\text{SO}_4$ consumed; $6\\text{ mol}$ of $\\text{SO}_4^{2-}$ ions"
+      },
+      {
+        "id": "B",
+        "text": "$9\\text{ mol}$ of $\\text{H}_2\\text{SO}_4$ consumed; $9\\text{ mol}$ of $\\text{SO}_4^{2-}$ ions"
+      },
+      {
+        "id": "C",
+        "text": "$9\\text{ mol}$ of $\\text{H}_2\\text{SO}_4$ consumed; $12\\text{ mol}$ of $\\text{SO}_4^{2-}$ ions"
+      },
+      {
+        "id": "D",
+        "text": "$6\\text{ mol}$ of $\\text{H}_2\\text{SO}_4$ consumed; $12\\text{ mol}$ of $\\text{SO}_4^{2-}$ ions"
+      }
+    ],
+    "answer": "C",
+    "solution": "From $\\text{Al}_2\\text{O}_3 + 3\\text{H}_2\\text{SO}_4 \\rightarrow \\text{Al}_2(\\text{SO}_4)_3 + 3\\text{H}_2\\text{O}$, $3\\text{ mol}$ of $\\text{Al}_2\\text{O}_3$ consume $3 \\times 3 = 9\\text{ mol}$ of $\\text{H}_2\\text{SO}_4$ to form $3\\text{ mol}$ of $\\text{Al}_2(\\text{SO}_4)_3$. Crystallising with $3\\text{ mol}$ of $\\text{K}_2\\text{SO}_4$ yields $3\\text{ mol}$ of $\\text{K}_2\\text{SO}_4 \\cdot \\text{Al}_2(\\text{SO}_4)_3 \\cdot 24\\text{H}_2\\text{O}$. Since each mole of potash alum contains $4\\text{ mol}$ of $\\text{SO}_4^{2-}$ ions ($1$ from $\\text{K}_2\\text{SO}_4$ and $3$ from $\\text{Al}_2(\\text{SO}_4)_3$), $3\\text{ mol}$ of potash alum contain $3 \\times 4 = 12\\text{ mol}$ of $\\text{SO}_4^{2-}$ ions."
+  }
+]

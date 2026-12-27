@@ -1,0 +1,158 @@
+[
+  {
+    "id": "nuc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Who first discovered nucleic acids in 1869 and named them 'nuclein' due to their acidic nature?",
+    "options": [
+      {
+        "id": "A",
+        "text": "J.D. Watson"
+      },
+      {
+        "id": "B",
+        "text": "Friedrich Miescher"
+      },
+      {
+        "id": "C",
+        "text": "F.H.C. Crick"
+      },
+      {
+        "id": "D",
+        "text": "M.H.F. Wilkins"
+      }
+    ],
+    "answer": "B",
+    "solution": "Swiss biochemist Friedrich Miescher discovered nucleic acids in 1869 and called them nuclein because of their acidic nature. Watson, Crick, and Wilkins later worked on the double-helical structure of DNA (1953)."
+  },
+  {
+    "id": "nuc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which combination correctly represents a nucleoside?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pentose sugar + Phosphoric acid"
+      },
+      {
+        "id": "B",
+        "text": "Nitrogenous base + Phosphoric acid"
+      },
+      {
+        "id": "C",
+        "text": "Pentose sugar + Nitrogenous base"
+      },
+      {
+        "id": "D",
+        "text": "Pentose sugar + Nitrogenous base + Phosphoric acid"
+      }
+    ],
+    "answer": "C",
+    "solution": "A nucleoside consists of a pentose sugar and a nitrogenous base. Adding a phosphate group to a nucleoside produces a nucleotide."
+  },
+  {
+    "id": "nuc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement correctly distinguishes the pyrimidine bases and sugars found in DNA and RNA?",
+    "options": [
+      {
+        "id": "A",
+        "text": "DNA contains ribose and thymine; RNA contains 2-deoxyribose and uracil."
+      },
+      {
+        "id": "B",
+        "text": "DNA contains 2-deoxyribose and thymine; RNA contains ribose and uracil."
+      },
+      {
+        "id": "C",
+        "text": "DNA contains 2-deoxyribose and uracil; RNA contains ribose and thymine."
+      },
+      {
+        "id": "D",
+        "text": "Both DNA and RNA contain ribose, but differ in purine bases."
+      }
+    ],
+    "answer": "B",
+    "solution": "DNA contains 2-deoxyribose (one oxygen atom less at the second carbon) and the pyrimidine thymine (T), whereas RNA contains ribose and uracil (U) in place of thymine."
+  },
+  {
+    "id": "nuc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If a B-DNA segment has the sequence $5'\\text{-GCT AAG-3'}$ on one strand, how many hydrogen bonds hold this $6$-base-pair segment to its complementary strand?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$12$"
+      },
+      {
+        "id": "B",
+        "text": "$14$"
+      },
+      {
+        "id": "C",
+        "text": "$15$"
+      },
+      {
+        "id": "D",
+        "text": "$18$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In `GCT AAG`, there are $3$ G/C bases (`G`, `C`, `G`) and $3$ A/T bases (`T`, `A`, `A`). Each G-C pair has $3$ hydrogen bonds and each A-T pair has $2$ hydrogen bonds: $(3 \\times 3) + (3 \\times 2) = 9 + 6 = 15$ hydrogen bonds."
+  },
+  {
+    "id": "nuc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a double-stranded B-DNA sample of length $1020\\text{ \\AA}$, $30\\%$ of the total bases are guanine. How many adenine bases are present in this DNA segment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$120$"
+      },
+      {
+        "id": "B",
+        "text": "$180$"
+      },
+      {
+        "id": "C",
+        "text": "$240$"
+      },
+      {
+        "id": "D",
+        "text": "$300$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The distance between adjacent base pairs in B-DNA is $3.4\\text{ \\AA}$, so the number of base pairs is $\\frac{1020}{3.4} = 300\\text{ bp}$, which means $600$ total bases. By Chargaff's rule, $\\%\\text{C} = \\%\\text{G} = 30\\%$, so $\\%\\text{A} + \\%\\text{T} = 100\\% - 60\\% = 40\\%$, giving $\\%\\text{A} = 20\\%$. Thus, the number of adenine bases is $0.20 \\times 600 = 120$."
+  },
+  {
+    "id": "nuc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following statements about RNA and its types is INCORRECT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "r-RNA constitutes about $80\\%$ of total RNA and is metabolically stable."
+      },
+      {
+        "id": "B",
+        "text": "t-RNA is also called soluble RNA and has $20$ different types specific to amino acids."
+      },
+      {
+        "id": "C",
+        "text": "RNA is always single-stranded and never serves as genetic material in any organism or virus."
+      },
+      {
+        "id": "D",
+        "text": "Unlike DNA, RNA shows no proportionality between the number of purine and pyrimidine bases."
+      }
+    ],
+    "answer": "C",
+    "solution": "Reovirus is an exception where RNA is double-stranded and serves as the genetic material. All other statements are true: r-RNA is $\\sim 80\\%$ and stable, t-RNA (soluble RNA) has $20$ types, and RNA lacks purine-pyrimidine proportionality."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "mfb-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For a short bar magnet ($a \\ll r$), what is the ratio of the magnitude of the magnetic field on its axial (end-on) line to that on its equatorial (broadside-on) line at the same distance $r$ from the center?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1 : 1$"
+      },
+      {
+        "id": "B",
+        "text": "$2 : 1$"
+      },
+      {
+        "id": "C",
+        "text": "$1 : 2$"
+      },
+      {
+        "id": "D",
+        "text": "$4 : 1$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For a short bar magnet, $|B_{\\text{axial}}| = 2\\left(\\frac{\\mu_0}{4\\pi}\\right)\\frac{M}{r^3}$ and $|B_{\\text{eq}}| = \\left(\\frac{\\mu_0}{4\\pi}\\right)\\frac{M}{r^3}$. Dividing the two gives $|B_{\\text{axial}}| / |B_{\\text{eq}}| = 2 : 1$."
+  },
+  {
+    "id": "mfb-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement correctly describes the magnetic lines of force of a bar magnet?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They start at the North pole and terminate at the South pole."
+      },
+      {
+        "id": "B",
+        "text": "They run from North to South outside the magnet and from South to North inside the magnet, forming closed loops."
+      },
+      {
+        "id": "C",
+        "text": "They run from South to North outside the magnet and from North to South inside the magnet."
+      },
+      {
+        "id": "D",
+        "text": "They exist only outside the magnet and are zero inside."
+      }
+    ],
+    "answer": "B",
+    "solution": "Magnetic lines of force emerge from the North pole and enter the South pole outside the magnet, and continue from South to North inside the magnet, forming closed continuous loops."
+  },
+  {
+    "id": "mfb-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A short bar magnet has a magnetic dipole moment $M = 0.8\\text{ A m}^2$. Find the magnitude of the magnetic field at a point $r = 0.2\\text{ m}$ away along a line making an angle $\\theta = 60^\\circ$ with the dipole axis.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5\\sqrt{7} \\times 10^{-6}\\text{ T}$"
+      },
+      {
+        "id": "B",
+        "text": "$10\\sqrt{7} \\times 10^{-6}\\text{ T}$"
+      },
+      {
+        "id": "C",
+        "text": "$5 \\times 10^{-6}\\text{ T}$"
+      },
+      {
+        "id": "D",
+        "text": "$2.5\\sqrt{7} \\times 10^{-6}\\text{ T}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $B_{\\text{res}} = \\frac{\\mu_0 M}{4\\pi r^3}\\sqrt{1 + 3\\cos^2\\theta}$ with $\\frac{\\mu_0}{4\\pi} = 10^{-7}\\text{ T m/A}$, $M = 0.8\\text{ A m}^2$, $r = 0.2\\text{ m}$, and $\\cos 60^\\circ = \\frac{1}{2}$:\n\n$$B_{\\text{res}} = 10^{-7} \\times \\frac{0.8}{(0.2)^3}\\sqrt{1 + 3\\left(\\frac{1}{4}\\right)} = 10^{-7} \\times 100 \\times \\frac{\\sqrt{7}}{2} = 5\\sqrt{7} \\times 10^{-6}\\text{ T}$$"
+  },
+  {
+    "id": "mfb-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A bar magnet of magnetic length $2l$ and magnetic dipole moment $M$ is placed along the $x$-axis. Using the exact axial formula, what is the magnitude of the magnetic field on its axis at a distance $d = 2l$ from its center?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\left(\\frac{\\mu_0}{4\\pi}\\right)\\frac{M}{4l^3}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\left(\\frac{\\mu_0}{4\\pi}\\right)\\frac{4M}{9l^3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\left(\\frac{\\mu_0}{4\\pi}\\right)\\frac{2M}{9l^3}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\left(\\frac{\\mu_0}{4\\pi}\\right)\\frac{M}{2l^3}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using the exact axial formula $B = \\left(\\frac{\\mu_0}{4\\pi}\\right)\\frac{2Md}{(d^2 - l^2)^2}$ with $d = 2l$:\n\n$$B = \\left(\\frac{\\mu_0}{4\\pi}\\right)\\frac{2M(2l)}{((2l)^2 - l^2)^2} = \\left(\\frac{\\mu_0}{4\\pi}\\right)\\frac{4Ml}{(3l^2)^2} = \\left(\\frac{\\mu_0}{4\\pi}\\right)\\frac{4M}{9l^3}$$"
+  },
+  {
+    "id": "mfb-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two short bar magnets of dipole moments $M_1 = 2.0\\text{ A m}^2$ and $M_2 = 3.0\\text{ A m}^2$ are placed collinearly with their centers separated by $r = 0.1\\text{ m}$. What is the magnitude of the magnetic force between them?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3.6 \\times 10^{-3}\\text{ N}$"
+      },
+      {
+        "id": "B",
+        "text": "$1.8 \\times 10^{-2}\\text{ N}$"
+      },
+      {
+        "id": "C",
+        "text": "$3.6 \\times 10^{-2}\\text{ N}$"
+      },
+      {
+        "id": "D",
+        "text": "$6.0 \\times 10^{-2}\\text{ N}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using $F = 6\\left(\\frac{\\mu_0}{4\\pi}\\right)\\frac{M_1 M_2}{r^4}$:\n\n$$F = 6 \\times 10^{-7} \\times \\frac{2.0 \\times 3.0}{(0.1)^4} = 6 \\times 10^{-7} \\times \\frac{6.0}{10^{-4}} = 3.6 \\times 10^{-2}\\text{ N}$$"
+  },
+  {
+    "id": "mfb-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two short magnetic dipoles $a$ and $b$ are placed at a separation $d$ with their axes perpendicular to each other: dipole $a$ (moment $M$) is oriented along the line joining their centers, and dipole $b$ (moment $2M$) is oriented perpendicular to that line. What is the magnitude of the resultant magnetic field at the midpoint $P$ between them?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{2\\sqrt{5}\\mu_0 M}{\\pi d^3}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{4\\sqrt{2}\\mu_0 M}{\\pi d^3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2\\sqrt{2}\\mu_0 M}{\\pi d^3}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{8\\mu_0 M}{\\pi d^3}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At the midpoint $P$ (distance $d/2$ from each dipole), $P$ is in the end-on position for dipole $a$ ($M_a = M$) and in the broadside-on position for dipole $b$ ($M_b = 2M$). Thus:\n\n$$B_a = \\frac{\\mu_0}{4\\pi}\\frac{2M}{(d/2)^3} = \\frac{4\\mu_0 M}{\\pi d^3}, \\qquad B_b = \\frac{\\mu_0}{4\\pi}\\frac{2M}{(d/2)^3} = \\frac{4\\mu_0 M}{\\pi d^3}$$\n\nSince $B_a \\perp B_b$, the resultant field is $B = \\sqrt{B_a^2 + B_b^2} = \\frac{4\\sqrt{2}\\mu_0 M}{\\pi d^3}$."
+  }
+]

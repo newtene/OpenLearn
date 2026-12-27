@@ -1,0 +1,158 @@
+[
+  {
+    "id": "aldl-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which structural feature is required for an aldehyde or ketone to form an enolate in dilute alkali during an aldol condensation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "At least one $\\alpha$-hydrogen atom"
+      },
+      {
+        "id": "B",
+        "text": "A benzene ring attached to the carbonyl carbon"
+      },
+      {
+        "id": "C",
+        "text": "At least one $\\beta$-hydroxyl group"
+      },
+      {
+        "id": "D",
+        "text": "Absence of any $\\alpha$-hydrogen atom"
+      }
+    ],
+    "answer": "A",
+    "solution": "Aldehydes and ketones must have at least one $\\alpha$-hydrogen atom so that dilute alkali ($\\text{OH}^-$) can abstract it to generate the nucleophilic enolate carbanion."
+  },
+  {
+    "id": "aldl-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the final condensation product obtained when ethanal ($\\text{CH}_3\\text{CHO}$) is treated with dilute $\\text{NaOH}$ followed by heating ($\\Delta$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "4-Methylpent-3-en-2-one"
+      },
+      {
+        "id": "B",
+        "text": "But-2-enal"
+      },
+      {
+        "id": "C",
+        "text": "Cinnamaldehyde"
+      },
+      {
+        "id": "D",
+        "text": "Methanol and potassium formate"
+      }
+    ],
+    "answer": "B",
+    "solution": "Two molecules of ethanal condense in dilute $\\text{NaOH}$ to form 3-hydroxybutanal (aldol), which loses $\\text{H}_2\\text{O}$ on heating to give but-2-enal ($\\text{CH}_3\\text{ CH=CH CHO}$)."
+  },
+  {
+    "id": "aldl-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the base-catalyzed mechanism of aldol addition, which step is the rate-determining step (RDS)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Abstraction of an $\\alpha$-hydrogen by $\\text{OH}^-$"
+      },
+      {
+        "id": "B",
+        "text": "Protonation of the alkoxide intermediate by $\\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "C",
+        "text": "Nucleophilic attack of the enolate carbanion on the second carbonyl carbon"
+      },
+      {
+        "id": "D",
+        "text": "Dehydration of the $\\beta$-hydroxy aldehyde on heating"
+      }
+    ],
+    "answer": "C",
+    "solution": "In the aldol mechanism, Step 2 the nucleophilic attack of the enolate carbanion ($^-\\text{CH}_2\\text{CHO}$) on the carbonyl carbon of a second aldehyde molecule is the rate-determining step (RDS)."
+  },
+  {
+    "id": "aldl-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How many condensed $\\alpha,\\beta$-unsaturated aldehyde products are formed when a mixture of ethanal ($\\text{CH}_3\\text{CHO}$) and propanal ($\\text{CH}_3\\text{CH}_2\\text{CHO}$) is treated with $\\text{NaOH}$ and heated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1"
+      },
+      {
+        "id": "B",
+        "text": "2"
+      },
+      {
+        "id": "C",
+        "text": "3"
+      },
+      {
+        "id": "D",
+        "text": "4"
+      }
+    ],
+    "answer": "D",
+    "solution": "Since both ethanal and propanal have $\\alpha$-hydrogens, two different carbanions are formed, each acting as a nucleophile toward itself and the other aldehyde, yielding 2 self-aldol and 2 cross-aldol products (4 products total)."
+  },
+  {
+    "id": "aldl-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When acetaldehyde ($\\text{CH}_3\\text{CHO}$) reacts with excess formaldehyde ($\\text{CH}_2\\text{=O}$) in the presence of $\\text{OH}^-$, what are the final products formed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prop-2-enal and water"
+      },
+      {
+        "id": "B",
+        "text": "Pentaerythritol, $(\\text{CH}_2\\text{OH})_4\\text{C}$, and formate ion, $\\text{HCOO}^-$"
+      },
+      {
+        "id": "C",
+        "text": "But-2-enal and methanol"
+      },
+      {
+        "id": "D",
+        "text": "3-Hydroxypropanal only"
+      }
+    ],
+    "answer": "B",
+    "solution": "All three $\\alpha$-hydrogens of acetaldehyde are sequentially replaced by hydroxymethyl groups via crossed aldol reactions with formaldehyde to give $(\\text{CH}_2\\text{OH})_3\\text{C CHO}$, which then undergoes a crossed Cannizzaro reaction with formaldehyde to yield pentaerythritol, $(\\text{CH}_2\\text{OH})_4\\text{C}$, and formate ion, $\\text{HCOO}^-$."
+  },
+  {
+    "id": "aldl-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which pair of carbonyl reactants undergoes crossed aldol condensation in basic medium to yield 1,3-diphenylprop-2-en-1-one (benzalacetophenone) as the major product?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Benzaldehyde and ethanal"
+      },
+      {
+        "id": "B",
+        "text": "Formaldehyde and propanone"
+      },
+      {
+        "id": "C",
+        "text": "Benzaldehyde and acetophenone"
+      },
+      {
+        "id": "D",
+        "text": "Propanone and ethanal"
+      }
+    ],
+    "answer": "C",
+    "solution": "Benzaldehyde ($\\text{C}_6\\text{H}_5\\text{CHO}$, no $\\alpha$-H) condenses with acetophenone ($\\text{C}_6\\text{H}_5\\text{COCH}_3$, which supplies the $\\alpha$-H) in base at $293\\text{ K}$ to form benzalacetophenone ($\\text{C}_6\\text{H}_5\\text{ CH=CH CO C}_6\\text{H}_5$)."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "form-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What defines the standard state of a substance at a specified temperature?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its pure form at $1\\text{ bar}$ pressure"
+      },
+      {
+        "id": "B",
+        "text": "Its gaseous form at $1\\text{ atm}$ and $273\\text{ K}$"
+      },
+      {
+        "id": "C",
+        "text": "A $1\\text{ M}$ aqueous solution at $298\\text{ K}$"
+      },
+      {
+        "id": "D",
+        "text": "Its liquid form at $1\\text{ bar}$ and $298\\text{ K}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "By definition, the standard state of a substance at a specified temperature is its pure form at $1\\text{ bar}$ pressure (for example, pure liquid ethanol at $298\\text{ K}$ and $1\\text{ bar}$, or pure solid iron at $500\\text{ K}$ and $1\\text{ bar}$)."
+  },
+  {
+    "id": "form-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following species has $\\Delta_f H^\\circ = 0$ at $298\\text{ K}$ and $1\\text{ bar}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{C}(\\text{diamond, s})$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{O}_3(\\text{g})$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{C}(\\text{graphite, s})$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{CO}_2(\\text{g})$"
+      }
+    ],
+    "answer": "C",
+    "solution": "$\\Delta_f H^\\circ = 0$ only for elements in their reference state (most stable state of aggregation at $25^\\circ\\text{C}$ and $1\\text{ bar}$). For carbon, the reference state is $\\text{C}(\\text{graphite, s})$, not diamond."
+  },
+  {
+    "id": "form-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why does $\\Delta_r H^\\circ = -178.3\\text{ kJ mol}^{-1}$ for $\\text{CaO}(\\text{s}) + \\text{CO}_2(\\text{g}) \\rightarrow \\text{CaCO}_3(\\text{s})$ NOT represent $\\Delta_f H^\\circ$ of $\\text{CaCO}_3(\\text{s})$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The reaction is exothermic rather than endothermic"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CaCO}_3(\\text{s})$ is formed from compounds rather than its constituent elements"
+      },
+      {
+        "id": "C",
+        "text": "Two moles of $\\text{CaCO}_3(\\text{s})$ are produced in the equation"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{CO}_2(\\text{g})$ is not at $1\\text{ bar}$ pressure"
+      }
+    ],
+    "answer": "B",
+    "solution": "Standard enthalpy of formation ($\\Delta_f H^\\circ$) requires forming $1\\text{ mol}$ of a compound from its constituent elements in their reference states. Here, $\\text{CaCO}_3(\\text{s})$ is formed from the compounds $\\text{CaO}(\\text{s})$ and $\\text{CO}_2(\\text{g})$."
+  },
+  {
+    "id": "form-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Given $\\text{H}_2(\\text{g}) + \\text{Br}_2(\\text{l}) \\rightarrow 2\\text{HBr}(\\text{g})$ with $\\Delta_r H^\\circ = -72.8\\text{ kJ mol}^{-1}$, what is the standard enthalpy of formation $\\Delta_f H^\\circ$ of $\\text{HBr}(\\text{g})$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-145.6\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$-72.8\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$-36.4\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$+36.4\\text{ kJ mol}^{-1}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The given equation forms $2\\text{ mol}$ of $\\text{HBr}(\\text{g})$ from elements in their reference states, so $\\Delta_r H^\\circ = 2\\,\\Delta_f H^\\circ(\\text{HBr, g})$. Dividing by $2$ gives $\\Delta_f H^\\circ(\\text{HBr, g}) = \\frac{-72.8}{2} = -36.4\\text{ kJ mol}^{-1}$."
+  },
+  {
+    "id": "form-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Standard enthalpies of formation of $\\text{CO}(\\text{g})$, $\\text{CO}_2(\\text{g})$, $\\text{N}_2\\text{O}(\\text{g})$, and $\\text{N}_2\\text{O}_4(\\text{g})$ are $-110$, $-393$, $+81$, and $+10\\text{ kJ mol}^{-1}$, respectively. What is $\\Delta_r H^\\circ$ for $\\text{N}_2\\text{O}_4(\\text{g}) + 3\\text{CO}(\\text{g}) \\rightarrow \\text{N}_2\\text{O}(\\text{g}) + 3\\text{CO}_2(\\text{g})$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-778\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$+778\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$-1418\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$-212\\text{ kJ mol}^{-1}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $\\Delta_r H^\\circ = \\sum \\Delta_f H^\\circ(\\text{products}) - \\sum \\Delta_f H^\\circ(\\text{reactants})$: $$\\Delta_r H^\\circ = [81 + 3(-393)] - [10 + 3(-110)] = (-1098) - (-320) = -778\\text{ kJ mol}^{-1}$$"
+  },
+  {
+    "id": "form-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For the general reaction $a\\text{A} + b\\text{B} \\rightarrow c\\text{C} + d\\text{D}$, which expression correctly gives $\\Delta_r H^\\circ$ in terms of standard enthalpies of formation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[a\\Delta_f H^\\circ(\\text{A}) + b\\Delta_f H^\\circ(\\text{B})] - [c\\Delta_f H^\\circ(\\text{C}) + d\\Delta_f H^\\circ(\\text{D})]$"
+      },
+      {
+        "id": "B",
+        "text": "$[c\\Delta_f H^\\circ(\\text{C}) + d\\Delta_f H^\\circ(\\text{D})] - [a\\Delta_f H^\\circ(\\text{A}) + b\\Delta_f H^\\circ(\\text{B})]$"
+      },
+      {
+        "id": "C",
+        "text": "$[\\Delta_f H^\\circ(\\text{C}) + \\Delta_f H^\\circ(\\text{D})] - [\\Delta_f H^\\circ(\\text{A}) + \\Delta_f H^\\circ(\\text{B})]$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{c\\Delta_f H^\\circ(\\text{C}) + d\\Delta_f H^\\circ(\\text{D})}{a\\Delta_f H^\\circ(\\text{A}) + b\\Delta_f H^\\circ(\\text{B})}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The standard enthalpy of reaction equals the sum of the standard enthalpies of formation of the products minus that of the reactants, each multiplied by its stoichiometric coefficient: $[c\\Delta_f H^\\circ(\\text{C}) + d\\Delta_f H^\\circ(\\text{D})] - [a\\Delta_f H^\\circ(\\text{A}) + b\\Delta_f H^\\circ(\\text{B})]$."
+  }
+]

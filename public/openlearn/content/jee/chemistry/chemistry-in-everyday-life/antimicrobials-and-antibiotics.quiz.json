@@ -1,0 +1,158 @@
+[
+  {
+    "id": "amc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following pairs correctly represents a bactericidal antibiotic and a bacteriostatic antibiotic, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ofloxacin and Chloramphenicol"
+      },
+      {
+        "id": "B",
+        "text": "Erythromycin and Penicillin"
+      },
+      {
+        "id": "C",
+        "text": "Tetracycline and Aminoglycosides"
+      },
+      {
+        "id": "D",
+        "text": "Chloramphenicol and Ofloxacin"
+      }
+    ],
+    "answer": "A",
+    "solution": "Bactericidal antibiotics include Penicillin, Aminoglycosides, and Ofloxacin, while bacteriostatic antibiotics include Erythromycin, Tetracycline, and Chloramphenicol. Therefore, Ofloxacin (bactericidal) and Chloramphenicol (bacteriostatic) is the correct pair."
+  },
+  {
+    "id": "amc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Paul Ehrlich received the 1908 Nobel Prize for Medicine for developing arsphenamine (salvarsan) to treat syphilis. Which linkage in salvarsan resembles the $-\\text{N}=\\text{N}-$ linkage of azodyes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-\\text{P}=\\text{P}-$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\text{As}=\\text{As}-$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\text{S}=\\text{S}-$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\text{C}=\\text{N}-$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Arsphenamine (salvarsan) contains an $-\\text{As}=\\text{As}-$ linkage, which resembles the $-\\text{N}=\\text{N}-$ linkage present in azodyes with arsenic in place of nitrogen."
+  },
+  {
+    "id": "amc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the human body, the antibacterial agent prontosil (1932) is converted into which real active compound that led to the discovery of sulpha drugs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sulphapyridine"
+      },
+      {
+        "id": "B",
+        "text": "Sulphanilamide"
+      },
+      {
+        "id": "C",
+        "text": "Arsphenamine"
+      },
+      {
+        "id": "D",
+        "text": "Ampicillin"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the body, prontosil is converted to sulphanilamide, which is the real active antibacterial compound. Sulphapyridine is a later synthetic sulphonamide analogue."
+  },
+  {
+    "id": "amc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following statements about Penicillin G and its synthetic modifications is TRUE?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Penicillin G is a broad-spectrum antibiotic, whereas Ampicillin is narrow-spectrum."
+      },
+      {
+        "id": "B",
+        "text": "Penicillin G has a narrow spectrum, while Ampicillin and Amoxycillin have a broad spectrum."
+      },
+      {
+        "id": "C",
+        "text": "Penicillin G has $\\text{R} = \\text{Ph}-\\text{CH}(\\text{NH}_2)-$ as its side chain."
+      },
+      {
+        "id": "D",
+        "text": "Alexander Fleming isolated and purified Penicillin in 1929 within 13 months."
+      }
+    ],
+    "answer": "B",
+    "solution": "Penicillin G ($\\text{R} = \\text{PhCH}_2-$) has a narrow spectrum, whereas synthetic modifications Ampicillin ($\\text{R} = \\text{Ph}-\\text{CH}(\\text{NH}_2)-$) and Amoxycillin have a broad spectrum. Fleming discovered Penicillium's antibacterial properties in 1929, and isolation/purification for clinical trials took 13 years."
+  },
+  {
+    "id": "amc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Match the penicillin variants in Column I with their $\\text{R}$ side chains in Column II:\n\n1. Penicillin G   (i) $\\text{CH}_3-(\\text{CH}_2)_6-$\n2. Penicillin-F   (ii) $\\text{Ph}-\\text{CH}(\\text{NH}_2)-$\n3. Penicillin-K   (iii) $\\text{PhCH}_2-$\n4. Ampicillin   (iv) $\\text{CH}_3-\\text{CH}_2-\\text{CH}=\\text{CH}-\\text{CH}_2-$",
+    "options": [
+      {
+        "id": "A",
+        "text": "1-(iii), 2-(iv), 3-(i), 4-(ii)"
+      },
+      {
+        "id": "B",
+        "text": "1-(iii), 2-(i), 3-(iv), 4-(ii)"
+      },
+      {
+        "id": "C",
+        "text": "1-(ii), 2-(iv), 3-(i), 4-(iii)"
+      },
+      {
+        "id": "D",
+        "text": "1-(iv), 2-(iii), 3-(i), 4-(ii)"
+      }
+    ],
+    "answer": "A",
+    "solution": "The side-chain $\\text{R}$ groups are: Penicillin G = $\\text{PhCH}_2-$, Penicillin-F = $\\text{CH}_3-\\text{CH}_2-\\text{CH}=\\text{CH}-\\text{CH}_2-$, Penicillin-K = $\\text{CH}_3-(\\text{CH}_2)_6-$, and Ampicillin = $\\text{Ph}-\\text{CH}(\\text{NH}_2)-$."
+  },
+  {
+    "id": "amc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Consider the following statements:\nI. Chloramphenicol (isolated in 1947) is rapidly absorbed from the gastrointestinal tract and can be given orally for typhoid, dysentery, acute fever, urinary infections, meningitis, and pneumonia.\nII. Vancomycin and Ofloxacin are narrow-spectrum antibiotics.\nIII. Dysidazirine is an antibiotic supposed to be toxic towards certain strains of cancer cells.\n\nWhich of the above statements are correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "I and II only"
+      },
+      {
+        "id": "B",
+        "text": "I and III only"
+      },
+      {
+        "id": "C",
+        "text": "II and III only"
+      },
+      {
+        "id": "D",
+        "text": "I, II, and III"
+      }
+    ],
+    "answer": "B",
+    "solution": "Statement I is correct regarding chloramphenicol's isolation (1947), rapid GI absorption, and oral uses. Statement II is incorrect because Vancomycin and Ofloxacin are important broad-spectrum antibiotics. Statement III is correct for dysidazirine."
+  }
+]

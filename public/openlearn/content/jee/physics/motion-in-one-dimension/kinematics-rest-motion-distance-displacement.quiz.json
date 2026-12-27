@@ -1,0 +1,158 @@
+[
+  {
+    "id": "krm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which branch of mechanics deals with the study of motion of a particle without considering the cause of motion (such as force or torque)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dynamics"
+      },
+      {
+        "id": "B",
+        "text": "Kinematics"
+      },
+      {
+        "id": "C",
+        "text": "Statics"
+      },
+      {
+        "id": "D",
+        "text": "Thermodynamics"
+      }
+    ],
+    "answer": "B",
+    "solution": "Mechanics is classified into Kinematics and Dynamics. Kinematics deals with the study of motion without regard to its cause (force, torque, etc.), whereas Dynamics studies forces and their effect on objects in motion."
+  },
+  {
+    "id": "krm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following statements about rest and motion is true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "An object can be in absolute rest if no force acts on it."
+      },
+      {
+        "id": "B",
+        "text": "Motion can only occur if the object itself moves, not the observer."
+      },
+      {
+        "id": "C",
+        "text": "Rest and motion are relative properties that depend on the observer."
+      },
+      {
+        "id": "D",
+        "text": "An object at rest for one observer must be at rest for all observers."
+      }
+    ],
+    "answer": "C",
+    "solution": "Motion is a combined property of the object and the observer. There is no absolute rest or absolute motion; an object is in motion relative to an observer if its position changes with time with respect to that observer (which can happen if either the object or the observer moves)."
+  },
+  {
+    "id": "krm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A particle moves from point $A(1, 1, 1)\\text{ m}$ to point $B(4, 5, 13)\\text{ m}$. What is the magnitude of its displacement?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$12\\text{ m}$"
+      },
+      {
+        "id": "B",
+        "text": "$13\\text{ m}$"
+      },
+      {
+        "id": "C",
+        "text": "$19\\text{ m}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sqrt{144}\\text{ m}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The displacement vector is $\\Delta \\vec{r} = \\vec{r}_B - \\vec{r}_A = (4-1)\\hat{i} + (5-1)\\hat{j} + (13-1)\\hat{k} = 3\\hat{i} + 4\\hat{j} + 12\\hat{k}\\text{ m}$. Its magnitude is $$|\\Delta \\vec{r}| = \\sqrt{3^2 + 4^2 + 12^2} = \\sqrt{9 + 16 + 144} = \\sqrt{169} = 13\\text{ m}.$$"
+  },
+  {
+    "id": "krm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Ram walks $100\\text{ m}$ along a straight line from $P$ to $Q$, while Shyam walks along a semicircle from $P$ to $Q$. What is the ratio of the distance travelled by Shyam to the magnitude of Shyam's displacement?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\pi}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\pi$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\pi$"
+      },
+      {
+        "id": "D",
+        "text": "$1$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The diameter of the semicircle is $PQ = 100\\text{ m}$, so the radius is $50\\text{ m}$. Shyam's distance is $\\pi(50) = 50\\pi\\text{ m}$, and his displacement magnitude is $100\\text{ m}$. Thus, the ratio is $$\\frac{50\\pi}{100} = \\frac{\\pi}{2}.$$"
+  },
+  {
+    "id": "krm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A particle moves along a straight line from $x = 0$ to $x = +10\\text{ m}$, and then reverses direction to reach $x = -30\\text{ m}$. What are the total distance travelled and the displacement of the particle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Distance $= 30\\text{ m}$, Displacement $= -30\\text{ m}$"
+      },
+      {
+        "id": "B",
+        "text": "Distance $= 50\\text{ m}$, Displacement $= -30\\text{ m}$"
+      },
+      {
+        "id": "C",
+        "text": "Distance $= 40\\text{ m}$, Displacement $= +30\\text{ m}$"
+      },
+      {
+        "id": "D",
+        "text": "Distance $= 50\\text{ m}$, Displacement $= +50\\text{ m}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The displacement depends only on the initial and final positions: $\\Delta x = x_2 - x_1 = -30 - 0 = -30\\text{ m}$. The total distance is the actual path length travelled: $|10 - 0| + |-30 - 10| = 10 + 40 = 50\\text{ m}$."
+  },
+  {
+    "id": "krm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following combinations of $(d, |\\Delta \\vec{r}|)$ for a moving particle over a non-zero time interval is physically IMPOSSIBLE, where $d$ is distance and $|\\Delta \\vec{r}|$ is the magnitude of displacement?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(10\\text{ m}, 0\\text{ m})$"
+      },
+      {
+        "id": "B",
+        "text": "$(10\\text{ m}, 10\\text{ m})$"
+      },
+      {
+        "id": "C",
+        "text": "$(8\\text{ m}, 10\\text{ m})$"
+      },
+      {
+        "id": "D",
+        "text": "$(25\\text{ m}, 5\\text{ m})$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Distance is the actual path length and is always greater than or equal to the magnitude of displacement ($d \\ge |\\Delta \\vec{r}|$). Therefore, having a distance of $8\\text{ m}$ with a displacement magnitude of $10\\text{ m}$ is impossible."
+  }
+]

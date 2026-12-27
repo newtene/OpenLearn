@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cft-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In an octahedral crystal field, which set of $d$-orbitals experiences greater electrostatic repulsion and rises in energy by $+0.6\\,\\Delta_o$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$d_{x^2-y^2}$ and $d_{z^2}$ ($e_g$ set)"
+      },
+      {
+        "id": "B",
+        "text": "$d_{xy}$, $d_{yz}$, and $d_{zx}$ ($t_{2g}$ set)"
+      },
+      {
+        "id": "C",
+        "text": "$d_{xy}$ and $d_{x^2-y^2}$"
+      },
+      {
+        "id": "D",
+        "text": "$d_{xz}$ and $d_{yz}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In an octahedral complex, ligands approach along the $x$, $y$, and $z$ axes. The axial $e_g$ orbitals ($d_{x^2-y^2}$ and $d_{z^2}$) point directly toward the ligands, experiencing greater repulsion and rising by $+\\frac{3}{5}\\Delta_o = +0.6\\,\\Delta_o$."
+  },
+  {
+    "id": "cft-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following $d$-electron configurations of a central metal ion will generally form a colourless complex?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$d^1$"
+      },
+      {
+        "id": "B",
+        "text": "$d^4$"
+      },
+      {
+        "id": "C",
+        "text": "$d^7$"
+      },
+      {
+        "id": "D",
+        "text": "$d^{10}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Colour in coordination complexes arises from $d$-$d$ transitions. Ions with $d^0$ or $d^{10}$ configurations have either no $d$-electrons or completely filled $d$-orbitals, so $d$-$d$ transitions cannot occur and the complexes are generally colourless."
+  },
+  {
+    "id": "cft-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following represents the correct order of increasing crystal field strength in the spectrochemical series?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$Cl^- < F^- < H_2O < NH_3 < CN^-$"
+      },
+      {
+        "id": "B",
+        "text": "$F^- < Cl^- < NH_3 < H_2O < CN^-$"
+      },
+      {
+        "id": "C",
+        "text": "$H_2O < F^- < Cl^- < CN^- < NH_3$"
+      },
+      {
+        "id": "D",
+        "text": "$CN^- < NH_3 < H_2O < F^- < Cl^-$"
+      }
+    ],
+    "answer": "A",
+    "solution": "From the spectrochemical series: $I^- < Br^- < SCN^- < Cl^- < S^{2-} < F^- < OH^- < C_2O_4^{2-} < H_2O < NCS^- < \\text{edta}^{4-} < NH_3 < en < NO_2^- < CN^- < CO$. Therefore, $Cl^- < F^- < H_2O < NH_3 < CN^-$."
+  },
+  {
+    "id": "cft-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For a square planar complex formed by removing two trans ligands along the $z$-axis from an octahedral field, what is the correct decreasing order of $d$-orbital energies?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$d_{z^2} > d_{x^2-y^2} > d_{xy} > d_{xz}, d_{yz}$"
+      },
+      {
+        "id": "B",
+        "text": "$d_{x^2-y^2} > d_{xy} > d_{z^2} > d_{xz}, d_{yz}$"
+      },
+      {
+        "id": "C",
+        "text": "$d_{x^2-y^2} > d_{z^2} > d_{xy} > d_{xz}, d_{yz}$"
+      },
+      {
+        "id": "D",
+        "text": "$d_{xy} > d_{x^2-y^2} > d_{xz}, d_{yz} > d_{z^2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In a square planar complex, the ligands lie along the $x$ and $y$ axes, raising $d_{x^2-y^2}$ highest, followed by $d_{xy}$ in the same plane. Removing the $z$-axis ligands stabilizes $d_{z^2}$ below $d_{xy}$, and $d_{xz}, d_{yz}$ lie lowest: $d_{x^2-y^2} > d_{xy} > d_{z^2} > d_{xz}, d_{yz}$."
+  },
+  {
+    "id": "cft-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For the same metal ion, ligands, and metal–ligand distance, $\\Delta_t = \\frac{4}{9}\\Delta_o$. Why do low-spin configurations rarely occur in tetrahedral complexes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The $e$ orbitals are higher in energy than the $t_2$ orbitals"
+      },
+      {
+        "id": "B",
+        "text": "The pairing energy $P$ becomes zero in tetrahedral geometry"
+      },
+      {
+        "id": "C",
+        "text": "Both the ligand count ($\\frac{2}{3}$) and orbital–ligand direction mismatch ($\\frac{2}{3}$) make $\\Delta_t$ too small to force electron pairing"
+      },
+      {
+        "id": "D",
+        "text": "Tetrahedral complexes only form with $d^{10}$ metal ions"
+      }
+    ],
+    "answer": "C",
+    "solution": "Having $4$ ligands instead of $6$ reduces the field to $\\frac{2}{3}$, and the mismatch between orbital and ligand directions reduces splitting by another $\\frac{2}{3}$, giving $\\Delta_t = \\frac{4}{9}\\Delta_o$. Because $\\Delta_t$ is smaller than the pairing energy $P$, low-spin tetrahedral complexes are rarely observed."
+  },
+  {
+    "id": "cft-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following observations is a direct limitation of Crystal Field Theory?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It predicts that $e_g$ orbitals are higher in energy than $t_{2g}$ orbitals in octahedral complexes"
+      },
+      {
+        "id": "B",
+        "text": "It cannot explain why anionic $OH^-$ produces a weaker crystal field than neutral $H_2O$"
+      },
+      {
+        "id": "C",
+        "text": "It predicts that $d^4$ complexes can be either high-spin or low-spin depending on $\\Delta_o$ vs. $P$"
+      },
+      {
+        "id": "D",
+        "text": "It relates $\\Delta_{sp} = 1.3\\,\\Delta_o$ for square planar complexes"
+      }
+    ],
+    "answer": "B",
+    "solution": "Because CFT treats ligands as pure point charges or dipoles, it predicts that anionic ligands should always produce stronger fields than neutral ligands. In reality, $OH^-$ produces a weaker field than $H_2O$, and halides sit at the bottom of the spectrochemical series a key limitation of CFT."
+  }
+]

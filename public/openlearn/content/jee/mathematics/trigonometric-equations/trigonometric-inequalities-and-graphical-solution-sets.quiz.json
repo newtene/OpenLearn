@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ineq-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the solution set of $\\sin x > \\frac{1}{2}$ in the interval $[0, 2\\pi)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\left(\\frac{\\pi}{6}, \\frac{5\\pi}{6}\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\left[\\frac{\\pi}{6}, \\frac{5\\pi}{6}\\right]$"
+      },
+      {
+        "id": "C",
+        "text": "$\\left(0, \\frac{\\pi}{6}\\right) \\cup \\left(\\frac{5\\pi}{6}, 2\\pi\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\left(\\frac{\\pi}{3}, \\frac{2\\pi}{3}\\right)$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In $[0, 2\\pi)$, $\\sin x = \\frac{1}{2}$ at $x = \\frac{\\pi}{6}$ and $x = \\frac{5\\pi}{6}$. From the graph of $y = \\sin x$, the curve lies strictly above $y = \\frac{1}{2}$ for $x \\in \\left(\\frac{\\pi}{6}, \\frac{5\\pi}{6}\\right)$."
+  },
+  {
+    "id": "ineq-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "The general solution set of $2\\sin x - \\sqrt{3} \\ge 0$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\bigcup_{n \\in \\mathbb{Z}} \\left[2n\\pi + \\frac{2\\pi}{3},\\, 2n\\pi + \\frac{4\\pi}{3}\\right]$"
+      },
+      {
+        "id": "B",
+        "text": "$\\bigcup_{n \\in \\mathbb{Z}} \\left[2n\\pi + \\frac{\\pi}{3},\\, 2n\\pi + \\frac{2\\pi}{3}\\right]$"
+      },
+      {
+        "id": "C",
+        "text": "$\\bigcup_{n \\in \\mathbb{Z}} \\left(2n\\pi + \\frac{\\pi}{3},\\, 2n\\pi + \\frac{2\\pi}{3}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\bigcup_{n \\in \\mathbb{Z}} \\left[2n\\pi - \\frac{\\pi}{3},\\, 2n\\pi + \\frac{\\pi}{3}\\right]$"
+      }
+    ],
+    "answer": "B",
+    "solution": "$2\\sin x - \\sqrt{3} \\ge 0 \\implies \\sin x \\ge \\frac{\\sqrt{3}}{2}$. In $[0, 2\\pi)$, $\\sin x \\ge \\frac{\\sqrt{3}}{2}$ on the closed interval $\\left[\\frac{\\pi}{3}, \\frac{2\\pi}{3}\\right]$. Generalizing with period $2\\pi$ gives $\\bigcup_{n \\in \\mathbb{Z}} \\left[2n\\pi + \\frac{\\pi}{3},\\, 2n\\pi + \\frac{2\\pi}{3}\\right]$."
+  },
+  {
+    "id": "ineq-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The set of values of $x$ in $[0, 2\\pi]$ satisfying $\\sin x \\cos^3 x > \\cos x \\sin^3 x$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(0, \\pi)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\left(\\frac{\\pi}{4}, \\pi\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\left(0, \\frac{\\pi}{4}\\right) \\cup \\left(\\frac{\\pi}{2}, \\frac{3\\pi}{4}\\right) \\cup \\left(\\pi, \\frac{5\\pi}{4}\\right) \\cup \\left(\\frac{3\\pi}{2}, \\frac{7\\pi}{4}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\left(0, \\frac{\\pi}{4}\\right) \\cup \\left(\\frac{3\\pi}{4}, \\pi\\right)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Rearranging gives $\\sin x \\cos x(\\cos^2 x - \\sin^2 x) > 0 \\implies \\frac{1}{2}\\sin 2x \\cos 2x > 0 \\implies \\frac{1}{4}\\sin 4x > 0$. For $x \\in [0, 2\\pi]$, $4x \\in [0, 8\\pi]$, so $4x \\in (0, \\pi) \\cup (2\\pi, 3\\pi) \\cup (4\\pi, 5\\pi) \\cup (6\\pi, 7\\pi)$, which yields $x \\in \\left(0, \\frac{\\pi}{4}\\right) \\cup \\left(\\frac{\\pi}{2}, \\frac{3\\pi}{4}\\right) \\cup \\left(\\pi, \\frac{5\\pi}{4}\\right) \\cup \\left(\\frac{3\\pi}{2}, \\frac{7\\pi}{4}\\right)$."
+  },
+  {
+    "id": "ineq-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following is the general solution of $2\\sin^2 x - 7\\sin x + 3 > 0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\bigcup_{n \\in \\mathbb{Z}} \\left(2n\\pi + \\frac{\\pi}{6},\\, 2n\\pi + \\frac{5\\pi}{6}\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\bigcup_{n \\in \\mathbb{Z}} \\left(\\left[2n\\pi, 2n\\pi + \\frac{\\pi}{6}\\right) \\cup \\left(2n\\pi + \\frac{5\\pi}{6}, 2n\\pi + 2\\pi\\right)\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\bigcup_{n \\in \\mathbb{Z}} \\left[2n\\pi + \\frac{\\pi}{6},\\, 2n\\pi + \\frac{5\\pi}{6}\\right]$"
+      },
+      {
+        "id": "D",
+        "text": "$\\emptyset$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Factoring gives $(2\\sin x - 1)(\\sin x - 3) > 0$. Since $\\sin x \\in [-1, 1]$, $\\sin x - 3 < 0$ for all $x \\in \\mathbb{R}$. Dividing by $(\\sin x - 3)$ reverses the inequality to $2\\sin x - 1 < 0 \\implies \\sin x < \\frac{1}{2}$. On $[0, 2\\pi)$, this gives $\\left[0, \\frac{\\pi}{6}\\right) \\cup \\left(\\frac{5\\pi}{6}, 2\\pi\\right)$, which generalizes by adding $2n\\pi$."
+  },
+  {
+    "id": "ineq-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the interval $\\left[-\\frac{\\pi}{2}, \\frac{3\\pi}{2}\\right]$, the solution set of $\\sqrt{2}\\sin 2x + 1 \\le 2\\sin x + \\sqrt{2}\\cos x$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\left[-\\frac{\\pi}{4}, \\frac{\\pi}{6}\\right] \\cup \\left[\\frac{\\pi}{4}, \\frac{5\\pi}{6}\\right]$"
+      },
+      {
+        "id": "B",
+        "text": "$\\left[-\\frac{\\pi}{2}, -\\frac{\\pi}{4}\\right] \\cup \\left[\\frac{\\pi}{6}, \\frac{\\pi}{4}\\right]$"
+      },
+      {
+        "id": "C",
+        "text": "$\\left[\\frac{\\pi}{6}, \\frac{5\\pi}{6}\\right]$"
+      },
+      {
+        "id": "D",
+        "text": "$\\left[-\\frac{\\pi}{4}, \\frac{\\pi}{4}\\right]$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Expanding $\\sin 2x = 2\\sin x\\cos x$ and factoring by grouping yields $\\left(\\sin x - \\frac{1}{2}\\right)\\left(\\cos x - \\frac{1}{\\sqrt{2}}\\right) \\le 0$. Case I ($\\sin x \\le \\frac{1}{2}$ and $\\cos x \\ge \\frac{1}{\\sqrt{2}}$) gives $\\left[-\\frac{\\pi}{4}, \\frac{\\pi}{6}\\right]$. Case II ($\\sin x \\ge \\frac{1}{2}$ and $\\cos x \\le \\frac{1}{\\sqrt{2}}$) gives $\\left[\\frac{\\pi}{4}, \\frac{5\\pi}{6}\\right]$. Their union is $\\left[-\\frac{\\pi}{4}, \\frac{\\pi}{6}\\right] \\cup \\left[\\frac{\\pi}{4}, \\frac{5\\pi}{6}\\right]$."
+  },
+  {
+    "id": "ineq-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $\\cos x + \\cos 2x + \\cos 3x > 0$, then $\\cos x$ must lie in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\left(-1, -\\frac{1}{\\sqrt{2}}\\right) \\cup \\left(-\\frac{1}{2}, \\frac{1}{\\sqrt{2}}\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\left(-\\frac{1}{\\sqrt{2}}, -\\frac{1}{2}\\right) \\cup \\left(\\frac{1}{\\sqrt{2}}, 1\\right]$"
+      },
+      {
+        "id": "C",
+        "text": "$\\left(-\\frac{1}{2}, \\frac{1}{\\sqrt{2}}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\left(\\frac{1}{\\sqrt{2}}, 1\\right]$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Grouping $\\cos 3x + \\cos x = 2\\cos 2x \\cos x$ gives $\\cos 2x(2\\cos x + 1) > 0 \\implies 4\\left(\\cos x - \\frac{1}{\\sqrt{2}}\\right)\\left(\\cos x + \\frac{1}{\\sqrt{2}}\\right)\\left(\\cos x + \\frac{1}{2}\\right) > 0$. By the wavy-curve sign chart intersected with $\\cos x \\in [-1, 1]$, we get $\\cos x \\in \\left(-\\frac{1}{\\sqrt{2}}, -\\frac{1}{2}\\right) \\cup \\left(\\frac{1}{\\sqrt{2}}, 1\\right]$."
+  }
+]

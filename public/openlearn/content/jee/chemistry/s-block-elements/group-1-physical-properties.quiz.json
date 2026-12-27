@@ -1,0 +1,158 @@
+[
+  {
+    "id": "g1p-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why are Group 1 alkali metals never found in the free state in nature?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They have high melting points that prevent them from existing as free elements"
+      },
+      {
+        "id": "B",
+        "text": "They have a loosely held $ns^1$ valence electron and readily lose it to form $\\text{M}^+$ ions"
+      },
+      {
+        "id": "C",
+        "text": "They are all radioactive with short half-lives"
+      },
+      {
+        "id": "D",
+        "text": "They have completely filled $s$-orbitals that react with noble gases"
+      }
+    ],
+    "answer": "B",
+    "solution": "Alkali metals have one valence electron ($ns^1$) outside a noble gas core. Because this $s$-electron is loosely held, they are the most electropositive metals and readily lose it to form monovalent $\\text{M}^+$ ions, so they are never found free in nature."
+  },
+  {
+    "id": "g1p-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which alkali metal imparts a crimson red colour at $670.8\\text{ nm}$ to an oxidizing flame?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sodium ($\\text{Na}$)"
+      },
+      {
+        "id": "B",
+        "text": "Potassium ($\\text{K}$)"
+      },
+      {
+        "id": "C",
+        "text": "Lithium ($\\text{Li}$)"
+      },
+      {
+        "id": "D",
+        "text": "Caesium ($\\text{Cs}$)"
+      }
+    ],
+    "answer": "C",
+    "solution": "In an oxidizing flame, lithium ($\\text{Li}$) imparts a crimson red colour at $670.8\\text{ nm}$, whereas $\\text{Na}$ gives yellow ($589.2\\text{ nm}$), $\\text{K}$ gives violet ($766.5\\text{ nm}$), and $\\text{Cs}$ gives blue ($455.5\\text{ nm}$)."
+  },
+  {
+    "id": "g1p-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the correct increasing order of density for the alkali metals?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Li} < \\text{Na} < \\text{K} < \\text{Rb} < \\text{Cs}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Li} < \\text{K} < \\text{Na} < \\text{Rb} < \\text{Cs}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{K} < \\text{Li} < \\text{Na} < \\text{Rb} < \\text{Cs}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Cs} < \\text{Rb} < \\text{K} < \\text{Na} < \\text{Li}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Density generally increases down Group 1 from $\\text{Li}$ to $\\text{Cs}$, except that potassium ($0.86\\text{ g cm}^{-3}$) is lighter than sodium ($0.97\\text{ g cm}^{-3}$). Thus, the increasing order is $\\text{Li} < \\text{K} < \\text{Na} < \\text{Rb} < \\text{Cs}$."
+  },
+  {
+    "id": "g1p-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why does lithium chloride crystallise as $\\text{LiCl}\\cdot 2\\text{H}_2\\text{O}$, whereas $\\text{NaCl}$ and $\\text{KCl}$ do not form such hydrates?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Li}^+$ has the largest ionic radius and lowest ionization enthalpy"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Li}^+$ has the smallest ionic radius and maximum hydration enthalpy"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Li}$ has the lowest melting point among all alkali metals"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Li}$ forms a stronger metallic bond with water molecules"
+      }
+    ],
+    "answer": "B",
+    "solution": "Hydration enthalpy decreases in magnitude down the group as ionic size increases ($\\text{Li}^+ > \\text{Na}^+ > \\text{K}^+ > \\text{Rb}^+ > \\text{Cs}^+$). Because $\\text{Li}^+$ is the smallest ion ($76\\text{ pm}$), it has the maximum degree of hydration ($-506\\text{ kJ mol}^{-1}$), causing lithium salts to be mostly hydrated like $\\text{LiCl}\\cdot 2\\text{H}_2\\text{O}$."
+  },
+  {
+    "id": "g1p-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly explains both the ionization enthalpy trend ($\\text{Li} > \\text{Na} > \\text{K} > \\text{Rb} > \\text{Cs}$) and the use of $\\text{Cs}$ and $\\text{K}$ in photoelectric cells?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increasing nuclear charge outweighs increasing size, making $\\text{Cs}$ hold its electron most tightly"
+      },
+      {
+        "id": "B",
+        "text": "Increasing atomic size and screening outweigh increasing nuclear charge, so light energy can easily eject an electron from $\\text{Cs}$ and $\\text{K}$"
+      },
+      {
+        "id": "C",
+        "text": "Strong metallic bonding in $\\text{Cs}$ and $\\text{K}$ lowers their work function under visible light"
+      },
+      {
+        "id": "D",
+        "text": "High hydration enthalpy of $\\text{Cs}^+$ and $\\text{K}^+$ drives electron emission in vacuum"
+      }
+    ],
+    "answer": "B",
+    "solution": "Down Group 1, the effect of increasing atomic size outweighs increasing nuclear charge, and the outermost $ns^1$ electron is very well screened. This lowers the ionization enthalpy down the group, so absorbed light energy can easily eject an electron from $\\text{Cs}$ ($376\\text{ kJ mol}^{-1}$) and $\\text{K}$ ($419\\text{ kJ mol}^{-1}$), making them useful as electrodes in photoelectric cells."
+  },
+  {
+    "id": "g1p-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which alkali metal has the least negative standard reduction potential $E^\\circ$ for $\\text{M}^+/\\text{M}$ despite having a lower ionization enthalpy than lithium?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lithium ($\\text{Li}$)"
+      },
+      {
+        "id": "B",
+        "text": "Sodium ($\\text{Na}$)"
+      },
+      {
+        "id": "C",
+        "text": "Potassium ($\\text{K}$)"
+      },
+      {
+        "id": "D",
+        "text": "Caesium ($\\text{Cs}$)"
+      }
+    ],
+    "answer": "B",
+    "solution": "From the atomic and physical properties table, the standard potentials $E^\\circ$ ($ext{M}^+/\\text{M}$) are $\\text{Li} = -3.04\\text{ V}$, $\\text{Na} = -2.714\\text{ V}$, $\\text{K} = -2.925\\text{ V}$, $\\text{Rb} = -2.930\\text{ V}$, and $\\text{Cs} = -2.927\\text{ V}$. Thus, sodium ($\\text{Na}$) has the least negative $E^\\circ$ value."
+  }
+]

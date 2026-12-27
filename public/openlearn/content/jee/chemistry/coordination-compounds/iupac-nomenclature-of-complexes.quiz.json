@@ -1,0 +1,158 @@
+[
+  {
+    "id": "iup-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the correct IUPAC name of $\\text{K}_4[\\text{Fe(CN)}_6]$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Potassium hexacyanoferrate(II)"
+      },
+      {
+        "id": "B",
+        "text": "Potassium hexacyanoiron(II)"
+      },
+      {
+        "id": "C",
+        "text": "Potassium hexacyanoferrate(III)"
+      },
+      {
+        "id": "D",
+        "text": "Hexacyanoferrate(II) potassium"
+      }
+    ],
+    "answer": "A",
+    "solution": "The positive counter-ion potassium ($\\text{K}^+$) is named first. Inside the anionic coordination sphere $[\\text{Fe(CN)}_6]^{4-}$, the oxidation state of iron is $x + 6(-1) = -4 \\implies x = +2$, and because the complex sphere is anionic, iron takes the '-ate' ending: hexacyanoferrate(II)."
+  },
+  {
+    "id": "iup-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which neutral ligand is NOT named simply as its parent molecule in IUPAC nomenclature?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pyridine ($\\text{C}_5\\text{H}_5\\text{N}$)"
+      },
+      {
+        "id": "B",
+        "text": "Triphenylphosphine ($(\\text{C}_6\\text{H}_5)_3\\text{P}$)"
+      },
+      {
+        "id": "C",
+        "text": "Water ($\\text{H}_2\\text{O}$)"
+      },
+      {
+        "id": "D",
+        "text": "Ethylenediamine ($\\text{H}_2\\text{NCH}_2\\text{CH}_2\\text{NH}_2$)"
+      }
+    ],
+    "answer": "C",
+    "solution": "Most neutral ligands are named as the molecule itself (pyridine, triphenylphosphine, ethylenediamine), but $\\text{H}_2\\text{O}$ (aqua), $\\text{NH}_3$ (ammine), $\\text{CO}$ (carbonyl), and $\\text{NO}$ (nitrosyl) have special IUPAC names."
+  },
+  {
+    "id": "iup-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the correct IUPAC name for $[\\text{Cr(H}_2\\text{O})_4\\text{Cl}_2]\\text{Cl}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dichlorotetraaquachromium(III) chloride"
+      },
+      {
+        "id": "B",
+        "text": "Tetraaquadichlorochromium(III) chloride"
+      },
+      {
+        "id": "C",
+        "text": "Tetraaquadichlorochromate(III) chloride"
+      },
+      {
+        "id": "D",
+        "text": "Tetraaquadichlorochromium(II) chloride"
+      }
+    ],
+    "answer": "B",
+    "solution": "Ligands are listed alphabetically ignoring numerical prefixes: 'aqua' comes before 'chloro', giving tetraaquadichloro. The oxidation state of $\\text{Cr}$ is $x + 4(0) + 2(-1) + (-1) = 0 \\implies x = +3$. Since the complex ion is cationic, chromium keeps its standard name, followed by chloride."
+  },
+  {
+    "id": "iup-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which numerical prefix must be used for three ethylenediamine ($\\text{en}$) ligands in $[\\text{Fe(en)}_3]\\text{Cl}_3$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "tri-"
+      },
+      {
+        "id": "B",
+        "text": "tris-"
+      },
+      {
+        "id": "C",
+        "text": "tetrakis-"
+      },
+      {
+        "id": "D",
+        "text": "ter-"
+      }
+    ],
+    "answer": "B",
+    "solution": "Because the name 'ethylenediamine' already contains the numerical prefix 'di-', IUPAC rules require 'tris-' (with parentheses) instead of 'tri-', giving tris(ethylenediamine)iron(III) chloride."
+  },
+  {
+    "id": "iup-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the Brown Ring Complex $[\\text{Fe(H}_2\\text{O})_5(\\text{NO})]\\text{SO}_4$, what are the oxidation state of iron and the correct IUPAC name?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$+2$; Pentaaquanitrosyliron(II) sulphate"
+      },
+      {
+        "id": "B",
+        "text": "$+1$; Pentaaquanitrosyliumiron(I) sulphate"
+      },
+      {
+        "id": "C",
+        "text": "$+3$; Pentaaquanitrosoniumferrate(III) sulphate"
+      },
+      {
+        "id": "D",
+        "text": "$+1$; Pentaaquanitrosylferrate(I) sulphate"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the Brown Ring Complex, $\\text{NO}$ coordinates as the positive ligand $\\text{NO}^+$ (nitrosylium). Charge balance gives $x + 5(0) + (+1) + (-2) = 0 \\implies x = +1$. Because the complex sphere is cationic, iron keeps its standard name: Pentaaquanitrosyliumiron(I) sulphate."
+  },
+  {
+    "id": "iup-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which pair correctly matches the common name to its IUPAC name?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prussian blue ($\\text{Fe}_4[\\text{Fe(CN)}_6]_3$): Iron(II) hexacyanidoferrate(III)"
+      },
+      {
+        "id": "B",
+        "text": "Zeise's salt ($\\text{K}[\\text{PtCl}_3(\\text{C}_2\\text{H}_4)]$): Potassium trichlorido$\\eta^2$-etheneplatinum(II)"
+      },
+      {
+        "id": "C",
+        "text": "Sodium nitroprusside ($\\text{Na}_2[\\text{Fe(CN)}_5(\\text{NO})]$): Sodium pentacyanidonitrosyliumferrate(II)"
+      },
+      {
+        "id": "D",
+        "text": "Wilkinson's catalyst ($[\\text{Rh(PPh}_3)_3\\text{Cl}]$): Tris(triphenylphosphine)chloridorhodium(I)"
+      }
+    ],
+    "answer": "C",
+    "solution": "In sodium nitroprusside $\\text{Na}_2[\\text{Fe(CN)}_5(\\text{NO})]$, $\\text{NO}$ is $\\text{NO}^+$ ($+1$), so $2(+1) + x + 5(-1) + (+1) = 0 \\implies x = +2$, giving Sodium pentacyanidonitrosyliumferrate(II). Prussian blue is Iron(III) hexacyanidoferrate(II), Zeise's salt uses 'platinate(II)', and Wilkinson's catalyst lists 'chlorido' before 'tris-(triphenylphosphine)' alphabetically."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "g2p-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the general valence-shell electronic configuration of Group 2 (alkaline earth metal) elements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[\\text{noble gas}]\\,ns^1$"
+      },
+      {
+        "id": "B",
+        "text": "$[\\text{noble gas}]\\,ns^2$"
+      },
+      {
+        "id": "C",
+        "text": "$[\\text{noble gas}]\\,ns^2 np^1$"
+      },
+      {
+        "id": "D",
+        "text": "$[\\text{noble gas}]\\,(n-1)d^1 ns^2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Group 2 elements have two electrons in the outermost $s$-orbital outside a noble gas core, giving the general electronic configuration $[\\text{noble gas}]\\,ns^2$."
+  },
+  {
+    "id": "g2p-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which set correctly matches the Group 2 metals $\\text{Ca}$, $\\text{Sr}$, and $\\text{Ba}$ with their characteristic flame colours?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Ca}$: crimson, $\\text{Sr}$: apple green, $\\text{Ba}$: brick red"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Ca}$: apple green, $\\text{Sr}$: brick red, $\\text{Ba}$: crimson"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Ca}$: brick red, $\\text{Sr}$: crimson, $\\text{Ba}$: apple green"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Ca}$: yellow, $\\text{Sr}$: crimson, $\\text{Ba}$: blue"
+      }
+    ],
+    "answer": "C",
+    "solution": "In a flame test, calcium imparts a brick red colour, strontium imparts a crimson colour, and barium imparts an apple green colour."
+  },
+  {
+    "id": "g2p-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why do beryllium and magnesium NOT impart any characteristic colour to a flame?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They have very low melting points and vaporize before excitation"
+      },
+      {
+        "id": "B",
+        "text": "Their electrons are too strongly bound to be excited by the flame"
+      },
+      {
+        "id": "C",
+        "text": "They emit radiation only in the infrared region"
+      },
+      {
+        "id": "D",
+        "text": "They are insoluble in water and cannot form solutions"
+      }
+    ],
+    "answer": "B",
+    "solution": "The electrons in $\\text{Be}$ and $\\text{Mg}$ are too strongly bound to get excited by the thermal energy of the flame, so no visible emission occurs."
+  },
+  {
+    "id": "g2p-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement correctly compares the first ($\\text{IE}_1$) and second ($\\text{IE}_2$) ionization enthalpies of alkali metals (AM) and alkaline earth metals (AEM) in the same period?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{IE}_1$ of AM $>$ $\\text{IE}_1$ of AEM, and $\\text{IE}_2$ of AM $>$ $\\text{IE}_2$ of AEM"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{IE}_1$ of AM $<$ $\\text{IE}_1$ of AEM, and $\\text{IE}_2$ of AM $<$ $\\text{IE}_2$ of AEM"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{IE}_1$ of AM $<$ $\\text{IE}_1$ of AEM, and $\\text{IE}_2$ of AM $>$ $\\text{IE}_2$ of AEM"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{IE}_1$ of AM $>$ $\\text{IE}_1$ of AEM, and $\\text{IE}_2$ of AM $<$ $\\text{IE}_2$ of AEM"
+      }
+    ],
+    "answer": "C",
+    "solution": "$\\text{IE}_1$ of AEM is larger than that of AM due to increased nuclear charge. However, $\\text{IE}_2$ of AM is larger because the second electron in an alkali metal is removed from a cation that has already acquired a stable noble gas configuration."
+  },
+  {
+    "id": "g2p-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following correctly orders the hydration enthalpies (by magnitude) of Group 2 cations and explains why $\\text{MgCl}_2$ forms $\\text{MgCl}_2\\cdot 6\\text{H}_2\\text{O}$ while $\\text{NaCl}$ does not?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Ba}^{2+} > \\text{Sr}^{2+} > \\text{Ca}^{2+} > \\text{Mg}^{2+} > \\text{Be}^{2+}$; $\\text{Mg}^{2+}$ has smaller hydration enthalpy than $\\text{Na}^+$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Be}^{2+} > \\text{Mg}^{2+} > \\text{Ca}^{2+} > \\text{Sr}^{2+} > \\text{Ba}^{2+}$; alkaline earth metal ions have larger hydration enthalpies than alkali metal ions"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Be}^{2+} > \\text{Mg}^{2+} > \\text{Ca}^{2+} > \\text{Sr}^{2+} > \\text{Ba}^{2+}$; $\\text{Na}^+$ has a higher charge density than $\\text{Mg}^{2+}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Mg}^{2+} > \\text{Be}^{2+} > \\text{Ca}^{2+} > \\text{Sr}^{2+} > \\text{Ba}^{2+}$; $\\text{MgCl}_2$ is completely covalent"
+      }
+    ],
+    "answer": "B",
+    "solution": "Hydration enthalpy decreases with increasing ionic size down the group: $\\text{Be}^{2+} > \\text{Mg}^{2+} > \\text{Ca}^{2+} > \\text{Sr}^{2+} > \\text{Ba}^{2+}$. Because alkaline earth metal ions have larger hydration enthalpies than alkali metal ions, their salts are more extensively hydrated (e.g., $\\text{MgCl}_2\\cdot 6\\text{H}_2\\text{O}$ and $\\text{CaCl}_2\\cdot 6\\text{H}_2\\text{O}$)."
+  },
+  {
+    "id": "g2p-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement about the melting points and atomic radii of Group 2 elements is accurate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Group 2 melting points are higher than those of corresponding alkali metals, and both melting point and atomic radius decrease systematically down the group"
+      },
+      {
+        "id": "B",
+        "text": "Group 2 melting points are lower than those of corresponding alkali metals due to two valence electrons"
+      },
+      {
+        "id": "C",
+        "text": "Group 2 atomic radii are smaller than corresponding alkali metals due to increased nuclear charge, and Group 2 melting points are higher than alkali metals with a non-systematic trend down the group"
+      },
+      {
+        "id": "D",
+        "text": "Group 2 atomic radii increase down the group, while $\\text{Ca}$ has a lower melting point than $\\text{Mg}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Alkaline earth metals have smaller atomic radii than corresponding alkali metals due to increased nuclear charge. Their melting and boiling points are higher than those of corresponding alkali metals due to smaller sizes, and the trend down the group is non-systematic (for example, $\\text{Mg}$ melts at $924\\text{ K}$ while $\\text{Ca}$ melts at $1124\\text{ K}$)."
+  }
+]

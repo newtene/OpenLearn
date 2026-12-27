@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cur-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For a particle in general curvilinear motion, which expression represents the tangential acceleration $a_t$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\left|\\frac{d\\vec{v}}{dt}\\right|$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{d|\\vec{v}|}{dt}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{v^2}{R}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sqrt{a_{\\text{net}}^2 + a_n^2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Tangential acceleration $a_t$ is the rate of change of speed, given by $\\frac{d|\\vec{v}|}{dt}$. By contrast, $\\left|\\frac{d\\vec{v}}{dt}\\right|$ is the magnitude of the total (net) acceleration, and $\\frac{v^2}{R}$ is the normal acceleration $a_n$."
+  },
+  {
+    "id": "cur-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In curvilinear motion, what is the direction and physical role of the normal acceleration $a_n$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Along the velocity vector $\\vec{v}$; it changes the speed of the particle."
+      },
+      {
+        "id": "B",
+        "text": "Opposite to the velocity vector $\\vec{v}$; it slows the particle down."
+      },
+      {
+        "id": "C",
+        "text": "Perpendicular to $\\vec{v}$ toward the concave side of the curve; it changes the direction of velocity."
+      },
+      {
+        "id": "D",
+        "text": "Perpendicular to $\\vec{v}$ toward the convex side of the curve; it changes both speed and direction."
+      }
+    ],
+    "answer": "C",
+    "solution": "Normal acceleration $a_n$ is the component of $\\vec{a}_{\\text{net}}$ perpendicular to velocity $\\vec{v}$, directed toward the concave side of the path. It is solely responsible for changing the direction of velocity."
+  },
+  {
+    "id": "cur-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A particle moves with velocity $\\vec{v} = 6\\hat{i} + 4t\\hat{j}\\text{ m/s}$. What are its tangential acceleration $a_t$ and normal acceleration $a_n$ at $t = 2\\text{ s}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$a_t = \\frac{16}{5}\\text{ m/s}^2$, $a_n = \\frac{12}{5}\\text{ m/s}^2$"
+      },
+      {
+        "id": "B",
+        "text": "$a_t = \\frac{12}{5}\\text{ m/s}^2$, $a_n = \\frac{16}{5}\\text{ m/s}^2$"
+      },
+      {
+        "id": "C",
+        "text": "$a_t = 4\\text{ m/s}^2$, $a_n = 0\\text{ m/s}^2$"
+      },
+      {
+        "id": "D",
+        "text": "$a_t = \\frac{8}{5}\\text{ m/s}^2$, $a_n = \\frac{6}{5}\\text{ m/s}^2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Here $\\vec{a}_{\\text{net}} = \\frac{d\\vec{v}}{dt} = 4\\hat{j}\\text{ m/s}^2$. At $t = 2\\text{ s}$, $\\vec{v} = 6\\hat{i} + 8\\hat{j}\\text{ m/s}$, so speed $v = \\sqrt{6^2 + 8^2} = 10\\text{ m/s}$. Differentiating $v = \\sqrt{36 + 16t^2}$ gives $a_t = \\frac{16t}{\\sqrt{36 + 16t^2}} = \\frac{32}{10} = \\frac{16}{5}\\text{ m/s}^2$. Then $a_n = \\sqrt{a_{\\text{net}}^2 - a_t^2} = \\sqrt{4^2 - (16/5)^2} = \\frac{12}{5}\\text{ m/s}^2$."
+  },
+  {
+    "id": "cur-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A projectile is launched with speed $20\\text{ m/s}$ at an angle of $60^\\circ$ with the horizontal. Taking $g = 10\\text{ m/s}^2$, what is the radius of curvature of its path at the highest point?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10\\text{ m}$"
+      },
+      {
+        "id": "B",
+        "text": "$20\\text{ m}$"
+      },
+      {
+        "id": "C",
+        "text": "$30\\text{ m}$"
+      },
+      {
+        "id": "D",
+        "text": "$40\\text{ m}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "At the highest point, the vertical velocity is zero, so the speed is $v = u\\cos 60^\\circ = 20 \\times \\frac{1}{2} = 10\\text{ m/s}$ (horizontal). Since $\\vec{g}$ is vertically downwards, it is perpendicular to $\\vec{v}$, meaning $a_n = g = 10\\text{ m/s}^2$. Therefore, $R = \\frac{v^2}{a_n} = \\frac{10^2}{10} = 10\\text{ m}$."
+  },
+  {
+    "id": "cur-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A particle is projected with speed $50\\text{ m/s}$ at an angle of $53^\\circ$ above the horizontal ($\\sin 53^\\circ = \\frac{4}{5},\\ \\cos 53^\\circ = \\frac{3}{5}$, $g = 10\\text{ m/s}^2$). What is the radius of curvature of its trajectory at $t = 1\\text{ s}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$90\\sqrt{2}\\text{ m}$"
+      },
+      {
+        "id": "B",
+        "text": "$180\\text{ m}$"
+      },
+      {
+        "id": "C",
+        "text": "$180\\sqrt{2}\\text{ m}$"
+      },
+      {
+        "id": "D",
+        "text": "$360\\text{ m}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Initial components: $u_x = 50\\cos 53^\\circ = 30\\text{ m/s}$ and $u_y = 50\\sin 53^\\circ = 40\\text{ m/s}$. At $t = 1\\text{ s}$, $v_x = 30\\text{ m/s}$ and $v_y = 40 - 10(1) = 30\\text{ m/s}$. Thus, $v = \\sqrt{30^2 + 30^2} = 30\\sqrt{2}\\text{ m/s}$, and the velocity makes a $45^\\circ$ angle with the horizontal. Resolving $g = 10\\text{ m/s}^2$ perpendicular to $\\vec{v}$ gives $a_n = g\\cos 45^\\circ = \\frac{10}{\\sqrt{2}}\\text{ m/s}^2$. Hence, $R = \\frac{v^2}{a_n} = \\frac{(30\\sqrt{2})^2}{10/\\sqrt{2}} = \\frac{1800\\sqrt{2}}{10} = 180\\sqrt{2}\\text{ m}$."
+  },
+  {
+    "id": "cur-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A projectile follows a parabolic path whose radius of curvature at the highest point is $90\\text{ m}$. If a drone flies along the exact same path at a constant speed of $30\\text{ m/s}$, what is the magnitude of the drone's net acceleration at the highest point?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0\\text{ m/s}^2$"
+      },
+      {
+        "id": "B",
+        "text": "$3\\text{ m/s}^2$"
+      },
+      {
+        "id": "C",
+        "text": "$10\\text{ m/s}^2$"
+      },
+      {
+        "id": "D",
+        "text": "$30\\text{ m/s}^2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Radius of curvature is a geometric property of the curve, so $R = 90\\text{ m}$ at the highest point for the drone as well. Since the drone moves at constant speed, $a_t = 0$. Its normal acceleration at the highest point is $a_n = \\frac{v^2}{R} = \\frac{30^2}{90} = \\frac{900}{90} = 10\\text{ m/s}^2$. Therefore, $a_{\\text{net}} = \\sqrt{a_t^2 + a_n^2} = 10\\text{ m/s}^2$."
+  }
+]

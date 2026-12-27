@@ -1,0 +1,158 @@
+[
+  {
+    "id": "g1x-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When burned in excess air, which alkali metal forms mainly the peroxide $\\text{M}_2\\text{O}_2$ (along with some superoxide)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lithium ($\\text{Li}$)"
+      },
+      {
+        "id": "B",
+        "text": "Sodium ($\\text{Na}$)"
+      },
+      {
+        "id": "C",
+        "text": "Potassium ($\\text{K}$)"
+      },
+      {
+        "id": "D",
+        "text": "Caesium ($\\text{Cs}$)"
+      }
+    ],
+    "answer": "B",
+    "solution": "On combustion in excess air, lithium forms mainly the monoxide ($\\text{Li}_2\\text{O}$ with some $\\text{Li}_2\\text{O}_2$), sodium forms mainly the peroxide ($\\text{Na}_2\\text{O}_2$ with some $\\text{NaO}_2$), and $\\text{K}$, $\\text{Rb}$, and $\\text{Cs}$ form superoxides ($\\text{MO}_2$)."
+  },
+  {
+    "id": "g1x-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement correctly describes the colour and magnetic property of alkali metal superoxides ($\\text{MO}_2$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Colourless and diamagnetic"
+      },
+      {
+        "id": "B",
+        "text": "White and paramagnetic"
+      },
+      {
+        "id": "C",
+        "text": "Yellow or orange and paramagnetic"
+      },
+      {
+        "id": "D",
+        "text": "Blue and diamagnetic"
+      }
+    ],
+    "answer": "C",
+    "solution": "Pure alkali metal oxides and peroxides are colourless, whereas the superoxides ($\\text{MO}_2$) are yellow or orange in colour and paramagnetic."
+  },
+  {
+    "id": "g1x-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What are the products formed when sodium oxide ($\\text{Na}_2\\text{O}$) is heated to $400^\\circ\\text{C}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Na}_2\\text{O}_2$ and $\\text{Na}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{NaO}_2$ and $\\text{O}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{NaOH}$ and $\\text{H}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Na}$ and $\\text{O}_2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "At $400^\\circ\\text{C}$, sodium oxide decomposes into sodium peroxide and metallic sodium according to the equation: $$2\\text{Na}_2\\text{O} \\xrightarrow{400^\\circ\\text{C}} \\text{Na}_2\\text{O}_2 + 2\\text{Na}$$"
+  },
+  {
+    "id": "g1x-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following correctly describes the trend in standard enthalpy of formation ($\\Delta_f H^\\ominus$) at $298\\text{ K}$ for alkali metal halides?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\Delta_f H^\\ominus$ becomes more negative down the group for fluorides, chlorides, bromides, and iodides."
+      },
+      {
+        "id": "B",
+        "text": "$\\Delta_f H^\\ominus$ becomes less negative down the group for fluorides, whereas it becomes more negative down the group for chlorides, bromides, and iodides."
+      },
+      {
+        "id": "C",
+        "text": "For a given metal, $\\Delta_f H^\\ominus$ becomes more negative from fluoride to iodide."
+      },
+      {
+        "id": "D",
+        "text": "$\\Delta_f H^\\ominus$ of $\\text{CsF}$ ($-554\\text{ kJ mol}^{-1}$) is more negative than that of $\\text{LiF}$ ($-616\\text{ kJ mol}^{-1}$)."
+      }
+    ],
+    "answer": "B",
+    "solution": "At $298\\text{ K}$, $\\Delta_f H^\\ominus$ for fluorides becomes less negative down Group 1 ($-616$ for $\\text{LiF}$ to $-554\\text{ kJ mol}^{-1}$ for $\\text{CsF}$), while for chlorides, bromides, and iodides it becomes more negative down the group. For any given metal, $\\Delta_f H^\\ominus$ always becomes less negative from fluoride to iodide."
+  },
+  {
+    "id": "g1x-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "How many moles of metallic sodium ($\\text{Na}$) are required to completely reduce $1\\text{ mol}$ of $\\text{NaNO}_3$ to $\\text{Na}_2\\text{O}$ on heating?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\text{ mol}$"
+      },
+      {
+        "id": "B",
+        "text": "$3\\text{ mol}$"
+      },
+      {
+        "id": "C",
+        "text": "$5\\text{ mol}$"
+      },
+      {
+        "id": "D",
+        "text": "$10\\text{ mol}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The balanced equation for heating sodium nitrate with sodium is: $$2\\text{NaNO}_3 + 10\\text{Na} \\xrightarrow{\\Delta} 6\\text{Na}_2\\text{O} + \\text{N}_2$$ Dividing by $2$, $1\\text{ mol}$ of $\\text{NaNO}_3$ requires $5\\text{ mol}$ of $\\text{Na}$ (yielding $3\\text{ mol}$ of $\\text{Na}_2\\text{O}$ and $0.5\\text{ mol}$ of $\\text{N}_2$)."
+  },
+  {
+    "id": "g1x-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement about Group 1 salts of oxo-acids is INCORRECT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thermal stability of Group 1 carbonates ($\\text{M}_2\\text{CO}_3$) increases down the group as electropositive character increases."
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Li}_2\\text{CO}_3$ decomposes on heating to $\\text{Li}_2\\text{O}$ and $\\text{CO}_2$ because small $\\text{Li}^+$ polarises the large $\\text{CO}_3^{2-}$ ion."
+      },
+      {
+        "id": "C",
+        "text": "Both $\\text{LiHCO}_3$ and $\\text{NaHCO}_3$ can be isolated as stable crystalline solids."
+      },
+      {
+        "id": "D",
+        "text": "Carbonic acid, $\\text{OC(OH)}_2$, and sulphuric acid, $\\text{O}_2\\text{S(OH)}_2$, are examples of oxo-acids."
+      }
+    ],
+    "answer": "C",
+    "solution": "While $\\text{NaHCO}_3$ and the heavier alkali metal hydrogencarbonates exist as solids, lithium hydrogencarbonate ($\\text{LiHCO}_3$) does not exist as a solid."
+  }
+]

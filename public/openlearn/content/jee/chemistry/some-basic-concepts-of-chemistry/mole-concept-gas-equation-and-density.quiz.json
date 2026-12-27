@@ -1,0 +1,158 @@
+[
+  {
+    "id": "mol-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which international conference adopted the mole as the seventh basic SI unit of the amount of substance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "14th Geneva Conference on Weights and Measures"
+      },
+      {
+        "id": "B",
+        "text": "12th Paris Conference on Atomic Standards"
+      },
+      {
+        "id": "C",
+        "text": "10th London Conference on Physical Units"
+      },
+      {
+        "id": "D",
+        "text": "16th Vienna Conference on Chemical Nomenclature"
+      }
+    ],
+    "answer": "A",
+    "solution": "The 14th Geneva Conference on Weights and Measures adopted the mole (symbol: mol) as the seventh basic SI unit for the amount of substance ($n$)."
+  },
+  {
+    "id": "mol-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the number of molecules in $3.42\\text{ g}$ of sucrose ($\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}$, molar mass $= 342\\text{ g/mol}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6.022 \\times 10^{23}$"
+      },
+      {
+        "id": "B",
+        "text": "$6.022 \\times 10^{22}$"
+      },
+      {
+        "id": "C",
+        "text": "$6.022 \\times 10^{21}$"
+      },
+      {
+        "id": "D",
+        "text": "$3.011 \\times 10^{21}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Moles of sucrose $= \\frac{3.42}{342} = 0.01\\text{ mol}$. Number of molecules $= 0.01 \\times N_A = 0.01 \\times 6.022 \\times 10^{23} = 6.022 \\times 10^{21}$."
+  },
+  {
+    "id": "mol-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How many gram-molecules of $\\text{H}_2$ correspond to $2.4 \\times 10^{21}$ atoms of hydrogen? (Take $N_A = 6 \\times 10^{23}\\text{ mol}^{-1}$)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.004\\text{ mol}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.002\\text{ mol}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.02\\text{ mol}$"
+      },
+      {
+        "id": "D",
+        "text": "$0.001\\text{ mol}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Each $\\text{H}_2$ molecule contains $2$ hydrogen atoms, so $2.4 \\times 10^{21}$ atoms form $\\frac{2.4 \\times 10^{21}}{2} = 1.2 \\times 10^{21}$ molecules of $\\text{H}_2$. Dividing by $N_A = 6 \\times 10^{23}$ gives $\\frac{1.2 \\times 10^{21}}{6 \\times 10^{23}} = 0.002\\text{ mol}$ (gram-molecules)."
+  },
+  {
+    "id": "mol-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How many moles of $\\text{SO}_3$ gas are present in $4.54\\text{ mL}$ at STP ($273.15\\text{ K}$ and $1\\text{ bar}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2 \\times 10^{-4}\\text{ mol}$"
+      },
+      {
+        "id": "B",
+        "text": "$2 \\times 10^{-3}\\text{ mol}$"
+      },
+      {
+        "id": "C",
+        "text": "$4.54 \\times 10^{-4}\\text{ mol}$"
+      },
+      {
+        "id": "D",
+        "text": "$2.03 \\times 10^{-4}\\text{ mol}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "At STP ($273.15\\text{ K}$ and $1\\text{ bar}$), $1\\text{ mole}$ of an ideal gas occupies $22.7\\text{ L} = 22700\\text{ mL}$. Therefore, $n = \\frac{4.54\\text{ mL}}{22700\\text{ mL}} = 2 \\times 10^{-4}\\text{ mol}$."
+  },
+  {
+    "id": "mol-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the number of moles of $\\text{He}$ gas in a $164.2\\text{ mL}$ sample at $27^\\circ\\text{C}$ and $570\\text{ torr}$? (Take $R = 0.0821\\text{ L-atm K}^{-1}\\text{mol}^{-1}$)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.05\\text{ mol}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.01\\text{ mol}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.005\\text{ mol}$"
+      },
+      {
+        "id": "D",
+        "text": "$0.0025\\text{ mol}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Convert to consistent units: $P = \\frac{570}{760}\\text{ atm} = 0.75\\text{ atm}$, $V = 164.2 \\times 10^{-3}\\text{ L}$, and $T = 27 + 273 = 300\\text{ K}$. Using $n = \\frac{PV}{RT} = \\frac{0.75 \\times 0.1642}{0.0821 \\times 300} = 0.005\\text{ mol}$."
+  },
+  {
+    "id": "mol-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A gaseous mixture of $\\text{H}_2$ and $\\text{NH}_3$ contains $68\\%$ by mass of $\\text{NH}_3$. What is the vapour density of the mixture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5.0$"
+      },
+      {
+        "id": "B",
+        "text": "$2.5$"
+      },
+      {
+        "id": "C",
+        "text": "$9.5$"
+      },
+      {
+        "id": "D",
+        "text": "$4.75$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In $100\\text{ g}$ of the mixture, there are $68\\text{ g}$ of $\\text{NH}_3$ ($\\frac{68}{17} = 4\\text{ mol}$) and $32\\text{ g}$ of $\\text{H}_2$ ($\\frac{32}{2} = 16\\text{ mol}$). The average molar mass is $M_{\\text{avg}} = \\frac{100}{4 + 16} = 5\\text{ g/mol}$. Thus, $\\text{V.D.} = \\frac{M_{\\text{avg}}}{2} = \\frac{5}{2} = 2.5$."
+  }
+]

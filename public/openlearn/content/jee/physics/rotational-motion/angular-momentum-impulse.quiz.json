@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ami-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A particle of mass $m$ moves along the line $y = \\sqrt{3}x + 10$ with speed $v$. What is the magnitude of its angular momentum about the origin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5mv$"
+      },
+      {
+        "id": "B",
+        "text": "$10mv$"
+      },
+      {
+        "id": "C",
+        "text": "$5\\sqrt{3}mv$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{10}{\\sqrt{3}}mv$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The line $y = \\sqrt{3}x + 10$ makes an angle of $60^\\circ$ with the $x$-axis and has an $x$-intercept of $-10/\\sqrt{3}$. The perpendicular distance from the origin is $d = \\frac{10}{\\sqrt{3}}\\sin 60^\\circ = 5$. Thus, $L = mvd = 5mv$."
+  },
+  {
+    "id": "ami-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A thin uniform rod of mass $m$ and length $l$ is hinged at its upper end and is at rest. It receives a normal impulse $J$ at its lowest point. Immediately after impact, what is the angular velocity of the rod?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{J}{ml}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{3J}{2ml}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3J}{ml}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{6J}{ml}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "By the angular impulse-momentum theorem about the hinge, $Jl = I_H \\omega = \\left(\\frac{ml^2}{3}\\right)\\omega$, which gives $\\omega = \\frac{3J}{ml}$."
+  },
+  {
+    "id": "ami-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For an inverted conical pendulum (a particle of mass $m$ at the end of a massless rod of length $\\ell$ at angle $\\theta$ to the vertical $z$-axis, rotating at angular speed $\\omega$), which statement about its angular momentum $\\vec{L}$ about the pivot $O$ is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\vec{L}$ points strictly along the $z$-axis and is constant in both magnitude and direction."
+      },
+      {
+        "id": "B",
+        "text": "$\\vec{L}$ has constant magnitude, a constant $z$-component, and a horizontal component that precesses in a circle."
+      },
+      {
+        "id": "C",
+        "text": "$\\vec{L}$ is zero because the particle moves in a horizontal circle."
+      },
+      {
+        "id": "D",
+        "text": "The $z$-component of $\\vec{L}$ is $-m\\ell^2\\omega\\sin\\theta\\cos\\theta$."
+      }
+    ],
+    "answer": "B",
+    "solution": "In the $x$-$z$ plane, $\\vec{L} = m\\ell^2\\sin^2\\theta\\,\\omega\\,\\hat{k} - m\\ell^2\\omega\\sin\\theta\\cos\\theta\\,\\hat{i}$. Its magnitude is constant, its $z$-component is constant, and its horizontal component rotates with the particle so $\\vec{L}$ sweeps out a cone."
+  },
+  {
+    "id": "ami-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A disc of mass $M$ and radius $R$ rotates about its central perpendicular axis with angular velocity $\\omega$. A second disc of mass $M/2$ and radius $R$ is gently placed coaxially on top of the first disc. What is the final angular velocity of the system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2}\\omega$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2}{3}\\omega$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3}{4}\\omega$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{4}{5}\\omega$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By conservation of angular momentum about the common axis, $\\frac{MR^2}{2}\\omega = \\left(\\frac{MR^2}{2} + \\frac{(M/2)R^2}{2}\\right)\\omega' = \\frac{3}{4}MR^2\\omega'$, giving $\\omega' = \\frac{2}{3}\\omega$."
+  },
+  {
+    "id": "ami-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A uniform rod of mass $M$ and length $L$ is hinged at one end $O$. A particle of mass $M$ moving horizontally with velocity $u_0$ strikes the far end of the rod and sticks to it. What is the magnitude of the hinge impulse during the collision?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{Mu_0}{4}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{Mu_0}{8}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3Mu_0}{8}$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Conserving angular momentum about $O$: $Mu_0 L = \\left(ML^2 + \\frac{ML^2}{3}\\right)\\omega \\implies \\omega = \\frac{3u_0}{4L}$. The hinge impulse is $I_H = P_{f,\\text{sys}} - P_{i,\\text{sys}} = \\left(M\\omega L + M\\frac{\\omega L}{2}\\right) - Mu_0 = \\frac{3}{4}Mu_0 + \\frac{3}{8}Mu_0 - Mu_0 = \\frac{Mu_0}{8}$."
+  },
+  {
+    "id": "ami-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A uniform rod of mass $M$ and length $L$ is hinged at its top end $O$. A small ball of mass $m$ moving horizontally with velocity $v_0$ strikes the lower end with coefficient of restitution $e$. What is the angular velocity $\\omega'$ of the rod immediately after impact?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{3(1 + e)mv_0}{(3m + M)L}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{(3m - eM)v_0}{(3m + M)L}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3(1 - e)mv_0}{(3m + M)L}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{(1 + e)mv_0}{(m + M)L}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Conserving angular momentum about the hinge gives $3mv_B' + ML\\omega' = 3mv_0$, and the restitution relation at the lower end gives $L\\omega' - v_B' = ev_0$. Eliminating $v_B'$ yields $\\omega' = \\frac{3(1 + e)mv_0}{(3m + M)L}$."
+  }
+]

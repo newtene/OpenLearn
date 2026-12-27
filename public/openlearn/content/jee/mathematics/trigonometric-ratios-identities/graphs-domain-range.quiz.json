@@ -1,0 +1,158 @@
+[
+  {
+    "id": "gdr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is the correct domain of $y = \\cot x$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\mathbb{R} - \\{n\\pi : n \\in \\mathbb{I}\\}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\mathbb{R} - \\{(2n+1)\\frac{\\pi}{2} : n \\in \\mathbb{I}\\}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\mathbb{R}$"
+      },
+      {
+        "id": "D",
+        "text": "$(-\\infty, -1] \\cup [1, \\infty)$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Since $\\cot x = \\frac{\\cos x}{\\sin x}$, $\\cot x$ is not defined wherever $\\sin x = 0$. Because $\\sin(n\\pi) = 0$ for all $n \\in \\mathbb{I}$, the domain of $\\cot x$ is $\\mathbb{R} - \\{n\\pi : n \\in \\mathbb{I}\\}$."
+  },
+  {
+    "id": "gdr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For any integer $m \\in \\mathbb{I}$ and $n \\in \\mathbb{I}$, what is the value of $\\cos((2m-1)\\pi) + \\tan(n\\pi)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$0$"
+      },
+      {
+        "id": "C",
+        "text": "$-1$"
+      },
+      {
+        "id": "D",
+        "text": "Not defined"
+      }
+    ],
+    "answer": "C",
+    "solution": "The cosine of an odd integral multiple of $\\pi$ is $-1$, so $\\cos((2m-1)\\pi) = -1$. The tangent of an integral multiple of $\\pi$ is $0$, so $\\tan(n\\pi) = 0$. Adding them gives $-1 + 0 = -1$."
+  },
+  {
+    "id": "gdr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Find the two possible values of $\\theta$ in $(0, 2\\pi)$ satisfying $\\operatorname{cosec}\\theta = -2$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$150^\\circ, 210^\\circ$"
+      },
+      {
+        "id": "B",
+        "text": "$210^\\circ, 330^\\circ$"
+      },
+      {
+        "id": "C",
+        "text": "$240^\\circ, 300^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "$120^\\circ, 240^\\circ$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Given $\\operatorname{cosec}\\theta = -2$, we have $\\sin\\theta = -\\frac{1}{2}$. In $(0, 2\\pi)$, sine is negative in the 3rd and 4th quadrants, giving $\\theta = \\pi + \\frac{\\pi}{6} = 210^\\circ$ and $\\theta = 2\\pi - \\frac{\\pi}{6} = 330^\\circ$."
+  },
+  {
+    "id": "gdr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the number of solutions of the equation $\\cot\\theta = 1$ in the interval $(-2\\pi, 2\\pi)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2$"
+      },
+      {
+        "id": "B",
+        "text": "$3$"
+      },
+      {
+        "id": "C",
+        "text": "$4$"
+      },
+      {
+        "id": "D",
+        "text": "$6$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In $(0, 2\\pi)$, $\\cot\\theta = 1$ at $\\theta = \\frac{\\pi}{4}$ and $\\theta = \\frac{5\\pi}{4}$. Since $\\cot\\theta$ is periodic with period $\\pi$, subtracting $\\pi$ and $2\\pi$ from $\\frac{\\pi}{4}$ gives $\\theta = -\\frac{3\\pi}{4}$ and $-\\frac{7\\pi}{4}$ in $(-2\\pi, 0)$. Hence there are $4$ solutions in $(-2\\pi, 2\\pi)$."
+  },
+  {
+    "id": "gdr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Find the range of the function $y = 4\\tan x \\cos x$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[-4, 4]$"
+      },
+      {
+        "id": "B",
+        "text": "$(-4, 4)$"
+      },
+      {
+        "id": "C",
+        "text": "$(-\\infty, \\infty)$"
+      },
+      {
+        "id": "D",
+        "text": "$[0, 4)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Writing $\\tan x = \\frac{\\sin x}{\\cos x}$, we get $y = 4\\sin x$ for all $\\cos x \\neq 0$, i.e., $x \\neq (2n+1)\\frac{\\pi}{2}$. Because $x = (2n+1)\\frac{\\pi}{2}$ are excluded from the domain, $\\sin x$ never attains $\\pm 1$, so $y$ never attains $\\pm 4$. Thus the range is $(-4, 4)$."
+  },
+  {
+    "id": "gdr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Find the number of solutions of the equation $\\sec\\theta = 2$ in $(-2\\pi, 2\\pi)$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2$"
+      },
+      {
+        "id": "B",
+        "text": "$3$"
+      },
+      {
+        "id": "C",
+        "text": "$4$"
+      },
+      {
+        "id": "D",
+        "text": "$8$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Given $\\sec\\theta = 2$, we have $\\cos\\theta = \\frac{1}{2}$. In $(0, 2\\pi)$, this gives $\\theta = \\frac{\\pi}{3}$ and $\\theta = \\frac{5\\pi}{3}$. By the $2\\pi$ periodicity of $\\sec\\theta$, subtracting $2\\pi$ yields $\\theta = -\\frac{5\\pi}{3}$ and $\\theta = -\\frac{\\pi}{3}$ in $(-2\\pi, 0)$. Therefore, there are $4$ solutions in $(-2\\pi, 2\\pi)$."
+  }
+]

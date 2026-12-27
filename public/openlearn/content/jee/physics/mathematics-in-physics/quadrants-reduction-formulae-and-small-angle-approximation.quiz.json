@@ -1,0 +1,158 @@
+[
+  {
+    "id": "qdr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $\\sin\\theta < 0$ and $\\cos\\theta > 0$, in which quadrant does the angle $\\theta$ lie?",
+    "options": [
+      {
+        "id": "A",
+        "text": "First quadrant"
+      },
+      {
+        "id": "B",
+        "text": "Second quadrant"
+      },
+      {
+        "id": "C",
+        "text": "Third quadrant"
+      },
+      {
+        "id": "D",
+        "text": "Fourth quadrant"
+      }
+    ],
+    "answer": "D",
+    "solution": "By the ASTC rule, $\\cos\\theta$ is positive in the First and Fourth quadrants. Since $\\sin\\theta < 0$ (not positive), $\\theta$ cannot be in the First quadrant and must lie in the Fourth quadrant."
+  },
+  {
+    "id": "qdr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the exact value of $\\sin 300^\\circ$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\frac{1}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\sqrt{3}}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{\\sqrt{3}}{2}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Write $300^\\circ = 270^\\circ + 30^\\circ$, which lies in Quadrant IV where $\\sin$ is negative. Since $270^\\circ = 3 \\times 90^\\circ$ (odd multiple), $\\sin$ changes to $\\cos$: $\\sin(270^\\circ + 30^\\circ) = -\\cos 30^\\circ = -\\frac{\\sqrt{3}}{2}$."
+  },
+  {
+    "id": "qdr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following is equal to $\\cos\\left(\\frac{3\\pi}{2} + \\theta\\right)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sin\\theta$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\sin\\theta$"
+      },
+      {
+        "id": "C",
+        "text": "$\\cos\\theta$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\cos\\theta$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Here $\\frac{3\\pi}{2} = 3 \\times \\frac{\\pi}{2}$ has odd $n = 3$, so $\\cos$ changes to its co-function $\\sin$. For acute $\\theta$, $\\frac{3\\pi}{2} + \\theta$ lies in Quadrant IV where $\\cos$ is positive, so $\\cos\\left(\\frac{3\\pi}{2} + \\theta\\right) = +\\sin\\theta$."
+  },
+  {
+    "id": "qdr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Using double-angle and half-angle identities, what is $\\frac{1 - \\cos 2A}{1 + \\cos 2A}$ equal to (where $\\cos A \\neq 0$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\cot^2 A$"
+      },
+      {
+        "id": "B",
+        "text": "$\\tan^2 A$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sin^2 A$"
+      },
+      {
+        "id": "D",
+        "text": "$\\tan 2A$"
+      }
+    ],
+    "answer": "B",
+    "solution": "From $1 - \\cos 2A = 2\\sin^2 A$ and $1 + \\cos 2A = 2\\cos^2 A$, dividing gives $\\frac{2\\sin^2 A}{2\\cos^2 A} = \\tan^2 A$."
+  },
+  {
+    "id": "qdr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Using the small angle approximation, what is the approximate value of $\\sin 2^\\circ$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\pi}{90}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\pi}{180}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since $2^\\circ < 5^\\circ$, the small angle approximation $\\sin\\theta \\approx \\theta$ applies, provided $\\theta$ is in radians. Converting $2^\\circ$ to radians: $\\theta = 2^\\circ \\times \\frac{\\pi}{180^\\circ} = \\frac{\\pi}{90}\\text{ rad}$, so $\\sin 2^\\circ \\approx \\frac{\\pi}{90}$."
+  },
+  {
+    "id": "qdr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $\\theta$ is a small positive angle ($\\theta < 5^\\circ$, measured in radians), what is the approximate value of $\\frac{\\sin(90^\\circ + \\theta) - \\cos(180^\\circ - \\theta)}{\\tan(180^\\circ + \\theta)}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{\\theta}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2}{\\theta}$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\theta$"
+      }
+    ],
+    "answer": "C",
+    "solution": "First apply reduction formulae: $\\sin(90^\\circ + \\theta) = \\cos\\theta$, $\\cos(180^\\circ - \\theta) = -\\cos\\theta$, and $\\tan(180^\\circ + \\theta) = \\tan\\theta$. The expression becomes $\\frac{\\cos\\theta - (-\\cos\\theta)}{\\tan\\theta} = \\frac{2\\cos\\theta}{\\tan\\theta}$. For small $\\theta$ in radians, $\\cos\\theta \\approx 1$ and $\\tan\\theta \\approx \\theta$, yielding $\\frac{2}{\\theta}$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cycl-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the correct IUPAC name for a compound consisting of two cyclopropyl rings attached to the same carbon of a methane unit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dicyclopropylmethane"
+      },
+      {
+        "id": "B",
+        "text": "1,1-Dicyclopropylethane"
+      },
+      {
+        "id": "C",
+        "text": "Cyclopropylcyclopropane"
+      },
+      {
+        "id": "D",
+        "text": "Bicyclo[3.3.0]heptane"
+      }
+    ],
+    "answer": "A",
+    "solution": "When more than one alicyclic ring is attached to a single open chain, the compound is named as a derivative of the alkane and the rings are treated as substituents. Here, two cyclopropyl groups are attached to a 1-carbon chain (methane), giving dicyclopropylmethane."
+  },
+  {
+    "id": "cycl-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement correctly describes the bracket notation for bicyclic and spiro alkanes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both bicyclo[x.y.z] and spiro[x.y] list numbers in decreasing order."
+      },
+      {
+        "id": "B",
+        "text": "Bicyclo[x.y.z] lists numbers in decreasing order ($x \\ge y \\ge z$), whereas spiro[x.y] lists numbers in ascending order ($x \\le y$)."
+      },
+      {
+        "id": "C",
+        "text": "Bicyclo[x.y.z] lists numbers in ascending order, whereas spiro[x.y] lists numbers in decreasing order."
+      },
+      {
+        "id": "D",
+        "text": "Both bicyclo[x.y.z] and spiro[x.y] include the shared bridgehead or spiro carbons in the bracket counts."
+      }
+    ],
+    "answer": "B",
+    "solution": "In bicyclic nomenclature, the three bridge-line carbon counts (excluding the two bridgehead carbons) are written in decreasing order ($x \\ge y \\ge z$). In spiro nomenclature, the two ring-atom counts (excluding the single spiro atom) are written in ascending order ($x \\le y$)."
+  },
+  {
+    "id": "cycl-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When a cyclohex-1-ene ring has two methyl groups on one allylic carbon and one ethyl group on the other allylic carbon, why is it named 6-ethyl-3,3-dimethylcyclohex-1-ene rather than 3-ethyl-6,6-dimethylcyclohex-1-ene?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Methyl has higher alphabetical priority than ethyl."
+      },
+      {
+        "id": "B",
+        "text": "The double bond must be numbered away from the ethyl group."
+      },
+      {
+        "id": "C",
+        "text": "Alphabetical priority cannot violate the lowest set of locants rule, and $(3,3,6)$ is lower than $(3,6,6)$."
+      },
+      {
+        "id": "D",
+        "text": "Disubstituted carbons always receive locant 1."
+      }
+    ],
+    "answer": "C",
+    "solution": "The double bond takes locants 1 and 2. Numbering toward the gem-dimethyl carbon gives substituent locants $(3,3,6)$, whereas numbering toward the ethyl carbon gives $(3,6,6)$. Since $(3,3,6)$ is lower at the second point of difference, it is chosen even though ethyl precedes methyl alphabetically."
+  },
+  {
+    "id": "cycl-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A compound has a cyclohexene ring attached at C1 to the C1 position of a hex-3-en-1-yl side chain. Which part is selected as the parent hydrocarbon, and what is the correct IUPAC name?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Side chain is parent: 1-(cyclohex-1-en-1-yl)hex-3-ene"
+      },
+      {
+        "id": "B",
+        "text": "Ring is parent: 1-(hex-3-en-1-yl)cyclohex-1-ene"
+      },
+      {
+        "id": "C",
+        "text": "Side chain is parent: 6-(cyclohex-1-en-1-yl)hex-3-ene"
+      },
+      {
+        "id": "D",
+        "text": "Named as an alkane derivative: cyclohexylhexene"
+      }
+    ],
+    "answer": "B",
+    "solution": "Both the ring and the side chain have 1 double bond (equal unsaturation) and 6 carbon atoms (equal carbon count). When unsaturation and number of carbon atoms are both equal, the ring is selected as the parent chain, giving 1-(hex-3-en-1-yl)cyclohex-1-ene."
+  },
+  {
+    "id": "cycl-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "How many total carbon atoms are present in bicyclo[4.3.0]nonane, and what are the sizes of the two fused rings?",
+    "options": [
+      {
+        "id": "A",
+        "text": "7 total carbons; a 4-membered ring and a 3-membered ring"
+      },
+      {
+        "id": "B",
+        "text": "9 total carbons; a 6-membered ring and a 5-membered ring"
+      },
+      {
+        "id": "C",
+        "text": "9 total carbons; a 4-membered ring and a 3-membered ring"
+      },
+      {
+        "id": "D",
+        "text": "11 total carbons; a 6-membered ring and a 5-membered ring"
+      }
+    ],
+    "answer": "B",
+    "solution": "Total carbons equal $x + y + z + 2 = 4 + 3 + 0 + 2 = 9$ (nonane). Because $z = 0$, the two bridgehead carbons are directly bonded, forming a 6-membered ring ($4 + 2 = 6$) fused to a 5-membered ring ($3 + 2 = 5$)."
+  },
+  {
+    "id": "cycl-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In 4-oxaspiro[2.4]heptane, where does numbering begin and what is the locant of the spiro carbon atom?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Begins at the oxygen atom; spiro carbon is at position 2"
+      },
+      {
+        "id": "B",
+        "text": "Begins at a carbon in the larger ring next to the spiro atom; spiro carbon is at position 5"
+      },
+      {
+        "id": "C",
+        "text": "Begins at a carbon in the smaller ring next to the spiro atom; spiro carbon is at position 3"
+      },
+      {
+        "id": "D",
+        "text": "Begins at the spiro carbon itself as position 1"
+      }
+    ],
+    "answer": "C",
+    "solution": "Numbering of a spiro compound starts at a ring atom next to the spiro atom and proceeds through the smaller ring first. In spiro[2.4]heptane, the smaller ring has 2 non-spiro carbons (C1 and C2), placing the spiro atom at position 3, followed by the oxygen atom at position 4."
+  }
+]

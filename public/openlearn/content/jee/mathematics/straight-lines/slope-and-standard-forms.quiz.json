@@ -1,0 +1,158 @@
+[
+  {
+    "id": "slp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the slope of a straight line that makes an angle of $120^\\circ$ with the positive direction of the $x$-axis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sqrt{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\sqrt{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\frac{1}{\\sqrt{3}}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{\\sqrt{3}}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The slope of a line with inclination $\\theta$ is $m = \\tan\\theta$. For $\\theta = 120^\\circ$, we have $m = \\tan 120^\\circ = \\tan(180^\\circ - 60^\\circ) = -\\tan 60^\\circ = -\\sqrt{3}$."
+  },
+  {
+    "id": "slp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If the lines $x + 4y - 5 = 0$ and $4x + ky + 7 = 0$ are perpendicular to each other, what is the value of $k$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3$"
+      },
+      {
+        "id": "B",
+        "text": "$4$"
+      },
+      {
+        "id": "C",
+        "text": "$-1$"
+      },
+      {
+        "id": "D",
+        "text": "$-4$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The slope of $x + 4y - 5 = 0$ is $m_1 = -\\frac{1}{4}$. Since $m_1 \\neq 0$, the second line is not vertical ($k \\neq 0$) and has slope $m_2 = -\\frac{4}{k}$. For perpendicular lines, $m_1 m_2 = -1 \\implies \\left(-\\frac{1}{4}\\right)\\left(-\\frac{4}{k}\\right) = -1 \\implies \\frac{1}{k} = -1 \\implies k = -1$."
+  },
+  {
+    "id": "slp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What are the equations of the straight lines passing through $(3, 4)$ such that the sum of their intercepts on the coordinate axes is $14$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4x - 3y = 24$ and $x - y = 7$"
+      },
+      {
+        "id": "B",
+        "text": "$4x + 3y = 24$ and $x + y = 7$"
+      },
+      {
+        "id": "C",
+        "text": "$4x + 3y + 24 = 0$ and $x + y + 7 = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$4x - 3y + 24 = 0$ and $x - y + 7 = 0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Let the line be $\\frac{x}{a} + \\frac{y}{b} = 1$. Since it passes through $(3, 4)$, $\\frac{3}{a} + \\frac{4}{b} = 1$. With $b = 14 - a$, we get $\\frac{3}{a} + \\frac{4}{14 - a} = 1 \\implies a^2 - 13a + 42 = 0 \\implies (a - 7)(a - 6) = 0$. For $a = 7, b = 7$, the line is $x + y = 7$. For $a = 6, b = 8$, the line is $\\frac{x}{6} + \\frac{y}{8} = 1 \\implies 4x + 3y = 24$."
+  },
+  {
+    "id": "slp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For what value of $K$ are the three points $(K + 1, 2 - K)$, $(1 - K, -K)$, and $(2 + K, 3 - K)$ collinear?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$K = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$K = 1$"
+      },
+      {
+        "id": "C",
+        "text": "$K = -1$"
+      },
+      {
+        "id": "D",
+        "text": "$K = 2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $K = 0$, the points are $(1, 2), (1, 0), (2, 3)$, which are not collinear. For $K \\neq 0$, equating the slopes between consecutive pairs gives $\\frac{(2 - K) - (-K)}{(K + 1) - (1 - K)} = \\frac{-K - (3 - K)}{(1 - K) - (2 + K)}$, so $\\frac{2}{2K} = \\frac{-3}{-1 - 2K} \\implies \\frac{1}{K} = \\frac{3}{1 + 2K} \\implies 1 + 2K = 3K \\implies K = 1$."
+  },
+  {
+    "id": "slp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A line $L$ passes through $(1, 1)$ and $(0, 2)$, and a line $M$ perpendicular to $L$ passes through $\\left(0, -\\frac{1}{2}\\right)$. What is the area of the triangle formed by $L$, $M$, and the $y$-axis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{25}{8}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{25}{16}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{25}{4}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{25}{32}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The slope of $L$ is $\\frac{2 - 1}{0 - 1} = -1$, so $L$ is $y = -x + 2$, meeting the $y$-axis at $P(0, 2)$. Since $M \\perp L$, $m_M = 1$, and $M$ passes through $R\\left(0, -\\frac{1}{2}\\right)$, giving $y = x - \\frac{1}{2}$. Solving $L$ and $M$ simultaneously gives $-x + 2 = x - \\frac{1}{2} \\implies x = \\frac{5}{4}, y = \\frac{3}{4}$. The triangle has base $PR = 2 - \\left(-\\frac{1}{2}\\right) = \\frac{5}{2}$ along the $y$-axis and height $\\frac{5}{4}$, so its area is $\\frac{1}{2} \\times \\frac{5}{2} \\times \\frac{5}{4} = \\frac{25}{16}$."
+  },
+  {
+    "id": "slp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two points $A$ and $B$ move on the positive $x$-axis and positive $y$-axis respectively such that $OA + OB = K$ (a positive constant). What is the locus of the foot of the perpendicular from the origin $O$ to the line $AB$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(x + y)(x^2 + y^2) = Kxy$"
+      },
+      {
+        "id": "B",
+        "text": "$(x - y)(x^2 + y^2) = Kxy$"
+      },
+      {
+        "id": "C",
+        "text": "$x^2 + y^2 = K(x + y)$"
+      },
+      {
+        "id": "D",
+        "text": "$xy(x + y) = K(x^2 + y^2)$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Let $AB$ be $\\frac{x}{a} + \\frac{y}{b} = 1$ with $a + b = K$. If $M(h, k)$ is the foot of the perpendicular from $O$, then $m_{AB} \\cdot m_{OM} = -1 \\implies \\left(-\\frac{b}{a}\\right)\\left(\\frac{k}{h}\\right) = -1 \\implies ah = bk$. Using $a + b = K$, we obtain $a = \\frac{kK}{h + k}$ and $b = \\frac{hK}{h + k}$. Since $M(h, k)$ lies on $AB$, $\\frac{h}{a} + \\frac{k}{b} = 1 \\implies \\frac{h(h + k)}{kK} + \\frac{k(h + k)}{hK} = 1 \\implies (h + k)(h^2 + k^2) = Khk$. Replacing $(h, k)$ with $(x, y)$ gives $(x + y)(x^2 + y^2) = Kxy$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ent-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to the Third Law of Thermodynamics, what is the entropy of a perfectly crystalline substance at absolute zero ($0\\text{ K}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$S_{0\\text{ K}} = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$S_{0\\text{ K}} = R \\ln 2$"
+      },
+      {
+        "id": "C",
+        "text": "$S_{0\\text{ K}} = \\infty$"
+      },
+      {
+        "id": "D",
+        "text": "$S_{0\\text{ K}} = C_{V,m}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The Third Law of Thermodynamics states that at absolute zero ($0\\text{ K}$), every perfectly crystalline solid is in a state of complete order, so its entropy is zero: $S_{0\\text{ K}} = 0$."
+  },
+  {
+    "id": "ent-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For a reversible phase transition occurring at constant temperature $T_{\\text{transition}}$ and constant pressure, what is $\\Delta S_{\\text{total}}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\Delta H_{P,T}}{T_{\\text{transition}}}$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\frac{\\Delta H_{P,T}}{T_{\\text{transition}}}$"
+      },
+      {
+        "id": "C",
+        "text": "$0$"
+      },
+      {
+        "id": "D",
+        "text": "Greater than $0$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For a reversible phase transition, $\\Delta S_{\\text{system}} = \\frac{\\Delta H_{P,T}}{T_{\\text{transition}}}$ and $\\Delta S_{\\text{surr}} = -\\frac{\\Delta H_{P,T}}{T_{\\text{transition}}}$, so $\\Delta S_{\\text{total}} = \\Delta S_{\\text{system}} + \\Delta S_{\\text{surr}} = 0$."
+  },
+  {
+    "id": "ent-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In an irreversible isothermal process where a system absorbs actual heat $q_{\\text{irr}}$ at temperature $T$, how is $\\Delta S_{\\text{surrounding}}$ calculated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\Delta S_{\\text{surr}} = -\\Delta S_{\\text{system}}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\Delta S_{\\text{surr}} = -\\frac{q_{\\text{irr}}}{T}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\Delta S_{\\text{surr}} = +\\frac{q_{\\text{irr}}}{T}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\Delta S_{\\text{surr}} = 0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Because the surroundings are very large, their internal equilibrium is not disturbed, so the actual heat exchange of the system acts as a reversible heat exchange for the surroundings: $(q_{\\text{rev}})_{\\text{surr}} = -q_{\\text{irr}}$, giving $\\Delta S_{\\text{surr}} = -\\frac{q_{\\text{irr}}}{T}$."
+  },
+  {
+    "id": "ent-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A liquid has an enthalpy of vaporization of $30\\text{ kJ mol}^{-1}$ and an entropy of vaporization of $75\\text{ J mol}^{-1}\\text{K}^{-1}$. What is its boiling point at $1\\text{ atm}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$250\\text{ K}$"
+      },
+      {
+        "id": "B",
+        "text": "$400\\text{ K}$"
+      },
+      {
+        "id": "C",
+        "text": "$450\\text{ K}$"
+      },
+      {
+        "id": "D",
+        "text": "$600\\text{ K}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At the boiling point, $\\Delta S_{\\text{vap}} = \\frac{\\Delta H_{\\text{vap}}}{T_b}$, so $T_b = \\frac{30 \\times 10^3\\text{ J mol}^{-1}}{75\\text{ J mol}^{-1}\\text{K}^{-1}} = 400\\text{ K}$."
+  },
+  {
+    "id": "ent-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two moles of an ideal gas undergo free expansion ($P_{\\text{ext}} = 0$, $\\Delta T = 0$) from $10\\text{ L}$ to $80\\text{ L}$. Which statement is true about $\\Delta S_{\\text{system}}$ and $\\Delta S_{\\text{surr}}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\Delta S_{\\text{system}} = 0$ and $\\Delta S_{\\text{surr}} = 0$ because $q_{\\text{actual}} = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\Delta S_{\\text{system}} = 2R \\ln 8 > 0$ and $\\Delta S_{\\text{surr}} = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$\\Delta S_{\\text{system}} = 2R \\ln 8 > 0$ and $\\Delta S_{\\text{surr}} = -2R \\ln 8$"
+      },
+      {
+        "id": "D",
+        "text": "$\\Delta S_{\\text{system}} = 2 C_{V,m} \\ln 8$ and $\\Delta S_{\\text{surr}} = 0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In free expansion of an ideal gas, $q_{\\text{actual}} = 0$ so $\\Delta S_{\\text{surr}} = 0$, and $\\Delta T = 0$. However, $\\Delta S_{\\text{system}}$ is evaluated along a reversible isothermal path: $\\Delta S_{\\text{system}} = nR \\ln\\left(\\frac{V_2}{V_1}\\right) = 2R \\ln\\left(\\frac{80}{10}\\right) = 2R \\ln 8 > 0$."
+  },
+  {
+    "id": "ent-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why is $\\Delta S_{\\text{system}} > 0$ during an irreversible adiabatic expansion of an ideal gas, whereas $\\Delta S_{\\text{system}} = 0$ during a reversible adiabatic expansion to the same final volume?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Heat is absorbed from the surroundings in the irreversible expansion"
+      },
+      {
+        "id": "B",
+        "text": "The system does less work, resulting in a smaller temperature decrease, so the positive volume term outweighs the negative temperature term"
+      },
+      {
+        "id": "C",
+        "text": "The temperature increases during irreversible adiabatic expansion"
+      },
+      {
+        "id": "D",
+        "text": "The molar heat capacity $C_{V,m}$ becomes zero during irreversible expansion"
+      }
+    ],
+    "answer": "B",
+    "solution": "Due to the sudden decrease in external pressure, the gas faces less resistance and performs less work, so its temperature drops less than in a reversible expansion. Thus, the negative term $n C_{V,m} \\ln(T_2/T_1)$ is smaller in magnitude than the positive volume term $nR \\ln(V_2/V_1)$, making $\\Delta S_{\\text{system}} > 0$."
+  }
+]

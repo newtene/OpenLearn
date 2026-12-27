@@ -1,0 +1,158 @@
+[
+  {
+    "id": "tor-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Let $A = \\{1, 2, 3\\}$. Which of the following is the identity relation $I_A$ on $A$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\{(1, 1), (2, 2)\\}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\{(1, 1), (2, 2), (3, 3)\\}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\{(1, 1), (2, 2), (3, 3), (1, 3)\\}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\emptyset$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The identity relation on $A$ is $I_A = \\{(a, a) : a \\in A\\}$, so every element of $A$ must be related to itself only. Option A misses $(3, 3)$, Option C includes $(1, 3)$ where $1 \\neq 3$, and Option D is the void relation. Thus Option B is $I_A$."
+  },
+  {
+    "id": "tor-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Let $A = \\{1, 2, 3\\}$ and $R = \\{(1, 1), (3, 3), (2, 1), (3, 2)\\}$. Why is $R$ NOT a reflexive relation on $A$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because $(2, 1) \\in R$ but $(1, 2) \\notin R$"
+      },
+      {
+        "id": "B",
+        "text": "Because $(3, 2) \\in R$ and $(2, 1) \\in R$"
+      },
+      {
+        "id": "C",
+        "text": "Because $2 \\in A$ but $(2, 2) \\notin R$"
+      },
+      {
+        "id": "D",
+        "text": "Because $R \\neq A \\times A$"
+      }
+    ],
+    "answer": "C",
+    "solution": "A relation $R$ on $A$ is reflexive if $(a, a) \\in R$ for all $a \\in A$. Since $2 \\in A$ and $(2, 2) \\notin R$, $R$ fails the definition of reflexivity."
+  },
+  {
+    "id": "tor-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Let $L$ be the set of all lines in a plane. The relation $R$ on $L$ defined by $(x, y) \\in R \\iff x \\perp y$ (line $x$ is perpendicular to line $y$) is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reflexive and symmetric, but not transitive"
+      },
+      {
+        "id": "B",
+        "text": "Symmetric, but neither reflexive nor transitive"
+      },
+      {
+        "id": "C",
+        "text": "Transitive, but neither reflexive nor symmetric"
+      },
+      {
+        "id": "D",
+        "text": "An equivalence relation"
+      }
+    ],
+    "answer": "B",
+    "solution": "No line is perpendicular to itself, so $R$ is not reflexive. If $L_1 \\perp L_2$, then $L_2 \\perp L_1$, so $R$ is symmetric. However, if $L_1 \\perp L_2$ and $L_2 \\perp L_3$, then $L_1 \\parallel L_3$ (not perpendicular), so $R$ is not transitive."
+  },
+  {
+    "id": "tor-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "On the set $A = \\{a, b, c\\}$, consider $R_2 = \\{(a, b), (b, a), (a, c), (c, a)\\}$. Which properties does $R_2$ satisfy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Symmetric only"
+      },
+      {
+        "id": "B",
+        "text": "Reflexive and symmetric"
+      },
+      {
+        "id": "C",
+        "text": "Symmetric and transitive"
+      },
+      {
+        "id": "D",
+        "text": "Reflexive, symmetric, and transitive"
+      }
+    ],
+    "answer": "A",
+    "solution": "$(a, a), (b, b), (c, c) \\notin R_2$, so $R_2$ is not reflexive. Every pair in $R_2$ has its reverse in $R_2$, so $R_2$ is symmetric. Finally, $(c, a) \\in R_2$ and $(a, b) \\in R_2$, but $(c, b) \\notin R_2$, so $R_2$ is not transitive."
+  },
+  {
+    "id": "tor-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following statements about asymmetric and antisymmetric relations on a non-empty set $A$ is ALWAYS true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Every antisymmetric relation is asymmetric"
+      },
+      {
+        "id": "B",
+        "text": "An asymmetric relation can contain $(a, a)$ for some $a \\in A$"
+      },
+      {
+        "id": "C",
+        "text": "Every asymmetric relation is antisymmetric, but not conversely"
+      },
+      {
+        "id": "D",
+        "text": "A relation cannot be both symmetric and antisymmetric"
+      }
+    ],
+    "answer": "C",
+    "solution": "If $R$ is asymmetric, then $(a, b) \\in R \\implies (b, a) \\notin R$, so the hypothesis \"$(a, b) \\in R$ and $(b, a) \\in R$\" is never satisfied, making $R$ vacuously antisymmetric. Conversely, the \"divides\" relation on $\\mathbb{N}$ is antisymmetric (since $a \\mid b$ and $b \\mid a \\implies a = b$) but not asymmetric because $(a, a) \\in R$. Note also that $I_A$ is both symmetric and antisymmetric."
+  },
+  {
+    "id": "tor-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "On the set $\\mathbb{N}$ of natural numbers, consider the relation $R$ defined by $x R y \\iff x \\text{ divides } y$. Which of the following is true for $R$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reflexive, symmetric, and transitive"
+      },
+      {
+        "id": "B",
+        "text": "Reflexive, antisymmetric, and transitive"
+      },
+      {
+        "id": "C",
+        "text": "Reflexive, asymmetric, and transitive"
+      },
+      {
+        "id": "D",
+        "text": "Symmetric and antisymmetric, but not reflexive"
+      }
+    ],
+    "answer": "B",
+    "solution": "For all $a \\in \\mathbb{N}$, $a \\mid a$, so $R$ is reflexive (and hence not asymmetric). If $a \\mid b$ and $b \\mid a$ in $\\mathbb{N}$, then $a = b$, so $R$ is antisymmetric (and not symmetric, since $2 \\mid 4$ but $4 \\nmid 2$). Finally, if $a \\mid b$ and $b \\mid c$, then $a \\mid c$, so $R$ is transitive."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "prf-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement correctly distinguishes an inertial frame of reference from a non-inertial frame of reference?",
+    "options": [
+      {
+        "id": "A",
+        "text": "An inertial frame must be completely at rest, whereas any moving frame is non-inertial."
+      },
+      {
+        "id": "B",
+        "text": "An inertial frame has zero acceleration, whereas a non-inertial frame is accelerating."
+      },
+      {
+        "id": "C",
+        "text": "Newton's second law is valid only in non-inertial frames without modification."
+      },
+      {
+        "id": "D",
+        "text": "Pseudo forces act in inertial frames whenever an object has nonzero velocity."
+      }
+    ],
+    "answer": "B",
+    "solution": "A frame of reference is inertial if it is at rest or moving with uniform velocity (zero acceleration). Any accelerating frame is non-inertial, and Newton's laws require adding a pseudo force $\\vec{F}_{\\text{pseudo}} = -m\\vec{a}_{\\text{frame}}$ in non-inertial frames."
+  },
+  {
+    "id": "prf-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is a true property of a pseudo force?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It always has an equal and opposite reaction pair acting on another body."
+      },
+      {
+        "id": "B",
+        "text": "It always acts in the same direction as the acceleration of the frame."
+      },
+      {
+        "id": "C",
+        "text": "It is a fictitious force with no reaction pair, acting opposite to the frame's acceleration."
+      },
+      {
+        "id": "D",
+        "text": "It is proportional to the velocity of the non-inertial frame."
+      }
+    ],
+    "answer": "C",
+    "solution": "A pseudo force $\\vec{F}_{\\text{pseudo}} = -m\\vec{a}_{\\text{frame}}$ is a fictitious force, meaning it has no Newton's third-law reaction pair, and the negative sign means it always acts opposite to the acceleration of the frame of reference."
+  },
+  {
+    "id": "prf-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A block of mass $3\\text{ kg}$ is placed on the floor of a truck moving with velocity $10\\hat{i}\\text{ m/s}$ and acceleration $(-4\\hat{i} + 2\\hat{j})\\text{ m/s}^2$. What is the pseudo force acting on the block in the truck's frame?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(12\\hat{i} - 6\\hat{j})\\text{ N}$"
+      },
+      {
+        "id": "B",
+        "text": "$(-12\\hat{i} + 6\\hat{j})\\text{ N}$"
+      },
+      {
+        "id": "C",
+        "text": "$(-30\\hat{i} + 6\\hat{j})\\text{ N}$"
+      },
+      {
+        "id": "D",
+        "text": "$(18\\hat{i} - 6\\hat{j})\\text{ N}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The pseudo force depends only on the mass and the frame's acceleration (not its velocity): $$\\vec{F}_{\\text{pseudo}} = -m\\vec{a}_{\\text{frame}} = -3(-4\\hat{i} + 2\\hat{j}) = (12\\hat{i} - 6\\hat{j})\\text{ N}$$"
+  },
+  {
+    "id": "prf-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A $50\\text{ kg}$ person stands on a weighing machine inside a lift that is moving upward while retarding (slowing down) at $2\\text{ m/s}^2$. Taking $g = 10\\text{ m/s}^2$, what is the apparent weight shown by the machine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$600\\text{ N}$"
+      },
+      {
+        "id": "B",
+        "text": "$500\\text{ N}$"
+      },
+      {
+        "id": "C",
+        "text": "$400\\text{ N}$"
+      },
+      {
+        "id": "D",
+        "text": "$100\\text{ N}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "When a lift is retarding upward (Case III), its acceleration is downward ($-a$), so the normal reaction is $N = m(g - a) = 50(10 - 2) = 400\\text{ N}$."
+  },
+  {
+    "id": "prf-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A $5\\text{ kg}$ block rests on a smooth horizontal floor and is pulled to the right by a $5\\text{ N}$ force. An observer $C$ moves to the right with an acceleration of $3\\text{ m/s}^2$. What is the acceleration of the block as observed by $C$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1\\text{ m/s}^2$ to the right"
+      },
+      {
+        "id": "B",
+        "text": "$2\\text{ m/s}^2$ to the left"
+      },
+      {
+        "id": "C",
+        "text": "$4\\text{ m/s}^2$ to the right"
+      },
+      {
+        "id": "D",
+        "text": "$3\\text{ m/s}^2$ to the left"
+      }
+    ],
+    "answer": "B",
+    "solution": "In observer $C$'s non-inertial frame, a pseudo force $F_{\\text{pseudo}} = m a_C = 5 \\times 3 = 15\\text{ N}$ acts to the left (opposite to $C$'s acceleration). Net horizontal force is $15 - 5 = 10\\text{ N}$ to the left, so $a_{B/C} = \\frac{10}{5} = 2\\text{ m/s}^2$ to the left."
+  },
+  {
+    "id": "prf-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A block of mass $m = 2\\text{ kg}$ is placed on a smooth wedge of mass $M = 6\\text{ kg}$ and angle $\\theta = 30^\\circ$ resting on a smooth horizontal surface. What horizontal force $F$ must be applied to the wedge so that the block remains stationary relative to the wedge? (Take $g = 10\\text{ m/s}^2$.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{80}{\\sqrt{3}}\\text{ N}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{60}{\\sqrt{3}}\\text{ N}$"
+      },
+      {
+        "id": "C",
+        "text": "$80\\sqrt{3}\\text{ N}$"
+      },
+      {
+        "id": "D",
+        "text": "$40\\text{ N}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In the wedge frame, equilibrium of the block requires $N\\cos\\theta = mg$ and $N\\sin\\theta = ma$, giving $a = g\\tan\\theta$. The horizontal force accelerates the entire $(M + m)$ system: $$F = (M + m)g\\tan\\theta = (6 + 2)(10)\\tan 30^\\circ = \\frac{80}{\\sqrt{3}}\\text{ N}$$"
+  }
+]

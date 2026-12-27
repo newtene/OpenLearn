@@ -1,0 +1,158 @@
+[
+  {
+    "id": "col-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Two projectiles $A$ and $B$ are launched simultaneously in a uniform gravitational field. While both are in mid-air, what is the shape of the trajectory of $A$ as observed from $B$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A parabola"
+      },
+      {
+        "id": "B",
+        "text": "A straight line"
+      },
+      {
+        "id": "C",
+        "text": "A circle"
+      },
+      {
+        "id": "D",
+        "text": "A hyperbola"
+      }
+    ],
+    "answer": "B",
+    "solution": "Both projectiles have the same downward acceleration $\\vec{g}$, so their relative acceleration is $\\vec{a}_{AB} = \\vec{g} - \\vec{g} = \\vec{0}$. With zero relative acceleration, $\\vec{v}_{AB}$ is constant and the relative path is a straight line."
+  },
+  {
+    "id": "col-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "To find the shortest distance between two bodies $A$ and $B$ moving with constant velocities using the geometric method, we fix $B$ at rest and:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Find the intersection of their ground paths"
+      },
+      {
+        "id": "B",
+        "text": "Drop a perpendicular from $B$ onto the line of $\\vec{v}_{AB}$"
+      },
+      {
+        "id": "C",
+        "text": "Add $\\vec{v}_A + \\vec{v}_B$ and multiply by time"
+      },
+      {
+        "id": "D",
+        "text": "Assume both bodies have zero initial separation"
+      }
+    ],
+    "answer": "B",
+    "solution": "In $B$'s reference frame, $B$ is stationary and $A$ moves along a straight line in the direction of $\\vec{v}_{AB} = \\vec{v}_A - \\vec{v}_B$. The shortest distance from a point to a line is the perpendicular dropped from $B$ onto the line of $\\vec{v}_{AB}$."
+  },
+  {
+    "id": "col-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two ships $A$ and $B$ are $10\\text{ km}$ apart on a north-south line, with $B$ farther north. Ship $B$ moves west at $20\\text{ km h}^{-1}$ and ship $A$ moves north at $20\\text{ km h}^{-1}$. What is their distance of closest approach and the time taken to reach it?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5\\sqrt{2}\\text{ km}$ in $\\frac{1}{4}\\text{ h}$"
+      },
+      {
+        "id": "B",
+        "text": "$5\\text{ km}$ in $\\frac{1}{2}\\text{ h}$"
+      },
+      {
+        "id": "C",
+        "text": "$10\\sqrt{2}\\text{ km}$ in $\\frac{1}{4}\\text{ h}$"
+      },
+      {
+        "id": "D",
+        "text": "$5\\sqrt{2}\\text{ km}$ in $\\frac{1}{2}\\text{ h}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Fixing $B$ at rest gives $\\vec{v}_{AB} = 20\\hat{i} + 20\\hat{j}\\text{ km h}^{-1}$, so $|\\vec{v}_{AB}| = 20\\sqrt{2}\\text{ km h}^{-1}$ at $45^\\circ$ to the north-south line. Dropping a perpendicular gives $d_{sh} = 10\\sin 45^\\circ = 5\\sqrt{2}\\text{ km}$, and $t = \\frac{10\\cos 45^\\circ}{20\\sqrt{2}} = \\frac{5\\sqrt{2}}{20\\sqrt{2}} = \\frac{1}{4}\\text{ h}$."
+  },
+  {
+    "id": "col-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two roads intersect at right angles at $O$. Car $A$ is $500\\text{ m}$ from $O$ moving toward $O$ at $20\\text{ m/s}$, and car $B$ is $400\\text{ m}$ from $O$ on the perpendicular road moving toward $O$ at $15\\text{ m/s}$. What is the minimum distance between the two cars?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$15\\text{ m}$"
+      },
+      {
+        "id": "B",
+        "text": "$20\\text{ m}$"
+      },
+      {
+        "id": "C",
+        "text": "$25\\text{ m}$"
+      },
+      {
+        "id": "D",
+        "text": "$30\\text{ m}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "With $\\tan\\theta = \\frac{15}{20} = \\frac{3}{4}$, the relative path from $P$ crosses road $OQ$ at $OC = 500 \\times \\frac{3}{4} = 375\\text{ m}$, leaving $QC = 400 - 375 = 25\\text{ m}$. Dropping a perpendicular gives $d_{\\min} = QC\\cos\\theta = 25 \\times \\frac{4}{5} = 20\\text{ m}$."
+  },
+  {
+    "id": "col-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two towers $AB$ ($20\\text{ m}$ high) and $CD$ ($30\\text{ m}$ high) are separated by distance $d$. Mass $m$ is thrown horizontally from $A$ at $10\\text{ m/s}$ toward $CD$, and simultaneously mass $2m$ is thrown from $C$ at $60^\\circ$ below the horizontal toward $AB$ at $10\\text{ m/s}$. If they collide in mid-air, what is $d$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10\\text{ m}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{10}{\\sqrt{3}}\\text{ m}$"
+      },
+      {
+        "id": "C",
+        "text": "$10\\sqrt{3}\\text{ m}$"
+      },
+      {
+        "id": "D",
+        "text": "$20\\sqrt{3}\\text{ m}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "With $\\vec{v}_A = 10\\hat{i}$ and $\\vec{v}_C = -5\\hat{i} - 5\\sqrt{3}\\hat{j}$, we get $\\vec{v}_{CA} = -15\\hat{i} - 5\\sqrt{3}\\hat{j}$. Its angle below the horizontal is $\\tan\\theta = \\frac{5\\sqrt{3}}{15} = \\frac{1}{\\sqrt{3}} \\implies \\theta = 30^\\circ$. For collision, $\\vec{v}_{CA}$ must point along $CA$, so $\\tan 30^\\circ = \\frac{30 - 20}{d} = \\frac{10}{d} \\implies d = 10\\sqrt{3}\\text{ m}$."
+  },
+  {
+    "id": "col-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Particle $A$ is projected from a $60\\text{ m}$ tower with $\\vec{v}_A = (20\\hat{i} + 15\\hat{j})\\text{ m/s}$, and simultaneously particle $B$ is projected from the ground $50\\text{ m}$ to the right with $\\vec{v}_B = (-30\\hat{i} + 40\\hat{j})\\text{ m/s}$. What is the minimum distance between them?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0\\text{ m}$ (they collide)"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{35}{\\sqrt{5}}\\text{ m}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{70}{\\sqrt{5}}\\text{ m}$"
+      },
+      {
+        "id": "D",
+        "text": "$35\\text{ m}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Relative velocity is $\\vec{v}_{BA} = (-50\\hat{i} + 25\\hat{j})\\text{ m/s}$, so $\\tan\\theta = \\frac{25}{50} = \\frac{1}{2}$ and $\\cos\\theta = \\frac{2}{\\sqrt{5}}$. As $B$ covers $50\\text{ m}$ horizontally, it rises $y = 50\\tan\\theta = 25\\text{ m}$, passing $60 - 25 = 35\\text{ m}$ below $A$. Dropping a perpendicular gives $d_{\\min} = 35\\cos\\theta = 35 \\times \\frac{2}{\\sqrt{5}} = \\frac{70}{\\sqrt{5}}\\text{ m}$."
+  }
+]

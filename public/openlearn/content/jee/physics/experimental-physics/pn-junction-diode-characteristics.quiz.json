@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pnj-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the forward bias characteristic experiment of a p-n junction diode, why does the milliammeter show zero current as the forward bias voltage is increased from $0.1\\text{ V}$ to $0.3\\text{ V}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The voltmeter is connected in series instead of parallel"
+      },
+      {
+        "id": "B",
+        "text": "The junction potential barrier of $0.3\\text{ V}$ opposes carrier flow"
+      },
+      {
+        "id": "C",
+        "text": "The rheostat resistance is too low to allow current"
+      },
+      {
+        "id": "D",
+        "text": "The diode has already reached forward breakdown"
+      }
+    ],
+    "answer": "B",
+    "solution": "Between $0.1\\text{ V}$ and $0.3\\text{ V}$, the current remains zero because the applied forward voltage has not yet overcome the $0.3\\text{ V}$ junction potential barrier."
+  },
+  {
+    "id": "pnj-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which set of instruments is required to study the forward bias characteristic curve of a p-n junction diode in this experiment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3\\text{ V}$ battery, high-resistance rheostat, $0\\text{--}3\\text{ V}$ voltmeter, milliammeter, and one-way key"
+      },
+      {
+        "id": "B",
+        "text": "$10\\text{ V}$ battery, two $0\\text{--}10\\text{ V}$ voltmeters, $20\\text{ }\\Omega$ resistor, and microammeter"
+      },
+      {
+        "id": "C",
+        "text": "$6\\text{ V}$ battery eliminator, multimeter, and a capacitor"
+      },
+      {
+        "id": "D",
+        "text": "Galvanometer, metre bridge wire, and jockey"
+      }
+    ],
+    "answer": "A",
+    "solution": "The apparatus for the forward-bias p-n junction diode experiment consists of a p-n junction diode, a $3\\text{ V}$ battery, a high-resistance rheostat, a $0\\text{--}3\\text{ V}$ voltmeter, a milliammeter, a one-way key, and connecting wires."
+  },
+  {
+    "id": "pnj-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "At a forward bias voltage of $V_F = 1.0\\text{ V}$, a diode draws a forward current of $I_F = 25\\text{ mA}$. What is its static resistance $R$ at this operating point?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.04\\text{ }\\Omega$"
+      },
+      {
+        "id": "B",
+        "text": "$25\\text{ }\\Omega$"
+      },
+      {
+        "id": "C",
+        "text": "$40\\text{ }\\Omega$"
+      },
+      {
+        "id": "D",
+        "text": "$400\\text{ }\\Omega$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Convert the current to amperes: $I_F = 25\\text{ mA} = 25 \\times 10^{-3}\\text{ A} = 0.025\\text{ A}$. Then the static resistance is $$R = \\frac{V_F}{I_F} = \\frac{1.0\\text{ V}}{0.025\\text{ A}} = 40\\text{ }\\Omega.$$"
+  },
+  {
+    "id": "pnj-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "On the $I_F$ ($y$-axis) versus $V_F$ ($x$-axis) graph, two nearby points $A$ and $B$ form a right triangle $ABC$ where $AC$ is parallel to the $V_F$-axis and $BC$ is parallel to the $I_F$-axis. If $AC = 0.2\\text{ V}$ and $BC = 8\\text{ mA}$, what is the dynamic resistance $r$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$16\\text{ }\\Omega$"
+      },
+      {
+        "id": "B",
+        "text": "$25\\text{ }\\Omega$"
+      },
+      {
+        "id": "C",
+        "text": "$40\\text{ }\\Omega$"
+      },
+      {
+        "id": "D",
+        "text": "$0.025\\text{ }\\Omega$"
+      }
+    ],
+    "answer": "B",
+    "solution": "From the graph, $AC = \\Delta V_F = 0.2\\text{ V}$ and $BC = \\Delta I_F = 8\\text{ mA} = 8 \\times 10^{-3}\\text{ A}$. The dynamic resistance is $$r = \\frac{\\Delta V_F}{\\Delta I_F} = \\frac{AC}{BC} = \\frac{0.2\\text{ V}}{0.008\\text{ A}} = 25\\text{ }\\Omega.$$"
+  },
+  {
+    "id": "pnj-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When forward bias voltage is increased from $0.4\\text{ V}$ in $0.2\\text{ V}$ steps, the current increases suddenly at $V_F = 2.4\\text{ V}$. Which statement is true about this stage and the required precaution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is the knee voltage; reverse the battery terminals immediately"
+      },
+      {
+        "id": "B",
+        "text": "It is the forward breakdown stage; avoid applying forward bias voltage beyond this stage"
+      },
+      {
+        "id": "C",
+        "text": "It is the reverse saturation stage; keep the key closed continuously"
+      },
+      {
+        "id": "D",
+        "text": "It indicates an ohmic region where static and dynamic resistances become equal to zero"
+      }
+    ],
+    "answer": "B",
+    "solution": "At $V_F = 2.4\\text{ V}$, the sudden increase in current represents the forward breakdown stage. A key precaution is to avoid applying forward bias voltage beyond breakdown."
+  },
+  {
+    "id": "pnj-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Suppose at $V_F = 0.6\\text{ V}$ the diode current is $10\\text{ mA}$, and at $V_F = 0.8\\text{ V}$ the current is $20\\text{ mA}$. How does the dynamic resistance $r$ over this interval compare with the static resistance $R$ at $V_F = 0.8\\text{ V}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$r = 20\\text{ }\\Omega$ is half of $R = 40\\text{ }\\Omega$"
+      },
+      {
+        "id": "B",
+        "text": "$r = 40\\text{ }\\Omega$ is equal to $R = 40\\text{ }\\Omega$"
+      },
+      {
+        "id": "C",
+        "text": "$r = 40\\text{ }\\Omega$ is double $R = 20\\text{ }\\Omega$"
+      },
+      {
+        "id": "D",
+        "text": "$r = 10\\text{ }\\Omega$ is one-fourth of $R = 40\\text{ }\\Omega$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For the interval from $0.6\\text{ V}$ to $0.8\\text{ V}$, $\\Delta V_F = 0.2\\text{ V}$ and $\\Delta I_F = 10\\text{ mA} = 0.01\\text{ A}$, so $$r = \\frac{0.2\\text{ V}}{0.01\\text{ A}} = 20\\text{ }\\Omega.$$ At $V_F = 0.8\\text{ V}$ and $I_F = 20\\text{ mA} = 0.02\\text{ A}$, the static resistance is $$R = \\frac{0.8\\text{ V}}{0.02\\text{ A}} = 40\\text{ }\\Omega.$$ Thus $r$ ($20\\text{ }\\Omega$) is half of $R$ ($40\\text{ }\\Omega$)."
+  }
+]

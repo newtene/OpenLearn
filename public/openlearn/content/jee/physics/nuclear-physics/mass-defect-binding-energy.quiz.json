@@ -1,0 +1,158 @@
+[
+  {
+    "id": "mdbe-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which expression correctly gives the mass defect $\\Delta m$ of an atom ${}_Z^A X$ of atomic mass $M_{\\text{atom}}$, given proton mass $m_p$, neutron mass $m_n$, and electron mass $m_e$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[Z m_p + (A - Z) m_n] - [M_{\\text{atom}} - Z m_e]$"
+      },
+      {
+        "id": "B",
+        "text": "$[Z m_p + A m_n] - [M_{\\text{atom}} - Z m_e]$"
+      },
+      {
+        "id": "C",
+        "text": "$[M_{\\text{atom}} - Z m_e] - [Z m_p + (A - Z) m_n]$"
+      },
+      {
+        "id": "D",
+        "text": "$[Z m_p + (A - Z) m_n] - [M_{\\text{atom}} + Z m_e]$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The expected mass of the nucleons is $M_{\\text{expected}} = Z m_p + (A - Z) m_n$, and the observed bare nuclear mass is $M_{\\text{observed}} = M_{\\text{atom}} - Z m_e$. Since $M_{\\text{observed}} < M_{\\text{expected}}$, the mass defect is $\\Delta m = M_{\\text{expected}} - M_{\\text{observed}} = [Z m_p + (A - Z) m_n] - [M_{\\text{atom}} - Z m_e]$."
+  },
+  {
+    "id": "mdbe-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the curve of binding energy per nucleon versus mass number $A$, the maximum binding energy per nucleon is approximately $8.8\\text{ MeV}$ for which nucleus?",
+    "options": [
+      {
+        "id": "A",
+        "text": "${}_2^4\\text{He}$"
+      },
+      {
+        "id": "B",
+        "text": "${}_6^{12}\\text{C}$"
+      },
+      {
+        "id": "C",
+        "text": "${}_{26}^{56}\\text{Fe}$"
+      },
+      {
+        "id": "D",
+        "text": "${}_{92}^{235}\\text{U}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The binding energy per nucleon reaches a maximum of about $8.8\\text{ MeV}$ in the range $A = 50$ to $80$, with its peak at ${}_{26}^{56}\\text{Fe}$ ($8.8\\text{ MeV}$)."
+  },
+  {
+    "id": "mdbe-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Three nuclei $P$, $Q$, and $R$ have mass numbers $10$, $5$, and $6$ and total binding energies $100\\text{ MeV}$, $60\\text{ MeV}$, and $66\\text{ MeV}$, respectively. What is their decreasing order of stability?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$P > R > Q$"
+      },
+      {
+        "id": "B",
+        "text": "$Q > R > P$"
+      },
+      {
+        "id": "C",
+        "text": "$R > Q > P$"
+      },
+      {
+        "id": "D",
+        "text": "$Q > P > R$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Stability is determined by binding energy per nucleon ($\\text{B.E.}/A$). Calculating each: $(\\text{B.E.}/A)_P = 100/10 = 10\\text{ MeV}$, $(\\text{B.E.}/A)_Q = 60/5 = 12\\text{ MeV}$, and $(\\text{B.E.}/A)_R = 66/6 = 11\\text{ MeV}$. Since $12 > 11 > 10$, the decreasing order of stability is $Q > R > P$."
+  },
+  {
+    "id": "mdbe-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a nuclear reaction $A + B \\to C + D$, the binding energies of $A$, $B$, $C$, and $D$ are $B_1$, $B_2$, $B_3$, and $B_4$, respectively. The energy released in the reaction is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(B_1 + B_2) - (B_3 + B_4)$"
+      },
+      {
+        "id": "B",
+        "text": "$(B_3 + B_4) - (B_1 + B_2)$"
+      },
+      {
+        "id": "C",
+        "text": "$(B_1 + B_3) - (B_2 + B_4)$"
+      },
+      {
+        "id": "D",
+        "text": "$B_1 + B_2 + B_3 + B_4$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Breaking the reactants $A$ and $B$ into free nucleons requires energy $(B_1 + B_2)$, and forming the products $C$ and $D$ releases energy $(B_3 + B_4)$. Thus, the net energy released is $(B_3 + B_4) - (B_1 + B_2)$."
+  },
+  {
+    "id": "mdbe-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If the binding energy of ${}_{26}^{56}\\text{Fe}$ is $492\\text{ MeV}$ and $1\\text{ u} = 931\\text{ MeV}/c^2$, what is the approximate mass defect $\\Delta m$ of ${}_{26}^{56}\\text{Fe}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.03038\\text{ u}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.2644\\text{ u}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.5285\\text{ u}$"
+      },
+      {
+        "id": "D",
+        "text": "$1.892\\text{ u}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using $\\text{B.E.} = \\Delta m \\times 931\\text{ MeV}/\\text{u}$, we have $\\Delta m = \\frac{492}{931}\\text{ u} \\approx 0.5285\\text{ u}$ (consistent with $0.52878\\text{ u}$)."
+  },
+  {
+    "id": "mdbe-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why does the binding energy per nucleon curve explain both nuclear fission and nuclear fusion as energy-releasing processes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both processes decrease the total binding energy per nucleon, converting binding energy into kinetic energy."
+      },
+      {
+        "id": "B",
+        "text": "Heavy nuclei have higher $\\text{B.E.}/A$ than medium nuclei, while light nuclei have the highest $\\text{B.E.}/A$."
+      },
+      {
+        "id": "C",
+        "text": "Medium nuclei ($A = 50$ to $80$) have higher $\\text{B.E.}/A$ than both heavy and light nuclei, so splitting heavy nuclei or fusing light nuclei increases total binding energy."
+      },
+      {
+        "id": "D",
+        "text": "Mass defect is zero for medium nuclei, so all mass is converted to energy during fission and fusion."
+      }
+    ],
+    "answer": "C",
+    "solution": "Medium-mass nuclei ($A = 50$ to $80$) sit at the broad peak of the $\\text{B.E.}/A$ curve (up to $8.8\\text{ MeV}$ at ${}_{26}^{56}\\text{Fe}$), making them more stable than both heavy nuclei and light nuclei. When heavy nuclei split (fission) or light nuclei combine (fusion) into medium nuclei, $\\text{B.E.}/A$ increases and excess energy is released."
+  }
+]

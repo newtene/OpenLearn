@@ -1,0 +1,158 @@
+[
+  {
+    "id": "exp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to the atomic theory of matter, what is the fundamental reason a solid expands when heated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The potential energy $U(r)$ vs distance $r$ curve is asymmetric, so higher energy increases the average interatomic distance."
+      },
+      {
+        "id": "B",
+        "text": "The potential energy $U(r)$ vs distance $r$ curve is symmetric, which doubles the equilibrium spacing."
+      },
+      {
+        "id": "C",
+        "text": "Individual atoms swell in size as their temperature increases."
+      },
+      {
+        "id": "D",
+        "text": "The mass of each atom increases with temperature, pushing neighbors apart."
+      }
+    ],
+    "answer": "A",
+    "solution": "When temperature increases from $T_1$ to $T_2$, atomic energy rises from $E_1$ to $E_2$. Because the $U(r)$ curve is asymmetric (shallower for larger $r$), the average distance $r_{2,\\text{avg}} > r_{1,\\text{avg}}$, causing the solid to expand."
+  },
+  {
+    "id": "exp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For an isotropic solid, what is the ratio of the coefficients of linear ($\\alpha$), superficial ($\\beta$), and volume ($\\gamma$) expansion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1 : 1 : 1$"
+      },
+      {
+        "id": "B",
+        "text": "$1 : 2 : 3$"
+      },
+      {
+        "id": "C",
+        "text": "$1 : 4 : 9$"
+      },
+      {
+        "id": "D",
+        "text": "$3 : 2 : 1$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For isotropic solids with $\\alpha \\Delta T \\ll 1$, $\\beta = 2\\alpha$ and $\\gamma = 3\\alpha$, giving the ratio $\\alpha : \\beta : \\gamma = 1 : 2 : 3$."
+  },
+  {
+    "id": "exp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A flat concentric metallic ring has inner radius $R_1$ and outer radius $R_2$. When the ring is heated uniformly, which of the following quantities increase?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only $R_2$ increases, while $R_1$ decreases."
+      },
+      {
+        "id": "B",
+        "text": "Both $R_1$ and $R_2$ increase, but $R_2 - R_1$ remains constant."
+      },
+      {
+        "id": "C",
+        "text": "Only $R_2 - R_1$ increases, while $R_1$ stays fixed."
+      },
+      {
+        "id": "D",
+        "text": "$R_1$, $R_2$, and $R_2 - R_1$ all increase."
+      }
+    ],
+    "answer": "D",
+    "solution": "In isotropic expansion, every interatomic distance increases. Both the inner and outer perimeters expand (so $R_1$ and $R_2$ increase), and the radial spacing increases (so $R_2 - R_1$ also increases)."
+  },
+  {
+    "id": "exp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The volume of a metal block increases by $0.12\\%$ when its temperature is raised by $20^\\circ\\text{C}$. What is its coefficient of linear expansion $\\alpha$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6.0 \\times 10^{-5}\\text{ }^\\circ\\text{C}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$3.0 \\times 10^{-5}\\text{ }^\\circ\\text{C}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$2.0 \\times 10^{-5}\\text{ }^\\circ\\text{C}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$1.2 \\times 10^{-5}\\text{ }^\\circ\\text{C}^{-1}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The fractional volume change is $\\frac{\\Delta V}{V_0} = \\frac{0.12}{100} = 12 \\times 10^{-4}$. Using $\\gamma = 3\\alpha = \\frac{\\Delta V}{V_0 \\Delta T}$, we get $3\\alpha = \\frac{12 \\times 10^{-4}}{20} = 6 \\times 10^{-5}\\text{ }^\\circ\\text{C}^{-1}$, so $\\alpha = 2.0 \\times 10^{-5}\\text{ }^\\circ\\text{C}^{-1}$."
+  },
+  {
+    "id": "exp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A metal sphere of radius $R$ at room temperature $T$ has coefficient of linear expansion $\\alpha$. When heated slightly by $\\Delta T$, what is the approximate increase in its volume $\\Delta V$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\pi R^3 \\alpha \\Delta T$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{4}{3}\\pi R^3 \\alpha \\Delta T$"
+      },
+      {
+        "id": "C",
+        "text": "$4\\pi R^2 \\alpha \\Delta T$"
+      },
+      {
+        "id": "D",
+        "text": "$4\\pi R^3 \\alpha \\Delta T$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Using $\\frac{\\Delta V}{V} = \\gamma \\Delta T = 3\\alpha \\Delta T$ and $V = \\frac{4}{3}\\pi R^3$, we obtain $\\Delta V = \\left(\\frac{4}{3}\\pi R^3\\right)(3\\alpha \\Delta T) = 4\\pi R^3 \\alpha \\Delta T$."
+  },
+  {
+    "id": "exp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two rods of different metals have initial lengths $L_1$ and $L_2$ and linear expansion coefficients $\\alpha_1$ and $\\alpha_2$. Under what condition is the difference in their lengths $L_1 - L_2$ independent of temperature?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{L_1}{L_2} = \\frac{\\alpha_1}{\\alpha_2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{L_1}{L_2} = \\frac{\\alpha_2}{\\alpha_1}$"
+      },
+      {
+        "id": "C",
+        "text": "$L_1 - L_2 = \\alpha_1 - \\alpha_2$"
+      },
+      {
+        "id": "D",
+        "text": "$L_1 + L_2 = \\alpha_1 + \\alpha_2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "After a temperature change $\\Delta T$, $L'_1 - L'_2 = (L_1 - L_2) + (L_1\\alpha_1 - L_2\\alpha_2)\\Delta T$. For this to equal $L_1 - L_2$ for any $\\Delta T \\neq 0$, we need $L_1\\alpha_1 - L_2\\alpha_2 = 0$, or $\\frac{L_1}{L_2} = \\frac{\\alpha_2}{\\alpha_1}$."
+  }
+]

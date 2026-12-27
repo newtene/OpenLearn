@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ali-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If a circle intersects the rectangular hyperbola $xy = c^2$ in four points with parameters $t_1, t_2, t_3, t_4$, what is the value of $t_1 t_2 t_3 t_4$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$-1$"
+      },
+      {
+        "id": "C",
+        "text": "$c^2$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Substituting $x = ct$ and $y = \\frac{c}{t}$ into the circle $x^2 + y^2 + 2gx + 2fy + k = 0$ gives $c^2 t^4 + 2gct^3 + kt^2 + 2fct + c^2 = 0$. By Vieta's formula, $t_1 t_2 t_3 t_4 = \\frac{c^2}{c^2} = 1$."
+  },
+  {
+    "id": "ali-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the equation of the standard hyperbola passing through $(-\\sqrt{3}, 3)$ whose asymptotes are $\\sqrt{5}x \\pm y = 0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5x^2 - y^2 = 6$"
+      },
+      {
+        "id": "B",
+        "text": "$x^2 - 5y^2 = 6$"
+      },
+      {
+        "id": "C",
+        "text": "$5x^2 - y^2 = 12$"
+      },
+      {
+        "id": "D",
+        "text": "$5y^2 - x^2 = 6$"
+      }
+    ],
+    "answer": "A",
+    "solution": "From the asymptotes $y = \\pm \\sqrt{5}x$, we have $\\frac{b}{a} = \\sqrt{5}$, so $b^2 = 5a^2$. Substituting $(-\\sqrt{3}, 3)$ into $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ gives $\\frac{3}{a^2} - \\frac{9}{5a^2} = 1 \\implies a^2 = \\frac{6}{5}$ and $b^2 = 6$, yielding $5x^2 - y^2 = 6$."
+  },
+  {
+    "id": "ali-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If a tangent at any point on $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ meets its asymptotes at $Q$ and $R$, and $C$ is the centre of the hyperbola, then $CQ \\cdot CR$ equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$a^2 - b^2$"
+      },
+      {
+        "id": "B",
+        "text": "$a^2 + b^2$"
+      },
+      {
+        "id": "C",
+        "text": "$2ab$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sqrt{a^2 + b^2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For tangent at $(a\\sec\\theta, b\\tan\\theta)$, the intercepts on the asymptotes are $Q\\left(\\frac{a}{\\sec\\theta - \\tan\\theta}, \\frac{b}{\\sec\\theta - \\tan\\theta}\\right)$ and $R\\left(\\frac{a}{\\sec\\theta + \\tan\\theta}, \\frac{-b}{\\sec\\theta + \\tan\\theta}\\right)$. Thus $CQ \\cdot CR = \\frac{a^2 + b^2}{\\sec^2\\theta - \\tan^2\\theta} = a^2 + b^2$."
+  },
+  {
+    "id": "ali-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Chords of the circle $x^2 + y^2 = a^2$ touch the hyperbola $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$. The locus of their middle points is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(x^2 + y^2)^2 = a^2 x^2 + b^2 y^2$"
+      },
+      {
+        "id": "B",
+        "text": "$(x^2 - y^2)^2 = a^2 x^2 - b^2 y^2$"
+      },
+      {
+        "id": "C",
+        "text": "$(x^2 + y^2)^2 = a^2 x^2 - b^2 y^2$"
+      },
+      {
+        "id": "D",
+        "text": "$x^2 + y^2 = a^2 - b^2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The chord of $x^2 + y^2 = a^2$ with mid-point $(h, k)$ is $hx + ky = h^2 + k^2$, i.e., $y = -\\frac{h}{k}x + \\frac{h^2 + k^2}{k}$. Applying the hyperbola tangency condition $c^2 = a^2 m^2 - b^2$ gives $\\left(\\frac{h^2 + k^2}{k}\\right)^2 = a^2\\frac{h^2}{k^2} - b^2$, so $(x^2 + y^2)^2 = a^2 x^2 - b^2 y^2$."
+  },
+  {
+    "id": "ali-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The locus of the middle points of normal chords of the rectangular hyperbola $x^2 - y^2 = a^2$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(x^2 - y^2)^3 = 4a^2 x^2 y^2$"
+      },
+      {
+        "id": "B",
+        "text": "$(y^2 - x^2)^3 = 4a^2 x^2 y^2$"
+      },
+      {
+        "id": "C",
+        "text": "$(y^2 - x^2)^3 = a^2 x^2 y^2$"
+      },
+      {
+        "id": "D",
+        "text": "$(x^2 + y^2)^3 = 4a^2 x^2 y^2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Comparing the chord with mid-point $(h, k)$, $hx - ky = h^2 - k^2$, with the normal $x\\cos\\theta + y\\cot\\theta = 2a$ gives $\\sec\\theta = \\frac{h^2 - k^2}{2ah}$ and $\\tan\\theta = \\frac{k^2 - h^2}{2ak}$. Using $\\sec^2\\theta - \\tan^2\\theta = 1$ yields $(y^2 - x^2)^3 = 4a^2 x^2 y^2$."
+  },
+  {
+    "id": "ali-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A circle with centre $(h, k)$ and variable radius cuts $x^2 - y^2 = 9a^2$ at four points $P, Q, R, S$. What is the locus of the centroid of $\\triangle PQR$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\left(x - \\frac{2h}{3}\\right)^2 - \\left(y - \\frac{2k}{3}\\right)^2 = a^2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\left(x - \\frac{2h}{3}\\right)^2 + \\left(y - \\frac{2k}{3}\\right)^2 = a^2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\left(x - \\frac{h}{3}\\right)^2 - \\left(y - \\frac{k}{3}\\right)^2 = 9a^2$"
+      },
+      {
+        "id": "D",
+        "text": "$(x - 2h)^2 - (y - 2k)^2 = 9a^2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Eliminating $y$ between $(x - h)^2 + (y - k)^2 = r^2$ and $x^2 - y^2 = 9a^2$ gives $4x^4 - 8hx^3 + \\dots = 0$, so $x_1 + x_2 + x_3 + x_4 = 2h$ and similarly $y_1 + y_2 + y_3 + y_4 = 2k$. With centroid $(\\alpha, \\beta)$ of $\\triangle PQR$, $x_4 = 2h - 3\\alpha$ and $y_4 = 2k - 3\\beta$. Since $(x_4, y_4)$ lies on $x^2 - y^2 = 9a^2$, $(2h - 3\\alpha)^2 - (2k - 3\\beta)^2 = 9a^2$, i.e., $\\left(x - \\frac{2h}{3}\\right)^2 - \\left(y - \\frac{2k}{3}\\right)^2 = a^2$."
+  }
+]

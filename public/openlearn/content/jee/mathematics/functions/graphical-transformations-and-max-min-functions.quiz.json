@@ -1,0 +1,158 @@
+[
+  {
+    "id": "gtm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "How is the graph of $y = f(x + 3) - 2$ obtained from the graph of $y = f(x)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Shift $3$ units right and $2$ units down"
+      },
+      {
+        "id": "B",
+        "text": "Shift $3$ units left and $2$ units down"
+      },
+      {
+        "id": "C",
+        "text": "Shift $3$ units left and $2$ units up"
+      },
+      {
+        "id": "D",
+        "text": "Shift $3$ units right and $2$ units up"
+      }
+    ],
+    "answer": "B",
+    "solution": "Replacing $x$ with $x + 3$ (where $a = 3 > 0$) shifts the graph $3$ units to the left, and subtracting $2$ ($b = -2 < 0$) shifts it $2$ units downward."
+  },
+  {
+    "id": "gtm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which transformation converts the graph of $y = f(x)$ into the graph of $y = f(-x)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reflection in the $x$-axis"
+      },
+      {
+        "id": "B",
+        "text": "Reflection in the $y$-axis"
+      },
+      {
+        "id": "C",
+        "text": "Reflection in the line $y = x$"
+      },
+      {
+        "id": "D",
+        "text": "Reflection in the origin"
+      }
+    ],
+    "answer": "B",
+    "solution": "Each point $(x_0, y_0)$ on $y = f(x)$ maps to $(-x_0, y_0)$ on $y = f(-x)$, which is the mirror image of the curve in the $y$-axis."
+  },
+  {
+    "id": "gtm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The graph of $|y| = \\ln x$ exists only for which values of $x$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x > 0$"
+      },
+      {
+        "id": "B",
+        "text": "$0 < x \\le 1$"
+      },
+      {
+        "id": "C",
+        "text": "$x \\ge 1$"
+      },
+      {
+        "id": "D",
+        "text": "$x \\in \\mathbb{R}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since $|y| \\ge 0$, the graph of $|y| = \\ln x$ exists only where $\\ln x \\ge 0$, which gives $x \\ge 1$."
+  },
+  {
+    "id": "gtm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the value of $f(x) = \\cos x \\cos(x + 2) - \\cos^2(x + 1)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2}\\cos 2 - \\frac{1}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{2}\\cos 2 + \\frac{1}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\cos(2x + 2)$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $2\\cos A\\cos B = \\cos(A+B)+\\cos(A-B)$ and $\\cos^2\\theta = \\frac{1+\\cos 2\\theta}{2}$, we get $f(x) = \\frac{1}{2}[\\cos(2x+2)+\\cos 2] - \\frac{1}{2}[\\cos(2x+2)+1] = \\frac{1}{2}\\cos 2 - \\frac{1}{2}$."
+  },
+  {
+    "id": "gtm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For $f(x) = \\max\\{1 + x, 1 - x, 2\\}$, what is the value of $f(x)$ on the interval $-1 \\le x \\le 1$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1 + x$"
+      },
+      {
+        "id": "B",
+        "text": "$1 - x$"
+      },
+      {
+        "id": "C",
+        "text": "$2$"
+      },
+      {
+        "id": "D",
+        "text": "$1 + |x|$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For $-1 \\le x \\le 1$, both $1 + x \\le 2$ and $1 - x \\le 2$, so the maximum of the three functions is $2$."
+  },
+  {
+    "id": "gtm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "How many sharp corners (non-differentiable points) does the graph of $y = |e^{|x|} - 2|$ have?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$3$"
+      },
+      {
+        "id": "D",
+        "text": "$4$"
+      }
+    ],
+    "answer": "C",
+    "solution": "First, $y = e^{|x|} - 2$ has one sharp corner at $(0, -1)$ due to $|x|$. Applying the outer modulus reflects the negative portion on $(-\\ln 2, \\ln 2)$ across the $x$-axis, creating two additional sharp corners at $(-\\ln 2, 0)$ and $(\\ln 2, 0)$, for a total of $3$ sharp corners."
+  }
+]

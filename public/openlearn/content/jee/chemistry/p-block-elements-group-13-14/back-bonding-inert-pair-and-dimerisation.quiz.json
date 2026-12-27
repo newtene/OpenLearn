@@ -1,0 +1,158 @@
+[
+  {
+    "id": "bbip-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is the correct order of Lewis acidic strength for boron trihalides?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$BF_3 > BCl_3 > BBr_3 > BI_3$"
+      },
+      {
+        "id": "B",
+        "text": "$BF_3 < BCl_3 < BBr_3 < BI_3$"
+      },
+      {
+        "id": "C",
+        "text": "$BCl_3 < BF_3 < BBr_3 < BI_3$"
+      },
+      {
+        "id": "D",
+        "text": "$BI_3 < BBr_3 < BF_3 < BCl_3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The strength of $p\\pi\\text{--}p\\pi$ back bonding decreases down the halogen group as $2p\\text{--}2p > 2p\\text{--}3p > 2p\\text{--}4p > 2p\\text{--}5p$. Stronger back bonding in $BF_3$ reduces boron's electron deficiency most effectively, making $BF_3$ the weakest Lewis acid and $BI_3$ the strongest."
+  },
+  {
+    "id": "bbip-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which oxidation state stability order is correct due to the inert pair effect?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$Ga^+ > In^+ > Tl^+$"
+      },
+      {
+        "id": "B",
+        "text": "$Ge^{2+} > Sn^{2+} > Pb^{2+}$"
+      },
+      {
+        "id": "C",
+        "text": "$Tl^+ > In^+ > Ga^+$"
+      },
+      {
+        "id": "D",
+        "text": "$Pb^{4+} > Pb^{2+}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Due to poor shielding by inner $d$ and $f$ orbitals, the increased effective nuclear charge holds the $ns^2$ electrons tightly as we descend Group 13 and Group 14. Thus, the lower oxidation state becomes more stable down the group: $Tl^+ > In^+ > Ga^+$ and $Pb^{2+} > Sn^{2+} > Ge^{2+}$."
+  },
+  {
+    "id": "bbip-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is $N(CH_3)_3$ pyramidal and more basic, whereas $N(SiH_3)_3$ is trigonal planar and less basic?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carbon has vacant $2d$ orbitals that accept the nitrogen lone pair"
+      },
+      {
+        "id": "B",
+        "text": "Silicon has vacant $3d$ orbitals that participate in $2p\\pi\\text{--}3d\\pi$ back bonding with nitrogen"
+      },
+      {
+        "id": "C",
+        "text": "Nitrogen in $N(SiH_3)_3$ is $sp^3$ hybridised with a localised lone pair"
+      },
+      {
+        "id": "D",
+        "text": "$N(CH_3)_3$ forms a dimer through $3C\\text{--}2e^-$ bonds"
+      }
+    ],
+    "answer": "B",
+    "solution": "In $N(SiH_3)_3$, silicon has vacant $3d$ orbitals that accept nitrogen's $2p$ lone pair via $2p\\pi\\text{--}3d\\pi$ back bonding, making nitrogen $sp^2$ trigonal planar and reducing lone pair availability. Carbon lacks vacant orbitals, so $N(CH_3)_3$ remains $sp^3$ pyramidal and more basic."
+  },
+  {
+    "id": "bbip-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why does $PbCl_4$ exist as a stable compound at room temperature whereas $PbI_4$ does not exist?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$Pb(IV)$ is a strong oxidant and $I^-$ is a strong enough reducing agent to reduce $Pb^{4+}$ to $Pb^{2+}$"
+      },
+      {
+        "id": "B",
+        "text": "$Cl^-$ is a stronger reducing agent than $I^-$"
+      },
+      {
+        "id": "C",
+        "text": "$PbCl_4$ is stabilised by $2p\\pi\\text{--}3p\\pi$ back bonding"
+      },
+      {
+        "id": "D",
+        "text": "$Pb(+4)$ is more stable than $Pb(+2)$ due to the inert pair effect"
+      }
+    ],
+    "answer": "A",
+    "solution": "Due to the inert pair effect, $Pb(+4)$ is less stable than $Pb(+2)$ and acts as a strong oxidant ($Pb(IV) + 2e^- \\to Pb(II)$). Since halide reducing ability follows $I^- > Br^- > Cl^-$, $I^-$ reduces $Pb^{4+}$ to $Pb^{2+}$, preventing $PbI_4$ from forming."
+  },
+  {
+    "id": "bbip-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement about the structure and reactivity of diborane ($B_2H_6$) is INCORRECT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It contains four $2C\\text{--}2e^-$ terminal bonds and two $3C\\text{--}2e^-$ bridge bonds"
+      },
+      {
+        "id": "B",
+        "text": "The bridging $B\\text{--}H_b$ bond is longer than the terminal $B\\text{--}H_t$ bond"
+      },
+      {
+        "id": "C",
+        "text": "On reaction with $CH_3Cl$, all six hydrogen atoms are substituted to give $B_2(CH_3)_6$"
+      },
+      {
+        "id": "D",
+        "text": "The four terminal hydrogens and two boron atoms lie in one plane, while the two bridging hydrogens lie in a perpendicular plane"
+      }
+    ],
+    "answer": "C",
+    "solution": "In substitution reactions such as $B_2H_6 + 4CH_3Cl \\to B_2H_2(CH_3)_4 + 4HCl$, only the 4 terminal $2C\\text{--}2e^-$ hydrogens are substituted; the 2 bridging $3C\\text{--}2e^-$ hydrogens are not substituted."
+  },
+  {
+    "id": "bbip-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following pairs correctly matches a species with its hybridisation, planarity, and octet status?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(BeCl_2)_2$ (vapour): $sp^3$, non-planar, octet complete"
+      },
+      {
+        "id": "B",
+        "text": "$Al_2Cl_6$ (liquid/solid): $sp^3$, non-planar, octet complete"
+      },
+      {
+        "id": "C",
+        "text": "$(BeH_2)_n$ (solid): $sp^2$, planar, electron-deficient"
+      },
+      {
+        "id": "D",
+        "text": "$(BeCl_2)_n$ (solid): $sp^2$, planar, octet complete"
+      }
+    ],
+    "answer": "B",
+    "solution": "$Al_2Cl_6$ forms via $3C\\text{--}4e^-$ coordinate bridging, giving $sp^3$ hybridisation, a non-planar structure, and a complete octet on each $Al$. In contrast, $(BeCl_2)_2$ (vapour) is $sp^2$ planar and electron-deficient, $(BeH_2)_n$ (solid) is $sp^3$ non-planar and electron-deficient, and $(BeCl_2)_n$ (solid) is $sp^3$ non-planar with a complete octet."
+  }
+]

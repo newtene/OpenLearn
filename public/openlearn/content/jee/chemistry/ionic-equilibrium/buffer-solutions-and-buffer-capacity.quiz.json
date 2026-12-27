@@ -1,0 +1,158 @@
+[
+  {
+    "id": "buf-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is an example of a simple buffer solution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CH}_3\\text{COOH} + \\text{CH}_3\\text{COONa}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{NH}_4\\text{OH} + \\text{NH}_4\\text{Cl}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CH}_3\\text{COONH}_4$ in water"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{HCl} + \\text{NaCl}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "A simple buffer solution is an aqueous solution of a salt of a weak acid and a weak base, such as $\\text{CH}_3\\text{COONH}_4$. Options A and B are mixed buffers, and D is not a buffer."
+  },
+  {
+    "id": "buf-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For an acidic buffer containing a weak acid $\\text{HA}$ and its conjugate base $\\text{A}^-$, the buffer capacity is maximum when:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[\\text{HA}] = 10[\\text{A}^-]$"
+      },
+      {
+        "id": "B",
+        "text": "$[\\text{HA}] = [\\text{A}^-]$"
+      },
+      {
+        "id": "C",
+        "text": "$[\\text{A}^-] = 10[\\text{HA}]$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{pH} = 7$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Maximizing $\\phi \\approx \\frac{2.303\\,ab}{a+b}$ gives $a = b$, meaning $[\\text{HA}] = [\\text{A}^-]$ (and $\\text{pH} = \\text{p}K_a$)."
+  },
+  {
+    "id": "buf-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following $\\text{NH}_4\\text{OH} / \\text{NH}_4\\text{Cl}$ buffer mixtures has the lowest $\\text{pH}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.50\\text{ M } \\text{NH}_4\\text{OH} + 0.50\\text{ M } \\text{NH}_4\\text{Cl}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.10\\text{ M } \\text{NH}_4\\text{OH} + 0.50\\text{ M } \\text{NH}_4\\text{Cl}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.50\\text{ M } \\text{NH}_4\\text{OH} + 1.50\\text{ M } \\text{NH}_4\\text{Cl}$"
+      },
+      {
+        "id": "D",
+        "text": "$0.50\\text{ M } \\text{NH}_4\\text{OH} + 0.10\\text{ M } \\text{NH}_4\\text{Cl}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $\\text{pOH} = \\text{p}K_b + \\log\\frac{[\\text{Salt}]}{[\\text{Base}]}$ and $\\text{pH} = 14 - \\text{pOH}$, the lowest $\\text{pH}$ corresponds to the highest $\\text{pOH}$, which occurs when $\\frac{[\\text{Salt}]}{[\\text{Base}]}$ is largest ($0.50/0.10 = 5$ in B)."
+  },
+  {
+    "id": "buf-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the $\\text{pH}$ when $80\\text{ mL}$ of $0.1\\text{ N } \\text{NaOH}$ is added to $100\\text{ mL}$ of $0.1\\text{ N } \\text{CH}_3\\text{COOH}$ ($\\text{p}K_a = 4.74$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4.74$"
+      },
+      {
+        "id": "B",
+        "text": "$5.342$"
+      },
+      {
+        "id": "C",
+        "text": "$4.138$"
+      },
+      {
+        "id": "D",
+        "text": "$8.72$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Initially there are $0.01\\text{ eq}$ of $\\text{CH}_3\\text{COOH}$ and $0.008\\text{ eq}$ of $\\text{NaOH}$. After reaction, $0.002\\text{ eq}$ of $\\text{CH}_3\\text{COOH}$ and $0.008\\text{ eq}$ of $\\text{CH}_3\\text{COONa}$ remain. Thus $\\text{pH} = 4.74 + \\log\\frac{0.008}{0.002} = 4.74 + \\log 4 = 5.342$."
+  },
+  {
+    "id": "buf-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $0.20\\text{ mol}$ of $\\text{HCl}$ is added to $1\\text{ L}$ of a solution containing $0.1\\text{ M}$ each of $\\text{CH}_3\\text{COOH}$ and $\\text{CH}_3\\text{COONa}$ ($K_a = 1.8 \\times 10^{-5}$), the resulting $\\text{pH}$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4.74$"
+      },
+      {
+        "id": "B",
+        "text": "$4.57$"
+      },
+      {
+        "id": "C",
+        "text": "$1.00$"
+      },
+      {
+        "id": "D",
+        "text": "$2.87$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The $0.20\\text{ mol}$ of $\\text{HCl}$ completely consumes the $0.10\\text{ mol}$ of $\\text{CH}_3\\text{COO}^-$, leaving $0.10\\text{ mol}$ of free $\\text{HCl}$ in $1\\text{ L}$ ($[\\text{H}^+] = 0.1\\text{ M}$). Neglecting the suppressed dissociation of $\\text{CH}_3\\text{COOH}$, $\\text{pH} = -\\log(0.1) = 1.00$."
+  },
+  {
+    "id": "buf-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the approximate buffer capacity of $1\\text{ L}$ of a solution containing $0.2\\text{ M } \\text{CH}_3\\text{COOH}$ and $0.2\\text{ M } \\text{CH}_3\\text{COONa}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.11515$"
+      },
+      {
+        "id": "B",
+        "text": "$0.2303$"
+      },
+      {
+        "id": "C",
+        "text": "$0.4606$"
+      },
+      {
+        "id": "D",
+        "text": "$2.303$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $\\phi \\approx \\frac{2.303\\,ab}{a+b}$ with $a = 0.2$ and $b = 0.2$: $\\phi = \\frac{2.303 \\times 0.2 \\times 0.2}{0.2 + 0.2} = 0.2303$."
+  }
+]

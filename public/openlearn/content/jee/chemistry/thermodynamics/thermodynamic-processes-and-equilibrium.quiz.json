@@ -1,0 +1,158 @@
+[
+  {
+    "id": "prc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which set of conditions correctly describes an **adiabatic process**?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\Delta T = 0$ and conducting (diathermic) walls"
+      },
+      {
+        "id": "B",
+        "text": "$q = 0$ and thermally insulated walls"
+      },
+      {
+        "id": "C",
+        "text": "$\\Delta P = 0$ and an open vessel"
+      },
+      {
+        "id": "D",
+        "text": "$\\Delta V = 0$ and $w = 0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In an adiabatic process, the system is enclosed by thermally insulated walls so no heat is exchanged with the surroundings ($q = 0$). Consequently, the temperature of the system changes ($\\Delta T \\neq 0$) whenever work is done."
+  },
+  {
+    "id": "prc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A gas is heated inside a closed, rigid steel container. Which statement is always true for this process?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$P$ remains constant and $q = \\Delta H$"
+      },
+      {
+        "id": "B",
+        "text": "$T$ remains constant and $\\Delta U = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$V$ remains constant, $w = 0$, and $q = \\Delta U$"
+      },
+      {
+        "id": "D",
+        "text": "$q = 0$ and $\\Delta U = w$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Heating a gas in a closed, rigid vessel is an isochoric (isometric) process where $\\Delta V = 0$. Since $dV = 0$, no $P$-$V$ work is performed ($w = 0$), and by the First Law, $q = \\Delta U$."
+  },
+  {
+    "id": "prc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement correctly distinguishes a **reversible process** from an **irreversible process**?",
+    "options": [
+      {
+        "id": "A",
+        "text": "In an irreversible process, the equation of state $PV = nRT$ is valid throughout the entire process."
+      },
+      {
+        "id": "B",
+        "text": "A reversible process takes finite time and always goes to $100\\%$ completion."
+      },
+      {
+        "id": "C",
+        "text": "In a reversible process, the driving force is only infinitesimally greater than the opposing force, and $PV = nRT$ holds throughout."
+      },
+      {
+        "id": "D",
+        "text": "Both reversible and irreversible processes are bidirectional."
+      }
+    ],
+    "answer": "C",
+    "solution": "In a reversible process, the driving force differs from the opposing force by only an infinitesimal amount, the process is bidirectional, takes infinite time, never reaches $100\\%$ completion, and $PV = nRT$ remains valid at every stage. In an irreversible process, $PV = nRT$ holds only at the initial and final states."
+  },
+  {
+    "id": "prc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "One mole of an ideal gas undergoes an **isobaric expansion** from $300\\text{ K}$ to $400\\text{ K}$. What is the work done $w$ (in chemistry sign convention) and the heat absorbed $q$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$w = -100R$ and $q = 100C_{P,m}$"
+      },
+      {
+        "id": "B",
+        "text": "$w = +100R$ and $q = 100C_{V,m}$"
+      },
+      {
+        "id": "C",
+        "text": "$w = 0$ and $q = 100C_{V,m}$"
+      },
+      {
+        "id": "D",
+        "text": "$w = -100R$ and $q = 0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For an isobaric process of an ideal gas, $\\Delta T = 400 - 300 = 100\\text{ K}$. Work is $w = -P(V_2 - V_1) = -nR\\Delta T = -1(R)(100) = -100R$, and heat at constant pressure is $q = \\Delta H = nC_{P,m}\\Delta T = 100C_{P,m}$."
+  },
+  {
+    "id": "prc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An ideal gas expands from state $(P_1, V_1, T)$ to state $(P_2, V_2, T)$ isothermally along two different paths: a reversible path (work $w_{\\text{rev}}$) and a single-step irreversible path against constant external pressure $P_2$ (work $w_{\\text{irr}}$). Which relationship is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$|w_{\\text{rev}}| < |w_{\\text{irr}}|$ and $\\Delta U_{\\text{rev}} > \\Delta U_{\\text{irr}}$"
+      },
+      {
+        "id": "B",
+        "text": "$|w_{\\text{rev}}| > |w_{\\text{irr}}|$ and $\\Delta U_{\\text{rev}} = \\Delta U_{\\text{irr}} = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$w_{\\text{rev}} = w_{\\text{irr}}$ because both connect the same initial and final states"
+      },
+      {
+        "id": "D",
+        "text": "$q_{\\text{rev}} = q_{\\text{irr}} = 0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Internal energy $U$ is a state function that depends only on $T$ for an ideal gas, so $\\Delta U = 0$ for both isothermal paths. Work is a path function; during expansion, a reversible path always yields a greater magnitude of work than any irreversible path ($|w_{\\text{rev}}| > |w_{\\text{irr}}|$)."
+  },
+  {
+    "id": "prc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A closed system undergoes a **cyclic process** consisting of an isochoric step, an isothermal step, and an isobaric step, returning to its exact initial state. Which statement MUST be true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$q_{\\text{net}} = 0$ and $w_{\\text{net}} = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\Delta U = 0$, $\\Delta H = 0$, $\\Delta S = 0$, and $q_{\\text{net}} = -w_{\\text{net}}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\Delta U = 0$, but $\\Delta H$ and $\\Delta G$ depend on the path taken"
+      },
+      {
+        "id": "D",
+        "text": "The system cannot be in thermodynamic equilibrium at the initial state"
+      }
+    ],
+    "answer": "B",
+    "solution": "In any cyclic process, the initial and final states are identical, so the net change in every state function is zero ($\\Delta T = \\Delta P = \\Delta V = \\Delta U = \\Delta H = \\Delta S = \\Delta G = 0$). However, path functions $q_{\\text{net}}$ and $w_{\\text{net}}$ can be non-zero, related by $\\Delta U = q_{\\text{net}} + w_{\\text{net}} = 0 \\implies q_{\\text{net}} = -w_{\\text{net}}$."
+  }
+]

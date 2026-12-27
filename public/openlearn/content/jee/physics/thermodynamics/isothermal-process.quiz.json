@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ist-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which equation correctly describes an isothermal process for an ideal gas?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$PV = K$ (constant)"
+      },
+      {
+        "id": "B",
+        "text": "$P = K$ (constant)"
+      },
+      {
+        "id": "C",
+        "text": "$PV^\\gamma = K$ (constant)"
+      },
+      {
+        "id": "D",
+        "text": "$V / T = K$ (constant)"
+      }
+    ],
+    "answer": "A",
+    "solution": "In an isothermal process, $T = \\text{constant}$. From the ideal gas equation $PV = nRT$, the product $PV = K$ remains constant."
+  },
+  {
+    "id": "ist-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For an ideal gas undergoing an isothermal expansion, which statement about internal energy change $\\Delta U$ and heat supplied $\\Delta Q$ is true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\Delta U > 0$ and $\\Delta Q = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\Delta U = 0$ and $\\Delta Q = W$"
+      },
+      {
+        "id": "C",
+        "text": "$\\Delta U = 0$ and $\\Delta Q = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$\\Delta U = -W$ and $\\Delta Q = 0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Because temperature is constant ($\\Delta T = 0$), $\\Delta U = n C_V \\Delta T = 0$. By the First Law of Thermodynamics, $\\Delta Q = \\Delta U + W = W$."
+  },
+  {
+    "id": "ist-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What are the signs of the first derivative $\\frac{dP}{dV}$ and second derivative $\\frac{d^2P}{dV^2}$ of an isothermal curve $PV = K$ on a $P$-$V$ diagram?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{dP}{dV} > 0$ and $\\frac{d^2P}{dV^2} > 0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{dP}{dV} < 0$ and $\\frac{d^2P}{dV^2} < 0$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{dP}{dV} < 0$ and $\\frac{d^2P}{dV^2} > 0$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{dP}{dV} > 0$ and $\\frac{d^2P}{dV^2} < 0$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Writing $P = K V^{-1}$, differentiating once gives $\\frac{dP}{dV} = -K V^{-2} < 0$ (negative slope). Differentiating again gives $\\frac{d^2P}{dV^2} = 2K V^{-3} > 0$ (concave upward)."
+  },
+  {
+    "id": "ist-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Three moles of an ideal gas at temperature $T$ expand isothermally from initial volume $V$ to $2V$. What is the heat supplied $\\Delta Q$ to the gas?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$RT \\ln 2$"
+      },
+      {
+        "id": "C",
+        "text": "$3RT \\ln 2$"
+      },
+      {
+        "id": "D",
+        "text": "$-3RT \\ln 2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For an isothermal process, $\\Delta U = 0$ and $\\Delta Q = W = nRT \\ln\\left(\\frac{V_f}{V_i}\\right) = 3RT \\ln\\left(\\frac{2V}{V}\\right) = 3RT \\ln 2$."
+  },
+  {
+    "id": "ist-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two moles of an ideal gas undergo an isothermal compression at $300\\text{ K}$ from pressure $1\\text{ atm}$ to $2\\text{ atm}$. What is the work done by the gas?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$600R \\ln 2$"
+      },
+      {
+        "id": "B",
+        "text": "$-600R \\ln 2$"
+      },
+      {
+        "id": "C",
+        "text": "$-300R \\ln 2$"
+      },
+      {
+        "id": "D",
+        "text": "$300R \\ln 2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $W = nRT \\ln\\left(\\frac{P_i}{P_f}\\right)$ with $n = 2$, $T = 300\\text{ K}$, $P_i = 1\\text{ atm}$, and $P_f = 2\\text{ atm}$ gives $W = 2 \\times R \\times 300 \\ln\\left(\\frac{1}{2}\\right) = -600R \\ln 2$."
+  },
+  {
+    "id": "ist-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A horizontal cylinder with a freely movable thin piston is initially divided into two equal chambers, each containing $n$ moles of an ideal gas at pressure $P_0$, volume $V_0$, and temperature $T$. What external work is required to slowly move the piston isothermally until the larger chamber has volume $\\eta$ times the smaller chamber?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$P_0 V_0 \\ln(\\eta)$"
+      },
+      {
+        "id": "B",
+        "text": "$P_0 V_0 \\ln\\left(\\frac{1+\\eta}{2\\eta}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$P_0 V_0 \\ln\\left(\\frac{(1+\\eta)^2}{4\\eta}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$2 P_0 V_0 \\ln\\left(\\frac{1+\\eta}{2}\\right)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Total volume is $V_1 + V_2 = 2V_0$ with $V_2 = \\eta V_1$, so $V_1 = \\frac{2V_0}{1+\\eta}$ and $V_2 = \\frac{2\\eta V_0}{1+\\eta}$. Slowly moving the piston isothermally gives $W_{\\text{ext}} = nRT \\ln\\left(\\frac{V_0^2}{V_1 V_2}\\right) = P_0 V_0 \\ln\\left(\\frac{(1+\\eta)^2}{4\\eta}\\right)$."
+  }
+]

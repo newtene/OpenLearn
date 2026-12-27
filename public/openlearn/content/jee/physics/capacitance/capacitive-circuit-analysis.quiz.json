@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cca-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When an initially uncharged parallel-plate capacitor of capacitance $C$ is connected to a battery of constant emf $V$ and reaches steady state, which of the following statements is true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The current in the circuit becomes zero, and charges of magnitude $q = CV$ reside only on the inner surfaces of the plates."
+      },
+      {
+        "id": "B",
+        "text": "A steady non-zero current continues to flow, and charges distribute equally on both inner and outer surfaces of the plates."
+      },
+      {
+        "id": "C",
+        "text": "The current becomes zero, and the potential difference across the capacitor becomes $2V$."
+      },
+      {
+        "id": "D",
+        "text": "The outer surfaces carry charge $q = CV$, while the inner surfaces remain neutral."
+      }
+    ],
+    "answer": "A",
+    "solution": "In steady state, the potential difference across the capacitor plates ($V_A - V_B = Ed$) equals the battery emf $V$, so no further charge flows and the current becomes zero. Because the net charge of the two-plate capacitor system is zero, the charges $+q$ and $-q$ (with $q = CV$) reside only on the inner facing surfaces."
+  },
+  {
+    "id": "cca-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "An initially uncharged capacitor of capacitance $C$ is connected to a battery of emf $V$ until it reaches steady state. How much heat is dissipated in the circuit during the charging process?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$CV^2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{2}CV^2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{4}CV^2$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The battery supplies charge $q = CV$, doing work $W_{\\text{batt}} = qV = CV^2$. The electrostatic energy stored in the capacitor is $\\Delta U = \\frac{1}{2}CV^2$. By energy conservation, the heat produced is $H = W_{\\text{batt}} - \\Delta U = CV^2 - \\frac{1}{2}CV^2 = \\frac{1}{2}CV^2$."
+  },
+  {
+    "id": "cca-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A $200\\ \\mu\\text{F}$ capacitor is charged to $20\\text{ V}$, disconnected, and then connected across a $10\\text{ V}$ battery with its positive plate joined to the positive terminal of the battery. What is the heat developed during the charge redistribution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$30\\text{ mJ}$"
+      },
+      {
+        "id": "B",
+        "text": "$20\\text{ mJ}$"
+      },
+      {
+        "id": "C",
+        "text": "$10\\text{ mJ}$"
+      },
+      {
+        "id": "D",
+        "text": "$5\\text{ mJ}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Initial charge is $Q_1 = 200 \\times 20 = 4000\\ \\mu\\text{C}$ and final charge is $Q_2 = 200 \\times 10 = 2000\\ \\mu\\text{C}$. Thus $\\Delta q = 2000\\ \\mu\\text{C}$ flows into the positive terminal of the $10\\text{ V}$ battery, meaning work is done on the battery: $W_{\\text{batt}} = -(2000\\ \\mu\\text{C})(10\\text{ V}) = -20\\text{ mJ}$. The change in field energy is $\\Delta U = \\frac{1}{2}(200\\ \\mu\\text{F})(10^2 - 20^2) = -30\\text{ mJ}$. From $W_{\\text{batt}} = \\Delta U + \\Delta H$, we get $-20\\text{ mJ} = -30\\text{ mJ} + \\Delta H \\implies \\Delta H = 10\\text{ mJ}$."
+  },
+  {
+    "id": "cca-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Three uncharged capacitors of capacitances $4\\ \\mu\\text{F}$, $3\\ \\mu\\text{F}$, and $5\\ \\mu\\text{F}$ are connected such that the $4\\ \\mu\\text{F}$ and $3\\ \\mu\\text{F}$ capacitors are in parallel, and this combination is in series with the $5\\ \\mu\\text{F}$ capacitor across a $20\\text{ V}$ battery. Using Nodal Analysis (with the negative battery terminal at $0\\text{ V}$), what is the potential $x$ of the isolated node between the parallel group and the $5\\ \\mu\\text{F}$ capacitor?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{35}{3}\\text{ V}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{25}{3}\\text{ V}$"
+      },
+      {
+        "id": "C",
+        "text": "$10\\text{ V}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{40}{3}\\text{ V}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Applying charge conservation at the isolated node $M$ (initially uncharged) gives $q_3 - q_1 - q_2 = 0$, where $q_1 = 4(20 - x)$, $q_2 = 3(20 - x)$, and $q_3 = 5x$. Substituting these expressions: $5x - 4(20 - x) - 3(20 - x) = 0 \\implies 12x = 140 \\implies x = \\frac{35}{3}\\text{ V}$."
+  },
+  {
+    "id": "cca-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two capacitors of capacitances $4\\ \\mu\\text{F}$ and $8\\ \\mu\\text{F}$, initially charged to $20\\text{ V}$ and $5\\text{ V}$ respectively, are connected in a single loop with two batteries of $10\\text{ V}$ and $20\\text{ V}$ and a switch $S$. When the switch is closed, charge $q$ flows anticlockwise such that the KVL loop equation is $V - 10 - \\frac{40 + q}{8} + 20 + \\frac{80 - q}{4} = V$. What is the final steady-state charge on the $4\\ \\mu\\text{F}$ capacitor?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{200}{3}\\ \\mu\\text{C}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{40}{3}\\ \\mu\\text{C}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{320}{3}\\ \\mu\\text{C}$"
+      },
+      {
+        "id": "D",
+        "text": "$80\\ \\mu\\text{C}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Simplifying the KVL equation: $10 - \\frac{40 + q}{8} + \\frac{80 - q}{4} = 0$. Multiplying by $8$ gives $80 - 40 - q + 160 - 2q = 0 \\implies 3q = 200 \\implies q = \\frac{200}{3}\\ \\mu\\text{C}$. The final charge on the $4\\ \\mu\\text{F}$ capacitor is $80 - q = 80 - \\frac{200}{3} = \\frac{40}{3}\\ \\mu\\text{C}$."
+  },
+  {
+    "id": "cca-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Three initially uncharged capacitors of capacitances $1\\ \\mu\\text{F}$, $2\\ \\mu\\text{F}$, and $2\\ \\mu\\text{F}$ meet at an isolated central node $E$. The outer plates of the $1\\ \\mu\\text{F}$, first $2\\ \\mu\\text{F}$, and second $2\\ \\mu\\text{F}$ capacitors are held at potentials $+10\\text{ V}$, $+30\\text{ V}$, and $-25\\text{ V}$ respectively. What is the steady-state charge on the $1\\ \\mu\\text{F}$ capacitor?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4\\ \\mu\\text{C}$"
+      },
+      {
+        "id": "B",
+        "text": "$6\\ \\mu\\text{C}$"
+      },
+      {
+        "id": "C",
+        "text": "$52\\ \\mu\\text{C}$"
+      },
+      {
+        "id": "D",
+        "text": "$58\\ \\mu\\text{C}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Let the potential at isolated node $E$ be $x$. By charge conservation at node $E$ (initially uncharged): $(x - 10)(1) + (x - 30)(2) + (x + 25)(2) = 0$. Expanding gives $5x - 10 - 60 + 50 = 0 \\implies 5x = 20 \\implies x = 4\\text{ V}$. Therefore, the charge on the $1\\ \\mu\\text{F}$ capacitor is $Q_{1\\mu\\text{F}} = (10 - 4)(1) = 6\\ \\mu\\text{C}$."
+  }
+]

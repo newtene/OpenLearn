@@ -1,0 +1,158 @@
+[
+  {
+    "id": "vbt-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to Pauling's Valence Bond Theory, which $d$ orbitals participate in $d^2sp^3$ and $sp^3d^2$ octahedral hybridisation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$d_{xy}$ and $d_{yz}$"
+      },
+      {
+        "id": "B",
+        "text": "$d_{z^2}$ and $d_{x^2-y^2}$"
+      },
+      {
+        "id": "C",
+        "text": "$d_{xz}$ and $d_{xy}$"
+      },
+      {
+        "id": "D",
+        "text": "$d_{x^2-y^2}$ and $d_{xy}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In both $d^2sp^3$ (inner orbital) and $sp^3d^2$ (outer orbital) octahedral hybridisations, the two participating $d$ orbitals are the axial $d_{z^2}$ and $d_{x^2-y^2}$ orbitals."
+  },
+  {
+    "id": "vbt-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is NOT a drawback of Valence Bond Theory?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It describes bonding only qualitatively and cannot explain relative stabilities."
+      },
+      {
+        "id": "B",
+        "text": "It does not explain the optical absorption spectra (colouration) of complexes."
+      },
+      {
+        "id": "C",
+        "text": "It cannot predict whether a complex is paramagnetic or diamagnetic."
+      },
+      {
+        "id": "D",
+        "text": "It does not describe the detailed magnetic properties of coordination compounds."
+      }
+    ],
+    "answer": "C",
+    "solution": "VBT can predict whether a complex is paramagnetic or diamagnetic based on the presence or absence of unpaired electrons, but it is only qualitative, cannot explain relative stabilities, cannot explain optical absorption spectra (colour), and does not give detailed magnetic properties."
+  },
+  {
+    "id": "vbt-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Both $[\\text{Ni}(\\text{CO})_4]$ and $[\\text{Ni}(\\text{CN})_4]^{2-}$ are diamagnetic. What are the hybridisations of nickel in these two complexes, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$sp^3$ and $sp^3$"
+      },
+      {
+        "id": "B",
+        "text": "$sp^3$ and $dsp^2$"
+      },
+      {
+        "id": "C",
+        "text": "$dsp^2$ and $sp^3$"
+      },
+      {
+        "id": "D",
+        "text": "$dsp^2$ and $dsp^2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In $[\\text{Ni}(\\text{CO})_4]$, $\\text{Ni}^0$ ($3d^8 4s^2$) undergoes pairing of $4s$ electrons into $3d$ to give $3d^{10}$, leaving $4s$ and $4p$ vacant for $sp^3$ hybridisation. In $[\\text{Ni}(\\text{CN})_4]^{2-}$, $\\text{Ni}^{2+}$ ($3d^8$) pairs up in $3d$ to vacate one $3d$ orbital, giving $dsp^2$ hybridisation."
+  },
+  {
+    "id": "vbt-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which complex ion has zero $d$ electrons in its central metal atom?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[\\text{MnO}_4]^-$"
+      },
+      {
+        "id": "B",
+        "text": "$[\\text{Co}(\\text{NH}_3)_6]^{3+}$"
+      },
+      {
+        "id": "C",
+        "text": "$[\\text{Fe}(\\text{CN})_6]^{3-}$"
+      },
+      {
+        "id": "D",
+        "text": "$[\\text{Cr}(\\text{H}_2\\text{O})_6]^{3+}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In $[\\text{MnO}_4]^-$, manganese is in the $+7$ oxidation state ($x + 4(-2) = -1 \\implies x = +7$). Since $\\text{Mn} = [\\text{Ar}]\\,4s^2 3d^5$, $\\text{Mn}^{7+} = [\\text{Ar}]$, which has zero $d$ electrons."
+  },
+  {
+    "id": "vbt-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In $[\\text{Cu}(\\text{NH}_3)_4]^{2+}$, the complex is square planar and paramagnetic. Which orbital transition enables this geometry under VBT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pairing of two $3d$ electrons into $4s$"
+      },
+      {
+        "id": "B",
+        "text": "Transference of one $3d$ electron to a $4p$ orbital"
+      },
+      {
+        "id": "C",
+        "text": "Promotion of two $3d$ electrons to $4d$ orbitals"
+      },
+      {
+        "id": "D",
+        "text": "Use of outer $4d$ orbitals to form $sp^3d^2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "$\\text{Cu}^{2+}$ has a $3d^9$ configuration. Because $\\text{NH}_3$ is a strong field ligand, one unpaired $3d$ electron undergoes transference from $3d$ to $4p$, vacating one $3d$ orbital for $dsp^2$ square planar hybridisation while leaving one unpaired electron in $4p$ (paramagnetic)."
+  },
+  {
+    "id": "vbt-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following is an outer orbital ($sp^3d^2$) complex because $\\Delta_o < P$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[\\text{Co}(\\text{NH}_3)_6]^{3+}$"
+      },
+      {
+        "id": "B",
+        "text": "$[\\text{Co}(\\text{H}_2\\text{O})_6]^{3+}$"
+      },
+      {
+        "id": "C",
+        "text": "$[\\text{Fe}(\\text{NH}_3)_6]^{2+}$"
+      },
+      {
+        "id": "D",
+        "text": "$[\\text{Co}(\\text{en})_3]^{3+}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Metal ions with atomic numbers $24, 25, 26,$ and $27$ in the $+2$ oxidation state with six $\\text{NH}_3$ ligands ($[\\text{Cr}(\\text{NH}_3)_6]^{2+}$, $[\\text{Mn}(\\text{NH}_3)_6]^{2+}$, $[\\text{Fe}(\\text{NH}_3)_6]^{2+}$, and $[\\text{Co}(\\text{NH}_3)_6]^{2+}$) are exceptions that form $sp^3d^2$ outer orbital complexes because $\\Delta_o < P$."
+  }
+]

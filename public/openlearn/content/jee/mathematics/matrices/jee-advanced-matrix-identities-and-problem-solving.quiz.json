@@ -1,0 +1,158 @@
+[
+  {
+    "id": "mjee-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $F(x) = \\begin{bmatrix} \\cos x & -\\sin x & 0 \\\\ \\sin x & \\cos x & 0 \\\\ 0 & 0 & 1 \\end{bmatrix}$, then $[F(x)]^{-1}$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$F(x)$"
+      },
+      {
+        "id": "B",
+        "text": "$-F(-x)$"
+      },
+      {
+        "id": "C",
+        "text": "$-F(x)$"
+      },
+      {
+        "id": "D",
+        "text": "$F(-x)$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Multiplying $F(x)$ by $F(-x) = \\begin{bmatrix} \\cos x & \\sin x & 0 \\\\ -\\sin x & \\cos x & 0 \\\\ 0 & 0 & 1 \\end{bmatrix}$ yields $I_3$, and $|F(x)| = \\cos^2 x + \\sin^2 x = 1 \\neq 0$. Hence $[F(x)]^{-1} = F(-x)$."
+  },
+  {
+    "id": "mjee-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $A$ is a $2 \\times 2$ matrix such that $A^2 = O$, then $(I + A)^{100}$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$100A$"
+      },
+      {
+        "id": "B",
+        "text": "$100(I + A)$"
+      },
+      {
+        "id": "C",
+        "text": "$100I + A$"
+      },
+      {
+        "id": "D",
+        "text": "$I + 100A$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Since $I$ and $A$ commute, $(I + A)^{100} = I + \\binom{100}{1}A + \\binom{100}{2}A^2 + \\dots + A^{100}$. Because $A^2 = O$, all terms with $A^k$ ($k \\ge 2$) vanish, leaving $I + 100A$."
+  },
+  {
+    "id": "mjee-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The matrix product $\\begin{bmatrix} 1 & -\\tan(\\theta/2) \\\\ \\tan(\\theta/2) & 1 \\end{bmatrix} \\begin{bmatrix} 1 & \\tan(\\theta/2) \\\\ -\\tan(\\theta/2) & 1 \\end{bmatrix}^{-1}$ (for $\\theta \\neq (2n+1)\\pi$) is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\begin{bmatrix} \\sin\\theta & -\\cos\\theta \\\\ \\cos\\theta & \\sin\\theta \\end{bmatrix}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\begin{bmatrix} \\cos\\theta & \\sin\\theta \\\\ -\\sin\\theta & \\cos\\theta \\end{bmatrix}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\begin{bmatrix} \\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta \\end{bmatrix}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "With $t = \\tan(\\theta/2)$, $\\begin{bmatrix} 1 & t \\\\ -t & 1 \\end{bmatrix}^{-1} = \\frac{1}{1+t^2}\\begin{bmatrix} 1 & -t \\\\ t & 1 \\end{bmatrix}$. Multiplying by $\\begin{bmatrix} 1 & -t \\\\ t & 1 \\end{bmatrix}$ gives $\\frac{1}{1+t^2}\\begin{bmatrix} 1-t^2 & -2t \\\\ 2t & 1-t^2 \\end{bmatrix} = \\begin{bmatrix} \\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta \\end{bmatrix}$."
+  },
+  {
+    "id": "mjee-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $A = \\begin{bmatrix} a & b \\\\ c & d \\end{bmatrix}$ (with $a,b,c,d \\neq 0$) satisfies $A^2 + fA + gI = O$, then $(f, g)$ equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(a + d,\\; ad - bc)$"
+      },
+      {
+        "id": "B",
+        "text": "$(-(a + d),\\; ad - bc)$"
+      },
+      {
+        "id": "C",
+        "text": "$(-(a + d),\\; -(ad - bc))$"
+      },
+      {
+        "id": "D",
+        "text": "$(ad - bc,\\; -(a + d))$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Every $2 \\times 2$ matrix satisfies $A^2 - \\operatorname{tr}(A)A + |A|I = O$. Comparing with $A^2 + fA + gI = O$ gives $f = -\\operatorname{tr}(A) = -(a + d)$ and $g = |A| = ad - bc$."
+  },
+  {
+    "id": "mjee-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $A$ and $B$ are two $3 \\times 3$ matrices satisfying $AB = A$ and $BA = B$, then $(A + B)^9$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$9(A + B)$"
+      },
+      {
+        "id": "B",
+        "text": "$9I$"
+      },
+      {
+        "id": "C",
+        "text": "$256(A + B)$"
+      },
+      {
+        "id": "D",
+        "text": "$256I$"
+      }
+    ],
+    "answer": "C",
+    "solution": "From $AB = A$ and $BA = B$, we get $A^2 = (AB)A = A(BA) = AB = A$ and similarly $B^2 = B$. Hence $(A + B)^2 = A^2 + B^2 + AB + BA = 2(A + B)$, which gives $(A + B)^9 = 2^8(A + B) = 256(A + B)$."
+  },
+  {
+    "id": "mjee-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $p$ be an odd prime and $T_p = \\left\\{ A = \\begin{bmatrix} a & b \\\\ c & a \\end{bmatrix} : a, b, c \\in \\{0, 1, \\dots, p-1\\} \\right\\}$. The number of matrices $A \\in T_p$ that are symmetric or skew-symmetric (or both) and have $\\det(A)$ divisible by $p$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(p - 1)^2$"
+      },
+      {
+        "id": "B",
+        "text": "$2(p - 1)$"
+      },
+      {
+        "id": "C",
+        "text": "$(p - 1)^2 + 1$"
+      },
+      {
+        "id": "D",
+        "text": "$2p - 1$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Skew-symmetry in $T_p$ forces $a = b = c = 0$, which is already symmetric ($b = c$). For $b = c$, $\\det(A) = a^2 - b^2 = (a - b)(a + b)$ is divisible by $p$ when $a - b = 0$ ($p$ pairs) or $a + b = p$ ($p - 1$ pairs), giving $p + (p - 1) = 2p - 1$ matrices."
+  }
+]

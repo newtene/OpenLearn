@@ -1,0 +1,158 @@
+[
+  {
+    "id": "fdb-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following sets correctly lists all four conditions of an ideal fluid flow?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Incompressible, non-viscous, irrotational, and steady"
+      },
+      {
+        "id": "B",
+        "text": "Compressible, viscous, rotational, and turbulent"
+      },
+      {
+        "id": "C",
+        "text": "Incompressible, viscous, irrotational, and steady"
+      },
+      {
+        "id": "D",
+        "text": "Compressible, non-viscous, rotational, and steady"
+      }
+    ],
+    "answer": "A",
+    "solution": "Ideal fluid flow requires four conditions: the fluid is incompressible (constant density wrt time and position), non-viscous (no dissipative forces between layers), irrotational (zero relative angular velocity of fluid particles), and steady (velocity and density at any point remain constant wrt time)."
+  },
+  {
+    "id": "fdb-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "The Equation of Continuity ($A_1 v_1 = A_2 v_2$) for an incompressible fluid is a direct mathematical expression of which conservation law?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Conservation of linear momentum"
+      },
+      {
+        "id": "B",
+        "text": "Conservation of mechanical energy"
+      },
+      {
+        "id": "C",
+        "text": "Conservation of mass"
+      },
+      {
+        "id": "D",
+        "text": "Conservation of angular momentum"
+      }
+    ],
+    "answer": "C",
+    "solution": "The Equation of Continuity states that in steady flow, the mass of fluid entering a tube per unit time equals the mass leaving per unit time ($\\rho_1 A_1 v_1 = \\rho_2 A_2 v_2$). This is the law of conservation of mass in fluid dynamics."
+  },
+  {
+    "id": "fdb-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a steady fluid flow, streamlines are closely spaced at point $3$, moderately spaced at point $1$, and widest apart at point $2$. How do the fluid speeds $V_1$, $V_2$, and $V_3$ compare?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$V_2 > V_1 > V_3$"
+      },
+      {
+        "id": "B",
+        "text": "$V_3 > V_1 > V_2$"
+      },
+      {
+        "id": "C",
+        "text": "$V_1 > V_2 > V_3$"
+      },
+      {
+        "id": "D",
+        "text": "$V_1 = V_2 = V_3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The density of streamlines at any point is proportional to the magnitude of the velocity at that point. Since the streamlines are closest at point $3$, moderately spaced at point $1$, and farthest apart at point $2$, we have $V_3 > V_1 > V_2$."
+  },
+  {
+    "id": "fdb-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A main pipe of cross-sectional area $12\\text{ cm}^2$ carries water at $3\\text{ m/s}$ and splits into two branches. One branch has area $4\\text{ cm}^2$ with speed $4\\text{ m/s}$. What is the speed in the second branch if its area is $5\\text{ cm}^2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\text{ m/s}$"
+      },
+      {
+        "id": "B",
+        "text": "$3\\text{ m/s}$"
+      },
+      {
+        "id": "C",
+        "text": "$4\\text{ m/s}$"
+      },
+      {
+        "id": "D",
+        "text": "$5\\text{ m/s}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using the continuity equation for a branched pipe, $A_1 V_1 = A_2 V_2 + A_3 V_3$: $(12)(3) = (4)(4) + (5) V_3 \\implies 36 = 16 + 5 V_3 \\implies 5 V_3 = 20 \\implies V_3 = 4\\text{ m/s}$."
+  },
+  {
+    "id": "fdb-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Water ($\\rho = 1000\\text{ kg/m}^3$) flows steadily through a horizontal tube between cross-sections $x$ ($3\\text{ cm}^2$) and $y$ ($1.5\\text{ cm}^2$). If the pressure difference between $x$ and $y$ is $600\\text{ N/m}^2$, what is the volume flow rate of water through the tube?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$94.5\\text{ cm}^3/\\text{s}$"
+      },
+      {
+        "id": "B",
+        "text": "$189\\text{ cm}^3/\\text{s}$"
+      },
+      {
+        "id": "C",
+        "text": "$378\\text{ cm}^3/\\text{s}$"
+      },
+      {
+        "id": "D",
+        "text": "$600\\text{ cm}^3/\\text{s}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By continuity, $v_y / v_x = A_x / A_y = 3 / 1.5 = 2$, so $v_y = 2 v_x$. By Bernoulli's equation for a horizontal tube, $P_x - P_y = \\frac{1}{2} \\rho (v_y^2 - v_x^2) = \\frac{3}{2} \\rho v_x^2$. Thus $600 = \\frac{3}{2}(1000) v_x^2 \\implies v_x^2 = 0.4 \\implies v_x \\approx 0.63\\text{ m/s} = 63\\text{ cm/s}$. The volume flow rate is $A_x v_x = (3\\text{ cm}^2)(63\\text{ cm/s}) = 189\\text{ cm}^3/\\text{s}$."
+  },
+  {
+    "id": "fdb-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In deriving Bernoulli's equation from the work-energy theorem $W = \\Delta U + \\Delta K$ for a volume $\\Delta V$ of ideal fluid moving from $(P_1, h_1, v_1)$ to $(P_2, h_2, v_2)$, which expression correctly represents the net work done by pressure forces?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(P_1 + P_2) \\Delta V$"
+      },
+      {
+        "id": "B",
+        "text": "$(P_2 - P_1) \\Delta V$"
+      },
+      {
+        "id": "C",
+        "text": "$(P_1 - P_2) \\Delta V$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{2}(P_1 - P_2) \\Delta V$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The fluid entering at pressure $P_1$ has positive work $P_1 \\Delta V$ done on it, while the fluid leaving against pressure $P_2$ has negative work $-P_2 \\Delta V$ done on it. Thus the net work done in pushing volume $\\Delta V$ through the tube is $W = (P_1 - P_2) \\Delta V$, which equals $\\Delta m g (h_2 - h_1) + \\frac{1}{2} \\Delta m (v_2^2 - v_1^2)$."
+  }
+]

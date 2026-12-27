@@ -1,0 +1,158 @@
+[
+  {
+    "id": "str-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the SI unit and dimensional formula of stress?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{N m}^{-2}$ and $[M^1 L^{-1} T^{-2}]$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{N m}^{-1}$ and $[M^1 L^0 T^{-2}]$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{N m}^2$ and $[M^1 L^3 T^{-2}]$"
+      },
+      {
+        "id": "D",
+        "text": "Dimensionless and no unit"
+      }
+    ],
+    "answer": "A",
+    "solution": "Stress is defined as internal restoring force per unit area ($F/A$). Its SI unit is $\\text{N m}^{-2}$ (or $\\text{Pa}$), and its dimensions are $\\frac{[M^1 L^1 T^{-2}]}{[L^2]} = [M^1 L^{-1} T^{-2}]$."
+  },
+  {
+    "id": "str-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why is stress classified as a tensor quantity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It has only magnitude and no direction."
+      },
+      {
+        "id": "B",
+        "text": "It depends only on the direction of the applied force."
+      },
+      {
+        "id": "C",
+        "text": "It depends on both the direction of the force and the direction of the area of application."
+      },
+      {
+        "id": "D",
+        "text": "It is always equal to fluid pressure in every direction."
+      }
+    ],
+    "answer": "C",
+    "solution": "Stress depends on the direction of the applied force as well as the orientation (direction) of the area on which it acts, so it is a tensor."
+  },
+  {
+    "id": "str-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A cube of side $0.5\\text{ m}$ has its bottom face fixed, and a tangential force of $50\\text{ N}$ is applied parallel to its top face. What is the shear stress developed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$25\\text{ N m}^{-2}$"
+      },
+      {
+        "id": "B",
+        "text": "$100\\text{ N m}^{-2}$"
+      },
+      {
+        "id": "C",
+        "text": "$200\\text{ N m}^{-2}$"
+      },
+      {
+        "id": "D",
+        "text": "$400\\text{ N m}^{-2}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The area of the top face of the cube is $A = (0.5\\text{ m})^2 = 0.25\\text{ m}^2$. Shear stress is $\\frac{F}{A} = \\frac{50}{0.25} = 200\\text{ N m}^{-2}$."
+  },
+  {
+    "id": "str-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A force of $80\\text{ N}$ is applied uniformly on the top surface (area $4\\text{ m}^2$) of a fixed block at an angle of $30^\\circ$ to the surface. What is the ratio of tangential stress to longitudinal stress?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{\\sqrt{3}}$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{3}$"
+      },
+      {
+        "id": "D",
+        "text": "$2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Longitudinal stress is $\\sigma_1 = \\frac{80 \\sin 30^\\circ}{4} = 10\\text{ N m}^{-2}$ and tangential stress is $\\sigma_2 = \\frac{80 \\cos 30^\\circ}{4} = 10\\sqrt{3}\\text{ N m}^{-2}$. Therefore, $\\frac{\\sigma_2}{\\sigma_1} = \\sqrt{3}$."
+  },
+  {
+    "id": "str-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A uniform bar of cross-sectional area $A$ is subjected to an axial tensile force $F$. What are the longitudinal stress and shear stress on an oblique plane inclined at $\\theta = 30^\\circ$ to the axis of the bar?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Longitudinal: $\\frac{F}{4A}$, Shear: $\\frac{\\sqrt{3}F}{4A}$"
+      },
+      {
+        "id": "B",
+        "text": "Longitudinal: $\\frac{3F}{4A}$, Shear: $\\frac{\\sqrt{3}F}{4A}$"
+      },
+      {
+        "id": "C",
+        "text": "Longitudinal: $\\frac{F}{2A}$, Shear: $\\frac{F}{2A}$"
+      },
+      {
+        "id": "D",
+        "text": "Longitudinal: $\\frac{F}{4A}$, Shear: $\\frac{\\sqrt{3}F}{2A}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For an oblique plane at angle $\\theta$ to the axis, longitudinal stress is $\\frac{F \\sin^2\\theta}{A} = \\frac{F (1/2)^2}{A} = \\frac{F}{4A}$, and shear stress is $\\frac{F \\sin(2\\theta)}{2A} = \\frac{F \\sin 60^\\circ}{2A} = \\frac{\\sqrt{3}F}{4A}$."
+  },
+  {
+    "id": "str-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A bar of cross-sectional area $A$ is under an axial tensile force $F$. At what angle $\\theta$ (with the bar's axis) is the longitudinal stress on an oblique plane equal to $\\sqrt{3}$ times the shear stress on the same plane?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$30^\\circ$"
+      },
+      {
+        "id": "B",
+        "text": "$45^\\circ$"
+      },
+      {
+        "id": "C",
+        "text": "$60^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "$90^\\circ$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Setting longitudinal stress equal to $\\sqrt{3}$ times shear stress gives $\\frac{F \\sin^2\\theta}{A} = \\sqrt{3} \\cdot \\frac{F \\sin\\theta \\cos\\theta}{A}$. Dividing both sides by $\\frac{F \\sin\\theta \\cos\\theta}{A}$ (for $\\sin\\theta, \\cos\\theta \\neq 0$) yields $\\tan\\theta = \\sqrt{3}$, so $\\theta = 60^\\circ$."
+  }
+]

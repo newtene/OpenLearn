@@ -1,0 +1,158 @@
+[
+  {
+    "id": "aror-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which step is rate-determining in electrophilic aromatic substitution of a monosubstituted benzene?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Formation of the $\\pi$-complex between benzene and the electrophile"
+      },
+      {
+        "id": "B",
+        "text": "Formation of the arenium ion intermediate"
+      },
+      {
+        "id": "C",
+        "text": "Loss of $H^+$ from the arenium ion to restore aromaticity"
+      },
+      {
+        "id": "D",
+        "text": "Dissociation of the product from the Lewis acid catalyst"
+      }
+    ],
+    "answer": "B",
+    "solution": "Formation of the arenium ion interrupts the cyclic $\\pi$-system and loses the ring's resonance energy, making it strongly endothermic with the highest activation barrier $\\Delta G^\\neq_{(1)}$. Thus, arenium ion formation is the rate-determining step."
+  },
+  {
+    "id": "aror-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following groups is classified as a weakly deactivating, ortho/para-directing substituent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-\\text{NO}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\text{NHCOCH}_3$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\text{Cl}$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\text{CHO}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Halogens ($-\\text{F}, -\\text{Cl}, -\\text{Br}, -\\text{I}$) are weakly deactivating due to their electron-attracting $-I$ effect, yet they direct incoming electrophiles to the ortho and para positions via their $+R$ resonance effect at the time of attack."
+  },
+  {
+    "id": "aror-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the correct decreasing order of reactivity toward electrophilic aromatic substitution among the following alkylbenzenes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{C}_6\\text{H}_5\\text{C(CH}_3)_3 > \\text{C}_6\\text{H}_5\\text{CH(CH}_3)_2 > \\text{C}_6\\text{H}_5\\text{CH}_2\\text{CH}_3 > \\text{C}_6\\text{H}_5\\text{CH}_3$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{C}_6\\text{H}_5\\text{CH}_3 > \\text{C}_6\\text{H}_5\\text{CH}_2\\text{CH}_3 > \\text{C}_6\\text{H}_5\\text{CH(CH}_3)_2 > \\text{C}_6\\text{H}_5\\text{C(CH}_3)_3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{C}_6\\text{H}_5\\text{CH}_2\\text{CH}_3 > \\text{C}_6\\text{H}_5\\text{CH}_3 > \\text{C}_6\\text{H}_5\\text{CH(CH}_3)_2 > \\text{C}_6\\text{H}_5\\text{C(CH}_3)_3$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{C}_6\\text{H}_5\\text{CH(CH}_3)_2 > \\text{C}_6\\text{H}_5\\text{CH}_2\\text{CH}_3 > \\text{C}_6\\text{H}_5\\text{CH}_3 > \\text{C}_6\\text{H}_5\\text{C(CH}_3)_3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The number of $\\alpha$-hydrogens in $-\\text{CH}_3$, $-\\text{CH}_2\\text{CH}_3$, $-\\text{CH(CH}_3)_2$, and $-\\text{C(CH}_3)_3$ is $3, 2, 1,$ and $0$, respectively. More $\\alpha$-hydrogens give stronger hyperconjugation, making the ring more electron-rich and more reactive toward electrophiles."
+  },
+  {
+    "id": "aror-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why does electrophilic substitution in pyridine favor position 3 over position 4?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Attack at position 3 gives a resonance structure with a negative charge on nitrogen"
+      },
+      {
+        "id": "B",
+        "text": "Attack at position 4 gives a resonance structure (4b) in which the valence of nitrogen is left unfilled"
+      },
+      {
+        "id": "C",
+        "text": "Nitrogen donates its lone pair into the aromatic $\\pi$-system at position 3"
+      },
+      {
+        "id": "D",
+        "text": "Position 4 is sterically blocked by the nitrogen lone pair"
+      }
+    ],
+    "answer": "B",
+    "solution": "Resonance structure 4b from position-4 attack leaves the valence of nitrogen unfilled, an unfavorable situation that does not occur in structures 3a–3d from position-3 attack. Additionally, nitrogen's electronegativity reduces pyridine's overall reactivity compared to benzene."
+  },
+  {
+    "id": "aror-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Treatment of ethylbenzene with $\\text{Br}_2$ in the presence of heat and light gives 1-bromo-1-phenylethane exclusively rather than 2-bromo-1-phenylethane. Which statement best explains this selectivity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The reaction proceeds through a benzyl carbocation stabilized by hyperconjugation"
+      },
+      {
+        "id": "B",
+        "text": "The reaction proceeds through a benzyl free radical whose bond dissociation energy is $19\\text{ kcal/mol}$ less than a primary free radical"
+      },
+      {
+        "id": "C",
+        "text": "The $-\\text{CH}_2\\text{CH}_3$ group is an ortho/para director for electrophilic bromination"
+      },
+      {
+        "id": "D",
+        "text": "Primary free radicals are more stable than benzyl free radicals, so pathway II is faster"
+      }
+    ],
+    "answer": "B",
+    "solution": "Side-chain bromination proceeds via a free-radical mechanism. Attack at the benzylic position forms a benzyl free radical, which is stabilized by $19\\text{ kcal/mol}$ (lower bond dissociation energy) relative to the primary free radical formed at the terminal methyl group."
+  },
+  {
+    "id": "aror-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the reaction sequence $\\text{C}_6\\text{H}_5\\text{CH}_3 \\xrightarrow{\\text{KMnO}_4,\\; \\Delta} A \\xrightarrow{\\text{Soda lime},\\; \\Delta} B$, what are $A$ and $B$, and what happens if $\\text{C}_6\\text{H}_5\\text{CH}_3$ is replaced by $\\text{C}_6\\text{H}_5\\text{C(CH}_3)_3$ in the first step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$A = \\text{benzaldehyde}$, $B = \\text{toluene}$; tert-butylbenzene gives benzoic acid"
+      },
+      {
+        "id": "B",
+        "text": "$A = \\text{benzoic acid}$, $B = \\text{benzene}$; tert-butylbenzene gives no reaction with $\\text{KMnO}_4$"
+      },
+      {
+        "id": "C",
+        "text": "$A = \\text{benzoic acid}$, $B = \\text{cresol}$; tert-butylbenzene gives phthalic acid"
+      },
+      {
+        "id": "D",
+        "text": "$A = \\text{benzyl alcohol}$, $B = \\text{benzene}$; tert-butylbenzene gives no reaction with $\\text{KMnO}_4$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Prolonged heating of toluene with $\\text{KMnO}_4$ oxidizes the methyl group to benzoic acid ($A$), and heating $A$ with soda lime decarboxylates it to benzene ($B$). Tert-butylbenzene has no benzylic hydrogen, so it gives no reaction with $\\text{KMnO}_4$."
+  }
+]

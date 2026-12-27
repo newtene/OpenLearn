@@ -1,0 +1,158 @@
+[
+  {
+    "id": "sts-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A liquid film is formed on a wire frame with a movable straight wire of length $l$. If the surface tension of the liquid is $T$, what external force $F$ is required to hold the movable wire in equilibrium?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$F = Tl$"
+      },
+      {
+        "id": "B",
+        "text": "$F = 2Tl$"
+      },
+      {
+        "id": "C",
+        "text": "$F = \\frac{Tl}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$F = 4Tl$"
+      }
+    ],
+    "answer": "B",
+    "solution": "A liquid film in air has two surfaces (front and back) in contact with the sliding wire. Each surface pulls the wire with force $Tl$, so the net surface tension force is $2Tl$, and the balancing external force is $F = 2Tl$."
+  },
+  {
+    "id": "sts-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to the molecular theory of surface tension, how is surface tension $T$ related to the surface potential energy $U$ and surface area $A$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$T = \\frac{dU}{dA}$"
+      },
+      {
+        "id": "B",
+        "text": "$T = U \\cdot A$"
+      },
+      {
+        "id": "C",
+        "text": "$T = \\frac{dA}{dU}$"
+      },
+      {
+        "id": "D",
+        "text": "$T = 2\\frac{dU}{dA}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "When the area of a liquid surface is increased by $dA$ without changing kinetic energy, the work done $dW = T\\,dA$ is stored as surface potential energy $dU$. Therefore, $T = \\frac{dW}{dA} = \\frac{dU}{dA}$."
+  },
+  {
+    "id": "sts-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A spherical liquid drop of radius $R$ and surface tension $T$ splits into $27$ identical smaller droplets. What is the work done against surface tension in this process?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4\\pi R^2 T$"
+      },
+      {
+        "id": "B",
+        "text": "$8\\pi R^2 T$"
+      },
+      {
+        "id": "C",
+        "text": "$12\\pi R^2 T$"
+      },
+      {
+        "id": "D",
+        "text": "$26\\pi R^2 T$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $n = 27$ droplets, the work done in splitting a drop of radius $R$ is $W = 4\\pi R^2 T (n^{1/3} - 1) = 4\\pi R^2 T (27^{1/3} - 1) = 4\\pi R^2 T (3 - 1) = 8\\pi R^2 T$."
+  },
+  {
+    "id": "sts-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "$1000$ identical small water droplets coalesce to form a single big drop. What is the ratio of the total surface energy of the $1000$ small droplets to the surface energy of the big drop?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1 : 10$"
+      },
+      {
+        "id": "B",
+        "text": "$10 : 1$"
+      },
+      {
+        "id": "C",
+        "text": "$100 : 1$"
+      },
+      {
+        "id": "D",
+        "text": "$1000 : 1$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By conservation of volume, $\\frac{4}{3}\\pi R^3 = 1000 \\times \\frac{4}{3}\\pi r^3 \\implies r = \\frac{R}{10}$. The total surface energy of the $1000$ droplets is $1000 \\times 4\\pi \\left(\\frac{R}{10}\\right)^2 T = 10(4\\pi R^2 T)$, while that of the big drop is $4\\pi R^2 T$. Thus, the ratio is $10 : 1$."
+  },
+  {
+    "id": "sts-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When a bigger liquid drop of radius $R$, density $\\rho$, specific heat $s$, and surface tension $T$ is sprayed into smaller droplets each of radius $r$, what is the decrease in temperature $\\Delta\\theta$ of the liquid (with mechanical equivalent of heat $J$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\Delta\\theta = \\frac{T}{J\\rho s}\\left(\\frac{1}{r} - \\frac{1}{R}\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\Delta\\theta = \\frac{2T}{J\\rho s}\\left(\\frac{1}{r} - \\frac{1}{R}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\Delta\\theta = \\frac{3T}{J\\rho s}\\left(\\frac{1}{r} - \\frac{1}{R}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\Delta\\theta = \\frac{4T}{J\\rho s}\\left(\\frac{1}{r} - \\frac{1}{R}\\right)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The energy absorbed in increasing surface area is $W = 4\\pi R^3 T\\left(\\frac{1}{r} - \\frac{1}{R}\\right)$. Equating this to $J m s \\Delta\\theta = J\\left(\\frac{4}{3}\\pi R^3 \\rho\\right) s \\Delta\\theta$ gives $\\Delta\\theta = \\frac{3T}{J\\rho s}\\left(\\frac{1}{r} - \\frac{1}{R}\\right)$."
+  },
+  {
+    "id": "sts-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A curved liquid section $ABC$ has radius of curvature $R$ and surface tension $S$. Its circular rim $AC$ has radius $r = R\\cos\\theta$, where $\\theta$ is the angle the surface makes with the symmetry axis at the rim. What is the net force of surface tension acting on the section $ABC$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$S \\cdot 2\\pi R\\cos\\theta$"
+      },
+      {
+        "id": "B",
+        "text": "$S \\cdot 2\\pi R\\sin^2\\theta$"
+      },
+      {
+        "id": "C",
+        "text": "$S \\cdot 2\\pi R\\cos^2\\theta$"
+      },
+      {
+        "id": "D",
+        "text": "$S \\cdot 2\\pi R\\sin\\theta\\cos\\theta$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Along the circular rim of circumference $2\\pi r = 2\\pi R\\cos\\theta$, the radial components ($S\\sin\\theta$) cancel out by symmetry. Only the axial components ($S\\cos\\theta$) add up, giving $F = (S \\cdot 2\\pi r)\\cos\\theta = S \\cdot 2\\pi R\\cos^2\\theta$."
+  }
+]

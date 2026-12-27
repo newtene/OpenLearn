@@ -1,0 +1,158 @@
+[
+  {
+    "id": "paa-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which reagent sequence converts propene ($\\text{CH}_3-\\text{CH}=\\text{CH}_2$) cleanly into propan-1-ol?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dilute $\\text{H}_2\\text{SO}_4$, $\\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "B",
+        "text": "(i) $\\text{Hg(OAc)}_2, \\text{H}_2\\text{O}$; (ii) $\\text{NaBH}_4, \\text{OH}^-$"
+      },
+      {
+        "id": "C",
+        "text": "(i) $\\text{B}_2\\text{H}_6 / \\text{THF}$; (ii) $\\text{H}_2\\text{O}_2 / \\text{OH}^-$"
+      },
+      {
+        "id": "D",
+        "text": "Concentrated $\\text{H}_2\\text{SO}_4$ at $443\\text{ K}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Hydroboration-oxidation using (i) $\\text{B}_2\\text{H}_6 / \\text{THF}$ followed by (ii) $\\text{H}_2\\text{O}_2 / \\text{OH}^-$ adds water across the double bond with Anti-Markovnikov regioselectivity, converting propene into propan-1-ol (a $1^\\circ$ alcohol)."
+  },
+  {
+    "id": "paa-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the oxymercuration-demercuration of an alkene, what intermediate is formed during the mercuration step with $\\text{Hg(OAc)}_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A free carbocation (carbonium ion)"
+      },
+      {
+        "id": "B",
+        "text": "A cyclic mercurinium ion"
+      },
+      {
+        "id": "C",
+        "text": "A trialkyl borane"
+      },
+      {
+        "id": "D",
+        "text": "A carbanion"
+      }
+    ],
+    "answer": "B",
+    "solution": "Mercuration with $\\text{Hg(OAc)}_2$ forms a bridged three-membered cyclic mercurinium ion. Because no free carbocation is formed, carbocation rearrangement does not occur."
+  },
+  {
+    "id": "paa-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why does acid-catalyzed hydration of alkenes have limited synthetic utility for unsymmetrical branched alkenes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It only reacts with ethene and cannot hydrate higher alkenes"
+      },
+      {
+        "id": "B",
+        "text": "It always gives Anti-Markovnikov products"
+      },
+      {
+        "id": "C",
+        "text": "A carbocation intermediate forms, allowing rearrangement and a mixture of isomeric alcohols"
+      },
+      {
+        "id": "D",
+        "text": "It requires elemental mercury as a catalyst"
+      }
+    ],
+    "answer": "C",
+    "solution": "Acid-catalyzed hydration proceeds via a carbocation intermediate, which can undergo rearrangement (such as a $1,2$-hydride shift) to form a more stable carbocation, yielding a mixture of isomeric alcohols."
+  },
+  {
+    "id": "paa-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the major alcohol produced when 3-methylbut-1-ene is treated with (i) $\\text{Hg(OAc)}_2, \\text{H}_2\\text{O}$ followed by (ii) $\\text{NaBH}_4, \\text{OH}^-$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2-methylbutan-2-ol"
+      },
+      {
+        "id": "B",
+        "text": "3-methylbutan-2-ol"
+      },
+      {
+        "id": "C",
+        "text": "3-methylbutan-1-ol"
+      },
+      {
+        "id": "D",
+        "text": "2-methylbutan-1-ol"
+      }
+    ],
+    "answer": "B",
+    "solution": "Oxymercuration-demercuration follows Markovnikov's rule without carbocation rearrangement. Water attacks $\\text{C}2$ of the cyclic mercurinium ion, and demercuration yields 3-methylbutan-2-ol."
+  },
+  {
+    "id": "paa-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "During hydroboration-oxidation of an alkene, how many moles of alkene react with $1$ mole of $\\text{BH}_3$ (from $\\text{B}_2\\text{H}_6/\\text{THF}$), and what is the boron-containing byproduct after $\\text{H}_2\\text{O}_2/\\text{OH}^-$ oxidation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$ mole of alkene; $\\text{B}_2\\text{O}_3$"
+      },
+      {
+        "id": "B",
+        "text": "$2$ moles of alkene; $\\text{NaBH}_4$"
+      },
+      {
+        "id": "C",
+        "text": "$3$ moles of alkene; $\\text{H}_3\\text{BO}_3$"
+      },
+      {
+        "id": "D",
+        "text": "$3$ moles of alkene; $\\text{BH}_3$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Each $\\text{BH}_3$ undergoes cis cyclic addition with $3$ moles of alkene to form a trialkyl borane ($\\text{R}_3\\text{B}$). Oxidation with $\\text{H}_2\\text{O}_2/\\text{OH}^-$ gives $3$ moles of Anti-Markovnikov alcohol and $\\text{H}_3\\text{BO}_3$ (boric acid)."
+  },
+  {
+    "id": "paa-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When 3-methylbut-1-ene undergoes acid-catalyzed hydration ($\\text{H}_2\\text{O}/\\text{H}^+$), the major rearranged product is 2-methylbutan-2-ol. Which sequence of intermediates explains this outcome?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cyclic mercurinium ion $\\rightarrow$ $3^\\circ$ alcohol"
+      },
+      {
+        "id": "B",
+        "text": "$2^\\circ$ carbocation $\\rightarrow$ $1,2$-hydride shift $\\rightarrow$ $3^\\circ$ carbocation"
+      },
+      {
+        "id": "C",
+        "text": "$1^\\circ$ carbocation $\\rightarrow$ $1,2$-methyl shift $\\rightarrow$ $2^\\circ$ carbocation"
+      },
+      {
+        "id": "D",
+        "text": "Trialkyl borane $\\rightarrow$ oxidation"
+      }
+    ],
+    "answer": "B",
+    "solution": "Protonation of 3-methylbut-1-ene first generates a $2^\\circ$ carbocation, $\\text{CH}_3-\\text{CH}(\\text{CH}_3)-\\stackrel{+}{\\text{C}}\\text{H}-\\text{CH}_3$, which rearranges via a $1,2$-hydride shift to the more stable $3^\\circ$ carbocation $\\text{CH}_3-\\stackrel{+}{\\text{C}}(\\text{CH}_3)-\\text{CH}_2-\\text{CH}_3$, giving 2-methylbutan-2-ol upon hydration."
+  }
+]

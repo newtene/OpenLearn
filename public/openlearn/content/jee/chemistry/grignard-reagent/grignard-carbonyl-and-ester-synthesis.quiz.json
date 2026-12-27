@@ -1,0 +1,158 @@
+[
+  {
+    "id": "gce-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which type of reaction occurs when a Grignard reagent ($R\\text{-MgX}$) attacks a carbonyl group ($\\text{C=O}$) to form $R\\text{-C-OMgX}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Electrophilic substitution reaction"
+      },
+      {
+        "id": "B",
+        "text": "Nucleophilic addition reaction"
+      },
+      {
+        "id": "C",
+        "text": "Free-radical substitution reaction"
+      },
+      {
+        "id": "D",
+        "text": "Electrophilic addition reaction"
+      }
+    ],
+    "answer": "B",
+    "solution": "The carbon of the $R$ group in $R\\text{-MgX}$ acts as a nucleophile and adds to the polarized carbonyl carbon ($\\text{C=O}$) to form $R\\text{-C-OMgX}$, making it a nucleophilic addition reaction."
+  },
+  {
+    "id": "gce-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "To synthesize a primary ($1^\\circ$) alcohol directly from $R\\text{-MgX}$ and a carbonyl compound followed by hydrolysis, which carbonyl compound should be used?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Formaldehyde ($\\text{H-CHO}$)"
+      },
+      {
+        "id": "B",
+        "text": "Acetone ($\\text{CH}_3\\text{COCH}_3$)"
+      },
+      {
+        "id": "C",
+        "text": "Ethyl formate ($\\text{H-C(=O)-OEt}$)"
+      },
+      {
+        "id": "D",
+        "text": "Ethyl acetate ($\\text{CH}_3\\text{-C(=O)-OEt}$)"
+      }
+    ],
+    "answer": "A",
+    "solution": "Formaldehyde ($\\text{H-CHO}$) has two hydrogen atoms bonded to the carbonyl carbon, so nucleophilic addition of $R\\text{-MgX}$ followed by hydrolysis ($\\text{H}^+$) gives the primary alcohol $R\\text{-CH}_2\\text{-OH}$."
+  },
+  {
+    "id": "gce-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When $R\\text{-MgX}$ reacts with ethyl formate ($\\text{H-C(=O)-OEt}$), which species is eliminated from the initial tetrahedral intermediate $R\\text{-CH(OEt)-OMgX}$ to form the aldehyde $R\\text{-CHO}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{EtOH}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{MgX}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Mg(OEt)X}$"
+      },
+      {
+        "id": "D",
+        "text": "$R\\text{-OEt}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The tetrahedral intermediate $R\\text{-CH(OEt)-OMgX}$ eliminates $\\text{Mg(OEt)X}$ to regenerate the carbonyl double bond, yielding the aldehyde $R\\text{-CHO}$."
+  },
+  {
+    "id": "gce-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Reaction of excess $\\text{CH}_3\\text{CH}_2\\text{-MgBr}$ with ethyl formate ($\\text{H-C(=O)-OEt}$) followed by $\\text{H}_2\\text{O}/\\text{H}^+$ hydrolysis yields which major alcohol?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Propan-1-ol"
+      },
+      {
+        "id": "B",
+        "text": "Pentan-3-ol"
+      },
+      {
+        "id": "C",
+        "text": "3-Methylpentan-3-ol"
+      },
+      {
+        "id": "D",
+        "text": "Propan-2-ol"
+      }
+    ],
+    "answer": "B",
+    "solution": "The first equivalent of $\\text{CH}_3\\text{CH}_2\\text{-MgBr}$ converts ethyl formate into propanal ($\\text{CH}_3\\text{CH}_2\\text{CHO}$) via elimination of $\\text{Mg(OEt)Br}$. The second equivalent adds to propanal, and hydrolysis gives pentan-3-ol ($\\text{CH}_3\\text{CH}_2\\text{-CH(OH)-CH}_2\\text{CH}_3$), a $2^\\circ$ alcohol."
+  },
+  {
+    "id": "gce-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When an ester of a higher homologue of formic acid ($R\\text{-C(=O)-OEt}$) is treated with excess $R\\text{-MgX}$ followed by hydrolysis, what is the key carbonyl intermediate formed after elimination of $\\text{Mg(OEt)X}$, and what is the final product class?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aldehyde intermediate; secondary ($2^\\circ$) alcohol"
+      },
+      {
+        "id": "B",
+        "text": "Ketone intermediate; tertiary ($3^\\circ$) alcohol"
+      },
+      {
+        "id": "C",
+        "text": "Aldehyde intermediate; primary ($1^\\circ$) alcohol"
+      },
+      {
+        "id": "D",
+        "text": "Carboxylic acid intermediate; tertiary ($3^\\circ$) alcohol"
+      }
+    ],
+    "answer": "B",
+    "solution": "The first equivalent of $R\\text{-MgX}$ adds to $R\\text{-C(=O)-OEt}$ and eliminates $\\text{Mg(OEt)X}$ to form a ketone ($R\\text{-C(=O)-}R$). A second equivalent of $R\\text{-MgX}$ then adds to the ketone, yielding a tertiary ($3^\\circ$) alcohol upon $\\text{H}_2\\text{O}/\\text{H}^+$ hydrolysis."
+  },
+  {
+    "id": "gce-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which combination of ester and excess Grignard reagent, followed by $\\text{H}_2\\text{O}/\\text{H}^+$ hydrolysis, will produce 2-methylpropan-2-ol ($(\\text{CH}_3)_3\\text{C-OH}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{H-C(=O)-OEt}$ and excess $\\text{CH}_3\\text{-MgBr}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CH}_3\\text{-C(=O)-OEt}$ and excess $\\text{CH}_3\\text{-MgBr}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{H-CHO}$ and excess $\\text{CH}_3\\text{-MgBr}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{CH}_3\\text{-C(=O)-OEt}$ and excess $\\text{CH}_3\\text{CH}_2\\text{-MgBr}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Ethyl acetate ($\\text{CH}_3\\text{-C(=O)-OEt}$) reacts with the first equivalent of $\\text{CH}_3\\text{-MgBr}$ via $\\text{Mg(OEt)Br}$ elimination to give acetone ($\\text{CH}_3\\text{-C(=O)-CH}_3$), which reacts with a second equivalent of $\\text{CH}_3\\text{-MgBr}$ and hydrolyzes to 2-methylpropan-2-ol ($(\\text{CH}_3)_3\\text{C-OH}$)."
+  }
+]

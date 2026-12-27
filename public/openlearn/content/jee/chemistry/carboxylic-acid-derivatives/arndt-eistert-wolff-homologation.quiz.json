@@ -1,0 +1,158 @@
+[
+  {
+    "id": "aewr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the Arndt-Eistert Synthesis, a carboxylic acid $R\\text{COOH}$ is converted into which product?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$R\\text{CH}_2\\text{COOH}$"
+      },
+      {
+        "id": "B",
+        "text": "$R\\text{NH}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$R\\text{CHO}$"
+      },
+      {
+        "id": "D",
+        "text": "$R\\text{CH}_2\\text{OH}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The Arndt-Eistert Synthesis is a homologation reaction that converts a carboxylic acid $R\\text{COOH}$ into its next higher homologue $R\\text{CH}_2\\text{COOH}$."
+  },
+  {
+    "id": "aewr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which intermediate is formed immediately after treating an $\\alpha$-diazoketone $R\\text{-CO-CHN}_2$ with $\\text{Ag}_2\\text{O}$ in the Arndt-Eistert Synthesis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "An acyl chloride ($R\\text{COCl}$)"
+      },
+      {
+        "id": "B",
+        "text": "A ketene ($R\\text{-CH=C=O}$)"
+      },
+      {
+        "id": "C",
+        "text": "An isocyanate ($R\\text{-N=C=O}$)"
+      },
+      {
+        "id": "D",
+        "text": "A nitrile ($R\\text{-CN}$)"
+      }
+    ],
+    "answer": "B",
+    "solution": "Treatment of the $\\alpha$-diazoketone $R\\text{-CO-CHN}_2$ with $\\text{Ag}_2\\text{O}$ induces the Wolff rearrangement, expelling $\\text{N}_2$ to form a ketene ($R\\text{-CH=C=O}$)."
+  },
+  {
+    "id": "aewr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the correct sequence of reagents used to convert *p*-methoxybenzoic acid into *p*-methoxyphenylacetic acid via Arndt-Eistert Synthesis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "(i) $\\text{SOCl}_2$, (ii) $\\text{CH}_2\\text{N}_2$, (iii) $\\text{Ag}_2\\text{O}$, (iv) $\\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "B",
+        "text": "(i) $\\text{NH}_3$, (ii) $\\text{Br}_2/\\text{NaOH}$, (iii) $\\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "C",
+        "text": "(i) $\\text{N}_3\\text{H}/\\text{H}^+$, (ii) $\\Delta$, (iii) $\\text{H}_3\\text{O}^+$"
+      },
+      {
+        "id": "D",
+        "text": "(i) $\\text{CH}_2\\text{N}_2$, (ii) $\\text{SOCl}_2$, (iii) $\\text{H}_2\\text{O}$, (iv) $\\text{Ag}_2\\text{O}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The Arndt-Eistert Synthesis requires converting the carboxylic acid first to an acid chloride with $\\text{SOCl}_2$, then to an $\\alpha$-diazoketone with $\\text{CH}_2\\text{N}_2$, followed by Wolff rearrangement with $\\text{Ag}_2\\text{O}$ to the ketene, and finally hydrolysis with $\\text{H}_2\\text{O}$."
+  },
+  {
+    "id": "aewr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When 2-methylpropanoic acid ($\\text{Me}_2\\text{CH-COOH}$) is subjected to Arndt-Eistert Synthesis, what are the ketene intermediate and final carboxylic acid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Me}_2\\text{CH-CH=C=O}$ and 3-methylbutanoic acid"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Me}_2\\text{C=C=O}$ and 2-methylpropanoic acid"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CH}_3\\text{CH=C=O}$ and propanoic acid"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Me}_2\\text{CH-N=C=O}$ and isopropylamine"
+      }
+    ],
+    "answer": "A",
+    "solution": "2-Methylpropanoic acid forms $\\text{Me}_2\\text{CH-COCl}$, then $\\text{Me}_2\\text{CH-CO-CHN}_2$, which rearranges via $\\text{Ag}_2\\text{O}$ to the ketene $\\text{Me}_2\\text{CH-CH=C=O}$. Hydrolysis with $\\text{H}_2\\text{O}$ yields $\\text{Me}_2\\text{CH-CH}_2\\text{-COOH}$ (3-methylbutanoic acid)."
+  },
+  {
+    "id": "aewr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following statements about the Wolff rearrangement is NOT true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It converts an $\\alpha$-diazocarbonyl compound into a ketene with evolution of $\\text{N}_2$."
+      },
+      {
+        "id": "B",
+        "text": "It can be initiated thermally ($\\Delta$), photochemically ($h\\nu$), or catalytically ($\\text{Ag}_2\\text{O}$)."
+      },
+      {
+        "id": "C",
+        "text": "Treating $\\text{CH}_3\\text{-C(=O)-CH(CH}_3\\text{)-N}_2$ under Wolff conditions yields $(\\text{CH}_3)_2\\text{C=C=O}$."
+      },
+      {
+        "id": "D",
+        "text": "A 6-membered cyclic $\\alpha$-diazoketone expands to a 7-membered cyclic ketene."
+      }
+    ],
+    "answer": "D",
+    "solution": "During the Wolff rearrangement of a cyclic $\\alpha$-diazoketone, 1,2-migration of the ring carbon with loss of $\\text{N}_2$ results in **ring contraction** (a 6-membered cyclic $\\alpha$-diazoketone forms a 5-membered ring with an exocyclic ketene group), not ring expansion."
+  },
+  {
+    "id": "aewr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why does the resonance structure $R\\text{-C(=O)-CH}^-\\text{-N}^+\\equiv\\text{N}$ help explain the driving force of the Wolff rearrangement?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It shows a negatively charged $\\alpha$-carbon directly attached to an excellent leaving group ($-\\text{N}_2^+$), facilitating 1,2-shift of $R$ with loss of stable $\\text{N}_2$ gas."
+      },
+      {
+        "id": "B",
+        "text": "It shows that the carbonyl oxygen is protonated by diazomethane before $\\text{SOCl}_2$ is added."
+      },
+      {
+        "id": "C",
+        "text": "It converts the ketene directly into an acyl nitrene intermediate."
+      },
+      {
+        "id": "D",
+        "text": "It prevents the $R$ group from migrating so that $\\text{H}_2\\text{O}$ can attack the diazo nitrogen."
+      }
+    ],
+    "answer": "A",
+    "solution": "The resonance contributor $R\\text{-C(=O)-CH}^-\\text{-N}^+\\equiv\\text{N}$ places a lone pair on the $\\alpha$-carbon adjacent to the $-\\text{N}^+\\equiv\\text{N}$ leaving group, so upon $\\Delta$, $h\\nu$, or $\\text{Ag}_2\\text{O}$ treatment, $\\text{N}_2$ is expelled as $R$ undergoes a 1,2-shift to form the ketene $R\\text{-CH=C=O}$."
+  }
+]

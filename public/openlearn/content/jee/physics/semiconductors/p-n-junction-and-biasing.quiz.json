@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pnj-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In an unbiased P-N junction, the depletion layer consists of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only mobile holes and free electrons"
+      },
+      {
+        "id": "B",
+        "text": "Immobile positive and negative impurity ions with no free electrons or holes"
+      },
+      {
+        "id": "C",
+        "text": "Neutral semiconductor atoms only"
+      },
+      {
+        "id": "D",
+        "text": "Only positively charged donor ions"
+      }
+    ],
+    "answer": "B",
+    "solution": "When holes diffuse from P to N and electrons diffuse from N to P, they leave behind uncovered immobile negatively charged acceptor ions on the P-side and immobile positively charged donor ions on the N-side, forming a depletion layer devoid of free charge carriers."
+  },
+  {
+    "id": "pnj-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the typical values of the knee (cut-in) voltage for Germanium (Ge) and Silicon (Si) P-N junction diodes, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.7\\text{ V}$ and $0.3\\text{ V}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.3\\text{ V}$ and $0.7\\text{ V}$"
+      },
+      {
+        "id": "C",
+        "text": "$25\\text{ V}$ and $35\\text{ V}$"
+      },
+      {
+        "id": "D",
+        "text": "$0.1\\text{ V}$ and $1.1\\text{ V}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The potential barrier (and corresponding knee or cut-in voltage) is approximately $0.3\\text{ V}$ for Germanium and $0.7\\text{ V}$ for Silicon."
+  },
+  {
+    "id": "pnj-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How does the width of the depletion layer in an unbiased P-N junction change when (i) doping concentration increases and (ii) temperature increases?",
+    "options": [
+      {
+        "id": "A",
+        "text": "(i) Increases, (ii) Decreases"
+      },
+      {
+        "id": "B",
+        "text": "(i) Decreases, (ii) Decreases"
+      },
+      {
+        "id": "C",
+        "text": "(i) Decreases, (ii) Increases"
+      },
+      {
+        "id": "D",
+        "text": "(i) Increases, (ii) Increases"
+      }
+    ],
+    "answer": "C",
+    "solution": "As doping increases, the depletion layer width decreases because fewer atomic layers of ions are needed to establish the barrier field. As temperature increases, the depletion layer width increases."
+  },
+  {
+    "id": "pnj-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a forward-biased P-N junction diode, the voltage increases from $0.65\\text{ V}$ to $0.75\\text{ V}$ and the forward current increases from $4\\text{ mA}$ to $6\\text{ mA}$. What is the dynamic forward resistance $R_f$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5\\ \\Omega$"
+      },
+      {
+        "id": "B",
+        "text": "$50\\ \\Omega$"
+      },
+      {
+        "id": "C",
+        "text": "$100\\ \\Omega$"
+      },
+      {
+        "id": "D",
+        "text": "$20\\ \\Omega$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $R_f = \\frac{\\Delta V_F}{\\Delta I_F}$:\n\n$$\\Delta V_F = 0.75 - 0.65 = 0.10\\text{ V}$$\n\n$$\\Delta I_F = 6\\text{ mA} - 4\\text{ mA} = 2\\text{ mA} = 2 \\times 10^{-3}\\text{ A}$$\n\n$$R_f = \\frac{0.10}{2 \\times 10^{-3}} = 50\\ \\Omega$$"
+  },
+  {
+    "id": "pnj-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly compares the reverse-to-forward resistance ratio ($R_r / R_f$) and reverse breakdown voltages of Germanium and Silicon diodes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$R_r/R_f = 10^{4}:1$ for Ge ($V_{\\text{BD}} \\approx 25\\text{ V}$) and $10^{3}:1$ for Si ($V_{\\text{BD}} \\approx 35\\text{ V}$)"
+      },
+      {
+        "id": "B",
+        "text": "$R_r/R_f = 10^{3}:1$ for Ge ($V_{\\text{BD}} \\approx 25\\text{ V}$) and $10^{4}:1$ for Si ($V_{\\text{BD}} \\approx 35\\text{ V}$)"
+      },
+      {
+        "id": "C",
+        "text": "$R_r/R_f = 10^{3}:1$ for Ge ($V_{\\text{BD}} \\approx 35\\text{ V}$) and $10^{4}:1$ for Si ($V_{\\text{BD}} \\approx 25\\text{ V}$)"
+      },
+      {
+        "id": "D",
+        "text": "$R_r/R_f = 10^{6}:1$ for both Ge and Si"
+      }
+    ],
+    "answer": "B",
+    "solution": "Typically, $R_r/R_f = 10^{3}:1$ for Germanium with a breakdown voltage of about $25\\text{ V}$, and $R_r/R_f = 10^{4}:1$ for Silicon with a breakdown voltage of about $35\\text{ V}$."
+  },
+  {
+    "id": "pnj-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two ideal diodes $D_1$ and $D_2$ are connected in parallel branches across a $12\\text{ V}$ DC supply, each in series with a $100\\ \\Omega$ resistor. $D_1$ has its P-side connected to the positive terminal, while $D_2$ has its N-side connected to the positive terminal. What is the total current drawn from the supply?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0\\text{ A}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.12\\text{ A}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.24\\text{ A}$"
+      },
+      {
+        "id": "D",
+        "text": "$0.06\\text{ A}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "An ideal diode acts as an 'ON' switch ($R_f = 0$) in forward bias and an 'OFF' switch ($R_f = \\infty$) in reverse bias. Here, $D_1$ is forward biased and conducts $I_1 = \\frac{12\\text{ V}}{100\\ \\Omega} = 0.12\\text{ A}$, while $D_2$ is reverse biased and conducts $I_2 = 0\\text{ A}$. Thus, total current is $0.12\\text{ A}$."
+  }
+]

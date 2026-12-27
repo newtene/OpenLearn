@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ivt-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which condition is mandatory before applying the Intermediate Value Theorem to a function $f(x)$ on $[a, b]$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$f(x)$ must be differentiable on $[a, b]$"
+      },
+      {
+        "id": "B",
+        "text": "$f(x)$ must be continuous on $[a, b]$"
+      },
+      {
+        "id": "C",
+        "text": "$f(x)$ must be strictly increasing on $[a, b]$"
+      },
+      {
+        "id": "D",
+        "text": "$f(a)$ and $f(b)$ must both be positive"
+      }
+    ],
+    "answer": "B",
+    "solution": "The Intermediate Value Theorem requires $f(x)$ to be continuous on the closed interval $[a, b]$. Differentiability and monotonicity are not required, and $f(a)$ and $f(b)$ do not need to be positive."
+  },
+  {
+    "id": "ivt-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $f(x)$ is continuous on $[a, b]$ and $f(a)f(b) < 0$, what does the Intermediate Value Theorem guarantee?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$f(x) = 0$ has no roots in $(a, b)$"
+      },
+      {
+        "id": "B",
+        "text": "$f(x) = 0$ has exactly one root in $(a, b)$"
+      },
+      {
+        "id": "C",
+        "text": "$f(x) = 0$ has at least one root in $(a, b)$"
+      },
+      {
+        "id": "D",
+        "text": "$f(x) = 0$ has an even number of roots in $(a, b)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since $f(a)f(b) < 0$, $f(a)$ and $f(b)$ have opposite signs, so $0$ lies between them. By IVT, $f(x) = 0$ has at least one root in $(a, b)$ (in fact, an odd number of roots, not necessarily unique)."
+  },
+  {
+    "id": "ivt-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Let $f(x)$ be continuous on $[1, 4]$ with $f(1) = -2$ and $f(4) = 6$. For which value of $K$ is $f(x) = K$ NOT guaranteed to have a root in $(1, 4)$ by the Intermediate Value Theorem?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$K = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$K = 3$"
+      },
+      {
+        "id": "C",
+        "text": "$K = -1$"
+      },
+      {
+        "id": "D",
+        "text": "$K = 7$"
+      }
+    ],
+    "answer": "D",
+    "solution": "The Intermediate Value Theorem guarantees a root for every $K$ strictly between $f(1) = -2$ and $f(4) = 6$. Since $7$ lies outside $(-2, 6)$, IVT does not guarantee a root for $K = 7$."
+  },
+  {
+    "id": "ivt-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For $f(x) = (x - a)^2(x - b)^2 + x$ with $a < b$, which values of $f(a)$ and $f(b)$ allow us to conclude $f(x_0) = \\frac{a + b}{2}$ for some $x_0 \\in (a, b)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$f(a) = a$ and $f(b) = b$"
+      },
+      {
+        "id": "B",
+        "text": "$f(a) = 0$ and $f(b) = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$f(a) = a^2$ and $f(b) = b^2$"
+      },
+      {
+        "id": "D",
+        "text": "$f(a) = -a$ and $f(b) = -b$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Substituting $x = a$ gives $f(a) = 0 + a = a$, and substituting $x = b$ gives $f(b) = 0 + b = b$. Since $\\frac{a + b}{2} \\in (a, b)$ and $f$ is a continuous polynomial, IVT guarantees some $x_0 \\in (a, b)$ with $f(x_0) = \\frac{a + b}{2}$."
+  },
+  {
+    "id": "ivt-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $f: [1] \\to [1]$ be a continuous onto function. To prove that $f(x) = x$ has at least one solution in $[1]$, we apply the Intermediate Value Theorem to $g(x) = f(x) - x$. Which pair of inequalities always holds?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$g(0) \\le 0$ and $g(1) \\ge 0$"
+      },
+      {
+        "id": "B",
+        "text": "$g(0) \\ge 0$ and $g(1) \\le 0$"
+      },
+      {
+        "id": "C",
+        "text": "$g(0) > 0$ and $g(1) > 0$"
+      },
+      {
+        "id": "D",
+        "text": "$g(0) < 0$ and $g(1) < 0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $0 \\le f(x) \\le 1$ for all $x \\in [1]$, we have $g(0) = f(0) - 0 = f(0) \\ge 0$ and $g(1) = f(1) - 1 \\le 0$. Thus $g(0)g(1) \\le 0$, so by IVT (and checking endpoints), $g(x) = 0$ has at least one root in $[1]$."
+  },
+  {
+    "id": "ivt-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Suppose $f(x)$ is continuous on $[a, b]$ and $f(a) < K < f(b)$. Assuming $f$ crosses $y = K$ cleanly (without tangential touches), what can be said about the number of roots of $f(x) = K$ in $(a, b)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is always $1$"
+      },
+      {
+        "id": "B",
+        "text": "It is always even"
+      },
+      {
+        "id": "C",
+        "text": "It is always odd"
+      },
+      {
+        "id": "D",
+        "text": "It can be any non-negative integer"
+      }
+    ],
+    "answer": "C",
+    "solution": "When $f(x)$ is continuous on $[a, b]$ and $K$ lies strictly between $f(a)$ and $f(b)$, the curve starts on one side of $y = K$ and ends on the opposite side, so the number of roots of $f(x) = K$ in $(a, b)$ is always odd."
+  }
+]

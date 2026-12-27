@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pe-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following statements about potential energy ($U$) is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Potential energy can be defined for both conservative and non-conservative forces."
+      },
+      {
+        "id": "B",
+        "text": "Potential energy can be defined for an isolated single particle."
+      },
+      {
+        "id": "C",
+        "text": "Potential energy is a relative quantity that requires choosing a reference level."
+      },
+      {
+        "id": "D",
+        "text": "Potential energy is always positive in an attractive force field."
+      }
+    ],
+    "answer": "C",
+    "solution": "Potential energy is defined only for conservative forces and only for a system of two or more particles. Only potential energy differences ($\\Delta U$) are uniquely defined, so assigning $U$ at a position requires choosing a reference level. In an attractive field, $U$ is negative."
+  },
+  {
+    "id": "pe-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "An ideal spring of spring constant $k = 400\\text{ N/m}$ is compressed by $0.20\\text{ m}$ from its natural length. Taking $U = 0$ at the natural length, what is the spring potential energy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-8\\text{ J}$"
+      },
+      {
+        "id": "B",
+        "text": "$+8\\text{ J}$"
+      },
+      {
+        "id": "C",
+        "text": "$+16\\text{ J}$"
+      },
+      {
+        "id": "D",
+        "text": "$+40\\text{ J}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Spring potential energy is $U_{sp} = \\frac{1}{2}kx^2$ for both compression and elongation. Substituting $k = 400\\text{ N/m}$ and $x = 0.20\\text{ m}$ gives $U_{sp} = \\frac{1}{2}(400)(0.20)^2 = 200 \\times 0.04 = +8\\text{ J}$."
+  },
+  {
+    "id": "pe-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A block of mass $m$ hangs from a vertical spring of spring constant $k$ and is lowered slowly until it reaches equilibrium. What is the final elastic potential energy stored in the spring?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{mg}{k}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{m^2g^2}{k}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{m^2g^2}{2k}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2m^2g^2}{k}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "At equilibrium, $kx = mg \\implies x = \\frac{mg}{k}$. Substituting into $U_{sp} = \\frac{1}{2}kx^2$ gives $U_{sp} = \\frac{1}{2}k\\left(\\frac{mg}{k}\\right)^2 = \\frac{m^2g^2}{2k}$."
+  },
+  {
+    "id": "pe-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Under which condition is the total mechanical energy ($ME = K + U$) of a system conserved?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Whenever no external force acts, even if internal friction is present."
+      },
+      {
+        "id": "B",
+        "text": "Whenever $W_{\\text{ext}} + W_{\\text{int, NC}} = 0$."
+      },
+      {
+        "id": "C",
+        "text": "Whenever the kinetic energy of the system remains constant."
+      },
+      {
+        "id": "D",
+        "text": "Whenever the total energy $E$ is negative."
+      }
+    ],
+    "answer": "B",
+    "solution": "From the work-kinetic energy theorem, $W_{\\text{ext}} + W_{\\text{int, NC}} = ME_f - ME_i$. Therefore, mechanical energy is conserved ($ME_f = ME_i$) when $W_{\\text{ext}} + W_{\\text{int, NC}} = 0$."
+  },
+  {
+    "id": "pe-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A flexible uniform rope of mass $m$ and length $L$ rests on a smooth hemisphere of radius $R$ with one end fixed at the top. Taking the base of the hemisphere as the $U = 0$ reference, what is its gravitational potential energy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{m}{L}gR^2\\cos\\left(\\frac{L}{R}\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{m}{L}gR^2\\sin\\left(\\frac{L}{R}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{2}mgR\\sin\\left(\\frac{L}{R}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$mgR\\left(1 - \\cos\\frac{L}{R}\\right)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "An element $dl = R\\,d\\theta$ at angle $\\theta$ from the vertical has mass $dm = \\frac{m}{L}R\\,d\\theta$ and height $h = R\\cos\\theta$. Integrating $dU = \\frac{m}{L}gR^2\\cos\\theta\\,d\\theta$ from $\\theta = 0$ to $\\theta = L/R$ yields $U = \\frac{m}{L}gR^2\\sin\\left(\\frac{L}{R}\\right)$."
+  },
+  {
+    "id": "pe-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A $2\\text{ kg}$ block on a rough $37^\\circ$ incline is connected to an unstretched spring ($k = 100\\text{ N/m}$) via a frictionless pulley and released from rest. If it slides $0.20\\text{ m}$ down the incline before coming to instantaneous rest, what is $\\mu_k$? (Take $g = 10\\text{ m/s}^2$, $\\sin 37^\\circ = 3/5$, $\\cos 37^\\circ = 4/5$.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.125$"
+      },
+      {
+        "id": "B",
+        "text": "$0.25$"
+      },
+      {
+        "id": "C",
+        "text": "$0.50$"
+      },
+      {
+        "id": "D",
+        "text": "$0.24$"
+      }
+    ],
+    "answer": "A",
+    "solution": "By the work-energy theorem, $mgs\\sin 37^\\circ - \\mu_k mg\\cos 37^\\circ \\cdot s = \\frac{1}{2}ks^2$. Dividing by $s = 0.20\\text{ m}$ gives $mg\\sin 37^\\circ - \\frac{1}{2}ks = \\mu_k mg\\cos 37^\\circ$, so $12 - 10 = 16\\mu_k \\implies \\mu_k = \\frac{2}{16} = \\frac{1}{8} = 0.125$."
+  }
+]

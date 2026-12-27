@@ -1,0 +1,158 @@
+[
+  {
+    "id": "mod-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If the first-order differences $T_2 - T_1, T_3 - T_2, \\dots$ of a sequence form an Arithmetic Progression (A.P.), what is the general form of the $n$-th term $T_n$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$T_n = an + b$"
+      },
+      {
+        "id": "B",
+        "text": "$T_n = an^2 + bn + c$"
+      },
+      {
+        "id": "C",
+        "text": "$T_n = an^3 + bn^2 + cn + d$"
+      },
+      {
+        "id": "D",
+        "text": "$T_n = a r^n + b$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By Case 1(i) of the Method of Differences, when the first differences of a sequence are in A.P., the $n$-th term $T_n$ is a quadratic polynomial in $n$: $T_n = an^2 + bn + c$."
+  },
+  {
+    "id": "mod-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For the series $1 + 4 + 10 + 22 + \\dots$, what is the $n$-th term $T_n$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3(2^{n-1}) - 2$"
+      },
+      {
+        "id": "B",
+        "text": "$3(2^n) - 2$"
+      },
+      {
+        "id": "C",
+        "text": "$2^n - 1$"
+      },
+      {
+        "id": "D",
+        "text": "$3n^2 - 2n$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The first differences are $3, 6, 12, \\dots$, which form a G.P. with common ratio $r = 2$. Letting $T_n = a(2^n) + b$, we get $2a + b = 1$ and $4a + b = 4$, giving $a = \\frac{3}{2}$ and $b = -2$. Hence $T_n = \\frac{3}{2}(2^n) - 2 = 3(2^{n-1}) - 2$."
+  },
+  {
+    "id": "mod-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the sum of the first $n$ terms of the series $3 + 7 + 14 + 24 + 37 + \\dots$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{n(n^2 + n + 4)}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{n(3n^2 - n + 4)}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{n(n^2 + n + 2)}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{n(n^2 - n + 4)}{2}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The first differences $4, 7, 10, 13, \\dots$ are in A.P. Using shift-subtraction, $T_n = 3 + \\frac{n-1}{2}[8 + 3(n-2)] = \\frac{3n^2 - n + 4}{2}$. Summing from $1$ to $n$ gives $S_n = \\frac{1}{2}\\left[3\\frac{n(n+1)(2n+1)}{6} - \\frac{n(n+1)}{2} + 4n\\right] = \\frac{n(n^2 + n + 4)}{2}$."
+  },
+  {
+    "id": "mod-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A function $f$ satisfies $f(x+y) = f(x)f(y)$ for all natural numbers $x, y$, with $f(1) = 2$. If $\\sum_{k=1}^n f(a+k) = 16(2^n - 1)$, what is the natural number $a$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2$"
+      },
+      {
+        "id": "B",
+        "text": "$3$"
+      },
+      {
+        "id": "C",
+        "text": "$4$"
+      },
+      {
+        "id": "D",
+        "text": "$5$"
+      }
+    ],
+    "answer": "B",
+    "solution": "From $f(x+y) = f(x)f(y)$ and $f(1) = 2$, we obtain $f(k) = 2^k$. Then $\\sum_{k=1}^n f(a+k) = 2^a(2^1 + 2^2 + \\dots + 2^n) = 2^{a+1}(2^n - 1)$. Equating this to $16(2^n - 1)$ gives $2^{a+1} = 16 = 2^4$, so $a = 3$."
+  },
+  {
+    "id": "mod-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $\\sum_{r=1}^n T_r = \\frac{n(n+1)(n+2)(n+3)}{8}$, what is $\\sum_{r=1}^n \\frac{1}{T_r}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{n^2 + 3n}{2(n+1)(n+2)}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{n^2 + 3n}{(n+1)(n+2)}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{n(n+1)}{2(n+2)(n+3)}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{n^2 + 2n}{2(n+1)(n+2)}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "First, $T_n = S_n - S_{n-1} = \\frac{n(n+1)(n+2)}{8}[(n+3) - (n-1)] = \\frac{n(n+1)(n+2)}{2}$ (which also holds for $n = 1$). Then $\\frac{1}{T_r} = \\frac{2}{r(r+1)(r+2)} = \\frac{1}{r(r+1)} - \\frac{1}{(r+1)(r+2)}$. Telescoping from $r = 1$ to $n$ gives $\\frac{1}{2} - \\frac{1}{(n+1)(n+2)} = \\frac{n^2 + 3n}{2(n+1)(n+2)}$."
+  },
+  {
+    "id": "mod-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For the series $1 + 5 + 19 + 49 + 101 + 181 + 295 + \\dots$, what is the general term $T_n$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$n^3 + n^2 - 1$"
+      },
+      {
+        "id": "B",
+        "text": "$n^3 - n^2 + 1$"
+      },
+      {
+        "id": "C",
+        "text": "$2n^3 - n^2$"
+      },
+      {
+        "id": "D",
+        "text": "$n^3 - 2n^2 + 2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The first differences are $4, 14, 30, 52, 80, 114$ and the second differences are $10, 16, 22, 28, 34$, which are in A.P. Thus $T_n = an^3 + bn^2 + cn + d$. Solving with $T_1 = 1, T_2 = 5, T_3 = 19, T_4 = 49$ yields $a = 1, b = -1, c = 0, d = 1$, so $T_n = n^3 - n^2 + 1$."
+  }
+]

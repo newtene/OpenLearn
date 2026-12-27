@@ -1,0 +1,158 @@
+[
+  {
+    "id": "mug-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the absence of air resistance, which of the following statements about free fall near the Earth's surface is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Heavier bodies fall with greater acceleration than lighter bodies."
+      },
+      {
+        "id": "B",
+        "text": "All bodies fall with the same uniform acceleration $g$ irrespective of size, weight, or composition."
+      },
+      {
+        "id": "C",
+        "text": "Acceleration due to gravity depends on the shape of the falling body."
+      },
+      {
+        "id": "D",
+        "text": "A body in free fall has zero acceleration."
+      }
+    ],
+    "answer": "B",
+    "solution": "In the absence of air, all bodies near the surface of the Earth fall with the same uniform acceleration $g = 9.8\\text{ m/s}^2$ ($980\\text{ cm/s}^2$ or $32\\text{ ft/s}^2$), regardless of their size, weight, or composition."
+  },
+  {
+    "id": "mug-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A stone is dropped from rest from a height. Taking $g = 10\\text{ m/s}^2$, what is the distance fallen and speed after $3\\text{ s}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$30\\text{ m}$ and $30\\text{ m/s}$"
+      },
+      {
+        "id": "B",
+        "text": "$45\\text{ m}$ and $30\\text{ m/s}$"
+      },
+      {
+        "id": "C",
+        "text": "$45\\text{ m}$ and $15\\text{ m/s}$"
+      },
+      {
+        "id": "D",
+        "text": "$90\\text{ m}$ and $30\\text{ m/s}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For a body dropped from rest ($u = 0$, $a = +g$), $h = \\frac{1}{2}gt^2 = \\frac{1}{2}(10)(3^2) = 45\\text{ m}$ and $v = gt = 10 \\times 3 = 30\\text{ m/s}$."
+  },
+  {
+    "id": "mug-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A particle is projected vertically upward with a speed of $20\\text{ m/s}$. Taking $g = 10\\text{ m/s}^2$, what are its total time of flight and maximum height?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\text{ s}$ and $20\\text{ m}$"
+      },
+      {
+        "id": "B",
+        "text": "$4\\text{ s}$ and $40\\text{ m}$"
+      },
+      {
+        "id": "C",
+        "text": "$4\\text{ s}$ and $20\\text{ m}$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\text{ s}$ and $40\\text{ m}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Total time of flight is $T = \\frac{2u}{g} = \\frac{2 \\times 20}{10} = 4\\text{ s}$. Maximum height is $H = \\frac{u^2}{2g} = \\frac{20^2}{2 \\times 10} = 20\\text{ m}$."
+  },
+  {
+    "id": "mug-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A ball is thrown vertically upward with an initial velocity of $30\\text{ m/s}$. Taking $g = 10\\text{ m/s}^2$, what is its displacement during the $2\\text{nd}$ second of its motion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$25\\text{ m}$"
+      },
+      {
+        "id": "B",
+        "text": "$15\\text{ m}$"
+      },
+      {
+        "id": "C",
+        "text": "$5\\text{ m}$"
+      },
+      {
+        "id": "D",
+        "text": "$10\\text{ m}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $h_{n\\text{th}} = u - \\frac{g}{2}(2n - 1)$ with $u = 30\\text{ m/s}$, $g = 10\\text{ m/s}^2$, and $n = 2$: $h_{2\\text{nd}} = 30 - \\frac{10}{2}(2(2) - 1) = 30 - 15 = 15\\text{ m}$."
+  },
+  {
+    "id": "mug-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A particle is thrown vertically upward with initial velocity $30\\text{ m/s}$ ($g = 10\\text{ m/s}^2$). What is the ratio of the distance covered in the $1\\text{st}$ second to the distance covered in the $3\\text{rd}$ second?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3 : 1$"
+      },
+      {
+        "id": "B",
+        "text": "$5 : 3$"
+      },
+      {
+        "id": "C",
+        "text": "$5 : 1$"
+      },
+      {
+        "id": "D",
+        "text": "$2 : 1$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In the $1\\text{st}$ second, $s_{0\\to 1} = 30 - \\frac{10}{2}(1) = 25\\text{ m}$. In the $3\\text{rd}$ second, $s_{2\\to 3} = 30 - \\frac{10}{2}(5) = 5\\text{ m}$. Thus, the ratio is $25 : 5 = 5 : 1$."
+  },
+  {
+    "id": "mug-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "From a height of $100\\text{ m}$, particle $A$ is thrown upward at $10\\text{ m/s}$, particle $B$ is thrown downward at $10\\text{ m/s}$, and particle $C$ is released from rest. Taking upward as positive and $g = 10\\text{ m/s}^2$, which statement about their velocity–time ($v$-$t$) graphs while in the air is true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only particle $C$ has a straight-line $v$-$t$ graph."
+      },
+      {
+        "id": "B",
+        "text": "All three $v$-$t$ graphs are parallel straight lines with slope $-10\\text{ m/s}^2$."
+      },
+      {
+        "id": "C",
+        "text": "The $v$-$t$ graph of $A$ has positive slope for the first $1\\text{ s}$ and negative slope afterward."
+      },
+      {
+        "id": "D",
+        "text": "Particles $A$ and $B$ reach the ground at the same time."
+      }
+    ],
+    "answer": "B",
+    "solution": "All three particles experience the same constant acceleration $a = -g = -10\\text{ m/s}^2$ throughout their flight. Since the slope of a $v$-$t$ graph equals acceleration, all three $v$-$t$ graphs are parallel straight lines with slope $-10\\text{ m/s}^2$."
+  }
+]

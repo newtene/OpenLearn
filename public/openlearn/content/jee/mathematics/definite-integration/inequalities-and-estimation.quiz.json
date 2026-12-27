@@ -1,0 +1,158 @@
+[
+  {
+    "id": "est-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $f(x)$ is continuous on $[8]$ such that $f(x) \\ge 0$ for all $x \\in [8]$ and $\\int_1^4 f(x)\\,dx = 0$, what is the value of $f(2.5)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$2.5$"
+      },
+      {
+        "id": "D",
+        "text": "Cannot be determined"
+      }
+    ],
+    "answer": "A",
+    "solution": "Since $f(x)$ is continuous and $f(x) \\ge 0$ on $[3, 5]$, if $f(x) > 0$ on any subinterval of $[3, 5]$, then $\\int_1^4 f(x)\\,dx > 0$. Because $\\int_1^4 f(x)\\,dx = 0$, we must have $f(x) = 0$ for all $x \\in [3, 5]$. Since $2.5 \\in [3, 5]$, $f(2.5) = 0$."
+  },
+  {
+    "id": "est-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following bounds is obtained for $I = \\int_0^1 e^{x^2}\\,dx$ using the inner and outer rectangle method on $[5]$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0 < I < 1$"
+      },
+      {
+        "id": "B",
+        "text": "$1 < I < e$"
+      },
+      {
+        "id": "C",
+        "text": "$e < I < e^2$"
+      },
+      {
+        "id": "D",
+        "text": "$1 < I < \\frac{e}{2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "On $[5]$, $f(x) = e^{x^2}$ is strictly increasing from $f(0) = 1$ to $f(1) = e$. Using the minimum rectangle of width $1$ and height $1$ and the maximum rectangle of width $1$ and height $e$, we get $1 \\cdot 1 < \\int_0^1 e^{x^2}\\,dx < 1 \\cdot e$, so $1 < I < e$."
+  },
+  {
+    "id": "est-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For $I = \\int_0^2 \\frac{5 - x}{9 - x^2}\\,dx$, what are the greatest ($M$) and least ($m$) values of the integrand $f(x) = \\frac{5 - x}{9 - x^2}$ on $[1]$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$m = \\frac{5}{9},\\; M = \\frac{3}{5}$"
+      },
+      {
+        "id": "B",
+        "text": "$m = \\frac{1}{2},\\; M = \\frac{5}{9}$"
+      },
+      {
+        "id": "C",
+        "text": "$m = \\frac{1}{2},\\; M = \\frac{3}{5}$"
+      },
+      {
+        "id": "D",
+        "text": "$m = \\frac{3}{5},\\; M = \\frac{6}{5}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Differentiating gives $f'(x) = \\frac{-(x - 9)(x - 1)}{(9 - x^2)^2}$, which vanishes at $x = 1 \\in [1]$. Evaluating at the critical point and endpoints: $f(0) = \\frac{5}{9} \\approx 0.556$, $f(1) = \\frac{4}{8} = \\frac{1}{2} = 0.5$, and $f(2) = \\frac{3}{5} = 0.6$. Hence $m = \\frac{1}{2}$ and $M = \\frac{3}{5}$, which gives $1 < I < \\frac{6}{5}$."
+  },
+  {
+    "id": "est-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Using the triangle (trapezoid) estimation method on $[5]$, which upper bound is obtained for $I = \\int_0^1 e^{x^2}\\,dx$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$e - 1$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{e + 1}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{e - 1}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$e$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $f(x) = e^{x^2}$ is increasing and concave upward on $[5]$, the area under the curve is strictly less than the sum of the unit square ($1 \\times 1$) and the right triangle of base $1$ and height $e - 1$: $I < 1 + \\frac{1}{2}(1)(e - 1) = \\frac{e + 1}{2}$."
+  },
+  {
+    "id": "est-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For $x \\in (0, 1)$, let $f_1(x) = \\frac{1}{9 - x^2}$, $f_2(x) = \\frac{1}{9 - 2x^2}$, and $f_3(x) = \\frac{1}{9 - x^2 - x^3}$. Which ordering is correct on $(0, 1)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$f_1(x) < f_2(x) < f_3(x)$"
+      },
+      {
+        "id": "B",
+        "text": "$f_2(x) < f_3(x) < f_1(x)$"
+      },
+      {
+        "id": "C",
+        "text": "$f_1(x) < f_3(x) < f_2(x)$"
+      },
+      {
+        "id": "D",
+        "text": "$f_3(x) < f_1(x) < f_2(x)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For $x \\in (0, 1)$, we have $0 < x^3 < x^2$, so $x^2 < x^2 + x^3 < 2x^2$. Subtracting from $9$ reverses the inequalities: $9 - 2x^2 < 9 - x^2 - x^3 < 9 - x^2$. Since all denominators are positive on $(0, 1)$, taking reciprocals reverses the inequalities again: $\\frac{1}{9 - x^2} < \\frac{1}{9 - x^2 - x^3} < \\frac{1}{9 - 2x^2}$, i.e., $f_1(x) < f_3(x) < f_2(x)$."
+  },
+  {
+    "id": "est-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $f(x)$ is integrable on $[a, b]$ ($0 < a < b$) and $|f(x) - f(y)| < |x^2 - y^2|$ for all $x, y \\in [a, b]$, then $\\left|\\int_a^b \\frac{f(x) - f(a)}{x + a}\\,dx\\right|$ is always less than or equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{(a - b)^2}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$(b - a)^2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{b^2 - a^2}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$b - a$"
+      }
+    ],
+    "answer": "A",
+    "solution": "By the triangle inequality for integrals, $\\left|\\int_a^b \\frac{f(x) - f(a)}{x + a}\\,dx\\right| \\le \\int_a^b \\frac{|f(x) - f(a)|}{|x + a|}\\,dx$. Using $|f(x) - f(a)| < |x^2 - a^2| = |x - a||x + a|$, the integrand is bounded by $|x - a| = x - a$ on $[a, b]$. Integrating $x - a$ from $a$ to $b$ gives $\\frac{(b - a)^2}{2} = \\frac{(a - b)^2}{2}$."
+  }
+]

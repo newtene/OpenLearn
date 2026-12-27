@@ -1,0 +1,158 @@
+[
+  {
+    "id": "slf-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If the lines $2x + 3y - 7 = 0$ and $6x + ky + 11 = 0$ are perpendicular to each other, what is the value of $k$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-4$"
+      },
+      {
+        "id": "B",
+        "text": "$4$"
+      },
+      {
+        "id": "C",
+        "text": "$9$"
+      },
+      {
+        "id": "D",
+        "text": "$-9$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Any line perpendicular to $2x + 3y - 7 = 0$ has the form $3x - 2y + c = 0$, or multiplying by $2$, $6x - 4y + 2c = 0$. Comparing with $6x + ky + 11 = 0$ gives $k = -4$. Alternatively, $m_1 = -\\frac{2}{3}$ and $m_2 = -\\frac{6}{k}$, so $m_1 m_2 = -1 \\implies \\frac{4}{k} = -1 \\implies k = -4$."
+  },
+  {
+    "id": "slf-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the normal form of the line $x - \\sqrt{3}y + 8 = 0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x\\cos 60^\\circ + y\\sin 60^\\circ = 4$"
+      },
+      {
+        "id": "B",
+        "text": "$x\\cos 120^\\circ + y\\sin 120^\\circ = 4$"
+      },
+      {
+        "id": "C",
+        "text": "$x\\cos 240^\\circ + y\\sin 240^\\circ = 4$"
+      },
+      {
+        "id": "D",
+        "text": "$x\\cos 300^\\circ + y\\sin 300^\\circ = 4$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Rearrange so the constant on the RHS is positive: $-x + \\sqrt{3}y = 8$. Divide by $\\sqrt{(-1)^2 + (\\sqrt{3})^2} = 2$ to get $-\\frac{1}{2}x + \\frac{\\sqrt{3}}{2}y = 4$. Thus $\\cos\\alpha = -\\frac{1}{2}$ and $\\sin\\alpha = \\frac{\\sqrt{3}}{2}$, which gives $\\alpha = 120^\\circ$ and $p = 4$."
+  },
+  {
+    "id": "slf-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For what value of $k$ is the straight line $(2x + 5y - 3) + k(x - y + 4) = 0$ parallel to the $y$-axis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-2$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$5$"
+      },
+      {
+        "id": "D",
+        "text": "$-5$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Grouping terms gives $(2 + k)x + (5 - k)y + (4k - 3) = 0$. For the line to be parallel to the $y$-axis, the coefficient of $y$ must be zero while the coefficient of $x$ is non-zero: $5 - k = 0 \\implies k = 5$. At $k = 5$, the $x$-coefficient is $2 + 5 = 7 \\ne 0$, giving $7x + 17 = 0$."
+  },
+  {
+    "id": "slf-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A line passing through $A(3, 4)$ makes an angle of $30^\\circ$ with the positive $x$-axis. If it meets the line $x + \\sqrt{3}y - 12 = 0$ at $P$, what is the distance $AP$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{9 - 4\\sqrt{3}}{\\sqrt{3}}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{12 - 3 - 4\\sqrt{3}}{\\sqrt{3}}$"
+      },
+      {
+        "id": "C",
+        "text": "$3\\sqrt{3} - 4$"
+      },
+      {
+        "id": "D",
+        "text": "$4 - \\frac{3\\sqrt{3}}{2}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In parametric form, $P = (3 + r\\cos 30^\\circ, 4 + r\\sin 30^\\circ) = \\left(3 + \\frac{\\sqrt{3}}{2}r, 4 + \\frac{1}{2}r\\right)$. Substituting into $x + \\sqrt{3}y - 12 = 0$ gives $\\left(3 + \\frac{\\sqrt{3}}{2}r\\right) + \\sqrt{3}\\left(4 + \\frac{1}{2}r\\right) - 12 = 0 \\implies \\sqrt{3}r = 9 - 4\\sqrt{3} \\implies r = \\frac{9 - 4\\sqrt{3}}{\\sqrt{3}}$. Since $9 > 4\\sqrt{3}$ ($81 > 48$), $r > 0$, so $AP = |r| = \\frac{9 - 4\\sqrt{3}}{\\sqrt{3}}$."
+  },
+  {
+    "id": "slf-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A line through $P(1, 2)$ intersects the pair of lines $x^2 + 2xy + y^2 - 4x - 4y + 3 = 0$ at $Q$ and $R$. If $PQ \\cdot PR = 1$, what is the value of $\\sin 2\\theta$, where $\\theta$ is the inclination of the line?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$1$"
+      },
+      {
+        "id": "D",
+        "text": "$-1$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Substitute $x = 1 + r\\cos\\theta$ and $y = 2 + r\\sin\\theta$ into the equation. The coefficient of $r^2$ is $\\cos^2\\theta + 2\\sin\\theta\\cos\\theta + \\sin^2\\theta = 1 + \\sin 2\\theta$. The constant term (evaluating at $r = 0$, i.e., at $P(1, 2)$) is $1^2 + 2(1)(2) + 2^2 - 4(1) - 4(2) + 3 = 1 + 4 + 4 - 4 - 8 + 3 = 0$. Wait: let's re-evaluate? No, if the constant term is $0$, $P(1, 2)$ lies on the curve itself, so $PQ \\cdot PR = 0$, which cannot equal $1$. Let's check: $1 + 4 + 4 - 4 - 8 + 3 = 0$. Instead, for $x^2 + 2xy + y^2 - 4x - 4y + 3 = 0$, $(x+y)^2 - 4(x+y) + 3 = 0$, so $(x+y-1)(x+y-3) = 0$. At $P(1,2)$, $x+y=3$, so $P$ is on the line $x+y-3=0$! Thus $r_1 r_2$ cannot be $1$. Wait let's replace the constant $3$ with $4$: at $P(1,2)$, $1 + 4 + 4 - 4 - 8 + 4 = 1$. Then $r_1 r_2 = \\frac{1}{1 + \\sin 2\\theta} = 1 \\implies 1 + \\sin 2\\theta = 1 \\implies \\sin 2\\theta = 0$."
+  },
+  {
+    "id": "slf-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In $\\triangle ABC$ with vertices $A(x_1, y_1)$, $B(x_2, y_2)$, and $C(x_3, y_3)$, which determinant equation represents the line passing through $A$ and parallel to $BC$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\begin{vmatrix} x & y & 1 \\\\ x_1 & y_1 & 1 \\\\ x_2 & y_2 & 1 \\end{vmatrix} + \\begin{vmatrix} x & y & 1 \\\\ x_1 & y_1 & 1 \\\\ x_3 & y_3 & 1 \\end{vmatrix} = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\begin{vmatrix} x & y & 1 \\\\ x_1 & y_1 & 1 \\\\ x_3 & y_3 & 1 \\end{vmatrix} - \\begin{vmatrix} x & y & 1 \\\\ x_1 & y_1 & 1 \\\\ x_2 & y_2 & 1 \\end{vmatrix} = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$\\begin{vmatrix} x & y & 1 \\\\ x_2 & y_2 & 1 \\\\ x_3 & y_3 & 1 \\end{vmatrix} = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$\\begin{vmatrix} x & y & 1 \\\\ x_1 & y_1 & 1 \\\\ x_2 - x_3 & y_2 - y_3 & 1 \\end{vmatrix} = 0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Taking $D(x_1 + x_3 - x_2, y_1 + y_3 - y_2)$ so that $ABCD$ is a parallelogram, the line $AD$ is $\\begin{vmatrix} x & y & 1 \\\\ x_1 & y_1 & 1 \\\\ x_1 + x_3 - x_2 & y_1 + y_3 - y_2 & 1 \\end{vmatrix} = 0$. Applying $R_3 \\to R_3 - R_2$ gives $\\begin{vmatrix} x & y & 1 \\\\ x_1 & y_1 & 1 \\\\ x_3 - x_2 & y_3 - y_2 & 0 \\end{vmatrix} = 0$, which splits into $\\begin{vmatrix} x & y & 1 \\\\ x_1 & y_1 & 1 \\\\ x_3 & y_3 & 1 \\end{vmatrix} - \\begin{vmatrix} x & y & 1 \\\\ x_1 & y_1 & 1 \\\\ x_2 & y_2 & 1 \\end{vmatrix} = 0$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "plp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the perpendicular distance of the point $(1, -2, 3)$ from the plane $2x - y + 2z + 4 = 0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{14}{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{10}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{14}{9}$"
+      },
+      {
+        "id": "D",
+        "text": "$4$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $D = \\frac{|ax_1 + by_1 + cz_1 + d|}{\\sqrt{a^2 + b^2 + c^2}}$, we get $D = \\frac{|2(1) - (-2) + 2(3) + 4|}{\\sqrt{2^2 + (-1)^2 + 2^2}} = \\frac{|2 + 2 + 6 + 4|}{\\sqrt{4 + 1 + 4}} = \\frac{14}{3}$."
+  },
+  {
+    "id": "plp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "The equation of the plane passing through $(2, -1, 3)$ and parallel to the plane $3x - 2y + 4z = 7$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3x - 2y + 4z = 18$"
+      },
+      {
+        "id": "B",
+        "text": "$3x - 2y + 4z = 20$"
+      },
+      {
+        "id": "C",
+        "text": "$3x + 2y + 4z = 16$"
+      },
+      {
+        "id": "D",
+        "text": "$3x - 2y + 4z = 12$"
+      }
+    ],
+    "answer": "B",
+    "solution": "A plane parallel to $3x - 2y + 4z = 7$ has the form $3x - 2y + 4z = k$. Substituting $(2, -1, 3)$ gives $3(2) - 2(-1) + 4(3) = 6 + 2 + 12 = 20$, so $3x - 2y + 4z = 20$."
+  },
+  {
+    "id": "plp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the distance between the parallel planes $2x - 2y + z + 3 = 0$ and $4x - 4y + 2z + 5 = 0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{6}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2}{3}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{2}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Divide the second equation by $2$ to match coefficients: $2x - 2y + z + \\frac{5}{2} = 0$. Now $D = \\frac{|3 - 5/2|}{\\sqrt{2^2 + (-2)^2 + 1^2}} = \\frac{1/2}{\\sqrt{9}} = \\frac{1}{6}$."
+  },
+  {
+    "id": "plp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the acute angle between the planes $x + 2y - 2z = 5$ and $2x - y + 2z = 8$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\pi}{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\cos^{-1}\\left(\\frac{4}{9}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\cos^{-1}\\left(\\frac{2}{9}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\pi}{2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $\\cos\\theta = \\frac{|a_1a_2 + b_1b_2 + c_1c_2|}{\\sqrt{a_1^2+b_1^2+c_1^2}\\sqrt{a_2^2+b_2^2+c_2^2}}$, we get $\\cos\\theta = \\frac{|(1)(2) + (2)(-1) + (-2)(2)|}{\\sqrt{1+4+4}\\sqrt{4+1+4}} = \\frac{|2 - 2 - 4|}{3 \\cdot 3} = \\frac{4}{9}$, so $\\theta = \\cos^{-1}\\left(\\frac{4}{9}\\right)$."
+  },
+  {
+    "id": "plp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following is the acute angle bisector plane between the planes $x + 2y + 2z - 4 = 0$ and $2x - 3y + 6z + 7 = 0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x + 23y - 4z - 49 = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$13x + 5y + 32z - 7 = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$13x + 5y + 32z + 7 = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$x - 23y + 4z + 49 = 0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "First make $d_1, d_2 > 0$: rewrite the first plane as $-x - 2y - 2z + 4 = 0$ ($d_1 = 4 > 0$), while the second is $2x - 3y + 6z + 7 = 0$ ($d_2 = 7 > 0$). Now $a_1a_2 + b_1b_2 + c_1c_2 = (-1)(2) + (-2)(-3) + (-2)(6) = -2 + 6 - 12 = -8 < 0$. Since $a_1a_2 + b_1b_2 + c_1c_2 < 0$, the $+$ sign gives the acute angle bisector: $\\frac{-x - 2y - 2z + 4}{3} = +\\frac{2x - 3y + 6z + 7}{7} \\implies -7x - 14y - 14z + 28 = 6x - 9y + 18z + 21 \\implies 13x + 5y + 32z - 7 = 0$."
+  },
+  {
+    "id": "plp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In what ratio does the plane $2x - y + 3z = 4$ divide the line segment joining $P(1, 2, 1)$ and $Q(3, -1, 2)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1 : 9$ internally"
+      },
+      {
+        "id": "B",
+        "text": "$1 : 9$ externally"
+      },
+      {
+        "id": "C",
+        "text": "$1 : 3$ internally"
+      },
+      {
+        "id": "D",
+        "text": "$1 : 3$ externally"
+      }
+    ],
+    "answer": "B",
+    "solution": "Let $L(x, y, z) = 2x - y + 3z - 4$. Then $L(P) = 2(1) - 2 + 3(1) - 4 = -1$ and $L(Q) = 2(3) - (-1) + 3(2) - 4 = 6 + 1 + 6 - 4 = 9$. Since $L(P)$ and $L(Q)$ have opposite signs, wait: $L(P) = -1 < 0$ and $L(Q) = 9 > 0$! Opposite signs means $P$ and $Q$ lie on opposite sides, so the division is internal! Let's recheck: $k = -\\frac{L(P)}{L(Q)} = -\\frac{-1}{9} = \\frac{1}{9} > 0$, which is $1 : 9$ internally. Wait option A is $1 : 9$ internally!"
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "vbt-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to Valence Bond Theory, which of the following $d$ orbitals CANNOT form a $\\delta$ bond?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$d_{xy}$"
+      },
+      {
+        "id": "B",
+        "text": "$d_{yz}$"
+      },
+      {
+        "id": "C",
+        "text": "$d_{z^2}$"
+      },
+      {
+        "id": "D",
+        "text": "$d_{zx}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "A $\\delta$ bond requires four-lobe overlap between two similar $d$ orbitals. Except $d_{z^2}$, all other $d$ orbitals can form a $\\delta$ bond."
+  },
+  {
+    "id": "vbt-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following represents the correct order of bond strength for same-shell ($n = 2$) orbital overlapping?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2s\\text{-}2s \\text{ (axial)} > 2s\\text{-}2p \\text{ (axial)} > 2p\\text{-}2p \\text{ (axial)} > 2p\\text{-}2p \\text{ (co-lateral)}$"
+      },
+      {
+        "id": "B",
+        "text": "$2p\\text{-}2p \\text{ (axial)} > 2s\\text{-}2p \\text{ (axial)} > 2s\\text{-}2s \\text{ (axial)} > 2p\\text{-}2p \\text{ (co-lateral)}$"
+      },
+      {
+        "id": "C",
+        "text": "$2p\\text{-}2p \\text{ (co-lateral)} > 2p\\text{-}2p \\text{ (axial)} > 2s\\text{-}2p \\text{ (axial)} > 2s\\text{-}2s \\text{ (axial)}$"
+      },
+      {
+        "id": "D",
+        "text": "$2p\\text{-}2p \\text{ (axial)} > 2p\\text{-}2p \\text{ (co-lateral)} > 2s\\text{-}2p \\text{ (axial)} > 2s\\text{-}2s \\text{ (axial)}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For orbitals of the same shell, co-axial overlap is stronger than co-lateral overlap, and directional $p$ orbitals overlap more strongly than non-directional $s$ orbitals: $2p\\text{-}2p \\text{ (axial)} > 2s\\text{-}2p \\text{ (axial)} > 2s\\text{-}2s \\text{ (axial)} > 2p\\text{-}2p \\text{ (co-lateral)}$."
+  },
+  {
+    "id": "vbt-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following orbital combinations forms a $\\pi$ bond when the internuclear axis is the $z$-axis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$p_x + d_{xy}$"
+      },
+      {
+        "id": "B",
+        "text": "$p_y + d_{yz}$"
+      },
+      {
+        "id": "C",
+        "text": "$p_z + d_{zx}$"
+      },
+      {
+        "id": "D",
+        "text": "$d_{xy} + d_{xy}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Along the $z$-axis, $p_y + d_{yz}$ overlaps sidewise to form a $\\pi$ bond. $p_x + d_{xy}$ and $p_z + d_{zx}$ have zero net overlap ($\\times$) along the $z$-axis, while $d_{xy} + d_{xy}$ forms a $\\delta$ bond along the $z$-axis."
+  },
+  {
+    "id": "vbt-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the correct decreasing order of $\\pi$-bond strength?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2p\\pi\\text{-}2p\\pi > 2p\\pi\\text{-}3p\\pi > 2p\\pi\\text{-}3d\\pi > 3p\\pi\\text{-}3p\\pi$"
+      },
+      {
+        "id": "B",
+        "text": "$2p\\pi\\text{-}3d\\pi > 2p\\pi\\text{-}2p\\pi > 2p\\pi\\text{-}3p\\pi > 3p\\pi\\text{-}3p\\pi$"
+      },
+      {
+        "id": "C",
+        "text": "$2p\\pi\\text{-}2p\\pi > 2p\\pi\\text{-}3d\\pi > 2p\\pi\\text{-}3p\\pi > 3p\\pi\\text{-}3p\\pi$"
+      },
+      {
+        "id": "D",
+        "text": "$3p\\pi\\text{-}3p\\pi > 2p\\pi\\text{-}3p\\pi > 2p\\pi\\text{-}3d\\pi > 2p\\pi\\text{-}2p\\pi$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The $\\pi$-bond strength order is $2p\\pi\\text{-}2p\\pi > 2p\\pi\\text{-}3d\\pi > 2p\\pi\\text{-}3p\\pi > 3p\\pi\\text{-}3p\\pi$."
+  },
+  {
+    "id": "vbt-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If the internuclear axis is taken as the $x$-axis, what types of bonds are formed by (i) $d_{yz} + d_{yz}$, (ii) $p_z + d_{zx}$, and (iii) $s + p_y$, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "(i) $\\delta$, (ii) $\\pi$, (iii) $\\times$"
+      },
+      {
+        "id": "B",
+        "text": "(i) $\\pi$, (ii) $\\delta$, (iii) $\\sigma$"
+      },
+      {
+        "id": "C",
+        "text": "(i) $\\delta$, (ii) $\\times$, (iii) $\\sigma$"
+      },
+      {
+        "id": "D",
+        "text": "(i) $\\pi$, (ii) $\\pi$, (iii) $\\times$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Along the $x$-axis: $d_{yz} + d_{yz}$ gives four-lobe face-to-face overlap ($\\delta$ bond); $p_z + d_{zx}$ gives sidewise overlap ($\\pi$ bond); and $s + p_y$ has zero net overlap ($\\times$) because the $y$-axis is perpendicular to the $x$-axis."
+  },
+  {
+    "id": "vbt-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly identifies a disadvantage of simple Valence Bond Theory?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It cannot explain why $\\text{BF}_3$ and $\\text{PCl}_5$ are stable despite violating the octet rule."
+      },
+      {
+        "id": "B",
+        "text": "It predicts $90^\\circ$ bond angles in $\\text{CH}_4$, $\\text{NH}_3$, and $\\text{H}_2\\text{O}$, whereas the actual angles are $109^\\circ 28'$, $107^\\circ$, and $104.5^\\circ$."
+      },
+      {
+        "id": "C",
+        "text": "It predicts that covalent bonds have no directional character."
+      },
+      {
+        "id": "D",
+        "text": "It predicts that $\\pi$ bonds are stronger than $\\sigma$ bonds."
+      }
+    ],
+    "answer": "B",
+    "solution": "Simple VBT predicts $90^\\circ$ bond angles in $\\text{CH}_4$, $\\text{NH}_3$, and $\\text{H}_2\\text{O}$ due to orthogonal $p$-orbital overlap, disagreeing with the actual bond angles of $109^\\circ 28'$, $107^\\circ$, and $104.5^\\circ$. Explaining these geometries led Pauling to introduce hybridisation."
+  }
+]

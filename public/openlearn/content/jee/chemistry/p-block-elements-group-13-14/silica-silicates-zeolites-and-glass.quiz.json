@@ -1,0 +1,158 @@
+[
+  {
+    "id": "sila-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Pure silica ($\\text{SiO}_2$) is colourless, whereas natural sand is usually yellow or brown due to the presence of which impurity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Al}_2\\text{O}_3$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Fe}_2\\text{O}_3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CaO}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Na}_2\\text{CO}_3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Pure silica is colourless, but natural sand is typically coloured yellow or brown due to ferric oxide ($\\text{Fe}_2\\text{O}_3$) present as an impurity."
+  },
+  {
+    "id": "sila-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which zeolite catalyst is used to convert alcohols (such as ethyl alcohol) directly into petrol/gasoline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Feldspar"
+      },
+      {
+        "id": "B",
+        "text": "Kieselghur"
+      },
+      {
+        "id": "C",
+        "text": "ZSM-5"
+      },
+      {
+        "id": "D",
+        "text": "Kaolinite"
+      }
+    ],
+    "answer": "C",
+    "solution": "ZSM-5 is a type of zeolite catalyst used in the petrochemical industry to convert alcohols (like ethyl alcohol) directly into petrol/gasoline."
+  },
+  {
+    "id": "sila-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In which order does the polymerisation (heterocatenation) tendency of $X-\\text{O}$ bonds decrease, and why?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Cl}-\\text{O} > \\text{S}-\\text{O} > \\text{P}-\\text{O} > \\text{Si}-\\text{O}$, because $3p-2p$ $\\pi$-overlap is strongest in $\\text{Cl}-\\text{O}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Si}-\\text{O} > \\text{P}-\\text{O} > \\text{S}-\\text{O} > \\text{Cl}-\\text{O}$, because the $3p-2p$ $\\pi$-bond in $\\text{Si}-\\text{O}$ is relatively weak/ineffective"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Si}-\\text{O} > \\text{P}-\\text{O} > \\text{S}-\\text{O} > \\text{Cl}-\\text{O}$, because $\\text{Si}-\\text{O}$ has the strongest $3p-2p$ $\\pi$-bond"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{P}-\\text{O} > \\text{Si}-\\text{O} > \\text{S}-\\text{O} > \\text{Cl}-\\text{O}$, because phosphorus has five valence electrons"
+      }
+    ],
+    "answer": "B",
+    "solution": "The $3p-2p$ $\\pi$-bond formation tendency increases as $\\text{Si}-\\text{O} < \\text{P}-\\text{O} < \\text{S}-\\text{O} < \\text{Cl}-\\text{O}$. Because the $\\pi$-bond in $\\text{Si}-\\text{O}$ is relatively weak and ineffective, $\\text{Si}-\\text{O}$ has the strongest tendency to polymerise (heterocatenate): $\\text{Si}-\\text{O} > \\text{P}-\\text{O} > \\text{S}-\\text{O} > \\text{Cl}-\\text{O}$."
+  },
+  {
+    "id": "sila-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If a silicate structure has an average of $2.5$ oxygen atoms shared per $\\text{SiO}_4^{4-}$ tetrahedron, what is its oxygen contribution per tetrahedron and general anion formula?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2.5$ and $(\\text{Si}_2\\text{O}_5^{2-})_n$"
+      },
+      {
+        "id": "B",
+        "text": "$3.0$ and $(\\text{SiO}_3^{2-})_n$"
+      },
+      {
+        "id": "C",
+        "text": "$2.75$ and $(\\text{Si}_4\\text{O}_{11}^{6-})_n$"
+      },
+      {
+        "id": "D",
+        "text": "$3.5$ and $\\text{Si}_2\\text{O}_7^{6-}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For an amphibole (double chain) silicate, the average number of shared oxygens is $s = 2.5$ (alternating $3$ and $2$). The oxygen contribution per tetrahedron is $4 - \\frac{2.5}{2} = 2.75 = \\frac{11}{4}$, giving the general anion formula $(\\text{Si}_4\\text{O}_{11}^{6-})_n$."
+  },
+  {
+    "id": "sila-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement about silica ($\\text{SiO}_2$) and glass is INCORRECT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Silica is insoluble in water and all acids except $\\text{HF}$, with which it forms $\\text{SiF}_4$ and $\\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "B",
+        "text": "In $\\text{SiO}_2$, each $sp^3$ silicon atom is linked to $4$ oxygen atoms and each oxygen atom is linked to $2$ silicon atoms"
+      },
+      {
+        "id": "C",
+        "text": "High-temperature reactions of $\\text{SiO}_2$ with $\\text{Na}_2\\text{CO}_3$ and $\\text{Na}_2\\text{SO}_4$ are important in glass making"
+      },
+      {
+        "id": "D",
+        "text": "Glass is a crystalline solid with a sharp melting point and the definite formula $\\text{Na}_2\\text{O}\\cdot\\text{CaO}\\cdot 6\\text{SiO}_2$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Glass is a transparent, supercooled liquid or amorphous solid it has no sharp melting point and no definite chemical formula (though it can be represented generally as $x\\text{M}_2\\text{O}\\cdot y\\text{M}'\\text{O}\\cdot 6\\text{SiO}_2$)."
+  },
+  {
+    "id": "sila-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the pyrosilicate $\\text{Mg}_x\\text{Si}_2\\text{O}_7$, what is the value of $x$, and how many oxygen atoms are shared per basic tetrahedral unit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x = 2$, $1$ oxygen shared"
+      },
+      {
+        "id": "B",
+        "text": "$x = 3$, $1$ oxygen shared"
+      },
+      {
+        "id": "C",
+        "text": "$x = 3$, $2$ oxygens shared"
+      },
+      {
+        "id": "D",
+        "text": "$x = 4$, $0$ oxygens shared"
+      }
+    ],
+    "answer": "B",
+    "solution": "In all silicates, $\\text{Si} = +4$ and $\\text{O} = -2$, while $\\text{Mg} = +2$. Charge balance gives $2x + 4(2) - 7(2) = 0 \\implies 2x = 6 \\implies x = 3$. A pyrosilicate ($ext{Si}_2\\text{O}_7^{6-}$) has $1$ oxygen atom shared per $\\text{SiO}_4^{4-}$ tetrahedral unit."
+  }
+]

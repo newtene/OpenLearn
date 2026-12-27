@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ymod-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement correctly describes Young's modulus of elasticity $Y$ for a wire?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It depends only on the nature of the material and is independent of the wire's length and cross-sectional area."
+      },
+      {
+        "id": "B",
+        "text": "It is directly proportional to the length of the wire."
+      },
+      {
+        "id": "C",
+        "text": "It is inversely proportional to the cross-sectional area of the wire."
+      },
+      {
+        "id": "D",
+        "text": "It is dimensionless and has no SI unit."
+      }
+    ],
+    "answer": "A",
+    "solution": "Within the elastic limit, Young's modulus $Y = \\frac{FL}{A\\Delta L}$ is a material property that depends only on the nature of the material, not on its dimensions. Its SI unit is $\\text{N/m}^2$ or $\\text{Pa}$."
+  },
+  {
+    "id": "ymod-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A uniform rope of mass $M$, length $L$, cross-sectional area $A$, and Young's modulus $Y$ hangs vertically under its own weight. Where is the longitudinal stress maximum, and what is the total elongation $\\Delta l$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Maximum at the lower free end; $\\Delta l = \\frac{MgL}{AY}$"
+      },
+      {
+        "id": "B",
+        "text": "Maximum at the top hanging point; $\\Delta l = \\frac{MgL}{2AY}$"
+      },
+      {
+        "id": "C",
+        "text": "Uniform throughout the rope; $\\Delta l = \\frac{MgL}{2AY}$"
+      },
+      {
+        "id": "D",
+        "text": "Maximum at the top hanging point; $\\Delta l = \\frac{MgL}{3AY}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Tension at distance $x$ from the lower end is $T = \\left(\\frac{M}{L}\\right)xg$, which is zero at the bottom and maximum ($Mg$) at the top hanging point. Integrating $dy = \\frac{Mg}{LAY}x\\,dx$ from $0$ to $L$ gives $\\Delta l = \\frac{MgL}{2AY}$."
+  },
+  {
+    "id": "ymod-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a stepped vertical rod $A\\text{-}B\\text{-}C\\text{-}D$ of uniform area $A = 10^{-7}\\text{ m}^2$ carrying a $10\\text{ kg}$ mass at $D$ ($g = 10\\text{ m/s}^2$), segment $AB$ has $L_{AB} = 0.1\\text{ m}, Y_{AB} = 2.5 \\times 10^{10}\\text{ N/m}^2$ and segment $BC$ has $L_{BC} = 0.2\\text{ m}, Y_{BC} = 4 \\times 10^{10}\\text{ N/m}^2$. What is the total downward shift of point $C$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4\\text{ mm}$"
+      },
+      {
+        "id": "B",
+        "text": "$5\\text{ mm}$"
+      },
+      {
+        "id": "C",
+        "text": "$9\\text{ mm}$"
+      },
+      {
+        "id": "D",
+        "text": "$24\\text{ mm}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "With $F = Mg = 100\\text{ N}$, $\\Delta L_{AB} = \\frac{100 \\times 0.1}{10^{-7} \\times 2.5 \\times 10^{10}} = 4\\text{ mm}$ and $\\Delta L_{BC} = \\frac{100 \\times 0.2}{10^{-7} \\times 4 \\times 10^{10}} = 5\\text{ mm}$. The shift of point $C$ is $\\Delta L_C = \\Delta L_{AB} + \\Delta L_{BC} = 4\\text{ mm} + 5\\text{ mm} = 9\\text{ mm}$."
+  },
+  {
+    "id": "ymod-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A horizontal massless rod is suspended by two vertical wires of equal length $L$ and equal area $A$, having Young's moduli $Y_1$ and $Y_2$. A mass $m$ hangs from the rod at distance $2L$ from wire $1$ and distance $L$ from wire $2$. For the rod to remain horizontal, what must $\\frac{Y_1}{Y_2}$ be?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{3}$"
+      },
+      {
+        "id": "D",
+        "text": "$1$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For the rod to remain horizontal, $\\Delta L_1 = \\Delta L_2 \\implies \\frac{T_1 L}{AY_1} = \\frac{T_2 L}{AY_2} \\implies \\frac{Y_1}{Y_2} = \\frac{T_1}{T_2}$. Rotational equilibrium about the load point gives $T_1(2L) - T_2(L) = 0 \\implies \\frac{T_1}{T_2} = \\frac{1}{2}$, so $\\frac{Y_1}{Y_2} = \\frac{1}{2}$."
+  },
+  {
+    "id": "ymod-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A uniform horizontal rod of mass $M$, length $L$, cross-sectional area $A$, and Young's modulus $Y$ is hinged at one end and rotates with angular velocity $\\omega$. What is the tension $T(x)$ in the rod at a distance $x$ from the hinged axis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{M\\omega^2}{L}(L - x)x$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{M\\omega^2}{2L}(L^2 - x^2)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{M\\omega^2}{2L}(L - x)^2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{M\\omega^2}{L}x^2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The outer portion of length $(L - x)$ has mass $m = \\frac{M}{L}(L - x)$ and its center of mass is at distance $R = x + \\frac{L - x}{2} = \\frac{L + x}{2}$ from the axis. Thus $T = m\\omega^2 R = \\frac{M}{L}(L - x)\\omega^2\\left(\\frac{L + x}{2}\\right) = \\frac{M\\omega^2}{2L}(L^2 - x^2)$."
+  },
+  {
+    "id": "ymod-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A uniform horizontal rod of mass $M$, length $L$, cross-sectional area $A$, and Young's modulus $Y$ rotates about one end with angular velocity $\\omega$. What is the total elongation $\\Delta L$ of the rod?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{M\\omega^2 L^2}{2AY}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{M\\omega^2 L^2}{4AY}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{M\\omega^2 L^2}{3AY}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2M\\omega^2 L^2}{3AY}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using $dL = \\frac{T(x)\\,dx}{AY} = \\frac{M\\omega^2 (L^2 - x^2)}{2LAY}\\,dx$ and integrating from $x = 0$ to $x = L$: $\\Delta L = \\frac{M\\omega^2}{2AY}\\left[L^2 - \\frac{L^2}{3}\\right] = \\frac{M\\omega^2 L^2}{3AY}$."
+  }
+]

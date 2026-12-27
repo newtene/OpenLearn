@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pre-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which property of mercury keeps the height of a barometer column small and easy to measure at $1\\text{ atm}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its high density"
+      },
+      {
+        "id": "B",
+        "text": "Its ability to wet glass"
+      },
+      {
+        "id": "C",
+        "text": "Its high volatility at room temperature"
+      },
+      {
+        "id": "D",
+        "text": "Its low boiling point"
+      }
+    ],
+    "answer": "A",
+    "solution": "From $P_0 = \\rho g h$, a liquid with very high density $\\rho$ requires a much smaller vertical height $h$ to balance atmospheric pressure ($76\\text{ cm}$ for mercury versus $1033.6\\text{ cm}$ for water). Mercury also does not stick to glass and is non-volatile at room temperature."
+  },
+  {
+    "id": "pre-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A closed-end mercury manometer is attached to a flask containing a gas at low pressure. If the mercury level in the closed, evacuated limb is $42\\text{ mm}$ higher than in the limb connected to the flask, what is the pressure of the gas?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$42\\text{ mm of Hg}$"
+      },
+      {
+        "id": "B",
+        "text": "$718\\text{ mm of Hg}$"
+      },
+      {
+        "id": "C",
+        "text": "$760\\text{ mm of Hg}$"
+      },
+      {
+        "id": "D",
+        "text": "$802\\text{ mm of Hg}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In a closed-end manometer, the space above mercury in the closed limb is a vacuum, so the gas pressure equals the difference in mercury levels directly: $P_{\\text{gas}} = 42\\text{ mm of Hg}$."
+  },
+  {
+    "id": "pre-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An open-end mercury manometer shows a height difference of $60\\text{ mm}$, with the mercury level higher in the longer (open) limb. If atmospheric pressure is $760\\text{ mm of Hg}$, what is the gas pressure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$700\\text{ mm of Hg}$"
+      },
+      {
+        "id": "B",
+        "text": "$760\\text{ mm of Hg}$"
+      },
+      {
+        "id": "C",
+        "text": "$820\\text{ mm of Hg}$"
+      },
+      {
+        "id": "D",
+        "text": "$60\\text{ mm of Hg}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "When the mercury level in the longer (open) limb is higher, $P_{\\text{gas}} > P_{\\text{atm}}$. Therefore, $P_{\\text{gas}} = P_{\\text{atm}} + h = 760\\text{ mm} + 60\\text{ mm} = 820\\text{ mm of Hg}$."
+  },
+  {
+    "id": "pre-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If the cross-sectional area of a mercury barometer tube is doubled while external atmospheric pressure remains $1\\text{ atm}$, what happens to the vertical height of the mercury column?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It doubles"
+      },
+      {
+        "id": "B",
+        "text": "It halves"
+      },
+      {
+        "id": "C",
+        "text": "It remains $76\\text{ cm}$"
+      },
+      {
+        "id": "D",
+        "text": "It decreases by a factor of $4$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Pressure in a barometer is given by $P_0 = \\rho g h$, which is independent of the tube's cross-sectional area. Doubling the area doubles both mass and area, so the vertical height remains $76\\text{ cm}$."
+  },
+  {
+    "id": "pre-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An open tank holds two immiscible liquids: a bottom layer of height $h_1$ and density $d_1$, and a top layer of height $h_2$ and density $d_2$ ($d_1 > d_2$). What is the total pressure at the middle point of the bottom layer?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$P_{\\text{atm}} + h_2 d_2 g + h_1 d_1 g$"
+      },
+      {
+        "id": "B",
+        "text": "$P_{\\text{atm}} + h_2 d_2 g + \\frac{h_1}{2} d_1 g$"
+      },
+      {
+        "id": "C",
+        "text": "$P_{\\text{atm}} + \\frac{h_2}{2} d_2 g + h_1 d_1 g$"
+      },
+      {
+        "id": "D",
+        "text": "$h_2 d_2 g + \\frac{h_1}{2} d_1 g$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The midpoint of the bottom layer supports atmospheric pressure $P_{\\text{atm}}$, the entire top layer ($h_2 d_2 g$), and half of the bottom layer ($\\frac{h_1}{2} d_1 g$), giving $P = P_{\\text{atm}} + h_2 d_2 g + \\frac{h_1}{2} d_1 g$."
+  },
+  {
+    "id": "pre-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What height of a liquid with density $2.0\\text{ g/cm}^3$ is needed to exert the same hydrostatic pressure as $30\\text{ cm}$ of mercury ($d_{\\text{Hg}} = 13.6\\text{ g/cm}^3$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$102\\text{ cm}$"
+      },
+      {
+        "id": "B",
+        "text": "$204\\text{ cm}$"
+      },
+      {
+        "id": "C",
+        "text": "$408\\text{ cm}$"
+      },
+      {
+        "id": "D",
+        "text": "$68\\text{ cm}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $h_1 d_1 = h_2 d_2$, we have $h_1 \\times 2.0\\text{ g/cm}^3 = 30\\text{ cm} \\times 13.6\\text{ g/cm}^3 = 408\\text{ g/cm}^2$, which gives $h_1 = \\frac{408}{2.0} = 204\\text{ cm}$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pol-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which glycosidic linkage connects the two monosaccharide units in sucrose?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\alpha\\text{-}1,4$ glycosidic linkage between two $\\alpha$-D-glucose units"
+      },
+      {
+        "id": "B",
+        "text": "$\\alpha\\text{-}1,\\beta\\text{-}2$ glycosidic linkage between $\\alpha$-D-glucose ($\\text{C}_1$) and $\\beta$-D-fructose ($\\text{C}_2$)"
+      },
+      {
+        "id": "C",
+        "text": "$\\beta\\text{-}1,4$ glycosidic linkage between $\\beta$-D-galactose and $\\beta$-D-glucose"
+      },
+      {
+        "id": "D",
+        "text": "$\\beta\\text{-}1,4$ glycosidic linkage between two $\\beta$-D-glucose units"
+      }
+    ],
+    "answer": "B",
+    "solution": "In sucrose, $\\text{C}_1$ of $\\alpha$-D-glucose and $\\text{C}_2$ of $\\beta$-D-fructose are joined by an $\\alpha\\text{-}1,\\beta\\text{-}2$ glycosidic linkage."
+  },
+  {
+    "id": "pol-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which enzyme converts starch into maltose?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Invertase"
+      },
+      {
+        "id": "B",
+        "text": "Lactase"
+      },
+      {
+        "id": "C",
+        "text": "Diastase"
+      },
+      {
+        "id": "D",
+        "text": "Maltase"
+      }
+    ],
+    "answer": "C",
+    "solution": "Maltose is produced by the action of malt, which contains the enzyme diastase, on starch: $2(\\text{C}_6\\text{H}_{10}\\text{O}_5)_n + n\\text{H}_2\\text{O} \\xrightarrow{\\text{Diastase}} n\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}$."
+  },
+  {
+    "id": "pol-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why does sucrose neither reduce Tollen's reagent nor undergo mutarotation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is insoluble in water"
+      },
+      {
+        "id": "B",
+        "text": "It contains a $\\beta\\text{-}1,4$ glycosidic linkage"
+      },
+      {
+        "id": "C",
+        "text": "Both reducing groups ($\\text{C}_1$ of $\\alpha$-glucose and $\\text{C}_2$ of $\\beta$-fructose) are involved in the glycosidic bond, leaving no free hemiacetal group"
+      },
+      {
+        "id": "D",
+        "text": "It is laevorotatory in aqueous solution"
+      }
+    ],
+    "answer": "C",
+    "solution": "Because both the $\\text{C}_1$ anomeric carbon of $\\alpha$-D-glucose and the $\\text{C}_2$ anomeric carbon of $\\beta$-D-fructose are tied up in the glycosidic linkage, sucrose has no free hemiacetal group. Therefore it is non-reducing and does not undergo mutarotation or form an osazone."
+  },
+  {
+    "id": "pol-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement correctly describes the two components of starch?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Amylose ($15\\text{–}20\\%$) is water-soluble, has $\\alpha\\text{-}1,4$ linkages ($60\\text{–}300$ glucose units), and gives a blue colour with iodine; amylopectin ($80\\text{–}85\\%$) is water-insoluble, has $\\alpha\\text{-}1,4$ and $\\alpha\\text{-}1,6$ linkages, and gives a violet colour with iodine."
+      },
+      {
+        "id": "B",
+        "text": "Amylose ($80\\text{–}85\\%$) is water-insoluble and gives a violet colour with iodine; amylopectin ($15\\text{–}20\\%$) is water-soluble and gives a blue colour with iodine."
+      },
+      {
+        "id": "C",
+        "text": "Amylose is a polymer of $\\beta$-D-glucose, whereas amylopectin is a polymer of $\\alpha$-D-glucose."
+      },
+      {
+        "id": "D",
+        "text": "Both amylose and amylopectin are completely soluble in cold water and give a red colour with iodine."
+      }
+    ],
+    "answer": "A",
+    "solution": "Starch consists of $15\\text{–}20\\%$ water-soluble amylose ($60\\text{–}300$ $\\alpha$-D-glucose units in $\\alpha\\text{-}1,4$ linkage, blue with iodine) and $80\\text{–}85\\%$ water-insoluble amylopectin ($25\\text{–}30$ glucose chains in $\\alpha\\text{-}1,4$ linkage with $\\alpha\\text{-}1,6$ branching, violet with iodine)."
+  },
+  {
+    "id": "pol-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "On complete hydrolysis of sucrose ($[\\alpha] = +66.6^\\circ$) with dilute $\\text{HCl}$, an equimolecular mixture of $\\text{D}(+)$-glucose ($[\\alpha] = +52.7^\\circ$) and $\\text{D}(-)$-fructose ($[\\alpha] = -92.2^\\circ$) is obtained. What is the net specific rotation of this invert sugar mixture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$+19.75^\\circ$"
+      },
+      {
+        "id": "B",
+        "text": "$-19.75^\\circ$"
+      },
+      {
+        "id": "C",
+        "text": "$-39.5^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "$+72.45^\\circ$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For an equimolecular ($1:1$) mixture, the net specific rotation is the average of the two components: $$[\\alpha]_{\\text{mix}} = \\frac{+52.7^\\circ + (-92.2^\\circ)}{2} = \\frac{-39.5^\\circ}{2} = -19.75^\\circ.$$ Since the sign changes from positive to negative, the process is called inversion of cane sugar."
+  },
+  {
+    "id": "pol-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which combination correctly matches the polysaccharide with its structural feature and/or industrial derivative?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glycogen: linear polymer of $\\beta$-D-glucose; used to make rayon"
+      },
+      {
+        "id": "B",
+        "text": "Cellulose: linear polymer of $\\beta$-D-glucose with $\\beta\\text{-}1,4$ linkage; nitration yields gun-cotton (cellulose trinitrate, $12.2\\text{–}13.2\\%\\text{ N}$)"
+      },
+      {
+        "id": "C",
+        "text": "Amylopectin: branching every $5\\text{ to }6$ glucose units; main animal storage carbohydrate"
+      },
+      {
+        "id": "D",
+        "text": "Cellulose: branched polymer of $\\alpha$-D-glucose; gives a deep blue colour with iodine"
+      }
+    ],
+    "answer": "B",
+    "solution": "Cellulose is a linear polymer of $\\beta$-D-glucose joined by $\\beta\\text{-}1,4$-glycosidic linkages. It is used to manufacture artificial silk (rayon), and its nitration with nitric and sulphuric acids gives cellulose trinitrate (gun-cotton, $12.2\\text{–}13.2\\%\\text{ N}$), used in blasting explosives and smokeless powders. Glycogen is the highly branched animal storage polymer of $\\alpha$-D-glucose (branching every $5\\text{–}6$ units)."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cfm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement correctly describes the center of mass ($C$-frame) of a system of particles?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The total momentum of the system in the $C$-frame is always zero, and the frame is inertial when $\\vec{F}_{\\text{ext}} = 0$."
+      },
+      {
+        "id": "B",
+        "text": "The total kinetic energy of the system in the $C$-frame is always zero."
+      },
+      {
+        "id": "C",
+        "text": "Every individual particle is at rest in the $C$-frame."
+      },
+      {
+        "id": "D",
+        "text": "The $C$-frame is always non-inertial even when no external forces act on the system."
+      }
+    ],
+    "answer": "A",
+    "solution": "In the $C$-frame, $v_{\\text{CM}} = 0$, so $\\vec{P}_{\\text{sys}} = M\\vec{v}_{\\text{CM}} = 0$ always (making it the zero-momentum frame). When $\\vec{F}_{\\text{ext}} = 0$, $\\vec{v}_{\\text{CM}}$ is constant relative to the ground, so the $C$-frame is inertial."
+  },
+  {
+    "id": "cfm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the reduced mass $\\mu$ of a two-particle system with masses $m_1 = 3\\text{ kg}$ and $m_2 = 6\\text{ kg}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$9\\text{ kg}$"
+      },
+      {
+        "id": "B",
+        "text": "$4.5\\text{ kg}$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\text{ kg}$"
+      },
+      {
+        "id": "D",
+        "text": "$1.5\\text{ kg}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using the reduced mass formula $\\mu = \\frac{m_1 m_2}{m_1 + m_2}$, we get $\\mu = \\frac{3 \\times 6}{3 + 6} = \\frac{18}{9} = 2\\text{ kg}$."
+  },
+  {
+    "id": "cfm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two particles of masses $2\\text{ kg}$ and $4\\text{ kg}$ move along a line with velocities $6\\hat{i}\\text{ m/s}$ and $3\\hat{i}\\text{ m/s}$, respectively. What is the magnitude of the momentum of the $2\\text{ kg}$ particle in the $C$-frame?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\text{ kg m/s}$"
+      },
+      {
+        "id": "B",
+        "text": "$4\\text{ kg m/s}$"
+      },
+      {
+        "id": "C",
+        "text": "$8\\text{ kg m/s}$"
+      },
+      {
+        "id": "D",
+        "text": "$12\\text{ kg m/s}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The reduced mass is $\\mu = \\frac{2 \\times 4}{2 + 4} = \\frac{4}{3}\\text{ kg}$, and the relative speed is $v_{\\text{rel}} = |6 - 3| = 3\\text{ m/s}$. Therefore, $|\\vec{p}_{1/c}| = \\mu v_{\\text{rel}} = \\frac{4}{3} \\times 3 = 4\\text{ kg m/s}$."
+  },
+  {
+    "id": "cfm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A two-particle system has total mass $M = 5\\text{ kg}$ and center-of-mass speed $v_c = 4\\text{ m/s}$. If its total kinetic energy in the ground frame is $55\\text{ J}$, what is its kinetic energy in the $C$-frame?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$15\\text{ J}$"
+      },
+      {
+        "id": "B",
+        "text": "$25\\text{ J}$"
+      },
+      {
+        "id": "C",
+        "text": "$40\\text{ J}$"
+      },
+      {
+        "id": "D",
+        "text": "$95\\text{ J}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "From $K_s = K_{s/c} + \\frac{1}{2}Mv_c^2$, the center-of-mass kinetic energy is $\\frac{1}{2}(5)(4)^2 = 40\\text{ J}$. Thus, $K_{s/c} = 55 - 40 = 15\\text{ J}$."
+  },
+  {
+    "id": "cfm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two blocks of masses $m$ and $2m$ on a smooth horizontal surface are connected by a light spring of stiffness $k$ at its natural length. They are simultaneously given velocities $v$ to the left and $2v$ to the right, respectively. What is the maximum extension of the spring?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$v\\sqrt{\\frac{2m}{k}}$"
+      },
+      {
+        "id": "B",
+        "text": "$v\\sqrt{\\frac{3m}{k}}$"
+      },
+      {
+        "id": "C",
+        "text": "$v\\sqrt{\\frac{6m}{k}}$"
+      },
+      {
+        "id": "D",
+        "text": "$3v\\sqrt{\\frac{m}{k}}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The reduced mass is $\\mu = \\frac{m(2m)}{m + 2m} = \\frac{2m}{3}$, and the initial relative speed is $v_{\\text{rel}} = 2v - (-v) = 3v$. At maximum extension, relative velocity vanishes, so $\\frac{1}{2}\\mu v_{\\text{rel}}^2 = \\frac{1}{2}kx^2 \\implies \\frac{1}{2}\\left(\\frac{2m}{3}\\right)(3v)^2 = \\frac{1}{2}kx^2 \\implies x = v\\sqrt{\\frac{6m}{k}}$."
+  },
+  {
+    "id": "cfm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two identical blocks of mass $m$ connected by a light spring on a smooth horizontal surface are given velocities $v_1$ and $v_2$ ($v_1 > v_2$) in the same direction when the spring is unstretched. What is the maximum potential energy stored in the spring?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2}m(v_1 - v_2)^2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{4}m(v_1 - v_2)^2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{4}m(v_1 + v_2)^2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{2}m(v_1^2 - v_2^2)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For two identical blocks of mass $m$, the reduced mass is $\\mu = \\frac{m}{2}$ and the initial relative speed is $v_{\\text{rel}} = v_1 - v_2$. Maximum spring energy equals the $C$-frame kinetic energy $K_{s/c} = \\frac{1}{2}\\mu v_{\\text{rel}}^2 = \\frac{1}{2}\\left(\\frac{m}{2}\\right)(v_1 - v_2)^2 = \\frac{1}{4}m(v_1 - v_2)^2$."
+  }
+]

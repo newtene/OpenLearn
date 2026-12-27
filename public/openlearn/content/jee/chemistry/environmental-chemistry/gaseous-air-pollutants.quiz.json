@@ -1,0 +1,158 @@
+[
+  {
+    "id": "gas-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is NOT listed as a gaseous air pollutant in tropospheric pollution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oxides of sulphur"
+      },
+      {
+        "id": "B",
+        "text": "Hydrogen sulphide"
+      },
+      {
+        "id": "C",
+        "text": "Hydrocarbons"
+      },
+      {
+        "id": "D",
+        "text": "Fumes and mist"
+      }
+    ],
+    "answer": "D",
+    "solution": "Gaseous air pollutants include oxides of sulphur, nitrogen and carbon, hydrogen sulphide, hydrocarbons, ozone, and other oxidants. Fumes and mist are classified under particulate pollutants."
+  },
+  {
+    "id": "gas-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the approximate volume percentage of carbon dioxide ($\\text{CO}_2$) in the atmosphere?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.03\\%$"
+      },
+      {
+        "id": "B",
+        "text": "$0.3\\%$"
+      },
+      {
+        "id": "C",
+        "text": "$3.0\\%$"
+      },
+      {
+        "id": "D",
+        "text": "$0.003\\%$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Carbon dioxide forms about $0.03\\%$ by volume of the atmosphere. Its increase in the air is mainly responsible for global warming."
+  },
+  {
+    "id": "gas-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is the uncatalysed oxidation of $\\text{SO}_2$ in polluted air significantly accelerated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dinitrogen reacts with $\\text{SO}_2$ at room temperature"
+      },
+      {
+        "id": "B",
+        "text": "Particulate matter catalyses it, and $\\text{O}_3$ or $\\text{H}_2\\text{O}_2$ promote it"
+      },
+      {
+        "id": "C",
+        "text": "Carbon monoxide donates oxygen atoms to $\\text{SO}_2$"
+      },
+      {
+        "id": "D",
+        "text": "Hydrocarbons convert $\\text{SO}_2$ directly into nitrate ions"
+      }
+    ],
+    "answer": "B",
+    "solution": "Uncatalysed oxidation of $\\text{SO}_2$ is slow, but particulate matter in polluted air catalyses $2\\text{SO}_2(g) + \\text{O}_2(g) \\rightarrow 2\\text{SO}_3(g)$, and the reaction is also promoted by ozone ($\\text{O}_3$) and hydrogen peroxide ($\\text{H}_2\\text{O}_2$)."
+  },
+  {
+    "id": "gas-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement accurately describes the formation and environmental effect of oxides of nitrogen?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{N}_2$ and $\\text{O}_2$ react rapidly at normal room temperature to form $\\text{NO}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{NO}$ is formed in automobile engines at $1483\\text{ K}$ and causes an irritant red haze after oxidising to $\\text{NO}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{NO}_2$ enhances the rate of photosynthesis in plant leaves"
+      },
+      {
+        "id": "D",
+        "text": "Lightning converts $\\text{NO}_2$ into carboxyhaemoglobin in soil"
+      }
+    ],
+    "answer": "B",
+    "solution": "$\\text{N}_2$ and $\\text{O}_2$ do not react at normal temperature, but combine at $1483\\text{ K}$ in automobile engines to form $\\text{NO}$, which oxidises to $\\text{NO}_2$. Oxides of nitrogen cause an irritant red haze in traffic, damage plant leaves, retard photosynthesis, and irritate the lungs."
+  },
+  {
+    "id": "gas-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "At what blood concentration of carboxyhaemoglobin is the oxygen-carrying capacity of blood greatly reduced, and how does its stability compare to the oxygen-haemoglobin complex?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3\\text{--}4\\%$; about $300$ times more stable than the oxygen-haemoglobin complex"
+      },
+      {
+        "id": "B",
+        "text": "$30\\text{--}40\\%$; about $30$ times more stable than the oxygen-haemoglobin complex"
+      },
+      {
+        "id": "C",
+        "text": "$0.03\\%$; about $300$ times less stable than the oxygen-haemoglobin complex"
+      },
+      {
+        "id": "D",
+        "text": "$3\\text{--}4\\%$; about $3$ times more stable than the oxygen-haemoglobin complex"
+      }
+    ],
+    "answer": "A",
+    "solution": "Carbon monoxide binds to haemoglobin to form carboxyhaemoglobin, which is about $300$ times more stable than the oxygen-haemoglobin complex. When its concentration in blood reaches $3\\text{--}4\\%$, the oxygen-carrying capacity of blood is greatly reduced."
+  },
+  {
+    "id": "gas-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which pair correctly matches a gaseous pollutant from incomplete automobile fuel combustion with its primary health hazard, and an oxidation product of $\\text{SO}_2$ with $\\text{H}_2\\text{O}_2(l)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hydrocarbons: stiffness of flower buds; $\\text{SO}_2 + \\text{H}_2\\text{O}_2 \\rightarrow \\text{SO}_3(g) + \\text{H}_2\\text{O}(l)$"
+      },
+      {
+        "id": "B",
+        "text": "Hydrocarbons: carcinogenic; $\\text{SO}_2 + \\text{H}_2\\text{O}_2 \\rightarrow \\text{H}_2\\text{SO}_4(aq)$"
+      },
+      {
+        "id": "C",
+        "text": "Carbon dioxide: carcinogenic; $\\text{SO}_2 + \\text{H}_2\\text{O}_2 \\rightarrow \\text{H}_2\\text{SO}_4(aq)$"
+      },
+      {
+        "id": "D",
+        "text": "Hydrocarbons: lung irritation only; $\\text{SO}_2 + \\text{H}_2\\text{O}_2 \\rightarrow 2\\text{SO}_3(g) + \\text{O}_2(g)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Hydrocarbons are formed by incomplete combustion of fuel used in automobiles and are carcinogenic. Meanwhile, hydrogen peroxide promotes the oxidation of $\\text{SO}_2$ via $\\text{SO}_2(g) + \\text{H}_2\\text{O}_2(l) \\rightarrow \\text{H}_2\\text{SO}_4(aq)$."
+  }
+]

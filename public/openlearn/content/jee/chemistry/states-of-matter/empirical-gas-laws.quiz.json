@@ -1,0 +1,158 @@
+[
+  {
+    "id": "law-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A fixed amount of gas occupies $4\\text{ L}$ at a pressure of $2\\text{ bar}$. If the gas is compressed to $1\\text{ L}$ at constant temperature, what is the final pressure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.5\\text{ bar}$"
+      },
+      {
+        "id": "B",
+        "text": "$4\\text{ bar}$"
+      },
+      {
+        "id": "C",
+        "text": "$8\\text{ bar}$"
+      },
+      {
+        "id": "D",
+        "text": "$16\\text{ bar}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "At constant temperature and amount of gas, Boyle's Law applies: $P_1 V_1 = P_2 V_2$. Substituting $P_1 = 2\\text{ bar}$, $V_1 = 4\\text{ L}$, and $V_2 = 1\\text{ L}$ gives $P_2 = \\frac{2 \\times 4}{1} = 8\\text{ bar}$."
+  },
+  {
+    "id": "law-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to the standard STP definition ($273.15\\text{ K}$ and $1\\text{ bar} = 10^5\\text{ Pa}$), what is the molar volume of an ideal gas?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$22.4\\text{ L mol}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$22.71098\\text{ L mol}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$24.0\\text{ L mol}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$27.3\\text{ L mol}^{-1}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Standard temperature and pressure (STP) is defined as $273.15\\text{ K}$ ($0^\\circ\\text{C}$) and $1\\text{ bar}$ ($10^5\\text{ Pa}$), at which the molar volume of an ideal gas is $22.71098\\text{ L mol}^{-1}$ (often rounded to $22.7\\text{ L mol}^{-1}$)."
+  },
+  {
+    "id": "law-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following graphs for a fixed amount of an ideal gas at constant temperature is a straight line passing through the origin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$P$ vs $V$"
+      },
+      {
+        "id": "B",
+        "text": "$PV$ vs $V$"
+      },
+      {
+        "id": "C",
+        "text": "$PV$ vs $P$"
+      },
+      {
+        "id": "D",
+        "text": "$P$ vs $\\frac{1}{V}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "From Boyle's Law, $PV = K$, which can be rewritten as $P = K\\left(\\frac{1}{V}\\right)$. This has the form $y = mx$, representing a straight line passing through the origin when $P$ is plotted against $\\frac{1}{V}$."
+  },
+  {
+    "id": "law-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Three isochores (plots of $P$ vs $T$ in Kelvin at constant volume) are drawn for a fixed amount of gas at volumes $V_1$, $V_2$, and $V_3$. If the slope of the $V_1$ line is greater than $V_2$, and $V_2$ is greater than $V_3$, which order of volumes is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$V_1 > V_2 > V_3$"
+      },
+      {
+        "id": "B",
+        "text": "$V_3 > V_2 > V_1$"
+      },
+      {
+        "id": "C",
+        "text": "$V_2 > V_1 > V_3$"
+      },
+      {
+        "id": "D",
+        "text": "$V_1 = V_2 = V_3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At a fixed temperature $T$, a smaller volume results in a higher pressure ($P \\propto \\frac{1}{V}$). Therefore, the steepest $P$ vs $T$ isochore corresponds to the smallest volume, and the least steep corresponds to the largest volume: $V_3 > V_2 > V_1$."
+  },
+  {
+    "id": "law-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A rigid gas cylinder at $27^\\circ\\text{C}$ has a pressure of $12\\text{ atm}$ and can withstand a maximum pressure of $18\\text{ atm}$. What is the maximum temperature in $^\\circ\\text{C}$ it can reach before exploding?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$40.5^\\circ\\text{C}$"
+      },
+      {
+        "id": "B",
+        "text": "$150^\\circ\\text{C}$"
+      },
+      {
+        "id": "C",
+        "text": "$177^\\circ\\text{C}$"
+      },
+      {
+        "id": "D",
+        "text": "$450^\\circ\\text{C}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since the cylinder is rigid ($V$ constant) and sealed ($n$ constant), apply Gay-Lussac's Law in Kelvin: $T_1 = 27 + 273 = 300\\text{ K}$. Then $\\frac{12}{300} = \\frac{18}{T_2} \\implies T_2 = 450\\text{ K}$. Converting back to Celsius gives $450 - 273 = 177^\\circ\\text{C}$."
+  },
+  {
+    "id": "law-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two identical $10\\text{ L}$ flasks at the same temperature and pressure are filled separately with $\\text{O}_2$ and $\\text{O}_3$ gases. According to Avogadro's Law, which statement is true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both flasks contain the same number of oxygen atoms."
+      },
+      {
+        "id": "B",
+        "text": "Both flasks contain the same mass of gas."
+      },
+      {
+        "id": "C",
+        "text": "Both flasks contain the same number of molecules."
+      },
+      {
+        "id": "D",
+        "text": "The $\\text{O}_3$ flask contains $1.5$ times as many molecules as the $\\text{O}_2$ flask."
+      }
+    ],
+    "answer": "C",
+    "solution": "Avogadro's Law states that equal volumes of all gases under the same conditions of temperature and pressure contain equal numbers of molecules (or moles of molecules), not atoms. Thus both flasks have equal numbers of molecules, while the $\\text{O}_3$ flask has $1.5$ times as many oxygen atoms."
+  }
+]

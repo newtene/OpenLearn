@@ -1,0 +1,158 @@
+[
+  {
+    "id": "fad-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A rigid body rotates about a fixed axis $AB$ with angular acceleration $\\alpha$. Which statement correctly explains why the radial force $m_i \\omega^2 r_i$ on any particle contributes zero torque about $AB$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its line of action intersects the axis of rotation $AB$."
+      },
+      {
+        "id": "B",
+        "text": "Its magnitude is always zero during fixed-axis rotation."
+      },
+      {
+        "id": "C",
+        "text": "It acts parallel to the axis of rotation $AB$."
+      },
+      {
+        "id": "D",
+        "text": "It is an internal force that cancels out with gravity."
+      }
+    ],
+    "answer": "A",
+    "solution": "The radial (centripetal) force $m_i \\omega^2 r_i$ on particle $i$ points directly toward the fixed axis $AB$. Because its line of action intersects the axis of rotation, its lever arm about $AB$ is zero, so it produces zero torque about $AB$."
+  },
+  {
+    "id": "fad-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A rigid body rotates about a fixed axis that passes directly through its center of mass ($r_{\\text{CM}} = 0$). Which of the following must be true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The net external torque on the body is zero."
+      },
+      {
+        "id": "B",
+        "text": "The angular velocity $\\omega$ must remain constant."
+      },
+      {
+        "id": "C",
+        "text": "The net external force on the body is zero, though $\\omega$ may vary."
+      },
+      {
+        "id": "D",
+        "text": "The rotational kinetic energy of the body is zero."
+      }
+    ],
+    "answer": "C",
+    "solution": "Since the axis passes through the center of mass, $a_{\\text{CM}} = 0$, which means the net external force $\\vec{F}_{\\text{ext}} = M\\vec{a}_{\\text{CM}} = \\vec{0}$. However, a non-zero net external torque can still exist and cause $\\omega$ to vary."
+  },
+  {
+    "id": "fad-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A uniform rod of mass $M$ and length $L$ is hinged at a distance $L/4$ from one end and held horizontal. What is its angular acceleration immediately after it is released?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{3g}{2L}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{12g}{7L}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{6g}{7L}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{4g}{3L}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The distance from the hinge to the center of mass is $d = \\frac{L}{2} - \\frac{L}{4} = \\frac{L}{4}$. By the parallel-axis theorem, $I_O = \\frac{ML^2}{12} + M\\left(\\frac{L}{4}\\right)^2 = \\frac{7ML^2}{48}$. Equating torque $\\tau = Mg\\frac{L}{4}$ to $I_O \\alpha$ gives $\\alpha = \\frac{12g}{7L}$."
+  },
+  {
+    "id": "fad-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A uniform square plate of mass $m$ and side $a$ is hinged at one corner so it can rotate in a vertical plane about an axis perpendicular to the plate. If released from rest with the diagonal through the hinge horizontal, what is its initial angular acceleration?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{3g}{2\\sqrt{2}a}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{3g}{\\sqrt{2}a}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2g}{3a}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{3g}{4a}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The center of mass is at distance $d = \\frac{a}{\\sqrt{2}}$ from the corner hinge. Using $I_{\\text{CM}} = \\frac{ma^2}{6}$ and the parallel-axis theorem, $I_O = \\frac{ma^2}{6} + m\\left(\\frac{a}{\\sqrt{2}}\\right)^2 = \\frac{2}{3}ma^2$. Then $mg\\frac{a}{\\sqrt{2}} = \\frac{2}{3}ma^2 \\alpha$, giving $\\alpha = \\frac{3g}{2\\sqrt{2}a}$."
+  },
+  {
+    "id": "fad-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A uniform rod of mass $m$ and length $L$ is hinged at one end and released from rest in a horizontal position. When it makes an angle $\\theta$ below the horizontal, what is the magnitude of the radial component $N_1$ of the hinge force along the rod?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{3mg\\sin\\theta}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{5mg\\sin\\theta}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{mg\\cos\\theta}{4}$"
+      },
+      {
+        "id": "D",
+        "text": "$mg\\sin\\theta$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By energy conservation, $mg\\frac{L}{2}\\sin\\theta = \\frac{1}{2}\\left(\\frac{mL^2}{3}\\right)\\omega^2 \\implies \\omega^2 = \\frac{3g\\sin\\theta}{L}$. The radial acceleration of the CM is $a_r = \\omega^2 \\frac{L}{2} = \\frac{3g\\sin\\theta}{2}$. From $N_1 - mg\\sin\\theta = ma_r$, we get $N_1 = \\frac{5mg\\sin\\theta}{2}$."
+  },
+  {
+    "id": "fad-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A uniform circular disc of mass $m$ and radius $R$ has a particle of mass $m$ fixed at point $A$ on its rim. The disc rotates freely about a fixed horizontal chord $PQ$ at distance $R/4$ from center $C$ (with $AC \\perp PQ$). Released from rest with $A$ at its highest position (distance $5R/4$ above $PQ$), what is the angular speed $\\omega$ when $A$ reaches its lowest position?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sqrt{\\frac{16g}{5R}}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sqrt{\\frac{24g}{7R}}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{\\frac{12g}{5R}}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sqrt{\\frac{32g}{15R}}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "About chord $PQ$, $I_{\\text{disc}} = \\frac{1}{4}mR^2 + m\\left(\\frac{R}{4}\\right)^2 = \\frac{5}{16}mR^2$ and $I_{\\text{particle}} = m\\left(\\frac{5R}{4}\\right)^2 = \\frac{25}{16}mR^2$, so $I_{PQ} = \\frac{15}{8}mR^2$. The total loss in gravitational potential energy is $\\Delta U = mg\\frac{R}{2} + mg\\frac{5R}{2} = 3mgR$. Equating $3mgR = \\frac{1}{2}\\left(\\frac{15}{8}mR^2\\right)\\omega^2$ gives $\\omega = \\sqrt{\\frac{48g}{15R}} = \\sqrt{\\frac{16g}{5R}}$."
+  }
+]

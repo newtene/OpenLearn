@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cann-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which class of aldehydes undergoes the Cannizzaro reaction on treatment with concentrated alkali?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aldehydes with at least one $\\alpha$-hydrogen atom"
+      },
+      {
+        "id": "B",
+        "text": "Aldehydes without any $\\alpha$-hydrogen atom"
+      },
+      {
+        "id": "C",
+        "text": "Only aliphatic aldehydes with two $\\alpha$-hydrogen atoms"
+      },
+      {
+        "id": "D",
+        "text": "Only $\\alpha,\\beta$-unsaturated ketones"
+      }
+    ],
+    "answer": "B",
+    "solution": "Aldehydes that do not have an $\\alpha$-hydrogen atom undergo self-oxidation and reduction (disproportionation) on treatment with concentrated alkali in the Cannizzaro reaction."
+  },
+  {
+    "id": "cann-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the Tischenko reaction, treatment of an aldehyde (with or without $\\alpha$-hydrogen) with aluminium ethoxide, $\\text{Al(OEt)}_3$, yields which product?",
+    "options": [
+      {
+        "id": "A",
+        "text": "An $\\alpha,\\beta$-unsaturated aldehyde"
+      },
+      {
+        "id": "B",
+        "text": "A carboxylic acid salt and an alcohol separately"
+      },
+      {
+        "id": "C",
+        "text": "An ester"
+      },
+      {
+        "id": "D",
+        "text": "A geminal dihalide"
+      }
+    ],
+    "answer": "C",
+    "solution": "In the Tischenko reaction, all aldehydes (with or without $\\alpha$-hydrogen) undergo a Cannizzaro-type reaction with $\\text{Al(OEt)}_3$, and the resulting alcohol and acid combine together to form an ester: $2\\,\\text{RCHO} \\xrightarrow{\\text{Al(OEt)}_3} \\text{RCOOCH}_2\\text{R}$."
+  },
+  {
+    "id": "cann-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which step is the rate-determining step (rds) in the mechanism of the Cannizzaro reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nucleophilic attack of $\\text{OH}^-$ on the first aldehyde molecule"
+      },
+      {
+        "id": "B",
+        "text": "Hydride ion ($\\text{H}^-$) transfer from the tetrahedral oxyanion intermediate to the second aldehyde molecule"
+      },
+      {
+        "id": "C",
+        "text": "Rapid proton transfer between the carboxylic acid and the alkoxide ion"
+      },
+      {
+        "id": "D",
+        "text": "Deprotonation of an $\\alpha$-hydrogen by concentrated alkali"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the Cannizzaro mechanism, $\\text{OH}^-$ first adds to the carbonyl carbon to form the tetrahedral intermediate (I). The subsequent transfer of a hydride ion ($\\text{H}^-$) from intermediate (I) to a second aldehyde molecule is the rate-determining step."
+  },
+  {
+    "id": "cann-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When a mixture of formaldehyde ($\\text{HCHO}$) and benzaldehyde ($\\text{C}_6\\text{H}_5\\text{CHO}$) is treated with concentrated $\\text{OH}^-$, what are the major products?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CH}_3\\text{OH}$ and $\\text{C}_6\\text{H}_5\\text{COO}^-$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{HCOO}^-$ and $\\text{C}_6\\text{H}_5\\text{CH}_2\\text{OH}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{C}_6\\text{H}_5\\text{CH}=\\text{CH}-\\text{CHO}$ and $\\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{C}_6\\text{H}_5\\text{COOCH}_2\\text{C}_6\\text{H}_5$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In a crossed Cannizzaro reaction, $\\text{OH}^-$ attacks the less sterically hindered aldehyde ($\\text{HCHO}$), oxidizing it to the formate ion ($\\text{HCOO}^-$) while reducing benzaldehyde to benzyl alcohol ($\\text{C}_6\\text{H}_5\\text{CH}_2\\text{OH}$)."
+  },
+  {
+    "id": "cann-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What are the final products when $(\\text{CH}_2\\text{OH})_3\\text{C}-\\text{CHO}$ undergoes a crossed Cannizzaro reaction with $\\text{HCHO}$ in the presence of $\\text{OH}^-$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(\\text{CH}_2\\text{OH})_3\\text{C}-\\text{COO}^-$ and $\\text{CH}_3\\text{OH}$"
+      },
+      {
+        "id": "B",
+        "text": "$(\\text{CH}_2\\text{OH})_4\\text{C}$ and $\\text{HCOO}^-$"
+      },
+      {
+        "id": "C",
+        "text": "$(\\text{CH}_2\\text{OH})_2\\text{CH}-\\text{CH}_2\\text{OH}$ and $\\text{HCOO}^-$"
+      },
+      {
+        "id": "D",
+        "text": "$(\\text{CH}_2\\text{OH})_4\\text{C}$ and $\\text{CH}_3\\text{OH}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Because $\\text{HCHO}$ is much less sterically hindered than $(\\text{CH}_2\\text{OH})_3\\text{C}-\\text{CHO}$, $\\text{OH}^-$ attacks $\\text{HCHO}$ to give formate ion ($\\text{HCOO}^-$), and hydride transfer reduces $(\\text{CH}_2\\text{OH})_3\\text{C}-\\text{CHO}$ to tetrahydroxymethyl methane, $(\\text{CH}_2\\text{OH})_4\\text{C}$."
+  },
+  {
+    "id": "cann-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Phenylglyoxal ($\\text{C}_6\\text{H}_5-\\text{CO}-\\text{CHO}$) undergoes an intramolecular Cannizzaro reaction with $\\text{OH}^-$ to form which product?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{C}_6\\text{H}_5-\\text{CH}(\\text{OH})-\\text{COO}^-$ (mandelate ion)"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{C}_6\\text{H}_5-\\text{COO}^-$ and $\\text{CH}_3\\text{OH}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{C}_6\\text{H}_5-\\text{CO}-\\text{CH}_2\\text{OH}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{HOCH}_2-\\text{COO}^-$ (glycolate ion)"
+      }
+    ],
+    "answer": "A",
+    "solution": "In phenylglyoxal, $\\text{OH}^-$ attacks the less sterically hindered and more reactive aldehyde carbonyl ($-\\text{CHO}$). An intramolecular hydride ($\\text{H}^-$) shift to the adjacent ketone carbonyl followed by proton transfer yields the mandelate ion, $\\text{C}_6\\text{H}_5-\\text{CH}(\\text{OH})-\\text{COO}^-$."
+  }
+]

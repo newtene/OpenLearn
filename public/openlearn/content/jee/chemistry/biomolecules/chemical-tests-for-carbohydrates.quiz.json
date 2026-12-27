@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ctst-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which test serves as a general screen for all carbohydrates (monosaccharides, disaccharides, polysaccharides) as well as glycoproteins by forming a purple or reddish-purple complex?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Barfoed's Test"
+      },
+      {
+        "id": "B",
+        "text": "Molisch Test"
+      },
+      {
+        "id": "C",
+        "text": "Bial's Test"
+      },
+      {
+        "id": "D",
+        "text": "Iodine Test"
+      }
+    ],
+    "answer": "B",
+    "solution": "The Molisch test uses a $5\\%$ solution of $\\alpha$-naphthol in alcohol with concentrated $\\text{H}_2\\text{SO}_4$. Concentrated acid hydrolyzes oligo/polysaccharides and dehydrates monosaccharides to an aldehyde, which condenses with two $\\alpha$-naphthol molecules to give a purple or reddish-purple complex."
+  },
+  {
+    "id": "ctst-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Adding an aqueous solution of the triiodide anion ($\\text{I}_3^-$) produces an intense deep blue color in the presence of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glucose"
+      },
+      {
+        "id": "B",
+        "text": "Sucrose"
+      },
+      {
+        "id": "C",
+        "text": "Starch"
+      },
+      {
+        "id": "D",
+        "text": "Lactose"
+      }
+    ],
+    "answer": "C",
+    "solution": "The Iodine test is specific for starch, which turns an intense deep blue color upon addition of aqueous triiodide anion ($\\text{I}_3^-$)."
+  },
+  {
+    "id": "ctst-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How does Barfoed's test differentiate a reducing monosaccharide from a reducing disaccharide?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Monosaccharides form a silver mirror, whereas disaccharides form a blue complex."
+      },
+      {
+        "id": "B",
+        "text": "Monosaccharides form a brick-red $\\text{Cu}_2\\text{O}$ precipitate within $3$ minutes, whereas disaccharides remain negative even at $10$ minutes."
+      },
+      {
+        "id": "C",
+        "text": "Disaccharides react within $3$ minutes, whereas monosaccharides take $10$ minutes."
+      },
+      {
+        "id": "D",
+        "text": "Monosaccharides give a cherry-red solution, whereas disaccharides give a faint pink color."
+      }
+    ],
+    "answer": "B",
+    "solution": "Barfoed's reagent (copper(II) acetate buffered with acetic acid in mild acidic medium) is reduced faster by monosaccharides, producing a brick-red $\\text{Cu}_2\\text{O}$ precipitate within $3$ minutes. Disaccharides are weaker reducing agents and do not form the precipitate even after $10$ minutes."
+  },
+  {
+    "id": "ctst-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When heated with $0.5\\%$ resorcinol in concentrated $\\text{HCl}$ for $5$ minutes (Seliwanoff's test), fructose rapidly gives a cherry-red complex because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fructose is a pentose that dehydrates to furfural."
+      },
+      {
+        "id": "B",
+        "text": "Fructose is a ketohexose that dehydrates rapidly to 5-hydroxymethylfurfural, which condenses with resorcinol."
+      },
+      {
+        "id": "C",
+        "text": "Fructose reduces $\\text{Cu}^{2+}$ ions to $\\text{Cu}_2\\text{O}$ in acidic medium."
+      },
+      {
+        "id": "D",
+        "text": "Fructose forms needle-shaped crystals with resorcinol."
+      }
+    ],
+    "answer": "B",
+    "solution": "In Seliwanoff's test, ketohexoses such as fructose dehydrate much more rapidly than aldoses in concentrated $\\text{HCl}$ to form 5-hydroxymethylfurfural, which condenses with resorcinol to give a cherry-red (or brown-red) complex rapidly, while aldoses give only a faint pink color."
+  },
+  {
+    "id": "ctst-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which pair of statements is completely accurate regarding the Osazone test and Benedict's/Fehling's tests?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Maltose forms tight ball (powder-puff) osazone crystals; Fehling's reagent contains $\\text{Na/K}$ citrate."
+      },
+      {
+        "id": "B",
+        "text": "Glucose, mannose, and fructose form identical needle-shaped osazone crystals; fructose tests positive in Fehling's and Benedict's tests via enediol tautomerisation in basic medium."
+      },
+      {
+        "id": "C",
+        "text": "Lactose forms sunflower-shaped osazone crystals; sucrose tests positive in Benedict's test."
+      },
+      {
+        "id": "D",
+        "text": "Osazone formation consumes $2$ moles of phenylhydrazine per mole of glucose; simple ketones test positive in Fehling's test."
+      }
+    ],
+    "answer": "B",
+    "solution": "Osazone formation consumes $3$ moles of phenylhydrazine and involves only $\\text{C}_1$ and $\\text{C}_2$, so glucose, mannose, and fructose give identical needle-shaped yellow crystals (maltose gives sunflower-shaped; lactose gives tight ball/powder-puff shaped). In basic medium, fructose undergoes enediol rearrangement into aldoses, giving positive Benedict's, Fehling's, and Tollen's tests."
+  },
+  {
+    "id": "ctst-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An unknown sugar tests positive in Molisch test, negative in Tollen's test, and does not turn deep blue with aqueous $\\text{I}_3^-$. Another sugar tests positive in Bial's test with a bluish complex and gives a brick-red solution in Benedict's test. Identify the two sugars respectively.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Maltose and Fructose"
+      },
+      {
+        "id": "B",
+        "text": "Starch and Galactose"
+      },
+      {
+        "id": "C",
+        "text": "Sucrose and Xylose"
+      },
+      {
+        "id": "D",
+        "text": "Lactose and Ribose"
+      }
+    ],
+    "answer": "C",
+    "solution": "The first sugar passes Molisch test (carbohydrate) but fails Tollen's test (non-reducing) and is not starch (no deep blue with $\\text{I}_3^-$), which matches sucrose. The second sugar gives a bluish complex in Bial's test (pentose sugar, unlike hexoses which give green/red/brown) and a brick-red solution in Benedict's test, which matches xylose."
+  }
+]

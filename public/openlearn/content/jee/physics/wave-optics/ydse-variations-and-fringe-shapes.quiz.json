@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ydv-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a YDSE performed with white light, what is observed at the point of zero path difference ($S_2 P - S_1 P = 0$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A completely dark fringe"
+      },
+      {
+        "id": "B",
+        "text": "A bright white central fringe"
+      },
+      {
+        "id": "C",
+        "text": "A violet fringe"
+      },
+      {
+        "id": "D",
+        "text": "A reddish fringe"
+      }
+    ],
+    "answer": "B",
+    "solution": "At zero path difference ($\\Delta x = 0$), every visible wavelength satisfies the constructive interference condition simultaneously, so all colours overlap constructively to form a bright white central maximum."
+  },
+  {
+    "id": "ydv-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If a YDSE apparatus with fringe width $\\beta$ in air is completely immersed in a liquid of refractive index $\\mu$, what is the new fringe width $\\beta_{\\text{medium}}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\mu\\beta$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\beta}{\\mu}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\beta$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\beta}{\\mu - 1}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In a medium of refractive index $\\mu$, the wavelength decreases to $\\lambda_{\\text{medium}} = \\frac{\\lambda_0}{\\mu}$. Since $\\beta = \\frac{\\lambda D}{d}$, the fringe width decreases to $\\beta_{\\text{medium}} = \\frac{\\beta}{\\mu}$."
+  },
+  {
+    "id": "ydv-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a YDSE with two pinholes $S_1$ and $S_2$ (aligned along the $Y$-axis), what is the shape of the interference fringes when the viewing screen is placed in the $XZ$ plane (perpendicular to $S_1 S_2$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Straight parallel lines"
+      },
+      {
+        "id": "B",
+        "text": "Hyperbolas with a straight central fringe"
+      },
+      {
+        "id": "C",
+        "text": "Concentric circles centred on the $S_1 S_2$ axis"
+      },
+      {
+        "id": "D",
+        "text": "Parabolic arcs"
+      }
+    ],
+    "answer": "C",
+    "solution": "The 3D surfaces of constant path difference $S_2 P - S_1 P = \\text{constant}$ form hyperboloids of revolution around the $S_1 S_2$ axis. Slicing these with a screen perpendicular to $S_1 S_2$ (the $XZ$ plane) yields concentric circular fringes."
+  },
+  {
+    "id": "ydv-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a YDSE with $D = 1\\text{ m}$ and $d = 1\\text{ mm}$, two wavelengths $6000\\text{ \\AA}$ and $4500\\text{ \\AA}$ are used simultaneously. What is the least non-zero distance from the central maximum where their bright fringes coincide?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.9\\text{ mm}$"
+      },
+      {
+        "id": "B",
+        "text": "$1.2\\text{ mm}$"
+      },
+      {
+        "id": "C",
+        "text": "$1.8\\text{ mm}$"
+      },
+      {
+        "id": "D",
+        "text": "$3.6\\text{ mm}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The fringe widths are $\\beta_1 = \\frac{6000 \\times 10^{-10} \\times 1}{10^{-3}} = 0.6\\text{ mm}$ and $\\beta_2 = \\frac{4500 \\times 10^{-10} \\times 1}{10^{-3}} = 0.45\\text{ mm}$. The least coinciding distance is $\\text{LCM}(0.6\\text{ mm}, 0.45\\text{ mm}) = 1.8\\text{ mm}$."
+  },
+  {
+    "id": "ydv-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Light of wavelength $500\\text{ nm}$ is incident at an angle $\\theta_0 = 0.57^\\circ$ on a YDSE setup with $D = 1\\text{ m}$ and $d = 1\\text{ mm}$. How many interference maxima lie strictly between the geometric centre $O$ of the screen and the shifted central maximum $O'$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10$"
+      },
+      {
+        "id": "B",
+        "text": "$19$"
+      },
+      {
+        "id": "C",
+        "text": "$20$"
+      },
+      {
+        "id": "D",
+        "text": "$21$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At $O$ ($\\theta = 0$), $\\Delta x = d\\sin\\theta_0 \\approx d\\theta_0 = 1\\text{ mm} \\times \\frac{0.57}{57}\\text{ rad} = 10^{-5}\\text{ m} = 10{,}000\\text{ nm} = 20\\lambda$, so $O$ is the 20th maximum. Excluding $O'$ ($n = 0$) and $O$ ($n = 20$), there are $19$ maxima strictly in between."
+  },
+  {
+    "id": "ydv-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a YDSE using light of wavelength $4800\\text{ \\AA}$, a glass plate of refractive index $\\mu_1 = 1.5$ is placed in the path of one wave and another plate of the same thickness $t$ with $\\mu_2 = 1.8$ is placed in the path of the other wave. If the central fringe shifts to the position of the 5th bright fringe, what is the thickness $t$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.8\\text{ }\\mu\\text{m}$"
+      },
+      {
+        "id": "B",
+        "text": "$4\\text{ }\\mu\\text{m}$"
+      },
+      {
+        "id": "C",
+        "text": "$8\\text{ }\\mu\\text{m}$"
+      },
+      {
+        "id": "D",
+        "text": "$80\\text{ }\\mu\\text{m}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The net fringe shift due to the two opposing plates is $\\frac{\\beta}{\\lambda}(\\mu_2 - \\mu_1)t = 5\\beta$. Solving for $t$ gives $t = \\frac{5\\lambda}{\\mu_2 - \\mu_1} = \\frac{5 \\times 4800 \\times 10^{-10}}{1.8 - 1.5} = 8 \\times 10^{-6}\\text{ m} = 8\\text{ }\\mu\\text{m}$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "rot-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A conducting rod of length $l$ rotates with constant angular velocity $\\omega$ about one end in a uniform magnetic field $B$ perpendicular to the plane of rotation. What is the EMF induced across the rod?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$B \\omega l^2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{2} B \\omega l^2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{4} B \\omega l^2$"
+      },
+      {
+        "id": "D",
+        "text": "$2 B \\omega l^2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "An element $dr$ at distance $r$ from the pivot moves at speed $v = r\\omega$, contributing $d\\varepsilon = B r \\omega\\,dr$. Integrating from $r = 0$ to $r = l$ gives $\\varepsilon = \\int_{0}^{l} B \\omega r\\,dr = \\frac{1}{2} B \\omega l^2$."
+  },
+  {
+    "id": "rot-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A conducting ring rotates with angular velocity $\\omega$ about an axis perpendicular to its plane passing through its centre. A constant magnetic field $B$ is directed parallel to the axis of rotation. What is the EMF induced in the ring?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2} B \\omega r^2$"
+      },
+      {
+        "id": "B",
+        "text": "$B A \\omega$"
+      },
+      {
+        "id": "C",
+        "text": "$0$"
+      },
+      {
+        "id": "D",
+        "text": "$B A \\omega \\sin(\\omega t)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Because the magnetic field $B$ is parallel to the axis and the area vector $\\vec{A}$ is perpendicular to the plane of the ring, the magnetic flux $\\phi = \\vec{B} \\cdot \\vec{A} = B A$ remains constant at all times. Therefore, the induced EMF is $e = -\\frac{d\\phi}{dt} = 0$."
+  },
+  {
+    "id": "rot-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A conducting rod $PQ$ of length $2l$ rotates about end $P$ in a uniform magnetic field $B$ perpendicular to the plane of rotation. Point $M$ is the midpoint of $PQ$. If the induced EMF between $P$ and $Q$ is $100\\text{ V}$, what is the induced EMF between $M$ and $Q$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$25\\text{ V}$"
+      },
+      {
+        "id": "B",
+        "text": "$50\\text{ V}$"
+      },
+      {
+        "id": "C",
+        "text": "$75\\text{ V}$"
+      },
+      {
+        "id": "D",
+        "text": "$100\\text{ V}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "We have $E_{PQ} = \\frac{1}{2} B \\omega (2l)^2 = 2 B \\omega l^2 = 100\\text{ V}$, so $B \\omega l^2 = 50\\text{ V}$. The EMF between $P$ and $M$ is $E_{PM} = \\frac{1}{2} B \\omega l^2 = 25\\text{ V}$. Therefore, $E_{MQ} = E_{PQ} - E_{PM} = 100 - 25 = 75\\text{ V}$."
+  },
+  {
+    "id": "rot-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A coil of $N$ turns and area $A$ rotates with constant angular velocity $\\omega$ about an axis in its plane perpendicular to a uniform magnetic field $B$ (with $\\theta = 0$ at $t = 0$). Which expression gives the instantaneous induced EMF $e$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$N B A \\cos(\\omega t)$"
+      },
+      {
+        "id": "B",
+        "text": "$N B A \\omega \\cos(\\omega t)$"
+      },
+      {
+        "id": "C",
+        "text": "$N B A \\omega \\sin(\\omega t)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{2} N B A \\omega \\sin(\\omega t)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "At time $t$, the flux through $N$ turns is $\\Phi = N B A \\cos(\\omega t)$. By Faraday's law, $e = -\\frac{d\\Phi}{dt} = -\\frac{d}{dt}[N B A \\cos(\\omega t)] = N B A \\omega \\sin(\\omega t)$."
+  },
+  {
+    "id": "rot-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A rod of length $l$ and resistance $r$ rotates about one end $O$ with angular velocity $\\omega$ in a uniform perpendicular magnetic field $B$, while its other end slides on a conducting ring of negligible resistance. A resistor $R$ is connected between the centre $O$ and the ring. What is the current in $R$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{B \\omega l^2}{R + r}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{B \\omega l^2}{2(R + r)}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{B \\omega l^2}{2R}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{B \\omega l^2}{2(R - r)}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The rotating rod acts as a cell of EMF $\\varepsilon = \\frac{1}{2} B \\omega l^2$ with internal resistance $r$. Since the ring has negligible resistance, $r$ and $R$ are in series, giving a current $i = \\frac{\\varepsilon}{R + r} = \\frac{\\frac{1}{2} B \\omega l^2}{R + r} = \\frac{B \\omega l^2}{2(R + r)}$."
+  },
+  {
+    "id": "rot-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A continuous figure-eight wire frame consists of two square loops of sides $a$ and $b$ ($b > a$) placed in a uniform perpendicular magnetic field $B = \\beta t$ ($\\beta > 0$). If the resistance per unit length of the wire is $\\lambda$, what is the magnitude of the induced current $i$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\beta(b + a)}{4\\lambda}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\beta(b - a)}{4\\lambda}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\beta(b^2 - a^2)}{4\\lambda}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\beta(b - a)}{2\\lambda}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The induced EMFs in the two loops are $\\beta a^2$ and $\\beta b^2$ (both anticlockwise, so they oppose each other in the continuous figure-eight path), and their resistances are $4\\lambda a$ and $4\\lambda b$. Applying KVL gives $\\beta b^2 - \\beta a^2 - 4\\lambda a i - 4\\lambda b i = 0$, so $i = \\frac{\\beta(b^2 - a^2)}{4\\lambda(a + b)} = \\frac{\\beta(b - a)}{4\\lambda}$."
+  }
+]

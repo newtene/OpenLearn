@@ -1,0 +1,158 @@
+[
+  {
+    "id": "rel-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the van der Waals equation $\\left(P + \\frac{an^2}{V^2}\\right)(V - nb) = nRT$, what does the constant $a$ measure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The actual volume occupied by one mole of gas molecules"
+      },
+      {
+        "id": "B",
+        "text": "The strength of intermolecular forces of attraction between gas molecules"
+      },
+      {
+        "id": "C",
+        "text": "The average kinetic energy of gas molecules at $0^\\circ\\text{C}$"
+      },
+      {
+        "id": "D",
+        "text": "The collision frequency of molecules with the container wall"
+      }
+    ],
+    "answer": "B",
+    "solution": "The van der Waals constant $a$ accounts for the pressure reduction caused by intermolecular attractive forces; a larger value of $a$ indicates stronger intermolecular attractions and easier liquefaction."
+  },
+  {
+    "id": "rel-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "At $0^\\circ\\text{C}$, which pair of gases exhibits $Z > 1$ at all positive pressures (Type I curve) instead of dipping below $Z = 1$ at low pressure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CO}_2$ and $\\text{NH}_3$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CH}_4$ and $\\text{N}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{H}_2$ and $\\text{He}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{SO}_2$ and $\\text{Cl}_2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Hydrogen ($\\text{H}_2$) and helium ($\\text{He}$) have extremely small values of $a$ ($a \\approx 0$) due to weak intermolecular forces, so their compressibility factor follows $Z = 1 + \\frac{Pb}{RT} > 1$ at $0^\\circ\\text{C}$."
+  },
+  {
+    "id": "rel-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which expression correctly gives the compressibility factor $Z$ of a van der Waals gas at low pressure and constant temperature?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$Z = 1 + \\frac{Pb}{RT}$"
+      },
+      {
+        "id": "B",
+        "text": "$Z = 1 - \\frac{aP}{R^2 T^2}$"
+      },
+      {
+        "id": "C",
+        "text": "$Z = 1 + \\frac{a}{V_m RT}$"
+      },
+      {
+        "id": "D",
+        "text": "$Z = 1 - \\frac{Pb}{RT}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At low pressure, $b$ is negligible compared to $V_m$, giving $\\left(P + \\frac{a}{V_m^2}\\right)V_m = RT$, so $Z = 1 - \\frac{a}{V_m RT}$. Substituting $V_m \\approx \\frac{RT}{P}$ yields $Z = 1 - \\frac{aP}{R^2 T^2}$."
+  },
+  {
+    "id": "rel-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the virial equation of state $PV_m = RT\\left(1 + \\frac{B}{V_m} + \\frac{C}{V_m^2} + \\dots\\right)$, what is the second virial coefficient $B$ in terms of the van der Waals constants $a$ and $b$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$B = b + \\frac{a}{RT}$"
+      },
+      {
+        "id": "B",
+        "text": "$B = \\frac{a}{Rb}$"
+      },
+      {
+        "id": "C",
+        "text": "$B = b - \\frac{a}{RT}$"
+      },
+      {
+        "id": "D",
+        "text": "$B = \\frac{RT}{a} - b$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Expanding $\\left(1 - \\frac{b}{V_m}\\right)^{-1} = 1 + \\frac{b}{V_m} + \\dots$ in the van der Waals equation gives $PV_m = RT\\left[1 + \\left(b - \\frac{a}{RT}\\right)\\frac{1}{V_m} + \\dots\\right]$, so $B = b - \\frac{a}{RT}$."
+  },
+  {
+    "id": "rel-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the exact expression for the compressibility factor $Z$ of a van der Waals gas at its Boyle temperature $T_B = \\frac{a}{Rb}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$Z = 1 + \\frac{b^2}{V_m(V_m - b)}$"
+      },
+      {
+        "id": "B",
+        "text": "$Z = 1 - \\frac{b^2}{V_m(V_m - b)}$"
+      },
+      {
+        "id": "C",
+        "text": "$Z = 1 + \\frac{b}{V_m - b}$"
+      },
+      {
+        "id": "D",
+        "text": "$Z = 1$"
+      }
+    ],
+    "answer": "A",
+    "solution": "At $T = T_B = \\frac{a}{Rb}$, $Z = \\frac{V_m}{V_m - b} - \\frac{a}{V_m RT_B} = \\frac{V_m}{V_m - b} - \\frac{b}{V_m} = \\frac{V_m^2 - V_m b + b^2}{V_m(V_m - b)} = 1 + \\frac{b^2}{V_m(V_m - b)}$."
+  },
+  {
+    "id": "rel-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Calculate the volume occupied by $2\\text{ moles}$ of a van der Waals gas at $5\\text{ atm}$ and $800\\text{ K}$, given $a = 4.0\\text{ atm L}^2\\text{ mol}^{-2}$, $b = 0.0625\\text{ L mol}^{-1}$, and $R = 0.08\\text{ L atm K}^{-1}\\text{ mol}^{-1}$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$12.8\\text{ L}$"
+      },
+      {
+        "id": "B",
+        "text": "$25.6\\text{ L}$"
+      },
+      {
+        "id": "C",
+        "text": "$32.0\\text{ L}$"
+      },
+      {
+        "id": "D",
+        "text": "$51.2\\text{ L}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "First calculate the Boyle temperature: $T_B = \\frac{a}{Rb} = \\frac{4.0}{0.08 \\times 0.0625} = 800\\text{ K}$. Since the gas is at its Boyle temperature and moderate pressure, it behaves ideally: $V = \\frac{nRT}{P} = \\frac{2 \\times 0.08 \\times 800}{5} = 25.6\\text{ L}$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "escr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which catalyst is used in the transesterification reaction $\\text{RCOOR'} + \\text{R''OH} \\to \\text{RCOOR''} + \\text{R'OH}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{H}^+$ (acid catalyst)"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Na}$ in xylene"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{LiAlH}_4$"
+      },
+      {
+        "id": "D",
+        "text": "Diethyl ether"
+      }
+    ],
+    "answer": "A",
+    "solution": "Transesterification converts an ester $\\text{RCOOR'}$ with an alcohol $\\text{R''OH}$ into a new ester $\\text{RCOOR''}$ and $\\text{R'OH}$ in the presence of an acid catalyst ($\\text{H}^+$)."
+  },
+  {
+    "id": "escr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When an ester $\\text{RCOOR'}$ reacts with a secondary amine $\\text{HN(R'')}_2$, what are the products?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{RCON(R'')}_2 + \\text{R'OH}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{RCOOH} + \\text{R'N(R'')}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{RCH}_2\\text{OH} + \\text{R'OH}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{R–CH(OH)–CO–R} + \\text{NH}_3$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Esters undergo aminolysis with $\\text{HN(R'')}_2$ to form the amide $\\text{RCON(R'')}_2$ and the alcohol $\\text{R'OH}$."
+  },
+  {
+    "id": "escr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How many equivalents of Grignard reagent $\\text{R''MgX}$ react with one mole of an ester $\\text{RCOOR'}$ in diethyl ether (followed by $\\text{H}^+$) to form a $3^\\circ$ alcohol?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1 equivalent"
+      },
+      {
+        "id": "B",
+        "text": "2 equivalents"
+      },
+      {
+        "id": "C",
+        "text": "3 equivalents"
+      },
+      {
+        "id": "D",
+        "text": "4 equivalents"
+      }
+    ],
+    "answer": "B",
+    "solution": "Two equivalents of $\\text{R''MgX}$ react with one mole of $\\text{RCOOR'}$ in diethyl ether, followed by $\\text{H}^+$ workup, to yield the $3^\\circ$ alcohol $\\text{R–C(OH)(R'')}_2$ and $\\text{R'OMgX}$."
+  },
+  {
+    "id": "escr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What are the products obtained when $\\text{MeCOCH}_2\\text{COOC}_2\\text{H}_5$ is reduced with $\\text{LiAlH}_4$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{MeCH(OH)CH}_2\\text{CH}_2\\text{OH} + \\text{C}_2\\text{H}_5\\text{OH}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{MeCOCH}_2\\text{CH}_2\\text{OH} + \\text{C}_2\\text{H}_5\\text{OH}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{MeCH(OH)CH}_2\\text{COOC}_2\\text{H}_5$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{MeCH}_2\\text{CH}_2\\text{CH}_2\\text{OH} + \\text{C}_2\\text{H}_5\\text{OH}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "$\\text{LiAlH}_4$ reduces both the ketone carbonyl and the ester group of $\\text{MeCOCH}_2\\text{COOC}_2\\text{H}_5$, producing the diol $\\text{MeCH(OH)CH}_2\\text{CH}_2\\text{OH}$ and ethanol ($\\text{C}_2\\text{H}_5\\text{OH}$)."
+  },
+  {
+    "id": "escr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When $\\text{R–CO–CH}_2\\text{CO}_2\\text{C}_2\\text{H}_5$ reacts with $\\text{NH}_3$ under heating ($\\Delta$), why does $\\text{NH}_3$ attack the ketone carbonyl first to give $\\text{R–C(NH}_2\\text{)=CH–CO}_2\\text{C}_2\\text{H}_5$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The ketone carbonyl carbon has a higher degree of positive charge than the ester carbonyl carbon."
+      },
+      {
+        "id": "B",
+        "text": "The ester group is sterically blocked by the ethyl group and cannot react with any nucleophile."
+      },
+      {
+        "id": "C",
+        "text": "Ammonia first hydrolyzes the ester to a carboxylic acid, which then decarboxylates."
+      },
+      {
+        "id": "D",
+        "text": "The ketone carbonyl is converted into an enolate by sodium in xylene."
+      }
+    ],
+    "answer": "A",
+    "solution": "Attack of $\\text{NH}_3$ occurs at the ketone carbonyl group first because of the high degree of positive charge on the ketone carbonyl carbon atom compared to the ester carbonyl carbon, followed by dehydration ($-\\text{H}_2\\text{O}$) on heating to yield $\\text{R–C(NH}_2\\text{)=CH–CO}_2\\text{C}_2\\text{H}_5$."
+  },
+  {
+    "id": "escr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the acyloin condensation of $2\\,\\text{RCOOR'}$ with $\\text{Na}$ in xylene, which sequence of mechanistic events leads to the $\\alpha$-hydroxy ketone $\\text{R–CH(OH)–C(=O)–R}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Electron donation by $\\text{Na}$ $\\to$ radical-anion dimerization $\\to$ elimination of $2\\,\\text{OR'}^-$ $\\to$ reduction by $2\\,\\text{Na}$ $\\to$ protonation ($2\\,\\text{H}^+$) and tautomerisation"
+      },
+      {
+        "id": "B",
+        "text": "Nucleophilic attack by xylene $\\to$ loss of $\\text{CO}_2$ $\\to$ hydride transfer from $\\text{Na}$"
+      },
+      {
+        "id": "C",
+        "text": "Protonation of the ester carbonyl $\\to$ aldol addition $\\to$ dehydration"
+      },
+      {
+        "id": "D",
+        "text": "Formation of a Grignard-like sodium reagent $\\to$ elimination of $\\text{R'H}$ $\\to$ hydrolysis"
+      }
+    ],
+    "answer": "A",
+    "solution": "In the acyloin condensation, $\\text{Na}$ donates an electron to each ester to form radical anions, which dimerize. Elimination of $2\\,\\text{OR'}^-$ yields an $\\alpha$-diketone, which is reduced by $2\\,\\text{Na}$ to an enediolate dianion; protonation ($2\\,\\text{H}^+$) and tautomerisation give the $\\alpha$-hydroxy ketone (acyloin)."
+  }
+]

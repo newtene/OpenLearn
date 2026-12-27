@@ -1,0 +1,158 @@
+[
+  {
+    "id": "tge-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "On a $P$-$T$ diagram (with $P$ on the vertical axis and $T$ on the horizontal axis), a ray from the origin to a state $(P, T)$ makes an angle $\\theta$ with the $T$-axis. What does $\\tan\\theta$ represent for $n$ moles of an ideal gas?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{V}{nR}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{nR}{V}$"
+      },
+      {
+        "id": "C",
+        "text": "$nRV$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{P}{V}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "From the ideal gas law $PV = nRT$, dividing both sides by $TV$ gives $\\frac{P}{T} = \\frac{nR}{V}$. Since $\\tan\\theta = \\frac{P}{T}$, the slope of the ray from the origin is $\\frac{nR}{V}$ (inversely proportional to volume $V$)."
+  },
+  {
+    "id": "tge-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A cyclic process $ABC$ has heat exchanges $\\Delta Q_{AB} = -2100R$, $\\Delta Q_{BC} = +1500R$, and $\\Delta Q_{CA} = +840R$. What is the thermal efficiency $\\eta$ of the cycle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{240}{2100} \\times 100\\%$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{240}{2340} \\times 100\\%$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1500}{2340} \\times 100\\%$"
+      },
+      {
+        "id": "D",
+        "text": "$100\\%$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The net work in the cycle is $\\Delta W_{\\text{cycle}} = \\Delta Q_{\\text{net}} = -2100R + 1500R + 840R = 240R$. The heat supplied includes only the positive terms: $\\Delta Q_{\\text{supplied}} = 1500R + 840R = 2340R$. Thus, $\\eta = \\frac{240R}{2340R} \\times 100\\%$."
+  },
+  {
+    "id": "tge-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An ideal gas undergoes a process $PT = \\text{const.}$ from state $A$ to state $B$. What is the polytropic exponent $x$ when this process is written as $PV^x = \\text{const.}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x = 2$"
+      },
+      {
+        "id": "B",
+        "text": "$x = -1$"
+      },
+      {
+        "id": "C",
+        "text": "$x = \\frac{1}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$x = \\frac{3}{2}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Substitute $T = \\frac{PV}{nR}$ into $PT = K$ to get $\\frac{P^2 V}{nR} = K$, so $P^2 V = \\text{const.}$ Taking the square root of both sides yields $PV^{1/2} = \\text{const.}$, giving $x = \\frac{1}{2}$."
+  },
+  {
+    "id": "tge-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An ideal gas expands along a straight line on a $P$-$V$ diagram from $A(V_0, 2P_0)$ to $B(2V_0, P_0)$. At what volume $V$ does the gas reach its maximum temperature?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$V_0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{5V_0}{4}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3V_0}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$2V_0$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The line equation is $P = -\\frac{P_0}{V_0}V + 3P_0$. Substituting $P = \\frac{nRT}{V}$ gives $T = -\\frac{P_0}{nRV_0}V^2 + \\frac{3P_0}{nR}V$. Setting $\\frac{dT}{dV} = -\\frac{2P_0}{nRV_0}V + \\frac{3P_0}{nR} = 0$ yields $V = \\frac{3V_0}{2}$."
+  },
+  {
+    "id": "tge-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two moles of an ideal monoatomic gas undergo a process $PT = \\text{const.}$ as temperature drops from $600\\text{ K}$ to $300\\text{ K}$. What is the heat exchanged $\\Delta Q$ during this process?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-2100R$"
+      },
+      {
+        "id": "B",
+        "text": "$-1500R$"
+      },
+      {
+        "id": "C",
+        "text": "$-900R$"
+      },
+      {
+        "id": "D",
+        "text": "$+2100R$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Since $PT = \\text{const.}$ corresponds to $PV^{1/2} = \\text{const.}$ ($x = \\frac{1}{2}$) and for a monoatomic gas $C_V = \\frac{3R}{2}$, the molar heat capacity is $C = C_V + \\frac{R}{1 - x} = \\frac{3R}{2} + \\frac{R}{1 - 1/2} = \\frac{7R}{2}$. Thus $\\Delta Q = nC\\Delta T = 2 \\times \\frac{7R}{2} \\times (300 - 600) = -2100R$."
+  },
+  {
+    "id": "tge-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "One mole of an ideal gas is taken along a straight-line segment $BC$ on a $P$-$V$ diagram from $B(V_0, 3P_0)$ to $C(2V_0, P_0)$. What is the maximum temperature attained along $BC$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{3P_0 V_0}{R}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{9P_0 V_0}{4R}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{25P_0 V_0}{8R}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{5P_0 V_0}{2R}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The line $BC$ has equation $P = -\\frac{2P_0}{V_0}V + 5P_0$. With $n = 1$, $T = -\\frac{2P_0}{RV_0}V^2 + \\frac{5P_0}{R}V$. Setting $\\frac{dT}{dV} = 0$ gives $V = \\frac{5V_0}{4}$. Substituting back gives $T_{\\max} = -\\frac{2P_0}{RV_0}\\left(\\frac{25V_0^2}{16}\\right) + \\frac{5P_0}{R}\\left(\\frac{5V_0}{4}\\right) = \\frac{25P_0 V_0}{8R}$."
+  }
+]

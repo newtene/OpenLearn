@@ -1,0 +1,158 @@
+[
+  {
+    "id": "sop-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following metal salts of long-chain fatty acids are soluble in water and used for cleaning purposes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only sodium and potassium salts"
+      },
+      {
+        "id": "B",
+        "text": "Only calcium and magnesium salts"
+      },
+      {
+        "id": "C",
+        "text": "Sodium, potassium, and calcium salts"
+      },
+      {
+        "id": "D",
+        "text": "All alkali and alkaline earth metal salts"
+      }
+    ],
+    "answer": "A",
+    "solution": "Only sodium and potassium soaps are soluble in water and are used for cleaning purposes. Calcium and magnesium soaps are insoluble and separate out as scum."
+  },
+  {
+    "id": "sop-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "During the manufacture of soap by saponification, how is the colloidal soap precipitated from the reaction mixture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By fractional distillation"
+      },
+      {
+        "id": "B",
+        "text": "By adding ethanol"
+      },
+      {
+        "id": "C",
+        "text": "By adding sodium chloride ($\\text{NaCl}$)"
+      },
+      {
+        "id": "D",
+        "text": "By adding calcium chloride ($\\text{CaCl}_2$)"
+      }
+    ],
+    "answer": "C",
+    "solution": "After saponification, the soap obtained remains in colloidal form and is precipitated from the solution by adding sodium chloride ($\\text{NaCl}$). Glycerol is then recovered from the remaining solution by fractional distillation."
+  },
+  {
+    "id": "sop-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which pair correctly matches a special soap with the method or additive used to give it its characteristic property?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Floating soap: dissolving soap in ethanol and evaporating excess solvent"
+      },
+      {
+        "id": "B",
+        "text": "Transparent soap: beating tiny air bubbles before hardening"
+      },
+      {
+        "id": "C",
+        "text": "Shaving soap: adding rosin gum to form sodium rosinate for good lather"
+      },
+      {
+        "id": "D",
+        "text": "Toilet soap: adding powdered pumice as a scouring agent"
+      }
+    ],
+    "answer": "C",
+    "solution": "Shaving soaps contain rosin, which forms sodium rosinate that lathers well (along with glycerol to prevent rapid drying). Floating soaps are made by beating tiny air bubbles before hardening, transparent soaps are made by dissolving soap in ethanol and evaporating excess solvent, and powdered pumice is an abrasive used in laundry soaps."
+  },
+  {
+    "id": "sop-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "After removing the precipitated soap from a saponification mixture, how is glycerol recovered from the remaining solution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By adding aqueous $\\text{KOH}$"
+      },
+      {
+        "id": "B",
+        "text": "By fractional distillation"
+      },
+      {
+        "id": "C",
+        "text": "By beating tiny air bubbles into the solution"
+      },
+      {
+        "id": "D",
+        "text": "By adding sodium silicate and borax"
+      }
+    ],
+    "answer": "B",
+    "solution": "After soap is precipitated with $\\text{NaCl}$ and removed, the solution left behind contains glycerol, which is recovered by fractional distillation."
+  },
+  {
+    "id": "sop-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the saponification of $1\\text{ mol}$ of glyceryl ester of stearic acid with aqueous $\\text{NaOH}$, how many moles of $\\text{NaOH}$ are required and how many moles of sodium stearate are formed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1\\text{ mol}$ of $\\text{NaOH}$ and $1\\text{ mol}$ of sodium stearate"
+      },
+      {
+        "id": "B",
+        "text": "$2\\text{ mol}$ of $\\text{NaOH}$ and $2\\text{ mol}$ of sodium stearate"
+      },
+      {
+        "id": "C",
+        "text": "$3\\text{ mol}$ of $\\text{NaOH}$ and $3\\text{ mol}$ of sodium stearate"
+      },
+      {
+        "id": "D",
+        "text": "$3\\text{ mol}$ of $\\text{NaOH}$ and $1\\text{ mol}$ of sodium stearate"
+      }
+    ],
+    "answer": "C",
+    "solution": "The glyceryl ester of stearic acid has three ester linkages, so $1\\text{ mol}$ of the fat reacts with $3\\text{ mol}$ of $\\text{NaOH}$ to produce $3\\text{ mol}$ of sodium stearate ($\\text{C}_{17}\\text{H}_{35}\\text{COONa}$) and $1\\text{ mol}$ of glycerol."
+  },
+  {
+    "id": "sop-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why does sodium stearate fail to cleanse in hard water containing $\\text{CaCl}_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Ca}^{2+}$ ions hydrolyse the soap back into stearic acid and glycerol"
+      },
+      {
+        "id": "B",
+        "text": "$2\\text{ mol}$ of $\\text{C}_{17}\\text{H}_{35}\\text{COONa}$ react with $1\\text{ mol}$ of $\\text{CaCl}_2$ to form insoluble $(\\text{C}_{17}\\text{H}_{35}\\text{COO})_2\\text{Ca}$ scum"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Cl}^-$ ions precipitate sodium as insoluble $\\text{NaCl}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Ca}^{2+}$ ions convert sodium stearate into a colloidal gel that floats on water"
+      }
+    ],
+    "answer": "B",
+    "solution": "Hard water contains $\\text{Ca}^{2+}$ and $\\text{Mg}^{2+}$ ions. According to $2\\text{C}_{17}\\text{H}_{35}\\text{COONa} + \\text{CaCl}_2 \\longrightarrow 2\\text{NaCl} + (\\text{C}_{17}\\text{H}_{35}\\text{COO})_2\\text{Ca}$, soluble sodium stearate reacts with $\\text{CaCl}_2$ to form insoluble calcium stearate, which separates as scum and is useless as a cleansing agent."
+  }
+]

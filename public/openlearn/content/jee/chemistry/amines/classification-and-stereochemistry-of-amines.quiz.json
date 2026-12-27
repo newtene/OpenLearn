@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cls-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Amines are defined as derivatives of which parent molecule in which one or more hydrogen atoms are replaced by alkyl groups?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Methane ($\\text{CH}_4$)"
+      },
+      {
+        "id": "B",
+        "text": "Ammonia ($\\text{NH}_3$)"
+      },
+      {
+        "id": "C",
+        "text": "Nitric acid ($\\text{HNO}_3$)"
+      },
+      {
+        "id": "D",
+        "text": "Hydrazine ($\\text{N}_2\\text{H}_4$)"
+      }
+    ],
+    "answer": "B",
+    "solution": "Amines are derivatives of ammonia ($\\text{NH}_3$) in which one, two, or three hydrogen atoms are replaced by alkyl group(s), giving primary ($\\text{RNH}_2$), secondary ($\\text{R}_2\\text{NH}$), and tertiary ($\\text{R}_3\\text{N}$) amines."
+  },
+  {
+    "id": "cls-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the general molecular formula for saturated acyclic primary, secondary, and tertiary aliphatic amines?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{C}_n\\text{H}_{2n+1}\\text{N}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{C}_n\\text{H}_{2n+2}\\text{N}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{C}_n\\text{H}_{2n+3}\\text{N}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{C}_n\\text{H}_{2n-1}\\text{N}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Replacing $1$, $2$, or $3$ hydrogens of $\\text{NH}_3$ with saturated alkyl groups containing a total of $n$ carbons always yields the general formula $\\text{C}_n\\text{H}_{2n+3}\\text{N}$."
+  },
+  {
+    "id": "cls-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How is the amine $(\\text{CH}_3)_3\\text{C}-\\text{NH}_2$ classified?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Primary ($1^\\circ$) amine"
+      },
+      {
+        "id": "B",
+        "text": "Secondary ($2^\\circ$) amine"
+      },
+      {
+        "id": "C",
+        "text": "Tertiary ($3^\\circ$) amine"
+      },
+      {
+        "id": "D",
+        "text": "Quaternary ammonium salt"
+      }
+    ],
+    "answer": "A",
+    "solution": "Amine classification depends on the number of alkyl groups attached directly to the nitrogen atom. In $(\\text{CH}_3)_3\\text{C}-\\text{NH}_2$, nitrogen is attached to only $1$ alkyl group ($-\\text{C}(\\text{CH}_3)_3$) and $2$ hydrogen atoms, so it is a primary ($1^\\circ$) amine."
+  },
+  {
+    "id": "cls-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following is a secondary ($2^\\circ$) amine with the molecular formula $\\text{C}_3\\text{H}_9\\text{N}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{NH}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$(\\text{CH}_3)_3\\text{N}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CH}_3\\text{NHCH}_2\\text{CH}_3$"
+      },
+      {
+        "id": "D",
+        "text": "$(\\text{CH}_3)_2\\text{CHNH}_2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "A secondary ($2^\\circ$) amine has the general structure $\\text{R}_2\\text{NH}$ with two alkyl groups attached to nitrogen. $\\text{CH}_3\\text{NHCH}_2\\text{CH}_3$ has a methyl group, an ethyl group, and one hydrogen on nitrogen, and its formula is $\\text{C}_3\\text{H}_9\\text{N}$."
+  },
+  {
+    "id": "cls-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why can an amine with a chiral nitrogen atom (such as $\\text{R}_1\\text{R}_2\\text{R}_3\\text{N}$ with three different alkyl groups) NOT be resolved into separate enantiomeric forms?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The nitrogen atom is $sp$ hybridized and linear."
+      },
+      {
+        "id": "B",
+        "text": "One enantiomeric form rapidly converts into the other by pyramidal inversion."
+      },
+      {
+        "id": "C",
+        "text": "The lone pair on nitrogen is permanently delocalized into the alkyl groups."
+      },
+      {
+        "id": "D",
+        "text": "Tertiary amines spontaneously lose an alkyl group to become achiral secondary amines."
+      }
+    ],
+    "answer": "B",
+    "solution": "Amines can have a chiral nitrogen atom, but they cannot be resolved into enantiomeric forms because of rapid inversion (pyramidal inversion) of one enantiomeric form into the other."
+  },
+  {
+    "id": "cls-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "How many hydrogen atoms are present in a saturated acyclic tertiary amine that contains $5$ carbon atoms ($n = 5$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$11$"
+      },
+      {
+        "id": "B",
+        "text": "$12$"
+      },
+      {
+        "id": "C",
+        "text": "$13$"
+      },
+      {
+        "id": "D",
+        "text": "$15$"
+      }
+    ],
+    "answer": "C",
+    "solution": "All saturated acyclic amines ($1^\\circ$, $2^\\circ$, and $3^\\circ$) follow the general formula $\\text{C}_n\\text{H}_{2n+3}\\text{N}$. Substituting $n = 5$ gives $2(5) + 3 = 13$ hydrogen atoms, corresponding to $\\text{C}_5\\text{H}_{13}\\text{N}$."
+  }
+]

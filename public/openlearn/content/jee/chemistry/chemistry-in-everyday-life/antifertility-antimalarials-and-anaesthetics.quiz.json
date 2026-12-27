@@ -1,0 +1,158 @@
+[
+  {
+    "id": "afa-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which hormone in birth control pills is responsible for suppressing ovulation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Progesterone"
+      },
+      {
+        "id": "B",
+        "text": "Quinine"
+      },
+      {
+        "id": "C",
+        "text": "Procain"
+      },
+      {
+        "id": "D",
+        "text": "Chloroform"
+      }
+    ],
+    "answer": "A",
+    "solution": "Birth control pills contain synthetic estrogen and progesterone derivatives, and progesterone is the hormone known to suppress ovulation."
+  },
+  {
+    "id": "afa-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is an antimalarial drug used to bring down body temperature during malarial fever?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Norethindrone"
+      },
+      {
+        "id": "B",
+        "text": "Chloroquine"
+      },
+      {
+        "id": "C",
+        "text": "Oxylocain"
+      },
+      {
+        "id": "D",
+        "text": "Cyclopropane"
+      }
+    ],
+    "answer": "B",
+    "solution": "Quinine, chloroquine, paraquine, and primaquine are antimalarial drugs used to lower body temperature during malarial fever."
+  },
+  {
+    "id": "afa-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In birth control pills, norethindrone is combined with which synthetic estrogen derivative?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Primaquine"
+      },
+      {
+        "id": "B",
+        "text": "Sodium pentothal"
+      },
+      {
+        "id": "C",
+        "text": "Ethynylestradiol (novestrol)"
+      },
+      {
+        "id": "D",
+        "text": "Ethyl chloride"
+      }
+    ],
+    "answer": "C",
+    "solution": "Norethindrone is a synthetic progesterone derivative, and ethynylestradiol (novestrol) is the synthetic estrogen derivative combined with it in birth control pills."
+  },
+  {
+    "id": "afa-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which pair consists entirely of gaseous general anaesthetics?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nitrous oxide and cyclopropane"
+      },
+      {
+        "id": "B",
+        "text": "Chloroform and divinyl ether"
+      },
+      {
+        "id": "C",
+        "text": "Sodium pentothal and ethylene"
+      },
+      {
+        "id": "D",
+        "text": "Ethyl chloride and procain"
+      }
+    ],
+    "answer": "A",
+    "solution": "Gaseous general anaesthetics include nitrous oxide, ethylene, and cyclopropane. Chloroform, divinyl ether, and sodium pentothal are liquid general anaesthetics."
+  },
+  {
+    "id": "afa-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Match each local anaesthetic to its correct delivery form: (1) Oxylocain, (2) Ethyl chloride, (3) Procain.",
+    "options": [
+      {
+        "id": "A",
+        "text": "(1) Spray, (2) Jelly, (3) Injection"
+      },
+      {
+        "id": "B",
+        "text": "(1) Jelly, (2) Spray, (3) Injection"
+      },
+      {
+        "id": "C",
+        "text": "(1) Injection, (2) Spray, (3) Jelly"
+      },
+      {
+        "id": "D",
+        "text": "(1) Jelly, (2) Injection, (3) Spray"
+      }
+    ],
+    "answer": "B",
+    "solution": "Local anaesthetics are used in specific forms: oxylocain as a jelly, ethyl chloride as a spray, and procain as an injection."
+  },
+  {
+    "id": "afa-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly distinguishes general anaesthetics from local anaesthetics and identifies a liquid general anaesthetic?",
+    "options": [
+      {
+        "id": "A",
+        "text": "General anaesthetics numb only a small body portion for minor operations; divinyl ether is an example."
+      },
+      {
+        "id": "B",
+        "text": "General anaesthetics produce unconsciousness for major surgical operations; sodium pentothal is a liquid example."
+      },
+      {
+        "id": "C",
+        "text": "Local anaesthetics produce unconsciousness for major operations; oxylocain is a liquid example."
+      },
+      {
+        "id": "D",
+        "text": "General anaesthetics produce unconsciousness for major operations; ethyl chloride is a liquid example."
+      }
+    ],
+    "answer": "B",
+    "solution": "General anaesthetics produce unconsciousness and are used during major surgical operations; liquid examples include chloroform, divinyl ether, and sodium pentothal. Local anaesthetics numb only a small portion of the body for minor operations."
+  }
+]

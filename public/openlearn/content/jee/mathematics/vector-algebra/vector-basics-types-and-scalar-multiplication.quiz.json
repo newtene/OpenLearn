@@ -1,0 +1,158 @@
+[
+  {
+    "id": "vtb-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following physical quantities has both magnitude and direction, yet is NOT a vector quantity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Momentum"
+      },
+      {
+        "id": "B",
+        "text": "Velocity"
+      },
+      {
+        "id": "C",
+        "text": "Finite rotation of a rigid body"
+      },
+      {
+        "id": "D",
+        "text": "Force"
+      }
+    ],
+    "answer": "C",
+    "solution": "A quantity is a vector only if it has both magnitude and direction AND obeys the vector law of addition. Rotations of a rigid body through finite angles have magnitude and direction, but do not satisfy the law of vector addition, so they are not vectors."
+  },
+  {
+    "id": "vtb-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In 3D space, what is the number of distinct unit vectors perpendicular to a given plane?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$4$"
+      },
+      {
+        "id": "D",
+        "text": "Infinitely many"
+      }
+    ],
+    "answer": "B",
+    "solution": "There are exactly $2$ distinct unit vectors in space perpendicular to a given plane: one pointing upward ($\\hat{n}$) and one pointing downward ($-\\hat{n}$)."
+  },
+  {
+    "id": "vtb-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the unit vector along $\\vec{A} = 3\\hat{i} + 4\\hat{j} - 5\\hat{k}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{3\\hat{i} + 4\\hat{j} - 5\\hat{k}}{5\\sqrt{2}}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{3\\hat{i} + 4\\hat{j} - 5\\hat{k}}{50}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3\\hat{i} + 4\\hat{j} - 5\\hat{k}}{12}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{3\\hat{i} + 4\\hat{j} + 5\\hat{k}}{5\\sqrt{2}}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "First compute the magnitude: $|\\vec{A}| = \\sqrt{3^2 + 4^2 + (-5)^2} = \\sqrt{9 + 16 + 25} = \\sqrt{50} = 5\\sqrt{2}$. Dividing $\\vec{A}$ by $|\\vec{A}|$ gives $\\hat{A} = \\frac{3\\hat{i} + 4\\hat{j} - 5\\hat{k}}{5\\sqrt{2}}$."
+  },
+  {
+    "id": "vtb-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A vector $\\vec{B}$ has magnitude $3$ and is in the direction of $3\\hat{i} + 4\\hat{j} + 5\\hat{k}$. Which of the following represents $\\vec{B}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3(3\\hat{i} + 4\\hat{j} + 5\\hat{k})$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{3\\hat{i} + 4\\hat{j} + 5\\hat{k}}{5\\sqrt{2}}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3(3\\hat{i} + 4\\hat{j} + 5\\hat{k})}{5\\sqrt{2}}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{3(3\\hat{i} + 4\\hat{j} + 5\\hat{k})}{50}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The unit vector in the direction of $3\\hat{i} + 4\\hat{j} + 5\\hat{k}$ is $\\frac{3\\hat{i} + 4\\hat{j} + 5\\hat{k}}{\\sqrt{3^2 + 4^2 + 5^2}} = \\frac{3\\hat{i} + 4\\hat{j} + 5\\hat{k}}{5\\sqrt{2}}$. Multiplying by the required magnitude $3$ gives $\\vec{B} = \\frac{3(3\\hat{i} + 4\\hat{j} + 5\\hat{k})}{5\\sqrt{2}}$."
+  },
+  {
+    "id": "vtb-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following statements is ALWAYS true in 3D space?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The number of distinct unit vectors perpendicular to a given line is $2$."
+      },
+      {
+        "id": "B",
+        "text": "Any three free vectors are always coplanar."
+      },
+      {
+        "id": "C",
+        "text": "Any two free vectors are always coplanar."
+      },
+      {
+        "id": "D",
+        "text": "A force in rotational motion is a free vector."
+      }
+    ],
+    "answer": "C",
+    "solution": "Two free vectors are always coplanar because they can be translated parallel to themselves to share a common initial point, and any two lines through a point lie in a single plane. Option A is false (there are infinitely many unit vectors perpendicular to a line in space), Option B is false (three vectors need not be coplanar), and Option D is false (force in rotational motion is a localized vector because changing its line of action changes torque)."
+  },
+  {
+    "id": "vtb-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $\\vec{A} = a\\hat{i} + (b + c)\\hat{j} + c\\hat{k}$ is a non-zero vector, what is the unit vector along $\\vec{A}$, and for which condition on $a, b, c$ does it fail to exist?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{a\\hat{i} + (b+c)\\hat{j} + c\\hat{k}}{\\sqrt{a^2 + (b+c)^2 + c^2}}$; fails when $a = b = c = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{a\\hat{i} + (b+c)\\hat{j} + c\\hat{k}}{a^2 + (b+c)^2 + c^2}$; fails when $a + b + c = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{a\\hat{i} + (b+c)\\hat{j} + c\\hat{k}}{\\sqrt{a^2 + b^2 + c^2}}$; fails when $a = b = c = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{a\\hat{i} + (b+c)\\hat{j} + c\\hat{k}}{\\sqrt{a^2 + (b+c)^2 + c^2}}$; fails when $b + c = 0$ only"
+      }
+    ],
+    "answer": "A",
+    "solution": "The magnitude of $\\vec{A}$ is $|\\vec{A}| = \\sqrt{a^2 + (b+c)^2 + c^2}$, so $\\hat{A} = \\frac{a\\hat{i} + (b+c)\\hat{j} + c\\hat{k}}{\\sqrt{a^2 + (b+c)^2 + c^2}}$. This unit vector fails to exist only when $|\\vec{A}| = 0$, which requires $a = 0$, $b + c = 0$, and $c = 0$, i.e., $a = b = c = 0$."
+  }
+]

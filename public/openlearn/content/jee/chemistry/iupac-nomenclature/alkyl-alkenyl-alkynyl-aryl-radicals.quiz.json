@@ -1,0 +1,158 @@
+[
+  {
+    "id": "radc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which structural feature defines an **iso** alkyl group?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A straight carbon chain with the free bond at the terminal carbon"
+      },
+      {
+        "id": "B",
+        "text": "One methyl group attached to the second-last carbon atom"
+      },
+      {
+        "id": "C",
+        "text": "Two methyl groups attached to the second-last carbon atom"
+      },
+      {
+        "id": "D",
+        "text": "Three alkyl groups attached to the carbon bearing the free bond"
+      }
+    ],
+    "answer": "B",
+    "solution": "An **iso** group has one methyl ($-CH_3$) group attached to the second-last carbon atom, represented by $CH_3-CH(CH_3)-$. A straight chain with a terminal free bond is **normal ($n$-)**, two methyls on the second-last carbon is **neo-**, and three alkyl groups on the free-bond carbon is **tertiary ($tert$-)**."
+  },
+  {
+    "id": "radc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the common name of the $2$-propenyl radical, $-CH_2-CH=CH_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vinyl"
+      },
+      {
+        "id": "B",
+        "text": "Isopropenyl"
+      },
+      {
+        "id": "C",
+        "text": "Allyl"
+      },
+      {
+        "id": "D",
+        "text": "Propargyl"
+      }
+    ],
+    "answer": "C",
+    "solution": "Removing one hydrogen from the $-CH_3$ group of propene ($CH_3-CH=CH_2$) gives $-CH_2-CH=CH_2$, whose IUPAC name is **2-propenyl** and common name is **allyl**. Vinyl is $CH_2=CH-$, isopropenyl is $CH_2=C(CH_3)-$, and propargyl is $-CH_2-C \\equiv CH$."
+  },
+  {
+    "id": "radc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following five-carbon radicals is also known as **$tert$-amyl**?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$CH_3-C(CH_3)_2-CH_2-$"
+      },
+      {
+        "id": "B",
+        "text": "$CH_3-CH_2-C(CH_3)_2-$"
+      },
+      {
+        "id": "C",
+        "text": "$CH_3-CH_2-CH_2-CH(CH_3)-$"
+      },
+      {
+        "id": "D",
+        "text": "$CH_3-CH(CH_3)-CH_2-CH_2-$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Pentyl is also called the **amyl** group. In $CH_3-CH_2-C(CH_3)_2-$, three alkyl groups (one ethyl and two methyls) are attached to the carbon bearing the free bond, making it **$tert$-pentyl** ($1,1$-dimethylpropyl) or **$tert$-amyl**. Option A is neopentyl, C is active $sec$-pentyl, and D is isopentyl."
+  },
+  {
+    "id": "radc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which pair correctly matches the radical formula with its name?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$CH_3-C \\equiv C-$ : Propargyl"
+      },
+      {
+        "id": "B",
+        "text": "$-C_6H_4-$ : Phenyl"
+      },
+      {
+        "id": "C",
+        "text": "$C_6H_5-CH=$ : Benzylidene"
+      },
+      {
+        "id": "D",
+        "text": "$CH_3-CH=CH-$ : Isopropenyl"
+      }
+    ],
+    "answer": "C",
+    "solution": "Removing two hydrogens from the methyl side chain of toluene gives the bivalent radical $C_6H_5-CH=$, called **benzal** or **benzylidene**. $CH_3-C \\equiv C-$ is $1$-propynyl (not propargyl), $-C_6H_4-$ is phenylene (not phenyl), and $CH_3-CH=CH-$ is $1$-propenyl (not isopropenyl)."
+  },
+  {
+    "id": "radc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Among the pentyl radicals derived from $n$-pentane and isopentane, which one is **not** optically active when attached to a substituent $-X$ (where $X$ differs from all attached carbon groups)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$CH_3-CH_2-CH_2-CH(CH_3)-$"
+      },
+      {
+        "id": "B",
+        "text": "$CH_3-CH(CH_3)-CH(CH_3)-$"
+      },
+      {
+        "id": "C",
+        "text": "$-CH_2-CH(CH_3)-CH_2-CH_3$"
+      },
+      {
+        "id": "D",
+        "text": "$CH_3-CH_2-CH(CH_2-CH_3)-$"
+      }
+    ],
+    "answer": "D",
+    "solution": "A radical becomes optically active when all four valencies of a carbon atom are attached to four different atoms or groups. In $CH_3-CH_2-CH(CH_2-CH_3)-$ ($sec$-pentyl / $1$-ethylpropyl), the carbon bearing the free bond is attached to two identical ethyl ($-CH_2CH_3$) groups, so it lacks four different groups. Options A (active $sec$-pentyl), B (active isopentyl), and C (active amyl) each contain a carbon with four different groups."
+  },
+  {
+    "id": "radc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "How are **benzyl alcohol** and **$p$-tolyl** related to toluene ($C_6H_5-CH_3$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both are formed by removing a hydrogen from the $-CH_3$ group of toluene"
+      },
+      {
+        "id": "B",
+        "text": "Benzyl alcohol has $-OH$ on the side-chain carbon ($C_6H_5-CH_2-OH$), whereas $p$-tolyl has the free bond at carbon 4 of the benzene ring"
+      },
+      {
+        "id": "C",
+        "text": "Benzyl alcohol has $-OH$ directly on the benzene ring, whereas $p$-tolyl has the free bond on the $-CH_3$ group"
+      },
+      {
+        "id": "D",
+        "text": "Both are bivalent radicals derived from benzene"
+      }
+    ],
+    "answer": "B",
+    "solution": "**Benzyl** ($C_6H_5-CH_2-$) is formed by removing one hydrogen from the $-CH_3$ side chain of toluene, so attaching $-OH$ gives **benzyl alcohol** ($C_6H_5-CH_2-OH$, IUPAC name phenylmethanol). In contrast, **$p$-tolyl** is formed by removing a hydrogen directly from the benzene ring at the para ($1,4$-) position relative to the intact $-CH_3$ group."
+  }
+]

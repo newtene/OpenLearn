@@ -1,0 +1,158 @@
+[
+  {
+    "id": "fod-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following food additive categories is the ONLY one that has nutritive value?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Antioxidants"
+      },
+      {
+        "id": "B",
+        "text": "Nutritional supplements (minerals, vitamins, and amino acids)"
+      },
+      {
+        "id": "C",
+        "text": "Fat emulsifiers and stabilising agents"
+      },
+      {
+        "id": "D",
+        "text": "Flour improvers (antistaling agents and bleaches)"
+      }
+    ],
+    "answer": "B",
+    "solution": "Among the seven main categories of food additives, only category 7 (nutritional supplements such as minerals, vitamins, and amino acids) has nutritive value. Categories 1 through 6 are added either to increase the shelf life of stored food or for cosmetic purposes."
+  },
+  {
+    "id": "fod-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which artificial sweetening agent is chemically ortho-sulphobenzimide and was discovered in 1879?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aspartame"
+      },
+      {
+        "id": "B",
+        "text": "Sucralose"
+      },
+      {
+        "id": "C",
+        "text": "Saccharin"
+      },
+      {
+        "id": "D",
+        "text": "Alitame"
+      }
+    ],
+    "answer": "C",
+    "solution": "Ortho-sulphobenzimide, also called saccharin, is the first popular artificial sweetening agent. It was discovered in 1879 and is about $550$ times as sweet as cane sugar."
+  },
+  {
+    "id": "fod-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is the use of aspartame limited to cold foods and soft drinks?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is insoluble in hot water"
+      },
+      {
+        "id": "B",
+        "text": "It is unstable at cooking temperature"
+      },
+      {
+        "id": "C",
+        "text": "It is excreted unchanged in urine only when chilled"
+      },
+      {
+        "id": "D",
+        "text": "It has too high a potency to control sweetness in cold drinks"
+      }
+    ],
+    "answer": "B",
+    "solution": "Aspartame is the methyl ester of a dipeptide formed from aspartic acid and phenylalanine. Its use is limited to cold foods and soft drinks because it is unstable at cooking temperature."
+  },
+  {
+    "id": "fod-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement correctly describes sucralose?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is a trichloro derivative of sucrose that is stable at cooking temperature and provides zero calories"
+      },
+      {
+        "id": "B",
+        "text": "It is a dipeptide derivative that decomposes on heating"
+      },
+      {
+        "id": "C",
+        "text": "It is about $100$ times sweeter than cane sugar and is limited to soft drinks"
+      },
+      {
+        "id": "D",
+        "text": "It is ortho-sulphobenzimide and is $550$ times sweeter than cane sugar"
+      }
+    ],
+    "answer": "A",
+    "solution": "Sucralose is a trichloro derivative of sucrose. Its appearance and taste are like sugar, it is stable at cooking temperature, and it does not provide calories."
+  },
+  {
+    "id": "fod-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A diabetic patient needs $27.5\\text{ g}$ of cane sugar sweetness in a beverage. Using saccharin ($R \\approx 550$) instead of aspartame ($R \\approx 100$), what masses of saccharin and aspartame respectively would provide this sweetness?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$50\\text{ mg}$ of saccharin or $275\\text{ mg}$ of aspartame"
+      },
+      {
+        "id": "B",
+        "text": "$275\\text{ mg}$ of saccharin or $50\\text{ mg}$ of aspartame"
+      },
+      {
+        "id": "C",
+        "text": "$50\\text{ mg}$ of saccharin or $550\\text{ mg}$ of aspartame"
+      },
+      {
+        "id": "D",
+        "text": "$100\\text{ mg}$ of saccharin or $275\\text{ mg}$ of aspartame"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $m_{\\text{sweetener}} = \\frac{m_{\\text{eq}}}{R}$ with $m_{\\text{eq}} = 27.5\\text{ g} = 27500\\text{ mg}$: for saccharin, $\\frac{27500\\text{ mg}}{550} = 50\\text{ mg}$; for aspartame, $\\frac{27500\\text{ mg}}{100} = 275\\text{ mg}$."
+  },
+  {
+    "id": "fod-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which comparison between aspartame and alitame is accurate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alitame is less stable than aspartame, making it unsuitable for any food"
+      },
+      {
+        "id": "B",
+        "text": "Alitame is more stable than aspartame, but controlling the sweetness of food is difficult when using it"
+      },
+      {
+        "id": "C",
+        "text": "Aspartame is a trichloro derivative of sucrose, whereas alitame is ortho-sulphobenzimide"
+      },
+      {
+        "id": "D",
+        "text": "Both aspartame and alitame are excreted unchanged in urine and are $550$ times sweeter than cane sugar"
+      }
+    ],
+    "answer": "B",
+    "solution": "Alitame is a high-potency sweetener. Although it is more stable than aspartame, the control of sweetness of food is difficult while using it."
+  }
+]

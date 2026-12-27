@@ -1,0 +1,158 @@
+[
+  {
+    "id": "elc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why are d-block elements called 'transition elements'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They exist only in transitional radioactive states"
+      },
+      {
+        "id": "B",
+        "text": "They sit between the s-block and p-block and show a transition from ionic metallic behavior to covalent non-metallic behavior"
+      },
+      {
+        "id": "C",
+        "text": "Their electrons continuously jump between s and p orbitals at room temperature"
+      },
+      {
+        "id": "D",
+        "text": "They are all gases that transition into liquids under pressure"
+      }
+    ],
+    "answer": "B",
+    "solution": "Transition elements occupy the region between the s-block and p-block in the periodic table and show a transition from the highly metallic, ionic-compound-forming s-block elements to the non-metallic, covalent-compound-forming p-block elements."
+  },
+  {
+    "id": "elc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is the general outer electronic configuration of d-block elements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(n-1)d^{1-10} ns^{1-2}$"
+      },
+      {
+        "id": "B",
+        "text": "$(n-2)d^{1-10} ns^{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$nd^{1-10} ns^{1-2}$"
+      },
+      {
+        "id": "D",
+        "text": "$(n-1)d^{1-5} np^{1-6}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In d-block elements, the incoming electrons enter the penultimate $(n-1)d$ subshell while the outermost shell is $ns$, giving the general configuration $(n-1)d^{1-10} ns^{1-2}$ (with Pd as a notable $4d^{10} 5s^0$ exception)."
+  },
+  {
+    "id": "elc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement correctly explains why Zn, Cd, and Hg are NOT considered transition elements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are poor conductors of heat and electricity"
+      },
+      {
+        "id": "B",
+        "text": "They have $d^0$ configuration in their ground state"
+      },
+      {
+        "id": "C",
+        "text": "They have a completely filled $d^{10}$ configuration in their ground state as well as in their chemically significant $+2$ oxidation state"
+      },
+      {
+        "id": "D",
+        "text": "They belong to the p-block rather than the d-block"
+      }
+    ],
+    "answer": "C",
+    "solution": "Transition elements typically have an incompletely filled d-level. Zn, Cd, and Hg have a $d^{10}$ configuration in both their neutral ground state and their $+2$ oxidation state, so they are d-block elements but not transition elements."
+  },
+  {
+    "id": "elc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following elements has zero electrons in its outermost $s$ orbital in its ground state?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Platinum (Pt, $Z = 78$)"
+      },
+      {
+        "id": "B",
+        "text": "Palladium (Pd, $Z = 46$)"
+      },
+      {
+        "id": "C",
+        "text": "Nickel (Ni, $Z = 28$)"
+      },
+      {
+        "id": "D",
+        "text": "Rhodium (Rh, $Z = 45$)"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the 4d series, Palladium (Pd, $Z = 46$) has the exceptional ground-state configuration $4d^{10} 5s^0$, whereas Ni is $3d^8 4s^2$, Rh is $4d^8 5s^1$, and Pt is $5d^9 6s^1$."
+  },
+  {
+    "id": "elc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which set correctly lists the outer electronic configurations of $\\text{Cr}^+$, $\\text{Fe}^{3+}$, and $\\text{Cu}^{2+}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3d^4 4s^1$, $3d^5$, $3d^9$"
+      },
+      {
+        "id": "B",
+        "text": "$3d^5$, $3d^6$, $3d^8 4s^1$"
+      },
+      {
+        "id": "C",
+        "text": "$3d^5$, $3d^5$, $3d^9$"
+      },
+      {
+        "id": "D",
+        "text": "$3d^5$, $3d^3 4s^2$, $3d^{10}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Electrons are always removed from the $4s$ orbital before $3d$. Neutral Cr is $3d^5 4s^1$, so $\\text{Cr}^+$ is $3d^5$. Neutral Fe is $3d^6 4s^2$, so $\\text{Fe}^{3+}$ loses two $4s$ electrons and one $3d$ electron to give $3d^5$. Neutral Cu is $3d^{10} 4s^1$, so $\\text{Cu}^{2+}$ loses one $4s$ electron and one $3d$ electron to give $3d^9$."
+  },
+  {
+    "id": "elc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "How many elements in the 4d series (Y to Cd) show an exception to the regular $ns^2$ occupancy (i.e., do NOT have $5s^2$ in their ground state)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2"
+      },
+      {
+        "id": "B",
+        "text": "4"
+      },
+      {
+        "id": "C",
+        "text": "6"
+      },
+      {
+        "id": "D",
+        "text": "8"
+      }
+    ],
+    "answer": "C",
+    "solution": "In the 4d series (Y 39 to Cd 48), six elements do not have $5s^2$: Nb ($4d^4 5s^1$), Mo ($4d^5 5s^1$), Ru ($4d^7 5s^1$), Rh ($4d^8 5s^1$), Pd ($4d^{10} 5s^0$), and Ag ($4d^{10} 5s^1$). Only Y, Zr, Tc, and Cd have $5s^2$."
+  }
+]

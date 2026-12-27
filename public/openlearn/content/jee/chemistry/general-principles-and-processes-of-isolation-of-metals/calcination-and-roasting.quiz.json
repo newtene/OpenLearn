@@ -1,0 +1,158 @@
+[
+  {
+    "id": "car-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Calcination is carried out by heating the concentrated ore:",
+    "options": [
+      {
+        "id": "A",
+        "text": "In the absence of air, below its melting point"
+      },
+      {
+        "id": "B",
+        "text": "In an excess of air, above its melting point"
+      },
+      {
+        "id": "C",
+        "text": "In an excess of air, below its melting point"
+      },
+      {
+        "id": "D",
+        "text": "With coke and flux, above its melting point"
+      }
+    ],
+    "answer": "A",
+    "solution": "Calcination is the process of heating an ore generally in the absence of air at a temperature below its melting point to expel water from a hydrated oxide or $\\text{CO}_2$ from a carbonate."
+  },
+  {
+    "id": "car-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which type of ore is typically converted to its oxide by roasting in a reverberatory furnace?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carbonate ores"
+      },
+      {
+        "id": "B",
+        "text": "Hydrated oxide ores"
+      },
+      {
+        "id": "C",
+        "text": "Sulphide ores"
+      },
+      {
+        "id": "D",
+        "text": "Nitrate ores"
+      }
+    ],
+    "answer": "C",
+    "solution": "Roasting is used for sulphide ores (such as $\\text{ZnS}$, $\\text{PbS}$, $\\text{Cu}_2\\text{S}$, and $\\text{FeS}_2$), which are heated in an excess of air in a reverberatory furnace below their fusion temperature to remove excess sulphur as $\\text{SO}_2$."
+  },
+  {
+    "id": "car-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following is NOT an advantage of calcination?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Moisture is removed"
+      },
+      {
+        "id": "B",
+        "text": "Organic matter is destroyed"
+      },
+      {
+        "id": "C",
+        "text": "The metal ore becomes porous and easily workable"
+      },
+      {
+        "id": "D",
+        "text": "Arsenic and antimony impurities are removed as volatile oxides by oxidation"
+      }
+    ],
+    "answer": "D",
+    "solution": "Removal of arsenic and antimony impurities as volatile oxides ($\\text{As}_2\\text{O}_3$ and $\\text{Sb}_2\\text{O}_3$) by oxidation is an advantage of roasting, not calcination. Calcination removes moisture, destroys organic matter, converts hydroxides and carbonates to oxides, and makes the ore porous."
+  },
+  {
+    "id": "car-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When zinc blende ($\\text{ZnS}$) is roasted in an excess of air, which products can be formed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{ZnO}$ and $\\text{CO}_2$ only"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{ZnO}$, $\\text{ZnSO}_4$, and $\\text{SO}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{ZnCO}_3$ and $\\text{SO}_2$"
+      },
+      {
+        "id": "D",
+        "text": "Pure $\\text{Zn}$ metal and $\\text{SO}_2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "During roasting of $\\text{ZnS}$, the primary reaction $2\\text{ZnS} + 3\\text{O}_2 \\rightarrow 2\\text{ZnO} + 2\\text{SO}_2$ forms $\\text{ZnO}$ and $\\text{SO}_2$, while the parallel reaction $\\text{ZnS} + 2\\text{O}_2 \\rightarrow \\text{ZnSO}_4$ also forms zinc sulphate."
+  },
+  {
+    "id": "car-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "How many moles of $\\text{O}_2$ are required for the complete roasting of $2\\text{ mol}$ of iron pyrites ($\\text{FeS}_2$) according to the equation $4\\text{FeS}_2 + 11\\text{O}_2 \\rightarrow 2\\text{Fe}_2\\text{O}_3 + 8\\text{SO}_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2.75\\text{ mol}$"
+      },
+      {
+        "id": "B",
+        "text": "$5.5\\text{ mol}$"
+      },
+      {
+        "id": "C",
+        "text": "$11\\text{ mol}$"
+      },
+      {
+        "id": "D",
+        "text": "$4\\text{ mol}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "From the balanced equation $4\\text{FeS}_2 + 11\\text{O}_2 \\rightarrow 2\\text{Fe}_2\\text{O}_3 + 8\\text{SO}_2$, $4\\text{ mol}$ of $\\text{FeS}_2$ require $11\\text{ mol}$ of $\\text{O}_2$. Therefore, $2\\text{ mol}$ of $\\text{FeS}_2$ require $$\\frac{11}{4} \\times 2 = 5.5\\text{ mol}$$ of $\\text{O}_2$."
+  },
+  {
+    "id": "car-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement accurately captures the fundamental chemical distinction between roasting and calcination?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Roasting involves no major chemical change, whereas calcination involves oxidation and chlorination"
+      },
+      {
+        "id": "B",
+        "text": "Roasting involves definite chemical changes like oxidation and chlorination, whereas calcination involves no major chemical changes"
+      },
+      {
+        "id": "C",
+        "text": "Both roasting and calcination are carried out above the fusion temperature to ensure complete oxidation"
+      },
+      {
+        "id": "D",
+        "text": "Calcination removes sulphur as $\\text{SO}_2$, whereas roasting removes carbonate as $\\text{CO}_2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In roasting, definite chemical changes such as oxidation and chlorination take place in an excess of air. In calcination, no major chemical changes occur; heat is simply applied in the absence of air to expel water or $\\text{CO}_2$."
+  }
+]

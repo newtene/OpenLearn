@@ -1,0 +1,158 @@
+[
+  {
+    "id": "rcc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a series RC circuit with an initially uncharged capacitor connected to a battery of emf $\\varepsilon$, after one time constant $t = RC$, the potential difference across the capacitor and the current in the circuit are respectively:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.63\\varepsilon$ and $0.37I_0$"
+      },
+      {
+        "id": "B",
+        "text": "$0.37\\varepsilon$ and $0.63I_0$"
+      },
+      {
+        "id": "C",
+        "text": "$0.63\\varepsilon$ and $0.63I_0$"
+      },
+      {
+        "id": "D",
+        "text": "$0.37\\varepsilon$ and $0.37I_0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "During charging, $V_C(t) = \\varepsilon(1 - e^{-t/RC})$ and $I(t) = I_0 e^{-t/RC}$. At $t = RC$, $e^{-1} \\approx 0.37$, so $V_C = \\varepsilon(1 - 0.37) = 0.63\\varepsilon$ and $I = 0.37I_0$."
+  },
+  {
+    "id": "rcc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "An initially uncharged capacitor of capacitance $C$ is charged by a battery of emf $\\varepsilon$ through a resistance $R$ until steady state is reached. The total heat dissipated in the resistor is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$C\\varepsilon^2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{2}C\\varepsilon^2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{2}RC\\varepsilon^2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{C\\varepsilon^2}{2R}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Work done by the battery is $W = C\\varepsilon^2$ and energy stored in the capacitor is $U = \\frac{1}{2}C\\varepsilon^2$. By energy conservation, heat dissipated is $H = W - U = \\frac{1}{2}C\\varepsilon^2$, which is independent of $R$."
+  },
+  {
+    "id": "rcc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A capacitor is connected to a $36\\ \\text{V}$ battery through a $20\\ \\Omega$ resistor. The potential difference across the capacitor rises to $12.0\\ \\text{V}$ in $2\\ \\mu\\text{s}$. Given $\\ln(3/2) = 0.405$, the capacitance of the capacitor is approximately:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.10\\ \\mu\\text{F}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.25\\ \\mu\\text{F}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.50\\ \\mu\\text{F}$"
+      },
+      {
+        "id": "D",
+        "text": "$1.00\\ \\mu\\text{F}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $V_C = V_0(1 - e^{-t/RC})$, we have $12 = 36(1 - e^{-t/RC}) \\implies e^{-t/RC} = \\frac{2}{3}$. Thus $\\frac{t}{RC} = \\ln(3/2) = 0.405$, giving $RC = \\frac{2\\ \\mu\\text{s}}{0.405} = 4.936\\ \\mu\\text{s}$ and $C = \\frac{4.936\\ \\mu\\text{s}}{20\\ \\Omega} \\approx 0.25\\ \\mu\\text{F}$."
+  },
+  {
+    "id": "rcc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A $1\\ \\mu\\text{F}$ capacitor is fully charged by a $2\\ \\text{V}$ cell through a $10^7\\ \\Omega$ resistor. The cell is then shorted by zero resistance at $t = 0$. What is the charge remaining on the capacitor at $t = 50\\ \\text{s}$? (Given: $e^{-5} = 6.73 \\times 10^{-3}$)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.346 \\times 10^{-6}\\ \\text{C}$"
+      },
+      {
+        "id": "B",
+        "text": "$6.73 \\times 10^{-8}\\ \\text{C}$"
+      },
+      {
+        "id": "C",
+        "text": "$1.346 \\times 10^{-8}\\ \\text{C}$"
+      },
+      {
+        "id": "D",
+        "text": "$2.0 \\times 10^{-6}\\ \\text{C}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The time constant is $\\tau = RC = 10^7 \\times 10^{-6} = 10\\ \\text{s}$, and initial charge is $q_0 = CV = 2 \\times 10^{-6}\\ \\text{C}$. During discharging, $q(t) = q_0 e^{-t/RC} = 2 \\times 10^{-6} e^{-50/10} = 2 \\times 10^{-6} \\times 6.73 \\times 10^{-3} = 1.346 \\times 10^{-8}\\ \\text{C}$."
+  },
+  {
+    "id": "rcc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a multi-branch circuit, an ideal battery $\\varepsilon$ is in series with a resistor $R$, followed by two parallel branches: one containing a resistor $R$ and the other containing a resistor $R$ in series with an initially uncharged capacitor $C$. Using Thevenin's theorem, what is the charge on the capacitor as a function of time $t$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\varepsilon C\\left(1 - e^{-t/RC}\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\varepsilon C}{2}\\left(1 - e^{-2t/3RC}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\varepsilon C}{2}\\left(1 - e^{-3t/2RC}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2\\varepsilon C}{3}\\left(1 - e^{-2t/3RC}\\right)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Opening the capacitor terminals and shorting the ideal battery gives $R_{\\text{eff}} = R + (R \\parallel R) = \\frac{3R}{2}$, so $\\tau = R_{\\text{eff}}C = \\frac{3RC}{2}$. In steady state, no current enters the capacitor branch, so $V_C = \\frac{\\varepsilon}{2}$ and $Q_{\\text{st}} = \\frac{\\varepsilon C}{2}$. Thus $q(t) = \\frac{\\varepsilon C}{2}\\left(1 - e^{-2t/3RC}\\right)$."
+  },
+  {
+    "id": "rcc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two capacitors $C_1 = C_2 = C$ are connected in a single loop with a battery $\\varepsilon$, a resistor $R$, and a switch. At $t = 0$, the switch is closed with $C_1$ initially uncharged and $C_2$ initially charged to $2\\varepsilon$ (such that its polarity aids the battery in the loop). What is the current in the circuit at time $t$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\varepsilon}{R}e^{-t/RC}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{3\\varepsilon}{R}e^{-t/2RC}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3\\varepsilon}{R}e^{-2t/RC}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2\\varepsilon}{R}e^{-2t/RC}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Applying KVL gives $\\varepsilon - \\frac{q}{C} - iR - \\frac{q - 2\\varepsilon C}{C} = 0$, which simplifies to $3\\varepsilon C - 2q = RC\\frac{dq}{dt}$. Integrating yields $q(t) = \\frac{3}{2}\\varepsilon C\\left(1 - e^{-2t/RC}\\right)$. Differentiating gives $i(t) = \\frac{dq}{dt} = \\frac{3\\varepsilon}{R}e^{-2t/RC}$."
+  }
+]

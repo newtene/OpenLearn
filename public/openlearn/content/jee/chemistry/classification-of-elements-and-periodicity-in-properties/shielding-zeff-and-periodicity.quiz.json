@@ -1,0 +1,158 @@
+[
+  {
+    "id": "zef-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to Slater's rules, what are the screening constant ($\\sigma$) and effective nuclear charge ($Z_{\\text{eff}}$) for a $1s$ electron in a neutral Helium atom ($Z = 2$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sigma = 0.30$ and $Z_{\\text{eff}} = 1.70$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sigma = 0.35$ and $Z_{\\text{eff}} = 1.65$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sigma = 0.85$ and $Z_{\\text{eff}} = 1.15$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sigma = 0$ and $Z_{\\text{eff}} = 2.00$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For a two-electron $1s^2$ species such as $\\text{He}$ ($Z = 2$), Slater's rule assigns $\\sigma = 0.30$ for the screening effect of one $1s$ electron on the other. Thus, $Z_{\\text{eff}} = Z - \\sigma = 2 - 0.30 = 1.70$."
+  },
+  {
+    "id": "zef-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Within the same principal shell, what is the correct decreasing order of the shielding effect among subshells?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$f > d > p > s$"
+      },
+      {
+        "id": "B",
+        "text": "$s > p > d > f$"
+      },
+      {
+        "id": "C",
+        "text": "$p > s > d > f$"
+      },
+      {
+        "id": "D",
+        "text": "$s > d > p > f$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For the same shell, the shielding effect follows the order $s > p > d > f$ due to the penetration power of the subshells ($ns > np > nd > nf$)."
+  },
+  {
+    "id": "zef-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the effective nuclear charge ($Z_{\\text{eff}}$) experienced by the outermost electron of Fluorine ($Z = 9$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3.90$"
+      },
+      {
+        "id": "B",
+        "text": "$4.55$"
+      },
+      {
+        "id": "C",
+        "text": "$5.20$"
+      },
+      {
+        "id": "D",
+        "text": "$5.85$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Fluorine ($Z = 9$) has the configuration $1s^2\\, 2s^2\\, 2p^5$, with $7$ electrons in the $n = 2$ shell and $2$ electrons in the $n = 1$ shell. Excluding the target electron, there are $6$ other electrons in $n = 2$, so $\\sigma = 6(0.35) + 2(0.85) = 2.10 + 1.70 = 3.80$. Therefore, $Z_{\\text{eff}} = 9 - 3.80 = 5.20$."
+  },
+  {
+    "id": "zef-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following correctly compares $Z_{\\text{eff}}$ for ions of nitrogen and for the $10$-electron isoelectronic series?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{N}^- > \\text{N} > \\text{N}^+$ and $\\text{Mg}^{2+} < \\text{Na}^+ < \\text{F}^- < \\text{O}^{2-} < \\text{N}^{3-}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{N}^+ > \\text{N} > \\text{N}^-$ and $\\text{N}^{3-} < \\text{O}^{2-} < \\text{F}^- < \\text{Na}^+ < \\text{Mg}^{2+}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{N}^+ > \\text{N} > \\text{N}^-$ and $\\text{Mg}^{2+} < \\text{Na}^+ < \\text{F}^- < \\text{O}^{2-} < \\text{N}^{3-}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{N} > \\text{N}^+ > \\text{N}^-$ and $\\text{N}^{3-} < \\text{O}^{2-} < \\text{F}^- < \\text{Na}^+ < \\text{Mg}^{2+}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For ions of the same element, $Z_{\\text{eff}}$ increases as positive charge increases and decreases as negative charge increases, giving $\\text{N}^+ > \\text{N} > \\text{N}^-$. For isoelectronic species, $Z_{\\text{eff}}$ increases with atomic number $Z$, giving $\\text{N}^{3-} < \\text{O}^{2-} < \\text{F}^- < \\text{Na}^+ < \\text{Mg}^{2+}$."
+  },
+  {
+    "id": "zef-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "How does $Z_{\\text{eff}}$ calculated by Slater's rules vary down Group 1 from Lithium ($\\text{Li}$) to Francium ($\\text{Fr}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It decreases steadily from $1.30$ at $\\text{Li}$ down to $0.85$ at $\\text{Fr}$."
+      },
+      {
+        "id": "B",
+        "text": "It increases by $0.65$ at each step down the group."
+      },
+      {
+        "id": "C",
+        "text": "It is $1.30$ for $\\text{Li}$ and then remains constant at $2.20$ from $\\text{Na}$ to $\\text{Fr}$."
+      },
+      {
+        "id": "D",
+        "text": "It remains constant at $1.30$ for all Group 1 elements from $\\text{Li}$ to $\\text{Fr}$."
+      }
+    ],
+    "answer": "C",
+    "solution": "Down Group 1, $\\text{Li}$ has $Z_{\\text{eff}} = 1.30$, while from $\\text{Na}$ to $\\text{Fr}$ the effective nuclear charge remains constant at $2.20$."
+  },
+  {
+    "id": "zef-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the screening constant ($\\sigma$) for a $3d$ electron in an atom with configuration $1s^2\\, 2s^2\\, 2p^6\\, 3s^2\\, 3p^6\\, 3d^6\\, 4s^2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$19.75$"
+      },
+      {
+        "id": "B",
+        "text": "$18.35$"
+      },
+      {
+        "id": "C",
+        "text": "$21.15$"
+      },
+      {
+        "id": "D",
+        "text": "$16.80$"
+      }
+    ],
+    "answer": "A",
+    "solution": "By Slater's rule for an $nd$ electron, each other electron in the $nd$ group contributes $0.35$, and all electrons below $nd$ contribute $1.0$ (outer $4s$ electrons do not shield $3d$). Here there are $6 - 1 = 5$ other $3d$ electrons and $2 + 2 + 6 + 2 + 6 = 18$ electrons below $3d$. Thus, $\\sigma = (5 \\times 0.35) + (18 \\times 1.0) = 1.75 + 18.0 = 19.75$."
+  }
+]

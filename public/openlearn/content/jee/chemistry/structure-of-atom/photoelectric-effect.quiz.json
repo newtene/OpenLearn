@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pee-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What does the work function $\\phi = h\\nu_0$ of a metal represent in the photoelectric effect?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The maximum kinetic energy of an emitted photoelectron"
+      },
+      {
+        "id": "B",
+        "text": "The minimum energy of a photon required to liberate an electron from the metal surface"
+      },
+      {
+        "id": "C",
+        "text": "The total energy of all photons striking the metal per second"
+      },
+      {
+        "id": "D",
+        "text": "The energy carried by a photon of red light"
+      }
+    ],
+    "answer": "B",
+    "solution": "The threshold energy or work function $\\phi = h\\nu_0$ is the minimum photon energy required to overcome the attractive force of the nucleus and liberate an electron from a given metal surface. It is constant for a particular metal."
+  },
+  {
+    "id": "pee-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement correctly describes the effect of increasing the intensity of light (of fixed frequency $\\nu > \\nu_0$) on photoelectric emission?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both the number of photoelectrons and their maximum kinetic energy increase"
+      },
+      {
+        "id": "B",
+        "text": "The maximum kinetic energy increases, while the number of photoelectrons stays the same"
+      },
+      {
+        "id": "C",
+        "text": "The number of emitted photoelectrons increases, while their maximum kinetic energy remains unchanged"
+      },
+      {
+        "id": "D",
+        "text": "Neither the number of photoelectrons nor their maximum kinetic energy changes"
+      }
+    ],
+    "answer": "C",
+    "solution": "Increasing the intensity of light of the same frequency increases the number of photons striking the surface per second, which yields more photoelectrons (higher photocurrent). However, each photon still has the same energy $h\\nu$, so $K.E._{\\max} = h\\nu - h\\nu_0$ remains unchanged."
+  },
+  {
+    "id": "pee-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When $K.E._{\\max}$ of emitted photoelectrons is plotted on the $y$-axis against the frequency $\\nu$ of incident light on the $x$-axis, what do the slope and the magnitude of the $y$-intercept represent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Slope $= h$, magnitude of $y$-intercept $= h\\nu_0$"
+      },
+      {
+        "id": "B",
+        "text": "Slope $= \\nu_0$, magnitude of $y$-intercept $= h$"
+      },
+      {
+        "id": "C",
+        "text": "Slope $= h\\nu_0$, magnitude of $y$-intercept $= h$"
+      },
+      {
+        "id": "D",
+        "text": "Slope $= \\frac{1}{h}$, magnitude of $y$-intercept $= \\nu_0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Comparing Einstein's equation $K.E._{\\max} = h\\nu - h\\nu_0$ with $y = mx + c$, the slope $m$ equals Planck's constant $h$ and the magnitude of the vertical intercept equals the work function $h\\nu_0$."
+  },
+  {
+    "id": "pee-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why can a photon give up all of its energy to a single electron during the photoelectric effect?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because the photon has a very large rest mass"
+      },
+      {
+        "id": "B",
+        "text": "Because the rest mass of a photon is zero"
+      },
+      {
+        "id": "C",
+        "text": "Because photons travel slower than electrons in vacuum"
+      },
+      {
+        "id": "D",
+        "text": "Because intensity controls photon energy"
+      }
+    ],
+    "answer": "B",
+    "solution": "A photon is a quantum of energy with zero rest mass, which is why it can transfer its entire energy $h\\nu$ to the particle it strikes."
+  },
+  {
+    "id": "pee-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When radiation of frequency $5 \\times 10^{15}\\text{ Hz}$ strikes a metal surface, the maximum kinetic energy of the emitted photoelectrons is double that obtained with radiation of frequency $3 \\times 10^{15}\\text{ Hz}$. What is the threshold frequency $\\nu_0$ of the metal?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.5 \\times 10^{15}\\text{ Hz}$"
+      },
+      {
+        "id": "B",
+        "text": "$1 \\times 10^{15}\\text{ Hz}$"
+      },
+      {
+        "id": "C",
+        "text": "$2 \\times 10^{15}\\text{ Hz}$"
+      },
+      {
+        "id": "D",
+        "text": "$4 \\times 10^{15}\\text{ Hz}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $(K.E.)_1 = 2(K.E.)_2$: $$h(5 \\times 10^{15}) - h\\nu_0 = 2[h(3 \\times 10^{15}) - h\\nu_0]$$ Dividing by $h$ gives $5 \\times 10^{15} - \\nu_0 = 6 \\times 10^{15} - 2\\nu_0$, so $\\nu_0 = 1 \\times 10^{15}\\text{ Hz}$."
+  },
+  {
+    "id": "pee-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A photon of wavelength $3 \\times 10^{-7}\\text{ m}$ strikes a metal with work function $2.20\\text{ eV}$. Taking $h = 6.6 \\times 10^{-34}\\text{ J s}$, $c = 3 \\times 10^{8}\\text{ m s}^{-1}$, $1\\text{ eV} = 1.6 \\times 10^{-19}\\text{ J}$, and $m = 9.1 \\times 10^{-31}\\text{ kg}$, what is the maximum velocity of the emitted photoelectron?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4.12 \\times 10^{5}\\text{ m s}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$6.60 \\times 10^{5}\\text{ m s}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$8.22 \\times 10^{5}\\text{ m s}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$1.93 \\times 10^{6}\\text{ m s}^{-1}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Photon energy $E = \\frac{hc}{\\lambda} = \\frac{6.6 \\times 10^{-34} \\times 3 \\times 10^{8}}{3 \\times 10^{-7}} = 6.6 \\times 10^{-19}\\text{ J} = 4.125\\text{ eV}$. Thus $K.E._{\\max} = 4.125 - 2.20 = 1.925\\text{ eV} = 3.08 \\times 10^{-19}\\text{ J}$. Solving $\\frac{1}{2}mv^2 = 3.08 \\times 10^{-19}\\text{ J}$ gives $v = \\sqrt{\\frac{2 \\times 3.08 \\times 10^{-19}}{9.1 \\times 10^{-31}}} = 8.22 \\times 10^{5}\\text{ m s}^{-1}$."
+  }
+]

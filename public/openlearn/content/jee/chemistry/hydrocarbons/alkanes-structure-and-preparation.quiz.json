@@ -1,0 +1,158 @@
+[
+  {
+    "id": "alkp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the hybridization state of carbon and the $\\text{C}-\\text{C}$ bond length in alkanes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$sp^3$ and $1.54\\text{ \\AA}$"
+      },
+      {
+        "id": "B",
+        "text": "$sp^2$ and $1.34\\text{ \\AA}$"
+      },
+      {
+        "id": "C",
+        "text": "$sp$ and $1.20\\text{ \\AA}$"
+      },
+      {
+        "id": "D",
+        "text": "$sp^3$ and $1.112\\text{ \\AA}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In alkanes, each carbon is $sp^3$ hybridized with a tetrahedral bond angle of $109^\\circ 28'$, a $\\text{C}-\\text{C}$ bond length of $1.54\\text{ \\AA}$, and a $\\text{C}-\\text{H}$ bond length of $1.112\\text{ \\AA}$."
+  },
+  {
+    "id": "alkp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which metal carbides yield methane ($\\text{CH}_4$) upon hydrolysis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CaC}_2$ and $\\text{Mg}_2\\text{C}_3$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Al}_4\\text{C}_3$ and $\\text{Be}_2\\text{C}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{SiC}$ and $\\text{B}_4\\text{C}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Li}_2\\text{C}_2$ and $\\text{Na}_2\\text{C}_2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Only $\\text{Al}_4\\text{C}_3$ and $\\text{Be}_2\\text{C}$ give $\\text{CH}_4$ upon hydrolysis: $$\\text{Al}_4\\text{C}_3 + 12\\text{H}_2\\text{O} \\xrightarrow{\\Delta} 4\\text{Al(OH)}_3 + 3\\text{CH}_4$$ and $$\\text{Be}_2\\text{C} + 4\\text{H}_2\\text{O} \\xrightarrow{\\Delta} 2\\text{Be(OH)}_2 + \\text{CH}_4$$."
+  },
+  {
+    "id": "alkp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When ethyl bromide ($\\text{C}_2\\text{H}_5\\text{Br}$) undergoes the Wurtz reaction, small amounts of ethylene ($\\text{C}_2\\text{H}_4$) and ethane ($\\text{C}_2\\text{H}_6$) are detected alongside $n$-butane. Which process accounts for these side products?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hydrolysis of ethyl bromide by dry ether"
+      },
+      {
+        "id": "B",
+        "text": "Disproportionation of ethyl free radicals ($\\text{C}_2\\text{H}_5^\\bullet$)"
+      },
+      {
+        "id": "C",
+        "text": "Soda-lime decarboxylation of residual acid"
+      },
+      {
+        "id": "D",
+        "text": "Electrochemical oxidation at the anode"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the free radical mechanism of the Wurtz reaction, two $\\text{C}_2\\text{H}_5^\\bullet$ radicals can undergo disproportionation where one radical abstracts a hydrogen atom from the other: $$\\text{C}_2\\text{H}_5^\\bullet + \\text{C}_2\\text{H}_5^\\bullet \\longrightarrow \\text{C}_2\\text{H}_4 + \\text{C}_2\\text{H}_6$$."
+  },
+  {
+    "id": "alkp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following alkanes **cannot** be prepared by the Clemmensen reduction of a ketone?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Propane"
+      },
+      {
+        "id": "B",
+        "text": "$n$-Butane"
+      },
+      {
+        "id": "C",
+        "text": "Isobutane"
+      },
+      {
+        "id": "D",
+        "text": "$n$-Pentane"
+      }
+    ],
+    "answer": "C",
+    "solution": "Clemmensen reduction converts a ketone carbonyl ($\\text{C}=\\text{O}$) into a $-\\text{CH}_2-$ group. Alkanes without a $-\\text{CH}_2-$ group specifically $\\text{CH}_4$, $\\text{C}_2\\text{H}_6$, isobutane, and neopentane cannot be prepared from ketones."
+  },
+  {
+    "id": "alkp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A chemist wants to synthesize pure $n$-pentane ($\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CH}_2\\text{CH}_3$) from alkyl halides without forming a hard-to-separate mixture of alkanes. Which method should be chosen?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Wurtz reaction using $\\text{C}_2\\text{H}_5\\text{Cl}$ and $\\text{C}_3\\text{H}_7\\text{Cl}$"
+      },
+      {
+        "id": "B",
+        "text": "Kolbe's electrolysis of sodium acetate and sodium propionate"
+      },
+      {
+        "id": "C",
+        "text": "Corey–House synthesis using $(\\text{C}_2\\text{H}_5)_2\\text{CuLi}$ and $n$-$\\text{C}_3\\text{H}_7\\text{Br}$"
+      },
+      {
+        "id": "D",
+        "text": "Frankland reaction using $\\text{C}_2\\text{H}_5\\text{I}$ and $\\text{C}_3\\text{H}_7\\text{I}$ with $\\text{Zn}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Because $n$-pentane has an odd number of carbons ($5$), the Wurtz reaction or mixed Kolbe's electrolysis would produce a mixture of $n$-butane, $n$-pentane, and $n$-hexane. The Corey–House synthesis selectively couples $(\\text{C}_2\\text{H}_5)_2\\text{CuLi}$ with $n$-$\\text{C}_3\\text{H}_7\\text{Br}$ to yield unsymmetrical $n$-pentane cleanly."
+  },
+  {
+    "id": "alkp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following compounds will **not** liberate an alkane ($\\text{R}-\\text{H}$) upon reaction with a Grignard reagent ($\\text{R}-\\text{Mg}-\\text{X}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Ph}-\\text{OH}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CH}_3\\text{COOH}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{HCl}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Cl}-\\text{NH}_2$"
+      }
+    ],
+    "answer": "D",
+    "solution": "$\\text{Ph}-\\text{OH}$, $\\text{CH}_3\\text{COOH}$, and $\\text{HCl}$ all contain active hydrogen atoms and react with $\\text{R}-\\text{Mg}-\\text{X}$ to give $\\text{R}-\\text{H}$ (Zerewitinoff's method). In contrast, $\\text{Cl}-\\text{NH}_2$ reacts with $\\text{R}-\\text{Mg}-\\text{X}$ to form $\\text{R}-\\text{NH}_2$ instead of an alkane."
+  }
+]

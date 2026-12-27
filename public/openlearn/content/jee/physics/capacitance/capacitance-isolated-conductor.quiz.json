@@ -1,0 +1,158 @@
+[
+  {
+    "id": "int-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When a charge of $40\\ \\mu\\text{C}$ is given to an isolated conductor, its electric potential becomes $8\\text{ V}$. What is the capacitance of the conductor?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5\\ \\mu\\text{F}$"
+      },
+      {
+        "id": "B",
+        "text": "$320\\ \\mu\\text{F}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.2\\ \\mu\\text{F}$"
+      },
+      {
+        "id": "D",
+        "text": "$32\\ \\mu\\text{F}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Capacitance is defined as $C = \\frac{Q}{V}$. Substituting $Q = 40\\ \\mu\\text{C}$ and $V = 8\\text{ V}$ gives $C = \\frac{40\\ \\mu\\text{C}}{8\\text{ V}} = 5\\ \\mu\\text{F}$."
+  },
+  {
+    "id": "int-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following gives the correct SI unit and dimensional formula of electrical capacitance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Farad; $M^{1} L^{2} I^{-2} T^{-4}$"
+      },
+      {
+        "id": "B",
+        "text": "Farad; $M^{-1} L^{-2} I^{2} T^{4}$"
+      },
+      {
+        "id": "C",
+        "text": "Volt; $M^{-1} L^{-2} I^{2} T^{4}$"
+      },
+      {
+        "id": "D",
+        "text": "Farad; $M^{-1} L^{-2} I^{1} T^{3}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The SI unit of capacitance is the farad ($\\text{F}$). Since $C = \\frac{Q}{V} = \\frac{Q^2}{W}$, its dimensions are $\\frac{[I T]^2}{[M L^2 T^{-2}]} = M^{-1} L^{-2} I^{2} T^{4}$."
+  },
+  {
+    "id": "int-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An isolated conductor initially carries a charge $Q$ at potential $V$ and has capacitance $C$. If the charge on the conductor is doubled to $2Q$ while keeping its geometry and surrounding medium unchanged, what happens to its capacitance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It becomes $2C$"
+      },
+      {
+        "id": "B",
+        "text": "It becomes $\\frac{C}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "It remains $C$"
+      },
+      {
+        "id": "D",
+        "text": "It becomes $4C$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The capacitance of a conductor depends on its shape, size, surrounding medium, and nearby conductors, and does not depend on the charge $Q$ or potential $V$. Doubling $Q$ doubles $V$ to $2V$, leaving $C = \\frac{2Q}{2V}$ unchanged."
+  },
+  {
+    "id": "int-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An isolated conducting sphere has a capacitance of $15\\text{ pF}$ in air. When the sphere is completely surrounded by a uniform dielectric medium up to infinity, its capacitance increases to $75\\text{ pF}$. What is the dielectric constant $K$ of the medium?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.2$"
+      },
+      {
+        "id": "B",
+        "text": "$5$"
+      },
+      {
+        "id": "C",
+        "text": "$60$"
+      },
+      {
+        "id": "D",
+        "text": "$90$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For an isolated spherical conductor, $C_{\\text{air}} = 4\\pi\\varepsilon_0 R$ and $C_{\\text{medium}} = 4\\pi\\varepsilon_0 K R$. Therefore, $K = \\frac{C_{\\text{medium}}}{C_{\\text{air}}} = \\frac{75\\text{ pF}}{15\\text{ pF}} = 5$."
+  },
+  {
+    "id": "int-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two insulated conductors are charged by transferring $1.25 \\times 10^{16}$ electrons from one conductor to the other, producing a potential difference of $200\\text{ V}$ between them. What is the capacitance of the system? (Take $e = 1.6 \\times 10^{-19}\\text{ C}$)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5\\ \\mu\\text{F}$"
+      },
+      {
+        "id": "B",
+        "text": "$10\\ \\mu\\text{F}$"
+      },
+      {
+        "id": "C",
+        "text": "$20\\ \\mu\\text{F}$"
+      },
+      {
+        "id": "D",
+        "text": "$40\\ \\mu\\text{F}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The charge transferred is $Q = ne = (1.25 \\times 10^{16}) \\times (1.6 \\times 10^{-19}\\text{ C}) = 2.0 \\times 10^{-3}\\text{ C}$. Using $C = \\frac{Q}{V}$, we get $C = \\frac{2.0 \\times 10^{-3}\\text{ C}}{200\\text{ V}} = 10^{-5}\\text{ F} = 10\\ \\mu\\text{F}$."
+  },
+  {
+    "id": "int-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A solid conducting sphere of radius $R$ is placed in air, and a hollow conducting sphere of radius $2R$ is completely surrounded by a dielectric medium of dielectric constant $K = 3$. What is the ratio of the capacitance of the hollow sphere to that of the solid sphere?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2 : 1$"
+      },
+      {
+        "id": "B",
+        "text": "$3 : 1$"
+      },
+      {
+        "id": "C",
+        "text": "$6 : 1$"
+      },
+      {
+        "id": "D",
+        "text": "$3 : 2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The capacitance of an isolated sphere depends only on its outer radius and surrounding medium (not whether it is solid or hollow). For the solid sphere in air, $C_1 = 4\\pi\\varepsilon_0 R$. For the hollow sphere in medium $K = 3$, $C_2 = 4\\pi\\varepsilon_0 K (2R) = 4\\pi\\varepsilon_0 (3)(2R) = 6(4\\pi\\varepsilon_0 R)$. Thus, $\\frac{C_2}{C_1} = 6 : 1$."
+  }
+]

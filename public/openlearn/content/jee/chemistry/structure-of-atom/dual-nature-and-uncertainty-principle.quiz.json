@@ -1,0 +1,158 @@
+[
+  {
+    "id": "wav-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which experimental observation directly demonstrates the particle nature of an electron?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Diffraction of electrons by a nickel crystal"
+      },
+      {
+        "id": "B",
+        "text": "A single electron producing one localized scintillation spot on a $\\text{ZnS}$ screen"
+      },
+      {
+        "id": "C",
+        "text": "Interference fringes formed by an electron beam"
+      },
+      {
+        "id": "D",
+        "text": "Standing waves fitting around a circular orbit"
+      }
+    ],
+    "answer": "B",
+    "solution": "When an electron strikes a $\\text{ZnS}$-coated screen, one electron produces only one localized scintillation point, showing it is localized like a particle rather than spread out like a wave. Diffraction, interference, and standing waves demonstrate wave character."
+  },
+  {
+    "id": "wav-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to de Broglie's hypothesis, how many complete wavelengths does an electron in the $n = 4$ orbit of a hydrogen atom make in one complete revolution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2$"
+      },
+      {
+        "id": "B",
+        "text": "$4$"
+      },
+      {
+        "id": "C",
+        "text": "$8$"
+      },
+      {
+        "id": "D",
+        "text": "$16$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For a circular standing wave to persist, the circumference must equal a whole number of wavelengths: $2\\pi r = n\\lambda$. Here $n$ is the shell number and equals the number of waves in one complete revolution, so for $n = 4$ there are $4$ waves."
+  },
+  {
+    "id": "wav-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An electron has a kinetic energy of $9.6 \\times 10^{-19}\\text{ J}$. What is its de Broglie wavelength?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.5\\text{ \\AA}$"
+      },
+      {
+        "id": "B",
+        "text": "$2.5\\text{ \\AA}$"
+      },
+      {
+        "id": "C",
+        "text": "$5.0\\text{ \\AA}$"
+      },
+      {
+        "id": "D",
+        "text": "$25\\text{ \\AA}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "First convert the kinetic energy to electron-volts: $\\text{KE} = \\frac{9.6 \\times 10^{-19}\\text{ J}}{1.6 \\times 10^{-19}\\text{ J eV}^{-1}} = 6\\text{ eV}$, which corresponds to accelerating through $V = 6\\text{ V}$. Using $\\lambda = \\sqrt{\\frac{150}{V}}\\text{ \\AA}$, we get $\\lambda = \\sqrt{\\frac{150}{6}}\\text{ \\AA} = \\sqrt{25}\\text{ \\AA} = 5.0\\text{ \\AA}$."
+  },
+  {
+    "id": "wav-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the ratio of the de Broglie wavelength of an electron to that of an $\\alpha$-particle ($\\frac{\\lambda_e}{\\lambda_\\alpha}$) when both have the same kinetic energy? (Take $m_\\alpha = 4 \\times 1836\\,m_e$.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1 : 1$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\sqrt{1836}$"
+      },
+      {
+        "id": "C",
+        "text": "$4 \\times 1836$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sqrt{8 \\times 1836}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For particles with the same kinetic energy $E$, $\\lambda = \\frac{h}{\\sqrt{2mE}}$, so $\\lambda \\propto \\frac{1}{\\sqrt{m}}$. Thus, $\\frac{\\lambda_e}{\\lambda_\\alpha} = \\sqrt{\\frac{m_\\alpha}{m_e}} = \\sqrt{4 \\times 1836} = 2\\sqrt{1836}$."
+  },
+  {
+    "id": "wav-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A golf ball of mass $40\\text{ g}$ moves at $45\\text{ m s}^{-1}$, and its speed is measured within $2\\%$ accuracy. What is the minimum uncertainty in its position? (Take $h = 6.626 \\times 10^{-34}\\text{ J s}$ and $\\pi = 3.14$.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.46 \\times 10^{-33}\\text{ m}$"
+      },
+      {
+        "id": "B",
+        "text": "$1.46 \\times 10^{-36}\\text{ m}$"
+      },
+      {
+        "id": "C",
+        "text": "$2.92 \\times 10^{-33}\\text{ m}$"
+      },
+      {
+        "id": "D",
+        "text": "$3.52 \\times 10^{-24}\\text{ m}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Convert mass to SI units: $m = 40 \\times 10^{-3}\\text{ kg}$. The velocity uncertainty is $\\Delta v = 45 \\times \\frac{2}{100} = 0.9\\text{ m s}^{-1}$. Using Heisenberg's uncertainty principle, $\\Delta x = \\frac{h}{4\\pi m \\Delta v} = \\frac{6.626 \\times 10^{-34}}{4 \\times 3.14 \\times 40 \\times 10^{-3} \\times 0.9} = 1.46 \\times 10^{-33}\\text{ m}$."
+  },
+  {
+    "id": "wav-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If an electron and an $\\alpha$-particle are accelerated from rest through the same potential difference $V$, what is the ratio $\\frac{\\lambda_e}{\\lambda_\\alpha}$? (Take $m_\\alpha = 4 \\times 1836\\,m_e$ and $q_\\alpha = 2q_e$.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sqrt{1836}$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\sqrt{1836}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{8 \\times 1836}$"
+      },
+      {
+        "id": "D",
+        "text": "$8 \\times 1836$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using $\\lambda = \\frac{h}{\\sqrt{2mqV}}$, at the same accelerating potential $V$ we have $\\lambda \\propto \\frac{1}{\\sqrt{mq}}$. Therefore, $\\frac{\\lambda_e}{\\lambda_\\alpha} = \\sqrt{\\frac{m_\\alpha q_\\alpha}{m_e q_e}} = \\sqrt{\\frac{4 \\times 2}{(1/1836) \\times 1}} = \\sqrt{8 \\times 1836}$."
+  }
+]

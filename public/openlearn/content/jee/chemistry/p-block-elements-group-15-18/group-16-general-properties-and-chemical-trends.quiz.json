@@ -1,0 +1,158 @@
+[
+  {
+    "id": "chap-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which Group 16 element has the most negative electron gain enthalpy ($\\Delta_{\\text{eg}}H$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oxygen ($\\text{O}$)"
+      },
+      {
+        "id": "B",
+        "text": "Sulphur ($\\text{S}$)"
+      },
+      {
+        "id": "C",
+        "text": "Selenium ($\\text{Se}$)"
+      },
+      {
+        "id": "D",
+        "text": "Tellurium ($\\text{Te}$)"
+      }
+    ],
+    "answer": "B",
+    "solution": "Oxygen has a compact $2p$ subshell where inter-electronic repulsion makes adding an electron less favourable ($\\Delta_{\\text{eg}}H = -141\\text{ kJ mol}^{-1}$). Sulphur has the most negative electron gain enthalpy in Group 16 ($-200\\text{ kJ mol}^{-1}$), giving the order $\\text{S} > \\text{Se} > \\text{Te} > \\text{Po} > \\text{O}$."
+  },
+  {
+    "id": "chap-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which pair of Group 16 elements is classified as metalloids?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{O}$ and $\\text{S}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{S}$ and $\\text{Se}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Se}$ and $\\text{Te}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Te}$ and $\\text{Po}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In Group 16, oxygen and sulphur are non-metals, selenium and tellurium are metalloids, and polonium and livermorium are metals."
+  },
+  {
+    "id": "chap-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What are the oxidation states of oxygen in $\\text{OF}_2$ and $\\text{O}_2\\text{F}_2$, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-2$ and $-1$"
+      },
+      {
+        "id": "B",
+        "text": "$+2$ and $+1$"
+      },
+      {
+        "id": "C",
+        "text": "$+4$ and $+2$"
+      },
+      {
+        "id": "D",
+        "text": "$+1$ and $+2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Because fluorine is more electronegative than oxygen, $\\text{F}$ has an oxidation state of $-1$. In $\\text{OF}_2$, $x + 2(-1) = 0 \\implies x = +2$. In $\\text{O}_2\\text{F}_2$, $2x + 2(-1) = 0 \\implies x = +1$."
+  },
+  {
+    "id": "chap-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement correctly describes the redox behaviour of Group 16 dioxides?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both $\\text{SO}_2$ and $\\text{TeO}_2$ act as strong reducing agents."
+      },
+      {
+        "id": "B",
+        "text": "Both $\\text{SO}_2$ and $\\text{TeO}_2$ act as oxidising agents."
+      },
+      {
+        "id": "C",
+        "text": "$\\text{SO}_2$ is a reducing agent, whereas $\\text{TeO}_2$ is an oxidising agent."
+      },
+      {
+        "id": "D",
+        "text": "$\\text{SO}_2$ is an oxidising agent, whereas $\\text{TeO}_2$ is a reducing agent."
+      }
+    ],
+    "answer": "C",
+    "solution": "The reducing property of Group 16 dioxides decreases down the group from $\\text{SO}_2$ to $\\text{TeO}_2$. As a result, $\\text{SO}_2$ acts as a reducing agent while $\\text{TeO}_2$ acts as an oxidising agent."
+  },
+  {
+    "id": "chap-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following statements about Group 16 halides is INCORRECT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "All hexafluorides are gaseous and possess octahedral geometry."
+      },
+      {
+        "id": "B",
+        "text": "$\\text{SF}_4$, $\\text{SeF}_4$, and $\\text{TeF}_4$ all have $sp^3d$ hybridisation and see-saw geometry."
+      },
+      {
+        "id": "C",
+        "text": "Oxygen forms stable dichlorides and dibromides with $sp^3$ hybridisation."
+      },
+      {
+        "id": "D",
+        "text": "Dimeric monohalides such as $\\text{Se}_2\\text{Cl}_2$ disproportionate to give $\\text{SeCl}_4$ and $\\text{Se}$."
+      }
+    ],
+    "answer": "C",
+    "solution": "All Group 16 elements except oxygen form dichlorides and dibromides (oxygen forms oxides instead). The other three statements are all true: hexafluorides are octahedral gases, tetrafluorides are $sp^3d$ see-saw species, and $2\\text{Se}_2\\text{Cl}_2 \\rightarrow \\text{SeCl}_4 + 3\\text{Se}$."
+  },
+  {
+    "id": "chap-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which order correctly represents BOTH the melting point and boiling point trend of Group 16 elements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{O} < \\text{S} < \\text{Se} < \\text{Te} < \\text{Po}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{O} < \\text{S} < \\text{Se} < \\text{Po} < \\text{Te}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{S} < \\text{O} < \\text{Se} < \\text{Po} < \\text{Te}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{O} < \\text{Se} < \\text{S} < \\text{Te} < \\text{Po}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In Group 16, both melting point ($55, 393, 490, 725, 520\\text{ K}$) and boiling point ($90, 718, 958, 1260, 1235\\text{ K}$) increase from $\\text{O}$ to $\\text{Te}$ and then decrease slightly at $\\text{Po}$, giving the order $\\text{O} < \\text{S} < \\text{Se} < \\text{Po} < \\text{Te}$."
+  }
+]

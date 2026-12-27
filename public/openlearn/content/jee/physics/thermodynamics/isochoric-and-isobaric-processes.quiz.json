@@ -1,0 +1,158 @@
+[
+  {
+    "id": "isb-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In an isochoric process for an ideal gas, which statement is always true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\Delta W = 0$ and $\\Delta Q = \\Delta U$"
+      },
+      {
+        "id": "B",
+        "text": "$\\Delta U = 0$ and $\\Delta Q = \\Delta W$"
+      },
+      {
+        "id": "C",
+        "text": "$\\Delta Q = 0$ and $\\Delta U = -\\Delta W$"
+      },
+      {
+        "id": "D",
+        "text": "$\\Delta W = nR\\Delta T$ and $\\Delta Q = nC_P\\Delta T$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In an isochoric process, volume is constant ($dV = 0$), so $\\Delta W = \\int P\\,dV = 0$. By the First Law of Thermodynamics, $\\Delta Q = \\Delta U + \\Delta W = \\Delta U$."
+  },
+  {
+    "id": "isb-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which relation correctly connects the molar heat capacity at constant pressure ($C_P$) and constant volume ($C_V$) for an ideal gas?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$C_V = C_P + R$"
+      },
+      {
+        "id": "B",
+        "text": "$C_P = C_V + R$"
+      },
+      {
+        "id": "C",
+        "text": "$C_P = \\frac{R}{\\gamma - 1}$"
+      },
+      {
+        "id": "D",
+        "text": "$C_P - C_V = \\gamma R$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At constant pressure, $(dQ)_P = dU + dW$ gives $nC_P\\,dT = nC_V\\,dT + nR\\,dT$, so $C_P = C_V + R$."
+  },
+  {
+    "id": "isb-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "$2\\text{ mol}$ of an ideal gas is heated isobarically from $300\\text{ K}$ to $500\\text{ K}$. What is the work done by the gas in terms of $R$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$200R$"
+      },
+      {
+        "id": "B",
+        "text": "$300R$"
+      },
+      {
+        "id": "C",
+        "text": "$400R$"
+      },
+      {
+        "id": "D",
+        "text": "$600R$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For an isobaric process, $\\Delta W = P\\Delta V = nR\\Delta T$. Substituting $n = 2$ and $\\Delta T = 500 - 300 = 200\\text{ K}$ gives $\\Delta W = 2 \\times R \\times 200 = 400R$."
+  },
+  {
+    "id": "isb-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two isobaric processes (1 and 2) with equal numbers of moles ($n_1 = n_2$) are plotted on a $V$-$T$ diagram (with $V$ on the vertical axis and $T$ on the horizontal axis). If Line 1 is steeper than Line 2, how do their pressures compare?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$P_1 > P_2$"
+      },
+      {
+        "id": "B",
+        "text": "$P_1 < P_2$"
+      },
+      {
+        "id": "C",
+        "text": "$P_1 = P_2$"
+      },
+      {
+        "id": "D",
+        "text": "Cannot be determined without knowing $T$"
+      }
+    ],
+    "answer": "B",
+    "solution": "On a $V$-$T$ diagram, $\\text{slope} = \\frac{nR}{P}$. Since $n_1 = n_2$, $\\text{slope} \\propto \\frac{1}{P}$. A steeper slope for Line 1 therefore means a smaller pressure: $P_1 < P_2$."
+  },
+  {
+    "id": "isb-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An ideal gas with $\\gamma = \\frac{5}{3}$ absorbs $500\\text{ J}$ of heat during an isobaric expansion. How much work is done by the gas?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$150\\text{ J}$"
+      },
+      {
+        "id": "B",
+        "text": "$200\\text{ J}$"
+      },
+      {
+        "id": "C",
+        "text": "$300\\text{ J}$"
+      },
+      {
+        "id": "D",
+        "text": "$375\\text{ J}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In an isobaric process, $\\Delta W = nR\\Delta T$ and $\\Delta Q = nC_P\\Delta T = n\\left(\\frac{\\gamma R}{\\gamma - 1}\\right)\\Delta T$. Thus $\\frac{\\Delta W}{\\Delta Q} = \\frac{\\gamma - 1}{\\gamma} = \\frac{5/3 - 1}{5/3} = \\frac{2}{5}$. Therefore, $\\Delta W = \\frac{2}{5} \\times 500\\text{ J} = 200\\text{ J}$."
+  },
+  {
+    "id": "isb-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "One mole of an ideal gas ($\\gamma = 1.4$) initially at $(P_0, V_0, T_0)$ is heated isochorically until its pressure doubles to $2P_0$, and then expanded isobarically until its volume doubles to $2V_0$. What is the total heat absorbed by the gas?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{11}{2} R T_0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{15}{2} R T_0$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{19}{2} R T_0$"
+      },
+      {
+        "id": "D",
+        "text": "$12 R T_0$"
+      }
+    ],
+    "answer": "C",
+    "solution": "First, $C_V = \\frac{R}{\\gamma - 1} = \\frac{R}{0.4} = 2.5R$ and $C_P = C_V + R = 3.5R$. In the isochoric step ($V = V_0$, $P_0 \\to 2P_0$), temperature doubles to $T_1 = 2T_0$, so $\\Delta Q_1 = 1 \\cdot C_V (2T_0 - T_0) = 2.5 R T_0$. In the isobaric step ($P = 2P_0$, $V_0 \\to 2V_0$), temperature doubles again to $T_2 = 4T_0$, so $\\Delta Q_2 = 1 \\cdot C_P (4T_0 - 2T_0) = 3.5R(2T_0) = 7 R T_0$. Total heat is $\\Delta Q = 2.5 R T_0 + 7 R T_0 = 9.5 R T_0 = \\frac{19}{2} R T_0$."
+  }
+]

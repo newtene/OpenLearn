@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ana-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement accurately defines an analgesic?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A drug that reduces or abolishes pain by inducing general unconsciousness"
+      },
+      {
+        "id": "B",
+        "text": "A drug that reduces or abolishes pain without causing impairment of consciousness, mental confusion, or paralysis"
+      },
+      {
+        "id": "C",
+        "text": "A chemical compound used exclusively to destroy microorganisms in living tissue"
+      },
+      {
+        "id": "D",
+        "text": "A drug that treats depression by inhibiting the degradation of noradrenaline"
+      }
+    ],
+    "answer": "B",
+    "solution": "Analgesics are neurologically active drugs that reduce or abolish pain without causing impairment of consciousness, mental confusion, incoordination, paralysis, or other disturbances of the nervous system."
+  },
+  {
+    "id": "ana-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following sets contains ONLY non-narcotic (non-addictive) analgesics?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aspirin, paracetamol, analgin, phenacetin"
+      },
+      {
+        "id": "B",
+        "text": "Aspirin, morphine, paracetamol, codeine"
+      },
+      {
+        "id": "C",
+        "text": "Morphine, codeine, heroin, analgin"
+      },
+      {
+        "id": "D",
+        "text": "Paracetamol, heroin, phenacetin, morphine"
+      }
+    ],
+    "answer": "A",
+    "solution": "Aspirin, paracetamol, analgin, and phenacetin are non-narcotic (non-addictive) analgesics. Morphine, codeine, and heroin are narcotic (habit-forming) analgesics."
+  },
+  {
+    "id": "ana-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is aspirin used in the prevention of heart attacks?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It stimulates the synthesis of prostaglandins in cardiac muscle"
+      },
+      {
+        "id": "B",
+        "text": "It induces sleep and reduces nervous tension"
+      },
+      {
+        "id": "C",
+        "text": "It prevents platelet coagulation due to its anti-blood clotting action"
+      },
+      {
+        "id": "D",
+        "text": "It acts as a local anaesthetic on coronary blood vessels"
+      }
+    ],
+    "answer": "C",
+    "solution": "Aspirin prevents platelet coagulation. Because of this anti-blood clotting action, it finds use in the prevention of heart attacks."
+  },
+  {
+    "id": "ana-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How does aspirin relieve skeletal pain such as that due to arthritis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By blocking histamine receptors in the stomach wall"
+      },
+      {
+        "id": "B",
+        "text": "By inhibiting the synthesis of prostaglandins, which stimulate tissue inflammation and cause pain"
+      },
+      {
+        "id": "C",
+        "text": "By producing local insensibility to pain through nerve paralysis"
+      },
+      {
+        "id": "D",
+        "text": "By increasing the rate of platelet coagulation in inflamed joints"
+      }
+    ],
+    "answer": "B",
+    "solution": "Aspirin inhibits the synthesis of chemicals known as prostaglandins, which stimulate inflammation in tissues and cause pain. This makes it effective in relieving skeletal pain such as arthritis."
+  },
+  {
+    "id": "ana-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which combination correctly pairs the source, medicinal effect, and toxic effect of narcotic analgesics?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Source: synthetic barbituric acid; Medicinal: fever reduction; Toxic: heart attack"
+      },
+      {
+        "id": "B",
+        "text": "Source: opium poppy; Medicinal: pain relief and sleep; Toxic: stupor, coma, convulsions, and death"
+      },
+      {
+        "id": "C",
+        "text": "Source: opium poppy; Medicinal: anti-blood clotting; Toxic: skeletal pain and arthritis"
+      },
+      {
+        "id": "D",
+        "text": "Source: microorganisms; Medicinal: pain relief without sleep; Toxic: mental confusion only"
+      }
+    ],
+    "answer": "B",
+    "solution": "Morphine narcotics (opiates) are obtained from the opium poppy. In medicinal doses, they relieve pain and produce sleep; in poisonous doses, they produce stupor, coma, convulsions, and ultimately death."
+  },
+  {
+    "id": "ana-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which clinical situation is NOT a primary indication for narcotic analgesics such as morphine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Postoperative pain"
+      },
+      {
+        "id": "B",
+        "text": "Pains of terminal cancer"
+      },
+      {
+        "id": "C",
+        "text": "Childbirth and cardiac pain"
+      },
+      {
+        "id": "D",
+        "text": "Routine prevention of platelet coagulation to avoid heart attacks"
+      }
+    ],
+    "answer": "D",
+    "solution": "Narcotic analgesics are chiefly used for postoperative pain, cardiac pain, pains of terminal cancer, and in childbirth. Prevention of platelet coagulation to avoid heart attacks is a use of aspirin (a non-narcotic analgesic)."
+  }
+]

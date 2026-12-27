@@ -1,0 +1,158 @@
+[
+  {
+    "id": "act-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which set of actinides occurs naturally, while the remaining 11 elements ($Z = 93$ to $103$) are man-made trans-uranium elements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Th}, \\text{Pa}, \\text{U}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{U}, \\text{Np}, \\text{Pu}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Th}, \\text{U}, \\text{Am}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Ac}, \\text{Th}, \\text{Np}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The first three actinides Thorium ($\\text{Th}$, $Z = 90$), Protactinium ($\\text{Pa}$, $Z = 91$), and Uranium ($\\text{U}$, $Z = 92$) are natural elements. The 11 elements beyond uranium from Neptunium ($\\text{Np}$, $Z = 93$) to Lawrencium ($\\text{Lr}$, $Z = 103$) are man-made trans-uranium elements."
+  },
+  {
+    "id": "act-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the ground-state outer electronic configuration of Thorium ($\\text{Th}$, $Z = 90$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5f^2\\, 6d^0\\, 7s^2$"
+      },
+      {
+        "id": "B",
+        "text": "$5f^1\\, 6d^1\\, 7s^2$"
+      },
+      {
+        "id": "C",
+        "text": "$5f^0\\, 6d^2\\, 7s^2$"
+      },
+      {
+        "id": "D",
+        "text": "$5f^0\\, 6d^1\\, 7s^2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Although the general electronic configuration of actinides is $5f^{1\\text{--}14}\\, 6d^{0\\text{--}1}\\, 7s^2$, Thorium ($Z = 90$) has the ground-state configuration $5f^0\\, 6d^2\\, 7s^2$."
+  },
+  {
+    "id": "act-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the actinide series, which pair correctly matches the highest oxidation state (unstable) and the highest stable oxidation state?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$+7$ in $\\text{U}$ (unstable); $+6$ in $\\text{Np}$ (stable)"
+      },
+      {
+        "id": "B",
+        "text": "$+7$ in $\\text{Np}$ and $\\text{Pu}$ (unstable); $+6$ in $\\text{U}$ (stable)"
+      },
+      {
+        "id": "C",
+        "text": "$+6$ in $\\text{Np}$ and $\\text{Pu}$ (unstable); $+5$ in $\\text{Pa}$ (stable)"
+      },
+      {
+        "id": "D",
+        "text": "$+7$ in $\\text{Am}$ (unstable); $+4$ in $\\text{Th}$ (stable)"
+      }
+    ],
+    "answer": "B",
+    "solution": "The highest oxidation state in the actinide series is $+7$, exhibited by Neptunium ($\\text{Np}$) and Plutonium ($\\text{Pu}$), and it is unstable. The highest stable oxidation state is $+6$, shown by Uranium ($\\text{U}$)."
+  },
+  {
+    "id": "act-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following statements about actinide properties is INCORRECT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Actinides are silvery-white metals that tarnish when attacked by alkalis."
+      },
+      {
+        "id": "B",
+        "text": "All actinides are radioactive in nature."
+      },
+      {
+        "id": "C",
+        "text": "All actinides except thorium and americium have high densities."
+      },
+      {
+        "id": "D",
+        "text": "Their melting and boiling points increase regularly with increasing atomic number."
+      }
+    ],
+    "answer": "D",
+    "solution": "Actinides have high melting and boiling points, but they do not follow a regular gradation of melting or boiling points with increasing atomic number. Statements A, B, and C are all true."
+  },
+  {
+    "id": "act-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following actinide ions is colourless and has a spin-only magnetic moment of $0\\text{ BM}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Lr}^{3+}$ ($Z = 103$)"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Am}^{2+}$ ($Z = 95$)"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Cm}^{3+}$ ($Z = 96$)"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{U}^{3+}$ ($Z = 92$)"
+      }
+    ],
+    "answer": "A",
+    "solution": "Neutral $\\text{Lr}$ ($Z = 103$) has the configuration $5f^{14}\\, 6d^1\\, 7s^2$. Removing three electrons gives $\\text{Lr}^{3+}$ with configuration $5f^{14}$, which has an exactly full-filled $5f$-subshell and $n = 0$ unpaired electrons. Hence it is colourless and has $\\mu = \\sqrt{0(0+2)} = 0\\text{ BM}$."
+  },
+  {
+    "id": "act-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which comparison between lanthanides and actinides is completely accurate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lanthanides form complexes more strongly, and their oxides are more basic than those of actinides."
+      },
+      {
+        "id": "B",
+        "text": "Except promethium, lanthanides are non-radioactive, whereas all actinides are radioactive; actinides also show a stronger tendency towards complex formation and more basic oxides/hydroxides."
+      },
+      {
+        "id": "C",
+        "text": "Both series show $+2$ and $+4$ as their only secondary oxidation states besides $+3$."
+      },
+      {
+        "id": "D",
+        "text": "Actinide contraction is caused by poor shielding of $6d$-electrons, whereas lanthanide contraction is caused by poor shielding of $4f$-electrons."
+      }
+    ],
+    "answer": "B",
+    "solution": "Except promethium ($\\text{Pm}$), lanthanides are non-radioactive while all actinides are radioactive. Actinides have a stronger tendency towards complex formation, their oxides and hydroxides are more basic, and besides $+3$ they show $+4, +5, +6$ (and unstable $+7$), whereas lanthanides show $+2$ and $+4$. Actinide contraction is due to poor shielding of $5f$-electrons."
+  }
+]

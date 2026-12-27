@@ -1,0 +1,158 @@
+[
+  {
+    "id": "peg-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a photoelectric experiment at constant frequency and fixed retarding potential, how does the photoelectric current vary with the intensity of incident light?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It remains constant for all intensities."
+      },
+      {
+        "id": "B",
+        "text": "It increases linearly along a straight line passing through the origin."
+      },
+      {
+        "id": "C",
+        "text": "It increases with the square of the intensity."
+      },
+      {
+        "id": "D",
+        "text": "It decreases exponentially as intensity increases."
+      }
+    ],
+    "answer": "B",
+    "solution": "When frequency and retarding potential are kept constant, the photoelectric current is directly proportional to the intensity of incident radiation, producing a straight line through the origin."
+  },
+  {
+    "id": "peg-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "On a graph of maximum kinetic energy $K_{\\max}$ versus incident frequency $\\nu$ for three different metals $m_1, m_2, m_3$, what is true about the slopes of the three lines?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are all equal to Planck's constant $h$."
+      },
+      {
+        "id": "B",
+        "text": "The metal with the highest work function has the steepest slope."
+      },
+      {
+        "id": "C",
+        "text": "The slope equals $e/h$ for all three metals."
+      },
+      {
+        "id": "D",
+        "text": "Each metal has a slope proportional to its threshold frequency $\\nu_{\\text{th}}$."
+      }
+    ],
+    "answer": "A",
+    "solution": "The lines for different metals are parallel with the same angle $\\theta$, and their common slope is $\\tan\\theta = A = 6.63 \\times 10^{-34}\\text{ J}\\cdot\\text{s} = h$."
+  },
+  {
+    "id": "peg-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When plotting photocurrent $I_p$ against potential difference $(V_A - V_C)$ for two intensities $I_2 > I_1$ at the same frequency $\\nu$, which statement is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both curves have the same saturation current, but $I_2$ has a larger stopping potential."
+      },
+      {
+        "id": "B",
+        "text": "Both curves have the same stopping potential $-V_s$, while the saturation current $I_{s2} > I_{s1}$."
+      },
+      {
+        "id": "C",
+        "text": "Both curves start at the origin and reach different saturation currents."
+      },
+      {
+        "id": "D",
+        "text": "The curve for $I_2$ has a smaller stopping potential magnitude than $I_1$."
+      }
+    ],
+    "answer": "B",
+    "solution": "At constant frequency, stopping potential $V_s$ is independent of intensity, so both curves meet at $-V_s$. However, saturation current is proportional to intensity, so $I_{s2} > I_{s1}$."
+  },
+  {
+    "id": "peg-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the classical wave theory of light, how is the intensity $I$ related to the average energy density $u_{\\text{av}}$ and maximum electric field $E_0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$I = \\frac{u_{\\text{av}}}{c} = \\varepsilon_0 E_0^2 c$"
+      },
+      {
+        "id": "B",
+        "text": "$I = u_{\\text{av}} c = \\frac{1}{2}\\varepsilon_0 E_0^2 c$"
+      },
+      {
+        "id": "C",
+        "text": "$I = u_{\\text{av}} c^2 = \\frac{1}{2}\\varepsilon_0 E_0^2 c^2$"
+      },
+      {
+        "id": "D",
+        "text": "$I = \\frac{1}{2} u_{\\text{av}} c = \\varepsilon_0 E_0 c$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Over a cylinder of area $A$ and length $c\\Delta t$, the energy is $U = u_{\\text{av}}(c\\Delta t)A$, giving $I = \\frac{U}{A\\Delta t} = u_{\\text{av}}c = \\frac{1}{2}\\varepsilon_0 E_0^2 c$."
+  },
+  {
+    "id": "peg-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Light described by $E = (100\\text{ V/m})\\left[\\sin(5 \\times 10^{15}\\text{ s}^{-1})t + \\sin(8 \\times 10^{15}\\text{ s}^{-1})t\\right]$ is incident on a metal of work function $2.0\\text{ eV}$. Taking $h = 4.14 \\times 10^{-15}\\text{ eV}\\cdot\\text{s}$, what is the maximum kinetic energy of the emitted photoelectrons?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.29\\text{ eV}$"
+      },
+      {
+        "id": "B",
+        "text": "$3.27\\text{ eV}$"
+      },
+      {
+        "id": "C",
+        "text": "$5.27\\text{ eV}$"
+      },
+      {
+        "id": "D",
+        "text": "$2.00\\text{ eV}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The maximum kinetic energy is determined by the larger angular frequency $\\omega = 8 \\times 10^{15}\\text{ s}^{-1}$, so $\\nu = \\frac{8 \\times 10^{15}}{2\\pi}\\text{ Hz}$. Thus $h\\nu = 4.14 \\times 10^{-15} \\times \\frac{8 \\times 10^{15}}{2\\pi} \\approx 5.27\\text{ eV}$, and $K_{\\max} = 5.27 - 2.0 = 3.27\\text{ eV}$."
+  },
+  {
+    "id": "peg-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A potassium foil (work function $1.8\\text{ eV}$, atomic target area $A = 5.3 \\times 10^{-20}\\text{ m}^2$) is placed $0.5\\text{ m}$ from an isotropic $1.0\\text{ W}$ point light source. What soak-up time $t = \\frac{W}{IA}$ does classical wave theory predict for an electron to escape?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10^{-9}\\text{ s}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.17\\text{ s}$"
+      },
+      {
+        "id": "C",
+        "text": "$17\\text{ s}$"
+      },
+      {
+        "id": "D",
+        "text": "$170\\text{ s}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "At $r = 0.5\\text{ m}$, $I = \\frac{1.0}{4\\pi(0.5)^2} \\approx 0.32\\text{ W/m}^2$. The rate of energy incident on area $A$ is $IA = 0.32 \\times 5.3 \\times 10^{-20} \\approx 1.7 \\times 10^{-20}\\text{ J/s}$. Therefore $t = \\frac{1.8 \\times 1.6 \\times 10^{-19}}{1.7 \\times 10^{-20}} \\approx 17\\text{ s}$."
+  }
+]

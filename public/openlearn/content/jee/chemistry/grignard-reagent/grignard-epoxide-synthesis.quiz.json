@@ -1,0 +1,158 @@
+[
+  {
+    "id": "gep-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the final organic product when a Grignard reagent $R\\text{-MgX}$ reacts with oxirane followed by hydrolysis with $\\text{H}_2\\text{O}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$R\\text{-CH}_2\\text{-CH}_2\\text{-OH}$"
+      },
+      {
+        "id": "B",
+        "text": "$R\\text{-CH}_2\\text{-OH}$"
+      },
+      {
+        "id": "C",
+        "text": "$R\\text{-O-CH}_2\\text{-CH}_3$"
+      },
+      {
+        "id": "D",
+        "text": "$R\\text{-CH(OH)-CH}_3$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Oxirane contributes a two-carbon $-\\text{CH}_2\\text{-CH}_2-$ unit. Nucleophilic ring opening by $R\\text{-MgX}$ forms the alkoxide intermediate $R\\text{-CH}_2\\text{-CH}_2\\text{-OMgX}$, which upon hydrolysis with $\\text{H}_2\\text{O}$ yields the primary ($1^\\circ$) alcohol $R\\text{-CH}_2\\text{-CH}_2\\text{-OH}$."
+  },
+  {
+    "id": "gep-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which intermediate is formed immediately after $R\\text{-MgX}$ opens the oxirane ring before $\\text{H}_2\\text{O}$ is added?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$R\\text{-CH}_2\\text{-OMgX}$"
+      },
+      {
+        "id": "B",
+        "text": "$R\\text{-CH}_2\\text{-CH}_2\\text{-OMgX}$"
+      },
+      {
+        "id": "C",
+        "text": "$R\\text{-O-O-MgX}$"
+      },
+      {
+        "id": "D",
+        "text": "$R\\text{-CH}_2\\text{-CH}_2\\text{-X}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In Step 1, the nucleophilic $R$ group attacks one of the $-\\text{CH}_2-$ carbons of oxirane, breaking the $\\text{C O}$ ring bond to form the magnesium alkoxide intermediate $R\\text{-CH}_2\\text{-CH}_2\\text{-OMgX}$."
+  },
+  {
+    "id": "gep-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why are epoxides much more reactive toward nucleophilic ring opening than ordinary acyclic ethers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Epoxides contain a highly strained three-membered ring"
+      },
+      {
+        "id": "B",
+        "text": "Epoxides contain a carbonyl $\\text{C=O}$ double bond"
+      },
+      {
+        "id": "C",
+        "text": "Epoxides are stronger oxidizing agents than $\\text{O}_2$"
+      },
+      {
+        "id": "D",
+        "text": "Ordinary ethers cannot dissolve Grignard reagents"
+      }
+    ],
+    "answer": "A",
+    "solution": "The three-membered ring of an epoxide has severe ring strain, which makes it much more reactive toward nucleophilic substitution than ordinary ethers."
+  },
+  {
+    "id": "gep-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which Grignard reagent should be reacted with oxirane (followed by $\\text{H}_2\\text{O}$) to synthesize 1-butanol ($\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CH}_2\\text{OH}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CH}_3\\text{MgBr}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CH}_3\\text{CH}_2\\text{MgBr}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{MgBr}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CH}_2\\text{MgBr}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "1-Butanol has 4 carbon atoms. Since oxirane supplies 2 carbons ($-\\text{CH}_2\\text{-CH}_2-$), the Grignard reagent must supply the remaining 2 carbons, which is ethylmagnesium bromide ($\\text{CH}_3\\text{CH}_2\\text{MgBr}$)."
+  },
+  {
+    "id": "gep-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When $\\text{CH}_3\\text{MgBr}$ reacts with the unsymmetrical epoxide 2-methyloxirane, followed by hydrolysis with $\\text{H}_2\\text{O}$, what is the major alcohol formed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2-methyl-1-propanol"
+      },
+      {
+        "id": "B",
+        "text": "1-butanol"
+      },
+      {
+        "id": "C",
+        "text": "2-butanol"
+      },
+      {
+        "id": "D",
+        "text": "2-methyl-2-propanol"
+      }
+    ],
+    "answer": "C",
+    "solution": "Under basic/nucleophilic conditions, ring opening of an unsymmetrical epoxide occurs primarily at the less substituted carbon atom. Thus $\\text{CH}_3-$ attacks the $-\\text{CH}_2-$ carbon of 2-methyloxirane, giving $\\text{CH}_3\\text{-CH}_2\\text{-CH(OMgBr)-CH}_3$, which hydrolyzes to 2-butanol."
+  },
+  {
+    "id": "gep-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A chemist wants to convert $\\text{CH}_3\\text{CH}_2\\text{MgBr}$ into a primary ($1^\\circ$) alcohol. Comparing reaction with formaldehyde ($\\text{HCHO}$) versus oxirane (each followed by $\\text{H}_2\\text{O}$), which pair of products is obtained?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1-propanol from formaldehyde; 1-butanol from oxirane"
+      },
+      {
+        "id": "B",
+        "text": "1-butanol from formaldehyde; 1-propanol from oxirane"
+      },
+      {
+        "id": "C",
+        "text": "1-propanol from both reagents"
+      },
+      {
+        "id": "D",
+        "text": "Ethanol from formaldehyde; 1-propanol from oxirane"
+      }
+    ],
+    "answer": "A",
+    "solution": "Formaldehyde adds 1 carbon to $\\text{CH}_3\\text{CH}_2\\text{MgBr}$ to give 1-propanol ($\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{OH}$), whereas oxirane adds 2 carbons to give 1-butanol ($\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CH}_2\\text{OH}$)."
+  }
+]

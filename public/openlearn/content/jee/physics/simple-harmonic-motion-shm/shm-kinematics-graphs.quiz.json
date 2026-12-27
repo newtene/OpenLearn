@@ -1,0 +1,158 @@
+[
+  {
+    "id": "kng-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For a particle executing simple harmonic motion with amplitude $A$ and angular frequency $\\omega$, where is its speed maximum, and what is that maximum speed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "At the mean position ($x = 0$), with speed $\\omega A$"
+      },
+      {
+        "id": "B",
+        "text": "At the extreme positions ($x = \\pm A$), with speed $\\omega A$"
+      },
+      {
+        "id": "C",
+        "text": "At the mean position ($x = 0$), with speed $\\omega^2 A$"
+      },
+      {
+        "id": "D",
+        "text": "At $x = A/2$, with speed $\\omega A / 2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "From $v = \\omega \\sqrt{A^2 - x^2}$, speed is maximum when $x = 0$ (the mean position), giving $v_{\\max} = \\omega A$. At the extreme positions ($x = \\pm A$), $v = 0$."
+  },
+  {
+    "id": "kng-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the shape of the graph between acceleration $a$ and displacement $x$ for a particle executing SHM?",
+    "options": [
+      {
+        "id": "A",
+        "text": "An ellipse centered at the origin"
+      },
+      {
+        "id": "B",
+        "text": "A parabola opening upward"
+      },
+      {
+        "id": "C",
+        "text": "A straight line passing through the origin with a negative slope"
+      },
+      {
+        "id": "D",
+        "text": "A straight line passing through the origin with a positive slope"
+      }
+    ],
+    "answer": "C",
+    "solution": "In SHM, $a = -\\omega^2 x$. Since $\\omega^2$ is a positive constant, this is the equation of a straight line passing through the origin with a negative slope of $-\\omega^2$."
+  },
+  {
+    "id": "kng-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The velocity-displacement relation for a particle in SHM is $\\frac{x^2}{9} + \\frac{v^2}{144\\pi^2} = 1$, where $x$ is in $\\text{cm}$ and $v$ is in $\\text{cm/s}$. What is the frequency of the SHM?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1\\text{ Hz}$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\text{ Hz}$"
+      },
+      {
+        "id": "C",
+        "text": "$4\\text{ Hz}$"
+      },
+      {
+        "id": "D",
+        "text": "$12\\text{ Hz}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Comparing with $\\frac{x^2}{A^2} + \\frac{v^2}{(A\\omega)^2} = 1$, we have $A^2 = 9 \\implies A = 3\\text{ cm}$ and $(A\\omega)^2 = 144\\pi^2 \\implies A\\omega = 12\\pi\\text{ cm/s}$. Thus $\\omega = \\frac{12\\pi}{3} = 4\\pi\\text{ rad/s}$, which gives $f = \\frac{\\omega}{2\\pi} = 2\\text{ Hz}$."
+  },
+  {
+    "id": "kng-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "On a $v$-$x$ graph of simple harmonic motion, under what condition is the resulting ellipse elongated along the velocity ($v$) axis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\omega < 1$"
+      },
+      {
+        "id": "B",
+        "text": "$\\omega = 1$"
+      },
+      {
+        "id": "C",
+        "text": "$\\omega > 1$"
+      },
+      {
+        "id": "D",
+        "text": "$A > 1$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The semi-axes of the $v$-$x$ ellipse $\\frac{x^2}{A^2} + \\frac{v^2}{(A\\omega)^2} = 1$ are $A$ along the $x$-axis and $A\\omega$ along the $v$-axis. The ellipse is elongated along the $v$-axis when $A\\omega > A$, which requires $\\omega > 1$."
+  },
+  {
+    "id": "kng-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A particle executes SHM with amplitude $A = 5\\text{ cm}$ and angular frequency $\\omega = 4\\text{ rad/s}$. At displacement $x = 3\\text{ cm}$, what is the ratio of the magnitude of its acceleration to its speed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\text{ s}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$3\\text{ s}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$4\\text{ s}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$12\\text{ s}^{-1}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At $x = 3\\text{ cm}$, the magnitude of acceleration is $|a| = \\omega^2 x = 4^2 \\times 3 = 48\\text{ cm/s}^2$. The speed is $|v| = \\omega \\sqrt{A^2 - x^2} = 4\\sqrt{5^2 - 3^2} = 4 \\times 4 = 16\\text{ cm/s}$. Therefore, $\\frac{|a|}{|v|} = \\frac{48}{16} = 3\\text{ s}^{-1}$."
+  },
+  {
+    "id": "kng-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The acceleration-velocity ($a$-$v$) graph of a particle executing SHM is an ellipse with intercepts $(\\pm 10\\pi, 0)$ on the $v$-axis (in $\\text{m/s}$) and $(0, \\pm 200\\pi^2)$ on the $a$-axis (in $\\text{m/s}^2$). What are the amplitude $A$ and time period $T$ of the motion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$A = 0.5\\text{ m},\\ T = 0.1\\text{ s}$"
+      },
+      {
+        "id": "B",
+        "text": "$A = 2\\text{ m},\\ T = 0.1\\text{ s}$"
+      },
+      {
+        "id": "C",
+        "text": "$A = 0.5\\text{ m},\\ T = 0.2\\text{ s}$"
+      },
+      {
+        "id": "D",
+        "text": "$A = 1\\text{ m},\\ T = 0.05\\text{ s}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "From the $a$-$v$ ellipse $\\frac{v^2}{(A\\omega)^2} + \\frac{a^2}{(\\omega^2 A)^2} = 1$, we have $v_{\\max} = A\\omega = 10\\pi\\text{ m/s}$ and $a_{\\max} = \\omega^2 A = 200\\pi^2\\text{ m/s}^2$. Dividing gives $\\omega = \\frac{a_{\\max}}{v_{\\max}} = \\frac{200\\pi^2}{10\\pi} = 20\\pi\\text{ rad/s}$. Thus $T = \\frac{2\\pi}{20\\pi} = 0.1\\text{ s}$ and $A = \\frac{10\\pi}{20\\pi} = 0.5\\text{ m}$."
+  }
+]

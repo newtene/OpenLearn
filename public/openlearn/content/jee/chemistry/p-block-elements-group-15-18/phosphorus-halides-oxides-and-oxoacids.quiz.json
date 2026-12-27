@@ -1,0 +1,158 @@
+[
+  {
+    "id": "phox-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the products formed when phosphorus trichloride ($\\text{PCl}_3$) reacts with acetic acid ($\\text{CH}_3\\text{COOH}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CH}_3\\text{COCl}$ and $\\text{H}_3\\text{PO}_3$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CH}_3\\text{COCl}$, $\\text{POCl}_3$, and $\\text{HCl}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CH}_3\\text{Cl}$ and $\\text{H}_3\\text{PO}_4$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{CH}_3\\text{COCl}$ and $\\text{H}_3\\text{PO}_4$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Phosphorus trichloride reacts with organic compounds containing an $-\\text{OH}$ group according to $3\\text{CH}_3\\text{COOH} + \\text{PCl}_3 \\rightarrow 3\\text{CH}_3\\text{COCl} + \\text{H}_3\\text{PO}_3$, producing acetyl chloride and orthophosphorous acid."
+  },
+  {
+    "id": "phox-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following correctly describes the basicity of hypophosphorous acid ($\\text{H}_3\\text{PO}_2$) and orthophosphorous acid ($\\text{H}_3\\text{PO}_3$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both are tribasic"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{H}_3\\text{PO}_2$ is dibasic and $\\text{H}_3\\text{PO}_3$ is monobasic"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{H}_3\\text{PO}_2$ is monobasic and $\\text{H}_3\\text{PO}_3$ is dibasic"
+      },
+      {
+        "id": "D",
+        "text": "Both are dibasic"
+      }
+    ],
+    "answer": "C",
+    "solution": "Basicity is determined by the number of ionisable $\\text{P–OH}$ bonds. $\\text{H}_3\\text{PO}_2$ has one $\\text{P–OH}$ bond (monobasic) and two $\\text{P–H}$ bonds, whereas $\\text{H}_3\\text{PO}_3$ has two $\\text{P–OH}$ bonds (dibasic) and one $\\text{P–H}$ bond."
+  },
+  {
+    "id": "phox-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the solid state, $\\text{PCl}_5$ exists as an ionic solid $[\\text{PCl}_4]^+[\\text{PCl}_6]^-$. What are the geometries of the cation and anion, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Square planar and octahedral"
+      },
+      {
+        "id": "B",
+        "text": "Tetrahedral and octahedral"
+      },
+      {
+        "id": "C",
+        "text": "Trigonal bipyramidal and tetrahedral"
+      },
+      {
+        "id": "D",
+        "text": "Pyramidal and square bipyramidal"
+      }
+    ],
+    "answer": "B",
+    "solution": "While $\\text{PCl}_5$ is trigonal bipyramidal in the gas and liquid phases, in the solid state it exists as $[\\text{PCl}_4]^+[\\text{PCl}_6]^-$, where the cation $[\\text{PCl}_4]^+$ is tetrahedral and the anion $[\\text{PCl}_6]^-$ is octahedral."
+  },
+  {
+    "id": "phox-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which phosphorus oxoacid has phosphorus in the $+4$ oxidation state and contains a direct $\\text{P–P}$ bond?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pyrophosphorous acid ($\\text{H}_4\\text{P}_2\\text{O}_5$)"
+      },
+      {
+        "id": "B",
+        "text": "Pyrophosphoric acid ($\\text{H}_4\\text{P}_2\\text{O}_7$)"
+      },
+      {
+        "id": "C",
+        "text": "Hypophosphoric acid ($\\text{H}_4\\text{P}_2\\text{O}_6$)"
+      },
+      {
+        "id": "D",
+        "text": "Cyclotrimetaphosphoric acid ($(\\text{HPO}_3)_3$)"
+      }
+    ],
+    "answer": "C",
+    "solution": "Hypophosphoric acid ($\\text{H}_4\\text{P}_2\\text{O}_6$) has phosphorus in the $+4$ oxidation state and contains four $\\text{P–OH}$ bonds, two $\\text{P=O}$ bonds, and one $\\text{P–P}$ bond."
+  },
+  {
+    "id": "phox-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When orthophosphoric acid ($\\text{H}_3\\text{PO}_4$) is heated gently at $220^\\circ\\text{C}$ and then strongly at $320^\\circ\\text{C}$, what are the respective products formed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{H}_4\\text{P}_2\\text{O}_5$ at $220^\\circ\\text{C}$, then $\\text{PH}_3$ at $320^\\circ\\text{C}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{H}_4\\text{P}_2\\text{O}_7$ at $220^\\circ\\text{C}$, then $(\\text{HPO}_3)_n$ at $320^\\circ\\text{C}$"
+      },
+      {
+        "id": "C",
+        "text": "$(\\text{HPO}_3)_n$ at $220^\\circ\\text{C}$, then $\\text{P}_4\\text{O}_{10}$ at $320^\\circ\\text{C}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{H}_3\\text{PO}_3$ at $220^\\circ\\text{C}$, then $\\text{H}_4\\text{P}_2\\text{O}_7$ at $320^\\circ\\text{C}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Orthophosphoric acid undergoes stepwise dehydration on heating: gentle heating at $220^\\circ\\text{C}$ gives pyrophosphoric acid ($\\text{H}_4\\text{P}_2\\text{O}_7$), and strong heating at $320^\\circ\\text{C}$ gives metaphosphoric acid ($(\\text{HPO}_3)_n$)."
+  },
+  {
+    "id": "phox-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement about Graham's salt (Calgon), $(\\text{NaPO}_3)_n$, is true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is prepared by slow cooling of molten $\\text{NaH}_2\\text{PO}_4$ below $40^\\circ\\text{C}$"
+      },
+      {
+        "id": "B",
+        "text": "Its aqueous solution precipitates $\\text{Ca}^{2+}$ and $\\text{Mg}^{2+}$ ions but not $\\text{Ag}^+$"
+      },
+      {
+        "id": "C",
+        "text": "It is formed by quenching molten $\\text{NaPO}_3$ from $625^\\circ\\text{C}$ and softens water without precipitating $\\text{Ca}^{2+}$ and $\\text{Mg}^{2+}$"
+      },
+      {
+        "id": "D",
+        "text": "It is an insoluble crystalline solid that cannot react with $\\text{Pb}^{2+}$ ions"
+      }
+    ],
+    "answer": "C",
+    "solution": "Graham's salt is formed by rapid cooling (quenching) of molten $\\text{NaPO}_3$ at $625^\\circ\\text{C}$. It is soluble in water, forms precipitates with $\\text{Pb}^{2+}$ and $\\text{Ag}^+$, and softens water without precipitating $\\text{Ca}^{2+}$ and $\\text{Mg}^{2+}$."
+  }
+]

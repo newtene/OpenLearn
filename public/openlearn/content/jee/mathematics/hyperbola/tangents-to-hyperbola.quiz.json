@@ -1,0 +1,158 @@
+[
+  {
+    "id": "tan-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the condition for the line $y = mx + c$ to be tangent to the standard hyperbola $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$c^2 = a^2m^2 + b^2$"
+      },
+      {
+        "id": "B",
+        "text": "$c^2 = a^2m^2 - b^2$"
+      },
+      {
+        "id": "C",
+        "text": "$c^2 = b^2m^2 - a^2$"
+      },
+      {
+        "id": "D",
+        "text": "$c^2 = a^2 + b^2m^2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Substituting $y = mx + c$ into $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ gives $(b^2 - a^2m^2)x^2 - 2a^2mcx - a^2(b^2 + c^2) = 0$, whose discriminant is $D = 4a^2b^2(b^2 + c^2 - a^2m^2)$. Setting $D = 0$ yields $c^2 = a^2m^2 - b^2$."
+  },
+  {
+    "id": "tan-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the equation of the tangent to the hyperbola $16x^2 - 9y^2 = 144$ at the point $\\left(5, \\frac{16}{3}\\right)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5x - 3y = 9$"
+      },
+      {
+        "id": "B",
+        "text": "$5x + 3y = 9$"
+      },
+      {
+        "id": "C",
+        "text": "$3x - 5y = 9$"
+      },
+      {
+        "id": "D",
+        "text": "$5x - 3y = 16$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Dividing by $144$ gives $\\frac{x^2}{9} - \\frac{y^2}{16} = 1$, so $a^2 = 9$ and $b^2 = 16$. Using point form $\\frac{xx_1}{a^2} - \\frac{yy_1}{b^2} = 1$ at $\\left(5, \\frac{16}{3}\\right)$ gives $\\frac{5x}{9} - \\frac{y(16/3)}{16} = 1 \\implies \\frac{5x}{9} - \\frac{y}{3} = 1 \\implies 5x - 3y = 9$."
+  },
+  {
+    "id": "tan-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What are the equations of the tangents to the hyperbola $x^2 - 4y^2 = 36$ with slope $-1$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x + y \\pm 3\\sqrt{3} = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$x - y \\pm 3\\sqrt{3} = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$x + y \\pm 3\\sqrt{5} = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$x + y \\pm 6 = 0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Rewriting $x^2 - 4y^2 = 36$ as $\\frac{x^2}{36} - \\frac{y^2}{9} = 1$ gives $a^2 = 36$ and $b^2 = 9$. With $m = -1$, the slope-form tangent is $y = (-1)x \\pm \\sqrt{36(-1)^2 - 9} = -x \\pm \\sqrt{27} = -x \\pm 3\\sqrt{3}$, which is $x + y \\pm 3\\sqrt{3} = 0$."
+  },
+  {
+    "id": "tan-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For which values of $m$ does the hyperbola $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ admit real tangents of slope $m$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$|m| < \\frac{b}{a}$"
+      },
+      {
+        "id": "B",
+        "text": "$|m| > \\frac{b}{a}$"
+      },
+      {
+        "id": "C",
+        "text": "$|m| > \\frac{a}{b}$"
+      },
+      {
+        "id": "D",
+        "text": "All $m \\in \\mathbb{R}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the slope form $y = mx \\pm \\sqrt{a^2m^2 - b^2}$, a real tangent with finite-point contact requires $a^2m^2 - b^2 > 0$, which simplifies to $|m| > \\frac{b}{a}$."
+  },
+  {
+    "id": "tan-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If the line $x\\cos\\alpha + y\\sin\\alpha = p$ touches the hyperbola $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$, which relation must hold?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$a^2\\cos^2\\alpha + b^2\\sin^2\\alpha = p^2$"
+      },
+      {
+        "id": "B",
+        "text": "$a^2\\sin^2\\alpha - b^2\\cos^2\\alpha = p^2$"
+      },
+      {
+        "id": "C",
+        "text": "$a^2\\cos^2\\alpha - b^2\\sin^2\\alpha = p^2$"
+      },
+      {
+        "id": "D",
+        "text": "$b^2\\cos^2\\alpha - a^2\\sin^2\\alpha = p^2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Rewriting the line as $y = -x\\cot\\alpha + p\\csc\\alpha$ gives $m = -\\cot\\alpha$ and $c = p\\csc\\alpha$. Applying $c^2 = a^2m^2 - b^2$ yields $p^2\\csc^2\\alpha = a^2\\cot^2\\alpha - b^2$. Multiplying by $\\sin^2\\alpha$ gives $p^2 = a^2\\cos^2\\alpha - b^2\\sin^2\\alpha$ (which also holds when $\\sin\\alpha = 0$)."
+  },
+  {
+    "id": "tan-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following is a common tangent to the hyperbola $9x^2 - 16y^2 = 144$ and the circle $x^2 + y^2 = 9$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$y = 3\\sqrt{\\frac{2}{7}}x + \\frac{15}{\\sqrt{7}}$"
+      },
+      {
+        "id": "B",
+        "text": "$y = 3\\sqrt{\\frac{2}{7}}x + \\frac{9}{\\sqrt{7}}$"
+      },
+      {
+        "id": "C",
+        "text": "$y = \\sqrt{\\frac{2}{7}}x + \\frac{15}{\\sqrt{7}}$"
+      },
+      {
+        "id": "D",
+        "text": "$y = 3\\sqrt{\\frac{7}{2}}x - \\frac{15}{\\sqrt{7}}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For $\\frac{x^2}{16} - \\frac{y^2}{9} = 1$, a tangent is $y = mx \\pm \\sqrt{16m^2 - 9}$. For $x^2 + y^2 = 9$, a tangent is $y = mx \\pm 3\\sqrt{1 + m^2}$. Equating intercepts gives $9(1 + m^2) = 16m^2 - 9 \\implies 7m^2 = 18 \\implies m = \\pm 3\\sqrt{\\frac{2}{7}}$, and $c = \\pm 3\\sqrt{1 + \\frac{18}{7}} = \\pm \\frac{15}{\\sqrt{7}}$."
+  }
+]

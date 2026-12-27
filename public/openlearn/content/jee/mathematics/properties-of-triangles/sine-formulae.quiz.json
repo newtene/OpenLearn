@@ -1,0 +1,158 @@
+[
+  {
+    "id": "sin-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In any $\\triangle ABC$ with area $\\Delta$ and circumradius $R$, which of the following is equal to $\\frac{a}{\\sin A}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{abc}{2\\Delta}$ and $2R$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{abc}{4\\Delta}$ and $R$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2\\Delta}{abc}$ and $\\frac{1}{2R}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{abc}{\\Delta}$ and $4R$"
+      }
+    ],
+    "answer": "A",
+    "solution": "By the Sine Formulae, $\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C} = \\lambda = \\frac{abc}{2\\Delta} = 2R$."
+  },
+  {
+    "id": "sin-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If the angles of a triangle are in the ratio $4 : 1 : 1$, what is the ratio of its greatest side to its perimeter?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2 + \\sqrt{3}}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\sqrt{3}}{2 + \\sqrt{3}}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\sqrt{3}}{2 - \\sqrt{3}}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2}{2 + \\sqrt{3}}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The angles are $120^\\circ, 30^\\circ, 30^\\circ$. By the Sine Formula, $\\frac{a}{\\sin 120^\\circ} = \\frac{b}{\\sin 30^\\circ} = \\frac{c}{\\sin 30^\\circ}$, which gives $\\frac{a}{\\sqrt{3}} = \\frac{b}{1} = \\frac{c}{1} = k$. Thus $a = \\sqrt{3}k$ and perimeter $= (2 + \\sqrt{3})k$, so the required ratio is $\\frac{\\sqrt{3}}{2 + \\sqrt{3}}$."
+  },
+  {
+    "id": "sin-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In $\\triangle ABC$, if $b = 3$, $c = 4$, and $\\angle B = \\frac{\\pi}{3}$, then the number of such triangles is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$0$"
+      },
+      {
+        "id": "D",
+        "text": "Infinite"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using the Sine Formula, $\\frac{\\sin B}{b} = \\frac{\\sin C}{c} \\implies \\frac{\\sin(\\pi/3)}{3} = \\frac{\\sin C}{4} \\implies \\frac{\\sqrt{3}}{6} = \\frac{\\sin C}{4} \\implies \\sin C = \\frac{2}{\\sqrt{3}} > 1$, which is impossible. Therefore, $0$ triangles exist."
+  },
+  {
+    "id": "sin-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In $\\triangle ABC$, if $\\angle A = 45^\\circ$, $\\angle B = 60^\\circ$, and side $a = \\sqrt{2}$, what is the circumradius $R$ of the triangle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{2}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $2R = \\frac{a}{\\sin A}$, we get $2R = \\frac{\\sqrt{2}}{\\sin 45^\\circ} = \\frac{\\sqrt{2}}{1/\\sqrt{2}} = 2$, so $R = 1$."
+  },
+  {
+    "id": "sin-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The sides of a triangle are three consecutive natural numbers, and its largest angle is twice the smallest one. What are the sides of the triangle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2, 3, 4$"
+      },
+      {
+        "id": "B",
+        "text": "$3, 4, 5$"
+      },
+      {
+        "id": "C",
+        "text": "$4, 5, 6$"
+      },
+      {
+        "id": "D",
+        "text": "$5, 6, 7$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Let the sides be $n, n+1, n+2$ opposite to $B, C, A$ respectively, with $A = 2B$ and $C = 180^\\circ - 3B$. By the Sine Formula, $\\frac{\\sin 2B}{n+2} = \\frac{\\sin B}{n} = \\frac{\\sin 3B}{n+1}$. From the first two ratios, $\\cos B = \\frac{n+2}{2n}$. From the second and third ratios, $\\frac{n+1}{n} = 3 - 4\\sin^2 B = -1 + 4\\cos^2 B$. Substituting $\\cos B$ gives $\\frac{2n+1}{n} = \\frac{n^2+4n+4}{n^2} \\implies n^2 - 3n - 4 = 0 \\implies n = 4$ (since $n \\in \\mathbb{N}$). Thus the sides are $4, 5, 6$."
+  },
+  {
+    "id": "sin-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In $\\triangle ABC$, if $\\frac{a}{\\sin A} = 10$ and $\\Delta = 24$, what is the product of the three side lengths $abc$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$240$"
+      },
+      {
+        "id": "B",
+        "text": "$480$"
+      },
+      {
+        "id": "C",
+        "text": "$120$"
+      },
+      {
+        "id": "D",
+        "text": "$960$"
+      }
+    ],
+    "answer": "B",
+    "solution": "From the Sine Formulae, $\\frac{a}{\\sin A} = \\frac{abc}{2\\Delta}$. Given $\\frac{a}{\\sin A} = 10$ and $\\Delta = 24$, we have $10 = \\frac{abc}{2(24)} = \\frac{abc}{48} \\implies abc = 480$."
+  }
+]

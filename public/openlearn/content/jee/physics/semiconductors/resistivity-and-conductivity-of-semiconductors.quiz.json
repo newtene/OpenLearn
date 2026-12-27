@@ -1,0 +1,158 @@
+[
+  {
+    "id": "con-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which expression correctly defines the mobility $\\mu$ of a charge carrier with drift velocity $v_d$ in an electric field $E$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\mu = \\frac{v_d}{E}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\mu = v_d E$"
+      },
+      {
+        "id": "C",
+        "text": "$\\mu = \\frac{E}{v_d}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\mu = n e v_d$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Mobility is defined as the drift velocity per unit electric field, so $\\mu = \\frac{v_d}{E}$."
+  },
+  {
+    "id": "con-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For an intrinsic semiconductor with carrier concentration $n_e = n_h = n$, electron mobility $\\mu_e$, and hole mobility $\\mu_h$, what is its electrical conductivity $\\sigma$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sigma = e n (\\mu_e - \\mu_h)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sigma = e n (\\mu_e + \\mu_h)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sigma = \\frac{e n}{\\mu_e + \\mu_h}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sigma = e n \\mu_e \\mu_h$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Both electrons and holes contribute conventional current in the same direction. With $n_e = n_h = n$, $\\sigma = e(n_e \\mu_e + n_h \\mu_h) = e n (\\mu_e + \\mu_h)$."
+  },
+  {
+    "id": "con-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A metallic conductor of cross-sectional area $2.0 \\times 10^{-6}\\text{ m}^2$ carries a current of $6.4\\text{ A}$. If the free electron density is $8.0 \\times 10^{28}\\text{ m}^{-3}$ and $e = 1.6 \\times 10^{-19}\\text{ C}$, what is the drift velocity of the electrons?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2.5 \\times 10^{-4}\\text{ m/s}$"
+      },
+      {
+        "id": "B",
+        "text": "$5.0 \\times 10^{-4}\\text{ m/s}$"
+      },
+      {
+        "id": "C",
+        "text": "$1.25 \\times 10^{-4}\\text{ m/s}$"
+      },
+      {
+        "id": "D",
+        "text": "$2.5 \\times 10^{-3}\\text{ m/s}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $I = n e A v_d$, we get $v_d = \\frac{I}{n e A} = \\frac{6.4}{(8.0 \\times 10^{28})(1.6 \\times 10^{-19})(2.0 \\times 10^{-6})} = \\frac{6.4}{2.56 \\times 10^{4}} = 2.5 \\times 10^{-4}\\text{ m/s}$."
+  },
+  {
+    "id": "con-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two pure silicon samples are doped to the same majority carrier concentration ($10^{21}\\text{ m}^{-3}$): Sample 1 with a pentavalent donor and Sample 2 with a trivalent acceptor. How do their conductivities $\\sigma_1$ and $\\sigma_2$ compare?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sigma_1 = \\sigma_2$ because both have the same majority carrier concentration"
+      },
+      {
+        "id": "B",
+        "text": "$\\sigma_1 > \\sigma_2$ because electron mobility is higher than hole mobility"
+      },
+      {
+        "id": "C",
+        "text": "$\\sigma_1 < \\sigma_2$ because hole mobility is higher than electron mobility"
+      },
+      {
+        "id": "D",
+        "text": "$\\sigma_1 = 0$ because donor ions are immobile"
+      }
+    ],
+    "answer": "B",
+    "solution": "Sample 1 is N-type ($\\sigma_1 \\approx e n_e \\mu_e$) and Sample 2 is P-type ($\\sigma_2 \\approx e n_h \\mu_h$). Since $n_e = n_h$ and $\\mu_e > \\mu_h$, we have $\\sigma_1 > \\sigma_2$."
+  },
+  {
+    "id": "con-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Pure silicon ($n_i = 1.5 \\times 10^{16}\\text{ m}^{-3}$, $\\mu_h = 0.05\\text{ m}^2\\text{/(V s)}$) is doped with a trivalent impurity to $N_A = 5.0 \\times 10^{21}\\text{ m}^{-3}$. What are the minority carrier concentration $n_e$ and the approximate resistivity $\\rho$? ($e = 1.6 \\times 10^{-19}\\text{ C}$)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$n_e = 4.5 \\times 10^{10}\\text{ m}^{-3}$, $\\rho = 0.025\\text{ }\\Omega\\text{m}$"
+      },
+      {
+        "id": "B",
+        "text": "$n_e = 4.5 \\times 10^{10}\\text{ m}^{-3}$, $\\rho = 40\\text{ }\\Omega\\text{m}$"
+      },
+      {
+        "id": "C",
+        "text": "$n_e = 3.0 \\times 10^{5}\\text{ m}^{-3}$, $\\rho = 0.025\\text{ }\\Omega\\text{m}$"
+      },
+      {
+        "id": "D",
+        "text": "$n_e = 4.5 \\times 10^{11}\\text{ m}^{-3}$, $\\rho = 0.25\\text{ }\\Omega\\text{m}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For P-type doping, $n_h \\approx N_A = 5.0 \\times 10^{21}\\text{ m}^{-3}$. By the mass action law, $n_e = \\frac{n_i^2}{n_h} = \\frac{(1.5 \\times 10^{16})^2}{5.0 \\times 10^{21}} = \\frac{2.25 \\times 10^{32}}{5.0 \\times 10^{21}} = 4.5 \\times 10^{10}\\text{ m}^{-3}$. Conductivity is $\\sigma \\approx e n_h \\mu_h = (1.6 \\times 10^{-19})(5.0 \\times 10^{21})(0.05) = 40\\text{ mho/m}$, so $\\rho = \\frac{1}{40} = 0.025\\text{ }\\Omega\\text{m}$."
+  },
+  {
+    "id": "con-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A platinum rod and an intrinsic silicon rod are both heated from $300\\text{ K}$ to $400\\text{ K}$. Which statement correctly describes what happens to their electrical conductivities?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both conductivities increase because thermal energy speeds up all charge carriers"
+      },
+      {
+        "id": "B",
+        "text": "Both conductivities decrease because lattice vibrations reduce mobility"
+      },
+      {
+        "id": "C",
+        "text": "Platinum conductivity decreases while silicon conductivity increases"
+      },
+      {
+        "id": "D",
+        "text": "Platinum conductivity increases while silicon conductivity decreases"
+      }
+    ],
+    "answer": "C",
+    "solution": "Platinum is a conductor ($\\alpha > 0$), so heating increases its resistivity and decreases its conductivity. Silicon is a semiconductor ($\\alpha < 0$), where heating breaks covalent bonds and increases carrier concentration $n$ rapidly (while mobility depends only weakly on temperature), so its conductivity increases."
+  }
+]

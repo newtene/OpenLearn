@@ -1,0 +1,158 @@
+[
+  {
+    "id": "heat-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why does a metallic conductor heat up when a steady electric current flows through it?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Free electrons accelerate in the electric field and collide with lattice atoms and ions, transferring kinetic energy as heat."
+      },
+      {
+        "id": "B",
+        "text": "Protons move against the electric field and lose potential energy to the air."
+      },
+      {
+        "id": "C",
+        "text": "The resistance of the conductor drops to zero, releasing stored magnetic energy."
+      },
+      {
+        "id": "D",
+        "text": "The battery directly pumps thermal energy through the insulating jacket of the wire."
+      }
+    ],
+    "answer": "A",
+    "solution": "An applied potential difference sets up an electric field that accelerates free electrons. As they move, they collide with the atoms and ions of the conductor, transferring energy that appears as heat."
+  },
+  {
+    "id": "heat-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "How many joules are equivalent to $1\\text{ kWh}$ (1 commercial unit of electrical energy)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1055\\text{ J}$"
+      },
+      {
+        "id": "B",
+        "text": "$3.6 \\times 10^3\\text{ J}$"
+      },
+      {
+        "id": "C",
+        "text": "$3.6 \\times 10^6\\text{ J}$"
+      },
+      {
+        "id": "D",
+        "text": "$1.0 \\times 10^6\\text{ J}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "One kilowatt-hour is $1000\\text{ W} \\times 3600\\text{ s} = 3.6 \\times 10^6\\text{ J} = 1\\text{ unit}$. ($1055\\text{ J}$ is $1\\text{ BTU}$.)"
+  },
+  {
+    "id": "heat-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which combination of properties is required for a fuse wire?",
+    "options": [
+      {
+        "id": "A",
+        "text": "High resistivity and high melting point, with a specific required length"
+      },
+      {
+        "id": "B",
+        "text": "Low resistance per unit length and high melting point"
+      },
+      {
+        "id": "C",
+        "text": "High resistance per unit length and low melting point, made of a $\\text{Pb-Sn}$ alloy"
+      },
+      {
+        "id": "D",
+        "text": "Zero resistance and a melting point below room temperature"
+      }
+    ],
+    "answer": "C",
+    "solution": "A fuse wire is made of an alloy of lead ($\\text{Pb}$) and tin ($\\text{Sn}$) and should have high resistance per unit length and a low melting point (above the temperature reached during safe current), while its length is immaterial."
+  },
+  {
+    "id": "heat-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A bulb is rated $100\\text{ W}$, $220\\text{ V}$. If it is connected to a $110\\text{ V}$ power supply, what power does it consume?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$50\\text{ W}$"
+      },
+      {
+        "id": "B",
+        "text": "$25\\text{ W}$"
+      },
+      {
+        "id": "C",
+        "text": "$100\\text{ W}$"
+      },
+      {
+        "id": "D",
+        "text": "$200\\text{ W}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The filament resistance is $R = \\frac{V_0^2}{P_0} = \\frac{220^2}{100} = 484\\ \\Omega$. At $V = 110\\text{ V}$, the consumed power is $P = \\left(\\frac{V}{V_0}\\right)^2 P_0 = \\left(\\frac{110}{220}\\right)^2 \\times 100 = 25\\text{ W}$."
+  },
+  {
+    "id": "heat-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A heater coil rated $100\\text{ W}$, $200\\text{ V}$ is cut into two identical halves, and both halves are connected in parallel across a $200\\text{ V}$ source. What is the energy liberated per second by the combination?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$100\\text{ W}$"
+      },
+      {
+        "id": "B",
+        "text": "$200\\text{ W}$"
+      },
+      {
+        "id": "C",
+        "text": "$400\\text{ W}$"
+      },
+      {
+        "id": "D",
+        "text": "$50\\text{ W}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Original resistance is $R = \\frac{200^2}{100} = 400\\ \\Omega$. Each half has resistance $\\frac{400}{2} = 200\\ \\Omega$. Connected in parallel, $R_{\\text{eq}} = \\frac{200}{2} = 100\\ \\Omega$. Thus, $P = \\frac{200^2}{100} = 400\\text{ W}$."
+  },
+  {
+    "id": "heat-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A battery of emf $\\varepsilon$ and internal resistance $r$ delivers the same power $P$ to an external resistor whether its resistance is $R_1 = 2\\ \\Omega$ or $R_2 = 8\\ \\Omega$. What is the maximum power the battery can deliver to an external load?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\varepsilon^2}{4}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\varepsilon^2}{16}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\varepsilon^2}{8}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\varepsilon^2}{2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $R_1$ and $R_2$ give the same power output, $r^2 = R_1 R_2 = 2 \\times 8 = 16$, so $r = 4\\ \\Omega$. Maximum power transfer occurs at $R = r = 4\\ \\Omega$, giving $P_{\\max} = \\frac{\\varepsilon^2}{4r} = \\frac{\\varepsilon^2}{16}$."
+  }
+]

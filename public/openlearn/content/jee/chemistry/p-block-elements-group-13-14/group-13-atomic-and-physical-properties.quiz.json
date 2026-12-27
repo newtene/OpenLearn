@@ -1,0 +1,158 @@
+[
+  {
+    "id": "borp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following correctly lists the three most abundant elements in the Earth's crust by mass in decreasing order?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oxygen ($45.5\\%$) $>$ Silicon ($27.7\\%$) $>$ Aluminium ($8.3\\%$)"
+      },
+      {
+        "id": "B",
+        "text": "Silicon ($45.5\\%$) $>$ Oxygen ($27.7\\%$) $>$ Aluminium ($8.3\\%$)"
+      },
+      {
+        "id": "C",
+        "text": "Oxygen ($45.5\\%$) $>$ Aluminium ($27.7\\%$) $>$ Silicon ($8.3\\%$)"
+      },
+      {
+        "id": "D",
+        "text": "Aluminium ($45.5\\%$) $>$ Oxygen ($27.7\\%$) $>$ Boron ($8.3\\%$)"
+      }
+    ],
+    "answer": "A",
+    "solution": "Aluminium is the most abundant metal and the third most abundant element in the Earth's crust ($8.3\\%$ by mass) after oxygen ($45.5\\%$) and silicon ($27.7\\%$)."
+  },
+  {
+    "id": "borp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which pair of minerals are important naturally occurring sources of boron?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bauxite ($\\text{Al}_2\\text{O}_3 \\cdot 2\\text{H}_2\\text{O}$) and cryolite ($\\text{Na}_3\\text{AlF}_6$)"
+      },
+      {
+        "id": "B",
+        "text": "Borax ($\\text{Na}_2\\text{B}_4\\text{O}_7 \\cdot 10\\text{H}_2\\text{O}$) and kernite ($\\text{Na}_2\\text{B}_4\\text{O}_7 \\cdot 4\\text{H}_2\\text{O}$)"
+      },
+      {
+        "id": "C",
+        "text": "Cryolite ($\\text{Na}_3\\text{AlF}_6$) and orthoboric acid ($\\text{H}_3\\text{BO}_3$)"
+      },
+      {
+        "id": "D",
+        "text": "Bauxite ($\\text{Al}_2\\text{O}_3 \\cdot 2\\text{H}_2\\text{O}$) and kernite ($\\text{Na}_2\\text{B}_4\\text{O}_7 \\cdot 4\\text{H}_2\\text{O}$)"
+      }
+    ],
+    "answer": "B",
+    "solution": "Boron mainly occurs as orthoboric acid ($\\text{H}_3\\text{BO}_3$), borax ($\\text{Na}_2\\text{B}_4\\text{O}_7 \\cdot 10\\text{H}_2\\text{O}$), and kernite ($\\text{Na}_2\\text{B}_4\\text{O}_7 \\cdot 4\\text{H}_2\\text{O}$). Bauxite and cryolite are minerals of aluminium."
+  },
+  {
+    "id": "borp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is the atomic radius of gallium ($135\\text{ pm}$) smaller than that of aluminium ($143\\text{ pm}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gallium has a completely filled $4f^{14}$ subshell that pulls outer electrons inward."
+      },
+      {
+        "id": "B",
+        "text": "Gallium has a noble gas core only, giving it a smaller electron cloud."
+      },
+      {
+        "id": "C",
+        "text": "The additional $10$ $d$-electrons in gallium offer poor screening for the outer electrons from the increased nuclear charge."
+      },
+      {
+        "id": "D",
+        "text": "Gallium has a lower nuclear charge than aluminium."
+      }
+    ],
+    "answer": "C",
+    "solution": "Gallium has the electronic configuration $[\\text{Ar}]3d^{10}4s^2 4p^1$. The $10$ $d$-electrons offer only a poor screening effect for the outer electrons from the increased nuclear charge, so the atomic radius of $\\text{Ga}$ ($135\\text{ pm}$) is smaller than that of $\\text{Al}$ ($143\\text{ pm}$)."
+  },
+  {
+    "id": "borp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is gallium useful for measuring high temperatures (high-temperature thermometry)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It has an unusually low melting point ($303\\text{ K}$) and a very high boiling point ($2676\\text{ K}$)."
+      },
+      {
+        "id": "B",
+        "text": "It has the highest melting point ($2453\\text{ K}$) among all Group 13 metals."
+      },
+      {
+        "id": "C",
+        "text": "It has the lowest density ($2.35\\text{ g cm}^{-3}$) in Group 13."
+      },
+      {
+        "id": "D",
+        "text": "It forms $\\text{B}_{12}$ icosahedral cages that resist thermal expansion."
+      }
+    ],
+    "answer": "A",
+    "solution": "Gallium has an unusually low melting point ($303\\text{ K}$), allowing it to exist in the liquid state during summer, and a very high boiling point ($2676\\text{ K}$), giving it a wide liquid range ideal for measuring high temperatures."
+  },
+  {
+    "id": "borp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which option gives the correct decreasing order of first ionisation enthalpy ($\\Delta_i H_1$) and the correct increasing order of $\\text{M}^{3+}$ ionic radii for Group 13 elements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\Delta_i H_1$: $\\text{B} > \\text{Al} > \\text{Ga} > \\text{In} > \\text{Tl}$; $\\text{M}^{3+}$ radius: $\\text{B}^{3+} < \\text{Ga}^{3+} < \\text{Al}^{3+} < \\text{In}^{3+} < \\text{Tl}^{3+}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\Delta_i H_1$: $\\text{B} > \\text{Tl} > \\text{Ga} > \\text{Al} > \\text{In}$; $\\text{M}^{3+}$ radius: $\\text{B}^{3+} < \\text{Al}^{3+} < \\text{Ga}^{3+} < \\text{In}^{3+} < \\text{Tl}^{3+}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\Delta_i H_1$: $\\text{B} > \\text{Ga} > \\text{Tl} > \\text{Al} > \\text{In}$; $\\text{M}^{3+}$ radius: $\\text{B}^{3+} < \\text{Al}^{3+} < \\text{Ga}^{3+} < \\text{In}^{3+} < \\text{Tl}^{3+}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\Delta_i H_1$: $\\text{B} > \\text{Tl} > \\text{Ga} > \\text{Al} > \\text{In}$; $\\text{M}^{3+}$ radius: $\\text{B}^{3+} < \\text{Ga}^{3+} < \\text{Al}^{3+} < \\text{In}^{3+} < \\text{Tl}^{3+}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Due to poor shielding by $d$- and $f$-electrons, the first ionisation enthalpy order is $\\text{B} > \\text{Tl} > \\text{Ga} > \\text{Al} > \\text{In}$. Meanwhile, the $+3$ ionic radii increase smoothly down the group: $\\text{B}^{3+} < \\text{Al}^{3+} < \\text{Ga}^{3+} < \\text{In}^{3+} < \\text{Tl}^{3+}$."
+  },
+  {
+    "id": "borp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly compares the melting point order, boiling point order, and solid-state structure of boron with the heavier Group 13 elements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "M.P.: $\\text{B} > \\text{Al} > \\text{Ga} > \\text{In} > \\text{Tl}$; B.P.: $\\text{B} > \\text{Al} > \\text{Tl} > \\text{In} > \\text{Ga}$; boron has a close-packed metal structure."
+      },
+      {
+        "id": "B",
+        "text": "M.P.: $\\text{B} > \\text{Al} > \\text{Tl} > \\text{In} > \\text{Ga}$; B.P.: $\\text{B} > \\text{Al} > \\text{Ga} > \\text{In} > \\text{Tl}$; boron allotropes are built from $\\text{B}_{12}$ icosahedral units ($20$ faces, $12$ corners) while $\\text{Al}$, $\\text{In}$, $\\text{Tl}$ have close-packed metal structures."
+      },
+      {
+        "id": "C",
+        "text": "M.P.: $\\text{B} > \\text{Al} > \\text{Tl} > \\text{In} > \\text{Ga}$; B.P.: $\\text{B} > \\text{Al} > \\text{Ga} > \\text{In} > \\text{Tl}$; boron allotropes are built from $\\text{B}_{12}$ icosahedral units having $12$ faces and $20$ corners."
+      },
+      {
+        "id": "D",
+        "text": "M.P.: $\\text{B} > \\text{Tl} > \\text{Al} > \\text{In} > \\text{Ga}$; B.P.: $\\text{B} > \\text{Al} > \\text{Ga} > \\text{In} > \\text{Tl}$; all Group 13 elements have close-packed metal structures."
+      }
+    ],
+    "answer": "B",
+    "solution": "The melting point order is $\\text{B} > \\text{Al} > \\text{Tl} > \\text{In} > \\text{Ga}$, and the boiling point order is $\\text{B} > \\text{Al} > \\text{Ga} > \\text{In} > \\text{Tl}$. Boron allotropes (such as $\\alpha$-rhombohedral boron) are built from $\\text{B}_{12}$ icosahedra ($20$ faces and $12$ corners), whereas $\\text{Al}$, $\\text{In}$, and $\\text{Tl}$ have close-packed metal structures."
+  }
+]

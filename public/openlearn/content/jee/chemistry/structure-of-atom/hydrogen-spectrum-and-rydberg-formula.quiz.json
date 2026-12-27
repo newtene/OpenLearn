@@ -1,0 +1,158 @@
+[
+  {
+    "id": "hyd-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which spectral series of the hydrogen atom lies in the visible region and corresponds to transitions ending at $n_1 = 2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lyman series"
+      },
+      {
+        "id": "B",
+        "text": "Balmer series"
+      },
+      {
+        "id": "C",
+        "text": "Paschen series"
+      },
+      {
+        "id": "D",
+        "text": "Brackett series"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the hydrogen emission spectrum, transitions ending at $n_1 = 2$ (from $n_2 = 3, 4, 5, \\dots$) form the Balmer series, which lies in the visible region."
+  },
+  {
+    "id": "hyd-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the transition energy between the K shell ($n = 1$) and the L shell ($n = 2$) in a hydrogen atom?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.31\\text{ eV}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.66\\text{ eV}$"
+      },
+      {
+        "id": "C",
+        "text": "$1.89\\text{ eV}$"
+      },
+      {
+        "id": "D",
+        "text": "$10.2\\text{ eV}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "The transition energy between the $n = 1$ (K) and $n = 2$ (L) shells in a hydrogen atom is $10.2\\text{ eV}$ (since $E_2 - E_1 = -3.4 - (-13.6) = 10.2\\text{ eV}$)."
+  },
+  {
+    "id": "hyd-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If electrons in a sample of hydrogen atoms transition from the $5\\text{th}$ orbit ($n_2 = 5$) to the $2\\text{nd}$ orbit ($n_1 = 2$) in multiple steps, what is the total number of spectral lines observed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4$"
+      },
+      {
+        "id": "B",
+        "text": "$6$"
+      },
+      {
+        "id": "C",
+        "text": "$10$"
+      },
+      {
+        "id": "D",
+        "text": "$15$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $\\frac{(n_2 - n_1)[(n_2 - n_1) + 1]}{2}$ with $n_2 = 5$ and $n_1 = 2$: $$\\frac{(5 - 2)(3 + 1)}{2} = \\frac{3 \\times 4}{2} = 6.$$"
+  },
+  {
+    "id": "hyd-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For any given spectral series of hydrogen, which line corresponds to the minimum wavelength ($\\lambda_{\\min}$) and maximum frequency ($\\nu_{\\max}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The first ($\\alpha$) line ($n_2 = n_1 + 1$)"
+      },
+      {
+        "id": "B",
+        "text": "The second ($\\beta$) line ($n_2 = n_1 + 2$)"
+      },
+      {
+        "id": "C",
+        "text": "The third ($\\gamma$) line ($n_2 = n_1 + 3$)"
+      },
+      {
+        "id": "D",
+        "text": "The limiting line ($n_2 = \\infty$)"
+      }
+    ],
+    "answer": "D",
+    "solution": "The limiting line (series limit) corresponds to $n_2 = \\infty \\to n_1$, which has the largest energy gap, giving maximum frequency $\\nu_{\\max}$ and minimum wavelength $\\lambda_{\\min}$."
+  },
+  {
+    "id": "hyd-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the spectrum of $\\text{He}^+$ ion, the wavelength of the $\\alpha$ line of the Balmer series is $x\\text{ \\AA}$. What is the wavelength of the $\\alpha$ line of the Paschen series in the same ion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{7x}{20}\\text{ \\AA}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{20x}{7}\\text{ \\AA}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{5x}{7}\\text{ \\AA}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{16x}{9}\\text{ \\AA}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For the $\\alpha$ line of Balmer ($3 \\to 2$): $\\frac{1}{\\lambda_1} = R Z^2 \\left(\\frac{1}{2^2} - \\frac{1}{3^2}\\right) = R Z^2 \\left(\\frac{5}{36}\\right)$. For the $\\alpha$ line of Paschen ($4 \\to 3$): $\\frac{1}{\\lambda_2} = R Z^2 \\left(\\frac{1}{3^2} - \\frac{1}{4^2}\\right) = R Z^2 \\left(\\frac{7}{144}\\right)$. Taking the ratio: $$\\frac{\\lambda_2}{\\lambda_1} = \\frac{5/36}{7/144} = \\frac{5 \\times 144}{36 \\times 7} = \\frac{20}{7}$$ Since $\\lambda_1 = x\\text{ \\AA}$, $\\lambda_2 = \\frac{20x}{7}\\text{ \\AA}$."
+  },
+  {
+    "id": "hyd-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A sample of $\\text{He}^+$ ions ($Z = 2$) in the ground state absorbs radiation of wavelength $x\\text{ \\AA}$ and subsequently emits radiation of $6$ different wavelengths. What is the value of $x$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{16}{15} \\times \\frac{912}{4}\\text{ \\AA}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{15}{16} \\times \\frac{912}{4}\\text{ \\AA}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{16}{15} \\times 912\\text{ \\AA}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{4}{3} \\times 912\\text{ \\AA}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Since the sample emits $6$ different wavelengths returning to the ground state ($n_1 = 1$), $\\frac{n(n - 1)}{2} = 6 \\implies n = 4$. Thus the ion absorbed radiation to jump from $n = 1$ to $n = 4$: $$\\frac{1}{x} = R Z^2 \\left(\\frac{1}{1^2} - \\frac{1}{4^2}\\right) = R \\times 2^2 \\times \\frac{15}{16}$$ Using $\\frac{1}{R} = 912\\text{ \\AA}$, we get: $$x = \\frac{16}{15} \\times \\frac{912}{4}\\text{ \\AA}$$"
+  }
+]

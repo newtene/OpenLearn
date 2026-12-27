@@ -1,0 +1,158 @@
+[
+  {
+    "id": "strc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the hybridisation and bond angle of a carbon atom that forms four single covalent bonds ($4\\sigma, 0\\pi$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$sp^3$, $109^\\circ 28'$"
+      },
+      {
+        "id": "B",
+        "text": "$sp^2$, $120^\\circ$"
+      },
+      {
+        "id": "C",
+        "text": "$sp$, $180^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "$sp^3$, $120^\\circ$"
+      }
+    ],
+    "answer": "A",
+    "solution": "A carbon atom forming $4\\sigma$ and $0\\pi$ bonds is $sp^3$ hybridised, with a tetrahedral geometry and a bond angle of $109^\\circ 28'$ (or $109.5^\\circ$)."
+  },
+  {
+    "id": "strc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following correctly represents the order of catenation in Group 14 elements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{C} \\gg \\text{Si} > \\text{Ge} \\approx \\text{Sn}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Si} > \\text{C} > \\text{Ge} > \\text{Sn}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{C} > \\text{Ge} > \\text{Si} > \\text{Pb}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Pb} > \\text{Sn} > \\text{Ge} > \\text{Si} > \\text{C}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Down Group 14, atomic size increases and electronegativity decreases, weakening the self-linking bond. Thus catenation decreases as $\\text{C} \\gg \\text{Si} > \\text{Ge} \\approx \\text{Sn}$, and $\\text{Pb}$ does not show catenation."
+  },
+  {
+    "id": "strc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How many $\\sigma$ and $\\pi$ bonds are present in $\\text{HC}\\equiv\\text{C CH=CH CH}_3$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10\\sigma$ and $3\\pi$"
+      },
+      {
+        "id": "B",
+        "text": "$9\\sigma$ and $3\\pi$"
+      },
+      {
+        "id": "C",
+        "text": "$10\\sigma$ and $2\\pi$"
+      },
+      {
+        "id": "D",
+        "text": "$8\\sigma$ and $4\\pi$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Counting all single-bond frameworks gives $6$ $\\text{C H}$ bonds $+$ $4$ $\\text{C C}$ frameworks $= 10\\sigma$ bonds. The triple bond contributes $2\\pi$ bonds and the double bond contributes $1\\pi$ bond, giving $3\\pi$ bonds in total."
+  },
+  {
+    "id": "strc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which $\\sigma$-bond strength order is correct based on the directional ($p$) character of hybrid orbitals?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$sp^3\\text{–}sp^3 > sp^3\\text{–}sp^2 > sp^2\\text{–}sp^2 > sp\\text{–}sp$"
+      },
+      {
+        "id": "B",
+        "text": "$sp\\text{–}sp > sp^2\\text{–}sp^2 > sp^3\\text{–}sp^2 > sp^3\\text{–}sp^3$"
+      },
+      {
+        "id": "C",
+        "text": "$sp^2\\text{–}sp^2 > sp^3\\text{–}sp^3 > sp\\text{–}sp > sp^3\\text{–}sp^2$"
+      },
+      {
+        "id": "D",
+        "text": "$sp^3\\text{–}sp^2 > sp^3\\text{–}sp^3 > sp^2\\text{–}sp^2 > sp\\text{–}sp$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Greater directional ($p$) character in a covalent bond increases bond strength, giving the order $sp^3\\text{–}sp^3 > sp^3\\text{–}sp^2 > sp^2\\text{–}sp^2 > sp\\text{–}sp$."
+  },
+  {
+    "id": "strc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the molecule $\\text{HC}\\equiv\\text{C CH=CH CH}_3$, what are the hybridisations of the carbon atoms from left to right ($\\text{C}_1$ to $\\text{C}_5$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$sp, sp, sp^2, sp^2, sp^3$"
+      },
+      {
+        "id": "B",
+        "text": "$sp^2, sp^2, sp, sp, sp^3$"
+      },
+      {
+        "id": "C",
+        "text": "$sp, sp^2, sp^2, sp^3, sp^3$"
+      },
+      {
+        "id": "D",
+        "text": "$sp, sp, sp^3, sp^2, sp^3$"
+      }
+    ],
+    "answer": "A",
+    "solution": "$\\text{C}_1$ and $\\text{C}_2$ are part of the triple bond ($2\\sigma, 2\\pi$ each $\\rightarrow sp$), $\\text{C}_3$ and $\\text{C}_4$ are part of the double bond ($3\\sigma, 1\\pi$ each $\\rightarrow sp^2$), and $\\text{C}_5$ has four single bonds ($4\\sigma, 0\\pi \\rightarrow sp^3$)."
+  },
+  {
+    "id": "strc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A bond-line structural formula of an acyclic hydrocarbon has $3$ terminals and $6$ junctions, with no heteroatoms or multiple bonds. Which compound does it represent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A branched nonane isomer (such as 3-methyloctane)"
+      },
+      {
+        "id": "B",
+        "text": "Octane, $\\text{CH}_3(\\text{CH}_2)_6\\text{CH}_3$"
+      },
+      {
+        "id": "C",
+        "text": "3-Methylheptane"
+      },
+      {
+        "id": "D",
+        "text": "2-Bromobutane"
+      }
+    ],
+    "answer": "A",
+    "solution": "Each terminal and each junction represents one carbon atom when no heteroatoms are present. Thus $3 + 6 = 9$ carbons in total with one branch (3 terminals), which corresponds to a branched $\\text{C}_9$ alkane such as 3-methyloctane ($8$ main-chain carbons + $1$ methyl branch)."
+  }
+]

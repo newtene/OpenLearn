@@ -1,0 +1,158 @@
+[
+  {
+    "id": "eym-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which part of the human eye is the most sensitive to light and forms the brightest image?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Blind spot"
+      },
+      {
+        "id": "B",
+        "text": "Yellow spot"
+      },
+      {
+        "id": "C",
+        "text": "Cornea"
+      },
+      {
+        "id": "D",
+        "text": "Sclera"
+      }
+    ],
+    "answer": "B",
+    "solution": "The yellow spot on the retina is the most sensitive part of the eye, so the image formed there is the brightest. The blind spot is insensitive to light."
+  },
+  {
+    "id": "eym-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For a simple microscope, what is the difference between its maximum magnifying power (final image at $D$) and minimum magnifying power (final image at $\\infty$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$0.5$"
+      },
+      {
+        "id": "C",
+        "text": "$1$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{D}{f}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For a simple microscope, $m_{\\max} = m_D = 1 + \\frac{D}{f}$ and $m_{\\min} = m_\\infty = \\frac{D}{f}$. Therefore, $m_{\\max} - m_{\\min} = 1$."
+  },
+  {
+    "id": "eym-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A person can see clearly up to $3\\text{ m}$. What is the power of the spectacle lens required so that he can see clearly up to $12\\text{ m}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-\\frac{3}{4}\\text{ D}$"
+      },
+      {
+        "id": "B",
+        "text": "$+3\\text{ D}$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\frac{1}{4}\\text{ D}$"
+      },
+      {
+        "id": "D",
+        "text": "$-4\\text{ D}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using the myopia formula for extending vision from $x = 3\\text{ m}$ to $y = 12\\text{ m}$:\\n$$f = \\frac{xy}{x - y} = \\frac{3 \\times 12}{3 - 12} = \\frac{36}{-9} = -4\\text{ m}$$\\nThe required power is $P = \\frac{1}{f} = -\\frac{1}{4}\\text{ D}$."
+  },
+  {
+    "id": "eym-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An electron microscope uses an electron beam of wavelength $\\lambda \\approx 1\\text{ \\AA}$, whereas an ordinary optical microscope uses light of wavelength $\\lambda \\approx 5000\\text{ \\AA}$. For the same numerical aperture, approximately how many times greater is the resolving power of the electron microscope?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$50$ times"
+      },
+      {
+        "id": "B",
+        "text": "$500$ times"
+      },
+      {
+        "id": "C",
+        "text": "$5000$ times"
+      },
+      {
+        "id": "D",
+        "text": "$50000$ times"
+      }
+    ],
+    "answer": "C",
+    "solution": "Resolving power is inversely proportional to wavelength ($RP = \\frac{2\\mu\\sin\\theta}{\\lambda} \\propto \\frac{1}{\\lambda}$). Thus, $\\frac{RP_{\\text{electron}}}{RP_{\\text{optical}}} = \\frac{5000\\text{ \\AA}}{1\\text{ \\AA}} = 5000$."
+  },
+  {
+    "id": "eym-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A compound microscope has an objective of focal length $f_o = 2\\text{ cm}$ and an eyepiece of focal length $f_e = 5\\text{ cm}$. An object is placed at $u_o = 2.5\\text{ cm}$ from the objective, and the final image is formed at $D = 25\\text{ cm}$. What is the magnifying power $m_D$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-20$"
+      },
+      {
+        "id": "B",
+        "text": "$-24$"
+      },
+      {
+        "id": "C",
+        "text": "$-25$"
+      },
+      {
+        "id": "D",
+        "text": "$-30$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using the compound microscope magnification formula for the final image at $D$:\\n$$m_D = -\\left(\\frac{f_o}{u_o - f_o}\\right)\\left(1 + \\frac{D}{f_e}\\right) = -\\left(\\frac{2}{2.5 - 2}\\right)\\left(1 + \\frac{25}{5}\\right) = -4 \\times 6 = -24$$"
+  },
+  {
+    "id": "eym-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A compound microscope enlarges an object kept at $3\\text{ cm}$ from its objective, which consists of several convex lenses in contact with a combined focal length of $2\\text{ cm}$. If a lens of focal length $10\\text{ cm}$ is removed from the objective, by what distance must the eyepiece be moved to refocus the image?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2.5\\text{ cm}$"
+      },
+      {
+        "id": "B",
+        "text": "$6\\text{ cm}$"
+      },
+      {
+        "id": "C",
+        "text": "$9\\text{ cm}$"
+      },
+      {
+        "id": "D",
+        "text": "$15\\text{ cm}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Initially, the intermediate image distance is $v_o = \\frac{u_o f_o}{u_o - f_o} = \\frac{3 \\times 2}{3 - 2} = 6\\text{ cm}$.\\nWhen the $10\\text{ cm}$ lens is removed, the new objective focal length $f_o'$ satisfies $\\frac{1}{f_o'} = \\frac{1}{2} - \\frac{1}{10} = \\frac{4}{10} \\implies f_o' = 2.5\\text{ cm}$.\\nThe new intermediate image distance is $v_o' = \\frac{3 \\times 2.5}{3 - 2.5} = 15\\text{ cm}$.\\nTo refocus, the eyepiece must be moved by $v_o' - v_o = 15 - 6 = 9\\text{ cm}$."
+  }
+]

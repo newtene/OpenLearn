@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cmp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $f(x) = x^2 + 1$ and $g(x) = \\frac{1}{x - 1}$, what is the domain of $(g \\circ f)(x)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\mathbb{R} - \\{1\\}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\mathbb{R} - \\{0\\}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\mathbb{R} - \\{-1, 1\\}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\mathbb{R}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $(g \\circ f)(x) = g(f(x))$ to be defined, we need $x \\in \\text{Domain}(f) = \\mathbb{R}$ and $f(x) \\in \\text{Domain}(g) = \\mathbb{R} - \\{1\\}$. Setting $x^2 + 1 \\neq 1$ gives $x^2 \\neq 0 \\implies x \\neq 0$. Thus, the domain is $\\mathbb{R} - \\{0\\}$."
+  },
+  {
+    "id": "cmp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $f(x) = [x]$ (greatest integer function) and $g(x) = |x|$, then $(g \\circ f)\\left(-\\frac{5}{3}\\right) - (f \\circ g)\\left(-\\frac{5}{3}\\right)$ equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$-1$"
+      },
+      {
+        "id": "C",
+        "text": "$2$"
+      },
+      {
+        "id": "D",
+        "text": "$4$"
+      }
+    ],
+    "answer": "A",
+    "solution": "First, $f(-5/3) = [-5/3] = -2$, so $(g \\circ f)(-5/3) = g(-2) = |-2| = 2$. Next, $g(-5/3) = |-5/3| = 5/3$, so $(f \\circ g)(-5/3) = f(5/3) = [5/3] = 1$. Subtracting gives $2 - 1 = 1$."
+  },
+  {
+    "id": "cmp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Let $f(x) = \\ln|x|$ and $g(x) = \\sin x$. If $A$ is the range of $f(g(x))$ and $B$ is the range of $g(f(x))$, then $A \\cap B$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(-\\infty, 1]$"
+      },
+      {
+        "id": "B",
+        "text": "$[-1, 1]$"
+      },
+      {
+        "id": "C",
+        "text": "$[-1, 0]$"
+      },
+      {
+        "id": "D",
+        "text": "$(-\\infty, 0]$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For $f(g(x)) = \\ln|\\sin x|$, since $0 < |\\sin x| \\le 1$, we get $A = (-\\infty, 0]$. For $g(f(x)) = \\sin(\\ln|x|)$, since $\\ln|x|$ takes all values in $\\mathbb{R}$, we get $B = [-1, 1]$. Therefore, $A \\cap B = (-\\infty, 0] \\cap [-1, 1] = [-1, 0]$."
+  },
+  {
+    "id": "cmp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Let $f(x) = \\frac{\\alpha x}{x + 1}$, $x \\neq -1$. For what value of $\\alpha$ does $f(f(x)) = x$ hold?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$-1$"
+      },
+      {
+        "id": "C",
+        "text": "$2$"
+      },
+      {
+        "id": "D",
+        "text": "$-2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Computing $f(f(x)) = \\frac{\\alpha\\left(\\frac{\\alpha x}{x+1}\\right)}{\\frac{\\alpha x}{x+1} + 1} = \\frac{\\alpha^2 x}{(\\alpha + 1)x + 1}$. Setting this equal to $x$ gives $\\alpha^2 x = (\\alpha + 1)x^2 + x$. Comparing coefficients gives $\\alpha + 1 = 0$ and $\\alpha^2 = 1$, so $\\alpha = -1$."
+  },
+  {
+    "id": "cmp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $f(x) = x^2$ and $g(x) = \\sin x$ for all $x \\in \\mathbb{R}$. The set of all $x$ satisfying $(f \\circ g \\circ g \\circ f)(x) = (g \\circ g \\circ f)(x)$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\pm\\sqrt{n\\pi}, \\; n \\in \\{0, 1, 2, \\dots\\}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\pm\\sqrt{n\\pi}, \\; n \\in \\{1, 2, \\dots\\}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\pi}{2} + 2n\\pi, \\; n \\in \\mathbb{Z}$"
+      },
+      {
+        "id": "D",
+        "text": "$2n\\pi, \\; n \\in \\mathbb{Z}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "We have $(g \\circ g \\circ f)(x) = \\sin(\\sin x^2)$ and $(f \\circ g \\circ g \\circ f)(x) = \\sin^2(\\sin x^2)$. The equation $\\sin^2(\\sin x^2) = \\sin(\\sin x^2)$ yields $\\sin(\\sin x^2) = 0$ or $1$. Since $|\\sin x^2| \\le 1 < \\frac{\\pi}{2}$, $\\sin(\\sin x^2)$ cannot equal $1$. Thus $\\sin(\\sin x^2) = 0 \\implies \\sin x^2 = 0 \\implies x^2 = n\\pi$ for $n \\in \\{0, 1, 2, \\dots\\}$, giving $x = \\pm\\sqrt{n\\pi}$."
+  },
+  {
+    "id": "cmp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $f(x) = \\log_2 \\log_3 \\log_4 \\log_5 (\\sin x + a^2)$. The set of values of $a$ for which the domain of $f(x)$ is $\\mathbb{R}$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(-\\infty, -25) \\cup (25, \\infty)$"
+      },
+      {
+        "id": "B",
+        "text": "$(-\\sqrt{626}, \\sqrt{626})$"
+      },
+      {
+        "id": "C",
+        "text": "$(-\\infty, -\\sqrt{626}) \\cup (\\sqrt{626}, \\infty)$"
+      },
+      {
+        "id": "D",
+        "text": "$(-\\infty, -\\sqrt{624}) \\cup (\\sqrt{624}, \\infty)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For $f(x)$ to be defined for all $x \\in \\mathbb{R}$, we require $\\log_3 \\log_4 \\log_5 (\\sin x + a^2) > 0 \\implies \\log_4 \\log_5 (\\sin x + a^2) > 1 \\implies \\log_5 (\\sin x + a^2) > 4 \\implies \\sin x + a^2 > 5^4 = 625$ for all $x \\in \\mathbb{R}$. Hence $a^2 > 625 - \\sin x$ for all $x \\in \\mathbb{R}$. Since the maximum of $625 - \\sin x$ is $626$ (when $\\sin x = -1$), we need $a^2 > 626$, so $a \\in (-\\infty, -\\sqrt{626}) \\cup (\\sqrt{626}, \\infty)$."
+  }
+]

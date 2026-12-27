@@ -1,0 +1,158 @@
+[
+  {
+    "id": "mec-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following statements is true for an elementary reaction $a\\text{A} + b\\text{B} \\rightarrow \\text{Products}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It completes in multiple steps and forms stable intermediates"
+      },
+      {
+        "id": "B",
+        "text": "Its order can be zero, negative, or fractional"
+      },
+      {
+        "id": "C",
+        "text": "Its rate law is $\\text{Rate} = k[\\text{A}]^a[\\text{B}]^b$ with order $a + b$"
+      },
+      {
+        "id": "D",
+        "text": "Its molecularity cannot be determined from the equation"
+      }
+    ],
+    "answer": "C",
+    "solution": "An elementary reaction completes in a single step with no intermediates, so the exponents in its rate law equal the stoichiometric coefficients of the reactants: $\\text{Rate} = k[\\text{A}]^a[\\text{B}]^b$, giving order $a + b$."
+  },
+  {
+    "id": "mec-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the molecularity of the elementary reaction $2\\text{NO} + \\text{O}_2 \\xrightarrow{\\Delta} 2\\text{NO}_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$ (unimolecular)"
+      },
+      {
+        "id": "B",
+        "text": "$2$ (bimolecular)"
+      },
+      {
+        "id": "C",
+        "text": "$3$ (trimolecular)"
+      },
+      {
+        "id": "D",
+        "text": "$4$ (tetramolecular)"
+      }
+    ],
+    "answer": "C",
+    "solution": "Two molecules of $\\text{NO}$ and one molecule of $\\text{O}_2$ react in this elementary step, so $2 + 1 = 3$ molecules participate. Therefore, it is a trimolecular reaction with molecularity $3$."
+  },
+  {
+    "id": "mec-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why are elementary reactions with molecularity greater than $3$ rarely observed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The rate constant becomes negative for more than three molecules"
+      },
+      {
+        "id": "B",
+        "text": "The probability of simultaneous collision of more than three molecules is very low"
+      },
+      {
+        "id": "C",
+        "text": "Stoichiometric coefficients cannot exceed $3$ in balanced equations"
+      },
+      {
+        "id": "D",
+        "text": "Reactions with more than three molecules always have zero order"
+      }
+    ],
+    "answer": "B",
+    "solution": "Simultaneous collision of more than three reactant molecules in the proper orientation has a very low probability, so elementary reactions with molecularity $> 3$ are rare."
+  },
+  {
+    "id": "mec-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For the reaction $2\\text{NO}_2 + \\text{F}_2 \\rightarrow 2\\text{NO}_2\\text{F}$, the proposed mechanism is:\nStep 1: $\\text{NO}_2 + \\text{F}_2 \\xrightarrow{k_1} \\text{NO}_2\\text{F} + \\text{F}$ (slow)\nStep 2: $\\text{NO}_2 + \\text{F} \\xrightarrow{k_2} \\text{NO}_2\\text{F}$ (fast)\nWhat is the overall order of the reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$3$"
+      },
+      {
+        "id": "D",
+        "text": "$3/2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The overall rate is governed by the slowest step (Step 1), which gives $\\text{Rate} = k_1[\\text{NO}_2][\\text{F}_2]$. Since neither $\\text{NO}_2$ nor $\\text{F}_2$ is an intermediate, the overall order is $1 + 1 = 2$."
+  },
+  {
+    "id": "mec-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The reaction $\\text{P}_2 + \\text{Q}_2 \\rightarrow 2\\text{PQ}$ follows the mechanism:\n1. $\\text{P}_2 \\underset{k_2}{\\overset{k_1}{\\rightleftharpoons}} \\text{P} + \\text{P}$ (fast)\n2. $\\text{P} + \\text{Q}_2 \\xrightarrow{k_3} \\text{PQ} + \\text{Q}$ (slow)\n3. $\\text{P} + \\text{Q} \\xrightarrow{k_4} \\text{PQ}$ (fast)\nWhat are the rate law and overall order of the reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$r = k_3[\\text{P}_2][\\text{Q}_2]$, order $= 2$"
+      },
+      {
+        "id": "B",
+        "text": "$r = k_3\\left(\\frac{k_1}{k_2}\\right)[\\text{P}_2][\\text{Q}_2]$, order $= 2$"
+      },
+      {
+        "id": "C",
+        "text": "$r = k_3\\left(\\frac{k_1}{k_2}\\right)^{1/2}[\\text{P}_2]^{1/2}[\\text{Q}_2]$, order $= 3/2$"
+      },
+      {
+        "id": "D",
+        "text": "$r = k_3\\left(\\frac{k_2}{k_1}\\right)^{1/2}[\\text{P}_2]^{1/2}[\\text{Q}_2]$, order $= 1/2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "From the slow step (Step 2), $r = k_3[\\text{P}][\\text{Q}_2]$. From the fast reversible Step 1, $k_1[\\text{P}_2] = k_2[\\text{P}]^2$, so $[\\text{P}] = \\left(\\frac{k_1}{k_2}\\right)^{1/2}[\\text{P}_2]^{1/2}$. Substituting $[\\text{P}]$ gives $r = k_3\\left(\\frac{k_1}{k_2}\\right)^{1/2}[\\text{P}_2]^{1/2}[\\text{Q}_2]$, and the overall order is $\\frac{1}{2} + 1 = \\frac{3}{2}$."
+  },
+  {
+    "id": "mec-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which pair of properties correctly distinguishes **molecularity** from **order of reaction**?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Molecularity is an experimental value and depends on temperature; order is theoretical and independent of temperature"
+      },
+      {
+        "id": "B",
+        "text": "Molecularity is a theoretical whole number independent of pressure and temperature; order is experimental and may be zero, fractional, or dependent on pressure and temperature"
+      },
+      {
+        "id": "C",
+        "text": "Molecularity can be fractional for complex reactions; order is always a whole number"
+      },
+      {
+        "id": "D",
+        "text": "Molecularity is defined for all reactions; order is defined only for elementary reactions"
+      }
+    ],
+    "answer": "B",
+    "solution": "Molecularity is a theoretical value derived from an elementary step, is always a whole number, and is independent of pressure and temperature. Order is an experimental value derived from the rate law, may be zero, fractional, or integer, and may depend on pressure and temperature."
+  }
+]

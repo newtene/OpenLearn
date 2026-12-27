@@ -1,0 +1,158 @@
+[
+  {
+    "id": "lcp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For the equilibrium $\\text{PCl}_5(\\text{g}) \\rightleftharpoons \\text{PCl}_3(\\text{g}) + \\text{Cl}_2(\\text{g})$, if the concentration of $\\text{PCl}_5$ is suddenly doubled at constant temperature, what happens immediately to $Q_C$ and in which direction does the reaction shift?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$Q_C$ becomes $K_C / 2$ and the reaction shifts forward"
+      },
+      {
+        "id": "B",
+        "text": "$Q_C$ becomes $2K_C$ and the reaction shifts backward"
+      },
+      {
+        "id": "C",
+        "text": "$Q_C$ remains equal to $K_C$ and there is no shift"
+      },
+      {
+        "id": "D",
+        "text": "$K_C$ doubles and the reaction shifts forward"
+      }
+    ],
+    "answer": "A",
+    "solution": "Before disturbance, $K_C = \\frac{[\\text{PCl}_3][\\text{Cl}_2]}{[\\text{PCl}_5]}$. Doubling $[\\text{PCl}_5]$ gives $Q_C = \\frac{[\\text{PCl}_3][\\text{Cl}_2]}{2[\\text{PCl}_5]} = \\frac{K_C}{2} < K_C$. Because $Q_C < K_C$, the reaction shifts in the forward direction until $Q_C = K_C$ is restored."
+  },
+  {
+    "id": "lcp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why does the melting point of ice decrease when external pressure is increased?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because $V_{\\text{water}} > V_{\\text{ice}}$, favouring the backward reaction"
+      },
+      {
+        "id": "B",
+        "text": "Because $V_{\\text{ice}} > V_{\\text{water}}$, favouring the forward reaction"
+      },
+      {
+        "id": "C",
+        "text": "Because melting of ice is an exothermic process"
+      },
+      {
+        "id": "D",
+        "text": "Because increasing pressure always increases the equilibrium constant $K_P$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the physical equilibrium $\\text{Ice} \\rightleftharpoons \\text{Water}$, the volume of ice is greater than the volume of liquid water ($V_{\\text{ice}} > V_{\\text{water}}$). Increasing pressure favours the direction of smaller volume (the forward reaction), causing more ice to melt and lowering the melting point."
+  },
+  {
+    "id": "lcp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the dissociation of $2\\text{HI}(\\text{g}) \\rightleftharpoons \\text{H}_2(\\text{g}) + \\text{I}_2(\\text{g})$, the degree of dissociation $\\alpha$ is affected by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increase of pressure"
+      },
+      {
+        "id": "B",
+        "text": "Addition of an inert gas at constant volume"
+      },
+      {
+        "id": "C",
+        "text": "Increase of temperature"
+      },
+      {
+        "id": "D",
+        "text": "Addition of a catalyst"
+      }
+    ],
+    "answer": "C",
+    "solution": "For $2\\text{HI}(\\text{g}) \\rightleftharpoons \\text{H}_2(\\text{g}) + \\text{I}_2(\\text{g})$, $\\Delta n_g = 0$ and $\\alpha = \\frac{2\\sqrt{K_C}}{1 + 2\\sqrt{K_C}}$. Pressure and inert gas additions do not affect equilibria with $\\Delta n_g = 0$, and a catalyst does not alter equilibrium composition. Only a change in temperature alters $K_C$ and therefore $\\alpha$."
+  },
+  {
+    "id": "lcp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For the gaseous equilibrium $\\text{A}_3(\\text{g}) + \\text{B}_3(\\text{g}) \\rightleftharpoons 3\\text{AB}(\\text{g})$, if an inert gas is added at constant pressure, which of the following is true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$Q_C < K_C$ and the reaction shifts forward"
+      },
+      {
+        "id": "B",
+        "text": "$Q_C > K_C$ and the reaction shifts backward"
+      },
+      {
+        "id": "C",
+        "text": "$Q_C = K_C$ and there is no shift"
+      },
+      {
+        "id": "D",
+        "text": "The equilibrium shifts toward fewer moles of gas"
+      }
+    ],
+    "answer": "A",
+    "solution": "Adding an inert gas at constant pressure increases the volume from $V$ to $V' > V$. For $\\Delta n_g = 3 - 2 = 1 > 0$, $K_C = \\frac{1}{V}\\frac{c^3}{ab}$ and $Q_C = \\frac{1}{V'}\\frac{c^3}{ab} < K_C$, so the equilibrium shifts forward toward the greater number of moles."
+  },
+  {
+    "id": "lcp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The equilibrium constant for $\\text{H}_2(\\text{g}) + \\text{S}(\\text{s}) \\rightleftharpoons \\text{H}_2\\text{S}(\\text{g})$ is $18.5$ at $925\\text{ K}$ and $9.25$ at $1000\\text{ K}$. Given $R = 8.314\\text{ J mol}^{-1}\\text{ K}^{-1}$ and $\\log_{10}(0.5) = -0.301$, what is $\\Delta H$ for the reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-68000.05\\text{ J mol}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$-71080.57\\text{ J mol}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$-80071.75\\text{ J mol}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$+71080.57\\text{ J mol}^{-1}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $\\log_{10}\\left(\\frac{K_2}{K_1}\\right) = \\frac{\\Delta H}{2.303 R}\\left(\\frac{T_2 - T_1}{T_1 T_2}\\right)$, we have $\\log_{10}\\left(\\frac{9.25}{18.5}\\right) = -0.301 = \\frac{\\Delta H \\times 75}{2.303 \\times 8.314 \\times 925 \\times 1000}$. Solving gives $\\Delta H = -71080.57\\text{ J mol}^{-1}$."
+  },
+  {
+    "id": "lcp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For a reversible reaction, $K_{eq} = A e^{-\\Delta H / RT}$ is derived from $K_{eq} = k_f / k_b$ and $k = A e^{-E_a / RT}$. If a reaction has $E_{af} = 45\\text{ kJ mol}^{-1}$ and $E_{ab} = 70\\text{ kJ mol}^{-1}$, how does $K_{eq}$ change when temperature increases?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$K_{eq}$ increases because $\\Delta H > 0$"
+      },
+      {
+        "id": "B",
+        "text": "$K_{eq}$ decreases because $\\Delta H < 0$"
+      },
+      {
+        "id": "C",
+        "text": "$K_{eq}$ remains constant because $A_f / A_b$ is constant"
+      },
+      {
+        "id": "D",
+        "text": "$K_{eq}$ increases because both $k_f$ and $k_b$ increase equally"
+      }
+    ],
+    "answer": "B",
+    "solution": "Here $\\Delta H = E_{af} - E_{ab} = 45 - 70 = -25\\text{ kJ mol}^{-1} < 0$, so the reaction is exothermic. For an exothermic reaction, increasing the temperature decreases $K_{eq}$ and shifts the equilibrium backward."
+  }
+]

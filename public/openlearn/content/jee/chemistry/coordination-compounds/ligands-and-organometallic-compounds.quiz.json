@@ -1,0 +1,158 @@
+[
+  {
+    "id": "lig-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is a positively charged ligand?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{NO}^+$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{NH}_3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{OH}^-$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{CO}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "$\\text{NO}^+$ (nitrosonium) is a positive ligand, whereas $\\text{NH}_3$ and $\\text{CO}$ are neutral ligands and $\\text{OH}^-$ is a negative ligand."
+  },
+  {
+    "id": "lig-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following ligands is tridentate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ethylenediamine ($\\text{en}$)"
+      },
+      {
+        "id": "B",
+        "text": "Oxalate ($\\text{ox}$)"
+      },
+      {
+        "id": "C",
+        "text": "Diethylene triamine ($\\text{Dien}$)"
+      },
+      {
+        "id": "D",
+        "text": "Glycinato ($\\text{gly}$)"
+      }
+    ],
+    "answer": "C",
+    "solution": "Diethylene triamine ($\\text{Dien}$) donates three pairs of electrons through its three nitrogen atoms, making it a tridentate ligand. $\\text{en}$, $\\text{ox}$, and $\\text{gly}$ are bidentate ligands."
+  },
+  {
+    "id": "lig-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following is NOT an organometallic compound?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{B}(\\text{OCH}_3)_2\\text{CH}_3$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{R}-\\text{Mg}-\\text{X}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{B}(\\text{OCH}_3)_3$"
+      },
+      {
+        "id": "D",
+        "text": "$(\\text{C}_2\\text{H}_5)_4\\text{Pb}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In $\\text{B}(\\text{OCH}_3)_3$, boron is bonded only to oxygen atoms and has no direct $\\text{B}-\\text{C}$ bond, so it is not an organometallic compound. $\\text{B}(\\text{OCH}_3)_2\\text{CH}_3$, $\\text{R}-\\text{Mg}-\\text{X}$, and $(\\text{C}_2\\text{H}_5)_4\\text{Pb}$ all contain direct bonds to carbon."
+  },
+  {
+    "id": "lig-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In Zeise's salt, $\\text{K}[\\text{PtCl}_3(\\eta^2-\\text{C}_2\\text{H}_4)]$, the ethylene ligand acts as a:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6\\pi$ electron donor and $\\sigma$-only ligand"
+      },
+      {
+        "id": "B",
+        "text": "$2\\pi$ electron donor and $\\pi$-acceptor ligand"
+      },
+      {
+        "id": "C",
+        "text": "$4\\pi$ electron donor and classical ligand"
+      },
+      {
+        "id": "D",
+        "text": "$2\\text{e}^-$ $\\sigma$-donor without back bonding"
+      }
+    ],
+    "answer": "B",
+    "solution": "$\\eta^2$-ethylene ($\\text{H}_2\\text{C}=\\text{CH}_2$) is a $\\pi$-donor and $\\pi$-acceptor ligand that donates $2\\pi$ electrons to the central metal ion while accepting electron density through synergic back bonding."
+  },
+  {
+    "id": "lig-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "During synergic bonding in a metal carbonyl such as $[\\text{Fe}(\\text{CO})_5]$, which statement is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both $\\text{M}-\\text{C}$ and $\\text{C}-\\text{O}$ bond lengths decrease."
+      },
+      {
+        "id": "B",
+        "text": "The $\\text{M}-\\text{C}$ bond strength increases while the $\\text{C}-\\text{O}$ bond length increases."
+      },
+      {
+        "id": "C",
+        "text": "Electrons are donated from $\\text{CO}$ into $\\text{M}$ via a $\\pi$-bond and back-donated via a $\\sigma$-bond."
+      },
+      {
+        "id": "D",
+        "text": "The $\\text{C}-\\text{O}$ bond order increases because electrons enter the $\\pi^*$ orbital of $\\text{CO}$."
+      }
+    ],
+    "answer": "B",
+    "solution": "In synergic bonding, $\\text{CO}$ donates a lone pair via a $\\sigma$-bond and accepts electron density from a filled metal $d$-orbital into its empty $\\pi^*$ antibonding orbital. This increases $\\text{M}-\\text{C}$ bond strength (shortening $\\text{M}-\\text{C}$) and decreases $\\text{C}-\\text{O}$ bond order (weakening and lengthening $\\text{C}-\\text{O}$)."
+  },
+  {
+    "id": "lig-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which pairing of organometallic compound and its classification is INCORRECT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ziegler-Natta catalyst, $(\\text{C}_2\\text{H}_5)_3\\text{Al} + \\text{TiCl}_4$ : $\\sigma$-bonded OMC"
+      },
+      {
+        "id": "B",
+        "text": "Chromocene, $[\\text{Cr}(\\eta^5-\\text{C}_5\\text{H}_5)_2]$ : $\\pi$-bonded OMC"
+      },
+      {
+        "id": "C",
+        "text": "$[\\text{Mn}_2(\\text{CO})_{10}]$ : $\\sigma$- and $\\pi$-bonded OMC"
+      },
+      {
+        "id": "D",
+        "text": "Ferrocene, $[\\text{Fe}(\\eta^5-\\text{C}_5\\text{H}_5)_2]$ : $\\sigma$-bonded OMC"
+      }
+    ],
+    "answer": "D",
+    "solution": "Ferrocene $[\\text{Fe}(\\eta^5-\\text{C}_5\\text{H}_5)_2]$ is a $\\pi$-bonded organometallic compound (a sandwich complex with $6\\pi$-donor $\\eta^5-\\text{C}_5\\text{H}_5^-$ rings), not a $\\sigma$-bonded OMC."
+  }
+]

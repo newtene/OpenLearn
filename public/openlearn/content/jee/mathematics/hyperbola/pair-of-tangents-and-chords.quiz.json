@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ptc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the equation of the director circle of the hyperbola $\\frac{x^2}{36} - \\frac{y^2}{11} = 1$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x^2 + y^2 = 25$"
+      },
+      {
+        "id": "B",
+        "text": "$x^2 + y^2 = 47$"
+      },
+      {
+        "id": "C",
+        "text": "$x^2 + y^2 = 5$"
+      },
+      {
+        "id": "D",
+        "text": "$x^2 - y^2 = 25$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Here $a^2 = 36$ and $b^2 = 11$. Since $a > b$, the director circle is $x^2 + y^2 = a^2 - b^2 = 36 - 11 = 25$."
+  },
+  {
+    "id": "ptc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the equation of the chord of contact of tangents drawn from $(3, 4)$ to the rectangular hyperbola $xy = 12$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3x + 4y = 24$"
+      },
+      {
+        "id": "B",
+        "text": "$4x + 3y = 24$"
+      },
+      {
+        "id": "C",
+        "text": "$4x + 3y = 12$"
+      },
+      {
+        "id": "D",
+        "text": "$3x + 4y = 12$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $T = 0$ for $xy = c^2$, we replace $xy$ with $\\frac{xy_1 + x_1 y}{2}$. At $(3, 4)$, $\\frac{4x + 3y}{2} = 12 \\implies 4x + 3y = 24$."
+  },
+  {
+    "id": "ptc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For which of the following hyperbolas does a real director circle NOT exist?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{x^2}{25} - \\frac{y^2}{16} = 1$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{x^2}{9} - \\frac{y^2}{16} = 1$"
+      },
+      {
+        "id": "C",
+        "text": "$x^2 - 4y^2 = 4$"
+      },
+      {
+        "id": "D",
+        "text": "$4x^2 - 9y^2 = 36$"
+      }
+    ],
+    "answer": "B",
+    "solution": "A real director circle $x^2 + y^2 = a^2 - b^2$ exists only when $a > b$. For $\\frac{x^2}{9} - \\frac{y^2}{16} = 1$, we have $a^2 = 9 < b^2 = 16$, so $a^2 - b^2 = -7 < 0$ and no real locus exists."
+  },
+  {
+    "id": "ptc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the equation of the chord of the hyperbola $\\frac{x^2}{16} - \\frac{y^2}{9} = 1$ whose midpoint is $(5, 3)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$15x - 16y = 27$"
+      },
+      {
+        "id": "B",
+        "text": "$15x - 16y = 48$"
+      },
+      {
+        "id": "C",
+        "text": "$16x - 15y = 35$"
+      },
+      {
+        "id": "D",
+        "text": "$5x - 3y = 16$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $T = S_1$ at $(5, 3)$: $\\frac{5x}{16} - \\frac{3y}{9} - 1 = \\frac{25}{16} - \\frac{9}{9} - 1 \\implies \\frac{5x}{16} - \\frac{y}{3} = \\frac{9}{16}$. Multiplying by $48$ gives $15x - 16y = 27$."
+  },
+  {
+    "id": "ptc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The locus of the midpoints of the chords of the hyperbola $3x^2 - 2y^2 = 6$ that make an angle of $45^\\circ$ with the positive $x$-axis is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2x - 3y = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$3x - 2y = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$3x + 2y = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$2x + 3y = 0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Let $(h, k)$ be the midpoint. By $T = S_1$, the chord is $3hx - 2ky = 3h^2 - 2k^2$, whose slope is $m = \\frac{3h}{2k}$. Setting $m = \\tan 45^\\circ = 1$ gives $3h = 2k$, so the locus is $3x - 2y = 0$."
+  },
+  {
+    "id": "ptc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "From a point on $H_1: \\frac{x^2}{9} - \\frac{y^2}{4} = 1$, tangents are drawn to $H_2: \\frac{x^2}{9} - \\frac{y^2}{4} = 2$. Using the result from the chapter, what is the area cut off by the chord of contact on the asymptotes of $H_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3$"
+      },
+      {
+        "id": "B",
+        "text": "$6$"
+      },
+      {
+        "id": "C",
+        "text": "$12$"
+      },
+      {
+        "id": "D",
+        "text": "$24$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In the chapter, for $H_1: \\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ and $H_2: \\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 2$, the area cut off by the chord of contact on the asymptotes of $H_2$ is $2ab$. Here $a = 3$ and $b = 2$, so $2ab = 2(3)(2) = 12$."
+  }
+]

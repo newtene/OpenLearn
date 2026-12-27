@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ind-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement correctly distinguishes the equivalence point from the end point of an acid-base titration?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The equivalence point is when a sudden colour change is observed, whereas the end point is when complete stoichiometric reaction occurs."
+      },
+      {
+        "id": "B",
+        "text": "The equivalence point is when complete stoichiometric reaction occurs, whereas the end point is when a sudden colour change of the indicator is observed."
+      },
+      {
+        "id": "C",
+        "text": "Both terms always refer to the exact moment when $\\text{pH} = 7$."
+      },
+      {
+        "id": "D",
+        "text": "The end point occurs only when $N_1 V_1 > N_2 V_2$."
+      }
+    ],
+    "answer": "B",
+    "solution": "The equivalence point is the theoretical stage where complete reaction occurs between the acid and base, whereas the end point is the experimental stage where a sudden change in colour of the solution is observed."
+  },
+  {
+    "id": "ind-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which indicator is suitable for titrating a weak acid ($\\text{CH}_3\\text{COOH}$) against a strong base ($\\text{NaOH}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Methyl orange (pH range $3.2 - 4.5$)"
+      },
+      {
+        "id": "B",
+        "text": "Methyl red (pH range $4.4 - 6.5$)"
+      },
+      {
+        "id": "C",
+        "text": "Phenolphthalein (pH range $8.3 - 10.5$)"
+      },
+      {
+        "id": "D",
+        "text": "No indicator is suitable"
+      }
+    ],
+    "answer": "C",
+    "solution": "For $\\text{CH}_3\\text{COOH}$ vs $\\text{NaOH}$, the vertical portion of the titration curve lies between $\\text{pH } 7$ and $10.6$. Phenolphthalein ($8.3 - 10.5$) falls inside this steep jump, whereas methyl orange lies on the flat portion."
+  },
+  {
+    "id": "ind-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A weak basic indicator has a dissociation constant $K_b = 2 \\times 10^{-7}$. Using the $10\\times$ concentration ratio criterion, what is its $\\text{pH}$ range at $25^\\circ\\text{C}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5.7 - 7.7$"
+      },
+      {
+        "id": "B",
+        "text": "$6.3 - 8.3$"
+      },
+      {
+        "id": "C",
+        "text": "$3.2 - 4.5$"
+      },
+      {
+        "id": "D",
+        "text": "$7.3 - 9.3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "First calculate $\\text{p}K_b = -\\log(2 \\times 10^{-7}) = 6.7$. The $\\text{pOH}$ range is $\\text{p}K_b \\pm 1 = 5.7 - 7.7$. Converting to $\\text{pH}$ via $\\text{pH} = 14 - \\text{pOH}$ gives $6.3 - 8.3$."
+  },
+  {
+    "id": "ind-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An acidic indicator $\\text{HIn}$ has a $\\text{pH}$ range of $4.0 - 5.2$. What is its dissociation constant $K_{\\text{In}}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2.5 \\times 10^{-5}$"
+      },
+      {
+        "id": "B",
+        "text": "$1.0 \\times 10^{-4}$"
+      },
+      {
+        "id": "C",
+        "text": "$6.3 \\times 10^{-6}$"
+      },
+      {
+        "id": "D",
+        "text": "$4.0 \\times 10^{-5}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The midpoint of the $\\text{pH}$ range is $\\text{p}K_{\\text{In}} = \\frac{4.0 + 5.2}{2} = 4.6$. Therefore, $K_{\\text{In}} = 10^{-4.6} = 2.5 \\times 10^{-5}$."
+  },
+  {
+    "id": "ind-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Bromophenol blue has $K_a = 6.84 \\times 10^{-6}$. What percentage of this indicator is in its basic form at $\\text{pH} = 5.84$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$17\\%$"
+      },
+      {
+        "id": "B",
+        "text": "$50\\%$"
+      },
+      {
+        "id": "C",
+        "text": "$83\\%$"
+      },
+      {
+        "id": "D",
+        "text": "$91\\%$"
+      }
+    ],
+    "answer": "C",
+    "solution": "At $\\text{pH} = 5.84$, $[\\text{H}^+] = 1.44 \\times 10^{-6}\\text{ M}$. Using $K_a = \\frac{[\\text{H}^+]\\alpha}{1 - \\alpha}$, we get $6.84 \\times 10^{-6} = \\frac{1.44 \\times 10^{-6}\\alpha}{1 - \\alpha}$, so $\\frac{\\alpha}{1-\\alpha} = 4.75$ and $\\alpha = 0.83$ ($83\\%$)."
+  },
+  {
+    "id": "ind-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When $50\\text{ mL}$ of $0.1\\text{ M H}_3\\text{PO}_4$ ($\\text{p}K_{a1} = 3$, $\\text{p}K_{a2} = 7$, $\\text{p}K_{a3} = 11$) is titrated with $0.1\\text{ M NaOH}$, what is the $\\text{pH}$ after adding $90\\text{ mL}$ of $\\text{NaOH}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5.0$"
+      },
+      {
+        "id": "B",
+        "text": "$7.0$"
+      },
+      {
+        "id": "C",
+        "text": "$7.6$"
+      },
+      {
+        "id": "D",
+        "text": "$9.0$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The first $50\\text{ mL}$ ($5\\text{ mmol}$) of $\\text{NaOH}$ converts $\\text{H}_3\\text{PO}_4$ to $5\\text{ mmol NaH}_2\\text{PO}_4$. The remaining $40\\text{ mL}$ ($4\\text{ mmol}$) of $\\text{NaOH}$ converts $4\\text{ mmol NaH}_2\\text{PO}_4$ into $4\\text{ mmol Na}_2\\text{HPO}_4$, leaving $1\\text{ mmol NaH}_2\\text{PO}_4$. Thus $\\text{pH} = \\text{p}K_{a2} + \\log\\frac{4}{1} = 7 + 0.6 = 7.6$."
+  }
+]

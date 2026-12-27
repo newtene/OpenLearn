@@ -1,0 +1,158 @@
+[
+  {
+    "id": "bav-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a horizontal venturimeter, the cross-sectional area of the wide section is $A_1$ and that of the narrow throat is $A_2$. If the speed of the fluid in the wide section is $v_1$, what is the pressure difference $P_1 - P_2$ between the wide section and the throat?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2}\\rho v_1^2 \\left[\\left(\\frac{A_1}{A_2}\\right)^2 - 1\\right]$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{2}\\rho v_1^2 \\left[\\frac{A_1}{A_2} - 1\\right]$"
+      },
+      {
+        "id": "C",
+        "text": "$\\rho v_1^2 \\left[\\left(\\frac{A_1}{A_2}\\right)^2 - 1\\right]$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{2}\\rho v_1^2 \\left[1 - \\left(\\frac{A_2}{A_1}\\right)^2\\right]$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Applying Bernoulli's equation horizontally gives $P_1 + \\frac{1}{2}\\rho v_1^2 = P_2 + \\frac{1}{2}\\rho v_2^2$. From continuity, $v_2 = \\frac{A_1}{A_2}v_1$, so $P_1 - P_2 = \\frac{1}{2}\\rho v_1^2 \\left[\\left(\\frac{A_1}{A_2}\\right)^2 - 1\\right]$."
+  },
+  {
+    "id": "bav-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to Torricelli's theorem, what is the speed of efflux $v$ of a liquid emerging from a small orifice at a depth $h$ below the free surface of a large open tank?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sqrt{gh}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sqrt{2gh}$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\sqrt{gh}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{2}\\sqrt{2gh}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Equating total energy per unit volume at the surface ($P_0 + \\rho gh$) and at the orifice ($P_0 + \\frac{1}{2}\\rho v^2$) gives $\\frac{1}{2}\\rho v^2 = \\rho gh$, so $v = \\sqrt{2gh}$."
+  },
+  {
+    "id": "bav-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A large tank is filled with water to a total height $H = 10\\text{ m}$. A small hole is punched at a depth $h = 2\\text{ m}$ below the water surface. At what other depth below the water surface would a second hole give the exact same horizontal range on the ground?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4\\text{ m}$"
+      },
+      {
+        "id": "B",
+        "text": "$5\\text{ m}$"
+      },
+      {
+        "id": "C",
+        "text": "$6\\text{ m}$"
+      },
+      {
+        "id": "D",
+        "text": "$8\\text{ m}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "The horizontal range $R = 2\\sqrt{h(H - h)}$ satisfies the symmetry $R_h = R_{H-h}$. Since $H = 10\\text{ m}$ and $h = 2\\text{ m}$, the symmetric depth is $H - h = 10 - 2 = 8\\text{ m}$."
+  },
+  {
+    "id": "bav-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Water flows through a horizontal tube between section $x$ (area $3\\text{ cm}^2$) and section $y$ (area $1.5\\text{ cm}^2$). If the pressure drops by $600\\text{ N/m}^2$ from $x$ to $y$ and $\\rho = 1000\\text{ kg/m}^3$, what is the approximate volume flow rate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$94.5\\text{ cm}^3/\\text{s}$"
+      },
+      {
+        "id": "B",
+        "text": "$189\\text{ cm}^3/\\text{s}$"
+      },
+      {
+        "id": "C",
+        "text": "$378\\text{ cm}^3/\\text{s}$"
+      },
+      {
+        "id": "D",
+        "text": "$630\\text{ cm}^3/\\text{s}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By continuity, $v_y = 2v_x$. Bernoulli's equation gives $P_x - P_y = \\frac{3}{2}\\rho v_x^2 \\implies 600 = \\frac{3}{2}(1000)v_x^2 \\implies v_x = \\sqrt{0.4} \\approx 0.63\\text{ m/s}$. The volume flow rate is $A_x v_x = 3\\text{ cm}^2 \\times 63\\text{ cm/s} = 189\\text{ cm}^3/\\text{s}$."
+  },
+  {
+    "id": "bav-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A tank filled to height $H$ drains through a small hole at the bottom. If $t_1$ is the time taken to empty the first half of the tank (from $H$ to $H/2$) and $t_2$ is the time taken to empty the second half (from $H/2$ to $0$), what is the ratio $t_1 / t_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sqrt{2} - 1$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{\\sqrt{2}}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$1$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Integrating $a\\sqrt{2gy} = -A\\frac{dy}{dt}$ gives $t_1 = \\frac{A}{a}\\sqrt{\\frac{H}{g}}(\\sqrt{2} - 1)$ and $t_2 = \\frac{A}{a}\\sqrt{\\frac{H}{g}}$. Therefore, $\\frac{t_1}{t_2} = \\sqrt{2} - 1 \\approx 0.414$."
+  },
+  {
+    "id": "bav-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Water exits a tap at the bottom of a wide tank with speed $v_2 = 2\\text{ m/s}$ and cross-sectional area $a$. If the stream falls vertically under gravity ($g = 9.8\\text{ m/s}^2$) to a depth $h_0 = 20\\text{ cm}$ below the tap, what is the cross-sectional area $a'$ of the stream at that depth?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{a}{1.98}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{a}{\\sqrt{1.98}}$"
+      },
+      {
+        "id": "C",
+        "text": "$a\\sqrt{1.98}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{a}{0.98}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Applying Bernoulli's equation between the tap and depth $h_0$ gives $\\frac{1}{2}v_2^2 + gh_0 = \\frac{1}{2}v_3^2$. With continuity $av_2 = a'v_3$, we get $\\left(\\frac{a}{a'}\\right)^2 = 1 + \\frac{2gh_0}{v_2^2} = 1 + \\frac{2(9.8)(0.20)}{4} = 1.98$, so $a' = \\frac{a}{\\sqrt{1.98}}$."
+  }
+]

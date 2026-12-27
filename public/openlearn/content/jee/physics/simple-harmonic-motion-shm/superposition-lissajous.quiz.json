@@ -1,0 +1,158 @@
+[
+  {
+    "id": "sup-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A block inside an oscillating cart is displaced $4\\text{ cm}$ to the right relative to the cart, while the cart is displaced $5\\text{ cm}$ to the right relative to the ground. What is the displacement of the block relative to the ground?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1\\text{ cm}$"
+      },
+      {
+        "id": "B",
+        "text": "$9\\text{ cm}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{41}\\text{ cm}$"
+      },
+      {
+        "id": "D",
+        "text": "$20\\text{ cm}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By the principle of superposition for collinear displacements, $S_{\\text{block/ground}} = S_{\\text{block/cart}} + S_{\\text{cart}} = 4\\text{ cm} + 5\\text{ cm} = 9\\text{ cm}$."
+  },
+  {
+    "id": "sup-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Two collinear SHMs of amplitudes $A_1$ and $A_2$ have the same angular frequency $\\omega$ and a phase difference $\\theta = \\pi$. What is the resultant amplitude?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$A_1 + A_2$"
+      },
+      {
+        "id": "B",
+        "text": "$|A_1 - A_2|$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{A_1^2 + A_2^2}$"
+      },
+      {
+        "id": "D",
+        "text": "$2(A_1 + A_2)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $A_{\\text{net}} = \\sqrt{A_1^2 + A_2^2 + 2A_1 A_2 \\cos\\theta}$ with $\\theta = \\pi$ ($\\cos\\pi = -1$), we get $A_{\\text{net}} = \\sqrt{(A_1 - A_2)^2} = |A_1 - A_2|$."
+  },
+  {
+    "id": "sup-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement is true about the collinear superposition $x = A_1\\sin(\\omega_1 t + \\phi_1) + A_2\\sin(\\omega_2 t + \\phi_2)$ when $\\omega_1 \\neq \\omega_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The resultant motion is SHM with angular frequency $\\omega_1 + \\omega_2$."
+      },
+      {
+        "id": "B",
+        "text": "The resultant motion is SHM with angular frequency $|\\omega_1 - \\omega_2|$."
+      },
+      {
+        "id": "C",
+        "text": "The resultant motion is periodic and oscillatory, but not SHM."
+      },
+      {
+        "id": "D",
+        "text": "The resultant acceleration is always zero."
+      }
+    ],
+    "answer": "C",
+    "solution": "When $\\omega_1 \\neq \\omega_2$, the resultant acceleration is $a = -\\omega_1^2 x_1 - \\omega_2^2 x_2$, which cannot be written as $a = -\\omega^2 x_{\\text{res}}$. Thus, the motion is periodic and oscillatory, but not SHM."
+  },
+  {
+    "id": "sup-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A particle undergoes two perpendicular SHMs: $x = A\\sin(\\omega t)$ and $y = B\\sin(\\omega t + \\pi)$. What is the path traced by the particle and its resultant amplitude?",
+    "options": [
+      {
+        "id": "A",
+        "text": "An ellipse with semi-axes $A$ and $B$"
+      },
+      {
+        "id": "B",
+        "text": "A straight line $y = -\\frac{B}{A}x$ with amplitude $\\sqrt{A^2 + B^2}$"
+      },
+      {
+        "id": "C",
+        "text": "A straight line $y = \\frac{B}{A}x$ with amplitude $A + B$"
+      },
+      {
+        "id": "D",
+        "text": "A figure-eight curve"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $\\sin(\\omega t + \\pi) = -\\sin(\\omega t)$, we have $y = -\\frac{B}{A}x$, a straight line. The resultant displacement is $r = \\sqrt{x^2 + y^2} = \\sqrt{A^2 + B^2}\\,|\\sin(\\omega t)|$, so the amplitude of SHM along the line is $\\sqrt{A^2 + B^2}$."
+  },
+  {
+    "id": "sup-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the resultant equation of motion for $x = 3\\sin(\\omega t) + 4\\sin\\left(\\omega t + \\frac{\\pi}{2}\\right) + 3\\sin(\\omega t + \\pi)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x = 10\\sin(\\omega t)$"
+      },
+      {
+        "id": "B",
+        "text": "$x = 5\\sin\\left(\\omega t + \\frac{\\pi}{2}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$x = 4\\sin\\left(\\omega t + \\frac{\\pi}{2}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$x = \\sqrt{34}\\sin(\\omega t)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "By phasor addition, the phasor of length $3$ at angle $0$ and the phasor of length $3$ at angle $\\pi$ are opposite and equal, so they cancel. Only the phasor of length $4$ at angle $\\frac{\\pi}{2}$ remains, giving $x = 4\\sin\\left(\\omega t + \\frac{\\pi}{2}\\right)$."
+  },
+  {
+    "id": "sup-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two collinear SHMs are $x_1 = 5\\sin(\\omega t + 30^\\circ)$ and $x_2 = 10\\sin\\left(\\omega t + \\frac{\\pi}{2}\\right)$. What is the resultant amplitude?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$15$"
+      },
+      {
+        "id": "B",
+        "text": "$5\\sqrt{5}$"
+      },
+      {
+        "id": "C",
+        "text": "$5\\sqrt{7}$"
+      },
+      {
+        "id": "D",
+        "text": "$10\\sqrt{3}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Here $\\phi_1 = 30^\\circ$ and $\\phi_2 = 90^\\circ$, so $\\theta = 60^\\circ$. Thus $A_{\\text{net}} = \\sqrt{5^2 + 10^2 + 2(5)(10)\\cos 60^\\circ} = \\sqrt{25 + 100 + 50} = \\sqrt{175} = 5\\sqrt{7}$."
+  }
+]

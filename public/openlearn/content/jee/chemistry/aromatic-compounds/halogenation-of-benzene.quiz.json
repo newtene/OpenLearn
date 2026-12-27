@@ -1,0 +1,158 @@
+[
+  {
+    "id": "hal-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement correctly describes the reactivity order of molecular halogens ($\\text{Cl}_2, \\text{Br}_2, \\text{I}_2$) in electrophilic aromatic halogenation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{I}_2 < \\text{Br}_2 < \\text{Cl}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Cl}_2 < \\text{Br}_2 < \\text{I}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Br}_2 < \\text{Cl}_2 < \\text{I}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{I}_2 < \\text{Cl}_2 < \\text{Br}_2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The reactivity order of molecular halogens toward aromatic substitution is $\\text{I}_2 < \\text{Br}_2 < \\text{Cl}_2$, with $\\text{I}_2$ being the weakest of the three."
+  },
+  {
+    "id": "hal-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What happens when molecular fluorine ($\\text{F}_2$) reacts directly with benzene?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It forms fluorobenzene smoothly in high yield without a catalyst."
+      },
+      {
+        "id": "B",
+        "text": "No reaction occurs even in the presence of $\\text{AlCl}_3$."
+      },
+      {
+        "id": "C",
+        "text": "It reacts vigorously, causing $\\text{C C}$ bond breaking, and has no preparative significance."
+      },
+      {
+        "id": "D",
+        "text": "It reversibly forms a stable $\\pi$-complex without any substitution."
+      }
+    ],
+    "answer": "C",
+    "solution": "$\\text{F}_2$ reacts vigorously with benzene, causing $\\text{C C}$ bond breaking, so the reaction is of no preparative significance."
+  },
+  {
+    "id": "hal-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is aromatic halogenation using a hypohalous acid ($\\text{HO X}$) markedly slower than halogenation using the corresponding molecular halogen ($\\text{X}_2$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{HO X}$ is completely insoluble in polar solvents."
+      },
+      {
+        "id": "B",
+        "text": "$\\text{HO}^-$ is a poorer leaving group from $\\text{HO X}$ than $\\text{X}^-$ is from $\\text{X X}$."
+      },
+      {
+        "id": "C",
+        "text": "$\\text{HO X}$ reacts only by a free-radical mechanism."
+      },
+      {
+        "id": "D",
+        "text": "$\\text{X}_2$ has a stronger $\\text{X X}$ bond than the $\\text{O X}$ bond in $\\text{HO X}$."
+      }
+    ],
+    "answer": "B",
+    "solution": "In $\\text{HO}^{\\delta-}\\text{ X}^{\\delta+}$, the aromatic ring must displace $\\text{HO}^-$, whereas in $\\text{X X}$ it displaces $\\text{X}^-$. Because $\\text{HO}^-$ is a poorer leaving group than $\\text{X}^-$, $\\text{HO X}$ reacts markedly more slowly."
+  },
+  {
+    "id": "hal-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Because $\\text{I}_2$ even with a Lewis acid can halogenate only very reactive aromatics, which reagent system is typically used to iodinate less reactive aromatic compounds?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{I}_2$ in $\\text{CCl}_4$ without a catalyst"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{ICl}$ in the presence of $\\text{ZnCl}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{HOI}$ in basic aqueous solution"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{NaI}$ in nonpolar hexane"
+      }
+    ],
+    "answer": "B",
+    "solution": "$\\text{I}_2$ is the weakest of $\\text{Cl}_2, \\text{Br}_2, \\text{I}_2$ and halogenates reactive aromatics only even with a Lewis acid. Therefore, in most other cases iodine monochloride ($\\text{ICl}$) is used in the presence of the Lewis acid $\\text{ZnCl}_2$."
+  },
+  {
+    "id": "hal-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement best describes the active electrophile and role of $\\text{AlCl}_3$ in the chlorination of benzene with $\\text{Cl}_2/\\text{AlCl}_3$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Free $\\text{Cl}^+$ is formed quantitatively and is the sole electrophile; $\\text{AlCl}_3$ lowers $\\Delta G^\\neq_{(2)}$."
+      },
+      {
+        "id": "B",
+        "text": "The $\\text{Cl}_2\\text{ AlCl}_3$ complex itself likely attacks benzene; $\\text{AlCl}_3$ polarizes $\\text{Cl}_2$, weakens the $\\text{Cl Cl}$ bond, and lowers $\\Delta G^\\neq_{(1)}$ for $\\sigma$-complex formation."
+      },
+      {
+        "id": "C",
+        "text": "$\\text{AlCl}_3$ donates a chloride ion to benzene to form a nucleophilic intermediate."
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Cl}_2$ acts as a nucleophile while $\\text{AlCl}_3$ oxidizes the benzene ring."
+      }
+    ],
+    "answer": "B",
+    "solution": "There is no significant evidence for free $\\text{Cl}^+$ as an electrophile; it is likely that the $\\text{Cl}_2\\text{ AlCl}_3$ complex itself attacks the substrate. The Lewis acid polarizes $\\text{Cl}_2$ and weakens the $\\text{Cl Cl}$ bond, lowering the activation energy $\\Delta G^\\neq_{(1)}$ for forming the $\\sigma$-complex."
+  },
+  {
+    "id": "hal-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When $\\text{HO X}$ is used in the presence of strong acid (without added $\\text{X}^-$), why does it become a very powerful halogenating agent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Protonation forms $\\text{H}_2\\text{O}^+\\text{ X}$, which dissociates completely into free $\\text{X}^+$ just as $\\text{H}_2\\text{O}^+\\text{ NO}_2$ forms $\\text{NO}_2^+$."
+      },
+      {
+        "id": "B",
+        "text": "Strong acid converts $\\text{HO X}$ into $\\text{OX}^-$, which is a stronger electrophile."
+      },
+      {
+        "id": "C",
+        "text": "Protonation forms the highly polarized complex $\\text{H}_2\\text{O}^+\\text{ X}$, which itself acts as the effective electrophile without forming free $\\text{X}^+$."
+      },
+      {
+        "id": "D",
+        "text": "Strong acid protonates the benzene ring first, making it more nucleophilic."
+      }
+    ],
+    "answer": "C",
+    "solution": "In strong acid, $\\text{HO X} + \\text{H}^+ \\rightleftharpoons \\text{H}_2\\text{O}^+\\text{ X}$. Experimental evidence shows that this polarized $\\text{H}_2\\text{O}^+\\text{ X}$ complex itself is the effective electrophile and does not support further conversion into free $\\text{X}^+$ (unlike $\\text{H}_2\\text{O}^+\\text{ NO}_2$)."
+  }
+]

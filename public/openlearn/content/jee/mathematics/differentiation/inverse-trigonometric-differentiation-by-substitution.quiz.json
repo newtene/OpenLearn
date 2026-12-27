@@ -1,0 +1,158 @@
+[
+  {
+    "id": "itsb-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $y = \\cos^{-1}\\left(\\frac{1-x^2}{1+x^2}\\right)$ for $x \\in (0, 1)$, then $\\frac{dy}{dx}$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{2}{1+x^2}$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\frac{2}{1+x^2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{1+x^2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2}{\\sqrt{1-x^2}}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Put $x = \\tan\\theta$ with $\\theta \\in (0, \\frac{\\pi}{4})$. Then $y = \\cos^{-1}(\\cos 2\\theta) = 2\\theta = 2\\tan^{-1}x$ since $2\\theta \\in (0, \\frac{\\pi}{2}) \\subset [0, \\pi]$. Differentiating gives $\\frac{dy}{dx} = \\frac{2}{1+x^2}$."
+  },
+  {
+    "id": "itsb-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which standard substitution is used when both $\\sqrt{a+x}$ and $\\sqrt{a-x}$ appear in an expression?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x = a\\tan\\theta$"
+      },
+      {
+        "id": "B",
+        "text": "$x = a\\sec\\theta$"
+      },
+      {
+        "id": "C",
+        "text": "$x = a\\cos 2\\theta$"
+      },
+      {
+        "id": "D",
+        "text": "$x = a\\sec^2\\theta - b\\tan^2\\theta$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Putting $x = a\\cos 2\\theta$ transforms $a + x$ into $2a\\cos^2\\theta$ and $a - x$ into $2a\\sin^2\\theta$, allowing both square roots to simplify simultaneously."
+  },
+  {
+    "id": "itsb-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $f(x) = \\sin^{-1}\\left(\\frac{2x}{1+x^2}\\right)$, what is the value of $f'(2)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{2}{5}$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\frac{2}{5}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{8}{5}$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{8}{5}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $x > 1$, putting $x = \\tan\\theta$ gives $\\frac{\\pi}{4} < \\theta < \\frac{\\pi}{2}$, so $\\frac{\\pi}{2} < 2\\theta < \\pi$. Thus $f(x) = \\pi - 2\\tan^{-1}x$ and $f'(x) = -\\frac{2}{1+x^2}$. At $x = 2$, $f'(2) = -\\frac{2}{5}$."
+  },
+  {
+    "id": "itsb-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is $\\frac{d}{dx}\\left\\{\\sin^2\\left(\\cot^{-1}\\sqrt{\\frac{1+x}{1-x}}\\right)\\right\\}$ for $x \\in (-1, 1)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\frac{1}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{\\sqrt{1-x^2}}$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{1}{1+x^2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Put $x = \\cos 2\\theta$ with $\\theta \\in (0, \\frac{\\pi}{2})$. The expression simplifies to $\\sin^2(\\cot^{-1}(\\cot\\theta)) = \\sin^2\\theta = \\frac{1-\\cos 2\\theta}{2} = \\frac{1-x}{2}$. Differentiating gives $-\\frac{1}{2}$."
+  },
+  {
+    "id": "itsb-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For $f(x) = \\sin^{-1}\\left(\\frac{2x}{1+x^2}\\right)$, which statement about $f'(1)$ is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$f'(1) = 1$"
+      },
+      {
+        "id": "B",
+        "text": "$f'(1) = -1$"
+      },
+      {
+        "id": "C",
+        "text": "$f'(1) = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$f'(1)$ does not exist because $f'(1^+) = -1$ and $f'(1^-) = +1$"
+      }
+    ],
+    "answer": "D",
+    "solution": "For $x > 1$, $f'(x) = -\\frac{2}{1+x^2}$, giving $f'(1^+) = -1$. For $-1 < x < 1$, $f'(x) = \\frac{2}{1+x^2}$, giving $f'(1^-) = +1$. Since the left-hand and right-hand derivatives are unequal, $f'(1)$ does not exist."
+  },
+  {
+    "id": "itsb-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $y = \\sin^{-1}\\left(\\frac{3x^4+6x^2-1}{(x^2+1)^3}\\right)$. What is $\\frac{dy}{dx}$ at $x^2 = \\tan 22\\frac{1}{2}^\\circ$ (with $x > 0$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2 - \\sqrt{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$3(2 - \\sqrt{2})$"
+      },
+      {
+        "id": "C",
+        "text": "$3(2 + \\sqrt{2})$"
+      },
+      {
+        "id": "D",
+        "text": "$3\\sqrt{2\\sqrt{2} - 2}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Rewrite the argument as $\\frac{3}{x^2+1} - \\frac{4}{(x^2+1)^3}$ and substitute $\\frac{1}{x^2+1} = \\sin\\theta$. At $x^2 = \\sqrt{2}-1$, $\\sin\\theta = \\frac{1}{\\sqrt{2}}$, so $\\theta = \\frac{\\pi}{4} \\in [\\frac{\\pi}{6}, \\frac{\\pi}{2}]$ and $y = \\pi - 3\\theta$. Differentiating gives $\\frac{6x}{(x^2+1)\\sqrt{(x^2+1)^2-1}}$, which evaluates to $3\\sqrt{2\\sqrt{2}-2}$."
+  }
+]

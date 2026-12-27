@@ -1,0 +1,158 @@
+[
+  {
+    "id": "trm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which set correctly matches the biological coordination compounds chlorophyll, vitamin $\\text{B}_{12}$, and haemoglobin with their central metal elements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Mg}$, $\\text{Co}$, and $\\text{Fe}$ respectively"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Fe}$, $\\text{Mg}$, and $\\text{Co}$ respectively"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Co}$, $\\text{Fe}$, and $\\text{Mg}$ respectively"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Mg}$, $\\text{Fe}$, and $\\text{Co}$ respectively"
+      }
+    ],
+    "answer": "A",
+    "solution": "Chlorophyll in plants is a coordination compound of magnesium ($\\text{Mg}$), vitamin $\\text{B}_{12}$ is a coordination compound of cobalt ($\\text{Co}$), and haemoglobin in animal blood is a coordination compound of iron ($\\text{Fe}$)."
+  },
+  {
+    "id": "trm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When potash alum, $\\text{K}_2\\text{SO}_4 \\cdot \\text{Al}_2(\\text{SO}_4)_3 \\cdot 24\\text{H}_2\\text{O}$, is dissolved in water, which ions are furnished in solution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{K}^+$ and $[\\text{Al}(\\text{SO}_4)_2]^-$ only"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{K}^+$, $\\text{Al}^{3+}$, and $\\text{SO}_4^{2-}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{K}^+$ and $[\\text{Al}(\\text{H}_2\\text{O})_6]^{3+}$ only"
+      },
+      {
+        "id": "D",
+        "text": "$[\\text{K}_2\\text{Al}_2]^{8+}$ and $\\text{SO}_4^{2-}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Potash alum is a double salt, which loses its identity in aqueous solution and breaks down completely into simple $\\text{K}^+$, $\\text{Al}^{3+}$, and $\\text{SO}_4^{2-}$ ions."
+  },
+  {
+    "id": "trm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why does an aqueous solution of $\\text{K}_2[\\text{Cd}(\\text{CN})_4]$ respond to qualitative tests for $\\text{Cd}^{2+}$ and $\\text{CN}^-$ ions, whereas $\\text{K}_4[\\text{Fe}(\\text{CN})_6]$ does not respond to tests for $\\text{Fe}^{2+}$ and $\\text{CN}^-$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{K}_2[\\text{Cd}(\\text{CN})_4]$ is a double salt while $\\text{K}_4[\\text{Fe}(\\text{CN})_6]$ is a coordination compound"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{K}_2[\\text{Cd}(\\text{CN})_4]$ is a cationic complex while $\\text{K}_4[\\text{Fe}(\\text{CN})_6]$ is neutral"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{K}_2[\\text{Cd}(\\text{CN})_4]$ is an imperfect complex that reversibly dissociates to give appreciable simple ions, whereas $\\text{K}_4[\\text{Fe}(\\text{CN})_6]$ is a perfect complex with negligible dissociation"
+      },
+      {
+        "id": "D",
+        "text": "In $\\text{K}_2[\\text{Cd}(\\text{CN})_4]$, the $\\text{CN}^-$ ions lie in the ionisation sphere"
+      }
+    ],
+    "answer": "C",
+    "solution": "$\\text{K}_2[\\text{Cd}(\\text{CN})_4]$ is an imperfect complex whose complex ion $[\\text{Cd}(\\text{CN})_4]^{2-}$ is less stable and reversibly dissociates into appreciable $\\text{Cd}^{2+}$ and $\\text{CN}^-$ ions. In contrast, $[\\text{Fe}(\\text{CN})_6]^{4-}$ is a perfect complex that is feebly dissociated in solution."
+  },
+  {
+    "id": "trm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the coordination compound $[\\text{Cu}(\\text{NH}_3)_4]\\text{SO}_4$, which statement is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The coordination number of $\\text{Cu}$ is $5$ and $\\text{SO}_4^{2-}$ is non-ionisable"
+      },
+      {
+        "id": "B",
+        "text": "The coordination sphere is $[\\text{Cu}(\\text{NH}_3)_4]^{2+}$ and $\\text{SO}_4^{2-}$ is in the ionisation sphere"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{NH}_3$ is in the ionisation sphere and $\\text{SO}_4^{2-}$ is a ligand"
+      },
+      {
+        "id": "D",
+        "text": "Both $\\text{NH}_3$ and $\\text{SO}_4^{2-}$ are non-ionisable in water"
+      }
+    ],
+    "answer": "B",
+    "solution": "In $[\\text{Cu}(\\text{NH}_3)_4]\\text{SO}_4$, the central metal ion $\\text{Cu}^{2+}$ and four $\\text{NH}_3$ ligands inside the square brackets form the non-ionisable coordination sphere ($\\text{CN} = 4$), while $\\text{SO}_4^{2-}$ outside the brackets is in the ionisable ionisation sphere."
+  },
+  {
+    "id": "trm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following correctly pairs a heteroleptic complex with a neutral complex?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Heteroleptic: $[\\text{Fe}(\\text{en})_2\\text{Cl}_2]^+$; Neutral: $[\\text{Fe}(\\text{CO})_2(\\text{NO})_2]$"
+      },
+      {
+        "id": "B",
+        "text": "Heteroleptic: $[\\text{Co}(\\text{NH}_3)_6]^{2+}$; Neutral: $[\\text{Fe}(\\text{CO})_5]$"
+      },
+      {
+        "id": "C",
+        "text": "Heteroleptic: $[\\text{Fe}(\\text{CO})_5]$; Neutral: $[\\text{Cr}(\\text{H}_2\\text{O})_6]\\text{Cl}_3$"
+      },
+      {
+        "id": "D",
+        "text": "Heteroleptic: $\\text{K}_4[\\text{Fe}(\\text{CN})_6]$; Neutral: $[\\text{Cr}(\\text{ox})_2(\\text{H}_2\\text{O})_2]^-$"
+      }
+    ],
+    "answer": "A",
+    "solution": "$[\\text{Fe}(\\text{en})_2\\text{Cl}_2]^+$ contains two different types of ligands ($\\text{en}$ and $\\text{Cl}^-$), making it heteroleptic. $[\\text{Fe}(\\text{CO})_2(\\text{NO})_2]$ carries zero net charge on its coordination sphere, making it a neutral complex."
+  },
+  {
+    "id": "trm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement accurately describes the electronic roles of the central metal ion and ligands such as $\\text{CO}$ and $\\text{CN}^-$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The central metal ion acts as a Lewis base, while $\\text{CO}$ and $\\text{CN}^-$ act purely as Lewis acids"
+      },
+      {
+        "id": "B",
+        "text": "The central metal ion acts as a Lewis acid (electron-pair acceptor), while $\\text{CO}$ and $\\text{CN}^-$ act as Lewis bases and also as $\\pi$-acids that can accept an electron pair from the metal ion"
+      },
+      {
+        "id": "C",
+        "text": "Both the central metal ion and $\\text{CO}$ act strictly as electron-pair donors"
+      },
+      {
+        "id": "D",
+        "text": "Strong crystal field ligands like $\\text{CO}$ and $\\text{CN}^-$ cannot donate lone pairs to the central metal ion"
+      }
+    ],
+    "answer": "B",
+    "solution": "The central metal ion is an electron-pair acceptor (Lewis acid), and ligands act as electron-pair donors (Lewis bases). Strong crystal field ligands such as $\\text{CO}$ and $\\text{CN}^-$ are also $\\pi$-acids, meaning they can accept an electron pair back from the metal ion."
+  }
+]

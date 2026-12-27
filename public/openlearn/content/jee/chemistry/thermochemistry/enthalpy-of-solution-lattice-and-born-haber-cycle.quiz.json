@@ -1,0 +1,158 @@
+[
+  {
+    "id": "soln-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which equation correctly represents the lattice enthalpy of sodium chloride ($+788\\text{ kJ mol}^{-1}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Na}^+\\text{Cl}^-\\text{(s)} \\longrightarrow \\text{Na}^+\\text{(g)} + \\text{Cl}^-\\text{(g)}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Na(s)} + \\frac{1}{2}\\text{Cl}_2\\text{(g)} \\longrightarrow \\text{NaCl(s)}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{NaCl(s)} + \\text{aq.} \\longrightarrow \\text{Na}^+\\text{(aq)} + \\text{Cl}^-\\text{(aq)}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Na}^+\\text{(g)} + \\text{Cl}^-\\text{(g)} \\longrightarrow \\text{Na}^+\\text{(aq)} + \\text{Cl}^-\\text{(aq)}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Lattice enthalpy is defined as the enthalpy change when $1\\text{ mol}$ of an ionic compound dissociates into its ions in the gaseous state at constant temperature and pressure: $\\text{Na}^+\\text{Cl}^-\\text{(s)} \\longrightarrow \\text{Na}^+\\text{(g)} + \\text{Cl}^-\\text{(g)}$, $\\Delta_{\\text{lattice}}H = +788\\text{ kJ mol}^{-1}$."
+  },
+  {
+    "id": "soln-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For most ionic compounds in water, the enthalpy of solution $\\Delta_{\\text{sol}}H^\\circ$ is positive. How does this affect their solubility as temperature increases?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Solubility decreases with rise in temperature because dissolution is exothermic."
+      },
+      {
+        "id": "B",
+        "text": "Solubility increases with rise in temperature because dissolution is endothermic."
+      },
+      {
+        "id": "C",
+        "text": "Solubility remains independent of temperature."
+      },
+      {
+        "id": "D",
+        "text": "Solubility drops to zero above room temperature."
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $\\Delta_{\\text{sol}}H^\\circ = \\Delta_{\\text{lattice}}H^\\circ + \\Delta_{\\text{hyd}}H^\\circ > 0$ for most ionic compounds, the dissolution process is endothermic, so solubility increases with a rise in temperature."
+  },
+  {
+    "id": "soln-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How is the ionisation enthalpy ($\\Delta_i H$) of a gaseous atom related to its ionisation energy ($\\text{I.E.}$) at temperature $T$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\Delta_i H = \\text{I.E.} - \\frac{5}{2}RT$"
+      },
+      {
+        "id": "B",
+        "text": "$\\Delta_i H = \\text{I.E.} + \\frac{3}{2}RT$"
+      },
+      {
+        "id": "C",
+        "text": "$\\Delta_i H = \\text{I.E.} + \\frac{5}{2}RT$"
+      },
+      {
+        "id": "D",
+        "text": "$\\Delta_i H = -\\text{I.E.} - \\frac{5}{2}RT$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For the ionisation of $1\\text{ mol}$ of gaseous atoms from the ground state, $\\Delta_i H = \\text{I.E.} + \\frac{5}{2}RT$."
+  },
+  {
+    "id": "soln-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Given $\\text{CuSO}_4\\text{(s)} + \\text{aq.} \\longrightarrow \\text{CuSO}_4\\text{(aq.)}$ ($\\Delta_{\\text{sol}}H = -66.50\\text{ kJ}$) and $\\text{CuSO}_4.5\\text{H}_2\\text{O(s)} + \\text{aq.} \\longrightarrow \\text{CuSO}_4\\text{(aq.)}$ ($\\Delta_{\\text{sol}}H = +11.71\\text{ kJ}$), what is the enthalpy of hydration of $\\text{CuSO}_4\\text{(s)}$ to $\\text{CuSO}_4.5\\text{H}_2\\text{O(s)}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-54.79\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$+54.79\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$-78.21\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$+78.21\\text{ kJ mol}^{-1}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Subtracting the second equation from the first gives $\\text{CuSO}_4\\text{(s)} + 5\\text{H}_2\\text{O(l)} \\longrightarrow \\text{CuSO}_4.5\\text{H}_2\\text{O(s)}$ with $\\Delta H_{\\text{Hydration}} = -66.50 - 11.71 = -78.21\\text{ kJ mol}^{-1}$."
+  },
+  {
+    "id": "soln-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a 5-step Born-Haber cycle for $\\text{MX(s)}$, the enthalpy changes are: sublimation of $\\text{M(s)}$ $\\Delta H_1 = +100\\text{ kJ mol}^{-1}$, dissociation of $\\text{X}_2\\text{(g)}$ $\\Delta H_2 = +240\\text{ kJ mol}^{-1}$, ionisation of $\\text{M(g)}$ $\\Delta H_3 = +500\\text{ kJ mol}^{-1}$, electron gain of $\\text{X(g)}$ $\\Delta H_4 = -350\\text{ kJ mol}^{-1}$, and lattice formation $\\Delta H_5 = -780\\text{ kJ mol}^{-1}$. What is $\\Delta_f H(\\text{MX})$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-290\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$-410\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$-530\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$+410\\text{ kJ mol}^{-1}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Applying Hess's law: $\\Delta_f H(\\text{MX}) = \\Delta H_1 + \\frac{1}{2}\\Delta H_2 + \\Delta H_3 + \\Delta H_4 + \\Delta H_5 = 100 + \\frac{1}{2}(240) + 500 - 350 - 780 = 100 + 120 + 500 - 350 - 780 = -410\\text{ kJ mol}^{-1}$."
+  },
+  {
+    "id": "soln-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When infinitely dilute solutions of $\\text{CaCl}_2$ and $\\text{Na}_2\\text{CO}_3$ are mixed, $\\text{CaCO}_3\\text{(s)}$ precipitates. Given $\\Delta_f H^\\circ$ values of $-129.80$, $-161.65$, and $-288.5\\text{ kcal mol}^{-1}$ for $\\text{Ca}^{2+}\\text{(aq.)}$, $\\text{CO}_3^{2-}\\text{(aq.)}$, and $\\text{CaCO}_3\\text{(s)}$ respectively, what is $\\Delta H$ for the precipitation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-2.95\\text{ kcal}$"
+      },
+      {
+        "id": "B",
+        "text": "$+2.95\\text{ kcal}$"
+      },
+      {
+        "id": "C",
+        "text": "$-579.95\\text{ kcal}$"
+      },
+      {
+        "id": "D",
+        "text": "$+31.85\\text{ kcal}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The net ionic equation is $\\text{Ca}^{2+}\\text{(aq.)} + \\text{CO}_3^{2-}\\text{(aq.)} \\longrightarrow \\text{CaCO}_3\\text{(s)}$. Thus $\\Delta H = \\Delta_f H^\\circ(\\text{CaCO}_3) - [\\Delta_f H^\\circ(\\text{Ca}^{2+}) + \\Delta_f H^\\circ(\\text{CO}_3^{2-})] = -288.5 - (-129.80 - 161.65) = +2.95\\text{ kcal}$."
+  }
+]

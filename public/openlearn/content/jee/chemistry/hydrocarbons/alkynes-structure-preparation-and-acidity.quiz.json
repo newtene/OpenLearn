@@ -1,0 +1,158 @@
+[
+  {
+    "id": "alyp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the $\\text{C}\\equiv\\text{C}$ bond length, $\\text{C}-\\text{H}$ bond length, and $\\text{C}\\equiv\\text{C}$ bond energy in acetylene?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.20\\text{ \\AA}$, $1.06\\text{ \\AA}$, and $192\\text{ kcal mol}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$1.34\\text{ \\AA}$, $1.09\\text{ \\AA}$, and $146\\text{ kcal mol}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$1.54\\text{ \\AA}$, $1.10\\text{ \\AA}$, and $83\\text{ kcal mol}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$1.20\\text{ \\AA}$, $1.54\\text{ \\AA}$, and $92\\text{ kcal mol}^{-1}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In alkynes (acetylenes), the carbon-carbon triple bond length is $1.20\\text{ \\AA}$, the $\\text{C}-\\text{H}$ bond length is $1.06\\text{ \\AA}$, and the $\\text{C}\\equiv\\text{C}$ bond energy is $192\\text{ kcal mol}^{-1}$."
+  },
+  {
+    "id": "alyp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following statements about the physical properties of alkynes is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alkynes are highly soluble in water and less polar than alkanes"
+      },
+      {
+        "id": "B",
+        "text": "Acetylene, propyne, and the butynes are gases at room temperature"
+      },
+      {
+        "id": "C",
+        "text": "Alkynes are more polar than alkyl halides and alcohols"
+      },
+      {
+        "id": "D",
+        "text": "Alkynes have much lower boiling points than alkanes of the same carbon number"
+      }
+    ],
+    "answer": "B",
+    "solution": "Acetylene ($\\text{C}_2$), propyne ($\\text{C}_3$), and the butynes ($\\text{C}_4$) are gases at room temperature. Alkynes are relatively non-polar (though more polar than alkanes and alkenes), nearly insoluble in water, and have boiling points nearly the same as alkanes and alkenes with the same number of carbons."
+  },
+  {
+    "id": "alyp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is $\\text{NaNH}_2$ used instead of alcoholic $\\text{KOH}$ to complete the dehydrohalogenation of a vinyl halide intermediate to a terminal alkyne?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alcoholic $\\text{KOH}$ reacts explosively with vinyl halides"
+      },
+      {
+        "id": "B",
+        "text": "Resonance stabilization gives the $\\text{C}-\\text{X}$ bond in the vinyl halide partial double-bond character, requiring the stronger base $\\text{NH}_2^-$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{NaNH}_2$ promotes cis-elimination whereas alcoholic $\\text{KOH}$ promotes trans-elimination"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{RO}^-$ is a stronger base than $\\text{NH}_2^-$ and causes polymerization"
+      }
+    ],
+    "answer": "B",
+    "solution": "The vinyl halide intermediate is stabilized by resonance, giving the $\\text{C}-\\text{X}$ bond partial double-bond character so alcoholic $\\text{KOH}$ cannot eliminate the second $\\text{HX}$. Because $\\text{NH}_2^-$ is a stronger base than $\\text{RO}^-$, $\\text{NaNH}_2$ successfully drives the trans-elimination to form the alkyne."
+  },
+  {
+    "id": "alyp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "During Kolbe's electrolysis of an aqueous solution of potassium fumarate, which products are formed at the anode and cathode, and how does the pH of the solution change?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Anode: $\\text{C}_2\\text{H}_2$ and $\\text{CO}_2$; Cathode: $\\text{KOH}$ and $\\text{H}_2$; pH increases"
+      },
+      {
+        "id": "B",
+        "text": "Anode: $\\text{H}_2$ and $\\text{KOH}$; Cathode: $\\text{C}_2\\text{H}_2$ and $\\text{CO}_2$; pH decreases"
+      },
+      {
+        "id": "C",
+        "text": "Anode: $\\text{C}_2\\text{H}_2$ and $\\text{O}_2$; Cathode: $\\text{K}$ and $\\text{H}_2$; pH remains constant"
+      },
+      {
+        "id": "D",
+        "text": "Anode: $\\text{C}_2\\text{H}_4$ and $\\text{CO}_2$; Cathode: $\\text{KOH}$ and $\\text{H}_2$; pH increases"
+      }
+    ],
+    "answer": "A",
+    "solution": "At the anode, the dicarboxylate ion loses $2e^-$ and eliminates $2\\text{CO}_2$ to give acetylene ($\\text{C}_2\\text{H}_2$). At the cathode, $\\text{K}^+$ is reduced and reacts with water to form $\\text{KOH}$ and $\\text{H}_2$ gas. As the concentration of $\\text{KOH}$ increases with time, the pH of the solution increases."
+  },
+  {
+    "id": "alyp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly compares the acidity and metallic acetylide formation of acetylene, propyne, and $2$-butyne?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acetylene is monobasic, propyne is dibasic, and $2$-butyne gives a red precipitate with ammoniacal $\\text{Cu}_2\\text{Cl}_2$"
+      },
+      {
+        "id": "B",
+        "text": "Acetylene is dibasic, propyne is monobasic, and only acetylene and propyne give precipitates with Tollen's reagent and ammoniacal $\\text{Cu}_2\\text{Cl}_2$"
+      },
+      {
+        "id": "C",
+        "text": "All three are dibasic acids because all three contain $sp$-hybridized carbons with $50\\%$ $s$-character"
+      },
+      {
+        "id": "D",
+        "text": "Propyne gives a red precipitate with Tollen's reagent and a white precipitate with ammoniacal $\\text{Cu}_2\\text{Cl}_2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Due to $50\\%$ $s$-character in $\\equiv\\text{C}-\\text{H}$, terminal acetylenic hydrogens are acidic. Acetylene has two such hydrogens (dibasic), propyne has one (monobasic), and $2$-butyne has none. Therefore, only acetylene and propyne form white precipitates with Tollen's reagent ($\\text{AgNO}_3 + \\text{NH}_4\\text{OH}$) and red precipitates with ammoniacal $\\text{Cu}_2\\text{Cl}_2$."
+  },
+  {
+    "id": "alyp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A mixture of ethene, $1$-butyne, and $2$-butyne is tested separately with (i) $\\text{Br}_2/\\text{H}_2\\text{O}$ and (ii) Tollen's reagent. Which compound(s) react positively in each test?",
+    "options": [
+      {
+        "id": "A",
+        "text": "(i) Only ethene; (ii) Only $1$-butyne and $2$-butyne"
+      },
+      {
+        "id": "B",
+        "text": "(i) All three; (ii) Only $1$-butyne (white ppt.)"
+      },
+      {
+        "id": "C",
+        "text": "(i) Only $1$-butyne and $2$-butyne; (ii) Only $1$-butyne (red ppt.)"
+      },
+      {
+        "id": "D",
+        "text": "(i) All three; (ii) Both $1$-butyne and $2$-butyne (white ppt.)"
+      }
+    ],
+    "answer": "B",
+    "solution": "Alkenes (ethene), $1$-alkynes ($1$-butyne), and $2$-alkynes ($2$-butyne) all contain $\\pi$ electrons and decolourise $\\text{Br}_2/\\text{H}_2\\text{O}$. However, only terminal alkynes ($1$-butyne) possess an acidic acetylenic hydrogen and react with Tollen's reagent ($\\text{AgNO}_3 + \\text{NH}_4\\text{OH}$) to form a white precipitate of silver acetylide."
+  }
+]

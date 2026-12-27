@@ -1,0 +1,158 @@
+[
+  {
+    "id": "redx-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which set of reagents is used in the Clemmensen reduction to convert a $\\text{C=O}$ group into a $-\\text{CH}_2-$ group?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{NH}_2\\text{--NH}_2$ / $\\text{OH}^-$ / $\\Delta$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Zn--Hg}$ / $\\text{conc. HCl}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Ag(NH}_3)_2\\text{OH}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{X}_2$ / $\\text{NaOH}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The Clemmensen reduction converts the carbonyl group of aldehydes and ketones into a methylene ($-\\text{CH}_2-$) group using amalgamated zinc ($\\text{Zn--Hg}$) and concentrated hydrochloric acid ($\\text{conc. HCl}$). Option A corresponds to the Wolff-Kishner reduction."
+  },
+  {
+    "id": "redx-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the complexing agent present in Fehling's solution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Citrate ions"
+      },
+      {
+        "id": "B",
+        "text": "Ammonia"
+      },
+      {
+        "id": "C",
+        "text": "Sodium potassium tartrate (Rochelle salt)"
+      },
+      {
+        "id": "D",
+        "text": "Rosaniline hydrochloride"
+      }
+    ],
+    "answer": "C",
+    "solution": "Fehling's solution is an alkaline solution of $\\text{CuSO}_4$ containing sodium potassium tartrate (Rochelle salt) as the complexing agent. Benedict's solution uses citrate ions instead."
+  },
+  {
+    "id": "redx-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following compounds gives a positive Tollens' test ($+$) but a negative Fehling's test ($-$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Formic acid"
+      },
+      {
+        "id": "B",
+        "text": "Pyruvaldehyde ($\\text{CH}_3\\text{COCHO}$)"
+      },
+      {
+        "id": "C",
+        "text": "Succinaldehyde"
+      },
+      {
+        "id": "D",
+        "text": "Glyoxal ($\\text{OHC--CHO}$)"
+      }
+    ],
+    "answer": "D",
+    "solution": "According to the comparative reactivity table, formic acid, pyruvaldehyde, and succinaldehyde reduce both Fehling's solution and Tollens' reagent. Glyoxal (along with benzaldehyde and glyoxylic acid) reduces Tollens' reagent ($+$) but not Fehling's solution ($-$)."
+  },
+  {
+    "id": "redx-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When an aldehyde is treated with Schiff's reagent (rosaniline hydrochloride decolourised by $\\text{SO}_2$), what is observed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A brick-red precipitate of $\\text{Cu}_2\\text{O}$ forms"
+      },
+      {
+        "id": "B",
+        "text": "The pink or magenta colour is restored"
+      },
+      {
+        "id": "C",
+        "text": "A silver mirror deposits on the glass"
+      },
+      {
+        "id": "D",
+        "text": "Yellow crystals of haloform precipitate"
+      }
+    ],
+    "answer": "B",
+    "solution": "Schiff's reagent is an aqueous solution of magenta/pink rosaniline hydrochloride decolourised by passing $\\text{SO}_2$. Aldehydes restore its pink or magenta colour, whereas ketones do not."
+  },
+  {
+    "id": "redx-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What are the products when the $\\alpha,\\beta$-unsaturated methyl ketone $\\text{CH}_3\\text{--CH=CH--CO--CH}_3$ reacts with $\\text{NaOCl}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CH}_3\\text{--CH=CH--COONa} + \\text{CHCl}_3$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CH}_3\\text{--CH(Cl)--CH(OH)--CO--CH}_3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CH}_3\\text{--CH}_2\\text{--CH}_2\\text{--COONa} + \\text{CHCl}_3$"
+      },
+      {
+        "id": "D",
+        "text": "No reaction occurs because of the $\\text{C=C}$ double bond"
+      }
+    ],
+    "answer": "A",
+    "solution": "$\\alpha,\\beta$-Unsaturated methyl ketones undergo the haloform reaction with $\\text{NaOCl}$: the terminal $-\\text{CH}_3$ group adjacent to $\\text{C=O}$ is converted to $\\text{CHCl}_3$, while the remaining part forms the $\\alpha,\\beta$-unsaturated carboxylate salt ($\\text{CH}_3\\text{--CH=CH--COONa}$) with the $\\text{C=C}$ double bond intact."
+  },
+  {
+    "id": "redx-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why is Tollens' reagent preferred for synthesizing $\\alpha,\\beta$-unsaturated carboxylic acids from $\\alpha,\\beta$-unsaturated aldehydes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It reduces the $\\text{C=C}$ double bond simultaneously"
+      },
+      {
+        "id": "B",
+        "text": "It oxidizes the $-\\text{CHO}$ group without attacking the $\\text{C=C}$ double bond"
+      },
+      {
+        "id": "C",
+        "text": "It deoxygenates the carbonyl group to a $-\\text{CH}_2-$ group"
+      },
+      {
+        "id": "D",
+        "text": "It selectively cleaves the methyl group as a haloform"
+      }
+    ],
+    "answer": "B",
+    "solution": "Tollens' reagent ($\\text{Ag(NH}_3)_2\\text{OH}$) is a mild oxidizing agent that oxidizes the aldehyde ($-\\text{CHO}$) group to a carboxylate salt without attacking carbon–carbon double bonds ($\\text{C=C}$), making it ideal for preparing $\\alpha,\\beta$-unsaturated acids from $\\alpha,\\beta$-unsaturated aldehydes."
+  }
+]

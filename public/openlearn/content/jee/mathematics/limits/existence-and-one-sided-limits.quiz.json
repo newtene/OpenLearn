@@ -1,0 +1,158 @@
+[
+  {
+    "id": "exl-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement accurately describes the meaning of $\\lim_{x \\to a} f(x) = L$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$f(x)$ must be defined at $x = a$ and satisfy $f(a) = L$."
+      },
+      {
+        "id": "B",
+        "text": "$f(x)$ gets arbitrarily close to the finite number $L$ for all $x$ sufficiently close to $a$, with $x \\neq a$."
+      },
+      {
+        "id": "C",
+        "text": "$f(x)$ equals $L$ for all $x$ in an open interval around $a$."
+      },
+      {
+        "id": "D",
+        "text": "$L$ can be $+\\infty$ or $-\\infty$ as long as the left and right behaviors match."
+      }
+    ],
+    "answer": "B",
+    "solution": "By definition, $\\lim_{x \\to a} f(x) = L$ means we can make $f(x)$ arbitrarily close to a finite number $L$ by taking $x$ sufficiently close to $a$ (on either side of $a$) with $x \\neq a$. The value $f(a)$ is irrelevant and need not even exist."
+  },
+  {
+    "id": "exl-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For a function $f(x)$ defined on both sides of $x = a$, what is the necessary and sufficient condition for $\\lim_{x \\to a} f(x)$ to exist?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\lim_{x \\to a^-} f(x) = f(a)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\lim_{x \\to a^+} f(x)$ is a finite quantity"
+      },
+      {
+        "id": "C",
+        "text": "$\\lim_{x \\to a^-} f(x) = \\lim_{x \\to a^+} f(x) = \\text{finite quantity}$"
+      },
+      {
+        "id": "D",
+        "text": "$f(a)$ is finite and defined"
+      }
+    ],
+    "answer": "C",
+    "solution": "When $f(x)$ is defined on both sides of $x = a$, its limit exists if and only if both one-sided limits exist, are equal to each other, and equal a finite quantity: $\\lim_{x \\to a^-} f(x) = \\lim_{x \\to a^+} f(x) = \\text{finite quantity}$."
+  },
+  {
+    "id": "exl-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the Fig. 1 graph of $y = f(x)$ on $[-1, 2]$, $\\lim_{x \\to 0^-} f(x) = 0$, $\\lim_{x \\to 0^+} f(x) = 0$, and $f(0) = 1$, while $\\lim_{x \\to 1^-} f(x) = -1$ and $\\lim_{x \\to 1^+} f(x) = 0$. Which conclusion is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\lim_{x \\to 0} f(x) = 1$ and $\\lim_{x \\to 1} f(x) = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\lim_{x \\to 0} f(x)$ does not exist and $\\lim_{x \\to 1} f(x) = -1$"
+      },
+      {
+        "id": "C",
+        "text": "$\\lim_{x \\to 0} f(x) = 0$ and $\\lim_{x \\to 1} f(x)$ does not exist"
+      },
+      {
+        "id": "D",
+        "text": "Both $\\lim_{x \\to 0} f(x)$ and $\\lim_{x \\to 1} f(x)$ do not exist"
+      }
+    ],
+    "answer": "C",
+    "solution": "At $x = 0$, $\\text{LHL} = \\text{RHL} = 0$ (finite), so $\\lim_{x \\to 0} f(x) = 0$ regardless of $f(0) = 1$. At $x = 1$, $\\text{LHL} = -1 \\neq 0 = \\text{RHL}$, so $\\lim_{x \\to 1} f(x)$ does not exist."
+  },
+  {
+    "id": "exl-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the value of $\\lim_{x \\to 1} \\cos^{-1}(x)$, and why?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Does not exist, because $\\cos^{-1}(x)$ is not defined for $x > 1$."
+      },
+      {
+        "id": "B",
+        "text": "$0$, because $\\cos^{-1}(x)$ is defined only for $x \\le 1$ near $x = 1$, so the one-sided limit $\\lim_{x \\to 1^-} \\cos^{-1}(x) = 0$ suffices."
+      },
+      {
+        "id": "C",
+        "text": "$\\pi$, because $\\cos^{-1}(1) = \\pi$."
+      },
+      {
+        "id": "D",
+        "text": "$1$, because $\\cos(0) = 1$."
+      }
+    ],
+    "answer": "B",
+    "solution": "When a function is defined on only one side of $x = a$, a one-sided limit is sufficient to establish existence. Since $\\cos^{-1}(x)$ is defined only for $x \\le 1$ near $x = 1$, $\\lim_{x \\to 1} \\cos^{-1}(x) = \\lim_{x \\to 1^-} \\cos^{-1}(x) = 0$."
+  },
+  {
+    "id": "exl-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the 12-part graphical exercise for $y = f(x)$, as $x \\to 6^-$, the curve drops without bound along a vertical asymptote, written $\\lim_{x \\to 6^-} f(x) = -\\infty$. What is the correct interpretation of this result?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The left-hand limit exists and equals the number $-\\infty$."
+      },
+      {
+        "id": "B",
+        "text": "The limit does not exist because $-\\infty$ is not a finite quantity."
+      },
+      {
+        "id": "C",
+        "text": "The limit equals $0$ because $f(6) = 0$."
+      },
+      {
+        "id": "D",
+        "text": "The limit equals $2$ because the horizontal asymptote as $x \\to \\infty$ is $2$."
+      }
+    ],
+    "answer": "B",
+    "solution": "For a limit to exist, the approached value must be a finite quantity. Since $f(x) \\to -\\infty$ as $x \\to 6^-$, the limit does not exist because $-\\infty$ is not finite."
+  },
+  {
+    "id": "exl-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the 12-part graphical exercise for $y = f(x)$ (defined only for $x > 0$, with $\\lim_{x \\to 0^+} f(x) = -1$, $\\lim_{x \\to 2^-} f(x) = \\lim_{x \\to 2^+} f(x) = 3$, $\\lim_{x \\to 3^-} f(x) = 2$, $\\lim_{x \\to 3^+} f(x) = 3$, and $\\lim_{x \\to 4^-} f(x) = \\lim_{x \\to 4^+} f(x) = 4$), at which of the points $x \\in \\{0, 2, 3, 4\\}$ does the limit fail to exist?",
+    "options": [
+      {
+        "id": "A",
+        "text": "At $x = 0$ and $x = 3$"
+      },
+      {
+        "id": "B",
+        "text": "At $x = 3$ only (since $x = 0$ is a right-side domain endpoint where $\\lim_{x \\to 0^+} f(x) = -1$)"
+      },
+      {
+        "id": "C",
+        "text": "At $x = 2$ and $x = 4$"
+      },
+      {
+        "id": "D",
+        "text": "At $x = 0$, $x = 2$, and $x = 3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At $x = 2$ and $x = 4$, $\\text{LHL} = \\text{RHL}$ finitely ($3$ and $4$, respectively), so the limits exist. At $x = 0$, the function is defined only on the right of $0$, so the one-sided limit $\\lim_{x \\to 0^+} f(x) = -1$ suffices for existence. At $x = 3$, $f$ is defined on both sides, and $\\text{LHL} = 2 \\neq 3 = \\text{RHL}$, so $\\lim_{x \\to 3} f(x)$ does not exist."
+  }
+]

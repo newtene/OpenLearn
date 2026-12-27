@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cat-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Who first introduced the term 'catalyst' in 1835 for a substance that alters the rate of a chemical reaction while remaining chemically and quantitatively unchanged?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Freundlich"
+      },
+      {
+        "id": "B",
+        "text": "Berzelius"
+      },
+      {
+        "id": "C",
+        "text": "Langmuir"
+      },
+      {
+        "id": "D",
+        "text": "Ostwald"
+      }
+    ],
+    "answer": "B",
+    "solution": "Berzelius in 1835 first used the word 'catalyst' for a substance that alters the rate of a chemical reaction and remains chemically and quantitatively unchanged after the reaction."
+  },
+  {
+    "id": "cat-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which substance acts as a negative catalyst to suppress the oxidation of chloroform ($\\text{CHCl}_3$) in air?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1% ethyl alcohol"
+      },
+      {
+        "id": "B",
+        "text": "Phenol"
+      },
+      {
+        "id": "C",
+        "text": "Quinol"
+      },
+      {
+        "id": "D",
+        "text": "Tetraethyl lead (T.E.L.)"
+      }
+    ],
+    "answer": "A",
+    "solution": "The rate of oxidation/decomposition of chloroform ($\\text{CHCl}_3 + \\frac{1}{2}\\text{O}_2 \\rightarrow \\text{COCl}_2 + \\text{HCl}$) decreases in the presence of 1% ethyl alcohol, which acts as a negative catalyst. Phenol slows $\\text{H}_2\\text{SO}_3$ oxidation, quinol slows benzaldehyde oxidation, and T.E.L. reduces knocking in petrol."
+  },
+  {
+    "id": "cat-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the synthesis of methanol ($\\text{CO} + 2\\text{H}_2 \\rightarrow \\text{CH}_3\\text{OH}$), $\\text{ZnO}$ is the catalyst. Which substance acts as the promoter, and how does a promoter work?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Mo}$; it lowers $\\Delta G$ of the reaction"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Cu}$; it preferentially adsorbs onto $\\text{ZnO}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Cr}_2\\text{O}_3$; it increases the number of active sites on the surface"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{BaSO}_4$; it prevents over-reduction"
+      }
+    ],
+    "answer": "C",
+    "solution": "For $\\text{CO} + 2\\text{H}_2 \\rightarrow \\text{CH}_3\\text{OH}$, $\\text{ZnO}$ is the catalyst and $\\text{Cr}_2\\text{O}_3$ is the promoter. A promoter is not a catalyst itself, but increases catalytic activity by occupying interstitial voids and increasing the surface area / number of active sites for adsorption."
+  },
+  {
+    "id": "cat-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement about a catalyst is INCORRECT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A catalyst remains unchanged in mass and chemical composition at the end of the reaction"
+      },
+      {
+        "id": "B",
+        "text": "The physical state of a catalyst can change during the reaction (e.g. granular $\\text{MnO}_2$ to powder)"
+      },
+      {
+        "id": "C",
+        "text": "A catalyst helps attain equilibrium quickly without altering the equilibrium state"
+      },
+      {
+        "id": "D",
+        "text": "A catalyst changes $\\Delta H$ and $\\Delta G$ of a reaction to make it more favourable"
+      }
+    ],
+    "answer": "D",
+    "solution": "A catalyst does NOT change the enthalpy ($\\Delta H$), entropy ($\\Delta S$), or free energy ($\\Delta G$) of a reaction, nor does it alter the equilibrium state. Statements A, B, and C are all correct characteristics of catalysis."
+  },
+  {
+    "id": "cat-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Consider the two phenomena: (I) Oxidation of $\\text{Na}_2\\text{SO}_3$ in air enables the simultaneous air oxidation of $\\text{Na}_3\\text{AsO}_3$. (II) Titration of $\\text{KMnO}_4$ with oxalic acid in $\\text{H}_2\\text{SO}_4$ starts slowly and then becomes rapid as $\\text{MnSO}_4$ forms. Identify (I) and (II) respectively.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Auto-catalysis and Induced catalysis"
+      },
+      {
+        "id": "B",
+        "text": "Induced catalysis and Auto-catalysis"
+      },
+      {
+        "id": "C",
+        "text": "Positive catalysis and Negative catalysis"
+      },
+      {
+        "id": "D",
+        "text": "Homogeneous catalysis and Catalytic poisoning"
+      }
+    ],
+    "answer": "B",
+    "solution": "In (I), one reaction (air oxidation of $\\text{Na}_2\\text{SO}_3$) catalyses another reaction (oxidation of $\\text{Na}_3\\text{AsO}_3$), which is induced catalysis. In (II), a product of the reaction ($\\text{MnSO}_4$) acts as a catalyst for the same reaction, causing the rate to start slow and accelerate this is auto-catalysis."
+  },
+  {
+    "id": "cat-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "According to the adsorption theory of heterogeneous catalysis, which sequence correctly orders the mechanism of $\\text{C}_2\\text{H}_4(g) + \\text{H}_2(g) \\xrightarrow{\\text{Ni}(s)} \\text{C}_2\\text{H}_6(g)$, and why does $\\text{CO}$ inhibit it?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adsorption $\\rightarrow$ Diffusion of reactants $\\rightarrow$ Product formation $\\rightarrow$ Desorption; $\\text{CO}$ reacts with $\\text{H}_2$ in the gas phase"
+      },
+      {
+        "id": "B",
+        "text": "Diffusion of reactants $\\rightarrow$ Adsorption $\\rightarrow$ Activated intermediate formation $\\rightarrow$ Product formation $\\rightarrow$ Desorption; $\\text{CO}$ undergoes preferential adsorption on $\\text{Ni}$, decreasing surface area for reactants"
+      },
+      {
+        "id": "C",
+        "text": "Diffusion of reactants $\\rightarrow$ Activated intermediate formation $\\rightarrow$ Adsorption $\\rightarrow$ Desorption; $\\text{CO}$ increases the activation energy of $\\text{C}_2\\text{H}_4$"
+      },
+      {
+        "id": "D",
+        "text": "Adsorption $\\rightarrow$ Activated intermediate formation $\\rightarrow$ Diffusion of reactants $\\rightarrow$ Desorption; $\\text{CO}$ occupies interstitial voids like a promoter"
+      }
+    ],
+    "answer": "B",
+    "solution": "The 5 steps of the adsorption theory are: (1) diffusion of reactants to the catalyst surface, (2) adsorption of reactants, (3) formation of activated intermediate, (4) formation of product on the surface, and (5) desorption/diffusion of product. $\\text{CO}$ acts as a catalytic poison for $\\text{Ni}$ because it undergoes preferential adsorption on the surface, reducing the surface area available for $\\text{C}_2\\text{H}_4$ and $\\text{H}_2$."
+  }
+]

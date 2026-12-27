@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pac-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which reducing agent system is known as the Bouveault-Blanc reduction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{LiAlH}_4$ in protic solvent"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{NaBH}_4$ in protic solvent"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Na} + \\text{EtOH}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Ni}/\\text{H}_2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The reduction of carbonyl compounds using sodium metal in ethanol ($\\text{Na} + \\text{EtOH}$) is called the Bouveault-Blanc reduction."
+  },
+  {
+    "id": "pac-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the product when an amide ($\\text{R}-\\text{CONH}_2$) is treated with $\\text{LiAlH}_4/\\text{H}^+$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{R}-\\text{CH}_2-\\text{OH}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{R}-\\text{CH}_2-\\text{NH}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{R}-\\text{COOH}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{R}-\\text{CHO}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Unlike carboxylic acids, acid chlorides, esters, and anhydrides, an amide gives an amine ($\\text{R}-\\text{CH}_2-\\text{NH}_2 + \\text{H}_2\\text{O}$) rather than an alcohol when reduced with $\\text{LiAlH}_4/\\text{H}^+$."
+  },
+  {
+    "id": "pac-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When acetone ($\\text{CH}_3-\\text{CO}-\\text{CH}_3$) is reduced with $\\text{LiAlH}_4$ followed by $\\text{D}^+$, what is the major product?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CH}_3-\\text{CD}(\\text{OH})-\\text{CH}_3$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CH}_3-\\text{CH}(\\text{OD})-\\text{CH}_3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CH}_3-\\text{CD}(\\text{OD})-\\text{CH}_3$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{CH}_3-\\text{CH}(\\text{OH})-\\text{CH}_3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "$\\text{LiAlH}_4$ supplies a hydride ion ($\\text{H}^-$) to the carbonyl carbon, and $\\text{D}^+$ protonates (deuterates) the alkoxide oxygen to give $\\text{CH}_3-\\text{CH}(\\text{OD})-\\text{CH}_3$."
+  },
+  {
+    "id": "pac-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What are the products of reducing crotonaldehyde ($\\text{CH}_3-\\text{CH}=\\text{CH}-\\text{CHO}$) and cinnamaldehyde ($\\text{Ph}-\\text{CH}=\\text{CH}-\\text{CHO}$) with $\\text{LiAlH}_4/\\text{H}^+$, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CH}_3-\\text{CH}=\\text{CH}-\\text{CH}_2-\\text{OH}$ and $\\text{Ph}-\\text{CH}_2-\\text{CH}_2-\\text{CH}_2-\\text{OH}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CH}_3-\\text{CH}_2-\\text{CH}_2-\\text{CH}_2-\\text{OH}$ and $\\text{Ph}-\\text{CH}=\\text{CH}-\\text{CH}_2-\\text{OH}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CH}_3-\\text{CH}=\\text{CH}-\\text{CH}_2-\\text{OH}$ and $\\text{Ph}-\\text{CH}=\\text{CH}-\\text{CH}_2-\\text{OH}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{CH}_3-\\text{CH}_2-\\text{CH}_2-\\text{CH}_2-\\text{OH}$ and $\\text{Ph}-\\text{CH}_2-\\text{CH}_2-\\text{CH}_2-\\text{OH}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "With $\\text{LiAlH}_4/\\text{H}^+$, crotonaldehyde is reduced selectively at the aldehyde group to give $\\text{CH}_3-\\text{CH}=\\text{CH}-\\text{CH}_2-\\text{OH}$, whereas cinnamaldehyde undergoes reduction of both the $\\text{C}=\\text{C}$ bond and $-\\text{CHO}$ to give $\\text{Ph}-\\text{CH}_2-\\text{CH}_2-\\text{CH}_2-\\text{OH}$."
+  },
+  {
+    "id": "pac-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the synthesis of an alcohol from a Grignard reagent ($\\text{R}-\\text{MgX}$) and molecular oxygen ($\\text{O}_2$), which sequence of intermediates is formed before hydrolysis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{R}-\\text{O}-\\text{MgX}$ directly, then $\\text{R}-\\text{O}-\\text{O}-\\text{MgX}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{R}-\\text{O}-\\text{O}-\\text{MgX}$, which reacts with another $\\text{R}-\\text{MgX}$ to give $2\\,\\text{R}-\\text{O}-\\text{MgX}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{R}-\\text{MgO}_2\\text{X}$, which directly hydrolyzes to $\\text{R}-\\text{OH}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{R}-\\text{O}-\\text{R}$ and $\\text{MgX}_2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "First, $\\text{R}-\\text{MgX} + \\text{O}_2 \\rightarrow \\text{R}-\\text{O}-\\text{O}-\\text{MgX}$. Next, $\\text{R}-\\text{O}-\\text{O}-\\text{MgX} + \\text{R}-\\text{MgX} \\rightarrow 2\\,\\text{R}-\\text{O}-\\text{MgX}$. Hydrolysis with $\\text{HOH}$ then gives $\\text{R}-\\text{OH} + \\text{Mg}(\\text{OH})\\text{X}$."
+  },
+  {
+    "id": "pac-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When $1$-propanamine ($\\text{CH}_3-\\text{CH}_2-\\text{CH}_2-\\text{NH}_2$) reacts with $\\text{NaNO}_2 + \\text{conc. HCl}$, why is a mixture of $1$-propanol and $2$-propanol obtained?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because $\\text{NaNO}_2$ oxidizes $1$-propanol to $2$-propanol"
+      },
+      {
+        "id": "B",
+        "text": "Because the reaction proceeds through a free radical intermediate"
+      },
+      {
+        "id": "C",
+        "text": "Because the reaction proceeds through a carbocation intermediate that can rearrange"
+      },
+      {
+        "id": "D",
+        "text": "Because $\\text{HCl}$ adds across an intermediate alkyne"
+      }
+    ],
+    "answer": "C",
+    "solution": "The reaction of aliphatic primary amines with $\\text{HNO}_2$ (or $\\text{NaNO}_2 + \\text{conc. HCl}$) proceeds through a carbocation intermediate, allowing rearrangement to form both normal ($\\text{CH}_3-\\text{CH}_2-\\text{CH}_2-\\text{OH}$) and rearranged ($\\text{CH}_3-\\text{CH}(\\text{OH})-\\text{CH}_3$) alcohols."
+  }
+]

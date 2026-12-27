@@ -1,0 +1,158 @@
+[
+  {
+    "id": "prd-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the value of $\\sum_{r=0}^{10} ({}^{10}C_r)^2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "${}^{20}C_{10}$"
+      },
+      {
+        "id": "B",
+        "text": "${}^{20}C_9$"
+      },
+      {
+        "id": "C",
+        "text": "$2^{20}$"
+      },
+      {
+        "id": "D",
+        "text": "${}^{10}C_5$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Comparing the coefficient of $x^{10}$ in $(1+x)^{10}(x+1)^{10} = (1+x)^{20}$ gives $\\sum_{r=0}^{10} ({}^{10}C_r)^2 = {}^{20}C_{10}$."
+  },
+  {
+    "id": "prd-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Evaluate the sum $\\sum_{k=0}^{8} {}^{12}C_{8-k} \\cdot {}^{10}C_k$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "${}^{22}C_8$"
+      },
+      {
+        "id": "B",
+        "text": "${}^{22}C_{10}$"
+      },
+      {
+        "id": "C",
+        "text": "${}^{20}C_8$"
+      },
+      {
+        "id": "D",
+        "text": "${}^{12}C_8$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The sum of the suffixes is $(8-k) + k = 8$. By Vandermonde's identity, comparing the coefficient of $x^8$ in $(1+x)^{12}(1+x)^{10} = (1+x)^{22}$ gives ${}^{22}C_8$."
+  },
+  {
+    "id": "prd-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For an integer $n \\ge 2$, what is the value of $\\sum_{r=0}^{n-2} {}^nC_r \\cdot {}^nC_{r+2}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "${}^{2n}C_{n-1}$"
+      },
+      {
+        "id": "B",
+        "text": "${}^{2n}C_{n-2}$"
+      },
+      {
+        "id": "C",
+        "text": "${}^{2n}C_n$"
+      },
+      {
+        "id": "D",
+        "text": "${}^{2n-2}C_{n-2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The difference of the suffixes is $(r+2) - r = 2$. Comparing the coefficient of $x^{n-2}$ in $(1+x)^n(x+1)^n = (1+x)^{2n}$ gives ${}^{2n}C_{n-2}$."
+  },
+  {
+    "id": "prd-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The coefficient of $x^{48}$ in $(x-1)(x-2)\\cdots(x-50)$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2}\\left[\\left(\\sum_{k=1}^{50} k\\right)^2 - \\sum_{k=1}^{50} k^2\\right]$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\frac{1}{2}\\left[\\left(\\sum_{k=1}^{50} k\\right)^2 - \\sum_{k=1}^{50} k^2\\right]$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sum_{k=1}^{50} k^2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\left(\\sum_{k=1}^{50} k\\right)^2 - \\sum_{k=1}^{50} k^2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "To form $x^{48}$, we choose $x$ from $48$ factors and $-i, -j$ from $2$ distinct factors, giving $+ij \\, x^{48}$. Summing over $1 \\le i < j \\le 50$ yields $\\sum_{1 \\le i < j \\le 50} ij = \\frac{1}{2}\\left[\\left(\\sum_{k=1}^{50} k\\right)^2 - \\sum_{k=1}^{50} k^2\\right]$."
+  },
+  {
+    "id": "prd-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $\\sum_{k=1}^{2n} k ({}^{2n}C_k)^2 = 24 \\cdot {}^{4n-1}C_{2n-1}$, then $n$ equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6$"
+      },
+      {
+        "id": "B",
+        "text": "$12$"
+      },
+      {
+        "id": "C",
+        "text": "$24$"
+      },
+      {
+        "id": "D",
+        "text": "$8$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Differentiating $(1+x)^{2n}$ gives $2n(1+x)^{2n-1} = \\sum_{k=1}^{2n} k \\cdot {}^{2n}C_k x^{k-1}$. Multiplying by $(x+1)^{2n} = \\sum_{k=0}^{2n} {}^{2n}C_k x^{2n-k}$ and comparing the coefficient of $x^{2n-1}$ gives $\\sum_{k=1}^{2n} k({}^{2n}C_k)^2 = 2n \\cdot {}^{4n-1}C_{2n-1}$. Thus $2n = 24 \\implies n = 12$."
+  },
+  {
+    "id": "prd-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Find the value of ${}^8C_0 \\cdot {}^{16}C_8 - {}^8C_1 \\cdot {}^{14}C_8 + {}^8C_2 \\cdot {}^{12}C_8 - {}^8C_3 \\cdot {}^{10}C_8 + {}^8C_4 \\cdot {}^8C_8$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$128$"
+      },
+      {
+        "id": "B",
+        "text": "$256$"
+      },
+      {
+        "id": "C",
+        "text": "$512$"
+      },
+      {
+        "id": "D",
+        "text": "$64$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since ${}^mC_8 = 0$ for $m < 8$, the sum is the coefficient of $x^8$ in $\\sum_{k=0}^{8} (-1)^k {}^8C_k (1+x)^{16-2k} = ((1+x)^2 - 1)^8 = (x^2+2x)^8$, which is $2^8 = 256$."
+  }
+]

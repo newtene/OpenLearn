@@ -1,0 +1,158 @@
+[
+  {
+    "id": "deh-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When vapours of a primary alcohol ($\\mathrm{RCH_2OH}$) are passed over hot copper ($\\mathrm{Cu}$) at $300^\\circ\\mathrm{C}$, the product obtained is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "An aldehyde ($\\mathrm{RCHO}$)"
+      },
+      {
+        "id": "B",
+        "text": "A carboxylic acid ($\\mathrm{RCOOH}$)"
+      },
+      {
+        "id": "C",
+        "text": "A ketone ($\\mathrm{RCOR}$)"
+      },
+      {
+        "id": "D",
+        "text": "An alkene ($\\mathrm{RCH=CH_2}$)"
+      }
+    ],
+    "answer": "A",
+    "solution": "Passing vapours of a primary alcohol ($\\mathrm{RCH_2OH}$) over hot copper at $300^\\circ\\mathrm{C}$ causes catalytic dehydrogenation to give an aldehyde ($\\mathrm{RCHO}$)."
+  },
+  {
+    "id": "deh-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What happens when vapours of a secondary alcohol ($\\mathrm{RCHOHR}$) are passed over hot $\\mathrm{Cu}$ at $300^\\circ\\mathrm{C}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "An aldehyde is obtained"
+      },
+      {
+        "id": "B",
+        "text": "A ketone is obtained"
+      },
+      {
+        "id": "C",
+        "text": "An alkene is obtained"
+      },
+      {
+        "id": "D",
+        "text": "No reaction takes place"
+      }
+    ],
+    "answer": "B",
+    "solution": "Secondary alcohols ($\\mathrm{RCHOHR}$) undergo catalytic dehydrogenation over hot $\\mathrm{Cu}$ at $300^\\circ\\mathrm{C}$ to yield a ketone ($\\mathrm{RCOR}$)."
+  },
+  {
+    "id": "deh-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Passing vapours of a tertiary alcohol $\\mathrm{R_2C(OH)\\text{-}CH_3}$ over hot copper at $300^\\circ\\mathrm{C}$ yields:",
+    "options": [
+      {
+        "id": "A",
+        "text": "An aldehyde via dehydrogenation"
+      },
+      {
+        "id": "B",
+        "text": "A ketone via dehydrogenation"
+      },
+      {
+        "id": "C",
+        "text": "An alkene ($\\mathrm{R_2C=CH_2}$) via dehydration"
+      },
+      {
+        "id": "D",
+        "text": "A carboxylic acid via oxidation"
+      }
+    ],
+    "answer": "C",
+    "solution": "A tertiary alcohol lacks a hydrogen atom on the carbon bonded to the $-\\mathrm{OH}$ group, so it cannot dehydrogenate to a carbonyl. Instead, it undergoes dehydration over hot $\\mathrm{Cu}$ at $300^\\circ\\mathrm{C}$ to form an alkene ($\\mathrm{R_2C=CH_2}$)."
+  },
+  {
+    "id": "deh-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which structural requirement explains why tertiary alcohols ($\\mathrm{R_3C\\text{-}OH}$) cannot be oxidized to carbonyl products by dehydrogenation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The oxygen atom is not bonded to a hydrogen atom"
+      },
+      {
+        "id": "B",
+        "text": "The carbon atom bonded to oxygen does not bear a hydrogen atom"
+      },
+      {
+        "id": "C",
+        "text": "Tertiary alcohols cannot vaporize at $300^\\circ\\mathrm{C}$"
+      },
+      {
+        "id": "D",
+        "text": "Copper reacts irreversibly with tertiary alkyl groups"
+      }
+    ],
+    "answer": "B",
+    "solution": "To form a carbonyl product by oxidation, the carbon atom bonded to oxygen must also bear a hydrogen atom. Tertiary alcohols ($\\mathrm{R_3C\\text{-}OH}$) have no hydrogen on that carbon."
+  },
+  {
+    "id": "deh-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An alcohol $X$ gives propanone ($\\mathrm{CH_3COCH_3}$) when its vapours are passed over hot $\\mathrm{Cu}$ at $300^\\circ\\mathrm{C}$, while its isomer $Y$ gives an alkene when treated under the exact same conditions. Which pair correctly identifies $X$ and $Y$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$X = \\mathrm{CH_3CH_2CH_2OH}$, $Y = \\mathrm{CH_3CH(OH)CH_3}$"
+      },
+      {
+        "id": "B",
+        "text": "$X = \\mathrm{CH_3CH(OH)CH_3}$, $Y = \\mathrm{(CH_3)_3C\\text{-}OH}$"
+      },
+      {
+        "id": "C",
+        "text": "$X = \\mathrm{CH_3CH(OH)CH_3}$, $Y = \\mathrm{CH_3CH_2CH_2OH}$"
+      },
+      {
+        "id": "D",
+        "text": "$X = \\mathrm{(CH_3)_3C\\text{-}OH}$, $Y = \\mathrm{CH_3CH(OH)CH_3}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Propanone is a ketone, so $X$ must be a secondary ($2^\\circ$) alcohol, specifically propan-2-ol ($\\mathrm{CH_3CH(OH)CH_3}$). Forming an alkene over hot $\\mathrm{Cu}$ at $300^\\circ\\mathrm{C}$ is characteristic of a tertiary ($3^\\circ$) alcohol such as $(\\mathrm{CH_3})_3\\mathrm{C\\text{-}OH}$."
+  },
+  {
+    "id": "deh-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "How does the reaction of a primary alcohol ($\\mathrm{RCH_2OH}$) over hot $\\mathrm{Cu}$ at $300^\\circ\\mathrm{C}$ differ from its oxidation with acidified $\\mathrm{KMnO_4}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hot $\\mathrm{Cu}$ gives an alkene, whereas acidified $\\mathrm{KMnO_4}$ gives a ketone"
+      },
+      {
+        "id": "B",
+        "text": "Hot $\\mathrm{Cu}$ stops at an aldehyde ($\\mathrm{RCHO}$), whereas acidified $\\mathrm{KMnO_4}$ oxidizes it further to a carboxylic acid ($\\mathrm{RCOOH}$)"
+      },
+      {
+        "id": "C",
+        "text": "Hot $\\mathrm{Cu}$ reduces the number of carbon atoms, whereas acidified $\\mathrm{KMnO_4}$ keeps the same number of carbons"
+      },
+      {
+        "id": "D",
+        "text": "Both reagents stop at the aldehyde stage with no further oxidation"
+      }
+    ],
+    "answer": "B",
+    "solution": "Over hot copper at $300^\\circ\\mathrm{C}$, a primary alcohol ($\\mathrm{RCH_2OH}$) yields an aldehyde ($\\mathrm{RCHO}$). With acidified $\\mathrm{KMnO_4}$, $\\mathrm{RCH_2OH}$ is oxidized through $\\mathrm{RCHO}$ to a carboxylic acid ($\\mathrm{RCOOH}$)."
+  }
+]

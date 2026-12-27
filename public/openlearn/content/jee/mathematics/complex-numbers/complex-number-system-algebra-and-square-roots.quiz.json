@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cna-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following statements about a complex number $z = a + ib$ ($a, b \\in \\mathbb{R}$) is true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Zero ($0 + 0i$) is both real and purely imaginary."
+      },
+      {
+        "id": "B",
+        "text": "If $z = 5 - 3i$, then $\\operatorname{Im}(z) = -3i$."
+      },
+      {
+        "id": "C",
+        "text": "The imaginary unit satisfies $i > 0$."
+      },
+      {
+        "id": "D",
+        "text": "The set $\\mathbb{C}$ is a proper subset of $\\mathbb{R}$."
+      }
+    ],
+    "answer": "A",
+    "solution": "For $z = 0 + 0i$, we have $b = 0$ (so it is real) and $a = 0$ (so it is purely imaginary). Option B is false because $\\operatorname{Im}(z) = -3$ (a real number). Option C is false because inequalities are not defined for imaginary numbers. Option D is false because $\\mathbb{R} \\subset \\mathbb{C}$."
+  },
+  {
+    "id": "cna-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $n$ is a positive integer, which of the following relations is false?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$i^{4n} = 1$"
+      },
+      {
+        "id": "B",
+        "text": "$i^{4n-1} = i$"
+      },
+      {
+        "id": "C",
+        "text": "$i^{4n+1} = i$"
+      },
+      {
+        "id": "D",
+        "text": "$i^{-4n} = 1$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $i^4 = 1$, we have $i^{4n} = 1$, $i^{4n+1} = i$, and $i^{-4n} = \\frac{1}{i^{4n}} = 1$. However, $i^{4n-1} = \\frac{i^{4n}}{i} = \\frac{1}{i} = -i$, not $i$. So (B) is false."
+  },
+  {
+    "id": "cna-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the value of $\\sum_{n=1}^{200} i^n$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$50$"
+      },
+      {
+        "id": "B",
+        "text": "$-50$"
+      },
+      {
+        "id": "C",
+        "text": "$0$"
+      },
+      {
+        "id": "D",
+        "text": "$100$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The sum is a geometric progression $i + i^2 + i^3 + \\dots + i^{200} = \\frac{i(1 - i^{200})}{1 - i}$. Since $200 = 4 \\times 50$, $i^{200} = (i^4)^{50} = 1$, so the sum is $\\frac{i(1 - 1)}{1 - i} = 0$."
+  },
+  {
+    "id": "cna-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $(x + iy)(2 - 3i) = 4 + i$ for real numbers $x$ and $y$, then $(x, y)$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\left(-\\frac{14}{3}, \\frac{5}{13}\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\left(\\frac{5}{13}, \\frac{14}{13}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\left(\\frac{14}{13}, \\frac{5}{13}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\left(\\frac{5}{13}, -\\frac{14}{13}\\right)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Dividing by $2 - 3i$ gives $x + iy = \\frac{4 + i}{2 - 3i} = \\frac{(4 + i)(2 + 3i)}{(2 - 3i)(2 + 3i)} = \\frac{8 + 14i + 3i^2}{4 + 9} = \\frac{5 + 14i}{13}$. Equating real and imaginary parts gives $x = \\frac{5}{13}$ and $y = \\frac{14}{13}$."
+  },
+  {
+    "id": "cna-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For $\\theta \\in \\mathbb{R}$, the complex number $\\frac{3 + 2i \\sin \\theta}{1 - 2i \\sin \\theta}$ is purely imaginary if $\\theta =$:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2n\\pi \\pm \\frac{\\pi}{3}, \\, n \\in \\mathbb{Z}$"
+      },
+      {
+        "id": "B",
+        "text": "$n\\pi + \\frac{\\pi}{3}, \\, n \\in \\mathbb{Z}$"
+      },
+      {
+        "id": "C",
+        "text": "$n\\pi \\pm \\frac{\\pi}{3}, \\, n \\in \\mathbb{Z}$"
+      },
+      {
+        "id": "D",
+        "text": "$n\\pi \\pm \\frac{\\pi}{6}, \\, n \\in \\mathbb{Z}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Multiplying numerator and denominator by $1 + 2i \\sin\\theta$ gives $\\frac{(3 - 4\\sin^2\\theta) + 8i\\sin\\theta}{1 + 4\\sin^2\\theta}$. For this to be purely imaginary, the real part must be zero: $3 - 4\\sin^2\\theta = 0 \\implies \\sin^2\\theta = \\frac{3}{4} = \\sin^2\\left(\\frac{\\pi}{3}\\right)$, so $\\theta = n\\pi \\pm \\frac{\\pi}{3}, \\, n \\in \\mathbb{Z}$."
+  },
+  {
+    "id": "cna-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What are the square roots of $5 + 12i$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\pm(3 - 2i)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\pm(2 + 3i)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\pm(3 + 2i)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\pm(4 + 3i)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Let $\\sqrt{5 + 12i} = a + ib$ with $a, b \\in \\mathbb{R}$. Then $a^2 - b^2 = 5$ and $2ab = 12$. Hence $(a^2 + b^2)^2 = 5^2 + 12^2 = 169 \\implies a^2 + b^2 = 13$. Solving gives $a^2 = 9$ and $b^2 = 4$, so $a = \\pm 3$ and $b = \\pm 2$. Since $2ab = 12 > 0$, $a$ and $b$ have the same sign, yielding $\\pm(3 + 2i)$."
+  }
+]

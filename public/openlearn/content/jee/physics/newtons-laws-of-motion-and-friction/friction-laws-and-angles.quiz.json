@@ -1,0 +1,158 @@
+[
+  {
+    "id": "frl-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A block experiences a normal force $N = 12\\text{ N}$ and a friction force $f = 5\\text{ N}$ from a rough surface. What is the magnitude of the total contact force $R$ exerted by the surface on the block?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$7\\text{ N}$"
+      },
+      {
+        "id": "B",
+        "text": "$13\\text{ N}$"
+      },
+      {
+        "id": "C",
+        "text": "$17\\text{ N}$"
+      },
+      {
+        "id": "D",
+        "text": "$60\\text{ N}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The normal force $N$ and friction force $f$ are perpendicular components of the contact force $R$. Therefore, $R = \\sqrt{f^2 + N^2} = \\sqrt{5^2 + 12^2} = \\sqrt{25 + 144} = \\sqrt{169} = 13\\text{ N}$."
+  },
+  {
+    "id": "frl-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following statements about kinetic friction between two dry surfaces is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It increases linearly with the apparent area of contact."
+      },
+      {
+        "id": "B",
+        "text": "It depends strongly on the relative speed of slipping."
+      },
+      {
+        "id": "C",
+        "text": "It acts opposite to the relative velocity and has $\\mu_k < \\mu_s$."
+      },
+      {
+        "id": "D",
+        "text": "It always acts opposite to the net external applied force."
+      }
+    ],
+    "answer": "C",
+    "solution": "By the laws of kinetic friction, $f_k = \\mu_k N$ is independent of contact area and relative speed, always opposes the relative velocity between the surfaces, and experimentally $\\mu_k < \\mu_s$."
+  },
+  {
+    "id": "frl-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A $10\\text{ kg}$ block slides on a rough horizontal surface ($\\mu_k = 0.5$) with an initial speed of $10\\text{ m/s}$. How far does it travel before coming to rest? (Take $g = 10\\text{ m/s}^2$.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5\\text{ m}$"
+      },
+      {
+        "id": "B",
+        "text": "$10\\text{ m}$"
+      },
+      {
+        "id": "C",
+        "text": "$20\\text{ m}$"
+      },
+      {
+        "id": "D",
+        "text": "$50\\text{ m}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Here $N = 10g = 100\\text{ N}$, so $f_k = \\mu_k N = 0.5 \\times 100 = 50\\text{ N}$. The deceleration is $a = -f_k/m = -50/10 = -5\\text{ m/s}^2$. Using $v^2 = u^2 + 2as$, $0 = 10^2 + 2(-5)S \\implies S = 10\\text{ m}$."
+  },
+  {
+    "id": "frl-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A $1\\text{ kg}$ book is pressed against a vertical wall by a perpendicular horizontal force $F$. If $\\mu_s = 0.2$ and $g = 9.8\\text{ m/s}^2$, what is the minimum force $F$ required to prevent the book from falling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$9.8\\text{ N}$"
+      },
+      {
+        "id": "B",
+        "text": "$19.6\\text{ N}$"
+      },
+      {
+        "id": "C",
+        "text": "$49\\text{ N}$"
+      },
+      {
+        "id": "D",
+        "text": "$98\\text{ N}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The normal force is $N = F$. For the book to stay at rest, limiting friction must balance its weight: $\\mu_s F = Mg \\implies F = \\frac{1 \\times 9.8}{0.2} = 49\\text{ N}$."
+  },
+  {
+    "id": "frl-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A $2\\text{ kg}$ block is pressed against a vertical wall ($\\mu = 0.5$) by a force $F = 100\\text{ N}$ directed upward at $37^\\circ$ to the vertical (i.e., $53^\\circ$ to the horizontal). What is the acceleration of the block? (Take $g = 10\\text{ m/s}^2$, $\\sin 37^\\circ = \\frac{3}{5}$, $\\cos 37^\\circ = \\frac{4}{5}$.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0\\text{ m/s}^2$"
+      },
+      {
+        "id": "B",
+        "text": "$4.5\\text{ m/s}^2$ downward"
+      },
+      {
+        "id": "C",
+        "text": "$15\\text{ m/s}^2$ upward"
+      },
+      {
+        "id": "D",
+        "text": "$30\\text{ m/s}^2$ upward"
+      }
+    ],
+    "answer": "C",
+    "solution": "The normal force is $N = F\\sin 37^\\circ = 100 \\times \\frac{3}{5} = 60\\text{ N}$, giving $(f_s)_{\\max} = 0.5 \\times 60 = 30\\text{ N}$. The upward component of $F$ is $F\\cos 37^\\circ = 80\\text{ N}$, while weight is $20\\text{ N}$ downward. Since $80 - 20 = 60\\text{ N} > 30\\text{ N}$, the block slips upward with kinetic friction $f_k = 30\\text{ N}$ downward. Thus $80 - 30 - 20 = 2a \\implies a = 15\\text{ m/s}^2$ upward."
+  },
+  {
+    "id": "frl-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A $2\\text{ kg}$ block rests on the floor of a bus ($\\mu = 0.4$) at a distance of $8\\text{ m}$ ahead of the rear wall $A$. If the bus accelerates forward at $a = 5\\text{ m/s}^2$, after how much time will the block hit wall $A$? (Take $g = 10\\text{ m/s}^2$.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\text{ s}$"
+      },
+      {
+        "id": "B",
+        "text": "$4\\text{ s}$"
+      },
+      {
+        "id": "C",
+        "text": "$8\\text{ s}$"
+      },
+      {
+        "id": "D",
+        "text": "The block does not slip."
+      }
+    ],
+    "answer": "B",
+    "solution": "In the bus frame, the backward pseudo force is $ma = 2 \\times 5 = 10\\text{ N}$, whereas limiting friction is $(f_s)_{\\max} = \\mu mg = 0.4 \\times 2 \\times 10 = 8\\text{ N}$. Since $10\\text{ N} > 8\\text{ N}$, the block slips backward with $a_{\\text{rel}} = \\frac{10 - 8}{2} = 1\\text{ m/s}^2$. Using $s = \\frac{1}{2}a_{\\text{rel}} t^2$, $8 = \\frac{1}{2}(1)t^2 \\implies t = 4\\text{ s}$."
+  }
+]

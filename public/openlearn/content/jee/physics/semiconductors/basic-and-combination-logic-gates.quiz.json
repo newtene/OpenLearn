@@ -1,0 +1,158 @@
+[
+  {
+    "id": "blg-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which electronic components are used to build logic gates, and who invented Boolean algebra?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Capacitors and inductors; Isaac Newton"
+      },
+      {
+        "id": "B",
+        "text": "Semiconductor diodes and transistors; George Boole"
+      },
+      {
+        "id": "C",
+        "text": "Resistors and transformers; Michael Faraday"
+      },
+      {
+        "id": "D",
+        "text": "Vacuum tubes only; Albert Einstein"
+      }
+    ],
+    "answer": "B",
+    "solution": "Logic gates are digital circuits built using semiconductor diodes and transistors, and Boolean algebra was invented by George Boole."
+  },
+  {
+    "id": "blg-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For a two-input OR gate with inputs $A = 1$ and $B = 1$, what is the output $Y = A + B$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$2$"
+      },
+      {
+        "id": "D",
+        "text": "$10$"
+      }
+    ],
+    "answer": "B",
+    "solution": "An OR gate attains state $1$ if one or more inputs attain state $1$. Since both $A = 1$ and $B = 1$, $Y = 1 + 1 = 1$."
+  },
+  {
+    "id": "blg-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A two-input logic gate outputs $1$ when $A = 0, B = 0$ and outputs $0$ for $(0, 1)$, $(1, 0)$, and $(1, 1)$. Which Boolean expression represents this gate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$Y = A + B$"
+      },
+      {
+        "id": "B",
+        "text": "$Y = A.B$"
+      },
+      {
+        "id": "C",
+        "text": "$Y = \\overline{A.B}$"
+      },
+      {
+        "id": "D",
+        "text": "$Y = \\overline{A + B}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "This is the truth table of a NOR gate ($Y = \\overline{A + B}$): when $A = 0$ and $B = 0$, $Y = \\overline{0 + 0} = 1$; for all other input combinations, $A + B = 1$ so $Y = 0$."
+  },
+  {
+    "id": "blg-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which pair of gates is known as the universal building blocks of all digital circuits?",
+    "options": [
+      {
+        "id": "A",
+        "text": "OR and AND"
+      },
+      {
+        "id": "B",
+        "text": "AND and NOT"
+      },
+      {
+        "id": "C",
+        "text": "NAND and NOR"
+      },
+      {
+        "id": "D",
+        "text": "OR and NOT"
+      }
+    ],
+    "answer": "C",
+    "solution": "NAND and NOR gates are called universal gates because repeated use of NAND gates alone (or NOR gates alone) can produce all other gates."
+  },
+  {
+    "id": "blg-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Inputs $A = 1$ and $B = 0$ are applied to a NAND gate. Its output is then passed through a NOT gate to produce $Y$. What is the value of $Y$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "Undefined"
+      },
+      {
+        "id": "D",
+        "text": "Same as $\\overline{A}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "First, the NAND gate computes $\\overline{A.B} = \\overline{1.0} = \\overline{0} = 1$. Next, the NOT gate inverts $1$ to $Y = \\overline{1} = 0$."
+  },
+  {
+    "id": "blg-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a digital circuit, $Y = \\overline{A} + B$. For which input combination $(A, B)$ is $Y = 0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$A = 0, B = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$A = 0, B = 1$"
+      },
+      {
+        "id": "C",
+        "text": "$A = 1, B = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$A = 1, B = 1$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For an OR gate $\\overline{A} + B$ to output $0$, both inputs to the OR gate must be $0$. That requires $\\overline{A} = 0$ (so $A = 1$) and $B = 0$. Checking: $\\overline{1} + 0 = 0 + 0 = 0$."
+  }
+]

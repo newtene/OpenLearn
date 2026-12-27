@@ -1,0 +1,158 @@
+[
+  {
+    "id": "int-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A function $f(x)$ is said to be differentiable over the closed interval $[a, b]$ if it is differentiable on $(a, b)$ and:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both $f'(a)$ and $f'(b)$ exist as two-sided limits"
+      },
+      {
+        "id": "B",
+        "text": "The right-hand derivative $Rf'(a)$ and left-hand derivative $Lf'(b)$ both exist and are finite"
+      },
+      {
+        "id": "C",
+        "text": "The left-hand derivative $Lf'(a)$ and right-hand derivative $Rf'(b)$ both exist and are finite"
+      },
+      {
+        "id": "D",
+        "text": "$f(x)$ is continuous at $x = a$ and $x = b$ only"
+      }
+    ],
+    "answer": "B",
+    "solution": "On a closed interval $[a, b]$, points outside $[a, b]$ are not in the domain of interest, so at the left endpoint $a$ we only require a finite right-hand derivative $Rf'(a)$, and at the right endpoint $b$ we only require a finite left-hand derivative $Lf'(b)$, along with differentiability at every interior point in $(a, b)$."
+  },
+  {
+    "id": "int-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following pairs of functions $(f, g)$ are both non-differentiable at $x = 0$, yet their sum $f(x) + g(x)$ is differentiable at $x = 0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$f(x) = |x|$ and $g(x) = |x|$"
+      },
+      {
+        "id": "B",
+        "text": "$f(x) = x$ and $g(x) = |x|$"
+      },
+      {
+        "id": "C",
+        "text": "$f(x) = |x|$ and $g(x) = -|x|$"
+      },
+      {
+        "id": "D",
+        "text": "$f(x) = x^2$ and $g(x) = -x^2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Both $f(x) = |x|$ and $g(x) = -|x|$ are non-differentiable at $x = 0$, but their sum is $f(x) + g(x) = 0$, which is a constant function and hence differentiable everywhere (including at $x = 0$)."
+  },
+  {
+    "id": "int-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $2x + 3|y| = 4y$, then $y = f(x)$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "discontinuous at one point"
+      },
+      {
+        "id": "B",
+        "text": "non-differentiable at one point"
+      },
+      {
+        "id": "C",
+        "text": "discontinuous and non-differentiable at the same point"
+      },
+      {
+        "id": "D",
+        "text": "continuous and differentiable everywhere"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $y \\ge 0$, $2x + 3y = 4y \\implies y = 2x$ (valid for $x \\ge 0$). For $y < 0$, $2x - 3y = 4y \\implies y = \\frac{2x}{7}$ (valid for $x < 0$). At $x = 0$, $\\text{LHL} = \\text{RHL} = f(0) = 0$, so $f$ is continuous everywhere, while $Lf'(0) = \\frac{2}{7} \\neq 2 = Rf'(0)$, making $f$ non-differentiable at the single point $x = 0$."
+  },
+  {
+    "id": "int-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Consider $f(x) = x^2 \\sin\\left(\\frac{1}{x}\\right)$ for $x \\neq 0$, and $f(0) = 0$. Which statement is true at $x = 0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$f(x)$ is not differentiable at $x = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$f(x)$ is differentiable at $x = 0$, and $f'(x)$ is continuous at $x = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$f(x)$ is differentiable at $x = 0$, but $f'(x)$ is discontinuous at $x = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$f'(0) = 1$"
+      }
+    ],
+    "answer": "C",
+    "solution": "At $x = 0$, $f'(0) = \\lim_{h \\to 0} \\frac{h^2\\sin(1/h)}{h} = \\lim_{h \\to 0} h\\sin(1/h) = 0$, so $f$ is differentiable at $x = 0$. For $x \\neq 0$, $f'(x) = 2x\\sin(1/x) - \\cos(1/x)$, which has no limit as $x \\to 0$ because $\\cos(1/x)$ oscillates between $-1$ and $1$. Thus $f'(x)$ is discontinuous at $x = 0$."
+  },
+  {
+    "id": "int-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The number of points of non-differentiability of the function $g(x) = [x^2]\\{\\cos^2 4x\\} + \\{x^2\\}[\\cos^2 4x] + x^2\\sin^2 4x + [x^2][\\cos^2 4x] + \\{x^2\\}\\{\\cos^2 4x\\}$ in $(-50, 50)$ (where $[\\cdot]$ and $\\{\\cdot\\}$ denote greatest integer and fractional part functions) is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "98"
+      },
+      {
+        "id": "B",
+        "text": "99"
+      },
+      {
+        "id": "C",
+        "text": "100"
+      },
+      {
+        "id": "D",
+        "text": "0"
+      }
+    ],
+    "answer": "D",
+    "solution": "Grouping terms using $u = [u] + \\{u\\}$: $g(x) = \\{\\cos^2 4x\\}([x^2] + \\{x^2\\}) + [\\cos^2 4x]([x^2] + \\{x^2\\}) + x^2\\sin^2 4x = x^2(\\{\\cos^2 4x\\} + [\\cos^2 4x]) + x^2\\sin^2 4x = x^2\\cos^2 4x + x^2\\sin^2 4x = x^2$. Since $x^2$ is a polynomial, it is differentiable everywhere in $(-50, 50)$, giving $0$ points of non-differentiability."
+  },
+  {
+    "id": "int-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $f(x) = \\begin{cases} e^{-|x|}, & -5 < x < 0 \\\\ -e^{-|x-1|} + e^{-1} + 1, & 0 \\le x < 2 \\\\ e^{-|x-2|}, & 2 \\le x < 4 \\end{cases}$. In the interval $(-5, 4)$, the number of points where $f(x)$ is discontinuous and the number of points where $f(x)$ is non-differentiable are, respectively:",
+    "options": [
+      {
+        "id": "A",
+        "text": "0 and 3"
+      },
+      {
+        "id": "B",
+        "text": "1 and 3"
+      },
+      {
+        "id": "C",
+        "text": "0 and 2"
+      },
+      {
+        "id": "D",
+        "text": "2 and 3"
+      }
+    ],
+    "answer": "A",
+    "solution": "Rewriting without modulus bars: $e^x$ on $(-5, 0)$, $-e^{x-1} + e^{-1} + 1$ on $[0, 1)$, $-e^{1-x} + e^{-1} + 1$ on $[1, 2)$, and $e^{2-x}$ on $[2, 4)$. Checking the boundary points: at $x = 0$, $\\text{LHL} = \\text{RHL} = f(0) = 1$ (continuous), while $Lf'(0) = 1 \\neq -e^{-1} = Rf'(0)$; at $x = 1$, $\\text{LHL} = \\text{RHL} = f(1) = e^{-1}$ (continuous), while $Lf'(1) = -1 \\neq 1 = Rf'(1)$; at $x = 2$, $\\text{LHL} = \\text{RHL} = f(2) = 1$ (continuous), while $Lf'(2) = e^{-1} \\neq -1 = Rf'(2)$. Thus $f$ has $0$ points of discontinuity and $3$ points of non-differentiability ($x = 0, 1, 2$)."
+  }
+]

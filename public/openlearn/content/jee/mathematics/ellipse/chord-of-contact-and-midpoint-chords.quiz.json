@@ -1,0 +1,158 @@
+[
+  {
+    "id": "chd-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the equation of the chord of contact of tangents drawn from the point $(-2, 2)$ to the ellipse $x^2 + 2y^2 = 6$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x - 2y + 3 = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$x + 2y - 3 = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$2x - y + 3 = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$x - 2y - 3 = 0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The chord of contact from $(x_1, y_1) = (-2, 2)$ to $x^2 + 2y^2 - 6 = 0$ is given by $T = 0$: $x(-2) + 2y(2) - 6 = 0 \\implies -2x + 4y - 6 = 0 \\implies x - 2y + 3 = 0$."
+  },
+  {
+    "id": "chd-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For the ellipse $\\frac{x^2}{25} + \\frac{y^2}{16} = 1$, a focal chord $AB$ passes through a focus $F_1$. If $AF_1 = 2$, what is the length of $BF_1$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4$"
+      },
+      {
+        "id": "B",
+        "text": "$6$"
+      },
+      {
+        "id": "C",
+        "text": "$8$"
+      },
+      {
+        "id": "D",
+        "text": "$10$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Here $a = 5$ and $b^2 = 16$, so the semi-latus rectum is $\\frac{b^2}{a} = \\frac{16}{5}$. By the harmonic mean property, $\\frac{1}{AF_1} + \\frac{1}{BF_1} = \\frac{2a}{b^2} = \\frac{10}{16} = \\frac{5}{8}$. Substituting $AF_1 = 2$ gives $\\frac{1}{2} + \\frac{1}{BF_1} = \\frac{5}{8} \\implies \\frac{1}{BF_1} = \\frac{1}{8} \\implies BF_1 = 8$."
+  },
+  {
+    "id": "chd-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If the line $x + 2y = 4$ intersects the ellipse $\\frac{x^2}{25} + \\frac{y^2}{16} = 1$ at $P$ and $Q$, what is the point of intersection of the tangents at $P$ and $Q$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\left(\\frac{25}{4}, 8\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\left(\\frac{25}{2}, 4\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\left(4, \\frac{25}{8}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\left(\\frac{5}{4}, 2\\right)$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Let the intersection of tangents at $P$ and $Q$ be $R(h, k)$. Its chord of contact is $\\frac{hx}{25} + \\frac{ky}{16} = 1$. Rewriting $x + 2y = 4$ as $\\frac{x}{4} + \\frac{y}{2} = 1$ and comparing coefficients gives $\\frac{h}{25} = \\frac{1}{4} \\implies h = \\frac{25}{4}$ and $\\frac{k}{16} = \\frac{1}{2} \\implies k = 8$."
+  },
+  {
+    "id": "chd-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the locus of the midpoints of all focal chords of the ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ ($a > b$) passing through the focus $(ae, 0)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = \\frac{ex}{a}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = \\frac{ex}{a}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = \\frac{ex}{b}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = \\frac{2ex}{a}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Let $(h, k)$ be the midpoint of a focal chord. Using $T = S_1$, the chord is $\\frac{xh}{a^2} + \\frac{yk}{b^2} = \\frac{h^2}{a^2} + \\frac{k^2}{b^2}$. Since it passes through $(ae, 0)$, substituting $(x, y) = (ae, 0)$ gives $\\frac{eh}{a} = \\frac{h^2}{a^2} + \\frac{k^2}{b^2}$. Replacing $(h, k)$ by $(x, y)$ yields $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = \\frac{ex}{a}$."
+  },
+  {
+    "id": "chd-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The chord of contact of tangents drawn from any point on the directrix $x + \\frac{a}{e} = 0$ to the ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ ($a > b$) always passes through which fixed point?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(ae, 0)$"
+      },
+      {
+        "id": "B",
+        "text": "$(-ae, 0)$"
+      },
+      {
+        "id": "C",
+        "text": "$(0, 0)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\left(-\\frac{a}{e}, 0\\right)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Any point on the directrix $x = -\\frac{a}{e}$ has coordinates $\\left(-\\frac{a}{e}, t\\right)$. Its chord of contact $T = 0$ is $\\frac{x(-a/e)}{a^2} + \\frac{yt}{b^2} = 1 \\implies \\left(-\\frac{x}{ae} - 1\\right) + t\\left(\\frac{y}{b^2}\\right) = 0$. This passes through the fixed point where $-\\frac{x}{ae} - 1 = 0$ and $y = 0$, which is $(-ae, 0)$."
+  },
+  {
+    "id": "chd-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the minimum possible length of a focal chord of the ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ ($a > b$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{b^2}{a}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2b^2}{a}$"
+      },
+      {
+        "id": "C",
+        "text": "$2b$"
+      },
+      {
+        "id": "D",
+        "text": "$2a(1 - e)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For any focal chord $AB$ through focus $F_1$, the harmonic mean of segments $AF_1$ and $BF_1$ is $\\frac{2(AF_1)(BF_1)}{AF_1 + BF_1} = \\frac{b^2}{a}$. By AM $\\ge$ HM, $\\frac{AF_1 + BF_1}{2} \\ge \\frac{b^2}{a} \\implies AB = AF_1 + BF_1 \\ge \\frac{2b^2}{a}$, with equality when $AB$ is the latus rectum."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cmd-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If an external force is applied directly at the Center of Mass of a physical system, what kind of motion does the system undergo?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pure rotational motion only"
+      },
+      {
+        "id": "B",
+        "text": "Pure translational motion only"
+      },
+      {
+        "id": "C",
+        "text": "Both translational and rotational motion"
+      },
+      {
+        "id": "D",
+        "text": "The system remains completely at rest"
+      }
+    ],
+    "answer": "B",
+    "solution": "By definition, if an external force is applied at the Center of Mass of a system, only translational motion is possible and no rotational motion is produced."
+  },
+  {
+    "id": "cmd-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Two particles of masses $2\\text{ kg}$ and $6\\text{ kg}$ are separated by a distance of $8\\text{ m}$. How far is their center of mass from the $6\\text{ kg}$ particle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\text{ m}$"
+      },
+      {
+        "id": "B",
+        "text": "$4\\text{ m}$"
+      },
+      {
+        "id": "C",
+        "text": "$6\\text{ m}$"
+      },
+      {
+        "id": "D",
+        "text": "$3\\text{ m}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For a two-particle system, $m_1 d_1 = m_2 d_2$ and $d_1 + d_2 = 8\\text{ m}$. Letting $m_1 = 2\\text{ kg}$ and $m_2 = 6\\text{ kg}$, we get $2 d_1 = 6 d_2 \\implies d_1 = 3 d_2$. Substituting into $d_1 + d_2 = 8$ gives $4 d_2 = 8 \\implies d_2 = 2\\text{ m}$."
+  },
+  {
+    "id": "cmd-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Three particles of masses $1\\text{ kg}$, $2\\text{ kg}$, and $3\\text{ kg}$ are placed along the $x$-axis at $x = 1\\text{ m}$, $x = 2\\text{ m}$, and $x = 3\\text{ m}$, respectively. What is the $x$-coordinate of their center of mass?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\text{ m}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{7}{3}\\text{ m}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{5}{2}\\text{ m}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{8}{3}\\text{ m}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $x_{cm} = \\frac{m_1 x_1 + m_2 x_2 + m_3 x_3}{m_1 + m_2 + m_3}$, we get $$x_{cm} = \\frac{(1)(1) + (2)(2) + (3)(3)}{1 + 2 + 3} = \\frac{1 + 4 + 9}{6} = \\frac{14}{6} = \\frac{7}{3}\\text{ m}.$$"
+  },
+  {
+    "id": "cmd-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Three particles of masses $2\\text{ kg}$, $3\\text{ kg}$, and $5\\text{ kg}$ are placed at $(0, 0)$, $(2\\text{ m}, 0)$, and $(0, 4\\text{ m})$, respectively. What are the coordinates $(x_{cm}, y_{cm})$ of their center of mass?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(0.6\\text{ m}, 2.0\\text{ m})$"
+      },
+      {
+        "id": "B",
+        "text": "$(2.0\\text{ m}, 0.6\\text{ m})$"
+      },
+      {
+        "id": "C",
+        "text": "$(1.0\\text{ m}, 1.5\\text{ m})$"
+      },
+      {
+        "id": "D",
+        "text": "$(0.5\\text{ m}, 2.0\\text{ m})$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Total mass $M = 2 + 3 + 5 = 10\\text{ kg}$. For the coordinates: $$x_{cm} = \\frac{2(0) + 3(2) + 5(0)}{10} = \\frac{6}{10} = 0.6\\text{ m}$$ $$y_{cm} = \\frac{2(0) + 3(0) + 5(4)}{10} = \\frac{20}{10} = 2.0\\text{ m}$$ Thus, $(x_{cm}, y_{cm}) = (0.6\\text{ m}, 2.0\\text{ m})$."
+  },
+  {
+    "id": "cmd-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two particles of masses $m_1 = 2\\text{ kg}$ and $m_2 = 4\\text{ kg}$ have position vectors $\\vec{r}_1 = (2\\hat{i} - \\hat{j} + 3\\hat{k})\\text{ m}$ and $\\vec{r}_2 = (-\\hat{i} + 2\\hat{j})\\text{ m}$. Where should a third particle of mass $m_3 = 2\\text{ kg}$ be placed so that the center of mass of the three-particle system lies at the origin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(-3\\hat{j} - 3\\hat{k})\\text{ m}$"
+      },
+      {
+        "id": "B",
+        "text": "$(3\\hat{j} + 3\\hat{k})\\text{ m}$"
+      },
+      {
+        "id": "C",
+        "text": "$(-\\hat{i} - 3\\hat{j} - 3\\hat{k})\\text{ m}$"
+      },
+      {
+        "id": "D",
+        "text": "$(-2\\hat{j} - 3\\hat{k})\\text{ m}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "When the COM is at the origin, $\\sum m_i \\vec{r}_i = \\vec{0}$. Therefore, $2(2\\hat{i} - \\hat{j} + 3\\hat{k}) + 4(-\\hat{i} + 2\\hat{j}) + 2\\vec{r}_3 = \\vec{0}$. Simplifying gives $(4 - 4)\\hat{i} + (-2 + 8)\\hat{j} + 6\\hat{k} + 2\\vec{r}_3 = \\vec{0}$, so $6\\hat{j} + 6\\hat{k} + 2\\vec{r}_3 = \\vec{0}$, which yields $\\vec{r}_3 = (-3\\hat{j} - 3\\hat{k})\\text{ m}$."
+  },
+  {
+    "id": "cmd-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Three particles of masses $m$, $m$, and $2m$ are placed at the vertices $(0, 0)$, $(a, 0)$, and $\\left(\\frac{a}{2}, \\frac{a\\sqrt{3}}{2}\\right)$ of an equilateral triangle of side $a$. What are the coordinates $(x_{cm}, y_{cm})$ of the center of mass?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\left(\\frac{a}{2}, \\frac{a\\sqrt{3}}{6}\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\left(\\frac{a}{2}, \\frac{a\\sqrt{3}}{4}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\left(\\frac{a}{3}, \\frac{a\\sqrt{3}}{4}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\left(\\frac{a}{2}, \\frac{a\\sqrt{3}}{3}\\right)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The total mass is $M = m + m + 2m = 4m$. Calculating each coordinate: $$x_{cm} = \\frac{m(0) + m(a) + 2m\\left(\\frac{a}{2}\\right)}{4m} = \\frac{2ma}{4m} = \\frac{a}{2}$$ $$y_{cm} = \\frac{m(0) + m(0) + 2m\\left(\\frac{a\\sqrt{3}}{2}\\right)}{4m} = \\frac{ma\\sqrt{3}}{4m} = \\frac{a\\sqrt{3}}{4}$$ Thus, the COM is at $\\left(\\frac{a}{2}, \\frac{a\\sqrt{3}}{4}\\right)$."
+  }
+]

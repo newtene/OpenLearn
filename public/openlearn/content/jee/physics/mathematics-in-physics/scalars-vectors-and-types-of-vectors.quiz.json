@@ -1,0 +1,158 @@
+[
+  {
+    "id": "vec-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following sets contains ONLY scalar quantities?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Distance, speed, mass, temperature"
+      },
+      {
+        "id": "B",
+        "text": "Displacement, speed, time, density"
+      },
+      {
+        "id": "C",
+        "text": "Mass, volume, velocity, temperature"
+      },
+      {
+        "id": "D",
+        "text": "Distance, force, density, time"
+      }
+    ],
+    "answer": "A",
+    "solution": "Distance, speed, mass, and temperature are completely described by magnitude alone and obey ordinary algebra, so all four are scalars. Displacement, velocity, and force are vector quantities."
+  },
+  {
+    "id": "vec-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A vector $\\vec{A}$ is multiplied by a scalar $\\lambda = -5$. Which statement correctly describes the resulting vector $\\vec{B} = \\lambda\\vec{A}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its magnitude is $5|\\vec{A}|$ and its direction is the same as $\\vec{A}$."
+      },
+      {
+        "id": "B",
+        "text": "Its magnitude is $5|\\vec{A}|$ and its direction is opposite to $\\vec{A}$."
+      },
+      {
+        "id": "C",
+        "text": "Its magnitude is $\\frac{|\\vec{A}|}{5}$ and its direction is opposite to $\\vec{A}$."
+      },
+      {
+        "id": "D",
+        "text": "It becomes a null vector because $\\lambda < 0$."
+      }
+    ],
+    "answer": "B",
+    "solution": "Multiplying a vector $\\vec{A}$ by a negative scalar $\\lambda < 0$ scales its magnitude by $|\\lambda|$ (here $5$) and reverses its direction to be opposite to $\\vec{A}$."
+  },
+  {
+    "id": "vec-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following quantities has both magnitude and direction, yet is NOT a vector quantity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Displacement"
+      },
+      {
+        "id": "B",
+        "text": "Acceleration"
+      },
+      {
+        "id": "C",
+        "text": "Electric current"
+      },
+      {
+        "id": "D",
+        "text": "Force"
+      }
+    ],
+    "answer": "C",
+    "solution": "Electric current has magnitude and direction, but it is not a vector because it does not obey the rules of vector algebra. Displacement, acceleration, and force are vectors."
+  },
+  {
+    "id": "vec-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Six vectors $\\vec{A}, \\vec{B}, \\vec{C}, \\vec{D}, \\vec{E}, \\vec{F}$ represent the six sides of a regular hexagon taken in order. What are the angles between (i) $\\vec{A}$ and $\\vec{B}$, and (ii) $\\vec{A}$ and $\\vec{C}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "(i) $120^\\circ$, (ii) $60^\\circ$"
+      },
+      {
+        "id": "B",
+        "text": "(i) $60^\\circ$, (ii) $120^\\circ$"
+      },
+      {
+        "id": "C",
+        "text": "(i) $60^\\circ$, (ii) $60^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "(i) $120^\\circ$, (ii) $120^\\circ$"
+      }
+    ],
+    "answer": "B",
+    "solution": "When the vectors are shifted parallel to themselves so their tails coincide, each successive side of a regular hexagon turns by the exterior angle $180^\\circ - 120^\\circ = 60^\\circ$. Thus, the angle between $\\vec{A}$ and $\\vec{B}$ is $60^\\circ$, and the angle between $\\vec{A}$ and $\\vec{C}$ is $60^\\circ + 60^\\circ = 120^\\circ$."
+  },
+  {
+    "id": "vec-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following operations will actually CHANGE a nonzero vector $\\vec{A}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Displacing $\\vec{A}$ parallel to itself"
+      },
+      {
+        "id": "B",
+        "text": "Translating the coordinate frame of reference"
+      },
+      {
+        "id": "C",
+        "text": "Rotating the coordinate frame of reference by $30^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "Rotating the vector $\\vec{A}$ itself by $30^\\circ$"
+      }
+    ],
+    "answer": "D",
+    "solution": "A vector does not change under parallel translation of the vector or under translation/rotation of the frame of reference (though its components may change). Rotating the vector itself through an angle that is not a multiple of $2\\pi$ ($360^\\circ$) changes the vector."
+  },
+  {
+    "id": "vec-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Consider the following statements about types of vectors:\n1. Any two vectors are always coplanar.\n2. The angle between two collinear vectors is always $0^\\circ$ or $180^\\circ$.\n3. A null vector has zero magnitude and a unique direction along the $X$-axis.\nWhich of these statements are correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1 and 2 only"
+      },
+      {
+        "id": "B",
+        "text": "2 and 3 only"
+      },
+      {
+        "id": "C",
+        "text": "1 and 3 only"
+      },
+      {
+        "id": "D",
+        "text": "1, 2, and 3"
+      }
+    ],
+    "answer": "A",
+    "solution": "Statements 1 and 2 are correct: two vectors always lie in a single plane (always coplanar), and collinear vectors lie along the same line so the angle between them is either $0^\\circ$ or $180^\\circ$. Statement 3 is incorrect because the direction of a null vector is indeterminate."
+  }
+]

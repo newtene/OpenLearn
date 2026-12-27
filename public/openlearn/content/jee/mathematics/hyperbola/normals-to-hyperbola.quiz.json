@@ -1,0 +1,158 @@
+[
+  {
+    "id": "nrm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the equation of the normal to the hyperbola $\\frac{x^2}{16} - \\frac{y^2}{9} = 1$ at the point $\\left(5, \\frac{9}{4}\\right)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$16x + 20y = 125$"
+      },
+      {
+        "id": "B",
+        "text": "$16x - 20y = 35$"
+      },
+      {
+        "id": "C",
+        "text": "$20x + 16y = 125$"
+      },
+      {
+        "id": "D",
+        "text": "$16x + 20y = 35$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Here $a^2 = 16$, $b^2 = 9$, and $a^2 + b^2 = 25$. Using point form $\\frac{a^2 x}{x_1} + \\frac{b^2 y}{y_1} = a^2 + b^2$, we get $\\frac{16x}{5} + \\frac{9y}{9/4} = 25 \\implies \\frac{16x}{5} + 4y = 25 \\implies 16x + 20y = 125$."
+  },
+  {
+    "id": "nrm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For which values of $m$ does the hyperbola $\\frac{x^2}{9} - \\frac{y^2}{4} = 1$ have a real normal of slope $m$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$m \\in \\left(-\\frac{2}{3}, \\frac{2}{3}\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$m \\in \\left(-\\frac{3}{2}, \\frac{3}{2}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$|m| > \\frac{3}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$m \\in \\mathbb{R}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$, real normals of slope $m$ exist when $a^2 - m^2 b^2 > 0$, i.e., $m \\in \\left(-\\frac{a}{b}, \\frac{a}{b}\\right)$. With $a = 3$ and $b = 2$, this gives $m \\in \\left(-\\frac{3}{2}, \\frac{3}{2}\\right)$."
+  },
+  {
+    "id": "nrm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Find the equations of the normals to the hyperbola $x^2 - 4y^2 = 4$ having slope $1$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$y = x \\pm \\frac{5}{\\sqrt{3}}$"
+      },
+      {
+        "id": "B",
+        "text": "$y = x \\pm \\frac{3}{\\sqrt{5}}$"
+      },
+      {
+        "id": "C",
+        "text": "$y = x \\pm 5$"
+      },
+      {
+        "id": "D",
+        "text": "No real normal exists"
+      }
+    ],
+    "answer": "A",
+    "solution": "Rewriting in standard form gives $\\frac{x^2}{4} - \\frac{y^2}{1} = 1$, so $a^2 = 4$ and $b^2 = 1$. Since $m = 1 \\in (-2, 2)$, the slope form $y = mx \\mp \\frac{m(a^2+b^2)}{\\sqrt{a^2 - m^2 b^2}}$ gives $y = x \\mp \\frac{1(4+1)}{\\sqrt{4-1}} = x \\pm \\frac{5}{\\sqrt{3}}$."
+  },
+  {
+    "id": "nrm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the equation of the normal to $\\frac{x^2}{25} - \\frac{y^2}{16} = 1$ at the point with eccentric angle $\\theta = \\frac{\\pi}{3}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5\\sqrt{3}x + 8y = 82\\sqrt{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$5\\sqrt{3}x - 8y = 18\\sqrt{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$5x + 4\\sqrt{3}y = 41$"
+      },
+      {
+        "id": "D",
+        "text": "$5\\sqrt{3}x + 8y = 41\\sqrt{3}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Here $a = 5$, $b = 4$, and $a^2 + b^2 = 41$. Using the parametric normal $ax\\cos\\theta + by\\cot\\theta = a^2 + b^2$ at $\\theta = \\frac{\\pi}{3}$, we get $5x\\left(\\frac{1}{2}\\right) + 4y\\left(\\frac{1}{\\sqrt{3}}\\right) = 41$. Multiplying by $2\\sqrt{3}$ yields $5\\sqrt{3}x + 8y = 82\\sqrt{3}$."
+  },
+  {
+    "id": "nrm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The normal at $P(a\\sec\\theta, a\\tan\\theta)$ on the rectangular hyperbola $x^2 - y^2 = a^2$ meets the curve again at $Q(a\\sec\\phi, a\\tan\\phi)$. If $\\tan\\theta = 1$, what is the value of $\\tan\\phi$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3$"
+      },
+      {
+        "id": "B",
+        "text": "$5$"
+      },
+      {
+        "id": "C",
+        "text": "$7$"
+      },
+      {
+        "id": "D",
+        "text": "$9$"
+      }
+    ],
+    "answer": "C",
+    "solution": "When the normal at $P(\\theta)$ on $x^2 - y^2 = a^2$ meets the curve again at $Q(\\phi)$, we have $\\tan\\phi = \\tan\\theta(4\\sec^2\\theta - 1)$. Given $\\tan\\theta = 1$, we get $\\sec^2\\theta = 1 + \\tan^2\\theta = 2$, so $\\tan\\phi = 1 \\cdot (4(2) - 1) = 7$."
+  },
+  {
+    "id": "nrm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The tangent and normal at a point $P$ on $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ meet the $y$-axis at $A$ and $B$ respectively. The circle drawn with $AB$ as diameter always passes through:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The vertices $(\\pm a, 0)$"
+      },
+      {
+        "id": "B",
+        "text": "The foci $(\\pm ae, 0)$"
+      },
+      {
+        "id": "C",
+        "text": "The centre $(0, 0)$"
+      },
+      {
+        "id": "D",
+        "text": "The points $(0, \\pm b)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At $P(a\\sec\\theta, b\\tan\\theta)$, the tangent meets the $y$-axis at $A(0, -b\\cot\\theta)$ and the normal meets the $y$-axis at $B\\left(0, \\frac{a^2 e^2 \\tan\\theta}{b}\\right)$. The circle on $AB$ as diameter is $x^2 + (y + b\\cot\\theta)\\left(y - \\frac{a^2 e^2 \\tan\\theta}{b}\\right) = 0$. Substituting $(\\pm ae, 0)$ gives $a^2 e^2 - a^2 e^2 = 0$, so it always passes through the foci."
+  }
+]

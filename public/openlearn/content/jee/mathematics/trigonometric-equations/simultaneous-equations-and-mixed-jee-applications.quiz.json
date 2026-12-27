@@ -1,0 +1,158 @@
+[
+  {
+    "id": "sim-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "The most general solution of $\\tan\\theta = -1$ and $\\cos\\theta = \\frac{1}{\\sqrt{2}}$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$n\\pi + \\frac{7\\pi}{4}, n \\in I$"
+      },
+      {
+        "id": "B",
+        "text": "$n\\pi + (-1)^n \\frac{7\\pi}{4}, n \\in I$"
+      },
+      {
+        "id": "C",
+        "text": "$2n\\pi + \\frac{7\\pi}{4}, n \\in I$"
+      },
+      {
+        "id": "D",
+        "text": "$2n\\pi + \\frac{3\\pi}{4}, n \\in I$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In $[0, 2\\pi)$, $\\tan\\theta = -1 \\implies \\theta = \\frac{3\\pi}{4}, \\frac{7\\pi}{4}$ and $\\cos\\theta = \\frac{1}{\\sqrt{2}} \\implies \\theta = \\frac{\\pi}{4}, \\frac{7\\pi}{4}$. The common angle is $\\frac{7\\pi}{4}$, so the general solution is $2n\\pi + \\frac{7\\pi}{4}, n \\in I$."
+  },
+  {
+    "id": "sim-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "The general solution of the equation $\\frac{\\tan 3x - \\tan 2x}{1 + \\tan 3x \\tan 2x} = 1$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$n\\pi + \\frac{\\pi}{4}, n \\in I$"
+      },
+      {
+        "id": "B",
+        "text": "$n\\pi - \\frac{\\pi}{4}, n \\in I$"
+      },
+      {
+        "id": "C",
+        "text": "$n\\pi, n \\in I$"
+      },
+      {
+        "id": "D",
+        "text": "$\\phi$ (no solution)"
+      }
+    ],
+    "answer": "D",
+    "solution": "Using the identity $\\tan(3x - 2x) = 1$, we get $\\tan x = 1 \\implies x = n\\pi + \\frac{\\pi}{4}$. However, this gives $2x = 2n\\pi + \\frac{\\pi}{2}$, at which $\\tan 2x$ is undefined. Therefore, no solution exists ($\\phi$)."
+  },
+  {
+    "id": "sim-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $\\frac{\\cos 3\\theta}{2\\cos 2\\theta - 1} = \\frac{1}{2}$, then the general solution for $\\theta$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\theta = n\\pi + \\frac{\\pi}{3}, n \\in I$"
+      },
+      {
+        "id": "B",
+        "text": "$\\theta = 2n\\pi \\pm \\frac{\\pi}{3}, n \\in I$"
+      },
+      {
+        "id": "C",
+        "text": "$\\theta = 2n\\pi \\pm \\frac{\\pi}{6}, n \\in I$"
+      },
+      {
+        "id": "D",
+        "text": "$\\theta = n\\pi + \\frac{\\pi}{6}, n \\in I$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Cross-multiplying gives $2(4\\cos^3\\theta - 3\\cos\\theta) = 2(2\\cos^2\\theta - 1) - 1$, which factors to $(4\\cos^2\\theta - 3)(2\\cos\\theta - 1) = 0$. Since $4\\cos^2\\theta - 3 = 0$ makes the denominator $2\\cos 2\\theta - 1 = 4\\cos^2\\theta - 3 = 0$, it is rejected. Thus $\\cos\\theta = \\frac{1}{2} \\implies \\theta = 2n\\pi \\pm \\frac{\\pi}{3}, n \\in I$."
+  },
+  {
+    "id": "sim-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The total number of solutions of $16^{\\cos^2 x} + 16^{\\sin^2 x} = 10$ in $x \\in [0, 3\\pi]$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4$"
+      },
+      {
+        "id": "B",
+        "text": "$8$"
+      },
+      {
+        "id": "C",
+        "text": "$12$"
+      },
+      {
+        "id": "D",
+        "text": "$16$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Let $y = 16^{\\cos^2 x}$. Then $y + \\frac{16}{y} = 10 \\implies y^2 - 10y + 16 = 0 \\implies y = 2, 8$. Thus $\\cos^2 x = \\frac{1}{4}$ or $\\cos^2 x = \\frac{3}{4}$. Each equation has $6$ solutions in $[0, 3\\pi]$, giving $12$ solutions in total."
+  },
+  {
+    "id": "sim-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $2\\tan^2 x - 5\\sec x - 1 = 0$ has $7$ different roots in $\\left[0, \\frac{n\\pi}{2}\\right]$, $n \\in N$, then the greatest value of $n$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$8$"
+      },
+      {
+        "id": "B",
+        "text": "$10$"
+      },
+      {
+        "id": "C",
+        "text": "$13$"
+      },
+      {
+        "id": "D",
+        "text": "$15$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Using $\\tan^2 x = \\sec^2 x - 1$, we get $2\\sec^2 x - 5\\sec x - 3 = 0 \\implies \\sec x = 3$ (since $\\sec x = -\\frac{1}{2}$ is impossible). So $\\cos x = \\frac{1}{3}$. On $[0, \\frac{\\pi}{2}]$ there is $1$ root, and $2$ roots in each positive lobe $[\\frac{3\\pi}{2}, \\frac{5\\pi}{2}]$, $[\\frac{7\\pi}{2}, \\frac{9\\pi}{2}]$, and $[\\frac{11\\pi}{2}, \\frac{13\\pi}{2}]$, totaling $7$ roots before $\\frac{15\\pi}{2}$. The $8$th root lies after $\\frac{15\\pi}{2}$, so the greatest $n$ is $15$."
+  },
+  {
+    "id": "sim-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The number of values of $x$ in the interval $[0, 5\\pi]$ satisfying the equation $\\frac{\\sqrt{3}}{2}\\sin x - \\cos x = \\cos^2 x$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3$"
+      },
+      {
+        "id": "B",
+        "text": "$6$"
+      },
+      {
+        "id": "C",
+        "text": "$9$"
+      },
+      {
+        "id": "D",
+        "text": "$12$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Squaring $\\frac{\\sqrt{3}}{2}\\sin x = \\cos^2 x + \\cos x$ and factoring gives $(1 + \\cos x)(\\cos x - \\frac{1}{2})(4\\cos^2 x + 6\\cos x + 6) = 0$. Testing in the original equation gives $\\cos x = -1$ ($x = \\pi, 3\\pi, 5\\pi$) and $\\cos x = \\frac{1}{2}$ with $\\sin x > 0$ ($x = \\frac{\\pi}{3}, \\frac{7\\pi}{3}, \\frac{13\\pi}{3}$), while $2n\\pi - \\frac{\\pi}{3}$ is extraneous. Total valid solutions = $6$."
+  }
+]

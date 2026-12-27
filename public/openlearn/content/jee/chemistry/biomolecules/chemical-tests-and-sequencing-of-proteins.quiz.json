@@ -1,0 +1,158 @@
+[
+  {
+    "id": "prt-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which set of components makes up the Biuret reagent used to test for proteins?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hydrated $\\text{CuSO}_4$ + $\\text{KOH}$ solution + sodium potassium tartrate"
+      },
+      {
+        "id": "B",
+        "text": "Biuret + $\\text{KOH}$ solution + $\\text{HNO}_3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\alpha$-Naphthol + sodium hypobromite ($\\text{NaBrO}$)"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Hg}^{2+}$ + nitrous acid ($\\text{HNO}_2$)"
+      }
+    ],
+    "answer": "A",
+    "solution": "The Biuret reagent consists of hydrated $\\text{CuSO}_4$, $\\text{KOH}$ solution, and sodium potassium tartrate. Biuret itself is not present in the reagent; the test is named after biuret because biuret gives a positive violet complex with this reagent."
+  },
+  {
+    "id": "prt-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What color is observed when the secondary $\\alpha$-amino acid proline reacts with ninhydrin (2,2-dihydroxyindane-1,3-dione)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Blue/purple"
+      },
+      {
+        "id": "B",
+        "text": "Yellow"
+      },
+      {
+        "id": "C",
+        "text": "Red"
+      },
+      {
+        "id": "D",
+        "text": "Violet"
+      }
+    ],
+    "answer": "B",
+    "solution": "Primary $\\alpha$-amino acids give a blue/purple solution with ninhydrin along with $\\text{CO}_2(g)$ and $\\text{RCHO}$, whereas the secondary $\\alpha$-amino acid proline gives a yellow solution."
+  },
+  {
+    "id": "prt-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following aromatic amino acids gives a negative or weakly positive Xanthoproteic test under normal conditions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tyrosine"
+      },
+      {
+        "id": "B",
+        "text": "Tryptophan"
+      },
+      {
+        "id": "C",
+        "text": "Phenylalanine"
+      },
+      {
+        "id": "D",
+        "text": "Both tyrosine and tryptophan"
+      }
+    ],
+    "answer": "C",
+    "solution": "Tyrosine and tryptophan give yellow nitro derivatives on heating with concentrated $\\text{HNO}_3$ (turning orange with alkali). Phenylalanine gives a negative or weakly positive reaction because its benzene ring is difficult to nitrate under normal conditions."
+  },
+  {
+    "id": "prt-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A soluble protein solution is treated with $\\text{Hg}^{2+}/\\text{HNO}_2$ and heated gently, producing a reddish-brown precipitate. Which test was performed and which amino acid residue is indicated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sakaguchi test; L-arginine"
+      },
+      {
+        "id": "B",
+        "text": "Millon's test; tyrosine"
+      },
+      {
+        "id": "C",
+        "text": "Xanthoproteic test; tryptophan"
+      },
+      {
+        "id": "D",
+        "text": "Biuret test; proline"
+      }
+    ],
+    "answer": "B",
+    "solution": "Millon's reagent ($\\text{Hg}^{2+}/\\text{HNO}_2$) reacts with tyrosine residues in soluble proteins upon gentle heating to give a reddish-brown coloration or precipitate."
+  },
+  {
+    "id": "prt-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which compound will give a POSITIVE Biuret test despite not being a protein?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glycine ($\\text{NH}_2-\\text{CH}_2-\\text{COOH}$)"
+      },
+      {
+        "id": "B",
+        "text": "A compound containing two $-\\text{CSNH}_2$ groups"
+      },
+      {
+        "id": "C",
+        "text": "A compound containing only one $-\\text{CONH}-$ group"
+      },
+      {
+        "id": "D",
+        "text": "L-Proline"
+      }
+    ],
+    "answer": "B",
+    "solution": "The Biuret test is positive for any compound containing two or more of the groups $-\\text{CONH}-$, $-\\text{CONH}_2$, $-\\text{CH}_2\\text{NH}_2$, $-\\text{C}(=\\text{NH})\\text{NH}_2$, or $-\\text{CSNH}_2$. Free amino acids or compounds with only one such group do not give a positive test."
+  },
+  {
+    "id": "prt-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In Sanger's method of peptide sequencing, a polypeptide is treated with 1-fluoro-2,4-dinitrobenzene (DNFB) and then hydrolyzed with $\\text{H}_3\\text{O}^+$. Which statement accurately describes the outcome?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The C-terminal amino acid is released as a red complex and identified by titration"
+      },
+      {
+        "id": "B",
+        "text": "The N-terminal amino acid is isolated as a yellow dinitrophenyl (DNP) derivative and identified by chromatography"
+      },
+      {
+        "id": "C",
+        "text": "All internal peptide bonds are converted to yellow nitro derivatives before hydrolysis"
+      },
+      {
+        "id": "D",
+        "text": "Only L-arginine residues react with DNFB to form a red-colored complex"
+      }
+    ],
+    "answer": "B",
+    "solution": "Sanger's reagent (1-fluoro-2,4-dinitrobenzene, DNFB) selectively labels the free $-\\text{NH}_2$ group of the N-terminal amino acid. After $\\text{H}_3\\text{O}^+$ hydrolysis, the yellow-colored DNP-amino acid is separated and identified by chromatography against standards."
+  }
+]

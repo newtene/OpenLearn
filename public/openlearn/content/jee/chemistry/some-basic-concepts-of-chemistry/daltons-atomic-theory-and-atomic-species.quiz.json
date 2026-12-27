@@ -1,0 +1,158 @@
+[
+  {
+    "id": "dal-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which ancient Indian philosopher coined the term 'Parmanu' for the smallest indivisible particle of matter?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pakudha Katyayama"
+      },
+      {
+        "id": "B",
+        "text": "Maharishi Kanad"
+      },
+      {
+        "id": "C",
+        "text": "Democritus"
+      },
+      {
+        "id": "D",
+        "text": "John Dalton"
+      }
+    ],
+    "answer": "B",
+    "solution": "Around 500 BC, Maharishi Kanad postulated that dividing matter repeatedly leads to the smallest indivisible particle, which he named Parmanu. Pakudha Katyayama elaborated that these particles normally exist in combined forms, while Democritus used the Greek term atomos."
+  },
+  {
+    "id": "dal-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is NOT one of the fundamental particles of an atom listed with its correct discoverer?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Electron   J. J. Thomson"
+      },
+      {
+        "id": "B",
+        "text": "Proton   Rutherford"
+      },
+      {
+        "id": "C",
+        "text": "Neutron   James Chadwick"
+      },
+      {
+        "id": "D",
+        "text": "Neutron   J. J. Thomson"
+      }
+    ],
+    "answer": "D",
+    "solution": "The electron was discovered by J. J. Thomson, the proton by Rutherford, and the neutron by James Chadwick."
+  },
+  {
+    "id": "dal-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why did the existence of charcoal, graphite, and diamond pose a limitation to Dalton's atomic theory?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They show that atoms are created during combustion."
+      },
+      {
+        "id": "B",
+        "text": "They are all made only of carbon atoms yet exhibit very different properties."
+      },
+      {
+        "id": "C",
+        "text": "They contain different numbers of protons in their nuclei."
+      },
+      {
+        "id": "D",
+        "text": "They exist as diatomic molecules in nature."
+      }
+    ],
+    "answer": "B",
+    "solution": "Dalton's theory could not explain why substances made up of atoms of the exact same element (carbon) such as charcoal, graphite, and diamond differ so greatly in their properties."
+  },
+  {
+    "id": "dal-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following pairs represents isotones?",
+    "options": [
+      {
+        "id": "A",
+        "text": "${}_{18}\\text{Ar}^{40}$ and ${}_{20}\\text{Ca}^{40}$"
+      },
+      {
+        "id": "B",
+        "text": "${}_{17}\\text{Cl}^{35}$ and ${}_{17}\\text{Cl}^{37}$"
+      },
+      {
+        "id": "C",
+        "text": "${}_{12}\\text{Mg}^{24}$ and ${}_{11}\\text{Na}^{23}$"
+      },
+      {
+        "id": "D",
+        "text": "${}_{17}\\text{Cl}^{37}$ and ${}_{21}\\text{Si}^{45}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Isotones have the same number of neutrons ($n = A - Z$) but different numbers of protons. Both ${}_{12}\\text{Mg}^{24}$ ($24 - 12 = 12$) and ${}_{11}\\text{Na}^{23}$ ($23 - 11 = 12$) have $12$ neutrons."
+  },
+  {
+    "id": "dal-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which set of species consists of iso-sters?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{NO}_3^-$, $\\text{CO}_3^{2-}$, $\\text{BO}_3^{3-}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{O}^{2-}$, $\\text{F}^-$, $\\text{NH}_4^+$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{SO}_4^{2-}$, $\\text{SeO}_4^{2-}$, $\\text{TeO}_4^{2-}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{N}_2\\text{O}$, $\\text{NO}_3^-$, $\\text{CH}_4$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Iso-sters must have both the same number of atoms and the same number of electrons. Each of $\\text{NO}_3^-$, $\\text{CO}_3^{2-}$, and $\\text{BO}_3^{3-}$ has $4$ atoms and $32$ electrons ($7+24+1=32$, $6+24+2=32$, and $5+24+3=32$)."
+  },
+  {
+    "id": "dal-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the neutron excess ($n - p = A - 2Z$) for the iso-diaphers ${}_{17}\\text{Cl}^{37}$ and ${}_{21}\\text{Si}^{45}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$3$"
+      },
+      {
+        "id": "D",
+        "text": "$4$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using $n - p = A - 2Z$: for ${}_{17}\\text{Cl}^{37}$, $37 - 2(17) = 3$; for ${}_{21}\\text{Si}^{45}$, $45 - 2(21) = 3$. Both have a neutron excess of $3$."
+  }
+]

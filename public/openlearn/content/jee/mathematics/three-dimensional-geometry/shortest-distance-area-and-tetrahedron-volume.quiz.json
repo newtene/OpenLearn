@@ -1,0 +1,158 @@
+[
+  {
+    "id": "sdv-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If the areas of the projections of a triangle on the $yz$-, $zx$-, and $xy$-planes are $3$, $4$, and $12$ square units respectively, what is the area of the triangle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$13$"
+      },
+      {
+        "id": "B",
+        "text": "$19$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{19}$"
+      },
+      {
+        "id": "D",
+        "text": "$6.5$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $\\Delta = \\sqrt{\\Delta_x^2 + \\Delta_y^2 + \\Delta_z^2}$, we get $\\Delta = \\sqrt{3^2 + 4^2 + 12^2} = \\sqrt{9 + 16 + 144} = \\sqrt{169} = 13$."
+  },
+  {
+    "id": "sdv-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the volume of the tetrahedron with vertices $(0,0,0)$, $(1,0,0)$, $(0,2,0)$, and $(0,0,3)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6$"
+      },
+      {
+        "id": "B",
+        "text": "$3$"
+      },
+      {
+        "id": "C",
+        "text": "$2$"
+      },
+      {
+        "id": "D",
+        "text": "$1$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Since one vertex is at the origin, $V = \\frac{1}{6}\\left|\\begin{vmatrix} 1 & 0 & 0 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 3 \\end{vmatrix}\\right| = \\frac{1}{6}(1 \\times 2 \\times 3) = 1$."
+  },
+  {
+    "id": "sdv-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the shortest distance between the lines $\\frac{x-2}{1} = \\frac{y-1}{-2} = \\frac{z-6}{1}$ and $\\frac{x+3}{7} = \\frac{y+3}{-6} = \\frac{z+3}{1}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sqrt{29}$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\sqrt{29}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{116}/2$"
+      },
+      {
+        "id": "D",
+        "text": "$4\\sqrt{29}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Taking general points $P(r+2, 1-2r, 6+r)$ and $Q(7r_1-3, -6r_1-3, r_1-3)$ and enforcing $PQ$ perpendicular to both lines gives $3r - 10r_1 + 3 = 0$ and $10r - 43r_1 + 10 = 0$, so $r = -1, r_1 = 0$. Thus $P(1,3,5)$ and $Q(-3,-3,-3)$, giving $PQ = \\sqrt{4^2 + 6^2 + 8^2} = \\sqrt{116} = 2\\sqrt{29}$."
+  },
+  {
+    "id": "sdv-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the area of the triangle with vertices $(1, 2, 3)$, $(-2, 1, -4)$, and $(3, 4, -2)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\sqrt{1218}}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sqrt{1218}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\sqrt{609}}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{19 + 29 + 4}{2}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Computing the projection determinants gives $\\Delta_x = \\frac{19}{2}$, $\\Delta_y = \\frac{29}{2}$, and $\\Delta_z = -2$. Therefore $\\Delta = \\sqrt{\\left(\\frac{19}{2}\\right)^2 + \\left(\\frac{29}{2}\\right)^2 + (-2)^2} = \\frac{1}{2}\\sqrt{361 + 841 + 16} = \\frac{\\sqrt{1218}}{2}$."
+  },
+  {
+    "id": "sdv-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If the volume of the tetrahedron formed by the planes $y + z = 0$, $z + x = 0$, $x + y = 0$, and $x + y + z = 1$ is $t$ cubic units, what is the value of $3t$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$3$"
+      },
+      {
+        "id": "D",
+        "text": "$4$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Solving the planes in groups of three gives vertices $(0,0,0)$, $(1,1,-1)$, $(-1,1,1)$, and $(1,-1,1)$. The volume is $t = \\frac{1}{6}\\left|\\begin{vmatrix} -1 & 1 & 1 \\\\ 1 & -1 & 1 \\\\ 1 & 1 & -1 \\end{vmatrix}\\right| = \\frac{4}{6} = \\frac{2}{3}$, so $3t = 2$."
+  },
+  {
+    "id": "sdv-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A variable plane cuts the coordinate axes in $A$, $B$, and $C$ and stays at a constant distance $p$ from the origin $O$. What is the locus of the centre of the tetrahedron $OABC$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x^{-2} + y^{-2} + z^{-2} = 9p^{-2}$"
+      },
+      {
+        "id": "B",
+        "text": "$x^{-2} + y^{-2} + z^{-2} = 16p^{-2}$"
+      },
+      {
+        "id": "C",
+        "text": "$x^2 + y^2 + z^2 = 16p^2$"
+      },
+      {
+        "id": "D",
+        "text": "$x^{-2} + y^{-2} + z^{-2} = 4p^{-2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For plane $\\frac{x}{a} + \\frac{y}{b} + \\frac{z}{c} = 1$ at distance $p$ from $O$, $\\frac{1}{a^2} + \\frac{1}{b^2} + \\frac{1}{c^2} = \\frac{1}{p^2}$. The centroid of $OABC$ is $(\\alpha, \\beta, \\gamma) = (a/4, b/4, c/4)$, so substituting $a = 4\\alpha, b = 4\\beta, c = 4\\gamma$ gives $\\frac{1}{16}\\left(\\frac{1}{\\alpha^2} + \\frac{1}{\\beta^2} + \\frac{1}{\\gamma^2}\\right) = \\frac{1}{p^2}$, i.e., $x^{-2} + y^{-2} + z^{-2} = 16p^{-2}$."
+  }
+]

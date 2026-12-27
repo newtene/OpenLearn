@@ -1,0 +1,158 @@
+[
+  {
+    "id": "fpri-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For a function $y = f(x)$, what does the expression $\\frac{f(x + \\Delta x) - f(x)}{\\Delta x}$ represent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The average rate of change of $f(x)$ over $[x, x + \\Delta x]$"
+      },
+      {
+        "id": "B",
+        "text": "The instantaneous rate of change of $f(x)$ at $x$"
+      },
+      {
+        "id": "C",
+        "text": "The second-order derivative $f''(x)$"
+      },
+      {
+        "id": "D",
+        "text": "The value of $f'(a)$ at $x = a$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Without taking the limit as $\\Delta x \\to 0$, $\\frac{\\Delta y}{\\Delta x} = \\frac{f(x + \\Delta x) - f(x)}{\\Delta x}$ is the average rate of change of $y = f(x)$ over the interval from $x$ to $x + \\Delta x$ (geometrically, the slope of the secant line)."
+  },
+  {
+    "id": "fpri-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is NOT an equivalent notation for the first derivative of $y = f(x)$ with respect to $x$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$Dy$"
+      },
+      {
+        "id": "B",
+        "text": "$y_1$"
+      },
+      {
+        "id": "C",
+        "text": "$D^2y$"
+      },
+      {
+        "id": "D",
+        "text": "$f'(x)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For $y = f(x)$, the first-order derivative is denoted by $\\frac{dy}{dx} = Dy = f'(x) = y_1 = y'$. The symbol $D^2y$ denotes the second-order derivative $\\frac{d^2y}{dx^2}$."
+  },
+  {
+    "id": "fpri-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the value of $D(e^\\pi) + D(x^e)$ with respect to $x$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\pi e^{\\pi - 1} + e x^{e - 1}$"
+      },
+      {
+        "id": "B",
+        "text": "$e x^{e - 1}$"
+      },
+      {
+        "id": "C",
+        "text": "$e^\\pi + e x^{e - 1}$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $e^\\pi$ is a constant independent of $x$, $D(e^\\pi) = 0$. For $x^e$, applying the power rule gives $D(x^e) = e x^{e - 1}$. Thus the sum is $e x^{e - 1}$."
+  },
+  {
+    "id": "fpri-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the first-principle derivation of $f'(x)$ for $f(x) = \\sin x$, which identity is used to simplify $\\lim_{h \\to 0} \\frac{\\sin(x+h) - \\sin x}{h}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sin C - \\sin D = 2\\cos\\left(\\frac{C+D}{2}\\right)\\sin\\left(\\frac{C-D}{2}\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sin C - \\sin D = 2\\sin\\left(\\frac{C+D}{2}\\right)\\cos\\left(\\frac{C-D}{2}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\cos C - \\cos D = -2\\sin\\left(\\frac{C+D}{2}\\right)\\sin\\left(\\frac{C-D}{2}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sin 2x = 2\\sin x\\cos x$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Applying $\\sin(x+h) - \\sin x = 2\\cos\\left(x + \\frac{h}{2}\\right)\\sin\\left(\\frac{h}{2}\\right)$ allows us to group $\\frac{\\sin(h/2)}{h/2} \\to 1$ as $h \\to 0$, yielding $\\cos x$."
+  },
+  {
+    "id": "fpri-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $f(x) = b e^{ax} + a e^{bx}$, what is $f''(0)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2ab$"
+      },
+      {
+        "id": "B",
+        "text": "$a^2 + b^2$"
+      },
+      {
+        "id": "C",
+        "text": "$ab(a + b)$"
+      },
+      {
+        "id": "D",
+        "text": "$a^2 b^2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Differentiating once gives $f'(x) = ab e^{ax} + ab e^{bx}$. Differentiating a second time gives $f''(x) = a^2 b e^{ax} + a b^2 e^{bx}$. Substituting $x = 0$ yields $f''(0) = a^2 b + a b^2 = ab(a + b)$."
+  },
+  {
+    "id": "fpri-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For $f(x) = x^{1/3} \\sin x$, which statement about $f'(0)$ is true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$f'(0)$ does not exist because $x^{-2/3}$ is undefined at $x = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$f'(0^+) = 0$ and $f'(0^-) = 0$, so $f'(0) = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$f'(0^+) = 1$ and $f'(0^-) = -1$, so $f'(0)$ does not exist"
+      },
+      {
+        "id": "D",
+        "text": "$f'(0) = \\frac{1}{3}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using the first principle at $x = 0$: $f'(0^+) = \\lim_{h \\to 0^+} \\frac{h^{1/3}\\sin h}{h} = \\lim_{h \\to 0^+} h^{1/3}\\frac{\\sin h}{h} = 0$, and $f'(0^-) = \\lim_{h \\to 0^+} \\frac{(-h)^{1/3}\\sin(-h)}{-h} = \\lim_{h \\to 0^+} (-h)^{1/3}\\frac{\\sin h}{h} = 0$. Since both one-sided derivatives equal $0$, $f'(0) = 0$."
+  }
+]

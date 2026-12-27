@@ -1,0 +1,158 @@
+[
+  {
+    "id": "tan-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If the tangent to a curve $y = f(x)$ at $P(x_1, y_1)$ makes an angle $\\theta = \\frac{\\pi}{3}$ with the positive direction of the $x$-axis, what is the slope of the normal at $P$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sqrt{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\sqrt{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\frac{1}{\\sqrt{3}}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{\\sqrt{3}}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The slope of the tangent is $m_T = \\tan\\left(\\frac{\\pi}{3}\\right) = \\sqrt{3}$. Since the normal is perpendicular to the tangent, its slope is $m_N = -\\frac{1}{m_T} = -\\frac{1}{\\sqrt{3}}$."
+  },
+  {
+    "id": "tan-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the equation of the tangent to the curve $y = x + \\frac{4}{x^2}$ that is parallel to the $x$-axis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$y = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$y = 1$"
+      },
+      {
+        "id": "C",
+        "text": "$y = 2$"
+      },
+      {
+        "id": "D",
+        "text": "$y = 3$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Differentiating gives $\\frac{dy}{dx} = 1 - \\frac{8}{x^3}$ ($x \\neq 0$). For a tangent parallel to the $x$-axis, $\\frac{dy}{dx} = 0 \\implies x^3 = 8 \\implies x = 2$. At $x = 2$, $y = 2 + \\frac{4}{4} = 3$. Thus, the tangent is $y = 3$."
+  },
+  {
+    "id": "tan-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If the tangent to a curve $y = f(x)$ at $P(x_1, y_1)$ makes equal non-zero intercepts on the coordinate axes, then $\\left(\\frac{dy}{dx}\\right)_P$ must equal:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$-1$"
+      },
+      {
+        "id": "C",
+        "text": "$\\pm 1$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "A line making equal non-zero intercepts $a$ on both axes has equation $\\frac{x}{a} + \\frac{y}{a} = 1$, i.e., $y = -x + a$. Its slope is strictly $-1$."
+  },
+  {
+    "id": "tan-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "At which point does the curve $y - e^{xy} + x = 0$ have a horizontal tangent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(1, 1)$"
+      },
+      {
+        "id": "B",
+        "text": "$(0, 1)$"
+      },
+      {
+        "id": "C",
+        "text": "$(1, 0)$"
+      },
+      {
+        "id": "D",
+        "text": "No point"
+      }
+    ],
+    "answer": "B",
+    "solution": "Differentiating implicitly gives $\\frac{dy}{dx} - e^{xy}\\left(x\\frac{dy}{dx} + y\\right) + 1 = 0$. Setting $\\frac{dy}{dx} = 0$ yields $1 - y e^{xy} = 0 \\implies y e^{xy} = 1$. Testing $x = 0$ gives $y = 1$, and $(0, 1)$ satisfies $1 - e^0 + 0 = 0$."
+  },
+  {
+    "id": "tan-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The equation of the normal to the curve $\\sin y = x \\sin\\left(\\frac{\\pi}{3} + y\\right)$ at $x = 0$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2y - \\sqrt{3}x = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$2y + \\sqrt{3}x = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$2x + \\sqrt{3}y = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$2x - \\sqrt{3}y = 0$"
+      }
+    ],
+    "answer": "C",
+    "solution": "At $x = 0$, $\\sin y = 0 \\implies y = 0$. Writing $x = \\frac{\\sin y}{\\sin(\\pi/3 + y)}$ and differentiating with respect to $y$ gives $\\frac{dx}{dy} = \\frac{\\sin(\\pi/3)}{\\sin^2(\\pi/3 + y)}$. At $(0, 0)$, $\\frac{dx}{dy} = \\frac{1}{\\sin(\\pi/3)} = \\frac{2}{\\sqrt{3}}$. Thus, the slope of the normal is $-\\frac{dx}{dy} = -\\frac{2}{\\sqrt{3}}$, giving $y = -\\frac{2}{\\sqrt{3}}x$, or $2x + \\sqrt{3}y = 0$."
+  },
+  {
+    "id": "tan-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For the parametric curve $x = \\frac{2at^2}{1+t^2}$, $y = \\frac{2at^3}{1+t^2}$, what is the equation of the normal at $t = \\frac{1}{2}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$13x - 16y = 2a$"
+      },
+      {
+        "id": "B",
+        "text": "$16x + 13y = 9a$"
+      },
+      {
+        "id": "C",
+        "text": "$16x - 13y = 9a$"
+      },
+      {
+        "id": "D",
+        "text": "$13x + 16y = 2a$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At $t = \\frac{1}{2}$, $x_1 = \\frac{2a}{5}$ and $y_1 = \\frac{a}{5}$. Computing $\\frac{dy}{dx} = \\frac{dy/dt}{dx/dt} = \\frac{1}{2}t(3 + t^2)$ gives $m_T = \\frac{13}{16}$ at $t = \\frac{1}{2}$. The normal has slope $-\\frac{16}{13}$, so $y - \\frac{a}{5} = -\\frac{16}{13}\\left(x - \\frac{2a}{5}\\right)$, which simplifies to $16x + 13y = 9a$."
+  }
+]

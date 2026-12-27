@@ -1,0 +1,158 @@
+[
+  {
+    "id": "tsp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the value of $\\cos 20^\\circ \\cos 40^\\circ \\cos 80^\\circ$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{8}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{4}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{16}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\sqrt{3}}{8}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using the continued product formula $\\cos\\theta\\cos 2\\theta\\dots\\cos 2^{n-1}\\theta = \\frac{\\sin(2^n\\theta)}{2^n\\sin\\theta}$ with $\\theta = 20^\\circ$ and $n = 3$, we get $\\frac{\\sin 160^\\circ}{8\\sin 20^\\circ} = \\frac{\\sin(180^\\circ - 20^\\circ)}{8\\sin 20^\\circ} = \\frac{1}{8}$."
+  },
+  {
+    "id": "tsp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $\\theta = \\frac{2\\pi}{n}$ for an integer $n \\ge 2$, what is the sum $\\sin\\theta + \\sin 2\\theta + \\sin 3\\theta + \\dots + \\sin n\\theta$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$0$"
+      },
+      {
+        "id": "C",
+        "text": "$n$"
+      },
+      {
+        "id": "D",
+        "text": "$-1$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By the sine A.P. sum formula, $S = \\frac{\\sin\\left(\\frac{n\\theta}{2}\\right)\\sin\\left(\\frac{(n+1)\\theta}{2}\\right)}{\\sin\\left(\\frac{\\theta}{2}\\right)}$. Substituting $\\theta = \\frac{2\\pi}{n}$ gives $\\sin\\left(\\frac{n\\theta}{2}\\right) = \\sin\\pi = 0$, while $\\sin\\left(\\frac{\\pi}{n}\\right) \\neq 0$ for $n \\ge 2$. Thus $S = 0$."
+  },
+  {
+    "id": "tsp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Evaluate $\\cos\\frac{\\pi}{19} + \\cos\\frac{3\\pi}{19} + \\cos\\frac{5\\pi}{19} + \\dots + \\cos\\frac{17\\pi}{19}$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{1}{2}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Let $\\theta = \\frac{\\pi}{19}$. Multiplying $S = \\cos\\theta + \\cos 3\\theta + \\dots + \\cos 17\\theta$ by $2\\sin\\theta$ telescopes the sum to $2\\sin\\theta \\cdot S = \\sin 18\\theta$. Since $18\\theta = \\pi - \\theta$, $\\sin 18\\theta = \\sin\\theta$, so $S = \\frac{\\sin\\theta}{2\\sin\\theta} = \\frac{1}{2}$."
+  },
+  {
+    "id": "tsp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Assuming $2^k x \\neq m\\pi$ for $k = 0, 1, \\dots, n$ ($m \\in \\mathbb{Z}$), the sum $\\operatorname{cosec} x + \\operatorname{cosec} 2x + \\operatorname{cosec} 4x + \\dots + \\operatorname{cosec}(2^n x)$ simplifies to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\cot x - \\cot(2^n x)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\cot\\left(\\frac{x}{2}\\right) - \\cot(2^{n+1}x)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\tan(2^n x) - \\tan\\left(\\frac{x}{2}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\cot\\left(\\frac{x}{2}\\right) - \\cot(2^n x)$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Using $\\operatorname{cosec}\\theta = \\cot\\left(\\frac{\\theta}{2}\\right) - \\cot\\theta$ on each term gives $\\left(\\cot\\frac{x}{2} - \\cot x\\right) + (\\cot x - \\cot 2x) + \\dots + (\\cot 2^{n-1}x - \\cot 2^n x) = \\cot\\left(\\frac{x}{2}\\right) - \\cot(2^n x)$."
+  },
+  {
+    "id": "tsp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the value of $\\sin\\frac{\\pi}{16}\\sin\\frac{3\\pi}{16}\\sin\\frac{5\\pi}{16}\\sin\\frac{7\\pi}{16}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{16}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{8\\sqrt{2}}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{16\\sqrt{2}}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{8}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $\\sin\\left(\\frac{\\pi}{2} - \\theta\\right) = \\cos\\theta$, we rewrite $\\sin\\frac{7\\pi}{16} = \\cos\\frac{\\pi}{16}$ and $\\sin\\frac{5\\pi}{16} = \\cos\\frac{3\\pi}{16}$. Pairing gives $\\left(\\sin\\frac{\\pi}{16}\\cos\\frac{\\pi}{16}\\right)\\left(\\sin\\frac{3\\pi}{16}\\cos\\frac{3\\pi}{16}\\right) = \\frac{1}{4}\\sin\\frac{\\pi}{8}\\sin\\frac{3\\pi}{8} = \\frac{1}{4}\\sin\\frac{\\pi}{8}\\cos\\frac{\\pi}{8} = \\frac{1}{8}\\sin\\frac{\\pi}{4} = \\frac{1}{8\\sqrt{2}}$."
+  },
+  {
+    "id": "tsp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the value of $\\cos\\frac{\\pi}{9}\\cos\\frac{2\\pi}{9}\\cos\\frac{3\\pi}{9}\\cos\\frac{4\\pi}{9}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{8}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{32}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{16}$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{1}{16}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Separate $\\cos\\frac{3\\pi}{9} = \\cos\\frac{\\pi}{3} = \\frac{1}{2}$. For the remaining three factors, $\\cos\\frac{\\pi}{9}\\cos\\frac{2\\pi}{9}\\cos\\frac{4\\pi}{9} = \\frac{\\sin(8\\pi/9)}{8\\sin(\\pi/9)} = \\frac{\\sin(\\pi - \\pi/9)}{8\\sin(\\pi/9)} = \\frac{1}{8}$. Multiplying by $\\frac{1}{2}$ yields $\\frac{1}{16}$."
+  }
+]

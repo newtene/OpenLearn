@@ -1,0 +1,158 @@
+[
+  {
+    "id": "gra-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement best distinguishes effusion from diffusion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Effusion is the escape of gas through a pinhole into a vacuum, whereas diffusion is the gradual mixing of gases from high to low partial pressure."
+      },
+      {
+        "id": "B",
+        "text": "Effusion occurs only for liquids, whereas diffusion occurs only for gases."
+      },
+      {
+        "id": "C",
+        "text": "Effusion moves gas from low concentration to high concentration, whereas diffusion moves gas from high to low concentration."
+      },
+      {
+        "id": "D",
+        "text": "Effusion requires a temperature gradient, whereas diffusion requires a vacuum."
+      }
+    ],
+    "answer": "A",
+    "solution": "Diffusion is the gradual mixing of molecules of one gas with another from higher to lower concentration (or partial pressure). Effusion is the forcing of a gas through a pinhole or small orifice into an empty (vacuum) compartment."
+  },
+  {
+    "id": "gra-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "At constant temperature and pressure, the vapour density of gas A is 4 times the vapour density of gas B. What is the ratio of their rates of diffusion $\\frac{r_A}{r_B}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4 : 1$"
+      },
+      {
+        "id": "B",
+        "text": "$2 : 1$"
+      },
+      {
+        "id": "C",
+        "text": "$1 : 2$"
+      },
+      {
+        "id": "D",
+        "text": "$1 : 4$"
+      }
+    ],
+    "answer": "C",
+    "solution": "By Graham's Law at constant $P$ and $T$, $\\frac{r_A}{r_B} = \\sqrt{\\frac{\\text{VD}_B}{\\text{VD}_A}}$. Given $\\text{VD}_A = 4\\,\\text{VD}_B$, we get $\\frac{r_A}{r_B} = \\sqrt{\\frac{1}{4}} = \\frac{1}{2}$."
+  },
+  {
+    "id": "gra-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "$40\\text{ mL}$ of methane ($\\text{CH}_4$, $M = 16\\text{ g mol}^{-1}$) diffuses through a porous plug in $20\\text{ s}$. What volume of $\\text{SO}_2$ ($M = 64\\text{ g mol}^{-1}$) will diffuse through the same plug in $10\\text{ s}$ under identical temperature and pressure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10\\text{ mL}$"
+      },
+      {
+        "id": "B",
+        "text": "$20\\text{ mL}$"
+      },
+      {
+        "id": "C",
+        "text": "$40\\text{ mL}$"
+      },
+      {
+        "id": "D",
+        "text": "$5\\text{ mL}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $r = \\frac{V}{t}$ and Graham's Law: $\\frac{V_{\\text{CH}_4}/t_{\\text{CH}_4}}{V_{\\text{SO}_2}/t_{\\text{SO}_2}} = \\sqrt{\\frac{M_{\\text{SO}_2}}{M_{\\text{CH}_4}}} = \\sqrt{\\frac{64}{16}} = 2$. Substituting values: $\\frac{40/20}{V_{\\text{SO}_2}/10} = 2 \\implies \\frac{2}{V_{\\text{SO}_2}/10} = 2 \\implies V_{\\text{SO}_2} = 10\\text{ mL}$."
+  },
+  {
+    "id": "gra-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why does a heavier gas in a gas mixture effuse at a slower rate than a lighter gas at the same temperature?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Heavier gas molecules have a lower average translational kinetic energy."
+      },
+      {
+        "id": "B",
+        "text": "All gases in the mixture have the same average kinetic energy $\\frac{3}{2}RT$ per mole, so the heavier gas has a smaller molecular speed."
+      },
+      {
+        "id": "C",
+        "text": "Heavier gas molecules experience zero collisions with the container walls."
+      },
+      {
+        "id": "D",
+        "text": "The partial pressure of a heavier gas is always lower than that of a lighter gas."
+      }
+    ],
+    "answer": "B",
+    "solution": "By Maxwell's Generalisation, the average translational kinetic energy of each gas in a mixture at temperature $T$ is the same ($\\frac{1}{2}Mu^2 = \\frac{3}{2}RT$ per mole). Therefore, a gas with larger molar mass $M$ must have a smaller speed $u$, resulting in slower effusion."
+  },
+  {
+    "id": "gra-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A container holds $3\\text{ moles}$ of $\\text{H}_2$ ($M = 2\\text{ g mol}^{-1}$) and $1\\text{ mole}$ of $\\text{O}_2$ ($M = 32\\text{ g mol}^{-1}$) at temperature $T$. The mixture is allowed to effuse through a pinhole into an evacuated vessel for a short time. What is the initial molar ratio $\\frac{n'_{\\text{H}_2}}{n'_{\\text{O}_2}}$ of the effusing gases?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3 : 1$"
+      },
+      {
+        "id": "B",
+        "text": "$4 : 1$"
+      },
+      {
+        "id": "C",
+        "text": "$12 : 1$"
+      },
+      {
+        "id": "D",
+        "text": "$6 : 1$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For gases in the same container at the same temperature, $\\frac{r_{\\text{H}_2}}{r_{\\text{O}_2}} = \\frac{n_{\\text{H}_2}}{n_{\\text{O}_2}}\\sqrt{\\frac{M_{\\text{O}_2}}{M_{\\text{H}_2}}}$. Substituting $n_{\\text{H}_2} = 3$, $n_{\\text{O}_2} = 1$, $M_{\\text{O}_2} = 32$, and $M_{\\text{H}_2} = 2$: $\\frac{n'_{\\text{H}_2}}{n'_{\\text{O}_2}} = \\frac{3}{1}\\sqrt{\\frac{32}{2}} = 3 \\times 4 = 12$."
+  },
+  {
+    "id": "gra-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A gaseous mixture of two isotopes $A$ ($M_A = 4\\text{ g mol}^{-1}$) and $B$ ($M_B = 16\\text{ g mol}^{-1}$) is subjected to $3$ successive effusion steps under identical conditions of temperature and volume. What is the enrichment factor $f$ for the lighter gas $A$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2$"
+      },
+      {
+        "id": "B",
+        "text": "$4$"
+      },
+      {
+        "id": "C",
+        "text": "$8$"
+      },
+      {
+        "id": "D",
+        "text": "$16$"
+      }
+    ],
+    "answer": "C",
+    "solution": "After $n$ steps, the enrichment factor is $f = \\left(\\frac{M_B}{M_A}\\right)^{n/2}$. With $M_B = 16$, $M_A = 4$, and $n = 3$: $f = \\left(\\frac{16}{4}\\right)^{3/2} = 4^{3/2} = (\\sqrt{4})^3 = 2^3 = 8$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ser-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is the correct series expansion for $\\ln(1 + x)$ on $-1 < x \\le 1$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x - \\frac{x^2}{2} + \\frac{x^3}{3} - \\frac{x^4}{4} + \\dots$"
+      },
+      {
+        "id": "B",
+        "text": "$x - \\frac{x^2}{2!} + \\frac{x^3}{3!} - \\frac{x^4}{4!} + \\dots$"
+      },
+      {
+        "id": "C",
+        "text": "$1 + x + \\frac{x^2}{2!} + \\frac{x^3}{3!} + \\dots$"
+      },
+      {
+        "id": "D",
+        "text": "$x + \\frac{x^2}{2} + \\frac{x^3}{3} + \\frac{x^4}{4} + \\dots$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The standard series expansion for $\\ln(1 + x)$ on $-1 < x \\le 1$ is $x - \\frac{x^2}{2} + \\frac{x^3}{3} - \\frac{x^4}{4} + \\dots$ (with integer denominators, not factorials)."
+  },
+  {
+    "id": "ser-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the value of $\\lim_{x \\to 0} \\sin\\left(\\frac{\\pi}{x}\\right)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$-1$"
+      },
+      {
+        "id": "D",
+        "text": "Does not exist"
+      }
+    ],
+    "answer": "D",
+    "solution": "As $x \\to 0$, $\\sin(\\pi/x)$ oscillates infinitely often between $-1$ and $1$ (for instance, it equals $0$ at $x = 1/n$ and $1$ at $x = 2/(4n+1)$). Since it does not approach a unique finite value, the limit does not exist."
+  },
+  {
+    "id": "ser-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Evaluate $\\lim_{x \\to 0} \\frac{e^x - e^{-x} - 2x}{x - \\sin x}$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Expanding up to $x^3$: $e^x - e^{-x} - 2x = \\left(1 + x + \\frac{x^2}{2!} + \\frac{x^3}{3!} + \\dots\\right) - \\left(1 - x + \\frac{x^2}{2!} - \\frac{x^3}{3!} + \\dots\\right) - 2x = \\frac{x^3}{3} + \\dots$, and $x - \\sin x = x - \\left(x - \\frac{x^3}{6} + \\dots\\right) = \\frac{x^3}{6} + \\dots$. Taking the ratio as $x \\to 0$ gives $\\frac{1/3}{1/6} = 2$."
+  },
+  {
+    "id": "ser-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Evaluate $\\lim_{x \\to 0} x^2 \\sin\\left(\\frac{1}{x}\\right)$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$-1$"
+      },
+      {
+        "id": "D",
+        "text": "Does not exist"
+      }
+    ],
+    "answer": "A",
+    "solution": "Since $-1 \\le \\sin(1/x) \\le 1$ for all $x \\neq 0$, multiplying by $x^2 \\ge 0$ gives $-x^2 \\le x^2 \\sin(1/x) \\le x^2$. Because $\\lim_{x \\to 0} (-x^2) = 0 = \\lim_{x \\to 0} x^2$, the Squeeze Play Theorem gives $\\lim_{x \\to 0} x^2 \\sin(1/x) = 0$."
+  },
+  {
+    "id": "ser-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Evaluate $\\lim_{x \\to 0} \\frac{\\sin x - x + \\frac{x^3}{6}}{x^5}$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{20}$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\frac{1}{120}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{120}$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using $\\sin x = x - \\frac{x^3}{3!} + \\frac{x^5}{5!} - \\frac{x^7}{7!} + \\dots = x - \\frac{x^3}{6} + \\frac{x^5}{120} - \\dots$, the numerator becomes $\\frac{x^5}{120} - \\frac{x^7}{7!} + \\dots$. Dividing by $x^5$ and taking $x \\to 0$ yields $\\frac{1}{120}$."
+  },
+  {
+    "id": "ser-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly describes the coefficient of $x^5$ in the series expansion of $\\sin^{-1} x$ on $x \\in (-1, 1)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{5}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{5!}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1^2 \\cdot 3^2}{5!}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2}{15}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The standard series expansion for $\\sin^{-1} x$ on $(-1, 1)$ is $x + \\frac{1^2}{3!}x^3 + \\frac{1^2 \\cdot 3^2}{5!}x^5 + \\frac{1^2 \\cdot 3^2 \\cdot 5^2}{7!}x^7 + \\dots$, so the coefficient of $x^5$ is $\\frac{1^2 \\cdot 3^2}{5!}$."
+  }
+]

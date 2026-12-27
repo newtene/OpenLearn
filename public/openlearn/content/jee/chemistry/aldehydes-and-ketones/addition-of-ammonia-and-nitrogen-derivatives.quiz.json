@@ -1,0 +1,158 @@
+[
+  {
+    "id": "amm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Reaction of an aldehyde or ketone with $\\text{H}_2\\text{N}-\\text{Z}$ derivatives proceeds best in which reaction medium?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Strongly alkaline medium"
+      },
+      {
+        "id": "B",
+        "text": "Weakly acidic medium"
+      },
+      {
+        "id": "C",
+        "text": "Concentrated $\\text{H}_2\\text{SO}_4$"
+      },
+      {
+        "id": "D",
+        "text": "Purely anhydrous basic medium"
+      }
+    ],
+    "answer": "B",
+    "solution": "The condensation (addition-elimination) of carbonyl compounds with ammonia derivatives ($\\text{H}_2\\text{N}-\\text{Z}$) proceeds well in a weakly acidic medium, which protonates the carbonyl oxygen and aids the elimination of $\\text{H}_2\\text{O}$."
+  },
+  {
+    "id": "amm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which product is formed when a ketone reacts with hydroxylamine ($\\text{NH}_2\\text{OH}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hydrazone"
+      },
+      {
+        "id": "B",
+        "text": "Semicarbazone"
+      },
+      {
+        "id": "C",
+        "text": "Ketoxime"
+      },
+      {
+        "id": "D",
+        "text": "Enamine"
+      }
+    ],
+    "answer": "C",
+    "solution": "Hydroxylamine ($\\text{NH}_2\\text{OH}$, where $\\text{Z} = -\\text{OH}$) condenses with aldehydes to give aldoximes and with ketones to give ketoximes ($\\text{R}_2\\text{C}=\\text{NOH}$), eliminating $\\text{H}_2\\text{O}$."
+  },
+  {
+    "id": "amm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When a carbonyl compound reacts with a primary ($1^\\circ$) amine versus a secondary ($2^\\circ$) amine, the respective products are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Imine and $N$-alkylimine"
+      },
+      {
+        "id": "B",
+        "text": "$N$-alkylimine and enamine"
+      },
+      {
+        "id": "C",
+        "text": "Enamine and $N$-alkylimine"
+      },
+      {
+        "id": "D",
+        "text": "Hydrazone and semicarbazone"
+      }
+    ],
+    "answer": "B",
+    "solution": "Ammonia ($\\text{NH}_3$) gives an imine, $1^\\circ$ amines ($\\text{RNH}_2$) give an $N$-alkylimine ($\\text{C}=\\text{N}-\\text{R}$), and $2^\\circ$ amines ($\\text{R}_2\\text{NH}$) give an enamine."
+  },
+  {
+    "id": "amm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Brady's reagent (or Borsch's reagent) is another name for which ammonia derivative, and what precipitate does it form with carbonyl compounds?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phenylhydrazine; white precipitate"
+      },
+      {
+        "id": "B",
+        "text": "Semicarbazide; brick-red precipitate"
+      },
+      {
+        "id": "C",
+        "text": "2,4-Dinitrophenylhydrazine; yellow precipitate"
+      },
+      {
+        "id": "D",
+        "text": "Hydrazine; silver mirror"
+      }
+    ],
+    "answer": "C",
+    "solution": "2,4-Dinitrophenylhydrazine (2,4-DNP) is called Brady's reagent (or Borsch's reagent). It condenses with aldehydes and ketones to form a yellow precipitate of 2,4-dinitrophenylhydrazone."
+  },
+  {
+    "id": "amm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the reaction of acetaldehyde ($\\text{CH}_3\\text{CHO}$) with semicarbazide ($\\text{NH}_2\\text{NHCONH}_2$), what is the structure of the resulting semicarbazone?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CH}_3\\text{CH}=\\text{NNHCONH}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CH}_3\\text{CH}=\\text{NCONHNH}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CH}_3\\text{CH}(\\text{OH})\\text{NHCONH}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{CH}_2=\\text{CH}-\\text{NHCONH}_2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Semicarbazide corresponds to $\\text{H}_2\\text{N}-\\text{Z}$ with $\\text{Z} = -\\text{NHCONH}_2$. Condensation eliminates $\\text{H}_2\\text{O}$ using the free $-\\text{NH}_2$ attached to $-\\text{NH}-$, forming $\\text{CH}_3\\text{CH}=\\text{NNHCONH}_2$."
+  },
+  {
+    "id": "amm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Arrange $\\text{HCHO}$ (I), $\\text{CH}_3\\text{CHO}$ (II), and $\\text{CH}_3\\text{COCH}_3$ (III) in decreasing order of reactivity toward nucleophilic addition-elimination with $\\text{H}_2\\text{N}-\\text{Z}$:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{III} > \\text{II} > \\text{I}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{II} > \\text{I} > \\text{III}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{I} > \\text{II} > \\text{III}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{I} > \\text{III} > \\text{II}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Reactivity toward nucleophilic addition decreases as steric hindrance and $+I$ electron-donating alkyl groups increase on the carbonyl carbon. Thus $\\text{HCHO} > \\text{CH}_3\\text{CHO} > \\text{CH}_3\\text{COCH}_3$."
+  }
+]

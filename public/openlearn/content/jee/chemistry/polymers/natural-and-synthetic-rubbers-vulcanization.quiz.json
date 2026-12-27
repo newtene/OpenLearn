@@ -1,0 +1,158 @@
+[
+  {
+    "id": "nsr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Natural rubber is a linear $1,4$-addition polymer of which monomer?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chloroprene"
+      },
+      {
+        "id": "B",
+        "text": "Isoprene ($2$-methyl-$1,3$-butadiene)"
+      },
+      {
+        "id": "C",
+        "text": "Styrene"
+      },
+      {
+        "id": "D",
+        "text": "Acrylonitrile"
+      }
+    ],
+    "answer": "B",
+    "solution": "Natural rubber is a linear polymer of isoprene ($2$-methyl-$1,3$-butadiene) formed by $1,4$-addition, and is called *cis*-$1,4$-polyisoprene."
+  },
+  {
+    "id": "nsr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which synthetic rubber is formed by the polymerization of chloroprene and is used in conveyor belts, gaskets, and hoses?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Buna-S"
+      },
+      {
+        "id": "B",
+        "text": "Buna-N"
+      },
+      {
+        "id": "C",
+        "text": "Neoprene"
+      },
+      {
+        "id": "D",
+        "text": "Gutta-percha"
+      }
+    ],
+    "answer": "C",
+    "solution": "Neoprene is formed by the polymerization of chloroprene. It has superior resistance to vegetable and mineral oils and is used for manufacturing conveyor belts, gaskets, and hoses."
+  },
+  {
+    "id": "nsr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How does Gutta-percha differ structurally from natural rubber?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gutta-percha is a copolymer of isoprene and styrene"
+      },
+      {
+        "id": "B",
+        "text": "Gutta-percha has isoprene units in the *trans*-form, whereas natural rubber is *cis*-$1,4$-polyisoprene"
+      },
+      {
+        "id": "C",
+        "text": "Gutta-percha is formed by $1,2$-addition of chloroprene"
+      },
+      {
+        "id": "D",
+        "text": "Gutta-percha contains $5\\%$ sulphur cross-links"
+      }
+    ],
+    "answer": "B",
+    "solution": "Natural rubber is *cis*-$1,4$-polyisoprene, whereas Gutta-percha has isoprene units in the *trans*-form and is used by dentists for filling teeth."
+  },
+  {
+    "id": "nsr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "During the vulcanization of rubber, what percentages of sulphur ($\\text{S}$) are typically used for rubber bands and tyre rubber, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5\\%$ S for rubber bands and $1\\text{--}3\\%$ S for tyre rubber"
+      },
+      {
+        "id": "B",
+        "text": "$1\\text{--}3\\%$ S for rubber bands and $5\\%$ S for tyre rubber"
+      },
+      {
+        "id": "C",
+        "text": "$10\\%$ S for rubber bands and $20\\%$ S for tyre rubber"
+      },
+      {
+        "id": "D",
+        "text": "$0.1\\%$ S for rubber bands and $0.5\\%$ S for tyre rubber"
+      }
+    ],
+    "answer": "B",
+    "solution": "In vulcanization, external sulphur increases cross-linking and toughness. Specifically, $1\\text{--}3\\%$ S is used in rubber bands, while $5\\%$ S is used in tyre rubber."
+  },
+  {
+    "id": "nsr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A synthetic elastomer is prepared by polymerizing $1,3$-butadiene and styrene in a $3:1$ ratio in the presence of sodium with heat. Identify the polymer and one of its primary uses.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Buna-N; used for tank lining"
+      },
+      {
+        "id": "B",
+        "text": "Neoprene; used for gaskets"
+      },
+      {
+        "id": "C",
+        "text": "Buna-S (SBR); used for autotyres and floor tiles"
+      },
+      {
+        "id": "D",
+        "text": "Butyl rubber; used for rubber bands"
+      }
+    ],
+    "answer": "C",
+    "solution": "Buna-S (styrene-butadiene rubber, SBR) is obtained by polymerizing butadiene and styrene in a $3:1$ ratio in the presence of sodium with heat. It is used for autotyres, floor tiles, footwear components, and cable insulation."
+  },
+  {
+    "id": "nsr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly matches a synthetic rubber with its chemical resistance and application?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Buna-N is resistant to lubricating oil and organic solvents and is used for oil seals and tank lining"
+      },
+      {
+        "id": "B",
+        "text": "Buna-S is resistant to vegetable and mineral oils and is used for oil seals"
+      },
+      {
+        "id": "C",
+        "text": "Neoprene is a copolymer of $1,3$-butadiene and acrylonitrile used for autotyres"
+      },
+      {
+        "id": "D",
+        "text": "Buna-N is an isotactic homopolymer obtained from rubber latex"
+      }
+    ],
+    "answer": "A",
+    "solution": "Buna-N is a copolymer of $1,3$-butadiene and acrylonitrile that is resistant to lubricating oil and organic solvents, making it suitable for oil seals and tank lining."
+  }
+]

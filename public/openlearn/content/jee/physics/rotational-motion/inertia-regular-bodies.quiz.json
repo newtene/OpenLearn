@@ -1,0 +1,158 @@
+[
+  {
+    "id": "irb-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the radius of gyration $K$ of a uniform circular ring of mass $M$ and radius $R$ about a diametric axis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{R}{\\sqrt{2}}$"
+      },
+      {
+        "id": "B",
+        "text": "$R$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{2}R$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{R}{2}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The moment of inertia of a circular ring about a diametric axis is $I = \\frac{1}{2}MR^2$. Using $I = MK^2$, we get $K = \\sqrt{\\frac{I}{M}} = \\frac{R}{\\sqrt{2}}$."
+  },
+  {
+    "id": "irb-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A uniform solid cylinder of mass $M$, radius $R$, and length $L$ rotates about an axis tangential to its curved surface and parallel to its geometrical axis. What is its moment of inertia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2}MR^2$"
+      },
+      {
+        "id": "B",
+        "text": "$MR^2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3}{2}MR^2$"
+      },
+      {
+        "id": "D",
+        "text": "$2MR^2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "About its geometrical axis through the CM, $I_{\\text{CM}} = \\frac{1}{2}MR^2$. Shifting the axis to the curved surface ($d = R$) using the Parallel Axis Theorem gives $I = \\frac{1}{2}MR^2 + MR^2 = \\frac{3}{2}MR^2$."
+  },
+  {
+    "id": "irb-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the ratio of the radius of gyration of a hollow sphere to that of a solid sphere, both of radius $R$, about their respective tangential axes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sqrt{\\frac{5}{3}}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{5}{\\sqrt{21}}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{\\frac{21}{25}}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{3}{5}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For a hollow sphere about a tangent, $I_1 = \\frac{5}{3}MR^2$ so $K_1 = \\sqrt{\\frac{5}{3}}R$. For a solid sphere about a tangent, $I_2 = \\frac{7}{5}MR^2$ so $K_2 = \\sqrt{\\frac{7}{5}}R$. Their ratio is $\\frac{K_1}{K_2} = \\sqrt{\\frac{5/3}{7/5}} = \\sqrt{\\frac{25}{21}} = \\frac{5}{\\sqrt{21}}$."
+  },
+  {
+    "id": "irb-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A uniform square plate of mass $M$ and side $a$ rotates about one of its diagonals in its own plane. What is its moment of inertia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{Ma^2}{6}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{Ma^2}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{Ma^2}{12}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{Ma^2}{24}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "About an axis through the CM perpendicular to the plate, $I_{\\text{CM}} = \\frac{Ma^2}{6}$. Since the two diagonals are mutually perpendicular and symmetric in the plane, the Perpendicular Axis Theorem gives $2I_{\\text{diag}} = \\frac{Ma^2}{6}$, so $I_{\\text{diag}} = \\frac{Ma^2}{12}$."
+  },
+  {
+    "id": "irb-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A circular hole of radius $R/3$ is cut out from a uniform circular disc of radius $R$ and original mass $M$, such that the edge of the hole touches the rim of the disc. What is the moment of inertia of the remaining disc about an axis passing through the center of the original disc and perpendicular to its plane?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{4}{9}MR^2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{8}{9}MR^2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{18}MR^2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{5}{9}MR^2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The complete disc has $I_{\\text{full}} = \\frac{1}{2}MR^2$. The removed hole has mass $m = \\frac{M}{9}$ and its center is at distance $d = R - \\frac{R}{3} = \\frac{2R}{3}$ from the disc center. Its moment of inertia about the disc center is $I_{\\text{hole}} = \\frac{1}{2}\\left(\\frac{M}{9}\\right)\\left(\\frac{R}{3}\\right)^2 + \\left(\\frac{M}{9}\\right)\\left(\\frac{2R}{3}\\right)^2 = \\frac{1}{18}MR^2$. Subtracting gives $I = \\frac{1}{2}MR^2 - \\frac{1}{18}MR^2 = \\frac{4}{9}MR^2$."
+  },
+  {
+    "id": "irb-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A uniform hollow cylinder of mass $M$, radius $R$, and length $L$ has the same moment of inertia about an axis perpendicular to its length through its center of mass as it has about its geometrical axis. What is the ratio $L/R$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sqrt{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sqrt{6}$"
+      },
+      {
+        "id": "C",
+        "text": "$2$"
+      },
+      {
+        "id": "D",
+        "text": "$6$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Equating the two moments of inertia: $\\frac{MR^2}{2} + \\frac{ML^2}{12} = MR^2 \\implies \\frac{L^2}{12} = \\frac{R^2}{2} \\implies L^2 = 6R^2 \\implies \\frac{L}{R} = \\sqrt{6}$."
+  }
+]

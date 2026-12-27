@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pcf-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In how many ways can the first three prizes (1st, 2nd, and 3rd) be distributed among 7 athletes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$35$"
+      },
+      {
+        "id": "B",
+        "text": "$210$"
+      },
+      {
+        "id": "C",
+        "text": "$343$"
+      },
+      {
+        "id": "D",
+        "text": "$5040$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since the 1st, 2nd, and 3rd prizes are distinct, order matters. The number of ways is $^7P_3 = 7 \\times 6 \\times 5 = 210$."
+  },
+  {
+    "id": "pcf-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "How many face (court) cards are there in a standard 52-card playing deck?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4$"
+      },
+      {
+        "id": "B",
+        "text": "$12$"
+      },
+      {
+        "id": "C",
+        "text": "$13$"
+      },
+      {
+        "id": "D",
+        "text": "$16$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Face (or court) cards are Kings ($K$), Queens ($Q$), and Jacks ($J$), each having a person's figure. Across the 4 suits (Clubs, Spades, Hearts, Diamonds), there are $4 + 4 + 4 = 12$ face cards. Aces are not face cards."
+  },
+  {
+    "id": "pcf-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $^nP_5 = 42 \\, {}^nP_3$ with $n > 4$, what is the value of $n$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$7$"
+      },
+      {
+        "id": "B",
+        "text": "$9$"
+      },
+      {
+        "id": "C",
+        "text": "$10$"
+      },
+      {
+        "id": "D",
+        "text": "$12$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Expanding both sides gives $n(n-1)(n-2)(n-3)(n-4) = 42n(n-1)(n-2)$. Since $n > 4$, divide by $n(n-1)(n-2)$ to get $(n-3)(n-4) = 42 \\implies n^2 - 7n - 30 = 0 \\implies (n-10)(n+3) = 0$. Since $n > 4$, $n = 10$."
+  },
+  {
+    "id": "pcf-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the value of $^{52}C_{15} + {}^{52}C_{36}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$^{53}C_{15}$"
+      },
+      {
+        "id": "B",
+        "text": "$^{53}C_{36}$"
+      },
+      {
+        "id": "C",
+        "text": "$^{53}C_{37}$"
+      },
+      {
+        "id": "D",
+        "text": "$^{52}C_{37}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using $^nC_r = {}^nC_{n-r}$, we have $^{52}C_{15} = {}^{52}C_{52-15} = {}^{52}C_{37}$. Then by Pascal's identity ($^nC_r + {}^nC_{r-1} = {}^{n+1}C_r$), $^{52}C_{37} + {}^{52}C_{36} = {}^{53}C_{37}$."
+  },
+  {
+    "id": "pcf-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "How many valid integer values of $r$ satisfy $5 \\, {}^4P_r = 6 \\, {}^5P_{r-1}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "None ($0$ values)"
+      },
+      {
+        "id": "B",
+        "text": "One ($r = 3$ only)"
+      },
+      {
+        "id": "C",
+        "text": "One ($r = 8$ only)"
+      },
+      {
+        "id": "D",
+        "text": "Two ($r = 3$ and $r = 8$)"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $^nP_r = \\frac{n!}{(n-r)!}$, the equation becomes $\\frac{5!}{(4-r)!} = \\frac{6 \\times 5!}{(6-r)!}$, which simplifies to $(6-r)(5-r) = 6 \\implies r^2 - 11r + 24 = 0 \\implies r = 3$ or $r = 8$. However, $^4P_r$ requires $0 \\le r \\le 4$, so $r = 8$ is outside the domain. Only $r = 3$ is valid."
+  },
+  {
+    "id": "pcf-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For $n \\ge r \\ge 1$, the sum $^rC_r + {}^{r+1}C_r + {}^{r+2}C_r + \\dots + {}^nC_r$ simplifies to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$^nC_{r+1}$"
+      },
+      {
+        "id": "B",
+        "text": "$^{n+1}C_r$"
+      },
+      {
+        "id": "C",
+        "text": "$^{n+1}C_{r+1}$"
+      },
+      {
+        "id": "D",
+        "text": "$^{n+2}C_{r+1}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Replace $^rC_r = 1$ with $^{r+1}C_{r+1}$. Applying Pascal's identity repeatedly: $^{r+1}C_{r+1} + {}^{r+1}C_r = {}^{r+2}C_{r+1}$, then $^{r+2}C_{r+1} + {}^{r+2}C_r = {}^{r+3}C_{r+1}$, and so on until $^nC_{r+1} + {}^nC_r = {}^{n+1}C_{r+1}$."
+  }
+]

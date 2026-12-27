@@ -1,0 +1,158 @@
+[
+  {
+    "id": "gbs-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement correctly describes a closed system as it spontaneously approaches and reaches equilibrium?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$S_{\\text{universe}}$ decreases until it reaches a minimum at equilibrium."
+      },
+      {
+        "id": "B",
+        "text": "$S_{\\text{universe}}$ increases until it reaches a maximum at equilibrium."
+      },
+      {
+        "id": "C",
+        "text": "$S_{\\text{universe}}$ remains zero throughout the spontaneous process."
+      },
+      {
+        "id": "D",
+        "text": "At constant $T$ and $P$, $G$ increases until it reaches a maximum at equilibrium."
+      }
+    ],
+    "answer": "B",
+    "solution": "During a spontaneous approach toward equilibrium, the entropy of the universe $S_{\\text{universe}}$ increases. At equilibrium, the system loses its capacity to increase the disorder of the universe, so $S_{\\text{universe}}$ reaches a maximum (while $G$ reaches a minimum at constant $T$ and $P$)."
+  },
+  {
+    "id": "gbs-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why are gases thermodynamically more stable than solids and liquids at very high temperatures?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gases have the lowest enthalpy ($H_{\\text{gas}} < H_{\\text{liquid}} < H_{\\text{solid}}$)."
+      },
+      {
+        "id": "B",
+        "text": "Gases have the highest entropy ($S_{\\text{gas}} > S_{\\text{liquid}} > S_{\\text{solid}}$), making the $-TS$ term dominate and minimize $G$."
+      },
+      {
+        "id": "C",
+        "text": "At high temperatures, $\\Delta G = \\Delta H$ because the $TS$ term vanishes."
+      },
+      {
+        "id": "D",
+        "text": "The slope $(\\partial G/\\partial T)_P = -S$ is positive for gases."
+      }
+    ],
+    "answer": "B",
+    "solution": "In $G = H - TS$, at very high temperatures the $TS$ term dominates. Because $S_{\\text{gas}} > S_{\\text{liquid}} > S_{\\text{solid}}$, $G_{\\text{gas}}$ becomes the lowest ($G_{\\text{solid}} > G_{\\text{liquid}} > G_{\\text{gas}}$), making the gas phase most stable."
+  },
+  {
+    "id": "gbs-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The enthalpy of vaporization of a liquid is $30\\text{ kJ mol}^{-1}$ and its entropy of vaporization is $75\\text{ J mol}^{-1}\\text{ K}^{-1}$. What is the boiling point of the liquid at $1\\text{ atm}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$250\\text{ K}$"
+      },
+      {
+        "id": "B",
+        "text": "$400\\text{ K}$"
+      },
+      {
+        "id": "C",
+        "text": "$450\\text{ K}$"
+      },
+      {
+        "id": "D",
+        "text": "$600\\text{ K}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At the boiling point under $1\\text{ atm}$, liquid and vapor are in equilibrium, so $\\Delta G_{\\text{vap}} = 0$. Therefore, $T_b = \\frac{\\Delta H_{\\text{vap}}}{\\Delta S_{\\text{vap}}} = \\frac{30 \\times 10^3\\text{ J mol}^{-1}}{75\\text{ J mol}^{-1}\\text{ K}^{-1}} = 400\\text{ K}$."
+  },
+  {
+    "id": "gbs-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For $1\\text{ mol}$ of water undergoing $\\text{H}_2\\text{O}(l, 100\\,^\\circ\\text{C}, 1\\text{ atm}) \\to \\text{H}_2\\text{O}(g, 100\\,^\\circ\\text{C}, 0.5\\text{ atm})$, what is $\\Delta G_m$? (Use $R = 8.314\\text{ J mol}^{-1}\\text{ K}^{-1}$ and $\\ln(0.5) = -0.69315$.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0\\text{ J}$"
+      },
+      {
+        "id": "B",
+        "text": "$+2149.5\\text{ J}$"
+      },
+      {
+        "id": "C",
+        "text": "$-2149.5\\text{ J}$"
+      },
+      {
+        "id": "D",
+        "text": "$-576.3\\text{ J}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Break the process into two steps: (1) $\\text{H}_2\\text{O}(l, 100\\,^\\circ\\text{C}, 1\\text{ atm}) \\to \\text{H}_2\\text{O}(g, 100\\,^\\circ\\text{C}, 1\\text{ atm})$ has $\\Delta G_1 = 0$ (phase equilibrium at the boiling point); (2) isothermal expansion of $1\\text{ mol}$ steam from $1\\text{ atm}$ to $0.5\\text{ atm}$ at $373\\text{ K}$ gives $\\Delta G_2 = nRT\\ln(P_2/P_1) = 1 \\times 8.314 \\times 373 \\times \\ln(0.5) = -2149.5\\text{ J}$. Thus $\\Delta G_m = \\Delta G_1 + \\Delta G_2 = -2149.5\\text{ J}$."
+  },
+  {
+    "id": "gbs-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement is true regarding the differential $(dG)_{T,P} = -w_{\\text{non-}PV}$ for a reversible process at constant temperature and pressure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The increase in Gibbs energy equals the maximum $PV$ expansion work done by the system."
+      },
+      {
+        "id": "B",
+        "text": "The decrease in Gibbs energy equals the maximum non-$PV$ work obtainable from the system."
+      },
+      {
+        "id": "C",
+        "text": "It is derived assuming $dU = dq - PdV$ with zero non-$PV$ work."
+      },
+      {
+        "id": "D",
+        "text": "It holds only for ideal gases undergoing adiabatic expansion."
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $dG = dH - TdS - SdT$, $dH = dU + PdV + VdP$, and $dU = dq - PdV - w_{\\text{non-}PV}$, at constant $T, P$ for a reversible process ($dq = TdS$, $dT = 0$, $dP = 0$) we obtain $(dG)_{T,P} = -w_{\\text{non-}PV}$, or $-(dG)_{T,P} = w_{\\text{non-}PV}$. Thus, the decrease in $G$ equals the maximum non-$PV$ work obtainable from the system."
+  },
+  {
+    "id": "gbs-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For a chemical reaction, a plot of $\\ln K_{\\text{eq}}$ versus $1/T$ yields a straight line with a negative slope. What can be concluded about $\\Delta_r H^\\circ$ and the effect of increasing temperature on $K_{\\text{eq}}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\Delta_r H^\\circ < 0$ (exothermic), and $K_{\\text{eq}}$ decreases as $T$ increases."
+      },
+      {
+        "id": "B",
+        "text": "$\\Delta_r H^\\circ > 0$ (endothermic), and $K_{\\text{eq}}$ increases as $T$ increases."
+      },
+      {
+        "id": "C",
+        "text": "$\\Delta_r H^\\circ > 0$ (endothermic), and $K_{\\text{eq}}$ decreases as $T$ increases."
+      },
+      {
+        "id": "D",
+        "text": "$\\Delta_r H^\\circ = 0$, and $K_{\\text{eq}}$ is independent of $T$."
+      }
+    ],
+    "answer": "B",
+    "solution": "From the van 't Hoff equation $\\ln K_{\\text{eq}} = -\\frac{\\Delta_r H^\\circ}{R}\\left(\\frac{1}{T}\\right) + \\frac{\\Delta_r S^\\circ}{R}$, the slope of $\\ln K_{\\text{eq}}$ vs $1/T$ is $-\\Delta_r H^\\circ / R$. A negative slope means $\\Delta_r H^\\circ > 0$ (endothermic). As $T$ increases, $1/T$ decreases, so $\\ln K_{\\text{eq}}$ (and therefore $K_{\\text{eq}}$) increases."
+  }
+]

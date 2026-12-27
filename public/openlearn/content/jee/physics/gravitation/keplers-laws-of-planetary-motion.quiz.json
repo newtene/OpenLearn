@@ -1,0 +1,158 @@
+[
+  {
+    "id": "kep-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why is the angular momentum of a planet conserved about the center of the Sun?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The gravitational force always passes through the center of the Sun, so the torque about the Sun is zero."
+      },
+      {
+        "id": "B",
+        "text": "The speed of the planet remains constant throughout its elliptical orbit."
+      },
+      {
+        "id": "C",
+        "text": "The radius vector of the planet never changes its direction."
+      },
+      {
+        "id": "D",
+        "text": "The Sun exerts a constant tangential force on the planet."
+      }
+    ],
+    "answer": "A",
+    "solution": "The gravitational force between the planet and the Sun acts along the line joining their centers, so its line of action passes through the center of the Sun. Thus, $\\tau_{\\text{about Sun}} = 0$, which means $\\frac{dL}{dt} = 0$ and angular momentum $L = mvr\\sin\\theta$ is conserved."
+  },
+  {
+    "id": "kep-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to Kepler's Law of Areas, the rate at which the radius vector sweeps out area ($\\frac{dA}{dt}$) for a planet of mass $m$ and angular momentum $L$ about the Sun is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{L}{m}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{L}{2m}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2L}{m}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{mL}{2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In time $dt$, the radius vector sweeps a triangle of area $dA = \\frac{1}{2} r (v\\,dt\\sin\\theta)$, so $\\frac{dA}{dt} = \\frac{1}{2}vr\\sin\\theta = \\frac{mvr\\sin\\theta}{2m} = \\frac{L}{2m}$, which is constant."
+  },
+  {
+    "id": "kep-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A planet of mass $m$ moves around the Sun in an elliptical orbit $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ with constant angular momentum $L$ about the Sun. What is its orbital time period $T$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\pi m a b}{L}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2\\pi m a^2}{L}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2\\pi m a b}{L}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{4\\pi m a b}{L}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since $\\frac{dA}{dt} = \\frac{L}{2m}$ is constant, integrating over one complete period $T$ sweeps the total area of the ellipse $A = \\pi a b$. Thus, $\\pi a b = \\frac{L}{2m}T$, giving $T = \\frac{2\\pi m a b}{L}$."
+  },
+  {
+    "id": "kep-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a graph of $\\log T$ versus $\\log R$ for planets orbiting the Sun (mass $M_s$), what are the slope and y-intercept?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Slope $= \\frac{3}{2}$, y-intercept $= \\frac{1}{2}\\log\\left(\\frac{4\\pi^2}{GM_s}\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "Slope $= \\frac{2}{3}$, y-intercept $= \\log\\left(\\frac{4\\pi^2}{GM_s}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "Slope $= \\frac{3}{2}$, y-intercept $= \\log\\left(\\frac{4\\pi^2}{GM_s}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "Slope $= 3$, y-intercept $= \\frac{1}{2}\\log\\left(\\frac{4\\pi^2}{GM_s}\\right)$"
+      }
+    ],
+    "answer": "A",
+    "solution": "From $T^2 = \\left(\\frac{4\\pi^2}{GM_s}\\right)R^3$, taking logarithms gives $2\\log T = \\log\\left(\\frac{4\\pi^2}{GM_s}\\right) + 3\\log R$, so $\\log T = \\frac{1}{2}\\log\\left(\\frac{4\\pi^2}{GM_s}\\right) + \\frac{3}{2}\\log R$. This is linear with slope $\\frac{3}{2}$ and y-intercept $\\frac{1}{2}\\log\\left(\\frac{4\\pi^2}{GM_s}\\right)$."
+  },
+  {
+    "id": "kep-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two planets orbit the Sun with orbital radii $10^7\\text{ m}$ and $4 \\times 10^7\\text{ m}$ respectively. If the time period of the inner planet is $365\\text{ days}$, what is the time period of the outer planet?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4 \\times 365\\text{ days}$"
+      },
+      {
+        "id": "B",
+        "text": "$8 \\times 365\\text{ days}$"
+      },
+      {
+        "id": "C",
+        "text": "$16 \\times 365\\text{ days}$"
+      },
+      {
+        "id": "D",
+        "text": "$64 \\times 365\\text{ days}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By Kepler's Law of Time Period, $\\left(\\frac{T_2}{T_1}\\right)^2 = \\left(\\frac{r_2}{r_1}\\right)^3 = \\left(\\frac{4 \\times 10^7}{10^7}\\right)^3 = 64$. Taking the square root gives $\\frac{T_2}{365\\text{ days}} = 8$, so $T_2 = 8 \\times 365\\text{ days}$."
+  },
+  {
+    "id": "kep-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two satellites $S_1$ and $S_2$ revolve around the same planet in circular orbits with periods $1\\text{ h}$ and $8\\text{ h}$ respectively. If the orbital radius of $S_1$ is $10^4\\text{ km}$, what is the orbital radius of $S_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2 \\times 10^4\\text{ km}$"
+      },
+      {
+        "id": "B",
+        "text": "$4 \\times 10^4\\text{ km}$"
+      },
+      {
+        "id": "C",
+        "text": "$8 \\times 10^4\\text{ km}$"
+      },
+      {
+        "id": "D",
+        "text": "$64 \\times 10^4\\text{ km}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $T^2 \\propto R^3$, we have $\\left(\\frac{R_2}{R_1}\\right)^3 = \\left(\\frac{T_2}{T_1}\\right)^2 = \\left(\\frac{8}{1}\\right)^2 = 64$. Taking the cube root gives $\\frac{R_2}{R_1} = 4$, so $R_2 = 4 \\times 10^4\\text{ km}$."
+  }
+]

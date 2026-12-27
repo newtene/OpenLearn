@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cnd-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a class, $30\\%$ of the students failed in Physics, $25\\%$ failed in Mathematics, and $15\\%$ failed in both Physics and Mathematics. If a student selected at random failed in Mathematics, what is the probability that the student failed in Physics also?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{3}{5}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2}{5}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{3}{20}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Let $A$ be the event 'failed in Physics' and $B$ be the event 'failed in Mathematics'. Given $P(A) = \\frac{30}{100}$, $P(B) = \\frac{25}{100}$, and $P(A \\cap B) = \\frac{15}{100}$. Then $P(A \\mid B) = \\frac{P(A \\cap B)}{P(B)} = \\frac{15/100}{25/100} = \\frac{15}{25} = \\frac{3}{5}$."
+  },
+  {
+    "id": "cnd-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A jar contains $10$ white balls and $6$ blue balls of equal size. Two balls are drawn without replacement. What is the probability that the second ball is white given that the first ball is white?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{5}{8}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{9}{16}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3}{5}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{3}{8}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Let $E_1$ be 'first ball is white' and $E_2$ be 'second ball is white'. We have $P(E_1) = \\frac{10}{16}$ and $P(E_1 \\cap E_2) = \\frac{10}{16} \\times \\frac{9}{15}$. Therefore, $P(E_2 \\mid E_1) = \\frac{P(E_1 \\cap E_2)}{P(E_1)} = \\frac{9}{15} = \\frac{3}{5}$."
+  },
+  {
+    "id": "cnd-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If a pair of dice is thrown and it is known that the sum of the numbers is even, what is the probability that the sum is less than $6$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{9}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2}{9}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{4}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{4}{9}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Let $A$ be the event 'sum is even' ($n(A) = 18$, $P(A) = \\frac{18}{36}$) and $B$ be the event 'sum is less than $6$'. Then $B \\cap A = \\{(1,1), (1,3), (2,2), (3,1)\\}$, so $P(B \\cap A) = \\frac{4}{36}$. Thus $P(B \\mid A) = \\frac{4/36}{18/36} = \\frac{2}{9}$."
+  },
+  {
+    "id": "cnd-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A bag contains $10$ black and $5$ white balls. Two balls are drawn randomly one by one without replacement. What is the probability that at least one ball is black?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{3}{7}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{19}{21}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2}{21}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{10}{21}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using the complement or summing $BW$, $WB$, and $BB$: $P(WW) = \\frac{5}{15} \\times \\frac{4}{14} = \\frac{2}{21}$, so $P(\\text{at least one black}) = 1 - \\frac{2}{21} = \\frac{19}{21}$."
+  },
+  {
+    "id": "cnd-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "There are four machines and it is known that exactly two of them are faulty. They are tested one by one in a random order till both the faulty machines are identified. The probability that only two tests are needed is",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{6}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{4}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The procedure ends in the first two tests if either both tested machines are good ($G \\cap G$) or both tested machines are faulty ($F \\cap F$). Thus $P = P(G)P(G \\mid G) + P(F)P(F \\mid F) = \\frac{2}{4} \\times \\frac{1}{3} + \\frac{2}{4} \\times \\frac{1}{3} = \\frac{1}{6} + \\frac{1}{6} = \\frac{1}{3}$."
+  },
+  {
+    "id": "cnd-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Three balls are drawn one by one without replacement from a bag containing $5$ white and $4$ red balls. What is the probability that all three balls drawn are red?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{5}{42}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{21}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{5}{14}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{10}{21}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By the generalized multiplication theorem, $P(R_1 \\cap R_2 \\cap R_3) = P(R_1) P(R_2 \\mid R_1) P(R_3 \\mid R_1 \\cap R_2) = \\frac{4}{9} \\times \\frac{3}{8} \\times \\frac{2}{7} = \\frac{24}{504} = \\frac{1}{21}$."
+  }
+]

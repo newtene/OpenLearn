@@ -1,0 +1,158 @@
+[
+  {
+    "id": "frm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the number of electrons and the oxidation number of a hydride ion ($\\text{H}^-$), respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$ and $+1$"
+      },
+      {
+        "id": "B",
+        "text": "$1$ and $0$"
+      },
+      {
+        "id": "C",
+        "text": "$2$ and $-1$"
+      },
+      {
+        "id": "D",
+        "text": "$2$ and $+1$"
+      }
+    ],
+    "answer": "C",
+    "solution": "A neutral hydrogen atom ($\\text{H}$) has $1$ electron. When it gains $1$ electron ($\\text{H} + e^- \\rightarrow \\text{H}^-$), it forms the hydride ion ($\\text{H}^-$), which has $2$ electrons and an oxidation number of $-1$."
+  },
+  {
+    "id": "frm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the equilibrium composition of ortho and para hydrogen at $25^\\circ\\text{C}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$50\\%$ ortho and $50\\%$ para"
+      },
+      {
+        "id": "B",
+        "text": "$75\\%$ ortho and $25\\%$ para"
+      },
+      {
+        "id": "C",
+        "text": "$25\\%$ ortho and $75\\%$ para"
+      },
+      {
+        "id": "D",
+        "text": "$100\\%$ ortho and $0\\%$ para"
+      }
+    ],
+    "answer": "B",
+    "solution": "At $25^\\circ\\text{C}$ (room temperature), dihydrogen consists of $75\\%$ ortho hydrogen and $25\\%$ para hydrogen."
+  },
+  {
+    "id": "frm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following is the correct decreasing order of reactivity for the different forms of hydrogen?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nascent hydrogen $>$ Atomic hydrogen $>$ Adsorbed hydrogen"
+      },
+      {
+        "id": "B",
+        "text": "Adsorbed hydrogen $>$ Nascent hydrogen $>$ Atomic hydrogen"
+      },
+      {
+        "id": "C",
+        "text": "Atomic hydrogen $>$ Nascent hydrogen $>$ Adsorbed hydrogen"
+      },
+      {
+        "id": "D",
+        "text": "Atomic hydrogen $>$ Adsorbed hydrogen $>$ Nascent hydrogen"
+      }
+    ],
+    "answer": "C",
+    "solution": "Simple atomic hydrogen (formed in an electric arc at $3000\\text{–}5000\\text{ K}$) is the most reactive, followed by nascent hydrogen (formed at the instant of reaction), and then adsorbed (occluded) hydrogen on metal surfaces."
+  },
+  {
+    "id": "frm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following reactions generates nascent hydrogen using an amphoteric metal and a base?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Zn} + \\text{H}_2\\text{SO}_4 \\rightarrow \\text{ZnSO}_4 + 2\\text{H}$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\text{NaOH} + \\text{Be} \\rightarrow \\text{Na}_2\\text{BeO}_2 + 2\\text{H}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{C}_2\\text{H}_5\\text{OH} + \\text{Na} \\rightarrow \\text{C}_2\\text{H}_5\\text{ONa} + \\text{H}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{H}_2 \\xrightarrow{3000\\text{–}5000\\text{ K}} 2\\text{H}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Beryllium ($\\text{Be}$) is an amphoteric metal (along with $\\text{Zn}, \\text{Al}, \\text{Ga}, \\text{Pb}, \\text{Sn}$) that reacts with a base ($\\text{NaOH}$) to form sodium beryllate and nascent hydrogen: $2\\text{NaOH} + \\text{Be} \\rightarrow \\text{Na}_2\\text{BeO}_2 + 2\\text{H}$."
+  },
+  {
+    "id": "frm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why is it NOT possible to obtain $100\\%$ pure ortho hydrogen by heating dihydrogen to very high temperatures?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ortho hydrogen converts spontaneously into para hydrogen at high temperatures."
+      },
+      {
+        "id": "B",
+        "text": "Para hydrogen has higher internal energy and dominates at high temperatures."
+      },
+      {
+        "id": "C",
+        "text": "At high temperatures, para hydrogen dissociates into atomic hydrogen."
+      },
+      {
+        "id": "D",
+        "text": "Ortho hydrogen is unstable and turns into occluded hydrogen on container walls."
+      }
+    ],
+    "answer": "C",
+    "solution": "Although ortho hydrogen is more stable than para hydrogen at high temperatures, $100\\%$ pure ortho hydrogen cannot be obtained because at high temperatures para hydrogen dissociates into atomic hydrogen."
+  },
+  {
+    "id": "frm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly compares ortho hydrogen and para hydrogen?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ortho hydrogen has antiparallel proton spins, lower internal energy, and different chemical properties from para hydrogen."
+      },
+      {
+        "id": "B",
+        "text": "Ortho hydrogen has parallel proton spins, higher internal energy due to repulsion, and differs from para hydrogen only in physical properties."
+      },
+      {
+        "id": "C",
+        "text": "Para hydrogen has parallel proton spins and becomes $100\\%$ pure only at $25^\\circ\\text{C}$."
+      },
+      {
+        "id": "D",
+        "text": "Ortho and para hydrogen have identical internal energies and differ only in chemical reactivity."
+      }
+    ],
+    "answer": "B",
+    "solution": "In ortho hydrogen, the two protons have the same (parallel) spin, causing repulsion that increases its internal energy compared to para hydrogen (opposite spins). Ortho and para hydrogen differ only in physical properties and have the same chemical properties."
+  }
+]

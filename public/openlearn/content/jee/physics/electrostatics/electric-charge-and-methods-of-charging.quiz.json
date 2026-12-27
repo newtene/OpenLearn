@@ -1,0 +1,158 @@
+[
+  {
+    "id": "chg-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If a glass rod is rubbed with a silk cloth, the glass rod acquires a positive charge because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Protons are added to the glass rod"
+      },
+      {
+        "id": "B",
+        "text": "Protons are removed from the glass rod"
+      },
+      {
+        "id": "C",
+        "text": "Electrons are added to the glass rod"
+      },
+      {
+        "id": "D",
+        "text": "Electrons are removed from the glass rod"
+      }
+    ],
+    "answer": "D",
+    "solution": "Silk holds electrons more tightly than glass. When rubbed together, electrons leave the glass rod and transfer to the silk cloth, creating a deficiency of electrons (positive charge) on the glass rod."
+  },
+  {
+    "id": "chg-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the dimensional formula of electric charge, and how many $\\text{esu}$ are equal to $1\\text{ C}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[M^{0} L^{0} T^{1} I^{1}]$ and $3 \\times 10^{9}\\text{ esu}$"
+      },
+      {
+        "id": "B",
+        "text": "$[M^{0} L^{0} T^{-1} I^{1}]$ and $3 \\times 10^{9}\\text{ esu}$"
+      },
+      {
+        "id": "C",
+        "text": "$[M^{0} L^{0} T^{1} I^{1}]$ and $1.6 \\times 10^{-19}\\text{ esu}$"
+      },
+      {
+        "id": "D",
+        "text": "$[M^{1} L^{0} T^{1} I^{1}]$ and $3 \\times 10^{10}\\text{ esu}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Electric charge has the dimensional formula $[M^{0} L^{0} T^{1} I^{1}]$, and the conversion between the SI unit (coulomb) and CGS unit ($\\text{esu}$) is $1\\text{ C} = 3 \\times 10^{9}\\text{ esu}$."
+  },
+  {
+    "id": "chg-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following statements about electric charge and mass is INCORRECT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Charge is relativistically invariant, whereas mass increases with velocity"
+      },
+      {
+        "id": "B",
+        "text": "Charge cannot exist without mass, though mass can exist without charge"
+      },
+      {
+        "id": "C",
+        "text": "Both electric charge and mass are always conserved in all physical processes"
+      },
+      {
+        "id": "D",
+        "text": "A negatively charged body has greater mass than an identical positively charged body"
+      }
+    ],
+    "answer": "C",
+    "solution": "Electric charge is always conserved in an isolated system, but mass is not always conserved because in nuclear reactions some mass can be converted into energy and vice versa."
+  },
+  {
+    "id": "chg-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A charged particle moves with a constant (non-zero) velocity in free space. What does it produce around itself?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only an electric field"
+      },
+      {
+        "id": "B",
+        "text": "Only a magnetic field"
+      },
+      {
+        "id": "C",
+        "text": "Both an electric field and a magnetic field"
+      },
+      {
+        "id": "D",
+        "text": "Electromagnetic radiations"
+      }
+    ],
+    "answer": "C",
+    "solution": "A stationary charge produces only an electric field, a charge in uniform motion (constant velocity) produces both electric and magnetic fields, and an accelerated charge emits electromagnetic radiations."
+  },
+  {
+    "id": "chg-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In charging a single isolated neutral conductor by induction using grounding (Method II) with a positively charged rod $+Q$ held nearby, what is the correct sequence to leave the conductor negatively charged?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Remove the $+Q$ rod first, then connect to earth, then disconnect earth"
+      },
+      {
+        "id": "B",
+        "text": "Connect the conductor to earth while $+Q$ is nearby, disconnect the earth wire, and then remove the $+Q$ rod"
+      },
+      {
+        "id": "C",
+        "text": "Connect the conductor to earth while $+Q$ is nearby, remove the $+Q$ rod, and then disconnect the earth wire"
+      },
+      {
+        "id": "D",
+        "text": "Touch the $+Q$ rod directly to the conductor, then connect to earth"
+      }
+    ],
+    "answer": "B",
+    "solution": "While $+Q$ is nearby, grounding allows free electrons to flow from the earth into the conductor. Disconnecting the ground wire first traps this excess negative charge on the conductor before the $+Q$ rod is removed."
+  },
+  {
+    "id": "chg-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A positively charged rod is brought near an uncharged, isolated metal sphere without touching it. Which statement is true about the resulting electrostatic force between the rod and the sphere?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The net force is zero because the sphere is electrically neutral"
+      },
+      {
+        "id": "B",
+        "text": "The net force is repulsive because positive charge is induced on the sphere"
+      },
+      {
+        "id": "C",
+        "text": "The net force is attractive because the negative induced charge is closer to the rod than the positive induced charge"
+      },
+      {
+        "id": "D",
+        "text": "The sphere experiences a torque only, with zero net translational force"
+      }
+    ],
+    "answer": "C",
+    "solution": "By induction, negative charge accumulates on the surface of the sphere closer to the $+Q$ rod and an equal positive charge appears on the farther surface. Since the negative induced charge is closer to the rod, the attractive force exceeds the repulsive force, giving a net attraction."
+  }
+]

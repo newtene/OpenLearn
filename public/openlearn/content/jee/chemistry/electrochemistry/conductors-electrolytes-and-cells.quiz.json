@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cel-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following conducts electric current without undergoing any chemical decomposition?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Molten $\\text{NaCl}$"
+      },
+      {
+        "id": "B",
+        "text": "Aqueous $\\text{CuSO}_4$"
+      },
+      {
+        "id": "C",
+        "text": "Graphite"
+      },
+      {
+        "id": "D",
+        "text": "Aqueous $\\text{CH}_3\\text{COOH}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Graphite is a non-metal that acts as a metallic conductor: it conducts electricity by the movement of free electrons without undergoing chemical decomposition. Molten $\\text{NaCl}$, aqueous $\\text{CuSO}_4$, and aqueous $\\text{CH}_3\\text{COOH}$ are electrolytic conductors."
+  },
+  {
+    "id": "cel-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a Galvanic (Voltaic) cell, which statement is true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Electrical energy is converted into chemical energy via a non-spontaneous reaction."
+      },
+      {
+        "id": "B",
+        "text": "Chemical energy is converted into electrical energy via a spontaneous redox reaction."
+      },
+      {
+        "id": "C",
+        "text": "Reduction takes place at the anode and oxidation at the cathode."
+      },
+      {
+        "id": "D",
+        "text": "The anode has positive polarity and the cathode has negative polarity."
+      }
+    ],
+    "answer": "B",
+    "solution": "A Galvanic (Voltaic) cell converts chemical energy into electrical energy using a spontaneous redox reaction. Oxidation occurs at the negative anode and reduction occurs at the positive cathode."
+  },
+  {
+    "id": "cel-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following organic compounds behaves as a strong electrolyte ($\\alpha = 1$) in aqueous solution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acetic acid ($\\text{CH}_3\\text{COOH}$)"
+      },
+      {
+        "id": "B",
+        "text": "Hydrocyanic acid ($\\text{HCN}$)"
+      },
+      {
+        "id": "C",
+        "text": "Aniline"
+      },
+      {
+        "id": "D",
+        "text": "Alkyl sulphonic acid ($\\text{RSO}_3\\text{H}$)"
+      }
+    ],
+    "answer": "D",
+    "solution": "Organic acids like $\\text{CH}_3\\text{COOH}$ and $\\text{HCN}$, as well as organic bases like amines and aniline, are weak electrolytes ($\\alpha \\ll 1$). Alkyl sulphonic acids ($\\text{RSO}_3\\text{H}$) are the exception and behave as strong electrolytes."
+  },
+  {
+    "id": "cel-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "As temperature increases, how do resistance and electrical conduction change in an electrolytic conductor?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Resistance increases and conduction decreases."
+      },
+      {
+        "id": "B",
+        "text": "Resistance decreases and conduction increases."
+      },
+      {
+        "id": "C",
+        "text": "Both resistance and conduction increase."
+      },
+      {
+        "id": "D",
+        "text": "Both resistance and conduction remain unchanged."
+      }
+    ],
+    "answer": "B",
+    "solution": "In electrolytic conduction, the resistance to the flow of current decreases with an increase in temperature, and hence conduction increases. (The opposite happens in metallic conductors.)"
+  },
+  {
+    "id": "cel-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "At the zinc anode of a Daniell cell, a dynamic equilibrium $\\text{Zn(s)} \\rightleftharpoons \\text{Zn}^{2+}\\text{(aq)} + 2e^-$ is established before external current flows. What structure forms at the electrode-solution interface?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A positively charged $\\text{Zn}$ rod surrounded by excess anions, forming a planar capacitor."
+      },
+      {
+        "id": "B",
+        "text": "A negatively charged $\\text{Zn}$ rod surrounded by excess $\\text{Zn}^{2+}$ ions, forming an electrical double layer (cylindrical capacitor)."
+      },
+      {
+        "id": "C",
+        "text": "A neutral $\\text{Zn}$ rod with no charge separation."
+      },
+      {
+        "id": "D",
+        "text": "A negatively charged $\\text{Zn}$ rod surrounded by solvated electrons."
+      }
+    ],
+    "answer": "B",
+    "solution": "When $\\text{Zn}$ atoms enter the solution as $\\text{Zn}^{2+}$, electrons accumulate on the $\\text{Zn}$ rod (negative charge), and extra positive $\\text{Zn}^{2+}$ ions concentrate around the rod. This electrical double layer acts like a cylindrical capacitor and creates the electrode potential."
+  },
+  {
+    "id": "cel-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following is NOT a required characteristic of an electrolyte used in a salt bridge (such as $\\text{KNO}_3$ or $\\text{KCl}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The electrolyte should be chemically inert."
+      },
+      {
+        "id": "B",
+        "text": "Its cations and anions should have almost equal ionic mobility."
+      },
+      {
+        "id": "C",
+        "text": "Its ions must be readily oxidized and reduced at the electrodes."
+      },
+      {
+        "id": "D",
+        "text": "Its ions should not react with the ions involved in the cell reaction."
+      }
+    ],
+    "answer": "C",
+    "solution": "Ions in a salt bridge must NOT be oxidized or reduced at the electrodes and must not react with the cell solutions. They must be inert and have nearly equal ionic mobility to maintain simultaneous electrical neutrality and minimise liquid junction potential."
+  }
+]

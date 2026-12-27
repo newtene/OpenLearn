@@ -1,0 +1,158 @@
+[
+  {
+    "id": "rlc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In an AC circuit containing only a pure resistor $R$, what is the phase difference between the applied emf $E$ and the current $I$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Zero (they are in the same phase)"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\pi}{2}$ (current leads emf)"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\pi}{2}$ (current lags emf)"
+      },
+      {
+        "id": "D",
+        "text": "$\\pi$ (they are out of phase)"
+      }
+    ],
+    "answer": "A",
+    "solution": "From Kirchhoff's circuital law for a pure resistor, $E - IR = 0$, giving $I = \\frac{E_0}{R}\\sin\\omega t = I_0\\sin\\omega t$. Since both $E$ and $I$ have the same phase $\\omega t$, their phase difference is zero."
+  },
+  {
+    "id": "rlc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why does an ideal capacitor block steady DC ($f = 0$) while providing an easy path for high-frequency AC?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because $X_C = 2\\pi f C$ becomes zero at $f = 0$"
+      },
+      {
+        "id": "B",
+        "text": "Because $X_C = \\frac{1}{2\\pi f C}$ becomes $\\infty$ at $f = 0$ and decreases as $f$ increases"
+      },
+      {
+        "id": "C",
+        "text": "Because the capacitor converts DC into heat"
+      },
+      {
+        "id": "D",
+        "text": "Because current lags voltage by $\\frac{\\pi}{2}$ at $f = 0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Capacitive reactance is $X_C = \\frac{1}{2\\pi f C}$. For DC, $f = 0$ gives $X_C = \\infty$, blocking DC. For high-frequency AC, $X_C \\propto \\frac{1}{f}$ is small, providing an easy path."
+  },
+  {
+    "id": "rlc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a pure inductive AC circuit with applied emf $E = E_0 \\sin \\omega t$, which expression correctly gives the instantaneous current $I$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$I = \\frac{E_0}{\\omega L} \\sin\\left(\\omega t + \\frac{\\pi}{2}\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$I = \\omega L E_0 \\sin\\left(\\omega t - \\frac{\\pi}{2}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$I = \\frac{E_0}{\\omega L} \\sin\\left(\\omega t - \\frac{\\pi}{2}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$I = \\frac{E_0}{L} \\sin(\\omega t)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Applying Kirchhoff's law $E + \\left(-L\\frac{dI}{dt}\\right) = 0$ and integrating $dI = \\frac{E_0}{L}\\sin\\omega t\\,dt$ gives $I = \\frac{E_0}{\\omega L}\\sin\\left(\\omega t - \\frac{\\pi}{2}\\right)$, so current lags emf by $\\frac{\\pi}{2}$ and peak current is $I_0 = \\frac{E_0}{\\omega L}$."
+  },
+  {
+    "id": "rlc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the SI unit of inductive susceptance $S_L = \\frac{1}{X_L}$ and capacitive susceptance $S_C = \\frac{1}{X_C}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ohm ($\\Omega$)"
+      },
+      {
+        "id": "B",
+        "text": "henry ($\\text{H}$)"
+      },
+      {
+        "id": "C",
+        "text": "farad ($\\text{F}$)"
+      },
+      {
+        "id": "D",
+        "text": "mho (siemens)"
+      }
+    ],
+    "answer": "D",
+    "solution": "Reactances $X_L$ and $X_C$ are measured in ohms ($\\Omega$). Their reciprocals, inductive susceptance $S_L = \\frac{1}{X_L}$ and capacitive susceptance $S_C = \\frac{1}{X_C}$, are measured in mho (siemens), just like conductance $G = \\frac{1}{R}$."
+  },
+  {
+    "id": "rlc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An AC voltage $V = 100\\sqrt{2} \\sin(100\\pi t)\\text{ V}$ is applied across a pure inductor. If an AC ammeter in series reads $4\\text{ A}$, what is the inductance $L$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{4\\pi}\\text{ H}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{2\\pi}\\text{ H}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{8\\pi}\\text{ H}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{25}{\\pi}\\text{ H}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Here $V_0 = 100\\sqrt{2}\\text{ V}$, so $V_{\\text{rms}} = \\frac{V_0}{\\sqrt{2}} = 100\\text{ V}$. The AC ammeter reads $I_{\\text{rms}} = 4\\text{ A}$. Using $V_{\\text{rms}} = I_{\\text{rms}} X_L$, we get $X_L = \\frac{100}{4} = 25\\text{ }\\Omega$. Since $X_L = \\omega L$ and $\\omega = 100\\pi\\text{ rad/s}$, $L = \\frac{25}{100\\pi} = \\frac{1}{4\\pi}\\text{ H}$."
+  },
+  {
+    "id": "rlc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An alternating voltage $E = E_0 \\sin(\\omega t)$ is applied across a pure capacitor of capacitance $C$. If the angular frequency $\\omega$ is tripled while $E_0$ remains unchanged, how does the peak current $I_0$ change?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It becomes one-third of its original value"
+      },
+      {
+        "id": "B",
+        "text": "It becomes three times its original value"
+      },
+      {
+        "id": "C",
+        "text": "It remains unchanged"
+      },
+      {
+        "id": "D",
+        "text": "It becomes nine times its original value"
+      }
+    ],
+    "answer": "B",
+    "solution": "For a pure capacitor, $I_0 = \\frac{E_0}{X_C} = \\omega C E_0$. Since $I_0$ is directly proportional to $\\omega$ when $E_0$ and $C$ are constant, tripling $\\omega$ triples the peak current $I_0$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "tan-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Find the value of $\\lambda$ such that the line $y = 2x + \\lambda$ is tangent to the parabola $y^2 = 16x$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2$"
+      },
+      {
+        "id": "B",
+        "text": "$4$"
+      },
+      {
+        "id": "C",
+        "text": "$8$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{2}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Comparing $y^2 = 16x$ with $y^2 = 4ax$, we get $4a = 16 \\implies a = 4$. The line $y = 2x + \\lambda$ has slope $m = 2$ and $y$-intercept $c = \\lambda$. Using the tangency condition $c = \\frac{a}{m}$, we obtain $\\lambda = \\frac{4}{2} = 2$."
+  },
+  {
+    "id": "tan-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the equation of the tangent to the parabola $y^2 = 12x$ at the point $(3, 6)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x + y - 9 = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$x - y + 3 = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$2x - y = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$x - 2y + 9 = 0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "First verify $(3, 6)$ lies on $y^2 = 12x$: $6^2 = 36 = 12(3)$. Here $4a = 12 \\implies a = 3$. Using $T = 0$, i.e., $yy_1 = 2a(x + x_1)$, we get $6y = 6(x + 3) \\implies y = x + 3 \\implies x - y + 3 = 0$."
+  },
+  {
+    "id": "tan-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Find the point of contact where the tangent line $x - 2y + 4 = 0$ touches the parabola $y^2 = 4x$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(1, 2)$"
+      },
+      {
+        "id": "B",
+        "text": "$(4, -4)$"
+      },
+      {
+        "id": "C",
+        "text": "$(4, 4)$"
+      },
+      {
+        "id": "D",
+        "text": "$(2, 2\\sqrt{2})$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Rewrite the line as $y = \\frac{1}{2}x + 2$, so $m = \\frac{1}{2}$ and $c = 2$. For $y^2 = 4x$, $a = 1$. Since $\\frac{a}{m} = \\frac{1}{1/2} = 2 = c$, the line is tangent. The point of contact is $\\left(\\frac{a}{m^2}, \\frac{2a}{m}\\right) = \\left(\\frac{1}{(1/2)^2}, \\frac{2(1)}{1/2}\\right) = (4, 4)$."
+  },
+  {
+    "id": "tan-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If the line $y = 3x + k$ is tangent to the parabola $x^2 = 8y$, then $k$ equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-18$"
+      },
+      {
+        "id": "B",
+        "text": "$18$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\frac{2}{3}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2}{3}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For $x^2 = 8y = 4(2)y$, we have $a = 2$. The tangency condition for $x^2 = 4ay$ is $c = -am^2$. With $m = 3$ and $c = k$, we get $k = -2(3)^2 = -18$."
+  },
+  {
+    "id": "tan-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following are the equations of the real common tangents to the circle $x^2 + y^2 = 8$ and the parabola $y^2 = 16x$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x \\pm y + 2 = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$x \\pm y + 4 = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$x \\pm 2y + 4 = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$2x \\pm y + 8 = 0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $y^2 = 16x$, $a = 4$, so a tangent in slope form is $y = mx + \\frac{4}{m}$, or $m^2x - my + 4 = 0$. Its perpendicular distance from the circle's center $(0, 0)$ must equal the radius $\\sqrt{8}$: $\\frac{4}{\\sqrt{m^4 + m^2}} = \\sqrt{8} \\implies m^4 + m^2 = 2 \\implies (m^2 + 2)(m^2 - 1) = 0$. For real $m$, $m = \\pm 1$, giving $x - y + 4 = 0$ and $x + y + 4 = 0$, i.e., $x \\pm y + 4 = 0$."
+  },
+  {
+    "id": "tan-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A tangent to $y^2 = 8x$ at the point $P$ with parameter $t = 2$ meets the $x$-axis at $T$. If $M$ is the foot of the perpendicular from $P$ to the $x$-axis, what is the area of $\\triangle TPM$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$16$"
+      },
+      {
+        "id": "B",
+        "text": "$32$"
+      },
+      {
+        "id": "C",
+        "text": "$64$"
+      },
+      {
+        "id": "D",
+        "text": "$128$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For $y^2 = 8x$, $a = 2$. At $t = 2$, $P$ is $(at^2, 2at) = (8, 8)$, so $M$ is $(8, 0)$ and $PM = 8$. The $x$-intercept of the tangent is $T(-at^2, 0) = (-8, 0)$, so the subtangent is $TM = 2at^2 = 16$. Thus the area of $\\triangle TPM$ is $\\frac{1}{2} \\times TM \\times PM = \\frac{1}{2} \\times 16 \\times 8 = 64$."
+  }
+]

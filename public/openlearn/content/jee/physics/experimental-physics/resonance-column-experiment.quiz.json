@@ -1,0 +1,158 @@
+[
+  {
+    "id": "res-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which formula represents Laplace's correction for the speed of sound in a gas?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$v = \\sqrt{\\frac{P}{\\rho}}$"
+      },
+      {
+        "id": "B",
+        "text": "$v = \\sqrt{\\frac{\\gamma P}{\\rho}}$"
+      },
+      {
+        "id": "C",
+        "text": "$v = \\sqrt{\\frac{Y}{\\rho}}$"
+      },
+      {
+        "id": "D",
+        "text": "$v = \\sqrt{\\frac{\\rho}{\\gamma P}}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Laplace assumed that sound propagation in a gas is an adiabatic process, where the adiabatic bulk modulus is $B = \\gamma P$. Substituting this into $v = \\sqrt{\\frac{B}{\\rho}}$ gives $v = \\sqrt{\\frac{\\gamma P}{\\rho}}$."
+  },
+  {
+    "id": "res-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the resonance column experiment, how should the vibrating tuning fork be held above the open end of the tube?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Struck hard on a metal bench and held with prongs horizontal"
+      },
+      {
+        "id": "B",
+        "text": "Struck gently on a rubber pad and held with prongs in a vertical plane"
+      },
+      {
+        "id": "C",
+        "text": "Touching the glass rim of the tube directly"
+      },
+      {
+        "id": "D",
+        "text": "Immersed slightly inside the water meniscus"
+      }
+    ],
+    "answer": "B",
+    "solution": "As a standard precaution, the tuning fork must be struck gently on a rubber pad and held just above the mouth of the tube with its prongs vibrating in a vertical plane."
+  },
+  {
+    "id": "res-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A tuning fork of frequency $500\\text{ Hz}$ gives the first and second resonance positions at $\\ell_1 = 16.5\\text{ cm}$ and $\\ell_2 = 51.5\\text{ cm}$. What is the speed of sound in air?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$330\\text{ m s}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$340\\text{ m s}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$350\\text{ m s}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$360\\text{ m s}^{-1}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using $v = 2n(\\ell_2 - \\ell_1)$, we have $\\ell_2 - \\ell_1 = 51.5 - 16.5 = 35.0\\text{ cm} = 0.35\\text{ m}$. Thus, $v = 2 \\times 500 \\times 0.35 = 350\\text{ m s}^{-1}$."
+  },
+  {
+    "id": "res-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If the speed of sound measured at a room temperature of $30^\\circ\\text{C}$ is $350.3\\text{ m s}^{-1}$, what is the speed of sound at $0^\\circ\\text{C}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$332.0\\text{ m s}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$335.0\\text{ m s}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$342.0\\text{ m s}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$368.6\\text{ m s}^{-1}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $v_0 = v_t - 0.61 t$, we get $v_0 = 350.3 - (0.61 \\times 30) = 350.3 - 18.3 = 332.0\\text{ m s}^{-1}$."
+  },
+  {
+    "id": "res-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a resonance tube of internal diameter $D = 2.5\\text{ cm}$, the first resonance occurs at $\\ell_1 = 15.25\\text{ cm}$. Using Lord Rayleigh's theoretical end correction $x = 0.3D$, at what length $\\ell_2$ should the second resonance occur?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$45.75\\text{ cm}$"
+      },
+      {
+        "id": "B",
+        "text": "$46.50\\text{ cm}$"
+      },
+      {
+        "id": "C",
+        "text": "$47.25\\text{ cm}$"
+      },
+      {
+        "id": "D",
+        "text": "$48.00\\text{ cm}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "First, compute Lord Rayleigh's end correction: $x = 0.3D = 0.3 \\times 2.5 = 0.75\\text{ cm}$. From $\\ell_1 + x = \\frac{\\lambda}{4}$ and $\\ell_2 + x = \\frac{3\\lambda}{4}$, we get $\\ell_2 + x = 3(\\ell_1 + x)$, so $\\ell_2 = 3\\ell_1 + 2x = 3(15.25) + 2(0.75) = 45.75 + 1.50 = 47.25\\text{ cm}$."
+  },
+  {
+    "id": "res-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A student measures $\\ell_1 = 18.0\\text{ cm}$ and $\\ell_2 = 58.0\\text{ cm}$ using a metre scale with a least count of $0.1\\text{ cm}$. What is the fractional random error $\\frac{\\delta C}{C}$ in the speed of sound?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.0025$"
+      },
+      {
+        "id": "B",
+        "text": "$0.0050$"
+      },
+      {
+        "id": "C",
+        "text": "$0.0100$"
+      },
+      {
+        "id": "D",
+        "text": "$0.00125$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The fractional random error in the speed of sound is $\\frac{\\delta C}{C} = \\frac{\\delta \\ell_2 + \\delta \\ell_1}{\\ell_2 - \\ell_1}$. With $\\delta \\ell_1 = \\delta \\ell_2 = 0.1\\text{ cm}$ and $\\ell_2 - \\ell_1 = 58.0 - 18.0 = 40.0\\text{ cm}$, we get $\\frac{\\delta C}{C} = \\frac{0.1 + 0.1}{40.0} = \\frac{0.2}{40.0} = 0.0050$."
+  }
+]

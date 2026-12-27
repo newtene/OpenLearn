@@ -1,0 +1,158 @@
+[
+  {
+    "id": "tel-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In an astronomical telescope, how do the focal length and aperture of the objective compare with those of the eyepiece?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$f_o > f_e$ and $d_o > d_e$"
+      },
+      {
+        "id": "B",
+        "text": "$f_o < f_e$ and $d_o < d_e$"
+      },
+      {
+        "id": "C",
+        "text": "$f_o > f_e$ and $d_o < d_e$"
+      },
+      {
+        "id": "D",
+        "text": "$f_o < f_e$ and $d_o > d_e$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For an astronomical telescope to achieve large magnifying power ($|m_\\infty| = \\frac{f_o}{f_e}$) and gather enough light for high brightness and resolving power, the objective must have both a larger focal length ($f_o > f_e$) and a larger aperture ($d_o > d_e$) than the eyepiece."
+  },
+  {
+    "id": "tel-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which combination of lenses is used in a Galilean telescope, and what is the nature of its final image?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Converging objective and converging eyepiece; inverted final image"
+      },
+      {
+        "id": "B",
+        "text": "Converging objective and diverging eyepiece; erect final image"
+      },
+      {
+        "id": "C",
+        "text": "Diverging objective and converging eyepiece; inverted final image"
+      },
+      {
+        "id": "D",
+        "text": "Three converging lenses including an erecting lens; erect final image"
+      }
+    ],
+    "answer": "B",
+    "solution": "A Galilean telescope uses a converging (convex) objective and a diverging (concave) eyepiece, producing a virtual, erect final image with a compact tube length ($L_\\infty = f_o - f_e$), though with a smaller field of view."
+  },
+  {
+    "id": "tel-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An astronomical telescope has a magnifying power of $8$ in normal adjustment and a distance of $54\\text{ cm}$ between the objective and eyepiece. What are the focal lengths of the eyepiece and objective, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$48\\text{ cm}$ and $6\\text{ cm}$"
+      },
+      {
+        "id": "B",
+        "text": "$6\\text{ cm}$ and $48\\text{ cm}$"
+      },
+      {
+        "id": "C",
+        "text": "$8\\text{ cm}$ and $64\\text{ cm}$"
+      },
+      {
+        "id": "D",
+        "text": "$64\\text{ cm}$ and $8\\text{ cm}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In normal adjustment, $|m_\\infty| = \\frac{f_o}{f_e} = 8 \\implies f_o = 8f_e$, and $L_\\infty = f_o + f_e = 54\\text{ cm}$. Substituting gives $9f_e = 54\\text{ cm}$, so $f_e = 6\\text{ cm}$ and $f_o = 48\\text{ cm}$."
+  },
+  {
+    "id": "tel-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A distant object subtends an angle of $2^\\circ$ at the unaided eye. When viewed through a telescope with $f_o = 60\\text{ cm}$ and $f_e = 5\\text{ cm}$ in normal adjustment, what angle does the image subtend at the eyepiece?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$16^\\circ$"
+      },
+      {
+        "id": "B",
+        "text": "$50^\\circ$"
+      },
+      {
+        "id": "C",
+        "text": "$24^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "$10^\\circ$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using the angular magnification relation $\\frac{\\beta}{\\alpha} = \\frac{f_o}{f_e}$, we get $\\frac{\\beta}{2^\\circ} = \\frac{60}{5} = 12$, which gives $\\beta = 24^\\circ$."
+  },
+  {
+    "id": "tel-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "You are given four convex lenses with focal lengths $f_1 > f_2 > f_3 > f_4$. Which pairs should you choose as objective ($o$) and eyepiece ($e$) to build a good telescope and a good compound microscope, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Telescope: $f_1(o), f_4(e)$; Microscope: $f_4(o), f_3(e)$"
+      },
+      {
+        "id": "B",
+        "text": "Telescope: $f_4(o), f_1(e)$; Microscope: $f_3(o), f_4(e)$"
+      },
+      {
+        "id": "C",
+        "text": "Telescope: $f_1(o), f_2(e)$; Microscope: $f_2(o), f_3(e)$"
+      },
+      {
+        "id": "D",
+        "text": "Telescope: $f_2(o), f_4(e)$; Microscope: $f_4(o), f_1(e)$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For a telescope, $|m_\\infty| = \\frac{f_o}{f_e}$ is maximized by choosing the largest focal length $f_1$ as the objective and the smallest focal length $f_4$ as the eyepiece. For a compound microscope, both focal lengths must be small with $f_e > f_o$, so we choose $f_4(o)$ and $f_3(e)$."
+  },
+  {
+    "id": "tel-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If a parrot sits on the objective lens of a large astronomical telescope while photographing the Moon, what is observed in the photograph?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A sharp silhouette of the parrot appears over the Moon"
+      },
+      {
+        "id": "B",
+        "text": "The portion of the Moon behind the parrot is completely missing"
+      },
+      {
+        "id": "C",
+        "text": "The parrot is not seen, and the intensity of the Moon's image is slightly reduced"
+      },
+      {
+        "id": "D",
+        "text": "The magnifying power of the telescope decreases in proportion to the blocked area"
+      }
+    ],
+    "answer": "C",
+    "solution": "Every part of a lens forms a complete image of a distant object. The parrot sitting on the objective is not focused at the image plane, so it is not seen; however, it blocks some incoming light, reducing the effective aperture and slightly reducing the image intensity."
+  }
+]

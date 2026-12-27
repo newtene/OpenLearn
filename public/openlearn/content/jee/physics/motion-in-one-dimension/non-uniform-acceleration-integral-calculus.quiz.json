@@ -1,0 +1,158 @@
+[
+  {
+    "id": "nua-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What physical quantity does the definite integral $\\int_{t_i}^{t_f} v(t)\\,dt$ represent for a particle moving along a straight line?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Total distance traveled between $t_i$ and $t_f$"
+      },
+      {
+        "id": "B",
+        "text": "Displacement $\\Delta x$ between $t_i$ and $t_f$"
+      },
+      {
+        "id": "C",
+        "text": "Average acceleration between $t_i$ and $t_f$"
+      },
+      {
+        "id": "D",
+        "text": "Instantaneous velocity at $t_f$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Integrating instantaneous velocity $v(t) = \\frac{dx}{dt}$ with respect to time over $[t_i, t_f]$ gives the net change in position, which is the displacement $\\Delta x = x_f - x_i$."
+  },
+  {
+    "id": "nua-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For a parabolic position-time graph $x(t) = at^2 + bt + c$ with $a < 0$, which statement is true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The parabola opens upward and has a minimum at $t = -\\frac{b}{2a}$."
+      },
+      {
+        "id": "B",
+        "text": "The parabola opens downward and has a maximum at $\\left(-\\frac{b}{2a}, -\\frac{D}{4a}\\right)$."
+      },
+      {
+        "id": "C",
+        "text": "The parabola opens downward and has a minimum at $\\left(-\\frac{b}{2a}, -\\frac{D}{4a}\\right)$."
+      },
+      {
+        "id": "D",
+        "text": "The parabola opens upward and has a maximum at $t = -\\frac{D}{4a}$."
+      }
+    ],
+    "answer": "B",
+    "solution": "When $a < 0$, the quadratic curve opens downward (like $x^2 = -ky$), so a maximum value exists at the vertex $\\left(-\\frac{b}{2a}, -\\frac{D}{4a}\\right)$, where $D = b^2 - 4ac$."
+  },
+  {
+    "id": "nua-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An object starts from rest at $t = 0$ and accelerates at $a(t) = 6t\\text{ m/s}^2$. What is its displacement during the first $2\\text{ s}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6\\text{ m}$"
+      },
+      {
+        "id": "B",
+        "text": "$8\\text{ m}$"
+      },
+      {
+        "id": "C",
+        "text": "$12\\text{ m}$"
+      },
+      {
+        "id": "D",
+        "text": "$24\\text{ m}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "First find velocity: $v(t) = \\int_0^t 6t\\,dt = 3t^2\\text{ m/s}$. Then integrate velocity to get displacement: $\\Delta x = \\int_0^2 3t^2\\,dt = \\left[t^3\\right]_0^2 = 8\\text{ m}$."
+  },
+  {
+    "id": "nua-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A particle has acceleration $a(t) = 3t^2 + 2t\\text{ m/s}^2$. If its velocity at $t = 0$ is $2\\text{ m/s}$, what is its velocity at $t = 2\\text{ s}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10\\text{ m/s}$"
+      },
+      {
+        "id": "B",
+        "text": "$12\\text{ m/s}$"
+      },
+      {
+        "id": "C",
+        "text": "$14\\text{ m/s}$"
+      },
+      {
+        "id": "D",
+        "text": "$16\\text{ m/s}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using $\\int_2^{v_f} dv = \\int_0^2 (3t^2 + 2t)\\,dt$, we get $v_f - 2 = \\left[t^3 + t^2\\right]_0^2 = (8 + 4) - 0 = 12$, so $v_f = 14\\text{ m/s}$."
+  },
+  {
+    "id": "nua-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A particle moves along the $x$-axis with acceleration $a(x) = 2x + 1\\text{ m/s}^2$. If its velocity at $x = 0$ is $2\\text{ m/s}$, what is its speed at $x = 2\\text{ m}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3\\text{ m/s}$"
+      },
+      {
+        "id": "B",
+        "text": "$4\\text{ m/s}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{12}\\text{ m/s}$"
+      },
+      {
+        "id": "D",
+        "text": "$6\\text{ m/s}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $a = v\\frac{dv}{dx}$, integrate $\\int_2^v v\\,dv = \\int_0^2 (2x + 1)\\,dx$. This gives $\\frac{v^2 - 4}{2} = \\left[x^2 + x\\right]_0^2 = 4 + 2 = 6$. Thus $v^2 - 4 = 12$, giving $v^2 = 16$ and speed $v = 4\\text{ m/s}$."
+  },
+  {
+    "id": "nua-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A particle moves with velocity-dependent acceleration $a(v) = -2v$ (in SI units), starting with velocity $v_0 = 10\\text{ m/s}$ at $t = 0$. Which expression gives $v(t)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$v(t) = 10 - 2t$"
+      },
+      {
+        "id": "B",
+        "text": "$v(t) = 10e^{-2t}$"
+      },
+      {
+        "id": "C",
+        "text": "$v(t) = 10e^{-t/2}$"
+      },
+      {
+        "id": "D",
+        "text": "$v(t) = \\frac{10}{1 + 2t}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Separate variables using $\\int_{10}^v \\frac{dv}{-2v} = \\int_0^t dt$. Integrating gives $-\\frac{1}{2}\\log_e\\left(\\frac{v}{10}\\right) = t$, so $\\log_e\\left(\\frac{v}{10}\\right) = -2t$ and $v(t) = 10e^{-2t}$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "mats-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $A = \\begin{bmatrix} -2 & -1 & 1 \\\\ -1 & 7 & 4 \\\\ 1 & -x & -3 \\end{bmatrix}$ is a symmetric matrix, what is the value of $x$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4$"
+      },
+      {
+        "id": "B",
+        "text": "$-4$"
+      },
+      {
+        "id": "C",
+        "text": "$1$"
+      },
+      {
+        "id": "D",
+        "text": "$-1$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $A$ is symmetric, $A = A^T$, which requires $a_{23} = a_{32}$. Comparing the $(2,3)$ and $(3,2)$ entries gives $4 = -x$, so $x = -4$."
+  },
+  {
+    "id": "mats-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following statements is **false**?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The main diagonal elements of a skew-symmetric matrix are all zero."
+      },
+      {
+        "id": "B",
+        "text": "The main diagonal elements of a symmetric matrix are all zero."
+      },
+      {
+        "id": "C",
+        "text": "For any square matrix $A$, $\\frac{1}{2}(A + A^T)$ is symmetric."
+      },
+      {
+        "id": "D",
+        "text": "For any square matrix $A$, $\\frac{1}{2}(A - A^T)$ is skew-symmetric."
+      }
+    ],
+    "answer": "B",
+    "solution": "For a symmetric matrix, $a_{ij} = a_{ji}$, which places no restriction on diagonal entries ($i = j$). Thus, diagonal elements of a symmetric matrix need not be zero."
+  },
+  {
+    "id": "mats-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the maximum number of distinct entries in a symmetric matrix of order $n$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{n(n - 1)}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$n^2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{n(n + 1)}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$n(n + 1)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "A symmetric matrix of order $n$ has $n$ independent diagonal entries and $\\frac{n(n - 1)}{2}$ independent upper-triangular entries (since lower-triangular entries mirror them). Total distinct entries $= n + \\frac{n(n - 1)}{2} = \\frac{n(n + 1)}{2}$."
+  },
+  {
+    "id": "mats-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The matrix $A = [a_{ij}]_{n \\times n}$ defined by $a_{ij} = i^2 - j^2$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Symmetric"
+      },
+      {
+        "id": "B",
+        "text": "Skew-symmetric"
+      },
+      {
+        "id": "C",
+        "text": "Diagonal"
+      },
+      {
+        "id": "D",
+        "text": "Identity"
+      }
+    ],
+    "answer": "B",
+    "solution": "For all $i, j$, $a_{ji} = j^2 - i^2 = -(i^2 - j^2) = -a_{ij}$, and $a_{ii} = 0$. Therefore, $A^T = -A$, so $A$ is skew-symmetric."
+  },
+  {
+    "id": "mats-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $A$ and $B$ are symmetric matrices of the same order, which of the following is always **skew-symmetric**?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$AB + BA$"
+      },
+      {
+        "id": "B",
+        "text": "$AB$"
+      },
+      {
+        "id": "C",
+        "text": "$AB - BA$"
+      },
+      {
+        "id": "D",
+        "text": "$A + B$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Taking the transpose of $AB - BA$ using $(AB)^T = B^T A^T$ and $A^T = A, B^T = B$: $(AB - BA)^T = B^T A^T - A^T B^T = BA - AB = -(AB - BA)$. Hence $AB - BA$ is skew-symmetric."
+  },
+  {
+    "id": "mats-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $p$ be an odd prime and $T_p = \\left\\{ A = \\begin{bmatrix} a & b \\\\ c & a \\end{bmatrix} : a, b, c \\in \\{0, 1, \\dots, p - 1\\} \\right\\}$. How many matrices $A \\in T_p$ are symmetric, skew-symmetric, or both, such that $\\det(A)$ is divisible by $p$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(p - 1)^2$"
+      },
+      {
+        "id": "B",
+        "text": "$2(p - 1)$"
+      },
+      {
+        "id": "C",
+        "text": "$(p - 1)^2 + 1$"
+      },
+      {
+        "id": "D",
+        "text": "$2p - 1$"
+      }
+    ],
+    "answer": "D",
+    "solution": "For $A$ to be symmetric, $b = c$. For $A$ to be skew-symmetric, $a = 0$ and $b + c = 0$, which forces $b = c = 0$ since $b, c \\ge 0$ (already included in $b = c$). Thus $\\det(A) = a^2 - b^2 = (a - b)(a + b)$ must be divisible by $p$. In $0 \\le a, b \\le p - 1$, $a + b = 0$ or $p$ gives $p$ pairs, and $a - b = 0$ gives $p$ pairs, with $(0, 0)$ counted twice. Total $= p + p - 1 = 2p - 1$."
+  }
+]

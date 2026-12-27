@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ampr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why are amides ($\\text{RCONH}_2$) the least reactive among carboxylic acid derivatives toward nucleophilic acyl substitution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Strong resonance donation from nitrogen and poor leaving ability of $\\text{H}_2\\text{N}^-$"
+      },
+      {
+        "id": "B",
+        "text": "Strong $-I$ effect of the $-\\text{NH}_2$ group that destabilizes the carbonyl"
+      },
+      {
+        "id": "C",
+        "text": "Absence of a carbonyl group in amides"
+      },
+      {
+        "id": "D",
+        "text": "High acidity of the $\\text{N}-\\text{H}$ protons"
+      }
+    ],
+    "answer": "A",
+    "solution": "The nitrogen lone pair delocalizes strongly into the carbonyl group, stabilizing the amide and giving the $\\text{C}-\\text{N}$ bond partial double-bond character. In addition, $\\text{H}_2\\text{N}^-$ is the strongest base among the leaving groups ($\\text{H}_2\\text{N}^- > \\text{RO}^- > \\text{RCOO}^- > \\text{Cl}^-$), making it the poorest leaving group."
+  },
+  {
+    "id": "ampr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which product is formed when ammonium acetate ($\\text{CH}_3\\text{COONH}_4$) is strongly heated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Methylamine ($\\text{CH}_3\\text{NH}_2$)"
+      },
+      {
+        "id": "B",
+        "text": "Acetonitrile ($\\text{CH}_3\\text{CN}$)"
+      },
+      {
+        "id": "C",
+        "text": "Acetamide ($\\text{CH}_3\\text{CONH}_2$)"
+      },
+      {
+        "id": "D",
+        "text": "Acetic anhydride ($(\\text{CH}_3\\text{CO})_2\\text{O}$)"
+      }
+    ],
+    "answer": "C",
+    "solution": "Heating ammonium acetate removes one molecule of water ($-\\text{H}_2\\text{O}$) to yield acetamide: $\\text{CH}_3\\text{COONH}_4 \\xrightarrow{\\Delta} \\text{CH}_3\\text{CONH}_2 + \\text{H}_2\\text{O}$."
+  },
+  {
+    "id": "ampr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When an acyl chloride ($\\text{RCOCl}$) reacts with a primary amine ($\\text{R}'\\text{NH}_2$) to form an amide, why is an excess of the amine used?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To oxidize the acyl chloride to an acid anhydride"
+      },
+      {
+        "id": "B",
+        "text": "To neutralize the $\\text{HCl}$ formed as a by-product"
+      },
+      {
+        "id": "C",
+        "text": "To dehydrate the amide into an alkyl cyanide"
+      },
+      {
+        "id": "D",
+        "text": "To hydrolyze the amide into a carboxylic acid"
+      }
+    ],
+    "answer": "B",
+    "solution": "The reaction of $\\text{RCOCl}$ with $\\text{R}'\\text{NH}_2$ produces $\\text{HCl}$, which would otherwise protonate the unreacted amine to form an unreactive ammonium salt. Excess amine neutralizes the $\\text{HCl}$ so the acylation can proceed to completion."
+  },
+  {
+    "id": "ampr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Treating benzamide ($\\text{C}_6\\text{H}_5\\text{CONH}_2$) with $\\text{PCl}_5$ or $\\text{P}_2\\text{O}_5$ gives which major organic product?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aniline ($\\text{C}_6\\text{H}_5\\text{NH}_2$)"
+      },
+      {
+        "id": "B",
+        "text": "Benzoyl chloride ($\\text{C}_6\\text{H}_5\\text{COCl}$)"
+      },
+      {
+        "id": "C",
+        "text": "Benzonitrile ($\\text{C}_6\\text{H}_5\\text{CN}$)"
+      },
+      {
+        "id": "D",
+        "text": "Benzoic acid ($\\text{C}_6\\text{H}_5\\text{COOH}$)"
+      }
+    ],
+    "answer": "C",
+    "solution": "Primary amides undergo dehydration when treated with $\\text{PCl}_5$, $\\text{PCl}_3$, $\\text{SOCl}_2$, or $\\text{P}_2\\text{O}_5$ to form alkyl or aryl cyanides (nitriles). Thus, $\\text{C}_6\\text{H}_5\\text{CONH}_2$ gives $\\text{C}_6\\text{H}_5\\text{CN}$."
+  },
+  {
+    "id": "ampr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the Hofmann bromamide degradation of $\\text{RCONH}_2$ using $\\text{Br}_2/\\text{OH}^-$, what is the correct sequence of intermediates?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Amide ion $\\rightarrow$ $N$-bromoamide $\\rightarrow$ acyl nitrene $\\rightarrow$ alkyl isocyanate"
+      },
+      {
+        "id": "B",
+        "text": "Acyl nitrene $\\rightarrow$ $N$-bromoamide $\\rightarrow$ alkyl isocyanate $\\rightarrow$ amide ion"
+      },
+      {
+        "id": "C",
+        "text": "Alkyl isocyanate $\\rightarrow$ acyl nitrene $\\rightarrow$ $N$-bromoamide $\\rightarrow$ carbamate"
+      },
+      {
+        "id": "D",
+        "text": "$N$-bromoamide $\\rightarrow$ alkyl cyanide $\\rightarrow$ acyl nitrene $\\rightarrow$ alkyl isocyanate"
+      }
+    ],
+    "answer": "A",
+    "solution": "$\\text{OH}^-$ first deprotonates the amide to form the amide ion ($\\text{RCONH}^-$), which attacks $\\text{Br}_2$ to give the $N$-bromoamide ($\\text{RCONHBr}$). A second deprotonation and $\\text{Br}^-$ elimination yield the acyl nitrene ($\\text{R}-\\text{CO}-\\text{N}$), which undergoes a Wolff-type rearrangement to the alkyl isocyanate ($\\text{R}-\\text{N}=\\text{C}=\\text{O}$)."
+  },
+  {
+    "id": "ampr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What happens when the alkyl isocyanate intermediate ($\\text{R}-\\text{N}=\\text{C}=\\text{O}$) formed during Hofmann bromamide degradation reacts with an alcohol ($\\text{R}'\\text{OH}$) instead of water?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It forms an ester ($\\text{RCOOR}'$) and $\\text{NH}_3$"
+      },
+      {
+        "id": "B",
+        "text": "It forms a carbamate ($\\text{R}-\\text{NH}-\\text{CO}-\\text{OR}'$)"
+      },
+      {
+        "id": "C",
+        "text": "It forms a secondary amine ($\\text{RNHR}'$) and $\\text{CO}_2$"
+      },
+      {
+        "id": "D",
+        "text": "It reverts to the starting amide ($\\text{RCONH}_2$)"
+      }
+    ],
+    "answer": "B",
+    "solution": "While hydrolysis of $\\text{R}-\\text{N}=\\text{C}=\\text{O}$ with $\\text{H}_2\\text{O}$ yields $\\text{RNH}_2 + \\text{CO}_2$, alcoholysis with $\\text{R}'\\text{OH}$ adds the alcohol across the $\\text{C}=\\text{N}$ bond to form a stable carbamate, $\\text{R}-\\text{NH}-\\text{CO}-\\text{OR}'$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "m2d-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is an example of 2D motion, and which scalar quantity links its $x$ and $y$ components?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fish in an aquarium; distance"
+      },
+      {
+        "id": "B",
+        "text": "Carrom coin on a board; time"
+      },
+      {
+        "id": "C",
+        "text": "Carrom coin on a board; speed"
+      },
+      {
+        "id": "D",
+        "text": "Fish in an aquarium; time"
+      }
+    ],
+    "answer": "B",
+    "solution": "A carrom coin is restricted to a flat plane (2D motion), whereas a fish in an aquarium moves in 3D space. Time is the only scalar parameter common to both the $x$ and $y$ components of 2D motion."
+  },
+  {
+    "id": "m2d-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A particle is located at point $P(5, -12)\\text{ m}$ in the $x$-$y$ plane. What is the magnitude of its position vector $\\vec{r}$ from the origin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$7\\text{ m}$"
+      },
+      {
+        "id": "B",
+        "text": "$13\\text{ m}$"
+      },
+      {
+        "id": "C",
+        "text": "$17\\text{ m}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sqrt{119}\\text{ m}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The position vector is $\\vec{r} = 5\\hat{i} - 12\\hat{j}\\text{ m}$. Its magnitude is $$|\\vec{r}| = \\sqrt{5^2 + (-12)^2} = \\sqrt{25 + 144} = \\sqrt{169} = 13\\text{ m}.$$"
+  },
+  {
+    "id": "m2d-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A particle has initial velocity $\\vec{u} = 4\\hat{i} + 2\\hat{j}\\text{ m/s}$ and constant acceleration $\\vec{a} = 2\\hat{i} - 4\\hat{j}\\text{ m/s}^2$. What is its speed at $t = 2\\text{ s}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10\\text{ m/s}$"
+      },
+      {
+        "id": "B",
+        "text": "$14\\text{ m/s}$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\text{ m/s}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sqrt{28}\\text{ m/s}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $v_x = u_x + a_x t$ and $v_y = u_y + a_y t$ at $t = 2\\text{ s}$: $v_x = 4 + 2(2) = 8\\text{ m/s}$ and $v_y = 2 + (-4)(2) = -6\\text{ m/s}$. The speed is $$|\\vec{v}| = \\sqrt{8^2 + (-6)^2} = \\sqrt{64 + 36} = 10\\text{ m/s}.$$"
+  },
+  {
+    "id": "m2d-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "According to Galileo's statement on 2D motion, if a particle moves with initial velocity $\\vec{u} = 6\\hat{i} + 8\\hat{j}\\text{ m/s}$ and constant acceleration $\\vec{a} = -10\\hat{j}\\text{ m/s}^2$, how does $v_x$ behave over time?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It decreases linearly at $10\\text{ m/s}^2$"
+      },
+      {
+        "id": "B",
+        "text": "It remains constant at $6\\text{ m/s}$"
+      },
+      {
+        "id": "C",
+        "text": "It becomes zero when $v_y = 0$"
+      },
+      {
+        "id": "D",
+        "text": "It increases as $v_y$ decreases"
+      }
+    ],
+    "answer": "B",
+    "solution": "Two perpendicular directions of motion are independent. Since the acceleration $\\vec{a} = -10\\hat{j}\\text{ m/s}^2$ is purely along the $y$-axis ($a_x = 0$), it has zero effect on $v_x$, so $v_x$ remains constant at $6\\text{ m/s}$."
+  },
+  {
+    "id": "m2d-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The position vector of a particle is given by $\\vec{r} = 3t\\hat{i} + (12t - 3t^2)\\hat{j}\\text{ m}$. What is the velocity vector $\\vec{v}$ when the particle returns to $y = 0$ (after $t = 0$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3\\hat{i} + 12\\hat{j}\\text{ m/s}$"
+      },
+      {
+        "id": "B",
+        "text": "$3\\hat{i} - 12\\hat{j}\\text{ m/s}$"
+      },
+      {
+        "id": "C",
+        "text": "$3\\hat{i} - 6\\hat{j}\\text{ m/s}$"
+      },
+      {
+        "id": "D",
+        "text": "$12\\hat{i} - 12\\hat{j}\\text{ m/s}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Setting $y = 12t - 3t^2 = 0$ gives $3t(4 - t) = 0$, so the particle returns to $y = 0$ at $t = 4\\text{ s}$. Differentiating $\\vec{r}$ gives $v_x = \\frac{dx}{dt} = 3\\text{ m/s}$ and $v_y = \\frac{dy}{dt} = 12 - 6t\\text{ m/s}$. At $t = 4\\text{ s}$, $v_y = 12 - 24 = -12\\text{ m/s}$, so $\\vec{v} = 3\\hat{i} - 12\\hat{j}\\text{ m/s}$."
+  },
+  {
+    "id": "m2d-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A particle is at $P(1, -2, 3)\\text{ m}$ at $t = 0$. It moves with initial velocity $\\vec{u} = 2\\hat{i} + 3\\hat{j}\\text{ m/s}$ and uniform acceleration $\\vec{a} = (2\\hat{i} - 2\\hat{j})\\text{ m/s}^2$. What is the magnitude of its displacement from $t = 0$ to $t = 2\\text{ s}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10\\text{ m}$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\sqrt{17}\\text{ m}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{110}\\text{ m}$"
+      },
+      {
+        "id": "D",
+        "text": "$4\\sqrt{5}\\text{ m}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Displacement depends only on $\\vec{u}$, $\\vec{a}$, and $t$: $\\Delta x = u_x t + \\frac{1}{2}a_x t^2 = 2(2) + \\frac{1}{2}(2)(2^2) = 8\\text{ m}$, and $\\Delta y = u_y t + \\frac{1}{2}a_y t^2 = 3(2) + \\frac{1}{2}(-2)(2^2) = 2\\text{ m}$. Thus $\\Delta\\vec{s} = 8\\hat{i} + 2\\hat{j}\\text{ m}$, and its magnitude is $$|\\Delta\\vec{s}| = \\sqrt{8^2 + 2^2} = \\sqrt{68} = 2\\sqrt{17}\\text{ m}.$$"
+  }
+]

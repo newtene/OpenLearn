@@ -1,0 +1,158 @@
+[
+  {
+    "id": "faj-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to Fajan's rules, which combination of ion sizes produces the greatest partial covalent character in an ionic bond?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Large cation and small anion"
+      },
+      {
+        "id": "B",
+        "text": "Small cation and large anion"
+      },
+      {
+        "id": "C",
+        "text": "Large cation and large anion"
+      },
+      {
+        "id": "D",
+        "text": "Small cation and small anion"
+      }
+    ],
+    "answer": "B",
+    "solution": "A small cation has high polarisation power (high ionic potential $\\phi$), and a large anion has high polarisability (its outer electron cloud is easily distorted). Together, they maximize polarisation and partial covalent character."
+  },
+  {
+    "id": "faj-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following chlorides has the highest covalent character?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{BaCl}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CaCl}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{MgCl}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{BeCl}_2$"
+      }
+    ],
+    "answer": "D",
+    "solution": "All four cations carry a $+2$ charge, and cation size increases down Group 2 ($\\text{Be}^{2+} < \\text{Mg}^{2+} < \\text{Ca}^{2+} < \\text{Ba}^{2+}$). Since $\\text{Be}^{2+}$ is the smallest, it has the highest ionic potential and polarising power, giving $\\text{BeCl}_2$ the greatest covalent character."
+  },
+  {
+    "id": "faj-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why does $\\text{CuCl}$ (melting point $442^\\circ\\text{C}$) have a significantly lower melting point and higher covalent character than $\\text{NaCl}$ (melting point $800^\\circ\\text{C}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Cu}^+$ has a higher positive charge than $\\text{Na}^+$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Cu}^+$ has a pseudo-inert gas configuration ($ns^2 p^6 d^{10}$) with higher $Z_{\\text{eff}}$ than $\\text{Na}^+$ ($ns^2 p^6$)"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Cl}^-$ is larger in $\\text{CuCl}$ than in $\\text{NaCl}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Na}^+$ has 18 electrons in its outermost shell"
+      }
+    ],
+    "answer": "B",
+    "solution": "Both $\\text{Cu}^+$ and $\\text{Na}^+$ have a $+1$ charge, but $\\text{Cu}^+$ has a pseudo-inert gas configuration ($2, 8, 18$, $ns^2 p^6 d^{10}$) whereas $\\text{Na}^+$ has an inert gas configuration ($2, 8$, $ns^2 p^6$). Because $Z_{\\text{eff}}$ of $ns^2 p^6 < Z_{\\text{eff}}$ of $ns^2 p^6 d^{10}$, $\\text{Cu}^+$ has greater polarising power, making $\\text{CuCl}$ more covalent with a lower melting point."
+  },
+  {
+    "id": "faj-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following gives the correct decreasing order of solubility of mercury(II) halides in a polar solvent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{HgI}_2 > \\text{HgBr}_2 > \\text{HgCl}_2 > \\text{HgF}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{HgF}_2 > \\text{HgCl}_2 > \\text{HgBr}_2 > \\text{HgI}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{HgCl}_2 > \\text{HgF}_2 > \\text{HgBr}_2 > \\text{HgI}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{HgF}_2 > \\text{HgI}_2 > \\text{HgCl}_2 > \\text{HgBr}_2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "As the halide anion size increases from $\\text{F}^-$ to $\\text{I}^-$, polarisability and covalent character increase. Since increasing covalent character decreases solubility in polar solvents, the solubility order is $\\text{HgF}_2 > \\text{HgCl}_2 > \\text{HgBr}_2 > \\text{HgI}_2$."
+  },
+  {
+    "id": "faj-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the fused state, the electrical conductance of $\\text{LiCl}$, $\\text{NaCl}$, $\\text{MgCl}_2$, and $\\text{BeCl}_2$ is $166$, $133$, $29$, and $0.086\\ \\text{ohm}^{-1}\\ \\text{cm}^2$, respectively. Which statement best explains why $\\text{BeCl}_2$ has the lowest conductance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Be}^{2+}$ has the largest ionic radius, which slows down ion movement"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{BeCl}_2$ has the lowest cation charge among the four compounds"
+      },
+      {
+        "id": "C",
+        "text": "High ionic potential of $\\text{Be}^{2+}$ causes strong polarisation of $\\text{Cl}^-$, giving high covalent character and low tendency to ionise"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Be}^{2+}$ has a pseudo-inert gas configuration ($ns^2 p^6 d^{10}$), unlike $\\text{Mg}^{2+}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "$\\text{Be}^{2+}$ has a $+2$ charge and a very small radius, giving it a very high ionic potential ($\\phi = \\frac{\\text{charge}}{\\text{size}}$). This strongly polarises $\\text{Cl}^-$, making $\\text{BeCl}_2$ predominantly covalent so it ionises poorly in the fused state and exhibits very low electrical conductance ($0.086\\ \\text{ohm}^{-1}\\ \\text{cm}^2$)."
+  },
+  {
+    "id": "faj-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which pair correctly matches a colourless metal chloride with its coloured metal iodide resulting from increased anion polarisation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{HgCl}_2$ (colourless) and $\\text{HgI}_2$ (yellow)"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{AgCl}$ (colourless) and $\\text{AgI}$ (red)"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{PbCl}_2$ (colourless) and $\\text{PbI}_2$ (dark yellow)"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{SnCl}_4$ (colourless) and $\\text{SnI}_4$ (dark yellow)"
+      }
+    ],
+    "answer": "C",
+    "solution": "As polarisation increases from chloride to iodide, the colour of these metal halides intensifies: $\\text{HgCl}_2$, $\\text{AgCl}$, $\\text{SnCl}_4$, and $\\text{PbCl}_2$ are colourless, whereas $\\text{HgI}_2$ is red, $\\text{AgI}$ is yellow, $\\text{SnI}_4$ is red, and $\\text{PbI}_2$ is dark yellow."
+  }
+]

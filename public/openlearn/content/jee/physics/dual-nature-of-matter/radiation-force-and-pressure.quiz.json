@@ -1,0 +1,158 @@
+[
+  {
+    "id": "rad-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A parallel beam of light of total power $P_{\\text{beam}}$ is incident normally on a perfectly absorbing flat plate ($a = 1, r = 0$). What is the magnitude of the force exerted by the light beam on the plate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{P_{\\text{beam}}}{c}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2P_{\\text{beam}}}{c}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{P_{\\text{beam}}}{2c}$"
+      },
+      {
+        "id": "D",
+        "text": "$P_{\\text{beam}} c$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For normal incidence on a perfectly absorbing surface ($a = 1, r = 0$), the force is $F = \\frac{IA}{c}$. Since the power of the beam is $P_{\\text{beam}} = IA$, we have $F = \\frac{P_{\\text{beam}}}{c}$."
+  },
+  {
+    "id": "rad-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A monochromatic light beam of intensity $I$ falls normally on two surfaces of equal area: Surface X is perfectly reflecting ($r = 1, a = 0$) and Surface Y is perfectly absorbing ($a = 1, r = 0$). What is the ratio of the radiation pressure on Surface X to that on Surface Y?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1 : 2$"
+      },
+      {
+        "id": "B",
+        "text": "$1 : 1$"
+      },
+      {
+        "id": "C",
+        "text": "$2 : 1$"
+      },
+      {
+        "id": "D",
+        "text": "$4 : 1$"
+      }
+    ],
+    "answer": "C",
+    "solution": "At normal incidence, radiation pressure is $P = \\frac{I}{c}(1 + r)$. For Surface X ($r = 1$), $P_X = \\frac{2I}{c}$. For Surface Y ($r = 0$), $P_Y = \\frac{I}{c}$. Therefore, $P_X : P_Y = 2 : 1$."
+  },
+  {
+    "id": "rad-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A flat plate of mass $20\\text{ g}$ is kept in equilibrium in air by a light beam incident normally on it from below. If the plate is perfectly reflecting ($r = 1, a = 0$), what is the required power of the light beam? (Take $g = 10\\text{ m/s}^2$ and $c = 3.0 \\times 10^8\\text{ m/s}$.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.5 \\times 10^7\\text{ W}$"
+      },
+      {
+        "id": "B",
+        "text": "$3.0 \\times 10^7\\text{ W}$"
+      },
+      {
+        "id": "C",
+        "text": "$6.0 \\times 10^7\\text{ W}$"
+      },
+      {
+        "id": "D",
+        "text": "$1.2 \\times 10^8\\text{ W}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The downward gravitational force is $mg = (20 \\times 10^{-3}\\text{ kg})(10\\text{ m/s}^2) = 0.2\\text{ N}$. For a perfectly reflecting plate at normal incidence, $F = \\frac{2IA}{c} = \\frac{2P_{\\text{beam}}}{c}$. Equating forces gives $\\frac{2P_{\\text{beam}}}{3.0 \\times 10^8} = 0.2 \\implies P_{\\text{beam}} = 3.0 \\times 10^7\\text{ W}$."
+  },
+  {
+    "id": "rad-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A light beam of intensity $I$ is incident on a perfectly absorbing surface ($a = 1, r = 0$) at an angle $\\theta = 45^\\circ$ to the normal. What is the radiation pressure on the surface?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{I}{c}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{I}{\\sqrt{2}c}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{I}{2c}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2I}{c}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For a perfectly absorbing surface at oblique incidence $\\theta$, the radiation pressure is $P = \\frac{I}{c}\\cos^2\\theta$. Substituting $\\theta = 45^\\circ$ gives $\\cos^2 45^\\circ = \\frac{1}{2}$, so $P = \\frac{I}{2c}$."
+  },
+  {
+    "id": "rad-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A photon of wavelength $\\lambda$ strikes a perfectly reflecting mirror ($r = 1, a = 0$) at an angle $\\theta$ to the normal and reflects elastically. What is the magnitude of the change in momentum $\\Delta p$ of the photon?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{h}{\\lambda}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2h}{\\lambda}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2h}{\\lambda}\\sin\\theta$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2h}{\\lambda}\\cos\\theta$"
+      }
+    ],
+    "answer": "D",
+    "solution": "The tangential momentum component $\\frac{h}{\\lambda}\\sin\\theta$ remains unchanged upon reflection. The normal momentum component reverses from $\\frac{h}{\\lambda}\\cos\\theta$ toward the surface to $\\frac{h}{\\lambda}\\cos\\theta$ away from the surface, giving a net change of $\\Delta p = \\frac{2h}{\\lambda}\\cos\\theta$ normal to the surface."
+  },
+  {
+    "id": "rad-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A light beam of intensity $I$ is incident at an angle $\\theta = 60^\\circ$ to the normal on a flat surface with reflection coefficient $r = 0.4$ and no transmission ($a + r = 1$). What is the radiation pressure $P$ on the surface?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{0.35 I}{c}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{0.70 I}{c}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{0.15 I}{c}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1.40 I}{c}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For oblique incidence on a partially reflecting surface with no transmission, the radiation pressure is $P = \\frac{I\\cos^2\\theta}{c}(1 + r)$. With $\\theta = 60^\\circ$, $\\cos^2 60^\\circ = \\frac{1}{4} = 0.25$. Substituting $r = 0.4$ gives $P = \\frac{I}{c}(0.25)(1 + 0.4) = \\frac{0.35 I}{c}$."
+  }
+]

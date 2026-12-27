@@ -1,0 +1,158 @@
+[
+  {
+    "id": "coa-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to the Hardy-Schulze rule, the coagulating power of a flocculating ion is directly proportional to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The square of its valency ($z^2$)"
+      },
+      {
+        "id": "B",
+        "text": "The fourth power of its valency ($z^4$)"
+      },
+      {
+        "id": "C",
+        "text": "Its molar mass"
+      },
+      {
+        "id": "D",
+        "text": "Its flocculation value"
+      }
+    ],
+    "answer": "B",
+    "solution": "The Hardy-Schulze rule states that the coagulating power of an electrolyte is directly proportional to the fourth power of the valency ($z^4$) of the oppositely charged ion causing coagulation."
+  },
+  {
+    "id": "coa-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following protective colloids has the highest protective power?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Starch (gold number $25 - 50$)"
+      },
+      {
+        "id": "B",
+        "text": "Gum tragacanth (gold number $2$)"
+      },
+      {
+        "id": "C",
+        "text": "Gum arabic (gold number $0.15$)"
+      },
+      {
+        "id": "D",
+        "text": "Gelatin (gold number $0.005 - 0.01$)"
+      }
+    ],
+    "answer": "D",
+    "solution": "Protective power is inversely proportional to the gold number: smaller the gold number, higher the protective power. Gelatin has the smallest gold number ($0.005 - 0.01$), so it has the highest protective power."
+  },
+  {
+    "id": "coa-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which electrolyte will have the lowest flocculation value (highest coagulating power) for a positively charged $\\text{Fe(OH)}_3$ sol?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{KCl}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{AlCl}_3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{K}_2\\text{SO}_4$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{K}_4[\\text{Fe(CN)}_6]$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Because $\\text{Fe(OH)}_3$ sol is positively charged, the anions act as the flocculating ions. $\\text{K}_4[\\text{Fe(CN)}_6]$ provides the tetravalent anion $[\\text{Fe(CN)}_6]^{4-}$ ($z = 4$), which has higher coagulating power than $\\text{SO}_4^{2-}$ ($z = 2$) or $\\text{Cl}^-$ ($z = 1$), giving it the lowest flocculation value ($0.085\\text{ mmol/L}$)."
+  },
+  {
+    "id": "coa-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Salting out of a lyophilic (hydrophilic) sol at high electrolyte concentrations occurs primarily because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The added ions become solvated and remove the adsorbed water layer from the dispersed particles"
+      },
+      {
+        "id": "B",
+        "text": "The hydrophilic colloid reacts chemically to form an insoluble salt"
+      },
+      {
+        "id": "C",
+        "text": "Continuous dialysis removes all trace electrolytes from the sol"
+      },
+      {
+        "id": "D",
+        "text": "The protective colloid converts the sol from reversible to irreversible"
+      }
+    ],
+    "answer": "A",
+    "solution": "Lyophilic colloids are stabilised by an envelope of solvent (hydration). Adding high concentrations of certain ions causes salting out because the ions tend to become solvated, removing the adsorbed water from the dispersed particles."
+  },
+  {
+    "id": "coa-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What minimum mass of hemoglobin (gold number $= 0.03$) is required to just prevent the precipitation of $50\\text{ mL}$ of a standard gold sol upon adding $5\\text{ mL}$ of $10\\%$ $\\text{NaCl}$ solution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.03\\text{ mg}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.15\\text{ mg}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.30\\text{ mg}$"
+      },
+      {
+        "id": "D",
+        "text": "$1.50\\text{ mg}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By Zsigmondy's definition, the gold number ($0.03\\text{ mg}$) is the mass of protective colloid needed for $10\\text{ mL}$ of gold sol with $1\\text{ mL}$ of $10\\%$ $\\text{NaCl}$. Here both volumes are scaled by a factor of $\\frac{50\\text{ mL}}{10\\text{ mL}} = 5$, so the required mass is $0.03\\text{ mg} \\times 5 = 0.15\\text{ mg}$."
+  },
+  {
+    "id": "coa-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly describes the modern (mutual adsorption) view of colloidal protection and its effect on a hydrophobic sol?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only protective colloid particles can adsorb onto hydrophobic particles, and the sol remains irreversible"
+      },
+      {
+        "id": "B",
+        "text": "Whichever particles are smaller (protective or hydrophobic) adsorb onto the bigger particles, converting an irreversible hydrophobic colloid into a reversible one"
+      },
+      {
+        "id": "C",
+        "text": "Protection works by increasing the zeta potential through addition of $0.16\\text{ g equivalent}$ of $\\text{KCl}$"
+      },
+      {
+        "id": "D",
+        "text": "Protective colloids must have a gold number greater than $25$ to prevent electrolyte coagulation"
+      }
+    ],
+    "answer": "B",
+    "solution": "According to the mutual adsorption view, it is immaterial which colloid is adsorbed on which the smaller particles (whether protective or hydrophobic) adsorb onto the bigger particles. Furthermore, adding a protective colloid converts an irreversible hydrophobic colloid into a reversible one that can be dried and peptised by shaking with water."
+  }
+]

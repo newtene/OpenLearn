@@ -1,0 +1,158 @@
+[
+  {
+    "id": "sub-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Evaluate $\\int \\frac{\\ln(x^2)}{x}\\,dx$ for $x \\neq 0$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{(\\ln(x^2))^2}{4} + C$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{(\\ln(x^2))^2}{2} + C$"
+      },
+      {
+        "id": "C",
+        "text": "$(\\ln(x^2))^2 + C$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2}{x^2} + C$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Put $t = \\ln(x^2)$. Differentiating gives $\\frac{2}{x}\\,dx = dt \\implies \\frac{dx}{x} = \\frac{dt}{2}$. Thus $\\int \\frac{t}{2}\\,dt = \\frac{t^2}{4} + C = \\frac{(\\ln(x^2))^2}{4} + C$."
+  },
+  {
+    "id": "sub-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Evaluate $\\int \\frac{\\sin(\\tan^{-1} x)}{1 + x^2}\\,dx$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\cos(\\tan^{-1} x) + C$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\cos(\\tan^{-1} x) + C$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sin(\\tan^{-1} x) + C$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\sin(\\tan^{-1} x) + C$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Put $t = \\tan^{-1} x$, so $\\frac{dx}{1+x^2} = dt$. The integral becomes $\\int \\sin t\\,dt = -\\cos t + C = -\\cos(\\tan^{-1} x) + C$."
+  },
+  {
+    "id": "sub-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Evaluate $\\int \\frac{\\sqrt{\\tan x}}{\\sin 2x}\\,dx$ on an interval where $\\tan x > 0$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\sqrt{\\tan x} + C$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{2}\\sqrt{\\tan x} + C$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{\\tan x} + C$"
+      },
+      {
+        "id": "D",
+        "text": "$\\tan^{3/2} x + C$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using $\\sin 2x = \\frac{2\\tan x}{1+\\tan^2 x} = \\frac{2\\tan x}{\\sec^2 x}$, the integral becomes $\\frac{1}{2}\\int \\frac{\\sec^2 x}{\\sqrt{\\tan x}}\\,dx$. Put $t = \\tan x \\implies \\sec^2 x\\,dx = dt$. Then $\\frac{1}{2}\\int t^{-1/2}\\,dt = \\sqrt{t} + C = \\sqrt{\\tan x} + C$."
+  },
+  {
+    "id": "sub-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Evaluate $\\int \\frac{e^{2x}(1 + 2x)}{\\sin(x e^{2x})}\\,dx$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\ln\\left|\\tan\\left(\\frac{x e^{2x}}{2}\\right)\\right| + C$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\ln\\left|\\cos(x e^{2x})\\right| + C$"
+      },
+      {
+        "id": "C",
+        "text": "$\\ln\\left|\\sec(x e^{2x}) + \\tan(x e^{2x})\\right| + C$"
+      },
+      {
+        "id": "D",
+        "text": "$\\ln\\left|\\tan(x e^{2x})\\right| + C$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Put $t = x e^{2x}$. Differentiating via the product rule gives $dt = e^{2x}(1 + 2x)\\,dx$. The integral reduces to $\\int \\frac{dt}{\\sin t} = \\int \\operatorname{cosec} t\\,dt = \\ln\\left|\\tan\\frac{t}{2}\\right| + C = \\ln\\left|\\tan\\left(\\frac{x e^{2x}}{2}\\right)\\right| + C$."
+  },
+  {
+    "id": "sub-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Evaluate $\\int \\frac{x^2 - 1}{(x^4 + 3x^2 + 1)\\tan^{-1}\\left(x + \\frac{1}{x}\\right)}\\,dx$ for $x \\neq 0$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\ln\\left|x + \\frac{1}{x}\\right| + C$"
+      },
+      {
+        "id": "B",
+        "text": "$\\tan^{-1}\\left(x + \\frac{1}{x}\\right) + C$"
+      },
+      {
+        "id": "C",
+        "text": "$\\ln\\left|\\tan^{-1}\\left(x + \\frac{1}{x}\\right)\\right| + C$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{2}\\left(\\tan^{-1}\\left(x + \\frac{1}{x}\\right)\\right)^2 + C$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Divide numerator and denominator by $x^2$ to get $\\int \\frac{(1 - 1/x^2)\\,dx}{[(x + 1/x)^2 + 1]\\tan^{-1}(x + 1/x)}$. Put $t = x + \\frac{1}{x} \\implies dt = (1 - 1/x^2)\\,dx$, giving $\\int \\frac{dt}{(t^2+1)\\tan^{-1} t}$. Next put $u = \\tan^{-1} t \\implies du = \\frac{dt}{t^2+1}$, yielding $\\int \\frac{du}{u} = \\ln|u| + C = \\ln\\left|\\tan^{-1}\\left(x + \\frac{1}{x}\\right)\\right| + C$."
+  },
+  {
+    "id": "sub-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Evaluate $\\int \\frac{dx}{\\sin(x + 5)\\sin(x + 8)}$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{\\sin 3}\\ln\\left|\\frac{\\sin(x+8)}{\\sin(x+5)}\\right| + C$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{\\sin 3}\\ln\\left|\\frac{\\sin(x+5)}{\\sin(x+8)}\\right| + C$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{\\cos 3}\\ln\\left|\\frac{\\sin(x+5)}{\\sin(x+8)}\\right| + C$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{\\sin 3}\\big(\\cot(x+5) - \\cot(x+8)\\big) + C$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Multiply and divide by $\\sin(8 - 5) = \\sin 3$ and write $\\sin 3 = \\sin((x+8) - (x+5))$. Expanding gives $\\frac{1}{\\sin 3}\\int (\\cot(x+5) - \\cot(x+8))\\,dx = \\frac{1}{\\sin 3}\\ln\\left|\\frac{\\sin(x+5)}{\\sin(x+8)}\\right| + C$."
+  }
+]

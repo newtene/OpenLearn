@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ohms-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the microscopic derivation of Ohm's Law, the electrical conductivity $\\sigma$ of a metallic conductor is given by which expression?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sigma = \\frac{ne^2\\tau}{m}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sigma = \\frac{m}{ne^2\\tau}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sigma = \\frac{ne\\tau}{m}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sigma = \\frac{nAe^2\\tau}{m\\ell}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "From $J = nev_d$ and $v_d = \\frac{eE\\tau}{m}$, we obtain $J = \\left(\\frac{ne^2\\tau}{m}\\right)E = \\sigma E$, so conductivity is $\\sigma = \\frac{ne^2\\tau}{m}$."
+  },
+  {
+    "id": "ohms-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When the temperature $T$ of a metallic conductor increases, how do the average relaxation time $\\tau$ and conductivity $\\sigma$ change?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\tau$ increases and $\\sigma$ increases"
+      },
+      {
+        "id": "B",
+        "text": "$\\tau$ decreases and $\\sigma$ decreases"
+      },
+      {
+        "id": "C",
+        "text": "$\\tau$ decreases and $\\sigma$ increases"
+      },
+      {
+        "id": "D",
+        "text": "$\\tau$ remains constant and $\\sigma$ decreases"
+      }
+    ],
+    "answer": "B",
+    "solution": "As temperature increases, the collision frequency of free electrons increases, which reduces the average relaxation time $\\tau$. Since $\\sigma = \\frac{ne^2\\tau}{m}$, a decrease in $\\tau$ causes $\\sigma$ to decrease."
+  },
+  {
+    "id": "ohms-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A steady current flows through a metallic conductor of non-uniform cross-sectional area with $A_1 > A_2$. Which set of relations correctly compares the current $i$, current density $J$, and drift velocity $v_d$ at sections $1$ and $2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$i_1 > i_2$, $J_1 = J_2$, $v_{d1} < v_{d2}$"
+      },
+      {
+        "id": "B",
+        "text": "$i_1 = i_2$, $J_1 > J_2$, $v_{d1} > v_{d2}$"
+      },
+      {
+        "id": "C",
+        "text": "$i_1 = i_2$, $J_1 < J_2$, $v_{d1} < v_{d2}$"
+      },
+      {
+        "id": "D",
+        "text": "$i_1 < i_2$, $J_1 < J_2$, $v_{d1} = v_{d2}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In steady state, the same charge flows through every cross-section per unit time, so $i_1 = i_2$. Since $J = \\frac{i}{A}$ and $A_1 > A_2$, we get $J_1 < J_2$. Finally, because $v_d = \\frac{J}{ne}$ with constant $n$ and $e$, $v_{d1} < v_{d2}$."
+  },
+  {
+    "id": "ohms-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following is a correct limitation of Ohm's Law exhibited by Gallium Arsenide ($\\text{GaAs}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "There is more than one value of voltage $V$ for the same current $I$"
+      },
+      {
+        "id": "B",
+        "text": "Its resistance is strictly zero below a critical temperature"
+      },
+      {
+        "id": "C",
+        "text": "Its $V$-$I$ graph is a straight line passing through the origin at all voltages"
+      },
+      {
+        "id": "D",
+        "text": "Its conductivity increases linearly with temperature"
+      }
+    ],
+    "answer": "A",
+    "solution": "In $\\text{GaAs}$, the $I$-$V$ characteristic has a non-linear region followed by a negative resistance region, so the relation between $V$ and $I$ is not unique there is more than one value of $V$ for the same current $I$."
+  },
+  {
+    "id": "ohms-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two wires of the same radius $r$ but different materials are connected in series. If the charge carrier densities in the two wires are in the ratio $n_1 : n_2 = 1 : 4$, what is the ratio of the drift velocities $v_{d1} : v_{d2}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1 : 4$"
+      },
+      {
+        "id": "B",
+        "text": "$4 : 1$"
+      },
+      {
+        "id": "C",
+        "text": "$1 : 2$"
+      },
+      {
+        "id": "D",
+        "text": "$2 : 1$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In series, both wires carry the same current $I$, and both have the same cross-sectional area $A = \\pi r^2$. From $I = neAv_d$, we have $v_d \\propto \\frac{1}{n}$. Thus, $\\frac{v_{d1}}{v_{d2}} = \\frac{n_2}{n_1} = \\frac{4}{1}$."
+  },
+  {
+    "id": "ohms-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For a non-ohmic device, the $I$-$V$ curve (with $I$ on the vertical axis and $V$ on the horizontal axis) has points $a$, $b$, and $c$ where the slope $\\frac{dI}{dV}$ is smallest at $a$ and largest at $c$. At which point is the dynamic resistance maximum?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Point $c$"
+      },
+      {
+        "id": "B",
+        "text": "Point $b$"
+      },
+      {
+        "id": "C",
+        "text": "Point $a$"
+      },
+      {
+        "id": "D",
+        "text": "Same at all three points"
+      }
+    ],
+    "answer": "C",
+    "solution": "Dynamic resistance is defined as $R = \\frac{dV}{dI} = \\frac{1}{dI/dV} = \\frac{1}{\\text{slope}}$. Since the slope of the $I$-$V$ curve is minimum at point $a$, the dynamic resistance is maximum at point $a$."
+  }
+]

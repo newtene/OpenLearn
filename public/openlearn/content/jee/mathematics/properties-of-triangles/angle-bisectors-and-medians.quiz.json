@@ -1,0 +1,158 @@
+[
+  {
+    "id": "abm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In $\\triangle ABC$, $a = 14$, $b = 10$, and $c = 11$. If the internal angle bisector of $\\angle A$ meets $BC$ at $D$, what is the length of $BD$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{22}{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{20}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$7$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{154}{15}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The internal angle bisector from $A$ divides $BC$ in the ratio $BD/CD = c/b$, giving $BD = \\frac{ac}{b+c} = \\frac{14 \\times 11}{10 + 11} = \\frac{154}{21} = \\frac{22}{3}$."
+  },
+  {
+    "id": "abm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In $\\triangle ABC$, the sides are $a = 2$, $b = 3$, and $c = 4$. What is the value of $m_a^2$, the square of the median from vertex $A$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{23}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{23}{4}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{19}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{46}{3}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using the median formula $m_a^2 = \\frac{2b^2 + 2c^2 - a^2}{4}$, we get $m_a^2 = \\frac{2(3^2) + 2(4^2) - 2^2}{4} = \\frac{18 + 32 - 4}{4} = \\frac{46}{4} = \\frac{23}{2}$."
+  },
+  {
+    "id": "abm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In $\\triangle ABC$, $b = 4$, $c = 12$, and $\\angle A = 120^\\circ$. Find the length of the internal angle bisector $\\beta_a$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3$"
+      },
+      {
+        "id": "B",
+        "text": "$3\\sqrt{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$6$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{3}{2}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $\\beta_a = \\frac{2bc\\cos(A/2)}{b+c}$ with $A/2 = 60^\\circ$, we have $\\beta_a = \\frac{2(4)(12)\\cos 60^\\circ}{4 + 12} = \\frac{96 \\times \\frac{1}{2}}{16} = \\frac{48}{16} = 3$."
+  },
+  {
+    "id": "abm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In $\\triangle ABC$, if the sum of the squares of the three medians is $m_a^2 + m_b^2 + m_c^2 = 48$, what is the value of $a^2 + b^2 + c^2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$36$"
+      },
+      {
+        "id": "B",
+        "text": "$64$"
+      },
+      {
+        "id": "C",
+        "text": "$72$"
+      },
+      {
+        "id": "D",
+        "text": "$96$"
+      }
+    ],
+    "answer": "B",
+    "solution": "From the identity $m_a^2 + m_b^2 + m_c^2 = \\frac{3}{4}(a^2 + b^2 + c^2)$, we have $48 = \\frac{3}{4}(a^2 + b^2 + c^2)$, so $a^2 + b^2 + c^2 = \\frac{4}{3} \\times 48 = 64$."
+  },
+  {
+    "id": "abm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In $\\triangle ABC$, the side lengths are $a = 7$, $b = 5$, and $c = 8$. What is the length of the internal angle bisector $\\beta_a$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{40\\sqrt{3}}{13}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{20\\sqrt{3}}{13}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{40}{13}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{80\\sqrt{3}}{13}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "First compute $s = \\frac{7 + 5 + 8}{2} = 10$. By the Half-Angle Formula, $\\cos\\frac{A}{2} = \\sqrt{\\frac{s(s-a)}{bc}} = \\sqrt{\\frac{10(10-7)}{5 \\times 8}} = \\sqrt{\\frac{30}{40}} = \\frac{\\sqrt{3}}{2}$. Substituting into $\\beta_a = \\frac{2bc\\cos(A/2)}{b+c}$ gives $\\beta_a = \\frac{2(5)(8)(\\sqrt{3}/2)}{5 + 8} = \\frac{40\\sqrt{3}}{13}$."
+  },
+  {
+    "id": "abm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In $\\triangle ABC$, the length of the median from vertex $A$ is equal to the length of side $c$ (that is, $m_a = c$). Which expression equals $\\cos A$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{3c^2 - b^2}{2bc}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{b^2 - 3c^2}{2bc}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3b^2 - c^2}{2bc}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{b^2 + 3c^2}{2bc}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Since $m_a = c$, we have $\\frac{2b^2 + 2c^2 - a^2}{4} = c^2$, which gives $a^2 = 2b^2 - 2c^2$. Substituting this into the Cosine Formula yields $\\cos A = \\frac{b^2 + c^2 - a^2}{2bc} = \\frac{b^2 + c^2 - (2b^2 - 2c^2)}{2bc} = \\frac{3c^2 - b^2}{2bc}$."
+  }
+]

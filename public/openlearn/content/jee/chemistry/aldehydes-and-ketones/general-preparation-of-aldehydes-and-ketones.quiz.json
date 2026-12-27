@@ -1,0 +1,158 @@
+[
+  {
+    "id": "prep-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which reagent is specifically used to oxidise a primary ($1^\\circ$) alcohol to an aldehyde without over-oxidising it to a carboxylic acid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pyridinium chlorochromate (PCC)"
+      },
+      {
+        "id": "B",
+        "text": "Periodic acid ($\\text{HIO}_4$)"
+      },
+      {
+        "id": "C",
+        "text": "Ozone followed by $\\text{Zn}/\\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "D",
+        "text": "Dilute $\\text{H}_2\\text{SO}_4$ and $1\\%\\ \\text{HgSO}_4$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Pyridinium chlorochromate (PCC) selectively oxidises $1^\\circ$ alcohols to aldehydes."
+  },
+  {
+    "id": "prep-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the Kucherov reaction, hydration of ethyne ($\\text{CH}\\equiv\\text{CH}$) with dilute $\\text{H}_2\\text{SO}_4$ and $1\\%\\ \\text{HgSO}_4$ at $60\\text{--}80^\\circ\\text{C}$ gives:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Propanone"
+      },
+      {
+        "id": "B",
+        "text": "Acetaldehyde (ethanal)"
+      },
+      {
+        "id": "C",
+        "text": "Formaldehyde (methanal)"
+      },
+      {
+        "id": "D",
+        "text": "Ethanol"
+      }
+    ],
+    "answer": "B",
+    "solution": "Ethyne adds water to form unstable vinyl alcohol ($\\text{H}_2\\text{C}=\\text{CH}-\\text{OH}$), which tautomerises to acetaldehyde ($\\text{CH}_3\\text{CHO}$)."
+  },
+  {
+    "id": "prep-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When vapours of a tertiary ($3^\\circ$) alcohol are passed over heated copper ($ext{Cu}$) at $300^\\circ\\text{C}$, what is the major organic product?",
+    "options": [
+      {
+        "id": "A",
+        "text": "An aldehyde"
+      },
+      {
+        "id": "B",
+        "text": "A ketone"
+      },
+      {
+        "id": "C",
+        "text": "An alkene"
+      },
+      {
+        "id": "D",
+        "text": "A 1,2-diol"
+      }
+    ],
+    "answer": "C",
+    "solution": "Because a $3^\\circ$ alcohol has no $\\alpha$-hydrogen, it cannot undergo dehydrogenation over heated $\\text{Cu}$ at $300^\\circ\\text{C}$; instead, it undergoes dehydration to form an alkene."
+  },
+  {
+    "id": "prep-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Oxidative cleavage of a 1,2-diol ($\\text{R}-\\text{CH}(\\text{OH})-\\text{CH}(\\text{OH})-\\text{R}'$) with periodic acid ($\\text{HIO}_4$) produces $\\text{RCHO} + \\text{R}'\\text{CHO}$ along with which inorganic products?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{HIO}_3 + \\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{I}_2 + \\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{HI} + \\text{O}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{HIO}_2 + \\text{H}_2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Periodic acid ($\\text{HIO}_4$) cleaves the vicinal diol and is reduced to iodic acid ($\\text{HIO}_3$) and water ($\\text{H}_2\\text{O}$)."
+  },
+  {
+    "id": "prep-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An alkene on ozonolysis ($\\text{O}_3$ followed by $\\text{Zn}/\\text{H}_2\\text{O}$) gives one mole of propanone ($\\text{CH}_3\\text{COCH}_3$) and one mole of methanal ($\\text{HCHO}$). Which alkene was used?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Propene"
+      },
+      {
+        "id": "B",
+        "text": "But-2-ene"
+      },
+      {
+        "id": "C",
+        "text": "2-Methylpropene"
+      },
+      {
+        "id": "D",
+        "text": "But-1-ene"
+      }
+    ],
+    "answer": "C",
+    "solution": "Joining the carbonyl carbons of $\\text{CH}_3\\text{COCH}_3$ (branched) and $\\text{HCHO}$ (terminal) with a double bond gives $(\\text{CH}_3)_2\\text{C}=\\text{CH}_2$, which is 2-methylpropene."
+  },
+  {
+    "id": "prep-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Propyne ($\\text{CH}_3\\text{C}\\equiv\\text{CH}$) is treated with dil. $\\text{H}_2\\text{SO}_4$ and $1\\%\\ \\text{HgSO}_4$ at $60\\text{--}80^\\circ\\text{C}$. Which sequence correctly describes the intermediate and final product?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CH}_3-\\text{CH}=\\text{CH}-\\text{OH}$ followed by tautomerisation to propanal"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CH}_3-\\text{C}(\\text{OH})=\\text{CH}_2$ followed by tautomerisation to propanone"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CH}_3-\\text{CH}_2-\\text{CH}(\\text{OH})_2$ followed by dehydration to propanal"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{CH}_3-\\text{C}(\\text{OH})=\\text{CH}_2$ followed by oxidation to propanoic acid"
+      }
+    ],
+    "answer": "B",
+    "solution": "Hydration of propyne in the Kucherov reaction forms the enol $\\text{CH}_3-\\text{C}(\\text{OH})=\\text{CH}_2$, which tautomerises to the ketone propanone ($\\text{CH}_3\\text{COCH}_3$)."
+  }
+]

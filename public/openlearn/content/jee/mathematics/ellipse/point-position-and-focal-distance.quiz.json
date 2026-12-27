@@ -1,0 +1,158 @@
+[
+  {
+    "id": "foc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the position of the point $(1, 2)$ with respect to the ellipse $\\frac{x^2}{9} + \\frac{y^2}{4} = 1$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inside the ellipse"
+      },
+      {
+        "id": "B",
+        "text": "On the ellipse"
+      },
+      {
+        "id": "C",
+        "text": "Outside the ellipse"
+      },
+      {
+        "id": "D",
+        "text": "At the focus of the ellipse"
+      }
+    ],
+    "answer": "C",
+    "solution": "Compute $S_1 = \\frac{1^2}{9} + \\frac{2^2}{4} - 1 = \\frac{1}{9} + 1 - 1 = \\frac{1}{9}$. Since $S_1 > 0$, the point $(1, 2)$ lies outside the ellipse."
+  },
+  {
+    "id": "foc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For any point $P$ on the ellipse $\\frac{x^2}{36} + \\frac{y^2}{16} = 1$, what is the sum of its distances from the two foci?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$8$"
+      },
+      {
+        "id": "B",
+        "text": "$10$"
+      },
+      {
+        "id": "C",
+        "text": "$12$"
+      },
+      {
+        "id": "D",
+        "text": "$6$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Here $a^2 = 36 \\implies a = 6$ and $b^2 = 16 \\implies b = 4$. Since $a > b$, the sum of the focal distances is $PF_1 + PF_2 = 2a = 12$."
+  },
+  {
+    "id": "foc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Where does the point $(2, -1)$ lie with respect to the shifted ellipse $4(x - 1)^2 + 9(y + 2)^2 = 36$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inside the ellipse"
+      },
+      {
+        "id": "B",
+        "text": "On the ellipse"
+      },
+      {
+        "id": "C",
+        "text": "Outside the ellipse"
+      },
+      {
+        "id": "D",
+        "text": "At the centre of the ellipse"
+      }
+    ],
+    "answer": "A",
+    "solution": "Rewrite the equation as $\\frac{(x - 1)^2}{9} + \\frac{(y + 2)^2}{4} - 1 = 0$. Substituting $(2, -1)$ gives $S_1 = \\frac{(2 - 1)^2}{9} + \\frac{(-1 + 2)^2}{4} - 1 = \\frac{1}{9} + \\frac{1}{4} - 1 = -\\frac{23}{36} < 0$. Hence the point lies inside the ellipse."
+  },
+  {
+    "id": "foc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Find the focal distance from the focus on the positive $x$-axis of a point on the ellipse $\\frac{x^2}{25} + \\frac{y^2}{16} = 1$ whose abscissa is $\\frac{5}{3}$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4$"
+      },
+      {
+        "id": "B",
+        "text": "$6$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{16}{3}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{14}{3}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Here $a = 5$, $b = 4$, and $e = \\sqrt{1 - \\frac{16}{25}} = \\frac{3}{5}$. For the focus on the positive $x$-axis, the focal distance is $PF_1 = a - ex_1 = 5 - \\frac{3}{5}\\left(\\frac{5}{3}\\right) = 5 - 1 = 4$."
+  },
+  {
+    "id": "foc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Find the focal distance from the focus on the negative $y$-axis of a point on the ellipse $\\frac{x^2}{9} + \\frac{y^2}{25} = 1$ whose ordinate is $-2$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{33}{5}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{17}{5}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{13}{5}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{23}{5}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Here $a = 3$ and $b = 5$, so $a < b$ (vertical ellipse). The eccentricity is $e = \\sqrt{1 - \\frac{9}{25}} = \\frac{4}{5}$. For the focus on the negative $y$-axis $F_2(0, -be)$, the focal distance is $PF_2 = b + ey_1 = 5 + \\frac{4}{5}(-2) = 5 - \\frac{8}{5} = \\frac{17}{5}$."
+  },
+  {
+    "id": "foc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If the point $(k, 2)$ lies strictly inside the ellipse $\\frac{x^2}{16} + \\frac{y^2}{9} = 1$, then $k$ belongs to which interval?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\left(-\\frac{4\\sqrt{5}}{3}, \\frac{4\\sqrt{5}}{3}\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\left(-\\frac{2\\sqrt{5}}{3}, \\frac{2\\sqrt{5}}{3}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$(-4, 4)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\left(-\\infty, -\\frac{4\\sqrt{5}}{3}\\right) \\cup \\left(\\frac{4\\sqrt{5}}{3}, \\infty\\right)$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For $(k, 2)$ to lie inside the ellipse, $S_1 < 0$, so $\\frac{k^2}{16} + \\frac{2^2}{9} < 1 \\implies \\frac{k^2}{16} < 1 - \\frac{4}{9} = \\frac{5}{9} \\implies k^2 < \\frac{80}{9} \\implies |k| < \\frac{4\\sqrt{5}}{3}$."
+  }
+]

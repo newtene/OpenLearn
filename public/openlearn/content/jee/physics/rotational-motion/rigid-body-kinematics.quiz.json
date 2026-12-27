@@ -1,0 +1,158 @@
+[
+  {
+    "id": "rbk-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement correctly describes angular displacement $\\theta$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It has dimensions $[M^0 L^0 T^{-1}]$ and is always a vector."
+      },
+      {
+        "id": "B",
+        "text": "It is dimensionless ($[M^0 L^0 T^0]$); small $d\\theta$ is a vector, whereas large $\\theta$ is a scalar."
+      },
+      {
+        "id": "C",
+        "text": "It has dimensions $[M^0 L^1 T^0]$; small $d\\theta$ is a scalar, whereas large $\\theta$ is a vector."
+      },
+      {
+        "id": "D",
+        "text": "It is dimensionless ($[M^0 L^0 T^0]$) and is always a scalar regardless of size."
+      }
+    ],
+    "answer": "B",
+    "solution": "Angular displacement is measured in radians and is dimensionless ($[M^0 L^0 T^0]$). Infinitesimally small angular displacement $d\\theta$ obeys vector addition and is a vector, whereas large angular displacement $\\theta$ is a scalar."
+  },
+  {
+    "id": "rbk-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A rigid body of total mass $M$ undergoes pure translational motion with velocity $\\vec{v}$ and acceleration $\\vec{a}$. Which of the following is true for every particle $i$ of the body?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Each particle has $\\vec{v}_i = \\vec{v}$ and $\\vec{a}_i = \\vec{a}$, and total $KE = \\frac{1}{2}Mv^2$."
+      },
+      {
+        "id": "B",
+        "text": "Each particle moves in a circle of radius $r_i$ with $v_i = \\omega r_i$."
+      },
+      {
+        "id": "C",
+        "text": "Only the center of mass has acceleration $\\vec{a}$; other particles have different accelerations."
+      },
+      {
+        "id": "D",
+        "text": "Total linear momentum is zero even when $\\vec{v} \\neq 0$."
+      }
+    ],
+    "answer": "A",
+    "solution": "In pure translational motion, every particle undergoes the same displacement in any time interval, so all particles share the same velocity $\\vec{v}_i = \\vec{v}$ and acceleration $\\vec{a}_i = \\vec{a}$. Summing over all particles gives $\\vec{F}_{\\text{ext}} = M\\vec{a}$, $\\vec{P} = M\\vec{v}$, and $KE = \\frac{1}{2}Mv^2$."
+  },
+  {
+    "id": "rbk-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The angular displacement of a particle moving on a curved path is given by $\\theta = 2t + 3t^2$, where $\\theta$ is in radians and $t$ is in seconds. What is its instantaneous angular velocity at $t = 2\\text{ s}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$8\\text{ rad/s}$"
+      },
+      {
+        "id": "B",
+        "text": "$12\\text{ rad/s}$"
+      },
+      {
+        "id": "C",
+        "text": "$14\\text{ rad/s}$"
+      },
+      {
+        "id": "D",
+        "text": "$16\\text{ rad/s}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Instantaneous angular velocity is $\\omega = \\frac{d\\theta}{dt} = \\frac{d}{dt}(2t + 3t^2) = 2 + 6t$. At $t = 2\\text{ s}$, $\\omega = 2 + 6(2) = 14\\text{ rad/s}$."
+  },
+  {
+    "id": "rbk-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two particles $1$ and $2$ on a rigid rod have velocities $v_1 = 10\\text{ m/s}$ at $\\theta_1 = 53^\\circ$ and $v_2$ at $\\theta_2 = 37^\\circ$ relative to the line joining them (measured in the same sense along the rod). What is $v_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6.0\\text{ m/s}$"
+      },
+      {
+        "id": "B",
+        "text": "$7.5\\text{ m/s}$"
+      },
+      {
+        "id": "C",
+        "text": "$8.0\\text{ m/s}$"
+      },
+      {
+        "id": "D",
+        "text": "$13.3\\text{ m/s}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For a rigid body, the velocity components along the line joining the two particles must be equal: $v_1\\cos\\theta_1 = v_2\\cos\\theta_2$. Substituting $10\\cos 53^\\circ = v_2\\cos 37^\\circ$ gives $10(3/5) = v_2(4/5)$, so $v_2 = 7.5\\text{ m/s}$."
+  },
+  {
+    "id": "rbk-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A motor rotating at $180\\text{ rev/min}$ is switched off and comes to rest in $10\\text{ s}$ under uniform angular deceleration. How many revolutions does it make before stopping?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10$"
+      },
+      {
+        "id": "B",
+        "text": "$15$"
+      },
+      {
+        "id": "C",
+        "text": "$20$"
+      },
+      {
+        "id": "D",
+        "text": "$30$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Convert $\\omega_0 = 180\\text{ rev/min} = \\frac{180 \\times 2\\pi}{60} = 6\\pi\\text{ rad/s}$. With $\\omega = 0$ and $t = 10\\text{ s}$, the angular displacement is $\\theta = \\left(\\frac{\\omega_0 + \\omega}{2}\\right)t = \\left(\\frac{6\\pi + 0}{2}\\right)(10) = 30\\pi\\text{ rad}$. Dividing by $2\\pi$ gives $\\frac{30\\pi}{2\\pi} = 15$ revolutions."
+  },
+  {
+    "id": "rbk-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A particle in a rigid body rotating about a fixed axis is at a radial distance $r = 0.5\\text{ m}$ from the axis. At a certain instant, the body has angular speed $\\omega = 2\\text{ rad/s}$ and angular acceleration $\\alpha = 3\\text{ rad/s}^2$. What is the magnitude of the particle's total linear acceleration?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.5\\text{ m/s}^2$"
+      },
+      {
+        "id": "B",
+        "text": "$2.0\\text{ m/s}^2$"
+      },
+      {
+        "id": "C",
+        "text": "$2.5\\text{ m/s}^2$"
+      },
+      {
+        "id": "D",
+        "text": "$3.5\\text{ m/s}^2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The tangential acceleration has magnitude $a_t = \\alpha r = (3)(0.5) = 1.5\\text{ m/s}^2$, and the radial acceleration has magnitude $a_r = \\omega^2 r = (2^2)(0.5) = 2.0\\text{ m/s}^2$. Since $\\vec{a}_t$ and $\\vec{a}_r$ are perpendicular, $a = \\sqrt{a_t^2 + a_r^2} = \\sqrt{1.5^2 + 2.0^2} = \\sqrt{6.25} = 2.5\\text{ m/s}^2$."
+  }
+]

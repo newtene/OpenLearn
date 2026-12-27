@@ -1,0 +1,158 @@
+[
+  {
+    "id": "madj-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For the $2 \\times 2$ matrix $A = \\begin{bmatrix} 1 & 2 \\\\ 2 & 1 \\end{bmatrix}$, what is $\\text{adj } A$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\begin{bmatrix} 1 & -2 \\\\ -2 & 1 \\end{bmatrix}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\begin{bmatrix} 2 & 1 \\\\ 1 & 1 \\end{bmatrix}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\begin{bmatrix} 1 & -2 \\\\ -2 & -1 \\end{bmatrix}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\begin{bmatrix} -1 & 2 \\\\ 2 & -1 \\end{bmatrix}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using the direct $2 \\times 2$ rule, interchange the diagonal elements ($1$ and $1$) and negate the off-diagonal elements ($2 \\to -2$), giving $\\begin{bmatrix} 1 & -2 \\\\ -2 & 1 \\end{bmatrix}$."
+  },
+  {
+    "id": "madj-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $A$ is a square matrix of order $3$, then $|\\text{adj}(\\text{adj } A)|$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$|A|$"
+      },
+      {
+        "id": "B",
+        "text": "$|A|^2$"
+      },
+      {
+        "id": "C",
+        "text": "$|A|^3$"
+      },
+      {
+        "id": "D",
+        "text": "$|A|^4$"
+      }
+    ],
+    "answer": "D",
+    "solution": "For a square matrix of order $n = 3$, $|\\text{adj } A| = |A|^{3-1} = |A|^2$. Applying this again gives $|\\text{adj}(\\text{adj } A)| = |\\text{adj } A|^2 = (|A|^2)^2 = |A|^4$."
+  },
+  {
+    "id": "madj-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $A = \\begin{bmatrix} \\cos\\alpha & -\\sin\\alpha & 0 \\\\ \\sin\\alpha & \\cos\\alpha & 0 \\\\ 0 & 0 & 1 \\end{bmatrix}$, then $\\text{adj } A$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$A^2$"
+      },
+      {
+        "id": "B",
+        "text": "$I$"
+      },
+      {
+        "id": "C",
+        "text": "$O$"
+      },
+      {
+        "id": "D",
+        "text": "$A'$"
+      }
+    ],
+    "answer": "D",
+    "solution": "The cofactor matrix of $A$ is $C = \\begin{bmatrix} \\cos\\alpha & -\\sin\\alpha & 0 \\\\ \\sin\\alpha & \\cos\\alpha & 0 \\\\ 0 & 0 & 1 \\end{bmatrix}$ (using $\\cos^2\\alpha + \\sin^2\\alpha = 1$ for $C_{33}$). Taking the transpose gives $\\text{adj } A = C^T = \\begin{bmatrix} \\cos\\alpha & \\sin\\alpha & 0 \\\\ -\\sin\\alpha & \\cos\\alpha & 0 \\\\ 0 & 0 & 1 \\end{bmatrix} = A'$."
+  },
+  {
+    "id": "madj-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $A$ is a square matrix of order $n \\times n$ and $k$ is a scalar, then $\\text{adj}(kA)$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$k\\,\\text{adj } A$"
+      },
+      {
+        "id": "B",
+        "text": "$k^n\\,\\text{adj } A$"
+      },
+      {
+        "id": "C",
+        "text": "$k^{n-1}\\,\\text{adj } A$"
+      },
+      {
+        "id": "D",
+        "text": "$k^{n+1}\\,\\text{adj } A$"
+      }
+    ],
+    "answer": "C",
+    "solution": "From $(kA)\\,\\text{adj}(kA) = |kA|I_n = k^n |A|I_n = k^n A(\text{adj } A)$, pre-multiplying by $A^{-1}$ and dividing by $k$ yields $\\text{adj}(kA) = k^{n-1}\\,\\text{adj } A$."
+  },
+  {
+    "id": "madj-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $A = \\begin{bmatrix} 2 & 0 & 0 \\\\ 2 & 2 & 0 \\\\ 2 & 2 & 2 \\end{bmatrix}$, then $\\text{adj}(\\text{adj } A)$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$8\\begin{bmatrix} 1 & 0 & 0 \\\\ 1 & 1 & 0 \\\\ 1 & 1 & 1 \\end{bmatrix}$"
+      },
+      {
+        "id": "B",
+        "text": "$16\\begin{bmatrix} 1 & 0 & 0 \\\\ 1 & 1 & 0 \\\\ 1 & 1 & 1 \\end{bmatrix}$"
+      },
+      {
+        "id": "C",
+        "text": "$64\\begin{bmatrix} 1 & 0 & 0 \\\\ 1 & 1 & 0 \\\\ 1 & 1 & 1 \\end{bmatrix}$"
+      },
+      {
+        "id": "D",
+        "text": "None of these"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $A$ is lower triangular, $|A| = 2 \\times 2 \\times 2 = 8$. Using $\\text{adj}(\\text{adj } A) = |A|^{n-2} A$ for $n = 3$, we get $\\text{adj}(\\text{adj } A) = 8^{3-2} A = 8A = 16\\begin{bmatrix} 1 & 0 & 0 \\\\ 1 & 1 & 0 \\\\ 1 & 1 & 1 \\end{bmatrix}$."
+  },
+  {
+    "id": "madj-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $A = \\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 1 \\\\ 0 & -2 & 4 \\end{bmatrix}$, $I = I_3$, and $A^{-1} = \\frac{1}{6}(A^2 + cA + dI)$, then the values of $c$ and $d$ are respectively:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-6, -11$"
+      },
+      {
+        "id": "B",
+        "text": "$6, 11$"
+      },
+      {
+        "id": "C",
+        "text": "$-6, 11$"
+      },
+      {
+        "id": "D",
+        "text": "$6, -11$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Here $|A| = 6$ and $\\text{adj } A = \\begin{bmatrix} 6 & 0 & 0 \\\\ 0 & 4 & -1 \\\\ 0 & 2 & 1 \\end{bmatrix}$, so $6A^{-1} = \\begin{bmatrix} 6 & 0 & 0 \\\\ 0 & 4 & -1 \\\\ 0 & 2 & 1 \\end{bmatrix}$. Computing $A^2 = \\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & -1 & 5 \\\\ 0 & -10 & 14 \\end{bmatrix}$ and equating $6A^{-1} = A^2 + cA + dI$ gives $-1 = 5 + c \\implies c = -6$ from the $(2,3)$ entry, and $1 = 14 + 4(-6) + d \\implies d = 11$ from the $(3,3)$ entry."
+  }
+]

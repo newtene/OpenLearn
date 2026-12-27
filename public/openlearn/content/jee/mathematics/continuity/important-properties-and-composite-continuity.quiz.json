@@ -1,0 +1,158 @@
+[
+  {
+    "id": "imp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $f(x)$ is continuous at $x = a$ and $g(x)$ is discontinuous at $x = a$, then the product $\\phi(x) = f(x)g(x)$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Always discontinuous at $x = a$"
+      },
+      {
+        "id": "B",
+        "text": "Always continuous at $x = a$"
+      },
+      {
+        "id": "C",
+        "text": "Not necessarily discontinuous at $x = a$"
+      },
+      {
+        "id": "D",
+        "text": "Never defined at $x = a$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The product of a continuous function and a discontinuous function at $x = a$ is not necessarily discontinuous at $x = a$. For example, $f(x) = x$ is continuous at $x = 0$ and $g(x) = \\frac{\\sin x}{x}$ ($x \\neq 0$), $0$ ($x = 0$) is discontinuous at $x = 0$, yet $f(x)g(x)$ is continuous at $x = 0$."
+  },
+  {
+    "id": "imp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Let $f(x) = -g(x) = \\begin{cases} 1, & x \\ge 0 \\\\ -1, & x < 0 \\end{cases}$. At $x = 0$, which of the following is true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both $f(x) + g(x)$ and $f(x)g(x)$ are discontinuous at $x = 0$"
+      },
+      {
+        "id": "B",
+        "text": "Only $f(x) + g(x)$ is continuous at $x = 0$"
+      },
+      {
+        "id": "C",
+        "text": "Only $f(x)g(x)$ is continuous at $x = 0$"
+      },
+      {
+        "id": "D",
+        "text": "Both $f(x) + g(x)$ and $f(x)g(x)$ are continuous at $x = 0$"
+      }
+    ],
+    "answer": "D",
+    "solution": "For $x \\ge 0$, $f(x) + g(x) = 1 + (-1) = 0$ and $f(x)g(x) = (1)(-1) = -1$. For $x < 0$, $f(x) + g(x) = -1 + 1 = 0$ and $f(x)g(x) = (-1)(1) = -1$. Thus both $f(x) + g(x) = 0$ and $f(x)g(x) = -1$ are constant functions and continuous at $x = 0$."
+  },
+  {
+    "id": "imp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $f$ is continuous at $x = a$ and $g$ is continuous at $x = f(a)$, then $g[f(x)]$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continuous at $x = f(a)$"
+      },
+      {
+        "id": "B",
+        "text": "Continuous at $x = a$"
+      },
+      {
+        "id": "C",
+        "text": "Discontinuous at $x = a$ unless $f(a) = a$"
+      },
+      {
+        "id": "D",
+        "text": "Continuous only if $g$ is also continuous at $x = a$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By the composite function continuity theorem, if $f$ is continuous at $x = a$ and $g$ is continuous at $u = f(a)$, then the composite function $g[f(x)]$ is continuous at $x = a$."
+  },
+  {
+    "id": "imp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $f(x) = \\frac{x + 1}{x - 1}$ and $g(x) = \\frac{1}{x - 2}$, then the composite function $f \\circ g(x)$ is continuous on its domain, which is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\mathbb{R} - \\{1, 2\\}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\mathbb{R} - \\{2, 3\\}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\mathbb{R} - \\{1, 2, 3\\}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\mathbb{R} - \\{3\\}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The inner function $g(x) = \\frac{1}{x - 2}$ is undefined at $x = 2$. The outer function $f(u) = \\frac{u + 1}{u - 1}$ is undefined at $u = 1$. Setting $g(x) = 1$ gives $\\frac{1}{x - 2} = 1 \\implies x = 3$. Hence $f \\circ g(x)$ is continuous on $\\mathbb{R} - \\{2, 3\\}$."
+  },
+  {
+    "id": "imp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $f(x) = \\frac{1}{x - 1}$ and $g(x) = \\frac{1}{x^2 - 4}$. The set of all points where $g(f(x))$ is discontinuous is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\{1, 2, -2\\}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\left\\{\\frac{1}{2}, 1, \\frac{3}{2}\\right\\}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\left\\{\\frac{1}{2}, \\frac{3}{2}\\right\\}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\left\\{-\\frac{1}{2}, 1, \\frac{3}{2}\\right\\}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "$f(x)$ is undefined at $x = 1$. $g(u)$ is undefined at $u = \\pm 2$. Setting $f(x) = 2$ gives $\\frac{1}{x - 1} = 2 \\implies x = \\frac{3}{2}$, and setting $f(x) = -2$ gives $\\frac{1}{x - 1} = -2 \\implies x = \\frac{1}{2}$. Thus $g(f(x))$ is discontinuous at $x = \\frac{1}{2}, 1, \\frac{3}{2}$."
+  },
+  {
+    "id": "imp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following statements is ALWAYS true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "If $f$ and $g$ are both discontinuous at $x = a$, then $f(x) - g(x)$ is discontinuous at $x = a$."
+      },
+      {
+        "id": "B",
+        "text": "A continuous function whose domain is a closed interval must have a range that is also a closed interval."
+      },
+      {
+        "id": "C",
+        "text": "If $f(x)$ is continuous on $(a, b)$, then its range must be a closed interval."
+      },
+      {
+        "id": "D",
+        "text": "If $f(x)g(x)$ is continuous at $x = a$, then at least one of $f$ or $g$ is continuous at $x = a$."
+      }
+    ],
+    "answer": "B",
+    "solution": "A continuous function defined on a closed interval always has a range that is also a closed interval. Statements A and D are false (counterexamples: $f(x) = -g(x) = 1$ for $x \\ge 0$ and $-1$ for $x < 0$ at $x = 0$), and C is false (e.g., $f(x) = x$ on $(0, 1)$ has open range $(0, 1)$)."
+  }
+]

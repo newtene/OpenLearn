@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ksp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For a sparingly soluble salt of general formula $A_x B_y$ with molar solubility $s$, what is the correct expression for its solubility product $K_{sp}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x^x y^y s^{x+y}$"
+      },
+      {
+        "id": "B",
+        "text": "$x^y y^x s^{x+y}$"
+      },
+      {
+        "id": "C",
+        "text": "$(xy) s^{x+y}$"
+      },
+      {
+        "id": "D",
+        "text": "$s^{xy}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For $A_x B_y(s) \\rightleftharpoons xA^{+y}(aq) + yB^{-x}(aq)$, at equilibrium $[A^{+y}] = xs$ and $[B^{-x}] = ys$. Therefore, $K_{sp} = (xs)^x (ys)^y = x^x y^y s^{x+y}$."
+  },
+  {
+    "id": "ksp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Precipitation of a sparingly soluble salt from an aqueous solution occurs when:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$IP < K_{sp}$"
+      },
+      {
+        "id": "B",
+        "text": "$IP = K_{sp}$"
+      },
+      {
+        "id": "C",
+        "text": "$IP > K_{sp}$"
+      },
+      {
+        "id": "D",
+        "text": "$IP = 0$"
+      }
+    ],
+    "answer": "C",
+    "solution": "When the ionic product ($IP$ or $Q_{sp}$) exceeds the solubility product ($K_{sp}$), the solution is supersaturated and precipitation occurs until $IP = K_{sp}$."
+  },
+  {
+    "id": "ksp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The solubility of $\\text{BaSO}_4$ in water is $1.07 \\times 10^{-5}\\text{ mol dm}^{-3}$. What is its $K_{sp}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.07 \\times 10^{-5}$"
+      },
+      {
+        "id": "B",
+        "text": "$1.145 \\times 10^{-10}$"
+      },
+      {
+        "id": "C",
+        "text": "$4.58 \\times 10^{-15}$"
+      },
+      {
+        "id": "D",
+        "text": "$2.14 \\times 10^{-5}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "$\\text{BaSO}_4$ is an $AB$ type salt, so $K_{sp} = s^2 = (1.07 \\times 10^{-5})^2 = 1.145 \\times 10^{-10}$."
+  },
+  {
+    "id": "ksp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In qualitative analysis of a mixture containing $\\text{Ag}^+$, $\\text{Cu}^{2+}$, and $\\text{Fe}^{3+}$, which reagent is added first to selectively precipitate $\\text{Ag}^+$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{H}_2\\text{S}$ gas"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{NH}_4\\text{OH}$"
+      },
+      {
+        "id": "C",
+        "text": "Dilute $\\text{HCl}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{NaOH}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In Step 1 of selective precipitation for $\\text{Ag}^+$, $\\text{Cu}^{2+}$, and $\\text{Fe}^{3+}$, dilute $\\text{HCl}$ is added to precipitate $\\text{Ag}^+$ as $\\text{AgCl}$, which is then removed by filtration."
+  },
+  {
+    "id": "ksp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the simultaneous solubility of $\\text{AgBr}$ ($K_{sp} = 5 \\times 10^{-13}$) in water when dissolved together with $\\text{AgSCN}$ ($K_{sp} = 10^{-12}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$7.07 \\times 10^{-7}\\text{ M}$"
+      },
+      {
+        "id": "B",
+        "text": "$4.08 \\times 10^{-7}\\text{ M}$"
+      },
+      {
+        "id": "C",
+        "text": "$8.16 \\times 10^{-7}\\text{ M}$"
+      },
+      {
+        "id": "D",
+        "text": "$1.00 \\times 10^{-6}\\text{ M}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Let $x$ and $y$ be the solubilities of $\\text{AgSCN}$ and $\\text{AgBr}$. Then $10^{-12} = x(x+y)$ and $5 \\times 10^{-13} = y(x+y)$, giving $x = 2y$. Substituting into the second equation gives $3y^2 = 5 \\times 10^{-13}$, so $y = 4.08 \\times 10^{-7}\\text{ M}$."
+  },
+  {
+    "id": "ksp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A solution contains $0.01\\text{ M}$ $\\text{AgNO}_3$, $0.01\\text{ M}$ $\\text{NaCl}$, and $1.0\\text{ M}$ $\\text{NH}_3$. Given $K_d([\\text{Ag(NH}_3)_2]^+) = 5.88 \\times 10^{-8}$ and $K_{sp}(\\text{AgCl}) = 1.8 \\times 10^{-10}$, what is the free $[\\text{Ag}^+]$ and does $\\text{AgCl}$ precipitate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6.12 \\times 10^{-10}\\text{ M}$; no precipitate forms"
+      },
+      {
+        "id": "B",
+        "text": "$6.12 \\times 10^{-10}\\text{ M}$; precipitate forms"
+      },
+      {
+        "id": "C",
+        "text": "$1.80 \\times 10^{-8}\\text{ M}$; precipitate forms"
+      },
+      {
+        "id": "D",
+        "text": "$5.88 \\times 10^{-8}\\text{ M}$; no precipitate forms"
+      }
+    ],
+    "answer": "A",
+    "solution": "Assuming complete complexation, $[\\text{Ag(NH}_3)_2^+] \\approx 0.01\\text{ M}$ and $[\\text{NH}_3] \\approx 0.98\\text{ M}$. From $K_d$, $[\\text{Ag}^+] = \\frac{5.88 \\times 10^{-8} \\times 0.01}{(0.98)^2} = 6.12 \\times 10^{-10}\\text{ M}$. Then $IP = (6.12 \\times 10^{-10})(0.01) = 6.12 \\times 10^{-12} < K_{sp}$, so no precipitate forms."
+  }
+]

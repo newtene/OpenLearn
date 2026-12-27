@@ -1,0 +1,158 @@
+[
+  {
+    "id": "spp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Three initially uncharged capacitors $C_1, C_2,$ and $C_3$ are connected in series across a battery of voltage $V$. Which of the following statements is always true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "All capacitors carry the same charge, and the smallest capacitor gets the maximum potential difference."
+      },
+      {
+        "id": "B",
+        "text": "All capacitors have the same potential difference, and the largest capacitor gets the maximum charge."
+      },
+      {
+        "id": "C",
+        "text": "The equivalent capacitance is always greater than the largest capacitor in the combination."
+      },
+      {
+        "id": "D",
+        "text": "All of the energy supplied by the battery is stored as electrostatic energy in the capacitors."
+      }
+    ],
+    "answer": "A",
+    "solution": "In a series combination of initially uncharged capacitors, the same charge $Q$ flows through each capacitor. Since $V_k = \\frac{Q}{C_k}$, potential difference is inversely proportional to capacitance ($V \\propto \\frac{1}{C}$), so the smallest capacitor gets the maximum potential difference."
+  },
+  {
+    "id": "spp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Three initially uncharged capacitors of capacitances $1\\text{ }\\mu\\text{F}$, $2\\text{ }\\mu\\text{F}$, and $3\\text{ }\\mu\\text{F}$ are connected in parallel to a $10\\text{ V}$ battery. How much heat is produced in the circuit during charging?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$150\\text{ }\\mu\\text{J}$"
+      },
+      {
+        "id": "B",
+        "text": "$300\\text{ }\\mu\\text{J}$"
+      },
+      {
+        "id": "C",
+        "text": "$600\\text{ }\\mu\\text{J}$"
+      },
+      {
+        "id": "D",
+        "text": "$0\\text{ }\\mu\\text{J}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The equivalent capacitance is $C_{eq} = 1 + 2 + 3 = 6\\text{ }\\mu\\text{F}$. The charge supplied by the battery is $Q = C_{eq}V = 60\\text{ }\\mu\\text{C}$, so the battery supplies $U_{\\text{battery}} = QV = 600\\text{ }\\mu\\text{J}$. The energy stored is $U_{\\text{total}} = \\frac{1}{2}C_{eq}V^2 = 300\\text{ }\\mu\\text{J}$. Thus, heat produced is $600 - 300 = 300\\text{ }\\mu\\text{J}$."
+  },
+  {
+    "id": "spp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An infinite number of capacitors of capacitances $C, 4C, 16C, \\dots, \\infty$ are connected in series. What is their equivalent capacitance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{4C}{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{3C}{4}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{C}{4}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{3C}{5}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For capacitors in series, $\\frac{1}{C_{eq}} = \\frac{1}{C} + \\frac{1}{4C} + \\frac{1}{16C} + \\dots = \\frac{1}{C}\\left(1 + \\frac{1}{4} + \\frac{1}{16} + \\dots\\right)$. Using the infinite geometric series sum $S_{\\infty} = \\frac{a}{1-r}$ with $a = 1$ and $r = \\frac{1}{4}$, we get $\\frac{1}{C_{eq}} = \\frac{1}{C} \\times \\frac{1}{1 - 1/4} = \\frac{4}{3C}$, so $C_{eq} = \\frac{3C}{4}$."
+  },
+  {
+    "id": "spp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A $1\\text{ }\\mu\\text{F}$ capacitor and a $2\\text{ }\\mu\\text{F}$ capacitor are connected in parallel, and this combination is connected in series with a $6\\text{ }\\mu\\text{F}$ capacitor across a $30\\text{ V}$ battery. What is the charge on the $1\\text{ }\\mu\\text{F}$ capacitor?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$20\\text{ }\\mu\\text{C}$"
+      },
+      {
+        "id": "B",
+        "text": "$30\\text{ }\\mu\\text{C}$"
+      },
+      {
+        "id": "C",
+        "text": "$40\\text{ }\\mu\\text{C}$"
+      },
+      {
+        "id": "D",
+        "text": "$60\\text{ }\\mu\\text{C}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The parallel combination gives $C_p = 1 + 2 = 3\\text{ }\\mu\\text{F}$. In series with $6\\text{ }\\mu\\text{F}$, $C_{eq} = \\frac{3 \\times 6}{3 + 6} = 2\\text{ }\\mu\\text{F}$. Total charge from the $30\\text{ V}$ cell is $Q = 2 \\times 30 = 60\\text{ }\\mu\\text{C}$. The potential difference across the $3\\text{ }\\mu\\text{F}$ combination is $V_p = \\frac{60}{3} = 20\\text{ V}$, so the charge on the $1\\text{ }\\mu\\text{F}$ capacitor is $1\\text{ }\\mu\\text{F} \\times 20\\text{ V} = 20\\text{ }\\mu\\text{C}$."
+  },
+  {
+    "id": "spp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Four parallel plates $1, 2, 3, 4$, each of area $A$ and adjacent separation $d$, are arranged such that plates $1$ and $3$ are connected together, plate $2$ is connected to terminal $A$, and plate $4$ is connected to terminal $B$. What is the equivalent capacitance between $A$ and $B$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{3A\\varepsilon_0}{d}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2A\\varepsilon_0}{d}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2A\\varepsilon_0}{3d}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{3A\\varepsilon_0}{2d}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Let $C = \\frac{A\\varepsilon_0}{d}$ be the capacitance of each adjacent gap. Gaps $(1,2)$ and $(2,3)$ are both connected between terminal $A$ (plate $2$) and the common node $(1,3)$, so they are in parallel with combined capacitance $2C$. This $2C$ combination is in series with gap $(3,4)$ of capacitance $C$ to terminal $B$. Thus $C_{eq} = \\frac{(2C)(C)}{2C + C} = \\frac{2C}{3} = \\frac{2A\\varepsilon_0}{3d}$."
+  },
+  {
+    "id": "spp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Five identical parallel plates $1, 2, 3, 4, 5$ (each of area $A$ and adjacent separation $d$) are arranged such that plates $1$ and $4$ are connected together, plate $3$ is connected to terminal $A$, plate $5$ is connected to terminal $B$, and plate $2$ is isolated. What is the equivalent capacitance between $A$ and $B$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{3A\\varepsilon_0}{5d}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{5A\\varepsilon_0}{3d}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2A\\varepsilon_0}{5d}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{3A\\varepsilon_0}{4d}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Let $+x$ be the charge on the upper face of plate $3$ (facing plate $2$) and $+y$ on its lower face (facing plate $4$), so total charge on $A$ is $Q = x + y$. Since $V_1 = V_4$, equating $V_3 - V_1 = \\frac{2xd}{A\\varepsilon_0}$ and $V_3 - V_4 = \\frac{yd}{A\\varepsilon_0}$ gives $y = 2x$. The potential difference $V_{AB} = (V_3 - V_4) + (V_4 - V_5) = \\frac{(2y + x)d}{A\\varepsilon_0} = \\frac{5xd}{A\\varepsilon_0}$, while $Q = 3x$. Hence $C = \\frac{Q}{V_{AB}} = \\frac{3A\\varepsilon_0}{5d}$."
+  }
+]

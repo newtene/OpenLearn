@@ -1,0 +1,158 @@
+[
+  {
+    "id": "eas-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the general electrophilic aromatic substitution (EAS) reaction $\\text{Ar H} + \\text{E A} \\rightarrow \\text{Ar E} + \\text{H A}$, what do the symbols $\\text{ArH}$ and $\\text{Ar }$ represent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "An alkane and an alkyl group, respectively"
+      },
+      {
+        "id": "B",
+        "text": "An arene (aromatic hydrocarbon) and an aryl group, respectively"
+      },
+      {
+        "id": "C",
+        "text": "An arenium ion and a transition state, respectively"
+      },
+      {
+        "id": "D",
+        "text": "An electrophile and its conjugate base, respectively"
+      }
+    ],
+    "answer": "B",
+    "solution": "Aromatic hydrocarbons are known generally as arenes and are designated $\\text{ArH}$, just as alkanes are designated $\\text{RH}$. Removing one hydrogen atom from an arene gives an aryl group, symbolized as $\\text{Ar }$."
+  },
+  {
+    "id": "eas-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why does benzene undergo electrophilic substitution more easily than electrophilic addition?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It has a cyclic structure with six hydrogen atoms"
+      },
+      {
+        "id": "B",
+        "text": "Its double bonds are too short for addition"
+      },
+      {
+        "id": "C",
+        "text": "Because of resonance stability, which is preserved in substitution"
+      },
+      {
+        "id": "D",
+        "text": "Because electrophiles cannot form $\\pi$-complexes with benzene"
+      }
+    ],
+    "answer": "C",
+    "solution": "Without resonance, benzene's $\\pi$ electrons would not be delocalized and would readily undergo addition like ethylene. Substitution is favored because the substituted benzene product retains its resonance stability."
+  },
+  {
+    "id": "eas-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement accurately describes the geometry and nature of the $\\pi$-complex formed between benzene and molecular bromine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A covalent $\\sigma$-bonded intermediate with an $sp^3$ carbon"
+      },
+      {
+        "id": "B",
+        "text": "A charge-transfer donor–acceptor complex with $\\text{Br}_2$ located centrally and at right angles to the benzene ring plane"
+      },
+      {
+        "id": "C",
+        "text": "A charge-transfer complex in which $\\text{Br}_2$ acts as the electron donor and benzene as the acceptor"
+      },
+      {
+        "id": "D",
+        "text": "A transition state in which the $\\text{C H}$ bond is partially broken"
+      }
+    ],
+    "answer": "B",
+    "solution": "The $\\pi$-complex is a weak donor–acceptor (charge-transfer) complex in which benzene is the electron donor and the electrophile is the acceptor. For benzene and bromine, the halogen molecule is located centrally and at right angles to the plane of the benzene ring."
+  },
+  {
+    "id": "eas-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "During Step I of electrophilic aromatic substitution, what happens to the hybridization of the ring carbons in the arenium ion ($\\sigma$-complex)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "All six carbons remain $sp^2$ hybridized"
+      },
+      {
+        "id": "B",
+        "text": "Two carbons become $sp^3$ hybridized and four remain $sp^2$ hybridized"
+      },
+      {
+        "id": "C",
+        "text": "The attacked carbon becomes $sp^3$ hybridized, while five carbons remain $sp^2$ hybridized"
+      },
+      {
+        "id": "D",
+        "text": "The attacked carbon becomes $sp$ hybridized, while five carbons remain $sp^2$ hybridized"
+      }
+    ],
+    "answer": "C",
+    "solution": "In Step I, the electrophile uses two $\\pi$ electrons to form a $\\sigma$ bond to one ring carbon, making that carbon $sp^3$ hybridized (with no available $p$-orbital). The remaining five ring carbons stay $sp^2$ hybridized with intact $p$-orbitals."
+  },
+  {
+    "id": "eas-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "On the free energy diagram for a typical two-step EAS reaction, how do the arenium ion and the two activation barriers $\\Delta G_1^\\neq$ and $\\Delta G_2^\\neq$ compare?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The arenium ion is a transition state peak, and $\\Delta G_1^\\neq \\ll \\Delta G_2^\\neq$"
+      },
+      {
+        "id": "B",
+        "text": "The arenium ion sits in an energy valley between two transition states, and $\\Delta G_1^\\neq \\gg \\Delta G_2^\\neq$"
+      },
+      {
+        "id": "C",
+        "text": "The arenium ion sits in an energy valley, and $\\Delta G_1^\\neq \\approx \\Delta G_2^\\neq$"
+      },
+      {
+        "id": "D",
+        "text": "The arenium ion sits lower in energy than the reactants, and $\\Delta G_2^\\neq = 0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The arenium ion is a true intermediate lying in an energy valley between two transition states. Because Step I loses resonance energy (highly endothermic) and Step II regains resonance energy (highly exothermic), $\\Delta G_1^\\neq \\gg \\Delta G_2^\\neq$."
+  },
+  {
+    "id": "eas-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why does sulphonation of benzene exhibit a measurable kinetic isotope effect ($k_{\\text{H}}/k_{\\text{D}} > 1$), whereas nitration does not?",
+    "options": [
+      {
+        "id": "A",
+        "text": "In sulphonation, the energy barriers on either side of the $\\sigma$-complex are comparable, so $\\text{C D}$ cleavage increases the Step II barrier and favors reversion to reactants"
+      },
+      {
+        "id": "B",
+        "text": "Sulphonation proceeds through a concerted one-step mechanism without an arenium ion"
+      },
+      {
+        "id": "C",
+        "text": "In nitration, the $\\text{C H}$ bond is broken before the electrophile attacks the ring"
+      },
+      {
+        "id": "D",
+        "text": "Sulphonation forms a $\\pi$-complex directly from $\\text{D}^+$ without losing aromaticity"
+      }
+    ],
+    "answer": "A",
+    "solution": "In sulphonation, the energy barriers on either side of the $\\sigma$-complex intermediate are roughly of the same magnitude, making the reaction reversible. Replacing $\\text{H}$ with $\\text{D}$ raises the barrier for Step II ($\\text{C D}$ cleavage), so the intermediate reverts to reactants faster than it crosses over to product, making Step II rate-determining and producing a kinetic isotope effect."
+  }
+]

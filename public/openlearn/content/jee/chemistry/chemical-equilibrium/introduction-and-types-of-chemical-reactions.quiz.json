@@ -1,0 +1,158 @@
+[
+  {
+    "id": "intr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is an example of a homogeneous reversible reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Zn}(s) + \\text{CO}_2(g) \\rightleftharpoons \\text{ZnO}(s) + \\text{CO}(g)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{N}_2(g) + 3\\text{H}_2(g) \\rightleftharpoons 2\\text{NH}_3(g)$"
+      },
+      {
+        "id": "C",
+        "text": "$3\\text{Fe}(s) + 4\\text{H}_2\\text{O}(l) \\rightleftharpoons \\text{Fe}_3\\text{O}_4(s) + 4\\text{H}_2(g)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{AgNO}_3(aq) + \\text{NaCl}(aq) \\rightarrow \\text{AgCl}(s) + \\text{NaNO}_3(aq)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In $\\text{N}_2(g) + 3\\text{H}_2(g) \\rightleftharpoons 2\\text{NH}_3(g)$, all reactants and products are in the same gaseous phase (homogeneous), and the reaction proceeds in both directions (reversible). Options A and C involve multiple phases, and Option D is irreversible."
+  },
+  {
+    "id": "intr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement is true for an irreversible reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It always requires a closed vessel to proceed."
+      },
+      {
+        "id": "B",
+        "text": "It attains a state of dynamic equilibrium."
+      },
+      {
+        "id": "C",
+        "text": "Reactants are completely converted into products."
+      },
+      {
+        "id": "D",
+        "text": "Products can easily be converted back into reactants."
+      }
+    ],
+    "answer": "C",
+    "solution": "An irreversible reaction proceeds only in the forward direction, does not attain equilibrium, can occur in an open or closed container, and results in complete conversion of reactants into products."
+  },
+  {
+    "id": "intr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the active mass of $11.7\\text{ g}$ of $\\text{NaCl}$ ($M_w = 58.5\\text{ g mol}^{-1}$) dissolved in $200\\text{ mL}$ of aqueous solution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.2\\text{ M}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.5\\text{ M}$"
+      },
+      {
+        "id": "C",
+        "text": "$1.0\\text{ M}$"
+      },
+      {
+        "id": "D",
+        "text": "$2.0\\text{ M}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For a substance in the solution state, active mass is equal to molarity: $$M = \\frac{w \\times 1000}{M_w \\times V(\\text{mL})} = \\frac{11.7 \\times 1000}{58.5 \\times 200} = \\frac{11700}{11700} = 1.0\\text{ M}.$$"
+  },
+  {
+    "id": "intr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is the thermal decomposition of $\\text{CaCO}_3(s)$ into $\\text{CaO}(s)$ and $\\text{CO}_2(g)$ irreversible in an open vessel?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because $\\text{CaO}(s)$ has a constant active mass."
+      },
+      {
+        "id": "B",
+        "text": "Because $\\text{CO}_2(g)$ escapes into the surroundings, preventing the backward reaction."
+      },
+      {
+        "id": "C",
+        "text": "Because heterogeneous reactions can never attain equilibrium."
+      },
+      {
+        "id": "D",
+        "text": "Because $\\text{CaCO}_3(s)$ is a pure solid."
+      }
+    ],
+    "answer": "B",
+    "solution": "To obtain a reversible reaction when a reactant or product is in the gaseous state, the reaction must be carried out in a closed vessel. In an open vessel, gaseous $\\text{CO}_2$ escapes, so it cannot recombine with $\\text{CaO}$ to reform $\\text{CaCO}_3$."
+  },
+  {
+    "id": "intr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following statements about active mass is INCORRECT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "In the gaseous state, active mass can be expressed as molarity or partial pressure."
+      },
+      {
+        "id": "B",
+        "text": "For a pure solid, active mass equals $\\frac{d}{M_w}$, which is constant at a given temperature."
+      },
+      {
+        "id": "C",
+        "text": "Doubling the volume of a pure liquid in a closed container halves its active mass."
+      },
+      {
+        "id": "D",
+        "text": "In the solution state, active mass is represented by molarity in square brackets."
+      }
+    ],
+    "answer": "C",
+    "solution": "For a pure solid or pure liquid, molar concentration is $M = \\frac{w}{M_w \\times V} = \\frac{d}{M_w}$. Since both density $d$ and molar mass $M_w$ are constant at a given temperature, changing the quantity or volume of a pure liquid does not change its active mass."
+  },
+  {
+    "id": "intr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Identify the pair in which the first process represents a physical equilibrium and the second represents a chemical equilibrium:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{NaCl}(s) \\rightleftharpoons \\text{NaCl}(aq)$ and $\\text{H}_2\\text{O}(s) \\rightleftharpoons \\text{H}_2\\text{O}(l)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{H}_2(g) + \\text{I}_2(g) \\rightleftharpoons 2\\text{HI}(g)$ and $\\text{I}_2(s) \\rightleftharpoons \\text{I}_2(\\text{vapour})$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{NH}_4\\text{Cl}(s) \\rightleftharpoons \\text{NH}_4\\text{Cl}(\\text{vapour})$ and $\\text{PCl}_5(g) \\rightleftharpoons \\text{PCl}_3(g) + \\text{Cl}_2(g)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{CaCO}_3(s) \\rightleftharpoons \\text{CaO}(s) + \\text{CO}_2(g)$ and $\\text{H}_2\\text{O}(l) \\rightleftharpoons \\text{H}_2\\text{O}(g)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Sublimation of $\\text{NH}_4\\text{Cl}(s)$ to $\\text{NH}_4\\text{Cl}(\\text{vapour})$ involves only a change in physical state with no chemical change (physical equilibrium). Decomposition of $\\text{PCl}_5(g)$ into $\\text{PCl}_3(g)$ and $\\text{Cl}_2(g)$ in a closed vessel forms new chemical substances in a reversible reaction (chemical equilibrium)."
+  }
+]

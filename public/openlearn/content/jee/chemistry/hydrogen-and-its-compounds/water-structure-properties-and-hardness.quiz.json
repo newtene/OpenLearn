@@ -1,0 +1,158 @@
+[
+  {
+    "id": "wat-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the crystal structure of ice, each oxygen atom is tetrahedrally surrounded by four other oxygen atoms at a distance of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$95.7\\text{ pm}$"
+      },
+      {
+        "id": "B",
+        "text": "$104.5\\text{ pm}$"
+      },
+      {
+        "id": "C",
+        "text": "$276\\text{ pm}$"
+      },
+      {
+        "id": "D",
+        "text": "$373\\text{ pm}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "X-ray examination of ice crystals shows that each oxygen atom is tetrahedrally surrounded by four other oxygen atoms at a distance of $276\\text{ pm}$, whereas $95.7\\text{ pm}$ is the covalent $\\text{O}-\\text{H}$ bond length in a gas-phase water molecule."
+  },
+  {
+    "id": "wat-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following pairs of gases are liberated when $\\text{CaC}_2$ and $\\text{Ca}_3\\text{P}_2$ are hydrolysed separately with water?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CH}_4$ and $\\text{PH}_3$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{C}_2\\text{H}_2$ and $\\text{PH}_3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{C}_2\\text{H}_2$ and $\\text{NH}_3$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{H}_2$ and $\\text{PH}_3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Calcium carbide ($\\text{CaC}_2$) hydrolyses to liberate acetylene ($\\text{C}_2\\text{H}_2$), and calcium phosphide ($\\text{Ca}_3\\text{P}_2$) hydrolyses to liberate phosphine ($\\text{PH}_3$): $\\text{CaC}_2 + 2\\text{H}_2\\text{O} \\rightarrow \\text{Ca(OH)}_2 + \\text{C}_2\\text{H}_2$ and $\\text{Ca}_3\\text{P}_2 + 6\\text{H}_2\\text{O} \\rightarrow 3\\text{Ca(OH)}_2 + 2\\text{PH}_3$."
+  },
+  {
+    "id": "wat-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which physical property has a LOWER value for heavy water ($\\text{D}_2\\text{O}$) than for ordinary water ($\\text{H}_2\\text{O}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Temperature of maximum density"
+      },
+      {
+        "id": "B",
+        "text": "Viscosity"
+      },
+      {
+        "id": "C",
+        "text": "Dielectric constant"
+      },
+      {
+        "id": "D",
+        "text": "Enthalpy of vaporisation at $373\\text{ K}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Nearly all physical constants of $\\text{D}_2\\text{O}$ are higher than those of $\\text{H}_2\\text{O}$ (maximum density temperature $284.2\\text{ K}$ vs $276.98\\text{ K}$, viscosity $1.107$ vs $0.8903\\text{ centipoise}$, enthalpy of vaporisation $41.61$ vs $40.66\\text{ kJ mol}^{-1}$), except the dielectric constant, which is slightly lower ($78.06$ vs $78.39\\text{ C}^2\\text{ N}^{-1}\\text{ m}^{-2}$)."
+  },
+  {
+    "id": "wat-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When temporary hard water containing $\\text{Mg(HCO}_3)_2$ is boiled, what is the insoluble precipitate formed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{MgCO}_3$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Mg(OH)}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{MgO}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{CaCO}_3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Unlike $\\text{Ca(HCO}_3)_2$, which precipitates as $\\text{CaCO}_3$ upon boiling, $\\text{Mg(HCO}_3)_2$ decomposes to precipitate insoluble magnesium hydroxide: $\\text{Mg(HCO}_3)_2 \\xrightarrow{\\text{Boil}} \\text{Mg(OH)}_2\\downarrow + \\text{H}_2\\text{O} + \\text{CO}_2\\uparrow$."
+  },
+  {
+    "id": "wat-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the complete hydrolysis of $1\\text{ mol}$ of $\\text{PCl}_5$ via $\\text{POCl}_3$ to $\\text{H}_3\\text{PO}_4$, how many moles of $\\text{H}_2\\text{O}$ are consumed and how many total moles of $\\text{HCl}$ are produced?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3\\text{ mol H}_2\\text{O}$ and $3\\text{ mol HCl}$"
+      },
+      {
+        "id": "B",
+        "text": "$4\\text{ mol H}_2\\text{O}$ and $2\\text{ mol HCl}$"
+      },
+      {
+        "id": "C",
+        "text": "$4\\text{ mol H}_2\\text{O}$ and $5\\text{ mol HCl}$"
+      },
+      {
+        "id": "D",
+        "text": "$5\\text{ mol H}_2\\text{O}$ and $5\\text{ mol HCl}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Hydrolysis occurs in two steps: $\\text{PCl}_5 + \\text{H}_2\\text{O} \\rightarrow \\text{POCl}_3 + 2\\text{HCl}$ and $\\text{POCl}_3 + 3\\text{H}_2\\text{O} \\rightarrow \\text{H}_3\\text{PO}_4 + 3\\text{HCl}$. Summing both steps gives $\\text{PCl}_5 + 4\\text{H}_2\\text{O} \\rightarrow \\text{H}_3\\text{PO}_4 + 5\\text{HCl}$, so $4\\text{ mol H}_2\\text{O}$ are consumed and $5\\text{ mol HCl}$ are produced."
+  },
+  {
+    "id": "wat-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A water sample contains $2\\text{ mol}$ of $\\text{Ca(HCO}_3)_2$ and $1\\text{ mol}$ of $\\text{Mg(HCO}_3)_2$. What is the exact number of moles of slaked lime, $\\text{Ca(OH)}_2$, required in Clark's process without causing artificial hardness?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3\\text{ mol}$"
+      },
+      {
+        "id": "B",
+        "text": "$4\\text{ mol}$"
+      },
+      {
+        "id": "C",
+        "text": "$5\\text{ mol}$"
+      },
+      {
+        "id": "D",
+        "text": "$6\\text{ mol}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In Clark's process, $1\\text{ mol}$ of $\\text{Ca(HCO}_3)_2$ reacts with $1\\text{ mol}$ of $\\text{Ca(OH)}_2$ ($\\text{Ca(HCO}_3)_2 + \\text{Ca(OH)}_2 \\rightarrow 2\\text{CaCO}_3\\downarrow + 2\\text{H}_2\\text{O}$), while $1\\text{ mol}$ of $\\text{Mg(HCO}_3)_2$ reacts with $2\\text{ mol}$ of $\\text{Ca(OH)}_2$ ($\\text{Mg(HCO}_3)_2 + 2\\text{Ca(OH)}_2 \\rightarrow 2\\text{CaCO}_3\\downarrow + \\text{Mg(OH)}_2\\downarrow + 2\\text{H}_2\\text{O}$). Thus, total $\\text{Ca(OH)}_2$ needed is $2(1) + 1(2) = 4\\text{ mol}$."
+  }
+]

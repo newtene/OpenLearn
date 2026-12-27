@@ -1,0 +1,158 @@
+[
+  {
+    "id": "col-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which particle diameter range defines the colloidal state?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10^{-7}\\text{ cm}$ to $10^{-4}\\text{ cm}$ ($1\\text{ nm}$ to $1\\text{ }\\mu\\text{m}$)"
+      },
+      {
+        "id": "B",
+        "text": "$< 10^{-7}\\text{ cm}$ ($< 10\\text{ \\AA}$)"
+      },
+      {
+        "id": "C",
+        "text": "$> 10^{-4}\\text{ cm}$ ($> 10^{4}\\text{ \\AA}$)"
+      },
+      {
+        "id": "D",
+        "text": "$10^{-2}\\text{ cm}$ to $10^{-1}\\text{ cm}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "A substance is in the colloidal state when its dispersed particles have diameters between $10^{-7}\\text{ cm}$ and $10^{-4}\\text{ cm}$, which is equivalent to $10\\text{ \\AA}$ to $10^{4}\\text{ \\AA}$ or $1\\text{ nm}$ to $1\\text{ }\\mu\\text{m}$."
+  },
+  {
+    "id": "col-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "How does sodium chloride ($\\text{NaCl}$) behave in water versus in benzene?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Crystalloid in both water and benzene"
+      },
+      {
+        "id": "B",
+        "text": "Colloid in water and crystalloid in benzene"
+      },
+      {
+        "id": "C",
+        "text": "Crystalloid in water and colloid in benzene"
+      },
+      {
+        "id": "D",
+        "text": "Colloid in both water and benzene"
+      }
+    ],
+    "answer": "C",
+    "solution": "Whether a substance acts as a crystalloid or a colloid depends on the solvent. $\\text{NaCl}$ is a crystalloid in water, but behaves as a colloid in benzene (whereas soap is a colloid in water and a crystalloid in benzene)."
+  },
+  {
+    "id": "col-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which pair of colloidal systems is correctly matched with its dispersed phase and dispersion medium?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fog: solid in gas; Milk: liquid in solid"
+      },
+      {
+        "id": "B",
+        "text": "Fog: liquid in gas; Milk: liquid in liquid"
+      },
+      {
+        "id": "C",
+        "text": "Cheese: solid in liquid; Smoke: liquid in gas"
+      },
+      {
+        "id": "D",
+        "text": "Paints: liquid in liquid; Clouds: gas in liquid"
+      }
+    ],
+    "answer": "B",
+    "solution": "Fog is a liquid aerosol (water droplets dispersed in air: liquid in gas), and milk is an emulsion (fat globules dispersed in water: liquid in liquid)."
+  },
+  {
+    "id": "col-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement correctly contrasts lyophilic and lyophobic sols?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lyophilic sols are irreversible and have lower viscosity than water"
+      },
+      {
+        "id": "B",
+        "text": "Lyophobic sols show a less distinct Tyndall effect and are heavily hydrated"
+      },
+      {
+        "id": "C",
+        "text": "Lyophilic sols are reversible, heavily hydrated, and have higher viscosity than water"
+      },
+      {
+        "id": "D",
+        "text": "Lyophobic sols have lower surface tension than water and are very stable"
+      }
+    ],
+    "answer": "C",
+    "solution": "Lyophilic sols are reversible, heavily hydrated, very stable, have higher viscosity and lower surface tension than water, and show a less distinct Tyndall effect."
+  },
+  {
+    "id": "col-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which set contains ONLY negatively charged colloids in water?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{TiO}_2$ sol, $\\text{As}_2\\text{S}_3$ sol, methylene blue"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{As}_2\\text{S}_3$ sol, $\\text{Au}$ sol, eosin, Congo red"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Cu}$ sol, methylene blue, $\\text{TiO}_2$ sol"
+      },
+      {
+        "id": "D",
+        "text": "Methylene blue, eosin, $\\text{TiO}_2$ sol"
+      }
+    ],
+    "answer": "B",
+    "solution": "$\\text{As}_2\\text{S}_3$ sol, $\\text{Cu}$ sol, $\\text{Au}$ sol, eosin, and Congo red are negative colloids in water, whereas methylene blue and $\\text{TiO}_2$ sol are positive colloids."
+  },
+  {
+    "id": "col-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why does an aqueous solution of sodium stearate ($\\text{C}_{17}\\text{H}_{35}\\text{COONa}$) act as a colloid only above $10^{-4}\\text{ to }10^{-3}\\text{ mol L}^{-1}$ and above the Kraft temperature ($T_k$), and why is a dehydrating agent needed to coagulate a hydrophilic sol?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stearate ions form macromolecular polymers above $T_k$; hydrophilic sols have no charge"
+      },
+      {
+        "id": "B",
+        "text": "Stearate ions aggregate into micelles above the CMC and $T_k$; hydrophilic sols are protected by a hydration envelope"
+      },
+      {
+        "id": "C",
+        "text": "Stearate ions form multimolecular $\\text{S}_8$-type clusters; hydrophilic sols are irreversible"
+      },
+      {
+        "id": "D",
+        "text": "Stearate precipitates below $T_k$; hydrophilic sols have surface tension equal to water"
+      }
+    ],
+    "answer": "B",
+    "solution": "Sodium stearate is an associated colloid: below the CMC ($10^{-4}\\text{ to }10^{-3}\\text{ mol L}^{-1}$) it behaves as a normal electrolyte, and above the CMC and $T_k$ the $\\text{C}_{17}\\text{H}_{35}\\text{COO}^-$ ions aggregate into colloidal micelles. Hydrophilic sols owe their extra stability to a surrounding hydration envelope of solvent, so a dehydrating agent is required alongside an electrolyte for coagulation."
+  }
+]

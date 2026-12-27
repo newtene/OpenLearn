@@ -1,0 +1,158 @@
+[
+  {
+    "id": "smg-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is the correct classification of non-viable particulates?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Smoke, dust, mists, and fumes"
+      },
+      {
+        "id": "B",
+        "text": "Ozone, PAN, acrolein, and formaldehyde"
+      },
+      {
+        "id": "C",
+        "text": "Smoke, fog, $\\text{SO}_2$, and $\\text{NO}_2$"
+      },
+      {
+        "id": "D",
+        "text": "Lead, carbon monoxide, methane, and ash"
+      }
+    ],
+    "answer": "A",
+    "solution": "Non-viable particulates are classified into four types: smoke, dust, mists, and fumes. Lead used to be a major vehicular particulate pollutant, while ozone, PAN, acrolein, and formaldehyde are gaseous/organic components of photochemical smog."
+  },
+  {
+    "id": "smg-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Classical smog is a mixture of smoke, fog, and:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ozone ($\\text{O}_3$) and PAN"
+      },
+      {
+        "id": "B",
+        "text": "Sulphur dioxide ($\\text{SO}_2$), making it a reducing smog"
+      },
+      {
+        "id": "C",
+        "text": "Unsaturated hydrocarbons and sunlight, making it an oxidising smog"
+      },
+      {
+        "id": "D",
+        "text": "Nitrogen dioxide ($\\text{NO}_2$) and acrolein"
+      }
+    ],
+    "answer": "B",
+    "solution": "Classical smog is a mixture of smoke, fog, and sulphur dioxide ($\\text{SO}_2$). Chemically it is a reducing mixture, so it is also called reducing smog."
+  },
+  {
+    "id": "smg-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the formation of photochemical smog, which reaction directly regenerates the brown gas $\\text{NO}_2(g)$ that contributes to haze?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{NO}_2(g) \\xrightarrow{h\\nu} \\text{NO}(g) + \\text{O}(g)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{O}(g) + \\text{O}_2(g) \\rightarrow \\text{O}_3(g)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{NO}(g) + \\text{O}_3(g) \\rightarrow \\text{NO}_2(g) + \\text{O}_2(g)$"
+      },
+      {
+        "id": "D",
+        "text": "$3\\text{CH}_4 + 2\\text{O}_3 \\rightarrow 3\\text{CH}_2=\\text{O} + 3\\text{H}_2\\text{O}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Ozone formed from $\\text{O}(g) + \\text{O}_2(g)$ reacts rapidly with $\\text{NO}(g)$ via $\\text{NO}(g) + \\text{O}_3(g) \\rightarrow \\text{NO}_2(g) + \\text{O}_2(g)$ to regenerate $\\text{NO}_2(g)$, a brown gas that contributes to haze at high levels."
+  },
+  {
+    "id": "smg-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which pair of pollutants in photochemical smog acts specifically as powerful eye irritants?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sulphur dioxide and smoke"
+      },
+      {
+        "id": "B",
+        "text": "Nitric oxide and methane"
+      },
+      {
+        "id": "C",
+        "text": "Ozone and peroxyacetyl nitrate (PAN)"
+      },
+      {
+        "id": "D",
+        "text": "Lead and industrial fly ash"
+      }
+    ],
+    "answer": "C",
+    "solution": "Both ozone ($\\text{O}_3$) and peroxyacetyl nitrate (PAN, $\\text{CH}_3\\text{COONO}_2$) act as powerful eye irritants, whereas $\\text{O}_3$ and $\\text{NO}$ irritate the nose and throat."
+  },
+  {
+    "id": "smg-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When $6.0\\text{ mol}$ of methane ($\\text{CH}_4$) reacts completely with ozone ($\\text{O}_3$) in polluted air according to $3\\text{CH}_4 + 2\\text{O}_3 \\rightarrow 3\\text{CH}_2=\\text{O} + 3\\text{H}_2\\text{O}$, how many moles of $\\text{O}_3$ are consumed and how many moles of formaldehyde are produced?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4.0\\text{ mol O}_3$ consumed and $6.0\\text{ mol CH}_2=\\text{O}$ produced"
+      },
+      {
+        "id": "B",
+        "text": "$2.0\\text{ mol O}_3$ consumed and $3.0\\text{ mol CH}_2=\\text{O}$ produced"
+      },
+      {
+        "id": "C",
+        "text": "$6.0\\text{ mol O}_3$ consumed and $4.0\\text{ mol CH}_2=\\text{O}$ produced"
+      },
+      {
+        "id": "D",
+        "text": "$4.0\\text{ mol O}_3$ consumed and $4.0\\text{ mol CH}_2=\\text{O}$ produced"
+      }
+    ],
+    "answer": "A",
+    "solution": "From the balanced equation $3\\text{CH}_4 + 2\\text{O}_3 \\rightarrow 3\\text{CH}_2=\\text{O} + 3\\text{H}_2\\text{O}$, $3\\text{ mol CH}_4$ requires $2\\text{ mol O}_3$ and yields $3\\text{ mol CH}_2=\\text{O}$. Scaling by $2$ for $6.0\\text{ mol CH}_4$ gives $4.0\\text{ mol O}_3$ consumed and $6.0\\text{ mol CH}_2=\\text{O}$ produced."
+  },
+  {
+    "id": "smg-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A city experiences bright sunlight, heavy automobile traffic releasing unsaturated hydrocarbons and $\\text{NO}$, and residents report chest pain, cough, throat dryness, and breathing difficulty. Which statement accurately explains the chemistry and health effects?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is reducing smog; $\\text{SO}_2$ reacts with fog to form PAN, causing throat dryness"
+      },
+      {
+        "id": "B",
+        "text": "It is oxidising smog; $\\text{NO}_2$ photolysis and $\\text{O}_3$ reactions produce oxidants, and $\\text{O}_3$ and $\\text{NO}$ irritate the nose and throat"
+      },
+      {
+        "id": "C",
+        "text": "It is classical smog; $\\text{NO}$ directly oxidises methane to acrolein without sunlight"
+      },
+      {
+        "id": "D",
+        "text": "It is oxidising smog; $\\text{O}_3$ is consumed only to form lead particulates that cause chest pain"
+      }
+    ],
+    "answer": "B",
+    "solution": "Sunlight acting on unsaturated hydrocarbons and nitrogen oxides from automobiles produces photochemical (oxidising) smog. High concentrations of $\\text{O}_3$ and $\\text{NO}$ irritate the nose and throat, causing headache, chest pain, throat dryness, cough, and difficulty in breathing."
+  }
+]

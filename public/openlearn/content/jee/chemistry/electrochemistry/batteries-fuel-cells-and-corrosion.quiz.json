@@ -1,0 +1,158 @@
+[
+  {
+    "id": "bat-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a dry cell (Leclanche cell), what happens to the ammonia ($\\text{NH}_3$) formed at the cathode?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It escapes through the pitch seal as a gas"
+      },
+      {
+        "id": "B",
+        "text": "It combines with $\\text{Zn}^{2+}$ to form $[\\text{Zn(NH}_3)_4]^{2+}$"
+      },
+      {
+        "id": "C",
+        "text": "It oxidises $\\text{MnO}_2$ back to $\\text{MnO}_4^-$"
+      },
+      {
+        "id": "D",
+        "text": "It reacts with $\\text{NH}_4\\text{Cl}$ to form solid $\\text{ZnCl}_2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Ammonia produced at the cathode ($ext{MnO}_2 + \text{NH}_4^+ + \text{e}^- \\to \text{MnO(OH)} + \text{NH}_3$) is not liberated as a gas; instead, it coordinates with $ext{Zn}^{2+}$ ions from the zinc anode to form the complex ion $[\\text{Zn(NH}_3)_4]^{2+}$."
+  },
+  {
+    "id": "bat-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which electrolyte is used in a standard lead storage battery?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Moist paste of $\\text{NH}_4\\text{Cl}$ and $\\text{ZnCl}_2$"
+      },
+      {
+        "id": "B",
+        "text": "Concentrated aqueous $\\text{NaOH}$"
+      },
+      {
+        "id": "C",
+        "text": "$38\\%$ aqueous solution of $\\text{H}_2\\text{SO}_4$"
+      },
+      {
+        "id": "D",
+        "text": "Moist paste of $\\text{KOH}$ and $\\text{ZnO}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "A lead storage battery consists of a lead anode, a lead grid packed with $\\text{PbO}_2$ as cathode, and a $38\\%$ aqueous solution of sulphuric acid ($\\text{H}_2\\text{SO}_4$) as the electrolyte."
+  },
+  {
+    "id": "bat-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why does a mercury cell maintain an almost constant potential of $1.35\\text{ V}$ throughout its lifetime?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The $\\text{KOH}$ electrolyte is continuously replenished by the anode"
+      },
+      {
+        "id": "B",
+        "text": "The overall cell reaction does not involve any ion in solution whose concentration can change"
+      },
+      {
+        "id": "C",
+        "text": "Mercury amalgam prevents any oxidation from occurring at the anode"
+      },
+      {
+        "id": "D",
+        "text": "The cathode contains finely divided platinum catalyst"
+      }
+    ],
+    "answer": "B",
+    "solution": "The overall reaction in a mercury cell is $\\text{Zn(Hg)} + \\text{HgO(s)} \\to \\text{ZnO(s)} + \\text{Hg(l)}$. Because all reactants and products in the net reaction are pure solids or liquids, no ion in solution changes concentration during discharge."
+  },
+  {
+    "id": "bat-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the $\\text{H}_2\\text{–O}_2$ fuel cell used in the Apollo space programme, which reaction occurs at the cathode?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\text{H}_2\\text{(g)} + 4\\text{OH}^-\\text{(aq)} \\to 4\\text{H}_2\\text{O(l)} + 4\\text{e}^-$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{O}_2\\text{(g)} + 2\\text{H}_2\\text{O(l)} + 4\\text{e}^- \\to 4\\text{OH}^-\\text{(aq)}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{O}_2\\text{(g)} + 4\\text{H}^+\\text{(aq)} + 4\\text{e}^- \\to 2\\text{H}_2\\text{O(l)}$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\text{H}_2\\text{O(l)} \\to 2\\text{H}_2\\text{(g)} + \\text{O}_2\\text{(g)}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the alkaline $\\text{H}_2\\text{–O}_2$ fuel cell (concentrated aqueous $\\text{NaOH}$ electrolyte), oxygen is reduced at the cathode according to $\\text{O}_2\\text{(g)} + 2\\text{H}_2\\text{O(l)} + 4\\text{e}^- \\to 4\\text{OH}^-\\text{(aq)}$."
+  },
+  {
+    "id": "bat-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "During the rusting of iron in the presence of air and water, given $E^\\circ_{\\text{Fe}^{2+}/\\text{Fe}} = -0.44\\text{ V}$ and $E^\\circ_{\\text{H}^+|\\text{O}_2|\\text{H}_2\\text{O}} = +1.23\\text{ V}$, what is the standard cell potential $E_{\\text{cell}}$ for the reaction $2\\text{Fe(s)} + \\text{O}_2\\text{(g)} + 4\\text{H}^+\\text{(aq)} \\to 2\\text{Fe}^{2+}\\text{(aq)} + 2\\text{H}_2\\text{O(l)}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.79\\text{ V}$"
+      },
+      {
+        "id": "B",
+        "text": "$1.23\\text{ V}$"
+      },
+      {
+        "id": "C",
+        "text": "$1.67\\text{ V}$"
+      },
+      {
+        "id": "D",
+        "text": "$2.11\\text{ V}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Iron acts as the anode ($E^\\circ_{\\text{Fe}^{2+}/\\text{Fe}} = -0.44\\text{ V}$) and oxygen reduction is the cathode ($E^\\circ = 1.23\\text{ V}$). Thus $E_{\\text{cell}} = E_{\\text{cathode}} - E_{\\text{anode}} = 1.23 - (-0.44) = 1.67\\text{ V}$."
+  },
+  {
+    "id": "bat-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A block of silver ($E^\\circ_{\\text{Ag}^+/\\text{Ag}} = +0.80\\text{ V}$) is connected by a wire to a buried iron pipe ($E^\\circ_{\\text{Fe}^{2+}/\\text{Fe}} = -0.41\\text{ V}$) in moist soil ($E^\\circ_{\\text{O}_2/\\text{OH}^-} = +0.40\\text{ V}$). Which statement correctly describes what happens?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The silver block corrodes, current flows in the wire, and $\\text{O}_2$ is reduced on the iron pipe"
+      },
+      {
+        "id": "B",
+        "text": "The iron pipe corrodes, current flows in the wire, and $\\text{Ag}^+$ is reduced on the silver block"
+      },
+      {
+        "id": "C",
+        "text": "The iron pipe corrodes, no current flows in the wire, and $\\text{O}_2$ is reduced on the surface of the iron pipe"
+      },
+      {
+        "id": "D",
+        "text": "Neither metal corrodes because silver passivates the iron pipe"
+      }
+    ],
+    "answer": "C",
+    "solution": "Because iron has a lower reduction potential ($-0.41\\text{ V}$) than silver ($+0.80\\text{ V}$), iron oxidises (corrodes) rather than silver. Since there are no $\\text{Ag}^+$ ions in solution to be reduced at the silver block, $\\text{O}_2$ is reduced directly on the iron pipe surface and no current flows through the wire."
+  }
+]

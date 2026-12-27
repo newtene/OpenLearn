@@ -1,0 +1,158 @@
+[
+  {
+    "id": "mji-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "The circle $x^2 + y^2 = 4x + 8y + 5$ intersects the line $3x - 4y = m$ at two distinct points if:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-85 < m < -35$"
+      },
+      {
+        "id": "B",
+        "text": "$-35 < m < 15$"
+      },
+      {
+        "id": "C",
+        "text": "$15 < m < 65$"
+      },
+      {
+        "id": "D",
+        "text": "$35 < m < 85$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Completing the square gives $(x - 2)^2 + (y - 4)^2 = 25$, so the centre is $(2, 4)$ and radius is $5$. For two distinct points of intersection, the perpendicular distance from $(2, 4)$ to $3x - 4y - m = 0$ is less than $5$: $\\frac{|6 - 16 - m|}{5} < 5 \\implies |m + 10| < 25 \\implies -35 < m < 15$."
+  },
+  {
+    "id": "mji-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "The circle passing through $(1, -2)$ and touching the $x$-axis at $(3, 0)$ also passes through the point:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(-5, 2)$"
+      },
+      {
+        "id": "B",
+        "text": "$(2, -5)$"
+      },
+      {
+        "id": "C",
+        "text": "$(5, -2)$"
+      },
+      {
+        "id": "D",
+        "text": "$(-2, 5)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The family of circles touching the $x$-axis at $(3, 0)$ is $(x - 3)^2 + y^2 + \\lambda y = 0$. Substituting $(1, -2)$ gives $4 + 4 - 2\\lambda = 0 \\implies \\lambda = 4$, so the circle is $x^2 + y^2 - 6x + 4y + 9 = 0$. Checking $(5, -2)$: $25 + 4 - 30 - 8 + 9 = 0$."
+  },
+  {
+    "id": "mji-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Let $C$ be the circle with centre at $(1, 1)$ and radius $1$. If $T$ is the circle centred at $(0, y)$, passing through the origin and touching $C$ externally, then the radius of $T$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\sqrt{3}}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{3}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{4}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Since $T$ is centred at $(0, y)$ and passes through $(0, 0)$, its radius is $y$ (with $y > 0$). For external contact with $C$ (centre $(1, 1)$, radius $1$): $\\sqrt{1^2 + (1 - y)^2} = 1 + y \\implies 1 + 1 - 2y + y^2 = 1 + 2y + y^2 \\implies 4y = 1 \\implies y = \\frac{1}{4}$."
+  },
+  {
+    "id": "mji-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Tangents drawn from the point $P(1, 8)$ to the circle $x^2 + y^2 - 6x - 4y - 11 = 0$ touch the circle at $A$ and $B$. The equation of the circumcircle of $\\triangle PAB$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x^2 + y^2 + 4x - 6y + 19 = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$x^2 + y^2 - 4x - 10y + 19 = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$x^2 + y^2 - 2x + 6y - 29 = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$x^2 + y^2 - 6x - 4y + 19 = 0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The centre of the circle is $O(3, 2)$. Since $\\angle OAP = \\angle OBP = 90^\\circ$, the circumcircle of $\\triangle PAB$ has $OP$ as its diameter: $(x - 1)(x - 3) + (y - 8)(y - 2) = 0 \\implies x^2 + y^2 - 4x - 10y + 19 = 0$."
+  },
+  {
+    "id": "mji-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $ABCD$ be a quadrilateral with area $18$, with side $AB$ parallel to $CD$ and $AB = 2CD$. Let $AD$ be perpendicular to $AB$ and $CD$. If a circle is drawn inside $ABCD$ touching all the sides, then its radius is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$1$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Let the radius be $a$, so $AD = 2a$. Let $CD = a + b$ and $AB = a + c$, giving $BC = b + c$. From $AB = 2CD$, $c = a + 2b$. Area $= \\frac{1}{2}(2a)(2a + b + c) = 3a(a + b) = 18 \\implies a(a + b) = 6$. Dropping a perpendicular from $C$ to $AB$ gives $(2a)^2 + (c - b)^2 = (b + c)^2 \\implies a^2 = bc = b(a + 2b) \\implies a = 2b$. Substituting into $a(a + b) = 6$ yields $6b^2 = 6 \\implies b = 1, a = 2$."
+  },
+  {
+    "id": "mji-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The locus of the mid-point of the chord of contact of tangents drawn from points lying on the straight line $4x - 5y = 20$ to the circle $x^2 + y^2 = 9$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$20(x^2 + y^2) - 36x + 45y = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$20(x^2 + y^2) + 36x - 45y = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$36(x^2 + y^2) - 20x + 45y = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$36(x^2 + y^2) + 20x - 45y = 0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The chord with midpoint $(h, k)$ is $hx + ky = h^2 + k^2$. The chord of contact from $\\left(x_1, \\frac{4x_1 - 20}{5}\\right)$ is $5x_1 x + (4x_1 - 20)y = 45$. Comparing coefficients gives $\\frac{5x_1}{h} = \\frac{4x_1 - 20}{k} = \\frac{45}{h^2 + k^2}$. Thus $x_1 = \\frac{9h}{h^2 + k^2}$ and $4x_1 - 20 = \\frac{45k}{h^2 + k^2}$, which simplifies to $20(h^2 + k^2) - 36h + 45k = 0$."
+  }
+]

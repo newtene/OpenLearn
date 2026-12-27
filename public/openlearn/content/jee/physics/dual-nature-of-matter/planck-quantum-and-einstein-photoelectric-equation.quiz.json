@@ -1,0 +1,158 @@
+[
+  {
+    "id": "eqp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Using $hc = 12400\\text{ eV}\\cdot\\text{\\AA}$, what is the energy of a single photon of wavelength $4000\\text{ \\AA}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.55\\text{ eV}$"
+      },
+      {
+        "id": "B",
+        "text": "$3.10\\text{ eV}$"
+      },
+      {
+        "id": "C",
+        "text": "$4.13\\text{ eV}$"
+      },
+      {
+        "id": "D",
+        "text": "$6.20\\text{ eV}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $E = \\frac{hc}{\\lambda}$ with $hc = 12400\\text{ eV}\\cdot\\text{\\AA}$ and $\\lambda = 4000\\text{ \\AA}$, we get $E = \\frac{12400}{4000} = 3.10\\text{ eV}$."
+  },
+  {
+    "id": "eqp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When the intensity of monochromatic light (with $\\nu > \\nu_{\\text{th}}$) incident on a metal surface is doubled, how do the saturation photocurrent and stopping potential $V_s$ change?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both saturation current and $V_s$ double."
+      },
+      {
+        "id": "B",
+        "text": "Saturation current remains unchanged, while $V_s$ doubles."
+      },
+      {
+        "id": "C",
+        "text": "Saturation current doubles, while $V_s$ remains unchanged."
+      },
+      {
+        "id": "D",
+        "text": "Both saturation current and $V_s$ remain unchanged."
+      }
+    ],
+    "answer": "C",
+    "solution": "Doubling intensity doubles the number of photons hitting the surface per second ($N = \\frac{IA}{h\\nu}$), which doubles the saturation photocurrent. Since the frequency $\\nu$ is unchanged, each photon still carries energy $h\\nu$, so $K_{\\max} = h\\nu - W$ and $V_s$ remain unchanged."
+  },
+  {
+    "id": "eqp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A metal has a threshold wavelength of $6200\\text{ \\AA}$. If light of wavelength $3100\\text{ \\AA}$ is incident on it, what is the stopping potential?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.0\\text{ V}$"
+      },
+      {
+        "id": "B",
+        "text": "$2.0\\text{ V}$"
+      },
+      {
+        "id": "C",
+        "text": "$3.0\\text{ V}$"
+      },
+      {
+        "id": "D",
+        "text": "$4.0\\text{ V}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The work function is $W = \\frac{12400}{6200} = 2.0\\text{ eV}$, and the incident photon energy is $E = \\frac{12400}{3100} = 4.0\\text{ eV}$. By Einstein's photoelectric equation, $K_{\\max} = E - W = 4.0 - 2.0 = 2.0\\text{ eV}$, so the stopping potential is $V_s = 2.0\\text{ V}$."
+  },
+  {
+    "id": "eqp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A monochromatic light beam of wavelength $4000\\text{ \\AA}$ and power $6.2\\text{ W}$ falls normally on a surface. Approximately how many photons strike the surface per second? (Take $hc = 12400\\text{ eV}\\cdot\\text{\\AA}$ and $1\\text{ eV} = 1.6 \\times 10^{-19}\\text{ J}$.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.25 \\times 10^{19}\\text{ s}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$2.50 \\times 10^{19}\\text{ s}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$3.10 \\times 10^{18}\\text{ s}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$6.25 \\times 10^{18}\\text{ s}^{-1}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Each photon has energy $E = \\frac{12400}{4000} = 3.1\\text{ eV} = 3.1 \\times 1.6 \\times 10^{-19}\\text{ J} = 4.96 \\times 10^{-19}\\text{ J}$. The photon flux is $N = \\frac{P}{E} = \\frac{6.2}{4.96 \\times 10^{-19}} = 1.25 \\times 10^{19}\\text{ s}^{-1}$."
+  },
+  {
+    "id": "eqp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When a metal surface is illuminated with wavelengths $\\lambda_1 = 3100\\text{ \\AA}$ and $\\lambda_2 = 4133\\text{ \\AA}$, the maximum velocities of the emitted photoelectrons are in the ratio $v_1 : v_2 = \\sqrt{2} : 1$. What is the work function of the metal?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.0\\text{ eV}$"
+      },
+      {
+        "id": "B",
+        "text": "$1.5\\text{ eV}$"
+      },
+      {
+        "id": "C",
+        "text": "$2.0\\text{ eV}$"
+      },
+      {
+        "id": "D",
+        "text": "$2.5\\text{ eV}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The photon energies are $E_1 = \\frac{12400}{3100} = 4.0\\text{ eV}$ and $E_2 = \\frac{12400}{4133} \\approx 3.0\\text{ eV}$. Since $v_1 / v_2 = \\sqrt{2}$, the kinetic energy ratio is $K_1 / K_2 = 2$. Thus $\\frac{4.0 - W}{3.0 - W} = 2$, which gives $4.0 - W = 6.0 - 2W \\implies W = 2.0\\text{ eV}$."
+  },
+  {
+    "id": "eqp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Light described by $E = 50[\\sin(4 \\times 10^{15}\\text{ s}^{-1})t + \\sin(10^{16}\\text{ s}^{-1})t]\\text{ V/m}$ falls on a metal of work function $2.5\\text{ eV}$. Taking $h = 4.14 \\times 10^{-15}\\text{ eV}\\cdot\\text{s}$, what is the maximum kinetic energy of the emitted photoelectrons?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.14\\text{ eV}$"
+      },
+      {
+        "id": "B",
+        "text": "$2.64\\text{ eV}$"
+      },
+      {
+        "id": "C",
+        "text": "$4.09\\text{ eV}$"
+      },
+      {
+        "id": "D",
+        "text": "$6.59\\text{ eV}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The maximum kinetic energy is produced by the higher angular frequency $\\omega = 10^{16}\\text{ s}^{-1}$, giving $\\nu = \\frac{\\omega}{2\\pi} = \\frac{10^{16}}{2\\pi}\\text{ Hz}$. The photon energy is $h\\nu = 4.14 \\times 10^{-15} \\times \\frac{10^{16}}{2\\pi} \\approx 6.59\\text{ eV}$. Therefore, $K_{\\max} = 6.59 - 2.5 = 4.09\\text{ eV}$."
+  }
+]

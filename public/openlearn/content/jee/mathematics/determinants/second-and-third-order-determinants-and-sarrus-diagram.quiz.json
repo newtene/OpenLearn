@@ -1,0 +1,158 @@
+[
+  {
+    "id": "det-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If the equations $a_1 x + b_1 = 0$ and $a_2 x + b_2 = 0$ are satisfied by the same value of $x$, which determinant condition holds?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$a_1 b_2 - a_2 b_1 = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$a_1 b_2 + a_2 b_1 = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$a_1 a_2 - b_1 b_2 = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$a_1 b_1 - a_2 b_2 = 0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "From $a_1 x + b_1 = 0$ and $a_2 x + b_2 = 0$, equating $x = -\\frac{b_1}{a_1} = -\\frac{b_2}{a_2}$ gives $a_1 b_2 = a_2 b_1$, so $a_1 b_2 - a_2 b_1 = 0$."
+  },
+  {
+    "id": "det-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the value of the second-order determinant $\\begin{vmatrix} 4 & -5 \\\\ 2 & 3 \\end{vmatrix}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2$"
+      },
+      {
+        "id": "B",
+        "text": "$22$"
+      },
+      {
+        "id": "C",
+        "text": "$-22$"
+      },
+      {
+        "id": "D",
+        "text": "$12$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $a_1 b_2 - a_2 b_1$: $(4)(3) - (2)(-5) = 12 - (-10) = 22$."
+  },
+  {
+    "id": "det-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the value of $\\begin{vmatrix} 1 & 2 & 3 \\\\ -4 & 3 & 6 \\\\ 2 & -7 & 9 \\end{vmatrix}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$213$"
+      },
+      {
+        "id": "B",
+        "text": "$-231$"
+      },
+      {
+        "id": "C",
+        "text": "$231$"
+      },
+      {
+        "id": "D",
+        "text": "$39$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Expanding along the first row: $1(27 + 42) - 2(-36 - 12) + 3(28 - 6) = 69 + 96 + 66 = 231$."
+  },
+  {
+    "id": "det-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the Sarrus diagram expansion $D = (a_1 b_2 c_3 + a_2 b_3 c_1 + a_3 b_1 c_2) - (a_3 b_2 c_1 + a_2 b_1 c_3 + a_1 b_3 c_2)$, what is the product of all terms in the first bracket?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$a_1 b_1 c_1$"
+      },
+      {
+        "id": "B",
+        "text": "$a_1 a_2 a_3 + b_1 b_2 b_3 + c_1 c_2 c_3$"
+      },
+      {
+        "id": "C",
+        "text": "$a_1 a_2 a_3 b_1 b_2 b_3 c_1 c_2 c_3$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Multiplying the three terms in the first bracket gives $(a_1 b_2 c_3)(a_2 b_3 c_1)(a_3 b_1 c_2) = a_1 a_2 a_3 b_1 b_2 b_3 c_1 c_2 c_3$, which equals the product of the terms in the second bracket."
+  },
+  {
+    "id": "det-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $\\begin{vmatrix} x+3 & 1 & -2 \\\\ 3 & -2 & 1 \\\\ -x & -3 & 3 \\end{vmatrix} = 0$, then $x$ belongs to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\{0\\}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\{3\\}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\mathbb{R}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\emptyset$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Expanding along the first row gives $(x+3)(-6 + 3) - 1(9 + x) - 2(-9 - 2x) = -3x - 9 - 9 - x + 18 + 4x = 0$, which simplifies to $0 = 0$. Hence the equation holds for all $x \\in \\mathbb{R}$."
+  },
+  {
+    "id": "det-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the determinant $\\begin{vmatrix} x & 3 & 3 \\\\ 3 & 3 & x \\\\ 2 & 3 & 3 \\end{vmatrix}$, if the $2 \\times 2$ sub-determinant $\\begin{vmatrix} 3 & x \\\\ 3 & 3 \\end{vmatrix}$ equals $\\begin{vmatrix} x & 3 \\\\ 2 & 3 \\end{vmatrix}$, then $x$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2$"
+      },
+      {
+        "id": "B",
+        "text": "$-2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{5}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{9}{8}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Evaluating both second-order determinants: $9 - 3x = 3x - 6 \\Rightarrow -6x = -15 \\Rightarrow x = \\frac{5}{2}$."
+  }
+]

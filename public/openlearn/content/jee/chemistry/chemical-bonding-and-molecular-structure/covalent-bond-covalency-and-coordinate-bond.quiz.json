@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cov-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to the orbital concept of covalent bonding, which condition is essential for the formation of a covalent bond?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Completion of an octet around every atom"
+      },
+      {
+        "id": "B",
+        "text": "Pairing of electrons in half-filled orbitals with opposite spins"
+      },
+      {
+        "id": "C",
+        "text": "Complete transfer of electrons from a metal to a non-metal"
+      },
+      {
+        "id": "D",
+        "text": "Presence of vacant d-orbitals on both atoms"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the orbital concept, one orbital can hold at most 2 electrons with opposite spins, so the essential condition for a covalent bond is the pairing of half-filled orbitals. Completion of the octet is not essential."
+  },
+  {
+    "id": "cov-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement correctly describes the bonding in $\\text{N}_2$ and $\\text{NH}_3$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{N}_2$ has three single bonds and $\\text{NH}_3$ has one triple bond"
+      },
+      {
+        "id": "B",
+        "text": "Both $\\text{N}_2$ and $\\text{NH}_3$ have one triple bond"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{N}_2$ has one triple bond (6 shared electrons) and $\\text{NH}_3$ has three single bonds"
+      },
+      {
+        "id": "D",
+        "text": "Both $\\text{N}_2$ and $\\text{NH}_3$ have three single bonds"
+      }
+    ],
+    "answer": "C",
+    "solution": "In $\\text{N}_2$ ($\\text{N}\\equiv\\text{N}$), two nitrogen atoms share 3 electron pairs (6 electrons) between them, forming one triple bond. In $\\text{NH}_3$, nitrogen forms three separate single bonds with three hydrogen atoms."
+  },
+  {
+    "id": "cov-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the covalency of Carbon ($1s^2 2s^2 2p^2$) in its ground state and in its excited state, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "4 and 2"
+      },
+      {
+        "id": "B",
+        "text": "2 and 4"
+      },
+      {
+        "id": "C",
+        "text": "0 and 4"
+      },
+      {
+        "id": "D",
+        "text": "2 and 6"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the ground state ($2s^2 2p^2$), carbon has 2 unpaired electrons, giving a covalency of 2. Promoting one $2s$ electron to the empty $2p_z$ orbital gives $2s^1 2p^3$ with 4 unpaired electrons, so its excited-state covalency is 4."
+  },
+  {
+    "id": "cov-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the formation of the adduct $\\text{NH}_3 \\rightarrow \\text{BF}_3$, which species acts as the Lewis acid and why?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{NH}_3$, because nitrogen has a lone pair of electrons"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{NH}_3$, because hydrogen has a vacant orbital"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{BF}_3$, because boron has a complete octet and a lone pair"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{BF}_3$, because boron is electron-deficient and has a vacant orbital"
+      }
+    ],
+    "answer": "D",
+    "solution": "$\\text{BF}_3$ is an electron-deficient molecule with a vacant orbital on boron, so it accepts the lone pair from $\\text{NH}_3$ and acts as the acceptor (Lewis acid), while $\\text{NH}_3$ acts as the donor (Lewis base)."
+  },
+  {
+    "id": "cov-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following compounds contains all three types of strong bonds: ionic, covalent, and coordinate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{BF}_3$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{NH}_4\\text{Cl}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{NCl}_3$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{H}_2\\text{O}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "$\\text{NH}_4\\text{Cl}$ (along with $\\text{Na}_3\\text{PO}_4$ and $\\text{KNO}_3$) contains an ionic bond between $\\text{NH}_4^+$ and $\\text{Cl}^-$, while inside $\\text{NH}_4^+$ there are three covalent $\\text{N H}$ bonds and one coordinate $\\text{N}\\rightarrow\\text{H}^+$ bond."
+  },
+  {
+    "id": "cov-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why does $\\text{PCl}_5$ exist while $\\text{NCl}_5$ does not?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nitrogen is less electronegative than phosphorus"
+      },
+      {
+        "id": "B",
+        "text": "Phosphorus has vacant $3d$ orbitals in its valence shell for electron excitation, whereas nitrogen lacks $2d$ orbitals"
+      },
+      {
+        "id": "C",
+        "text": "Nitrogen cannot form covalent bonds in the ground state"
+      },
+      {
+        "id": "D",
+        "text": "Phosphorus forms $\\text{PCl}_5$ using only its ground-state unpaired electrons"
+      }
+    ],
+    "answer": "B",
+    "solution": "Phosphorus (Period 3) can excite a $3s$ electron into a vacant $3d$ orbital of the same shell to achieve 5 unpaired electrons (covalency 5). Nitrogen (Period 2) has no $2d$ orbitals, so it cannot expand its covalency beyond 3."
+  }
+]

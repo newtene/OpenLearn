@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cmp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the preparation of potassium dichromate from $\\text{Na}_2\\text{Cr}_2\\text{O}_7$ and $\\text{KCl}$, which compound crystallises out first from the hot solution and is filtered off?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{NaCl}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{K}_2\\text{Cr}_2\\text{O}_7$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Na}_2\\text{SO}_4$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{KCl}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "When hot concentrated $\\text{Na}_2\\text{Cr}_2\\text{O}_7$ reacts with $\\text{KCl}$ via double decomposition, $\\text{NaCl}$ crystallises out first while the solution is hot and is filtered off. $\\text{K}_2\\text{Cr}_2\\text{O}_7$ then crystallises out on cooling."
+  },
+  {
+    "id": "cmp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the oxidation state of chromium in chromate ($\\text{CrO}_4^{2-}$) and dichromate ($\\text{Cr}_2\\text{O}_7^{2-}$) ions, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$+4$ and $+6$"
+      },
+      {
+        "id": "B",
+        "text": "$+6$ and $+6$"
+      },
+      {
+        "id": "C",
+        "text": "$+6$ and $+7$"
+      },
+      {
+        "id": "D",
+        "text": "$+3$ and $+6$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The oxidation state of chromium is $+6$ in both $\\text{CrO}_4^{2-}$ and $\\text{Cr}_2\\text{O}_7^{2-}$. Their pH-dependent interconversion is an acid-base equilibrium, not a redox reaction."
+  },
+  {
+    "id": "cmp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which structural parameters correctly describe the dichromate ion ($\\text{Cr}_2\\text{O}_7^{2-}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Two corner-sharing tetrahedra with $\\text{Cr}-\\text{O}-\\text{Cr}$ angle $126^\\circ$, bridging $\\text{Cr}-\\text{O} = 179\\text{ pm}$, and terminal $\\text{Cr}-\\text{O} = 163\\text{ pm}$"
+      },
+      {
+        "id": "B",
+        "text": "Two edge-sharing tetrahedra with $\\text{Cr}-\\text{O}-\\text{Cr}$ angle $109.5^\\circ$, bridging $\\text{Cr}-\\text{O} = 163\\text{ pm}$, and terminal $\\text{Cr}-\\text{O} = 179\\text{ pm}$"
+      },
+      {
+        "id": "C",
+        "text": "Two corner-sharing octahedra with $\\text{Cr}-\\text{O}-\\text{Cr}$ angle $180^\\circ$, bridging $\\text{Cr}-\\text{O} = 179\\text{ pm}$, and terminal $\\text{Cr}-\\text{O} = 163\\text{ pm}$"
+      },
+      {
+        "id": "D",
+        "text": "A single square-planar unit with equal $\\text{Cr}-\\text{O}$ bond lengths of $163\\text{ pm}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The dichromate ion consists of two $\\text{CrO}_4$ tetrahedra sharing one corner oxygen atom with a $\\text{Cr}-\\text{O}-\\text{Cr}$ bond angle of $126^\\circ$, a bridging $\\text{Cr}-\\text{O}$ bond length of $179\\text{ pm}$, and shorter terminal $\\text{Cr}-\\text{O}$ bond lengths of $163\\text{ pm}$."
+  },
+  {
+    "id": "cmp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is $\\text{K}_2\\text{Cr}_2\\text{O}_7$ used as a primary standard in volumetric analysis, whereas $\\text{Na}_2\\text{Cr}_2\\text{O}_7$ is not?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Na}_2\\text{Cr}_2\\text{O}_7$ is insoluble in water"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{K}_2\\text{Cr}_2\\text{O}_7$ has a higher standard reduction potential than $\\text{Na}_2\\text{Cr}_2\\text{O}_7$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Na}_2\\text{Cr}_2\\text{O}_7$ is deliquescent and changes its concentration, whereas $\\text{K}_2\\text{Cr}_2\\text{O}_7$ has no water of crystallisation and is not deliquescent"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Na}_2\\text{Cr}_2\\text{O}_7$ does not oxidise $\\text{I}^-$ to $\\text{I}_2$ in acidic medium"
+      }
+    ],
+    "answer": "C",
+    "solution": "$\\text{Na}_2\\text{Cr}_2\\text{O}_7$ is deliquescent and absorbs moisture, causing its concentration to change, so it cannot serve as a primary standard. $\\text{K}_2\\text{Cr}_2\\text{O}_7$ has no water of crystallisation and is not deliquescent."
+  },
+  {
+    "id": "cmp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the neutral or weakly acidic oxidation of $\\text{MnSO}_4$ by $\\text{KMnO}_4$, what is the role of $\\text{Zn}^{2+}$ ions or $\\text{ZnO}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To oxidise $\\text{Mn}^{2+}$ directly to $\\text{MnO}_4^-$"
+      },
+      {
+        "id": "B",
+        "text": "To prevent $\\text{Mn}^{2+}$ from escaping oxidation by forming insoluble manganous permanganite, $\\text{Mn}^{\\text{II}}[\\text{Mn}^{\\text{IV}}\\text{O}_3]$"
+      },
+      {
+        "id": "C",
+        "text": "To reduce $\\text{MnO}_2$ further to $\\text{Mn}_2\\text{O}_3$"
+      },
+      {
+        "id": "D",
+        "text": "To precipitate $\\text{K}_2\\text{SO}_4$ out of solution"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the reaction $2\\text{KMnO}_4 + 3\\text{MnSO}_4 + 2\\text{H}_2\\text{O} \\rightarrow 5\\text{MnO}_2 + \\text{K}_2\\text{SO}_4 + 2\\text{H}_2\\text{SO}_4$, the presence of $\\text{Zn}^{2+}$ or $\\text{ZnO}$ prevents $\\text{Mn}^{2+}$ ions from escaping oxidation through the formation of insoluble $\\text{Mn}^{\\text{II}}[\\text{Mn}^{\\text{IV}}\\text{O}_3]$ (manganous permanganite)."
+  },
+  {
+    "id": "cmp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which set of products is formed when $\\text{KMnO}_4$ is heated at $200^\\circ\\text{C}$, and what is formed if the green product is then heated to red hot?",
+    "options": [
+      {
+        "id": "A",
+        "text": "At $200^\\circ\\text{C}$: $\\text{K}_2\\text{MnO}_4$ (green) $+ \\text{MnO}_2$ (black) $+ \\text{O}_2$; at red hot: $\\text{K}_2\\text{MnO}_3 + \\text{O}_2$"
+      },
+      {
+        "id": "B",
+        "text": "At $200^\\circ\\text{C}$: $\\text{K}_2\\text{MnO}_3 + \\text{O}_2$; at red hot: $\\text{MnO}_2 + \\text{K}_2\\text{O}$"
+      },
+      {
+        "id": "C",
+        "text": "At $200^\\circ\\text{C}$: $\\text{Mn}_2\\text{O}_7 + \\text{K}_2\\text{O}$; at red hot: $\\text{MnO} + \\text{O}_2$"
+      },
+      {
+        "id": "D",
+        "text": "At $200^\\circ\\text{C}$: $\\text{K}_2\\text{MnO}_4 + \\text{H}_2\\text{O}$; at red hot: $\\text{Mn}_3\\text{O}_4 + \\text{O}_2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Heating $\\text{KMnO}_4$ at $200^\\circ\\text{C}$ gives green $\\text{K}_2\\text{MnO}_4$, black $\\text{MnO}_2$, and $\\text{O}_2$. Further heating of $\\text{K}_2\\text{MnO}_4$ at red hot yields $\\text{K}_2\\text{MnO}_3$ and $\\text{O}_2$."
+  }
+]

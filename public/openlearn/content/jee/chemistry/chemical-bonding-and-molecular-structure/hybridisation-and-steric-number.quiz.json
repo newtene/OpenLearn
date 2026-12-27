@@ -1,0 +1,158 @@
+[
+  {
+    "id": "hyb-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following statements about hybridisation is INCORRECT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It was introduced by Pauling to explain the equivalent nature of covalent bonds."
+      },
+      {
+        "id": "B",
+        "text": "The central atom of a molecule undergoes hybridisation."
+      },
+      {
+        "id": "C",
+        "text": "Hybridisation takes place after bond formation is complete."
+      },
+      {
+        "id": "D",
+        "text": "Full-filled, half-filled, and empty orbitals can all participate in hybridisation."
+      }
+    ],
+    "answer": "C",
+    "solution": "Hybridisation takes place before bond formation, not after. The central atom mixes atomic orbitals of approximately equal energy to form equivalent hybrid orbitals prior to overlapping with surrounding atoms."
+  },
+  {
+    "id": "hyb-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the Steric Number ($\\text{S.N.}$) and hybridisation of nitrogen in $\\text{NH}_4^+$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{S.N.} = 3$, $sp^2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{S.N.} = 4$, $sp^3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{S.N.} = 5$, $sp^3d$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{S.N.} = 2$, $sp$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using the Steric Number formula, $\\text{S.N.} = \\text{number of }\\sigma\\text{-bonds} + \\text{number of lone pairs}$. In $\\text{NH}_4^+$, nitrogen forms $4$ $\\sigma$-bonds and has $0$ lone pairs, giving $\\text{S.N.} = 4 + 0 = 4$, which corresponds to $sp^3$ hybridisation."
+  },
+  {
+    "id": "hyb-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which set of atomic orbitals mixes to form $sp^3d^2$ hybrid orbitals?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$s + p_x + p_y + p_z + d_{xy} + d_{yz}$"
+      },
+      {
+        "id": "B",
+        "text": "$s + p_x + p_y + p_z + d_{z^2} + d_{x^2-y^2}$"
+      },
+      {
+        "id": "C",
+        "text": "$s + p_x + p_y + p_z + d_{z^2} + d_{xy}$"
+      },
+      {
+        "id": "D",
+        "text": "$s + p_x + p_y + d_{z^2} + d_{x^2-y^2} + d_{xy}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In $sp^3d^2$ hybridisation, one $s$ orbital, three $p$ orbitals ($p_x, p_y, p_z$), and two $d$ orbitals ($d_{z^2}$ and $d_{x^2-y^2}$) mix together to form six equivalent hybrid orbitals oriented at $90^\\circ$."
+  },
+  {
+    "id": "hyb-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the $\\text{IF}_7$ molecule, the hybridisation of iodine and the bond angles present are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$sp^3d^3$; five angles of $72^\\circ$ and two angles of $90^\\circ$"
+      },
+      {
+        "id": "B",
+        "text": "$sp^3d^2$; all angles of $90^\\circ$"
+      },
+      {
+        "id": "C",
+        "text": "$sp^3d^3$; all angles of $72^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "$sp^3d$; three angles of $120^\\circ$ and two angles of $90^\\circ$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In $\\text{IF}_7$, iodine forms $7$ $\\sigma$-bonds and has $0$ lone pairs ($\\text{S.N.} = 7$), corresponding to $sp^3d^3$ hybridisation. The seven hybrid orbitals arrange in a pentagonal bipyramidal geometry with five equatorial angles of $72^\\circ$ and two axial angles of $90^\\circ$."
+  },
+  {
+    "id": "hyb-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In liquid $\\text{I}_2\\text{Cl}_6$, the species auto-ionises into a cationic and an anionic part. What are the hybridisations of iodine in the cationic and anionic parts, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$sp^2$ and $sp^3$"
+      },
+      {
+        "id": "B",
+        "text": "$sp^3$ and $sp^3d$"
+      },
+      {
+        "id": "C",
+        "text": "$sp^3$ and $sp^3d^2$"
+      },
+      {
+        "id": "D",
+        "text": "$sp^3d$ and $sp^3d^2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Liquid $\\text{I}_2\\text{Cl}_6$ exists in ionic form as $\\text{ICl}_2^+$ (cationic part) and $\\text{ICl}_4^-$ (anionic part). In $\\text{ICl}_2^+$, iodine has $2$ $\\sigma$-bonds and $2$ lone pairs ($\\text{S.N.} = 4 \\rightarrow sp^3$). In $\\text{ICl}_4^-$, iodine has $4$ $\\sigma$-bonds and $2$ lone pairs ($\\text{S.N.} = 6 \\rightarrow sp^3d^2$)."
+  },
+  {
+    "id": "hyb-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following pairs correctly matches the solid/ionic state species with the hybridisations of its cationic and anionic parts?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{PCl}_5$: $\\text{PCl}_4^+$ ($sp^3$) and $\\text{PCl}_6^-$ ($sp^3d$)"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Cl}_2\\text{O}_6$: $\\text{ClO}_2^+$ ($sp^2$) and $\\text{ClO}_4^-$ ($sp^3$)"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{N}_2\\text{O}_5$: $\\text{NO}_2^+$ ($sp^2$) and $\\text{NO}_3^-$ ($sp^3$)"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{XeF}_6$: $\\text{XeF}_5^+$ ($sp^3d$) and $\\text{F}^-$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In its ionic state, $\\text{Cl}_2\\text{O}_6$ exists as $\\text{ClO}_2^+$ ($sp^2$) and $\\text{ClO}_4^-$ ($sp^3$). By contrast, $\\text{PCl}_6^-$ is $sp^3d^2$ (not $sp^3d$), $\\text{NO}_2^+$ is $sp$ and $\\text{NO}_3^-$ is $sp^2$, and $\\text{XeF}_5^+$ is $sp^3d^2$."
+  }
+]

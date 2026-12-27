@@ -1,0 +1,158 @@
+[
+  {
+    "id": "carc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following correctly represents the order of stability of the $+2$ oxidation state among heavier Group 14 elements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Pb}^{2+} > \\text{Sn}^{2+} > \\text{Ge}^{2+}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Ge}^{2+} > \\text{Sn}^{2+} > \\text{Pb}^{2+}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Sn}^{2+} > \\text{Pb}^{2+} > \\text{Ge}^{2+}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Ge}^{2+} > \\text{Pb}^{2+} > \\text{Sn}^{2+}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Due to the inert pair effect caused by poor shielding of inner $d$ and $f$ orbitals holding the valence $ns^2$ electrons tightly the stability of the $+2$ oxidation state increases down Group 14 in the order $\\text{Ge}^{2+} < \\text{Sn}^{2+} < \\text{Pb}^{2+}$."
+  },
+  {
+    "id": "carc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In Buckminsterfullerene ($\\text{C}_{60}$), how many six-membered and five-membered rings are present?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$12$ six-membered rings and $20$ five-membered rings"
+      },
+      {
+        "id": "B",
+        "text": "$20$ six-membered rings and $12$ five-membered rings"
+      },
+      {
+        "id": "C",
+        "text": "$20$ six-membered rings and $20$ five-membered rings"
+      },
+      {
+        "id": "D",
+        "text": "$16$ six-membered rings and $12$ five-membered rings"
+      }
+    ],
+    "answer": "B",
+    "solution": "A $\\text{C}_{60}$ Buckminsterfullerene molecule has $60$ vertices arranged like a soccer ball, consisting of $20$ six-membered rings and $12$ five-membered rings."
+  },
+  {
+    "id": "carc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement accurately describes the redox behaviour of tin and lead compounds in Group 14?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both $\\text{Sn}^{2+}$ and $\\text{Pb}^{4+}$ act as strong reducing agents."
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Sn}^{2+}$ is a strong oxidising agent, whereas $\\text{Pb}^{4+}$ is a reducing agent."
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Sn}^{2+}$ acts as a reducing agent, whereas $\\text{Pb}^{4+}$ acts as a strong oxidising agent."
+      },
+      {
+        "id": "D",
+        "text": "Both $\\text{Sn}^{4+}$ and $\\text{Pb}^{2+}$ are unstable and disproportionate spontaneously."
+      }
+    ],
+    "answer": "C",
+    "solution": "Tin forms compounds in both $+2$ and $+4$ states, and $\\text{Sn}^{2+}$ readily oxidises to $\\text{Sn}^{4+}$, making it a reducing agent. For lead, $+2$ is stable due to the inert pair effect, so $\\text{Pb}^{4+}$ readily gains $2e^-$ to form $\\text{Pb}^{2+}$ and acts as a strong oxidising agent."
+  },
+  {
+    "id": "carc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the hybridisation of the central atom in the complexes $\\text{SiF}_6^{2-}$, $[\\text{GeCl}_6]^{2-}$, and $[\\text{Sn(OH)}_6]^{2-}$, and why can carbon NOT form $[\\text{CF}_6]^{2-}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$sp^3d$; carbon has too high an electronegativity."
+      },
+      {
+        "id": "B",
+        "text": "$sp^3d^2$; carbon lacks vacant $d$-orbitals in its valence shell."
+      },
+      {
+        "id": "C",
+        "text": "$d^2sp^3$; carbon is an electron-deficient element."
+      },
+      {
+        "id": "D",
+        "text": "$sp^3$; carbon only forms ionic $+4$ compounds."
+      }
+    ],
+    "answer": "B",
+    "solution": "Heavier Group 14 elements ($\\text{Si}, \\text{Ge}, \\text{Sn}$) have vacant $d$-orbitals, allowing them to expand their covalence to $6$ with $sp^3d^2$ hybridisation. Carbon has no $d$-orbitals in its $n=2$ valence shell, limiting its maximum covalence to $4$."
+  },
+  {
+    "id": "carc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following trends is INCORRECT for the Group 14 hydrides $\\text{CH}_4, \\text{SiH}_4, \\text{GeH}_4, \\text{SnH}_4, \\text{PbH}_4$ as you move down the group?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{E–H}$ bond strength decreases."
+      },
+      {
+        "id": "B",
+        "text": "Thermal stability decreases."
+      },
+      {
+        "id": "C",
+        "text": "Reducing strength decreases."
+      },
+      {
+        "id": "D",
+        "text": "Acidic strength increases."
+      }
+    ],
+    "answer": "C",
+    "solution": "Moving down Group 14 from $\\text{CH}_4$ to $\\text{PbH}_4$, $\\text{E–H}$ bond strength decreases and thermal stability decreases. Because the $\\text{E–H}$ bond breaks more easily, both reducing strength and acidic strength increase down the group."
+  },
+  {
+    "id": "carc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following statements about the allotropes of carbon is TRUE?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Diamond is thermodynamically more stable than graphite ($\\Delta_f H^\\circ = 0$ for diamond)."
+      },
+      {
+        "id": "B",
+        "text": "In $\\text{C}_{60}$, five-membered rings can fuse with both five-membered and six-membered rings."
+      },
+      {
+        "id": "C",
+        "text": "The in-plane $\\text{C–C}$ bond length in graphite ($141.5\\text{ pm}$) is shorter than the $\\text{C–C}$ single bond length in diamond ($154\\text{ pm}$)."
+      },
+      {
+        "id": "D",
+        "text": "Non-planarity in $\\text{C}_{60}$ increases its aromaticity and lowers its chemical reactivity."
+      }
+    ],
+    "answer": "C",
+    "solution": "Graphite has an in-plane $\\text{C–C}$ bond length of $141.5\\text{ pm}$ (with partial double-bond character from delocalised $\\pi$-electrons), which is shorter than diamond's $154\\text{ pm}$ $\\text{C–C}$ single bond. Graphite is thermodynamically most stable ($\\Delta_f H^\\circ = 0$), five-membered rings in $\\text{C}_{60}$ only fuse with six-membered rings, and non-planarity diminishes $\\text{C}_{60}$'s aromaticity and increases its reactivity."
+  }
+]

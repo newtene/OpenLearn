@@ -1,0 +1,158 @@
+[
+  {
+    "id": "res-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement about canonical (resonating) structures and the resonance hybrid is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The resonance hybrid has lower energy than any single canonical structure."
+      },
+      {
+        "id": "B",
+        "text": "The molecule rapidly oscillates between its canonical structures in real time."
+      },
+      {
+        "id": "C",
+        "text": "Canonical structures can be isolated individually at low temperatures."
+      },
+      {
+        "id": "D",
+        "text": "Resonance increases the energy of a molecule compared to its most stable canonical form."
+      }
+    ],
+    "answer": "A",
+    "solution": "Resonance stabilizes a molecule because the resonance hybrid has lower energy than any single canonical structure. Canonical forms have no real existence and do not oscillate."
+  },
+  {
+    "id": "res-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Resonance energy is defined as the energy difference between:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The least stable canonical structure and the resonance hybrid"
+      },
+      {
+        "id": "B",
+        "text": "The most stable canonical structure and the resonance hybrid"
+      },
+      {
+        "id": "C",
+        "text": "The two highest-energy canonical structures"
+      },
+      {
+        "id": "D",
+        "text": "Two adjacent atoms in a single Lewis structure"
+      }
+    ],
+    "answer": "B",
+    "solution": "Resonance energy is the energy difference between the most stable resonating (canonical) structure and the resonance hybrid structure."
+  },
+  {
+    "id": "res-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why are the two structures $\\text{H}-\\text{P}(=\\text{O})(\\text{OH})_2$ and $\\text{P}(\\text{OH})_3$ of phosphorous acid ($\\text{H}_3\\text{PO}_3$) NOT resonating structures?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They have different numbers of valence electrons."
+      },
+      {
+        "id": "B",
+        "text": "They have different atomic positions."
+      },
+      {
+        "id": "C",
+        "text": "They have different molecular formulas."
+      },
+      {
+        "id": "D",
+        "text": "One of them contains an unpaired electron."
+      }
+    ],
+    "answer": "B",
+    "solution": "Contributing resonating structures must have identical atomic positions and differ only in the position of electrons. In the two forms of $\\text{H}_3\\text{PO}_3$, a hydrogen atom changes its position between phosphorus and oxygen."
+  },
+  {
+    "id": "res-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the average $\\text{C}-\\text{O}$ bond order in the carbonate ion ($\\text{CO}_3^{2-}$) and in the carboxylate ion ($\\text{RCOO}^-$), respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.5$ and $1.33$"
+      },
+      {
+        "id": "B",
+        "text": "$1.33$ and $1.5$"
+      },
+      {
+        "id": "C",
+        "text": "$1.33$ and $2.0$"
+      },
+      {
+        "id": "D",
+        "text": "$1.0$ and $1.5$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $\\text{CO}_3^{2-}$ (3 equivalent structures), $\\text{BO} = \\frac{2 + 1 + 1}{3} = 1.33$. For $\\text{RCOO}^-$ (2 equivalent structures), $\\text{BO} = \\frac{2 + 1}{2} = 1.5$."
+  },
+  {
+    "id": "res-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which canonical structure of nitrous oxide ($\\text{N}_2\\text{O}$) is NOT feasible, and why?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\overset{\\oplus}{\\text{N}}\\equiv\\text{N}-\\overset{\\ominus}{\\text{O}}$, because oxygen carries a negative charge"
+      },
+      {
+        "id": "B",
+        "text": "$\\overset{\\ominus}{\\text{N}}=\\overset{\\oplus}{\\text{N}}=\\text{O}$, because the central nitrogen carries a positive charge"
+      },
+      {
+        "id": "C",
+        "text": "$\\overset{2\\ominus}{\\text{N}}-\\overset{\\oplus}{\\text{N}}\\equiv\\overset{\\oplus}{\\text{O}}$, because it puts a positive charge on oxygen and like positive charges on adjacent atoms"
+      },
+      {
+        "id": "D",
+        "text": "$\\overset{\\oplus}{\\text{N}}\\equiv\\text{N}-\\overset{\\ominus}{\\text{O}}$, because it violates the octet rule"
+      }
+    ],
+    "answer": "C",
+    "solution": "Structure III ($\\overset{2\\ominus}{\\text{N}}-\\overset{\\oplus}{\\text{N}}\\equiv\\overset{\\oplus}{\\text{O}}$) is not feasible because it places a positive charge on the electronegative oxygen atom and places like positive charges on adjacent nitrogen and oxygen atoms."
+  },
+  {
+    "id": "res-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the correct decreasing order of stability for the canonical structures of vinyl chloride: I: $\\text{CH}_2=\\text{CH}-\\text{Cl}$, II: $\\overset{\\ominus}{\\text{C}}\\text{H}_2-\\text{CH}=\\overset{\\oplus}{\\text{Cl}}$, III: $\\overset{\\oplus}{\\text{C}}\\text{H}_2-\\text{CH}=\\overset{\\ominus}{\\text{Cl}}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{I} > \\text{III} > \\text{II}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{II} > \\text{I} > \\text{III}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{I} > \\text{II} > \\text{III}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{III} > \\text{II} > \\text{I}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Structure I is neutral with complete octets on all atoms (most stable). Structure II has charge separation but maintains complete octets. Structure III violates the octet rule on the $\\text{CH}_2^{\\oplus}$ carbon, making it the least stable. Thus, $\\text{I} > \\text{II} > \\text{III}$."
+  }
+]

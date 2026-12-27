@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pei-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is NOT a polynomial in $x$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3x^4 - 2x + 7$"
+      },
+      {
+        "id": "B",
+        "text": "$(1 + i)x^2 - 5x + 3$"
+      },
+      {
+        "id": "C",
+        "text": "$x^2 + \\frac{4}{x} - 1$"
+      },
+      {
+        "id": "D",
+        "text": "$5$"
+      }
+    ],
+    "answer": "C",
+    "solution": "A polynomial in $x$ must have all exponents of $x$ in the set of whole numbers $\\mathbb{W} = \\{0, 1, 2, \\dots\\}$. In option C, $\\frac{4}{x} = 4x^{-1}$ has exponent $-1 \\notin \\mathbb{W}$, so it is not a polynomial."
+  },
+  {
+    "id": "pei-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "The statement $(x + 3)^2 = x^2 + 6x + 8$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "An identity with infinitely many roots"
+      },
+      {
+        "id": "B",
+        "text": "A quadratic equation with two distinct roots"
+      },
+      {
+        "id": "C",
+        "text": "A linear equation with one root"
+      },
+      {
+        "id": "D",
+        "text": "An equation having no root"
+      }
+    ],
+    "answer": "D",
+    "solution": "Expanding $(x + 3)^2$ gives $x^2 + 6x + 9 = x^2 + 6x + 8$, which simplifies to $1 = 0$. Since this is false for every value of $x$, it is an equation having no root (a contradiction)."
+  },
+  {
+    "id": "pei-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $ax^2 + bx + c = 0$ is satisfied by $x = -2$, $x = 0$, and $x = 5$, then which of the following must be true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$a \\neq 0, b = 0, c = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$a = 0, b \\neq 0, c = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$a = 0, b = 0, c = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$a = 0, b = 0, c \\neq 0$"
+      }
+    ],
+    "answer": "C",
+    "solution": "A polynomial equation of degree $2$ cannot have more than $2$ distinct roots unless it is an identity. Since $ax^2 + bx + c = 0$ is satisfied by three distinct values ($-2, 0, 5$), it must be an identity, which requires $a = b = c = 0$."
+  },
+  {
+    "id": "pei-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For what value(s) of $k \\in \\mathbb{R}$ does $(k^2 - 9)x^2 + (k - 3)x + 5 = 0$ become a linear equation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$k = 3$ only"
+      },
+      {
+        "id": "B",
+        "text": "$k = -3$ only"
+      },
+      {
+        "id": "C",
+        "text": "$k = 3$ or $k = -3$"
+      },
+      {
+        "id": "D",
+        "text": "No real value of $k$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $ax^2 + bx + c = 0$ to be linear, we need $a = 0$ and $b \\neq 0$. Setting $k^2 - 9 = 0$ gives $k = 3$ or $k = -3$. At $k = 3$, $b = 3 - 3 = 0$, leaving $5 = 0$ (contradiction). At $k = -3$, $b = -6 \\neq 0$, giving $-6x + 5 = 0$ (linear). Thus $k = -3$ only."
+  },
+  {
+    "id": "pei-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If the equation $(\\lambda^2 - 5\\lambda + 6)x^2 + (\\lambda^2 - 3\\lambda + 2)x + (\\lambda^2 - 4) = 0$ has more than two roots, then $\\lambda$ equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$3$"
+      },
+      {
+        "id": "D",
+        "text": "$-2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since the equation has more than two roots, it must be an identity, so all coefficients are zero: $\\lambda^2 - 5\\lambda + 6 = 0 \\implies \\lambda = 2, 3$; $\\lambda^2 - 3\\lambda + 2 = 0 \\implies \\lambda = 1, 2$; and $\\lambda^2 - 4 = 0 \\implies \\lambda = 2, -2$. The only common value is $\\lambda = 2$."
+  },
+  {
+    "id": "pei-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Consider $(a^2 - 4)x^2 + (a - 2)x + (a^2 - 5a + 6) = 0$. The set of all real values of $a$ for which this equation has NO root is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\{2\\}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\{-2\\}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\{3\\}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\emptyset$ (no such value of $a$)"
+      }
+    ],
+    "answer": "D",
+    "solution": "The equation $Ax^2 + Bx + C = 0$ has no root only when it is a contradiction: $A = 0$, $B = 0$, and $C \\neq 0$. Here $A = a^2 - 4 = 0 \\implies a = 2, -2$, and $B = a - 2 = 0 \\implies a = 2$. Thus $A = B = 0$ forces $a = 2$. However, at $a = 2$, $C = 2^2 - 5(2) + 6 = 0$, which makes the equation an identity (infinite roots) rather than a contradiction. Therefore, no real value of $a$ gives zero roots."
+  }
+]

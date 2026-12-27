@@ -1,0 +1,158 @@
+[
+  {
+    "id": "vcm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A particle of mass $m$ attached to a light inextensible string of length $R$ is whirled in a vertical circle. What is the minimum horizontal speed $u$ required at the lowest point to complete the vertical circle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sqrt{2gR}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sqrt{4gR}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{5gR}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sqrt{6gR}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "To complete the loop without the string going slack, $T \\ge 0$ at the top, which requires $v_{\\min} = \\sqrt{gR}$ at the highest point. By energy conservation over height $2R$, $u_{\\min}^2 = gR + 2g(2R) = 5gR$, so $u_{\\min} = \\sqrt{5gR}$."
+  },
+  {
+    "id": "vcm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When a particle on a string of length $R$ is projected horizontally from the lowest point with the critical speed $u = \\sqrt{5gR}$, what is the tension in the string at the lowest point?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$mg$"
+      },
+      {
+        "id": "B",
+        "text": "$3mg$"
+      },
+      {
+        "id": "C",
+        "text": "$5mg$"
+      },
+      {
+        "id": "D",
+        "text": "$6mg$"
+      }
+    ],
+    "answer": "D",
+    "solution": "At the lowest point ($\\theta = 0^\\circ$), $T_{\\max} = \\frac{mu^2}{R} + mg$. Substituting $u^2 = 5gR$ gives $T_{\\max} = \\frac{m(5gR)}{R} + mg = 6mg$."
+  },
+  {
+    "id": "vcm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A particle attached to a string of length $L$ is projected horizontally from the lowest point with speed $u = \\sqrt{6gL}$. What is the tension in the string when the particle reaches the topmost point?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$mg$"
+      },
+      {
+        "id": "C",
+        "text": "$2mg$"
+      },
+      {
+        "id": "D",
+        "text": "$5mg$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By energy conservation from bottom to top ($h = 2L$), $v^2 = u^2 - 2g(2L) = 6gL - 4gL = 2gL$. At the top, $T + mg = \\frac{mv^2}{L} = 2mg$, which gives $T = mg$."
+  },
+  {
+    "id": "vcm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For a particle attached to a light string of length $R$ and projected horizontally from the lowest point with speed $u$, under which condition does the particle oscillate in the lower half of the circle without the string ever going slack?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0 < u \\le \\sqrt{2gR}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sqrt{2gR} < u < \\sqrt{5gR}$"
+      },
+      {
+        "id": "C",
+        "text": "$u \\ge \\sqrt{5gR}$"
+      },
+      {
+        "id": "D",
+        "text": "$u = \\sqrt{4gR}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The particle oscillates when its velocity becomes zero before tension becomes zero ($h_2 < h_1$), which simplifies to $\\frac{u^2}{2g} < \\frac{u^2 + Rg}{3g} \\implies u < \\sqrt{2gR}$. At $u = \\sqrt{2gR}$, both $v$ and $T$ become zero simultaneously at $h = R$ ($\\theta = 90^\\circ$). Thus oscillation in the lower half occurs for $0 < u \\le \\sqrt{2gR}$."
+  },
+  {
+    "id": "vcm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A particle attached to a string of length $L$ is projected horizontally from the lowest point with speed $u = \\sqrt{4gL}$. At what angle $\\theta$ from the upward vertical does the string become slack, and what is the maximum height $H$ reached from the lowest point?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\cos\\theta = \\frac{1}{3},\\; H = \\frac{40L}{27}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\cos\\theta = \\frac{2}{3},\\; H = \\frac{50L}{27}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\cos\\theta = \\frac{2}{3},\\; H = \\frac{5L}{3}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\cos\\theta = \\frac{1}{2},\\; H = \\frac{3L}{2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "When $T = 0$ at angle $\\theta$ from the upward vertical, $v^2 = gL\\cos\\theta$. By energy conservation, $v^2 = u^2 - 2gL(1 + \\cos\\theta)$, so $gL\\cos\\theta = 4gL - 2gL - 2gL\\cos\\theta \\implies 3\\cos\\theta = 2 \\implies \\cos\\theta = \\frac{2}{3}$. At the peak of the subsequent parabolic path, the speed is $v\\cos\\theta = \\sqrt{\\frac{2}{3}gL}\\cdot\\frac{2}{3}$. Energy conservation from the bottom to the peak gives $-mgH = \\frac{1}{2}m\\left(\\frac{8}{27}gL\\right) - \\frac{1}{2}m(4gL)$, so $H = 2L - \\frac{4L}{27} = \\frac{50L}{27}$."
+  },
+  {
+    "id": "vcm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A particle of mass $m$ is suspended from the ceiling of a cabin by a light inextensible string of length $\\ell$. The cabin accelerates upward with constant acceleration $a$. If the particle is released from rest when the string makes an angle $\\theta$ with the vertical, what is the tension in the string when it becomes vertical?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$m(g + a)(1 - \\cos\\theta)$"
+      },
+      {
+        "id": "B",
+        "text": "$m(g + a)(2 - \\cos\\theta)$"
+      },
+      {
+        "id": "C",
+        "text": "$m(g + a)(3 - 2\\cos\\theta)$"
+      },
+      {
+        "id": "D",
+        "text": "$m(g - a)(3 - 2\\cos\\theta)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In the cabin frame, the effective downward acceleration is $g + a$. By the work-energy theorem, $\\frac{1}{2}mv^2 = m(g + a)\\ell(1 - \\cos\\theta)$, so $\\frac{mv^2}{\\ell} = 2m(g + a)(1 - \\cos\\theta)$. At the vertical position, $T - m(g + a) = \\frac{mv^2}{\\ell}$, yielding $T = m(g + a)(3 - 2\\cos\\theta)$."
+  }
+]

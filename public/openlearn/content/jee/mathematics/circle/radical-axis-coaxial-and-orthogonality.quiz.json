@@ -1,0 +1,158 @@
+[
+  {
+    "id": "rco-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the equation of the radical axis of the circles $x^2 + y^2 + 2x + 4y - 1 = 0$ and $x^2 + y^2 - 4x + 2y + 3 = 0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3x + y - 2 = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$3x - y + 2 = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$x + 3y - 2 = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$3x + y + 2 = 0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Both circles already have coefficients of $x^2$ and $y^2$ equal to $1$. Subtracting $S_2$ from $S_1$ gives $(2 - (-4))x + (4 - 2)y + (-1 - 3) = 0$, which simplifies to $6x + 2y - 4 = 0$, or $3x + y - 2 = 0$."
+  },
+  {
+    "id": "rco-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If the circles $x^2 + y^2 + 2x + 4y + c = 0$ and $x^2 + y^2 - 4x + 2y + 6 = 0$ intersect orthogonally, what is the value of $c$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6$"
+      },
+      {
+        "id": "B",
+        "text": "$-6$"
+      },
+      {
+        "id": "C",
+        "text": "$0$"
+      },
+      {
+        "id": "D",
+        "text": "$-4$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Here $g_1 = 1, f_1 = 2, c_1 = c$ and $g_2 = -2, f_2 = 1, c_2 = 6$. Using $2g_1g_2 + 2f_1f_2 = c_1 + c_2$, we get $2(1)(-2) + 2(2)(1) = c + 6 \\implies -4 + 4 = c + 6 \\implies c = -6$."
+  },
+  {
+    "id": "rco-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Find the coordinates of the radical centre of the three circles $x^2 + y^2 - 2x - 2y + 1 = 0$, $x^2 + y^2 + 4x - 2y + 4 = 0$, and $x^2 + y^2 - 2x + 6y + 9 = 0$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\left(\\frac{1}{2}, 1\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\left(-\\frac{1}{2}, -1\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\left(-1, -\\frac{1}{2}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\left(\\frac{1}{2}, -1\\right)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The radical axis of the first two circles is $S_1 - S_2 = -6x - 3 = 0 \\implies x = -\\frac{1}{2}$. The radical axis of the first and third circles is $S_1 - S_3 = -8y - 8 = 0 \\implies y = -1$. Solving both gives the radical centre $\\left(-\\frac{1}{2}, -1\\right)$."
+  },
+  {
+    "id": "rco-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A circle belongs to the coaxial system determined by the circle $x^2 + y^2 - 4x + 2y + 1 = 0$ and the radical axis $x - y + 2 = 0$. If it passes through $(1, 1)$, its equation is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2x^2 + 2y^2 - 9x + 5y = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$2x^2 + 2y^2 - 7x + 3y = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$x^2 + y^2 - 3x + y = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$2x^2 + 2y^2 - 9x + 5y + 4 = 0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $S + \\lambda P = 0$, the circle is $(x^2 + y^2 - 4x + 2y + 1) + \\lambda(x - y + 2) = 0$. Substituting $(1, 1)$ gives $(1 + 1 - 4 + 2 + 1) + \\lambda(1 - 1 + 2) = 0 \\implies 1 + 2\\lambda = 0 \\implies \\lambda = -\\frac{1}{2}$. Substituting back and multiplying by $2$ gives $2x^2 + 2y^2 - 9x + 5y = 0$."
+  },
+  {
+    "id": "rco-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Find the equation of the circle passing through the origin $(0, 0)$ and intersecting both $x^2 + y^2 - 2x + 4y + 1 = 0$ and $x^2 + y^2 + 4x - 2y + 3 = 0$ orthogonally.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3x^2 + 3y^2 - 7x - 5y = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$3x^2 + 3y^2 + 7x + 5y = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$x^2 + y^2 + 7x + 5y = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$3x^2 + 3y^2 + 5x + 7y = 0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Let the required circle be $x^2 + y^2 + 2gx + 2fy + c = 0$. Since it passes through $(0, 0)$, we have $c = 0$. Orthogonality with the first circle ($g_1 = -1, f_1 = 2, c_1 = 1$) gives $-2g + 4f = 1$. Orthogonality with the second circle ($g_2 = 2, f_2 = -1, c_2 = 3$) gives $4g - 2f = 3$. Solving these two linear equations yields $g = \\frac{7}{6}$ and $f = \\frac{5}{6}$. Thus the circle is $x^2 + y^2 + \\frac{7}{3}x + \\frac{5}{3}y = 0$, or $3x^2 + 3y^2 + 7x + 5y = 0$."
+  },
+  {
+    "id": "rco-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the equation of the circle that is orthogonal to all three circles $x^2 + y^2 = 1$, $x^2 + y^2 - 8x + 15 = 0$, and $x^2 + y^2 + 10y + 24 = 0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x^2 + y^2 - 4x + 5y + 1 = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$x^2 + y^2 - 4x - 5y + 1 = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$x^2 + y^2 + 4x - 5y - 1 = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$x^2 + y^2 - 4x + 5y - 1 = 0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The centre of the circle orthogonal to all three circles is their radical centre, which is $\\left(2, -\\frac{5}{2}\\right)$. Its radius squared equals the power of the radical centre with respect to $x^2 + y^2 - 1 = 0$, namely $r^2 = 2^2 + \\left(-\\frac{5}{2}\\right)^2 - 1 = \\frac{37}{4}$. Hence the equation is $(x - 2)^2 + \\left(y + \\frac{5}{2}\\right)^2 = \\frac{37}{4}$, which simplifies to $x^2 + y^2 - 4x + 5y + 1 = 0$."
+  }
+]

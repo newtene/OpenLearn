@@ -1,0 +1,158 @@
+[
+  {
+    "id": "res-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following statements accurately describes resonating (canonical) structures and the resonance hybrid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Resonating structures are real molecules that rapidly interconvert in equilibrium."
+      },
+      {
+        "id": "B",
+        "text": "The resonance hybrid is a hypothetical average, while canonical structures are real."
+      },
+      {
+        "id": "C",
+        "text": "Resonating structures are hypothetical contributing forms, and the resonance hybrid is the real structure."
+      },
+      {
+        "id": "D",
+        "text": "Resonating structures differ in the positions of hydrogen nuclei."
+      }
+    ],
+    "answer": "C",
+    "solution": "Canonical (resonating) structures are not real structures; they are hypothetical representations used to explain properties and reactivity. The actual molecule is a single resonance hybrid."
+  },
+  {
+    "id": "res-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What distinguishes a pair of resonating structures from a pair of tautomers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Resonating structures have the same arrangement of atomic nuclei, whereas tautomers differ in nuclear positions."
+      },
+      {
+        "id": "B",
+        "text": "Resonating structures have different numbers of unpaired electrons."
+      },
+      {
+        "id": "C",
+        "text": "Tautomers only involve $\\pi \\to \\pi$ conjugation."
+      },
+      {
+        "id": "D",
+        "text": "Resonating structures always have different molecular formulas."
+      }
+    ],
+    "answer": "A",
+    "solution": "All resonating structures must have the exact same arrangement of atomic nuclei and the same number of paired and unpaired electrons. In tautomerism, a hydrogen nucleus shifts position."
+  },
+  {
+    "id": "res-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which canonical structure is MORE stable between $\\text{CH}_3-\\text{C}^+=\\text{O}$ (I) and $\\text{CH}_3-\\text{C}\\equiv\\text{O}^+$ (II), and why?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Structure (I), because oxygen is too electronegative to hold a positive charge."
+      },
+      {
+        "id": "B",
+        "text": "Structure (II), because all atoms have a complete octet."
+      },
+      {
+        "id": "C",
+        "text": "Structure (I), because it has fewer covalent bonds."
+      },
+      {
+        "id": "D",
+        "text": "Both have equal stability because they have the same net charge."
+      }
+    ],
+    "answer": "B",
+    "solution": "By Rule 1, a resonating structure with complete octets on all atoms is more stable than one with an incomplete octet. In (II), both C and O have complete octets, whereas C in (I) has only 6 valence electrons."
+  },
+  {
+    "id": "res-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why does the carboxylate ion ($\\text{RCOO}^-$) have greater resonance energy than a carboxylic acid ($\\text{RCOOH}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carboxylic acid has no $\\pi$ electrons available for conjugation."
+      },
+      {
+        "id": "B",
+        "text": "Carboxylate ion has equivalent canonical structures without extra charge separation, whereas carboxylic acid suffers charge separation in its second canonical form."
+      },
+      {
+        "id": "C",
+        "text": "Carboxylic acid is non-planar and cannot undergo resonance."
+      },
+      {
+        "id": "D",
+        "text": "Carboxylate ion has fewer covalent bonds than carboxylic acid."
+      }
+    ],
+    "answer": "B",
+    "solution": "The carboxylate ion delocalizes its single negative charge across two equivalent oxygen atoms without creating new charge separation. Carboxylic acid must separate $+$ and $-$ charges in its second canonical structure, lowering its resonance stabilization."
+  },
+  {
+    "id": "res-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the correct decreasing order of $\\text{C}-\\text{Cl}$ bond length among vinyl chloride (a), propyl chloride (b), and chlorobenzene (c)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "(a) > (b) > (c)"
+      },
+      {
+        "id": "B",
+        "text": "(c) > (a) > (b)"
+      },
+      {
+        "id": "C",
+        "text": "(b) > (a) > (c)"
+      },
+      {
+        "id": "D",
+        "text": "(b) > (c) > (a)"
+      }
+    ],
+    "answer": "C",
+    "solution": "Propyl chloride (b) has no resonance, so its $\\text{C}-\\text{Cl}$ bond is a pure single bond (longest). Vinyl chloride (a) has lone-pair $\\to \\pi$ resonance giving partial double-bond character, and chlorobenzene (c) has even more extensive resonance delocalization into the aromatic ring, making its $\\text{C}-\\text{Cl}$ bond the shortest."
+  },
+  {
+    "id": "res-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why is azulene soluble in aqueous acid while its isomer naphthalene is insoluble?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Naphthalene has no resonating structures."
+      },
+      {
+        "id": "B",
+        "text": "Azulene is non-aromatic and reacts rapidly with water."
+      },
+      {
+        "id": "C",
+        "text": "Azulene has a significant dipolar canonical structure consisting of two aromatic $6\\pi$-electron rings, making it polar and basic enough to dissolve in aqueous acid."
+      },
+      {
+        "id": "D",
+        "text": "Naphthalene has a higher dipole moment than azulene."
+      }
+    ],
+    "answer": "C",
+    "solution": "In azulene, electron transfer from the 7-membered ring to the 5-membered ring produces a dipolar canonical structure with an aromatic $6\\pi$ cyclopentadienyl anion and an aromatic $6\\pi$ tropylium cation. This significant dipolar contribution makes azulene soluble in aqueous acid."
+  }
+]

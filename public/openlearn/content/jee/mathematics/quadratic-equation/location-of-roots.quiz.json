@@ -1,0 +1,158 @@
+[
+  {
+    "id": "lor-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For $f(x) = ax^2 + bx + c = 0$ with $a > 0$, which set of conditions is necessary and sufficient for both roots to be strictly less than $x_0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$D \\ge 0$, $f(x_0) > 0$, and $-\\frac{b}{2a} < x_0$"
+      },
+      {
+        "id": "B",
+        "text": "$D \\ge 0$, $f(x_0) < 0$, and $-\\frac{b}{2a} < x_0$"
+      },
+      {
+        "id": "C",
+        "text": "$f(x_0) > 0$ and $-\\frac{b}{2a} < x_0$"
+      },
+      {
+        "id": "D",
+        "text": "$D > 0$, $f(x_0) > 0$, and $-\\frac{b}{2a} > x_0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For an upward-opening parabola ($a > 0$), both roots are less than $x_0$ if and only if real roots exist ($D \\ge 0$), the curve is above the $x$-axis at $x_0$ ($f(x_0) > 0$), and the vertex lies to the left of $x_0$ ($-\\frac{b}{2a} < x_0$)."
+  },
+  {
+    "id": "lor-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For $f(x) = ax^2 + bx + c = 0$ with $a > 0$, what is the necessary and sufficient condition for a real number $x_0$ to lie strictly between the two roots ($\\alpha < x_0 < \\beta$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$D > 0$ and $f(x_0) > 0$"
+      },
+      {
+        "id": "B",
+        "text": "$f(x_0) < 0$"
+      },
+      {
+        "id": "C",
+        "text": "$f(x_0) > 0$ and $-\\frac{b}{2a} = x_0$"
+      },
+      {
+        "id": "D",
+        "text": "$D \\ge 0$ and $f(x_0) \\le 0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $a > 0$, the parabola opens upwards. If $f(x_0) < 0$, the continuous curve must cross the $x$-axis once to the left of $x_0$ and once to the right of $x_0$, automatically ensuring $D > 0$ and $\\alpha < x_0 < \\beta$."
+  },
+  {
+    "id": "lor-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Find all real values of $k$ for which one root of $x^2 - (k + 1)x + k^2 + k - 8 = 0$ exceeds $2$ and the other is less than $2$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(-2, 3)$"
+      },
+      {
+        "id": "B",
+        "text": "$[-2, 3]$"
+      },
+      {
+        "id": "C",
+        "text": "$(-\\infty, -2) \\cup (3, \\infty)$"
+      },
+      {
+        "id": "D",
+        "text": "$(0, 3)$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Here $a = 1 > 0$ and $2$ lies between the roots, so we require $f(2) < 0$. Substituting $x = 2$ gives $4 - 2(k + 1) + k^2 + k - 8 < 0 \\implies k^2 - k - 6 < 0 \\implies (k - 3)(k + 2) < 0$, so $k \\in (-2, 3)$."
+  },
+  {
+    "id": "lor-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If both roots of $x^2 - (m - 3)x + m = 0$ are strictly greater than $2$, then $m$ belongs to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[9, \\infty)$"
+      },
+      {
+        "id": "B",
+        "text": "$(7, 10)$"
+      },
+      {
+        "id": "C",
+        "text": "$[9, 10)$"
+      },
+      {
+        "id": "D",
+        "text": "$(-\\infty, 1] \\cup [9, \\infty)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "We need: (1) $D = (m - 3)^2 - 4m = (m - 1)(m - 9) \\ge 0 \\implies m \\in (-\\infty, 1] \\cup [9, \\infty)$; (2) $f(2) = 4 - 2(m - 3) + m = 10 - m > 0 \\implies m < 10$; (3) $-\\frac{b}{2a} = \\frac{m - 3}{2} > 2 \\implies m > 7$. Intersecting all three gives $m \\in [9, 10)$."
+  },
+  {
+    "id": "lor-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Find all real values of $a$ for which exactly one root of $x^2 - (a + 1)x + 2a = 0$ lies in the open interval $(0, 3)$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(-\\infty, 0) \\cup (6, \\infty)$"
+      },
+      {
+        "id": "B",
+        "text": "$(-\\infty, 0] \\cup (6, \\infty)$"
+      },
+      {
+        "id": "C",
+        "text": "$(-\\infty, 0] \\cup [6, \\infty)$"
+      },
+      {
+        "id": "D",
+        "text": "$(0, 6)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "First, $f(0)f(3) < 0 \\implies 2a(9 - 3(a + 1) + 2a) < 0 \\implies 2a(6 - a) < 0 \\implies a < 0$ or $a > 6$. Checking endpoints: at $a = 0$, $x^2 - x = 0$ gives roots $0, 1$, and $1 \\in (0, 3)$ (include $a = 0$); at $a = 6$, $x^2 - 7x + 12 = 0$ gives roots $3, 4$, neither in $(0, 3)$ (exclude $a = 6$). Hence $a \\in (-\\infty, 0] \\cup (6, \\infty)$."
+  },
+  {
+    "id": "lor-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $\\alpha, \\beta$ are the roots of $x^2 - 2p(x - 4) - 15 = 0$ such that $\\alpha < 1$ and $\\beta > 2$, then $p$ lies in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(-\\infty, \\frac{7}{3})$"
+      },
+      {
+        "id": "B",
+        "text": "$(-\\infty, \\frac{11}{4})$"
+      },
+      {
+        "id": "C",
+        "text": "$(\\frac{7}{3}, \\frac{11}{4})$"
+      },
+      {
+        "id": "D",
+        "text": "$(\\frac{7}{3}, \\infty)$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Let $f(x) = x^2 - 2p(x - 4) - 15$. Since $a = 1 > 0$ and $\\alpha < 1 < 2 < \\beta$, we require $f(1) < 0$ and $f(2) < 0$. From $f(1) = 1 + 6p - 15 < 0$, we get $p < \\frac{7}{3}$. From $f(2) = 4 + 4p - 15 < 0$, we get $p < \\frac{11}{4}$. Their intersection is $p \\in (-\\infty, \\frac{7}{3})$."
+  }
+]

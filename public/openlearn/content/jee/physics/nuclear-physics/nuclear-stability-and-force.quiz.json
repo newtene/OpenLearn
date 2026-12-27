@@ -1,0 +1,158 @@
+[
+  {
+    "id": "nsf-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "On the neutron number ($N$) versus proton number ($Z$) stability curve, how does the ratio $\\frac{N}{Z}$ behave as we move from light stable nuclides to the heaviest stable nuclides?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It stays constant at $\\frac{N}{Z} = 1$ for all stable nuclides"
+      },
+      {
+        "id": "B",
+        "text": "It starts at $\\frac{N}{Z} = 1$ for light stable nuclides and increases to about $1.6$ for the heaviest stable nuclides"
+      },
+      {
+        "id": "C",
+        "text": "It starts at $\\frac{N}{Z} = 1.6$ for light stable nuclides and decreases to $1$ for heavy stable nuclides"
+      },
+      {
+        "id": "D",
+        "text": "It decreases from $1$ to $0.6$ as $Z$ increases"
+      }
+    ],
+    "answer": "B",
+    "solution": "For light stable nuclides, the number of neutrons equals the number of protons ($\\frac{N}{Z} = 1$). As nuclides become heavier, more neutrons are required to stabilize the nucleus, so $\\frac{N}{Z}$ increases and reaches approximately $1.6$ for the heaviest stable nuclides."
+  },
+  {
+    "id": "nsf-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement correctly describes the strength and range of the nuclear force?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is weaker than the electrostatic force and acts over infinite distances"
+      },
+      {
+        "id": "B",
+        "text": "It is a repulsive, long-range force acting only between protons"
+      },
+      {
+        "id": "C",
+        "text": "It is the strongest force within nuclear dimensions ($F_n \\approx 100\\, F_e$) and is short-range, acting only inside the nucleus"
+      },
+      {
+        "id": "D",
+        "text": "It is equal in strength to the electrostatic force and acts between electrons and protons"
+      }
+    ],
+    "answer": "C",
+    "solution": "Within nuclear dimensions (around $10^{-15}\\text{ m}$), the nuclear force is basically attractive, is the strongest force ($F_n \\approx 100\\, F_e$), and is a short-range force that acts only inside the nucleus."
+  },
+  {
+    "id": "nsf-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An unstable nuclide lies to the left (above) the stability belt on the $N$ vs $Z$ plot, so $\\frac{N}{Z} > \\left(\\frac{N}{Z}\\right)_{\\text{stable}}$. Which decay mode will it undergo to move toward stability?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\beta^-$ decay, converting a neutron into a proton"
+      },
+      {
+        "id": "B",
+        "text": "$\\beta^+$ decay, converting a proton into a neutron"
+      },
+      {
+        "id": "C",
+        "text": "$K$-capture, absorbing a $K$-shell electron"
+      },
+      {
+        "id": "D",
+        "text": "$\\gamma$ decay, changing $Z$ without changing $N$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Nuclides to the left (above) the stability belt have excess neutrons ($\\frac{N}{Z} > \\left(\\frac{N}{Z}\\right)_{\\text{stable}}$). They undergo $\\beta^-$ decay ($n \\rightarrow p + {}_{-1}e^0 + \\bar{\\nu}$), which decreases $N$ by $1$ and increases $Z$ by $1$, lowering $\\frac{N}{Z}$ toward the stability curve."
+  },
+  {
+    "id": "nsf-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In $K$-capture, a proton-rich nucleus absorbs an atomic electron from the $K$-shell. Which of the following is emitted alongside the daughter nucleus $Y$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "An antineutrino and a positron"
+      },
+      {
+        "id": "B",
+        "text": "A neutrino and characteristic X-rays of the daughter atom $Y$"
+      },
+      {
+        "id": "C",
+        "text": "An electron and an alpha particle"
+      },
+      {
+        "id": "D",
+        "text": "Only a gamma-ray photon with no neutrino"
+      }
+    ],
+    "answer": "B",
+    "solution": "In $K$-capture, $p + {}_{-1}e^0 \\rightarrow n + \\nu$. For an atom ${}_Z^A X$, the process is ${}_Z^A X \\rightarrow {}_{Z-1}^A Y + \\nu + Q + \\text{characteristic X-rays of } Y$, as outer electrons fill the $K$-shell vacancy."
+  },
+  {
+    "id": "nsf-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two nucleons inside a nucleus are separated by a fixed distance $r$. In Case 1, both nucleons have spin quantum number $m_s = +\\frac{1}{2}$. In Case 2, one nucleon has $m_s = +\\frac{1}{2}$ and the other has $m_s = -\\frac{1}{2}$. How does the nuclear force compare between Case 1 and Case 2?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The nuclear force is identical in both cases because it depends only on the distance $r$"
+      },
+      {
+        "id": "B",
+        "text": "The nuclear force is stronger in Case 1 (parallel spins) than in Case 2 (antiparallel spins)"
+      },
+      {
+        "id": "C",
+        "text": "The nuclear force is stronger in Case 2 (antiparallel spins) than in Case 1 (parallel spins)"
+      },
+      {
+        "id": "D",
+        "text": "The nuclear force is attractive in Case 1 and zero in Case 2"
+      }
+    ],
+    "answer": "B",
+    "solution": "The nuclear force is non-central and spin-dependent: it is not determined solely by the separation $r$. It is stronger when the nucleon spins are parallel (both $m_s = +\\frac{1}{2}$ or both $m_s = -\\frac{1}{2}$) and weaker when the spins are antiparallel ($m_s = +\\frac{1}{2}$ and $m_s = -\\frac{1}{2}$)."
+  },
+  {
+    "id": "nsf-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Consider the nuclides ${}_8^{19}\\text{O}$ and ${}_{13}^{25}\\text{Al}$, both in the light-nuclide region where $\\left(\\frac{N}{Z}\\right)_{\\text{stable}} = 1$. Which pair of decay modes correctly matches ${}_8^{19}\\text{O}$ and ${}_{13}^{25}\\text{Al}$ respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "${}_8^{19}\\text{O}$ undergoes $\\beta^+$ decay; ${}_{13}^{25}\\text{Al}$ undergoes $\\beta^-$ decay"
+      },
+      {
+        "id": "B",
+        "text": "Both ${}_8^{19}\\text{O}$ and ${}_{13}^{25}\\text{Al}$ undergo $\\beta^-$ decay"
+      },
+      {
+        "id": "C",
+        "text": "${}_8^{19}\\text{O}$ undergoes $\\beta^-$ decay; ${}_{13}^{25}\\text{Al}$ undergoes $\\beta^+$ decay (or $K$-capture)"
+      },
+      {
+        "id": "D",
+        "text": "Both ${}_8^{19}\\text{O}$ and ${}_{13}^{25}\\text{Al}$ undergo $\\beta^+$ decay"
+      }
+    ],
+    "answer": "C",
+    "solution": "For ${}_8^{19}\\text{O}$, $N = 11$ and $Z = 8$, so $\\frac{N}{Z} = 1.375 > 1$ (excess neutrons, left/above stability belt), which leads to $\\beta^-$ decay. For ${}_{13}^{25}\\text{Al}$, $N = 12$ and $Z = 13$, so $\\frac{N}{Z} = \\frac{12}{13} < 1$ (excess protons, right/below stability belt), which leads to $\\beta^+$ decay (or $K$-capture)."
+  }
+]

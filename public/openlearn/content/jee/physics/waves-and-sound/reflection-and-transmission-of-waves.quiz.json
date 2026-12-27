@@ -1,0 +1,158 @@
+[
+  {
+    "id": "rtw-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A transverse pulse on a taut string reflects off a completely free end (such as a frictionless ring on a vertical rod). What is the phase change undergone by the reflected wave?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\pi}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\pi$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\pi$"
+      }
+    ],
+    "answer": "A",
+    "solution": "At a free end, there is no rigid support to exert an opposite reaction force, so the reflected wave returns upright with zero phase change ($\\Delta\\phi = 0$). In the amplitude formula $A_r = \\frac{v_2 - v_1}{v_1 + v_2}A_i$, a free end corresponds to $v_2 \\to \\infty$, giving $A_r = +A_i$."
+  },
+  {
+    "id": "rtw-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When a mechanical wave is transmitted from one medium to another with a different wave speed, which of the following sets of properties remains unchanged?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Wave speed, wavelength, and wave number"
+      },
+      {
+        "id": "B",
+        "text": "Frequency, time period, and angular frequency"
+      },
+      {
+        "id": "C",
+        "text": "Amplitude, intensity, and wavelength"
+      },
+      {
+        "id": "D",
+        "text": "Frequency, amplitude, and wave speed"
+      }
+    ],
+    "answer": "B",
+    "solution": "During transmission (refraction), the boundary oscillates at the exact rate driven by the incident wave, so frequency $f$, time period $T = 1/f$, and angular frequency $\\omega = 2\\pi f$ do not change. Wave speed $v$, wavelength $\\lambda$, wave number $k$, amplitude $A$, and intensity $I$ all change."
+  },
+  {
+    "id": "rtw-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A wave pulse of amplitude $A_i = 10\\text{ cm}$ travels in a medium with speed $v_1 = 15\\text{ m/s}$ and strikes a boundary with a second medium where the speed is $v_2 = 35\\text{ m/s}$. What are the amplitudes of the reflected and transmitted waves?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$A_r = -4\\text{ cm}$, $A_t = 6\\text{ cm}$"
+      },
+      {
+        "id": "B",
+        "text": "$A_r = +4\\text{ cm}$, $A_t = 14\\text{ cm}$"
+      },
+      {
+        "id": "C",
+        "text": "$A_r = +4\\text{ cm}$, $A_t = 6\\text{ cm}$"
+      },
+      {
+        "id": "D",
+        "text": "$A_r = -4\\text{ cm}$, $A_t = 14\\text{ cm}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using the boundary amplitude formulas: $$A_r = \\left(\\frac{v_2 - v_1}{v_1 + v_2}\\right)A_i = \\left(\\frac{35 - 15}{15 + 35}\\right)(10\\text{ cm}) = \\frac{20}{50}(10\\text{ cm}) = +4\\text{ cm}$$ and $$A_t = \\left(\\frac{2v_2}{v_1 + v_2}\\right)A_i = \\left(\\frac{2 \\times 35}{15 + 35}\\right)(10\\text{ cm}) = \\frac{70}{50}(10\\text{ cm}) = 14\\text{ cm}.$$ Notice that $A_i + A_r = 10 + 4 = 14 = A_t$, satisfying displacement continuity."
+  },
+  {
+    "id": "rtw-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two taut strings $1$ and $2$ are joined at $x = 0$ and kept under the same tension $T$. The linear mass density of string $2$ is four times that of string $1$ ($\\mu_2 = 4\\mu_1$). If a wave travels from string $1$ toward string $2$, what is the ratio of the reflected amplitude to the incident amplitude, $A_r / A_i$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$+\\frac{1}{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\frac{1}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\frac{3}{5}$"
+      },
+      {
+        "id": "D",
+        "text": "$+\\frac{2}{3}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $v = \\sqrt{T/\\mu}$ and $T$ is the same, $v_2 = \\sqrt{T/(4\\mu_1)} = \\frac{v_1}{2}$. Substituting $v_2 = v_1 / 2$ into the reflected amplitude formula: $$\\frac{A_r}{A_i} = \\frac{v_2 - v_1}{v_1 + v_2} = \\frac{\\frac{v_1}{2} - v_1}{v_1 + \\frac{v_1}{2}} = \\frac{-1/2}{3/2} = -\\frac{1}{3}.$$ The negative sign indicates a $\\pi$ phase inversion."
+  },
+  {
+    "id": "rtw-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An incident wave $y_i(x, t) = A_i \\sin\\left[\\omega\\left(t - \\frac{x}{v_1}\\right)\\right]$ strikes a boundary at $x = 0$ with a medium of wave speed $v_2$. If the reflected wave has half the amplitude of the incident wave and is inverted, what is the ratio $v_1 / v_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2$"
+      },
+      {
+        "id": "B",
+        "text": "$3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{3}$"
+      },
+      {
+        "id": "D",
+        "text": "$4$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Because the reflected wave has half the incident amplitude and is inverted, $A_r = -\\frac{A_i}{2}$. Using $A_r = \\left(\\frac{v_2 - v_1}{v_1 + v_2}\\right)A_i$: $$-\\frac{1}{2} = \\frac{v_2 - v_1}{v_1 + v_2}$$ Cross-multiplying gives $-(v_1 + v_2) = 2(v_2 - v_1)$, so $-v_1 - v_2 = 2v_2 - 2v_1$, which simplifies to $v_1 = 3v_2$, or $\\frac{v_1}{v_2} = 3$."
+  },
+  {
+    "id": "rtw-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For a displacement wave crossing a boundary at $x = 0$ from Medium 1 (speed $v_1$) to Medium 2 (speed $v_2$), which pair of boundary conditions directly yields the amplitude relations $A_r = \\left(\\frac{v_2 - v_1}{v_1 + v_2}\\right)A_i$ and $A_t = \\left(\\frac{2v_2}{v_1 + v_2}\\right)A_i$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$y_i + y_r = y_t$ and $\\frac{\\partial y_i}{\\partial x} - \\frac{\\partial y_r}{\\partial x} = \\frac{\\partial y_t}{\\partial x}$ at $x = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$y_i - y_r = y_t$ and $\\frac{\\partial y_i}{\\partial x} + \\frac{\\partial y_r}{\\partial x} = \\frac{\\partial y_t}{\\partial x}$ at $x = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$y_i + y_r = y_t$ and $\\frac{\\partial y_i}{\\partial x} + \\frac{\\partial y_r}{\\partial x} = \\frac{\\partial y_t}{\\partial x}$ at $x = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$y_i + y_r = y_t$ and $v_1 A_i = v_2 A_t$ at $x = 0$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Continuity of displacement at $x = 0$ requires $y_i + y_r = y_t$ (giving $A_i + A_r = A_t$), and continuity of slope at $x = 0$ requires $\\frac{\\partial y_i}{\\partial x} + \\frac{\\partial y_r}{\\partial x} = \\frac{\\partial y_t}{\\partial x}$ (giving $A_i - A_r = \\frac{v_1}{v_2}A_t$). Solving these two equations simultaneously yields the exact expressions for $A_r$ and $A_t$."
+  }
+]

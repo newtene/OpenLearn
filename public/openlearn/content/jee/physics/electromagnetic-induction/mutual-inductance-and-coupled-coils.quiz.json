@@ -1,0 +1,158 @@
+[
+  {
+    "id": "mut-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following factors does the mutual inductance $M$ between two air-core coils NOT depend on?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The number of turns in each coil"
+      },
+      {
+        "id": "B",
+        "text": "The relative orientation of the two coils"
+      },
+      {
+        "id": "C",
+        "text": "The instantaneous current flowing through the coils"
+      },
+      {
+        "id": "D",
+        "text": "The size and relative position of the coils"
+      }
+    ],
+    "answer": "C",
+    "solution": "Mutual inductance $M$ is a purely geometric quantity that depends on the size, number of turns, relative position, and relative orientation of the two circuits, not on the currents flowing through them."
+  },
+  {
+    "id": "mut-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Two coils have self-inductances $L_1 = 2\\text{ H}$ and $L_2 = 8\\text{ H}$. What is the maximum possible mutual inductance between them?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\text{ H}$"
+      },
+      {
+        "id": "B",
+        "text": "$4\\text{ H}$"
+      },
+      {
+        "id": "C",
+        "text": "$5\\text{ H}$"
+      },
+      {
+        "id": "D",
+        "text": "$16\\text{ H}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The upper bound on mutual inductance is given by $M \\le \\sqrt{L_1 L_2}$. Substituting $L_1 = 2\\text{ H}$ and $L_2 = 8\\text{ H}$ gives $$M_{\\max} = \\sqrt{2 \\times 8} = \\sqrt{16} = 4\\text{ H}.$$"
+  },
+  {
+    "id": "mut-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two coupled coils connected in series aiding have a total inductance of $20\\text{ mH}$, and when connected in series opposing their total inductance is $12\\text{ mH}$. What is their mutual inductance $M$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\text{ mH}$"
+      },
+      {
+        "id": "B",
+        "text": "$4\\text{ mH}$"
+      },
+      {
+        "id": "C",
+        "text": "$8\\text{ mH}$"
+      },
+      {
+        "id": "D",
+        "text": "$16\\text{ mH}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For series aiding, $L_1 = L_A + L_B + 2M = 20\\text{ mH}$. For series opposing, $L_2 = L_A + L_B - 2M = 12\\text{ mH}$. Therefore, $$M = \\frac{L_1 - L_2}{4} = \\frac{20 - 12}{4} = 2\\text{ mH}.$$"
+  },
+  {
+    "id": "mut-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two concentric circular coils of radii $a_1$ and $a_2$ ($a_1 \\ll a_2$) have their planes inclined at an angle $\\theta = 60^\\circ$ to each other. What is the mutual inductance between them?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\mu_0 \\pi a_1^2}{2 a_2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\mu_0 \\pi a_1^2}{4 a_2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\sqrt{3}\\mu_0 \\pi a_1^2}{4 a_2}$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Passing a current $i$ through the larger coil creates a field $B = \\frac{\\mu_0 i}{2 a_2}$ at the center. The flux through the smaller coil of area $\\pi a_1^2$ tilted at angle $\\theta$ is $\\phi = \\left(\\frac{\\mu_0 i}{2 a_2}\\right)(\\pi a_1^2)\\cos\\theta$. For $\\theta = 60^\\circ$, $\\cos 60^\\circ = \\frac{1}{2}$, so $$M = \\frac{\\mu_0 \\pi a_1^2}{4 a_2}.$$"
+  },
+  {
+    "id": "mut-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two coupled coils have self-inductances $L_1 = 2\\text{ H}$ and $L_2 = 3\\text{ H}$, with mutual inductance $M = 1\\text{ H}$. If they carry steady currents $I_1 = 2\\text{ A}$ and $I_2 = 2\\text{ A}$ such that their mutual fluxes aid each other, what is the total magnetic energy stored in the system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10\\text{ J}$"
+      },
+      {
+        "id": "B",
+        "text": "$12\\text{ J}$"
+      },
+      {
+        "id": "C",
+        "text": "$14\\text{ J}$"
+      },
+      {
+        "id": "D",
+        "text": "$18\\text{ J}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The magnetic energy stored in two coupled circuits is $$U_M = \\frac{1}{2}L_1 I_1^2 + M I_1 I_2 + \\frac{1}{2}L_2 I_2^2.$$ Substituting $L_1 = 2\\text{ H}$, $L_2 = 3\\text{ H}$, $M = 1\\text{ H}$, $I_1 = 2\\text{ A}$, and $I_2 = 2\\text{ A}$ gives $$U_M = \\frac{1}{2}(2)(2)^2 + (1)(2)(2) + \\frac{1}{2}(3)(2)^2 = 4 + 4 + 6 = 14\\text{ J}.$$"
+  },
+  {
+    "id": "mut-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two concentric coplanar circular loops have radii $a$ and $b$ ($a \\ll b$). The outer loop contains a resistance $R$ and a capacitor $C$ in series (neglecting its self-inductance). If the current in the inner loop varies as $i = 2t^2$, what is the steady-state current approached in the outer loop as $t \\to \\infty$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\mu_0 \\pi a^2}{bR}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2\\mu_0 \\pi a^2 C}{b}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2\\mu_0 \\pi a^2 R}{bC}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The mutual inductance is $M = \\frac{\\mu_0 \\pi a^2}{2b}$, and with $i = 2t^2$, the induced EMF in the outer loop is $e = M\\frac{di}{dt} = \\frac{2\\mu_0 \\pi a^2 t}{b}$. Writing KVL as $e - \\frac{q}{C} - i_{\\text{cap}}R = 0$ and differentiating with respect to $t$ gives $R\\frac{di_{\\text{cap}}}{dt} + \\frac{i_{\\text{cap}}}{C} = \\frac{2\\mu_0 \\pi a^2}{b}$. Solving with $i_{\\text{cap}}(0) = 0$ yields $$i_{\\text{cap}}(t) = \\frac{2\\mu_0 \\pi a^2 C}{b}\\left(1 - e^{-t/RC}\\right).$$ As $t \\to \\infty$, $e^{-t/RC} \\to 0$, so the current approaches $\\frac{2\\mu_0 \\pi a^2 C}{b}$."
+  }
+]

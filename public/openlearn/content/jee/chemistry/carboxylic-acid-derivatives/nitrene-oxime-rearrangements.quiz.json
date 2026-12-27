@@ -1,0 +1,158 @@
+[
+  {
+    "id": "slbr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the Schmidt reaction, a carboxylic acid ($\\text{RCOOH}$) reacts with hydrazoic acid ($\\text{N}_3\\text{H}$) in acidic medium ($\\text{H}^+$) to first form which intermediate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hydroxamic acid ($\\text{RCONHOH}$)"
+      },
+      {
+        "id": "B",
+        "text": "Acyl azide ($\\text{RCON}_3$)"
+      },
+      {
+        "id": "C",
+        "text": "Oxime ($\\text{R}_2\\text{C}=\\text{NOH}$)"
+      },
+      {
+        "id": "D",
+        "text": "Nitrilium ion ($\\text{R}-\\text{C}^+=\\text{N}-\\text{R}'$)"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the Schmidt reaction, $\\text{RCOOH}$ reacts with $\\text{N}_3\\text{H}$ in acidic medium ($\\text{H}^+$) with loss of $\\text{H}_2\\text{O}$ to give an acyl azide ($\\text{RCON}_3$)."
+  },
+  {
+    "id": "slbr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which combination of starting material and reaction medium characterizes the Lossen reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oxime in acidic medium ($\\text{H}_2\\text{SO}_4$)"
+      },
+      {
+        "id": "B",
+        "text": "Carboxylic acid with $\\text{N}_3\\text{H}$ in acidic medium"
+      },
+      {
+        "id": "C",
+        "text": "Hydroxamic acid ($\\text{R}-\\text{CO}-\\text{NH}-\\text{OH}$) in basic medium ($\\text{OH}^-$)"
+      },
+      {
+        "id": "D",
+        "text": "Acyl chloride with $\\text{NH}_2\\text{OH}$ in neutral medium"
+      }
+    ],
+    "answer": "C",
+    "solution": "In the Lossen reaction, a hydroxamic acid ($\\text{R}-\\text{CO}-\\text{NH}-\\text{OH}$) is treated in basic medium ($\\text{OH}^-$) to give an acyl nitrene, which rearranges to an alkyl isocyanate and hydrolyzes to a $1^\\circ$ amine."
+  },
+  {
+    "id": "slbr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which step is the rate-determining step (RDS) in the Lossen reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Initial attack of $\\text{OH}^-$ to deprotonate the hydroxamic acid"
+      },
+      {
+        "id": "B",
+        "text": "Formation of the acyl nitrene by removal of $\\text{OH}^-$"
+      },
+      {
+        "id": "C",
+        "text": "Hydrolysis of the alkyl isocyanate ($\\text{R}-\\text{N}=\\text{C}=\\text{O}$) by $\\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "D",
+        "text": "Tautomerization of the substituted amide"
+      }
+    ],
+    "answer": "B",
+    "solution": "After deprotonation of the hydroxamic acid by $\\text{OH}^-$, the removal of $\\text{OH}^-$ to generate the acyl nitrene ($\\text{R}-\\text{CO}-\\ddot{\\text{N}}:$) is the rate-determining step (RDS) of the Lossen reaction."
+  },
+  {
+    "id": "slbr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the Beckmann rearrangement of an oxime $\\text{R}(\\text{R}')\\text{C}=\\text{N}-\\text{OH}$, which group migrates from carbon to nitrogen?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The group syn to the $-\\text{OH}$ group"
+      },
+      {
+        "id": "B",
+        "text": "The group anti to the $-\\text{OH}$ group"
+      },
+      {
+        "id": "C",
+        "text": "Both groups migrate equally to form a mixture"
+      },
+      {
+        "id": "D",
+        "text": "The $-\\text{OH}$ group itself migrates to carbon"
+      }
+    ],
+    "answer": "B",
+    "solution": "The Beckmann rearrangement proceeds via anti-elimination: the alkyl or aryl group that is anti (opposite) to the $-\\text{OH}$ group migrates from carbon to nitrogen as $-\\text{H}_2\\text{O}$ departs."
+  },
+  {
+    "id": "slbr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the Beckmann rearrangement of the oxime $(\\text{CH}_3)(\\text{C}_6\\text{H}_5)\\text{C}=\\text{N}-\\text{OH}$ where $-\\text{C}_6\\text{H}_5$ is anti to $-\\text{OH}$, the oxime is treated with $\\text{PCl}_5$ and the resulting substituted amide is hydrolyzed with $\\text{H}_2\\text{O}$. What are the final hydrolysis products?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{C}_6\\text{H}_5\\text{COOH} + \\text{CH}_3\\text{NH}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CH}_3\\text{COOH} + \\text{C}_6\\text{H}_5\\text{NH}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CH}_3\\text{NH}_2 + \\text{CO}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{C}_6\\text{H}_5\\text{NH}_2 + \\text{CO}_2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Because $-\\text{C}_6\\text{H}_5$ is anti to $-\\text{OH}$, it migrates from C to N to form the nitrilium ion $\\text{CH}_3-\\text{C}^+=\\text{N}-\\text{C}_6\\text{H}_5$, which hydrates and tautomerizes to $\\text{CH}_3-\\text{CO}-\\text{NH}-\\text{C}_6\\text{H}_5$. Hydrolysis of this substituted amide gives $\\text{CH}_3\\text{COOH} + \\text{C}_6\\text{H}_5\\text{NH}_2$."
+  },
+  {
+    "id": "slbr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which intermediate is common to BOTH the Schmidt reaction (of $\\text{RCOOH}$) and the Lossen reaction (of $\\text{RCONHOH}$), but does NOT appear in the Beckmann rearrangement?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nitrilium ion ($\\text{R}-\\text{C}^+=\\text{N}-\\text{R}'$)"
+      },
+      {
+        "id": "B",
+        "text": "Substituted amide ($\\text{R}-\\text{CO}-\\text{NH}-\\text{R}'$)"
+      },
+      {
+        "id": "C",
+        "text": "Alkyl isocyanate ($\\text{R}-\\text{N}=\\text{C}=\\text{O}$)"
+      },
+      {
+        "id": "D",
+        "text": "Acyl azide ($\\text{RCON}_3$)"
+      }
+    ],
+    "answer": "C",
+    "solution": "Both the Schmidt and Lossen reactions form an acyl nitrene that rearranges to an alkyl isocyanate ($\\text{R}-\\text{N}=\\text{C}=\\text{O}$), which then hydrolyzes to $\\text{RNH}_2 + \\text{CO}_2$. In contrast, the Beckmann rearrangement proceeds via a nitrilium ion and substituted amide."
+  }
+]

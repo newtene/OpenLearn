@@ -1,0 +1,158 @@
+[
+  {
+    "id": "con-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which mode of heat transfer does NOT require a material medium and travels at $3 \\times 10^8\\text{ m/s}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Conduction"
+      },
+      {
+        "id": "B",
+        "text": "Convection"
+      },
+      {
+        "id": "C",
+        "text": "Radiation"
+      },
+      {
+        "id": "D",
+        "text": "Both conduction and convection"
+      }
+    ],
+    "answer": "C",
+    "solution": "Radiation transfers heat via electromagnetic waves without requiring or heating an intervening medium, and it travels at $3 \\times 10^8\\text{ m/s}$."
+  },
+  {
+    "id": "con-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the dimensions of thermal conductivity $K$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[M^1 L^1 T^{-3} \\theta^{-1}]$"
+      },
+      {
+        "id": "B",
+        "text": "$[M^1 L^2 T^{-2} \\theta^{-1}]$"
+      },
+      {
+        "id": "C",
+        "text": "$[M^1 L^1 T^{-2} \\theta^{-1}]$"
+      },
+      {
+        "id": "D",
+        "text": "$[M^0 L^1 T^{-3} \\theta^{-1}]$"
+      }
+    ],
+    "answer": "A",
+    "solution": "From $\\frac{Q}{t} = KA\\frac{\\Delta T}{L}$, $K = \\frac{Q L}{t A \\Delta T}$, which has SI unit $\\text{J s}^{-1}\\text{ m}^{-1}\\text{ K}^{-1}$ and dimensions $[M^1 L^1 T^{-3} \\theta^{-1}]$."
+  },
+  {
+    "id": "con-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two slabs of the same cross-sectional area have lengths $2\\ell$ and $\\ell$ and thermal conductivities $K$ and $3K$, respectively. If they are joined in series, what is the effective thermal conductivity $K_{\\text{eff}}$ of the setup?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2K$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{9K}{7}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{7K}{9}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{5K}{3}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In series, $R_{\\text{eq}} = R_1 + R_2$, so $$\\frac{3\\ell}{K_{\\text{eff}} A} = \\frac{2\\ell}{KA} + \\frac{\\ell}{3KA} = \\frac{7\\ell}{3KA}$$, giving $K_{\\text{eff}} = \\frac{9K}{7}$."
+  },
+  {
+    "id": "con-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two slabs of identical length $\\ell$ and cross-sectional area $A$, with thermal conductivities $2K$ and $K$, are placed between $100^\\circ\\text{C}$ and $0^\\circ\\text{C}$. What is the ratio of the rate of ice melting when they are connected in series to when they are connected in parallel?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1:2$"
+      },
+      {
+        "id": "B",
+        "text": "$2:9$"
+      },
+      {
+        "id": "C",
+        "text": "$9:2$"
+      },
+      {
+        "id": "D",
+        "text": "$3:4$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In series, $(R_{\\text{eq}})_1 = \\frac{\\ell}{2KA} + \\frac{\\ell}{KA} = \\frac{3\\ell}{2KA}$. In parallel, $\\frac{1}{(R_{\\text{eq}})_2} = \\frac{2KA}{\\ell} + \\frac{KA}{\\ell} = \\frac{3KA}{\\ell}$, so $(R_{\\text{eq}})_2 = \\frac{\\ell}{3KA}$. Since rate $\\propto 1/R_{\\text{eq}}$, the ratio is $\\frac{(R_{\\text{eq}})_2}{(R_{\\text{eq}})_1} = \\frac{2}{9}$."
+  },
+  {
+    "id": "con-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A hollow spherical ball of inner radius $a$ and outer radius $2a$ has uniform thermal conductivity $K$. If the inner surface is at $2T_0$ and the outer surface is at $T_0$ in steady state, what is the temperature at radial distance $r = \\frac{3a}{2}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{3T_0}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{4T_0}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{5T_0}{4}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{5T_0}{3}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Solving $-4\\pi K r^2 \\frac{dT}{dr} = C_1$ with $T(a) = 2T_0$ and $T(2a) = T_0$ gives $T(r) = \\frac{2aT_0}{r}$. At $r = \\frac{3a}{2}$, $T = \\frac{2aT_0}{3a/2} = \\frac{4T_0}{3}$."
+  },
+  {
+    "id": "con-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Three identical rods of aluminium ($K_{\\text{Al}} = 200\\text{ W/m-K}$), copper ($K_{\\text{Cu}} = 400\\text{ W/m-K}$), and steel ($K_{\\text{steel}} = 50\\text{ W/m-K}$) meet at a common junction. Their free ends are maintained at $12^\\circ\\text{C}$, $4^\\circ\\text{C}$, and $50^\\circ\\text{C}$, respectively. What is the steady-state temperature of the common junction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$8^\\circ\\text{C}$"
+      },
+      {
+        "id": "B",
+        "text": "$10^\\circ\\text{C}$"
+      },
+      {
+        "id": "C",
+        "text": "$16^\\circ\\text{C}$"
+      },
+      {
+        "id": "D",
+        "text": "$22^\\circ\\text{C}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By Kirchhoff's current law at the junction, $200(T - 12) + 50(T - 50) + 400(T - 4) = 0$. Dividing by $50$ gives $4(T - 12) + (T - 50) + 8(T - 4) = 0 \\implies 13T = 130 \\implies T = 10^\\circ\\text{C}$."
+  }
+]

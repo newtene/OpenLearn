@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ecd-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For an infinitely long straight wire with uniform linear charge density $\\lambda$, what is the electric field at a perpendicular distance $r$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{k\\lambda}{r}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2k\\lambda}{r}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\sqrt{2}k\\lambda}{r}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{k\\lambda}{r^2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For an infinitely long line charge, $\\theta_1 = \\theta_2 = 90^\\circ$. Thus $E_x = \\frac{k\\lambda}{r}(\\sin 90^\\circ + \\sin 90^\\circ) = \\frac{2k\\lambda}{r}$ and $E_y = \\frac{k\\lambda}{r}(\\cos 90^\\circ - \\cos 90^\\circ) = 0$, giving $E_{\\text{net}} = \\frac{2k\\lambda}{r}$."
+  },
+  {
+    "id": "ecd-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "An isolated infinite non-conducting sheet of area $A$ carries charge $Q_1$ on one face and $Q_2$ on the other face. What is the electric field magnitude at a point in front of the sheet?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{Q_1 - Q_2}{2A\\varepsilon_0}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{Q_1 + Q_2}{A\\varepsilon_0}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{Q_1 + Q_2}{2A\\varepsilon_0}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{Q_1}{2A\\varepsilon_0}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The fields due to both surfaces point in the same normal direction $\\hat{n}$ in front of the sheet: $E = \\frac{Q_1}{2A\\varepsilon_0} + \\frac{Q_2}{2A\\varepsilon_0} = \\frac{Q_1 + Q_2}{2A\\varepsilon_0}$."
+  },
+  {
+    "id": "ecd-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A point particle of mass $m$ and charge $-q$ is placed on the axis of a uniformly charged positive ring of radius $a$ and total charge $Q$ at a small distance $x \\ll a$ from the centre. What is its time period of oscillation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sqrt{\\frac{4\\pi^3\\varepsilon_0 m a^3}{Qq}}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sqrt{\\frac{16\\pi^3\\varepsilon_0 m a^3}{Qq}}$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\pi\\sqrt{\\frac{16\\pi^3\\varepsilon_0 m a^3}{Qq}}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sqrt{\\frac{8\\pi^2\\varepsilon_0 m a^3}{Qq}}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $x \\ll a$, the restoring force on $-q$ is $F_E = \\frac{Qqx}{4\\pi\\varepsilon_0 a^3}$, so $k_{\\text{eff}} = \\frac{Qq}{4\\pi\\varepsilon_0 a^3}$. Thus $T = 2\\pi\\sqrt{\\frac{m}{k_{\\text{eff}}}} = 2\\pi\\sqrt{\\frac{4\\pi\\varepsilon_0 m a^3}{Qq}} = \\sqrt{\\frac{16\\pi^3\\varepsilon_0 m a^3}{Qq}}$."
+  },
+  {
+    "id": "ecd-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For a uniformly charged half-ring of radius $R$ and total charge $Q$ lying in the $xy$-plane (from $\\phi = 0$ to $\\pi$), what are the magnitudes of the $y$- and $z$-components of the electric field at $(0, 0, x)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$E_y = \\frac{kQR}{\\pi(R^2+x^2)^{3/2}}$, $E_z = \\frac{kQx}{(R^2+x^2)^{3/2}}$"
+      },
+      {
+        "id": "B",
+        "text": "$E_y = \\frac{2kQR}{\\pi(R^2+x^2)^{3/2}}$, $E_z = \\frac{kQx}{(R^2+x^2)^{3/2}}$"
+      },
+      {
+        "id": "C",
+        "text": "$E_y = 0$, $E_z = \\frac{kQx}{(R^2+x^2)^{3/2}}$"
+      },
+      {
+        "id": "D",
+        "text": "$E_y = \\frac{2kQR}{(R^2+x^2)^{3/2}}$, $E_z = \\frac{2kQx}{\\pi(R^2+x^2)^{3/2}}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Integrating $d\\vec{E}$ from $\\phi = 0$ to $\\pi$ with $\\lambda = \\frac{Q}{\\pi R}$ gives $E_x = 0$, $E_y = \\frac{2k\\lambda R^2}{(R^2+x^2)^{3/2}} = \\frac{2kQR}{\\pi(R^2+x^2)^{3/2}}$, and $E_z = \\frac{kQx}{(R^2+x^2)^{3/2}}$."
+  },
+  {
+    "id": "ecd-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An infinitely large non-conducting slab of thickness $t$ has uniform volume charge density $\\rho$. What is the electric field at a distance $x$ from its central symmetry plane for $x < \\frac{t}{2}$ and $x > \\frac{t}{2}$, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\rho x}{2\\varepsilon_0}$ and $\\frac{\\rho t}{\\varepsilon_0}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\rho x}{\\varepsilon_0}$ and $\\frac{\\rho t}{2\\varepsilon_0}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\rho x}{\\varepsilon_0}$ and $\\frac{\\rho t}{\\varepsilon_0}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\rho t}{2\\varepsilon_0}$ and $\\frac{\\rho x}{\\varepsilon_0}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Inside the slab ($x < t/2$), splitting into two sheets of thickness $(t/2 + x)$ and $(t/2 - x)$ gives $E = \\frac{A\\rho(t/2 + x) - A\\rho(t/2 - x)}{2A\\varepsilon_0} = \\frac{\\rho x}{\\varepsilon_0}$. Outside ($x > t/2$), the entire slab acts as a sheet of charge $\\rho A t$, giving $E = \\frac{\\rho t}{2\\varepsilon_0}$."
+  },
+  {
+    "id": "ecd-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A block of mass $m$ and charge $Q$ rests on a frictionless plane at distance $d$ from a fixed infinite non-conducting sheet of uniform charge density $-\\sigma$. If collisions with the sheet are perfectly elastic, what is the time period $T$ of its motion, and is it SHM?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$T = 2\\sqrt{\\frac{4md\\varepsilon_0}{Q\\sigma}}$, not SHM"
+      },
+      {
+        "id": "B",
+        "text": "$T = 2\\pi\\sqrt{\\frac{4md\\varepsilon_0}{Q\\sigma}}$, SHM"
+      },
+      {
+        "id": "C",
+        "text": "$T = \\sqrt{\\frac{4md\\varepsilon_0}{Q\\sigma}}$, not SHM"
+      },
+      {
+        "id": "D",
+        "text": "$T = 2\\sqrt{\\frac{2md\\varepsilon_0}{Q\\sigma}}$, SHM"
+      }
+    ],
+    "answer": "A",
+    "solution": "The sheet produces a uniform field $E = \\frac{\\sigma}{2\\varepsilon_0}$, giving constant acceleration $a = \\frac{Q\\sigma}{2m\\varepsilon_0}$. Time to hit the sheet is $t = \\sqrt{\\frac{2d}{a}} = \\sqrt{\\frac{4md\\varepsilon_0}{Q\\sigma}}$. Because the collision is elastic, $T = 2t = 2\\sqrt{\\frac{4md\\varepsilon_0}{Q\\sigma}}$. Since the force $QE$ is constant rather than proportional to displacement, the motion is oscillatory but not SHM."
+  }
+]

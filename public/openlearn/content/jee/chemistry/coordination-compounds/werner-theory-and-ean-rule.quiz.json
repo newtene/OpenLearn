@@ -1,0 +1,158 @@
+[
+  {
+    "id": "wrn-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to Werner's coordination theory, which statement correctly describes secondary valency?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is ionisable and satisfied only by negative ions."
+      },
+      {
+        "id": "B",
+        "text": "It is non-ionisable, directional, and equal to the coordination number of the metal."
+      },
+      {
+        "id": "C",
+        "text": "It represents the oxidation state of the central metal ion."
+      },
+      {
+        "id": "D",
+        "text": "It is non-directional and varies randomly for a given metal ion."
+      }
+    ],
+    "answer": "B",
+    "solution": "In Werner's theory, secondary valencies are non-ionisable, fixed for a given metal ion, equal to its coordination number, satisfied by neutral molecules or negative (and sometimes positive) ions, and directional in space, giving definite geometry."
+  },
+  {
+    "id": "wrn-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When 1 mole of $\\text{Fe(NH}_3)_6\\text{Cl}_3$ is treated with excess $\\text{AgNO}_3$ solution, how many moles of $\\text{AgCl}$ precipitate are formed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "0"
+      },
+      {
+        "id": "B",
+        "text": "1"
+      },
+      {
+        "id": "C",
+        "text": "2"
+      },
+      {
+        "id": "D",
+        "text": "3"
+      }
+    ],
+    "answer": "D",
+    "solution": "$\\text{Fe(NH}_3)_6\\text{Cl}_3$ ionises in water as $[\\text{Fe(NH}_3)_6]^{3+} + 3\\text{Cl}^-$. All 3 chloride ions are outside the coordination sphere (primary valencies), so 3 moles of $\\text{AgCl}$ are precipitated."
+  },
+  {
+    "id": "wrn-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which platinum(IV) complex behaves as a non-electrolyte in aqueous solution and gives 0 moles of $\\text{AgCl}$ with $\\text{AgNO}_3$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{PtCl}_4.5\\text{NH}_3$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{PtCl}_4.4\\text{NH}_3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{PtCl}_4.3\\text{NH}_3$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{PtCl}_4.2\\text{NH}_3$"
+      }
+    ],
+    "answer": "D",
+    "solution": "For $\\text{PtCl}_4.2\\text{NH}_3$, $\\text{Pt}^{4+}$ has a coordination number of 6, so all 4 $\\text{Cl}^-$ ions and 2 $\\text{NH}_3$ ligands lie inside the coordination sphere: $[\\text{Pt(NH}_3)_2\\text{Cl}_4]$. It furnishes 0 ions in solution (non-electrolyte) and precipitates 0 $\\text{Cl}^-$ ions."
+  },
+  {
+    "id": "wrn-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is the electrical conductance of aqueous $[\\text{Fe(NH}_3)_6]\\text{Cl}_3$ greater than that of an equimolar aqueous solution of $[\\text{Fe(NH}_3)_5\\text{Cl}]\\text{Cl}_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[\\text{Fe(NH}_3)_6]\\text{Cl}_3$ furnishes 4 ions in solution, whereas $[\\text{Fe(NH}_3)_5\\text{Cl}]\\text{Cl}_2$ furnishes 3 ions."
+      },
+      {
+        "id": "B",
+        "text": "$[\\text{Fe(NH}_3)_6]\\text{Cl}_3$ has a lower coordination number."
+      },
+      {
+        "id": "C",
+        "text": "$[\\text{Fe(NH}_3)_5\\text{Cl}]\\text{Cl}_2$ is a non-electrolyte."
+      },
+      {
+        "id": "D",
+        "text": "Ammonia molecules ionise in $[\\text{Fe(NH}_3)_6]\\text{Cl}_3$."
+      }
+    ],
+    "answer": "A",
+    "solution": "Electrical conductivity is proportional to the number of ions produced in aqueous medium. $[\\text{Fe(NH}_3)_6]\\text{Cl}_3$ dissociates into 4 ions ($[\\text{Fe(NH}_3)_6]^{3+} + 3\\text{Cl}^-$), whereas $[\\text{Fe(NH}_3)_5\\text{Cl}]\\text{Cl}_2$ dissociates into 3 ions ($[\\text{Fe(NH}_3)_5\\text{Cl}]^{2+} + 2\\text{Cl}^-$)."
+  },
+  {
+    "id": "wrn-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the Effective Atomic Number (EAN) of iron in $\\text{K}_3[\\text{Fe(C}_2\\text{O}_4)_3]$ (atomic number of $\\text{Fe} = 26$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "29"
+      },
+      {
+        "id": "B",
+        "text": "33"
+      },
+      {
+        "id": "C",
+        "text": "35"
+      },
+      {
+        "id": "D",
+        "text": "36"
+      }
+    ],
+    "answer": "C",
+    "solution": "In $\\text{K}_3[\\text{Fe(C}_2\\text{O}_4)_3]$, the oxidation state of $\\text{Fe}$ is $+3$ and $\\text{C}_2\\text{O}_4^{2-}$ is a bidentate ligand, so the coordination number is $3 \\times 2 = 6$. Using $\\text{EAN} = Z - \\text{O.N.} + (\\text{C.N.} \\times 2)$, we get $\\text{EAN} = 26 - 3 + (6 \\times 2) = 35$."
+  },
+  {
+    "id": "wrn-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Given $Z(\\text{Mn}) = 25$ and $Z(\\text{V}) = 23$, which statement correctly describes the redox behavior of $[\\text{Mn(CO)}_6]$ and $[\\text{V(CO)}_6]$ based on the EAN rule?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[\\text{Mn(CO)}_6]$ ($\\text{EAN} = 37$) acts as an oxidizing agent, and $[\\text{V(CO)}_6]$ ($\\text{EAN} = 35$) acts as a reducing agent."
+      },
+      {
+        "id": "B",
+        "text": "$[\\text{Mn(CO)}_6]$ ($\\text{EAN} = 37$) acts as a reducing agent, and $[\\text{V(CO)}_6]$ ($\\text{EAN} = 35$) acts as an oxidizing agent."
+      },
+      {
+        "id": "C",
+        "text": "Both complexes have $\\text{EAN} = 36$ and are redox-inert."
+      },
+      {
+        "id": "D",
+        "text": "Both complexes act as reducing agents by losing electrons."
+      }
+    ],
+    "answer": "B",
+    "solution": "For $[\\text{Mn(CO)}_6]$, $\\text{EAN} = 25 - 0 + 12 = 37$, which is greater than the noble gas count of 36, so it loses an electron to form $[\\text{Mn(CO)}_6]^+$ and acts as a reducing agent. For $[\\text{V(CO)}_6]$, $\\text{EAN} = 23 - 0 + 12 = 35$, which is less than 36, so it gains an electron to form $[\\text{V(CO)}_6]^-$ and acts as an oxidizing agent."
+  }
+]

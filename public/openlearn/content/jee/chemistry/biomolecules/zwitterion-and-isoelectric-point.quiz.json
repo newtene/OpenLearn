@@ -1,0 +1,158 @@
+[
+  {
+    "id": "zwi-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a neutral aqueous solution, how does an $\\alpha$-amino acid form a zwitterion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By transferring a proton from the $-\\text{NH}_2$ group to the $-\\text{COOH}$ group"
+      },
+      {
+        "id": "B",
+        "text": "By intramolecular proton transfer from the $-\\text{COOH}$ group to the $-\\text{NH}_2$ group"
+      },
+      {
+        "id": "C",
+        "text": "By losing a water molecule between two amino acid molecules"
+      },
+      {
+        "id": "D",
+        "text": "By accepting two protons from water to form a dication"
+      }
+    ],
+    "answer": "B",
+    "solution": "In a neutral solution, the acidic $-\\text{COOH}$ group loses a proton ($\\text{H}^+$) and the basic $-\\text{NH}_2$ group of the same molecule picks it up, forming the dipolar zwitterion $\\text{H}_3\\text{N}^+-\\text{CH}(R)-\\text{COO}^-$."
+  },
+  {
+    "id": "zwi-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which property is characteristic of an amino acid at its isoelectric point ($\\text{pI}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It migrates rapidly toward the cathode"
+      },
+      {
+        "id": "B",
+        "text": "It migrates rapidly toward the anode"
+      },
+      {
+        "id": "C",
+        "text": "It shows no net migration in an electric field and has minimum aqueous solubility"
+      },
+      {
+        "id": "D",
+        "text": "It exists exclusively as a doubly charged anion"
+      }
+    ],
+    "answer": "C",
+    "solution": "At the isoelectric point ($\\text{pI}$), the amino acid exists as a neutral dipolar ion (zwitterion) with equal concentrations of cations and anions, so it does not migrate toward either electrode and exhibits minimum aqueous solubility."
+  },
+  {
+    "id": "zwi-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For a neutral amino acid like glycine ($\\text{pI} \\approx 6.0$), what is its predominant form and migration behavior in a strongly acidic solution at $\\text{pH } 2.0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cation $\\text{H}_3\\text{N}^+-\\text{CH}_2-\\text{COOH}$; migrates toward the cathode"
+      },
+      {
+        "id": "B",
+        "text": "Anion $\\text{H}_2\\text{N}-\\text{CH}_2-\\text{COO}^-$; migrates toward the anode"
+      },
+      {
+        "id": "C",
+        "text": "Zwitterion $\\text{H}_3\\text{N}^+-\\text{CH}_2-\\text{COO}^-$; does not migrate"
+      },
+      {
+        "id": "D",
+        "text": "Un-ionized $\\text{H}_2\\text{N}-\\text{CH}_2-\\text{COOH}$; migrates toward the anode"
+      }
+    ],
+    "answer": "A",
+    "solution": "Because $\\text{pH } (2.0) < \\text{pI } (6.0)$, excess $\\text{H}^+$ protonates the $-\\text{COO}^-$ group of the zwitterion to form the positively charged cation $\\text{H}_3\\text{N}^+-\\text{CH}_2-\\text{COOH}$, which migrates toward the cathode."
+  },
+  {
+    "id": "zwi-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Aspartic acid has $\\text{p}K_{a1} = 1.88$, $\\text{p}K_{a2}\\text{ (side chain)} = 3.65$, and $\\text{p}K_{a3} = 9.60$. What is its isoelectric point ($\\text{pI}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5.04$"
+      },
+      {
+        "id": "B",
+        "text": "$6.63$"
+      },
+      {
+        "id": "C",
+        "text": "$2.77$"
+      },
+      {
+        "id": "D",
+        "text": "$5.74$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Aspartic acid is an acidic amino acid, so its neutral zwitterion lies between $\\text{p}K_{a1}$ and $\\text{p}K_{a2}$ (side chain): $$\\text{pI} = \\frac{\\text{p}K_{a1} + \\text{p}K_{a2}}{2} = \\frac{1.88 + 3.65}{2} = 2.765 \\approx 2.77$$"
+  },
+  {
+    "id": "zwi-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Lysine is a basic amino acid with $\\text{p}K_{a1} = 2.18$, $\\text{p}K_{a2} = 8.95$, and $\\text{p}K_{a3}\\text{ (side chain)} = 10.53$. Which species predominates at $\\text{pH } 9.74$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{H}_3\\text{N}^+(\\text{CH}_2)_4\\text{CH}(\\text{NH}_3^+)\\text{CO}_2\\text{H}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{H}_3\\text{N}^+(\\text{CH}_2)_4\\text{CH}(\\text{NH}_3^+)\\text{CO}_2^-$"
+      },
+      {
+        "id": "C",
+        "text": "The neutral zwitterion with net charge $0$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{H}_2\\text{N}(\\text{CH}_2)_4\\text{CH}(\\text{NH}_2)\\text{CO}_2^-$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For a basic amino acid, $\\text{pI} = \\frac{\\text{p}K_{a2} + \\text{p}K_{a3}}{2} = \\frac{8.95 + 10.53}{2} = 9.74$. Since $\\text{pH} = \\text{pI}$, the neutral zwitterion (net charge $0$) predominates."
+  },
+  {
+    "id": "zwi-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A ternary mixture of arginine (basic, $\\text{pI} > 7$), alanine (neutral, $\\text{pI} = 6.0$), and aspartic acid (acidic, $\\text{pI} \\approx 2.77$) is subjected to electrophoresis at $\\text{pH } 6.0$. Which statement correctly describes their movement?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arginine moves to the cathode, alanine stays at the center, and aspartic acid moves to the anode"
+      },
+      {
+        "id": "B",
+        "text": "Arginine moves to the anode, alanine stays at the center, and aspartic acid moves to the cathode"
+      },
+      {
+        "id": "C",
+        "text": "All three amino acids move toward the cathode"
+      },
+      {
+        "id": "D",
+        "text": "Alanine moves to the anode while arginine and aspartic acid stay at the center"
+      }
+    ],
+    "answer": "A",
+    "solution": "At $\\text{pH } 6.0$: alanine has $\\text{pH} = \\text{pI}$ so it stays at the center; arginine has $\\text{pH} < \\text{pI}$ so it is positively charged and moves to the cathode; aspartic acid has $\\text{pH} > \\text{pI}$ so it is negatively charged and moves to the anode."
+  }
+]

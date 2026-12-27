@@ -1,0 +1,158 @@
+[
+  {
+    "id": "spe-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the emission spectrum of atomic hydrogen, which spectral series lies entirely in the visible region?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lyman series"
+      },
+      {
+        "id": "B",
+        "text": "Balmer series"
+      },
+      {
+        "id": "C",
+        "text": "Paschen series"
+      },
+      {
+        "id": "D",
+        "text": "Brackett series"
+      }
+    ],
+    "answer": "B",
+    "solution": "The Balmer series ($n_f = 2$) lies in the visible region of the electromagnetic spectrum, whereas the Lyman series ($n_f = 1$) lies in the ultraviolet region and the Paschen ($n_f = 3$) and Brackett ($n_f = 4$) series lie in the infrared region."
+  },
+  {
+    "id": "spe-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Approximately how long does an electron typically remain in an excited state of a hydrogen atom before emitting a photon?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10^{-2}\\text{ s}$"
+      },
+      {
+        "id": "B",
+        "text": "$10^{-5}\\text{ s}$"
+      },
+      {
+        "id": "C",
+        "text": "$10^{-8}\\text{ s}$"
+      },
+      {
+        "id": "D",
+        "text": "$10^{-15}\\text{ s}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "When an electron in a hydrogen atom is excited to a higher energy state, it hardly stays there for more than $10^{-8}\\text{ s}$ before making a downward transition and emitting a photon."
+  },
+  {
+    "id": "spe-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the shortest wavelength (series limit) in the Balmer series of the hydrogen atom?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$911\\text{ \\AA}$"
+      },
+      {
+        "id": "B",
+        "text": "$1215\\text{ \\AA}$"
+      },
+      {
+        "id": "C",
+        "text": "$3646\\text{ \\AA}$"
+      },
+      {
+        "id": "D",
+        "text": "$6563\\text{ \\AA}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The series limit of the Balmer series corresponds to $n_i = \\infty \\to n_f = 2$. Using $\\frac{1}{\\lambda} = R\\left(\\frac{1}{2^2} - \\frac{1}{\\infty}\\right) = \\frac{R}{4}$ with $R = 1.097 \\times 10^7\\text{ m}^{-1}$, we get $\\lambda_{\\min} = \\frac{4}{R} \\approx 3646\\text{ \\AA}$."
+  },
+  {
+    "id": "spe-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A sample of hydrogen atoms is excited to the $n = 5$ state. How many different wavelengths may be observed in the emission spectrum?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4$"
+      },
+      {
+        "id": "B",
+        "text": "$6$"
+      },
+      {
+        "id": "C",
+        "text": "$10$"
+      },
+      {
+        "id": "D",
+        "text": "$15$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The total number of distinct spectral lines emitted from a sample of atoms in the $n$-th state is given by $N = \\frac{n(n - 1)}{2}$. For $n = 5$, $N = \\frac{5(5 - 1)}{2} = 10$."
+  },
+  {
+    "id": "spe-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What wavelength of radiation is required to excite the electron in a $\\text{Li}^{++}$ ion ($Z = 3$) from the first Bohr orbit to the third Bohr orbit? (Take $hc = 1240\\text{ eV}\\cdot\\text{nm}$)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$11.4\\text{ nm}$"
+      },
+      {
+        "id": "B",
+        "text": "$22.8\\text{ nm}$"
+      },
+      {
+        "id": "C",
+        "text": "$102.6\\text{ nm}$"
+      },
+      {
+        "id": "D",
+        "text": "$121.6\\text{ nm}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For $\\text{Li}^{++}$ ($Z = 3$), $E_1 = -13.6 \\times 3^2 = -122.4\\text{ eV}$ and $E_3 = \\frac{-122.4}{9} = -13.6\\text{ eV}$. Thus $\\Delta E = E_3 - E_1 = 108.8\\text{ eV}$, giving $\\lambda = \\frac{hc}{\\Delta E} = \\frac{1240}{108.8} \\approx 11.4\\text{ nm}$."
+  },
+  {
+    "id": "spe-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A gas of hydrogen-like atoms absorbs $68\\text{ eV}$ photons and subsequently emits only three distinct wavelengths, all of which are less than or equal to the absorbed wavelength. What is the atomic number $Z$ of the gas?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$Z = 2$"
+      },
+      {
+        "id": "B",
+        "text": "$Z = 3$"
+      },
+      {
+        "id": "C",
+        "text": "$Z = 4$"
+      },
+      {
+        "id": "D",
+        "text": "$Z = 6$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Since $3$ wavelengths are emitted, $\\frac{n(n - 1)}{2} = 3 \\implies n = 3$ (the upper state after absorption). For all emitted wavelengths to be $\\le$ the absorbed wavelength, all emitted energies must be $\\ge$ the absorbed energy, which requires the initial state to be $n_i = 2$. Thus $E_3 - E_2 = 13.6 Z^2 \\left(\\frac{1}{4} - \\frac{1}{9}\\right) = 68\\text{ eV}$, giving $13.6 Z^2 \\left(\\frac{5}{36}\\right) = 68 \\implies Z^2 = 36 \\implies Z = 6$."
+  }
+]

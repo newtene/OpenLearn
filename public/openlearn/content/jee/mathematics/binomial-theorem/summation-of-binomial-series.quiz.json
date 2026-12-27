@@ -1,0 +1,158 @@
+[
+  {
+    "id": "sum-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the value of $\\sum_{r=0}^{11} {}^{23}C_r$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2^{21}$"
+      },
+      {
+        "id": "B",
+        "text": "$2^{22}$"
+      },
+      {
+        "id": "C",
+        "text": "$2^{23}$"
+      },
+      {
+        "id": "D",
+        "text": "$2^{22} - 1$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using symmetry ${}^{23}C_r = {}^{23}C_{23-r}$, we have $2^{23} = \\sum_{r=0}^{23} {}^{23}C_r = 2\\sum_{r=0}^{11} {}^{23}C_r$. Dividing by $2$ gives $\\sum_{r=0}^{11} {}^{23}C_r = 2^{22}$."
+  },
+  {
+    "id": "sum-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "The sum ${}^nC_0 + 3\\cdot{}^nC_1 + 3^2\\cdot{}^nC_2 + \\dots + 3^n\\cdot{}^nC_n$ equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3^n$"
+      },
+      {
+        "id": "B",
+        "text": "$2^{2n-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$4^n$"
+      },
+      {
+        "id": "D",
+        "text": "$4^n - 1$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Substituting $x = 3$ in $(1+x)^n = \\sum_{r=0}^n {}^nC_r x^r$ directly yields $(1+3)^n = 4^n$."
+  },
+  {
+    "id": "sum-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the value of $\\frac{{}^nC_1}{{}^nC_0} + 2\\frac{{}^nC_2}{{}^nC_1} + 3\\frac{{}^nC_3}{{}^nC_2} + \\dots + n\\frac{{}^nC_n}{{}^nC_{n-1}}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{n(n-1)}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{n(n+1)}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$n \\cdot 2^{n-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$n^2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $\\frac{{}^nC_r}{{}^nC_{r-1}} = \\frac{n-r+1}{r}$, the $r$-th term is $r \\cdot \\frac{n-r+1}{r} = n - r + 1$. Summing from $r=1$ to $n$ gives $n + (n-1) + \\dots + 1 = \\frac{n(n+1)}{2}$."
+  },
+  {
+    "id": "sum-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following equals ${}^nC_0 - \\frac{{}^nC_1}{2} + \\frac{{}^nC_2}{3} - \\dots + (-1)^n \\frac{{}^nC_n}{n+1}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{2^{n+1}-1}{n+1}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{n}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{n+1}$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Integrating $(1+x)^n = \\sum_{r=0}^n {}^nC_r x^r$ from $-1$ to $0$ gives $\\left[\\frac{(1+x)^{n+1}}{n+1}\\right]_{-1}^0 = \\frac{1}{n+1}$ on the left-hand side and ${}^nC_0 - \\frac{{}^nC_1}{2} + \\dots + (-1)^n \\frac{{}^nC_n}{n+1}$ on the right-hand side."
+  },
+  {
+    "id": "sum-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $\\sum_{k=1}^{19} \\frac{(-2)^k}{k!(19-k)!} = -\\frac{\\lambda}{19!}$, then $\\lambda$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$19$"
+      },
+      {
+        "id": "D",
+        "text": "$2^{19}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Rewrite the sum as $\\frac{1}{19!}\\sum_{k=1}^{19} (-2)^k {}^{19}C_k = \\frac{1}{19!}\\left[(1-2)^{19} - {}^{19}C_0\\right] = \\frac{-1-1}{19!} = -\\frac{2}{19!}$. Hence $\\lambda = 2$."
+  },
+  {
+    "id": "sum-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The value of $\\left(\\sum_{r=0}^{10} {}^{10}C_r\\right)\\left(\\sum_{k=0}^{10} (-1)^k \\frac{{}^{10}C_k}{2^k}\\right)$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$2^{10}$"
+      },
+      {
+        "id": "D",
+        "text": "$2^{-10}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The first sum is $(1+1)^{10} = 2^{10}$. The second sum is $\\left(1 - \\frac{1}{2}\\right)^{10} = \\frac{1}{2^{10}}$. Their product is $2^{10} \\times \\frac{1}{2^{10}} = 1$."
+  }
+]

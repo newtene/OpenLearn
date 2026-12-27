@@ -1,0 +1,158 @@
+[
+  {
+    "id": "nap-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In $\\triangle ABC$, if $a = 7$, $b = 5$, and $C = 90^\\circ$, what is the value of $\\tan\\left(\\frac{A - B}{2}\\right)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{6}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{5}{7}$"
+      },
+      {
+        "id": "D",
+        "text": "$6$"
+      }
+    ],
+    "answer": "A",
+    "solution": "By Napier's Analogy, $\\tan\\left(\\frac{A - B}{2}\\right) = \\frac{a - b}{a + b}\\cot\\left(\\frac{C}{2}\\right) = \\frac{7 - 5}{7 + 5}\\cot(45^\\circ) = \\frac{2}{12} \\times 1 = \\frac{1}{6}$."
+  },
+  {
+    "id": "nap-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In any $\\triangle ABC$, which of the following is equal to $\\frac{b - c}{b + c}\\cot\\left(\\frac{A}{2}\\right)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\tan\\left(\\frac{B - C}{2}\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\tan\\left(\\frac{B + C}{2}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\cot\\left(\\frac{B - C}{2}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\tan\\left(\\frac{C - B}{2}\\right)$"
+      }
+    ],
+    "answer": "A",
+    "solution": "This is the direct statement of Napier's Analogy (Tangent Rule) for sides $b$ and $c$ opposite angles $B$ and $C$: $\\tan\\left(\\frac{B - C}{2}\\right) = \\frac{b - c}{b + c}\\cot\\left(\\frac{A}{2}\\right)$."
+  },
+  {
+    "id": "nap-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In $\\triangle ABC$, if $\\tan\\left(\\frac{B - C}{2}\\right) = \\frac{1}{2}\\tan\\left(\\frac{B + C}{2}\\right)$, what is the ratio $b : c$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2 : 1$"
+      },
+      {
+        "id": "B",
+        "text": "$3 : 1$"
+      },
+      {
+        "id": "C",
+        "text": "$1 : 3$"
+      },
+      {
+        "id": "D",
+        "text": "$3 : 2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $A + B + C = \\pi$, $\\tan\\left(\\frac{B + C}{2}\\right) = \\cot\\left(\\frac{A}{2}\\right)$. Applying Napier's Analogy gives $\\frac{b - c}{b + c}\\cot\\left(\\frac{A}{2}\\right) = \\frac{1}{2}\\cot\\left(\\frac{A}{2}\\right)$. Canceling $\\cot\\left(\\frac{A}{2}\\right) > 0$, we get $\\frac{b - c}{b + c} = \\frac{1}{2} \\implies 2b - 2c = b + c \\implies b = 3c$, so $b : c = 3 : 1$."
+  },
+  {
+    "id": "nap-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In $\\triangle ABC$, if $a = 4$, $b = 2$, and $C = 60^\\circ$, then the angles $A$ and $B$ are respectively:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$75^\\circ$ and $45^\\circ$"
+      },
+      {
+        "id": "B",
+        "text": "$90^\\circ$ and $30^\\circ$"
+      },
+      {
+        "id": "C",
+        "text": "$105^\\circ$ and $15^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "$80^\\circ$ and $40^\\circ$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By Napier's Analogy, $\\tan\\left(\\frac{A - B}{2}\\right) = \\frac{4 - 2}{4 + 2}\\cot(30^\\circ) = \\frac{2}{6} \\times \\sqrt{3} = \\frac{1}{\\sqrt{3}}$. Since $a > b$, $\\frac{A - B}{2} = 30^\\circ \\implies A - B = 60^\\circ$. Together with $A + B = 180^\\circ - 60^\\circ = 120^\\circ$, we obtain $A = 90^\\circ$ and $B = 30^\\circ$."
+  },
+  {
+    "id": "nap-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In $\\triangle ABC$, if $\\frac{a - b}{a + b} = \\frac{1}{5}$ and $C = 90^\\circ$, what is the value of $\\tan A$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{5}{4}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{3}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{4}{3}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{6}{5}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By Napier's Analogy, $\\tan\\left(\\frac{A - B}{2}\\right) = \\frac{1}{5}\\cot(45^\\circ) = \\frac{1}{5}$. Since $C = 90^\\circ$, $B = 90^\\circ - A$, so $\\frac{A - B}{2} = A - 45^\\circ$. Thus $\\tan(A - 45^\\circ) = \\frac{\\tan A - 1}{1 + \\tan A} = \\frac{1}{5} \\implies 5\\tan A - 5 = 1 + \\tan A \\implies 4\\tan A = 6 \\implies \\tan A = \\frac{3}{2}$."
+  },
+  {
+    "id": "nap-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In $\\triangle ABC$, if $\\tan\\left(\\frac{A - B}{2}\\right) = \\frac{1}{3}\\cot\\left(\\frac{C}{2}\\right)$, $a + b = 12$, and $c = 8$, what is the area of $\\triangle ABC$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4\\sqrt{15}$"
+      },
+      {
+        "id": "B",
+        "text": "$8\\sqrt{15}$"
+      },
+      {
+        "id": "C",
+        "text": "$12\\sqrt{5}$"
+      },
+      {
+        "id": "D",
+        "text": "$6\\sqrt{10}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "From Napier's Analogy, $\\tan\\left(\\frac{A - B}{2}\\right) = \\frac{a - b}{a + b}\\cot\\left(\\frac{C}{2}\\right) = \\frac{1}{3}\\cot\\left(\\frac{C}{2}\\right)$, so $\\frac{a - b}{a + b} = \\frac{1}{3}$. Since $a + b = 12$, we get $a - b = 4$, giving $a = 8$ and $b = 4$. With $c = 8$, the semi-perimeter is $s = \\frac{8 + 4 + 8}{2} = 10$. By Heron's formula, $\\Delta = \\sqrt{10(10 - 8)(10 - 4)(10 - 8)} = \\sqrt{10 \\times 2 \\times 6 \\times 2} = \\sqrt{240} = 4\\sqrt{15}$."
+  }
+]

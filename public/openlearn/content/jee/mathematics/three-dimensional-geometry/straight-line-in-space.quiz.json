@@ -1,0 +1,158 @@
+[
+  {
+    "id": "lin-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the symmetrical form of the $y$-axis in three-dimensional space?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{x}{1} = \\frac{y}{0} = \\frac{z}{0}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{x}{0} = \\frac{y}{1} = \\frac{z}{0}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{x}{0} = \\frac{y}{0} = \\frac{z}{1}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{x}{1} = \\frac{y}{1} = \\frac{z}{0}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "On the $y$-axis, $x = 0$ and $z = 0$, and its direction cosines are $(0, 1, 0)$. Hence its symmetrical equation is $\\frac{x}{0} = \\frac{y}{1} = \\frac{z}{0}$."
+  },
+  {
+    "id": "lin-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If a line is parallel to the plane $Ax + By + Cz + D = 0$ and has direction ratios $(a, b, c)$, which condition must hold?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{a}{A} = \\frac{b}{B} = \\frac{c}{C}$"
+      },
+      {
+        "id": "B",
+        "text": "$Aa + Bb + Cc = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$Aa + Bb + Cc = D$"
+      },
+      {
+        "id": "D",
+        "text": "$a^2 + b^2 + c^2 = A^2 + B^2 + C^2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The normal to the plane has direction ratios $(A, B, C)$. Since the line is parallel to the plane, it is perpendicular to the plane's normal, giving $Aa + Bb + Cc = 0$."
+  },
+  {
+    "id": "lin-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following points lies on the line $\\frac{x - 1}{2} = \\frac{y + 2}{3} = \\frac{z - 3}{6}$ at a distance of $3$ units from $(1, -2, 3)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(7, 7, 21)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\left(\\frac{13}{7}, -\\frac{5}{7}, \\frac{39}{7}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\left(\\frac{5}{7}, -\\frac{11}{7}, \\frac{27}{7}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$(3, 1, 9)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The D.R.'s are $(2, 3, 6)$, with norm $\\sqrt{2^2 + 3^2 + 6^2} = 7$. Converting to D.C.'s gives $\\left(\\frac{2}{7}, \\frac{3}{7}, \\frac{6}{7}\\right)$. Setting $r = \\pm 3$ in $\\left(1 + \\frac{2}{7}r, -2 + \\frac{3}{7}r, 3 + \\frac{6}{7}r\\right)$ gives $\\left(\\frac{13}{7}, -\\frac{5}{7}, \\frac{39}{7}\\right)$ for $r = 3$."
+  },
+  {
+    "id": "lin-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A line $L_1$ with direction ratios $(1, 0, 1)$ lies in the $xz$-plane. If the $xz$-plane is rotated by $90^\\circ$ about the $z$-axis so that $L_1$ moves to $L_2$, what is the angle between $L_1$ and $L_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$30^\\circ$"
+      },
+      {
+        "id": "B",
+        "text": "$45^\\circ$"
+      },
+      {
+        "id": "C",
+        "text": "$60^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "$90^\\circ$"
+      }
+    ],
+    "answer": "C",
+    "solution": "$L_1$ has D.C.'s $\\left(\\frac{1}{\\sqrt{2}}, 0, \\frac{1}{\\sqrt{2}}\\right)$. After a $90^\\circ$ rotation about the $z$-axis, $L_2$ lies in the $yz$-plane with D.C.'s $\\left(0, \\frac{1}{\\sqrt{2}}, \\frac{1}{\\sqrt{2}}\\right)$. Thus $\\cos\\theta = 0 + 0 + \\frac{1}{2} = \\frac{1}{2}$, so $\\theta = 60^\\circ$."
+  },
+  {
+    "id": "lin-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If a line makes angles $\\alpha, \\beta, \\gamma, \\delta$ with the four diagonals of a cube, what is the value of $\\cos^2\\alpha + \\cos^2\\beta + \\cos^2\\gamma + \\cos^2\\delta$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{3}{4}$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{4}{3}$"
+      },
+      {
+        "id": "D",
+        "text": "$3$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The four diagonals of a cube have D.C.'s $\\left(\\pm\\frac{1}{\\sqrt{3}}, \\pm\\frac{1}{\\sqrt{3}}, \\pm\\frac{1}{\\sqrt{3}}\\right)$ with appropriate signs. If the line has D.C.'s $(l, m, n)$, squaring and adding the four cosines cancels all cross terms and gives $\\frac{4(l^2 + m^2 + n^2)}{3} = \\frac{4}{3}$."
+  },
+  {
+    "id": "lin-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A line $L$ passes through $(2, -1, -1)$, is parallel to the plane $4x + y + z + 2 = 0$, and is perpendicular to the line of intersection of $2x + y = 0$ and $x - y + z = 0$. If $(3, \\alpha, \\beta)$ lies on $L$, what is $|\\alpha + \\beta|$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4$"
+      },
+      {
+        "id": "B",
+        "text": "$6$"
+      },
+      {
+        "id": "C",
+        "text": "$8$"
+      },
+      {
+        "id": "D",
+        "text": "$14$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Let D.R.'s of $L$ be $(a, b, c)$. Parallel to plane gives $4a + b + c = 0$. The intersecting planes have direction $(2,1,0) \\times (1,-1,1) = (1, -2, -3)$, so $a - 2b - 3c = 0$. Cross-multiplying gives $\\frac{a}{-1} = \\frac{b}{13} = \\frac{c}{-9}$. Setting $x = 3$ in $\\frac{x-2}{-1} = \\frac{y+1}{13} = \\frac{z+1}{-9}$ gives $-1 = \\frac{\\alpha+1}{13} = \\frac{\\beta+1}{-9}$, so $\\alpha = -14$ and $\\beta = 8$, hence $|\\alpha + \\beta| = 6$."
+  }
+]

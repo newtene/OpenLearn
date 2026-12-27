@@ -1,0 +1,158 @@
+[
+  {
+    "id": "blk-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which set of elements represents the five metalloids?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Si, Ge, As, Sb, Te}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{B, C, Si, Ge, As}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Ga, Ge, As, Se, Te}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Al, Si, P, S, Cl}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Metalloids (semi-metals) show properties of both metals and non-metals. The five metalloids are Silicon ($\\text{Si}$), Germanium ($\\text{Ge}$), Arsenic ($\\text{As}$), Antimony ($\\text{Sb}$), and Tellurium ($\\text{Te}$)."
+  },
+  {
+    "id": "blk-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which group of the periodic table is known as the Chalcogens (ore-forming elements), and what is its general valence shell electronic configuration?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Group 15 (VA), $ns^2\\,np^3$"
+      },
+      {
+        "id": "B",
+        "text": "Group 16 (VIA), $ns^2\\,np^4$"
+      },
+      {
+        "id": "C",
+        "text": "Group 17 (VIIA), $ns^2\\,np^5$"
+      },
+      {
+        "id": "D",
+        "text": "Group 14 (IVA), $ns^2\\,np^2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Group 16 (VIA), the Oxygen family, is called the Chalcogens (ore-forming elements). Its general valence electronic configuration is $ns^2\\,np^4$ with $6$ valence electrons."
+  },
+  {
+    "id": "blk-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "According to Neil Bohr's classification, why are $\\text{Zn, Cd, Hg,}$ and $\\text{Uub}$ NOT considered transition elements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Their outermost $ns$ subshell is empty in the ground state."
+      },
+      {
+        "id": "B",
+        "text": "They belong to the $p$-block rather than the $d$-block."
+      },
+      {
+        "id": "C",
+        "text": "They do not have an incomplete $(n-1)d$ subshell in either the ground state or their stable $+2$ oxidation state."
+      },
+      {
+        "id": "D",
+        "text": "They have incomplete $(n-2)f$ orbitals instead of $(n-1)d$ orbitals."
+      }
+    ],
+    "answer": "C",
+    "solution": "Under Bohr's concept, transition elements must have both $n$ and $(n-1)$ shells incomplete in the ground state or in a chemically significant oxidation state. For $\\text{Zn}$ ($[\\text{Ar}]\\,3d^{10}\\,4s^2$) and $\\text{Zn}^{2+}$ ($[\\text{Ar}]\\,3d^{10}$), the penultimate $3d$ subshell is completely filled, so Group IIB elements are $d$-block elements but not transition elements."
+  },
+  {
+    "id": "blk-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following statements about Helium ($\\text{He}$) is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is a $p$-block element placed in Group 18 because of its $1s^2$ configuration."
+      },
+      {
+        "id": "B",
+        "text": "It is an $s$-block element placed in Group 18 (0 group) because it is a noble gas."
+      },
+      {
+        "id": "C",
+        "text": "It is a representative element with $8$ valence electrons."
+      },
+      {
+        "id": "D",
+        "text": "It is a typical element of the 3rd period."
+      }
+    ],
+    "answer": "B",
+    "solution": "Helium has the configuration $1s^2$, so its last electron enters the $s$-subshell (making it an $s$-block element). However, it is placed in Group 0 (18th group) with the $p$-block elements because it is a non-reactive noble gas."
+  },
+  {
+    "id": "blk-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Consider an element with ground-state electronic configuration $[\\text{Rn}]\\,7s^2\\,6d^4\\,5f^{14}$. How is it classified under Neil Bohr's scheme, and what is its group number?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inner transition element, Group 3 (IIIB)"
+      },
+      {
+        "id": "B",
+        "text": "Normal element, Group 14 (IVA)"
+      },
+      {
+        "id": "C",
+        "text": "Transition element, Group 6 (VIB)"
+      },
+      {
+        "id": "D",
+        "text": "Transition element, Group 4 (IVB)"
+      }
+    ],
+    "answer": "C",
+    "solution": "The $5f$ subshell is completely filled ($5f^{14}$), while the $n=7$ and $(n-1)=6$ ($6d^4$) shells are incomplete. Thus, it is a $d$-block transition element. Its group number is $7s + 6d = 2 + 4 = 6$ (Group 6 / VIB)."
+  },
+  {
+    "id": "blk-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which combination of statements regarding $f$-block and special periodic table terms is completely accurate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Promethium ($\\text{Pm}_{61}$) is the only synthetic radioactive lanthanoid; Magnesium ($ext{Mg}$) acts as a bridge element between IIA and IIB; Group 3 (IIIB) has $32$ elements."
+      },
+      {
+        "id": "B",
+        "text": "Lanthanum ($\\text{La}_{57}$) is the first lanthanoid; $\\text{Li}$ and $\\text{Mg}$ show diagonal relationship due to identical electronegativity; Group 18 has $32$ elements."
+      },
+      {
+        "id": "C",
+        "text": "All lanthanoids are radioactive; typical elements belong to the 2nd period; $\\text{Ga}$ and $\\text{Cs}$ are liquid at room temperature."
+      },
+      {
+        "id": "D",
+        "text": "Transuranic elements begin at $\\text{Th}_{90}$; bridge elements belong to the 4th period; $d$-block has $36$ elements total."
+      }
+    ],
+    "answer": "A",
+    "solution": "Promethium ($\\text{Pm}_{61}$) is indeed the only synthetic and radioactive lanthanoid. Magnesium ($\\text{Mg}$) in the 3rd period acts as a bridge element showing similarities with both Group IIA and Group IIB. Group 3 (IIIB) is the largest group with $32$ elements ($\\text{Sc, Y, La} + 14$ lanthanoids, $\\text{Ac} + 14$ actinoids)."
+  }
+]

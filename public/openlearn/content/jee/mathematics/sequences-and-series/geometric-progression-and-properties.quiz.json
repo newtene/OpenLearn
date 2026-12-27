@@ -1,0 +1,158 @@
+[
+  {
+    "id": "gpg-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the $7^{\\text{th}}$ term of the G.P. $2, 6, 18, 54, \\dots$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$486$"
+      },
+      {
+        "id": "B",
+        "text": "$1458$"
+      },
+      {
+        "id": "C",
+        "text": "$4374$"
+      },
+      {
+        "id": "D",
+        "text": "$729$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Here $a = 2$ and $r = \\frac{6}{2} = 3$. Using $T_n = a r^{n-1}$, we get $T_7 = 2 \\times 3^{7-1} = 2 \\times 3^6 = 2 \\times 729 = 1458$."
+  },
+  {
+    "id": "gpg-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Find the sum to infinity of the G.P. $6, 2, \\frac{2}{3}, \\frac{2}{9}, \\dots$",
+    "options": [
+      {
+        "id": "A",
+        "text": "$8$"
+      },
+      {
+        "id": "B",
+        "text": "$9$"
+      },
+      {
+        "id": "C",
+        "text": "$12$"
+      },
+      {
+        "id": "D",
+        "text": "$18$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Here $a = 6$ and $r = \\frac{2}{6} = \\frac{1}{3}$. Since $0 < r < 1$, $S_\\infty = \\frac{a}{1 - r} = \\frac{6}{1 - \\frac{1}{3}} = \\frac{6}{\\frac{2}{3}} = 9$."
+  },
+  {
+    "id": "gpg-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $a_1, a_2, a_3, \\dots$ is a G.P. of positive terms with $a_3 a_7 = 144$, what is the value of $a_5$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$12$"
+      },
+      {
+        "id": "B",
+        "text": "$24$"
+      },
+      {
+        "id": "C",
+        "text": "$36$"
+      },
+      {
+        "id": "D",
+        "text": "$72$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using the property $T_r^2 = T_{r-k} T_{r+k}$ with $r = 5$ and $k = 2$, we have $a_5^2 = a_3 a_7 = 144$. Since all terms are positive, $a_5 = 12$."
+  },
+  {
+    "id": "gpg-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The rational form of the recurring decimal $0.32\\overline{58} = 0.32585858\\dots$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1613}{4950}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{3226}{9999}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1629}{4950}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{3258}{9900}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Let $R = 0.325858\\dots$. Then $100R = 32.5858\\dots$ and $10000R = 3258.5858\\dots$. Subtracting gives $9900R = 3226$, so $R = \\frac{3226}{9900} = \\frac{1613}{4950}$."
+  },
+  {
+    "id": "gpg-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $a, b, c, d$ and $p$ are distinct real numbers satisfying $(a^2 + b^2 + c^2)p^2 - 2p(ab + bc + cd) + (b^2 + c^2 + d^2) \\le 0$, then $a, b, c, d$ are in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A.P."
+      },
+      {
+        "id": "B",
+        "text": "G.P."
+      },
+      {
+        "id": "C",
+        "text": "H.P."
+      },
+      {
+        "id": "D",
+        "text": "None of these"
+      }
+    ],
+    "answer": "B",
+    "solution": "Regrouping the inequality gives $(ap - b)^2 + (bp - c)^2 + (cp - d)^2 \\le 0$. Since squares of real numbers are non-negative, each square must be $0$, so $p = \\frac{b}{a} = \\frac{c}{b} = \\frac{d}{c}$. Hence $a, b, c, d$ are in G.P."
+  },
+  {
+    "id": "gpg-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If positive real numbers $a, b, c$ are in G.P., then the equations $ax^2 + 2bx + c = 0$ and $dx^2 + 2ex + f = 0$ have a common root if $\\frac{d}{a}, \\frac{e}{b}, \\frac{f}{c}$ are in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A.P."
+      },
+      {
+        "id": "B",
+        "text": "G.P."
+      },
+      {
+        "id": "C",
+        "text": "H.P."
+      },
+      {
+        "id": "D",
+        "text": "None of these"
+      }
+    ],
+    "answer": "A",
+    "solution": "Since $a, b, c > 0$ are in G.P., $b = \\sqrt{ac}$, so $ax^2 + 2bx + c = (\\sqrt{a}x + \\sqrt{c})^2 = 0$, giving the repeated root $x = -\\sqrt{\\frac{c}{a}}$. Substituting this into $dx^2 + 2ex + f = 0$ yields $\\frac{dc}{a} - 2e\\sqrt{\\frac{c}{a}} + f = 0$. Dividing by $c$ and using $\\sqrt{ac} = b$ gives $\\frac{d}{a} + \\frac{f}{c} = \\frac{2e}{b}$, which means $\\frac{d}{a}, \\frac{e}{b}, \\frac{f}{c}$ are in A.P."
+  }
+]

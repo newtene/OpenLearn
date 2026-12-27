@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pcm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the sole mechanical role of an ideal (weightless, frictionless) pulley connected to an ideal (massless, inextensible) string?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It halves the tension in the string on the load side."
+      },
+      {
+        "id": "B",
+        "text": "It changes the direction of the force in the string without changing its tension."
+      },
+      {
+        "id": "C",
+        "text": "It increases the net pulling force by adding its own weight."
+      },
+      {
+        "id": "D",
+        "text": "It prevents the string from obeying Newton's third law."
+      }
+    ],
+    "answer": "B",
+    "solution": "An ideal pulley is weightless and frictionless, so it cannot alter the magnitude of tension in a continuous massless string. Its only function is to change the direction of the cord joining the blocks."
+  },
+  {
+    "id": "pcm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In an Atwood machine, masses $m_1 = 5\\text{ kg}$ and $m_2 = 3\\text{ kg}$ hang from an ideal pulley. Taking $g = 10\\text{ m/s}^2$, what is the reaction force $R$ at the suspension of the pulley?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$37.5\\text{ N}$"
+      },
+      {
+        "id": "B",
+        "text": "$75\\text{ N}$"
+      },
+      {
+        "id": "C",
+        "text": "$80\\text{ N}$"
+      },
+      {
+        "id": "D",
+        "text": "$25\\text{ N}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "First find the tension: $$T = \\frac{2m_1 m_2}{m_1 + m_2}g = \\frac{2(5)(3)}{5 + 3}(10) = 37.5\\text{ N}$$. The suspension reaction is $R = 2T = 2 \\times 37.5 = 75\\text{ N}$."
+  },
+  {
+    "id": "pcm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A block of mass $m_1 = 4\\text{ kg}$ rests on a smooth horizontal table and is connected by an ideal string over a pulley to a hanging mass $m_2 = 1\\text{ kg}$. Taking $g = 10\\text{ m/s}^2$, what are the acceleration $a$ and string tension $T$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$a = 2\\text{ m/s}^2,\\; T = 8\\text{ N}$"
+      },
+      {
+        "id": "B",
+        "text": "$a = 2.5\\text{ m/s}^2,\\; T = 10\\text{ N}$"
+      },
+      {
+        "id": "C",
+        "text": "$a = 2\\text{ m/s}^2,\\; T = 10\\text{ N}$"
+      },
+      {
+        "id": "D",
+        "text": "$a = 6\\text{ m/s}^2,\\; T = 24\\text{ N}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using Case III, $$a = \\frac{m_2 g}{m_1 + m_2} = \\frac{1 \\times 10}{4 + 1} = 2\\text{ m/s}^2$$, and $$T = m_1 a = 4 \\times 2 = 8\\text{ N}$$."
+  },
+  {
+    "id": "pcm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A block of mass $m_2 = 4\\text{ kg}$ lies on a smooth inclined plane of angle $\\theta = 30^\\circ$ and is connected over a pulley at the top to a hanging mass $m_1 = 4\\text{ kg}$. Taking $g = 10\\text{ m/s}^2$, what is the acceleration of the system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0\\text{ m/s}^2$"
+      },
+      {
+        "id": "B",
+        "text": "$2.5\\text{ m/s}^2$"
+      },
+      {
+        "id": "C",
+        "text": "$5.0\\text{ m/s}^2$"
+      },
+      {
+        "id": "D",
+        "text": "$7.5\\text{ m/s}^2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using Case V, $$a = \\frac{m_1 - m_2 \\sin\\theta}{m_1 + m_2}g = \\frac{4 - 4 \\sin 30^\\circ}{4 + 4}(10) = \\frac{4 - 2}{8}(10) = 2.5\\text{ m/s}^2$$."
+  },
+  {
+    "id": "pcm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A $10\\text{ kg}$ monkey climbs a light rope that passes over an ideal pulley and is attached to a $15\\text{ kg}$ crate resting on the ground. Taking $g = 10\\text{ m/s}^2$, what is the maximum upward acceleration the monkey can have without lifting the crate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2.0\\text{ m/s}^2$"
+      },
+      {
+        "id": "B",
+        "text": "$3.33\\text{ m/s}^2$"
+      },
+      {
+        "id": "C",
+        "text": "$5.0\\text{ m/s}^2$"
+      },
+      {
+        "id": "D",
+        "text": "$10.0\\text{ m/s}^2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For the $15\\text{ kg}$ crate to just lose contact with the ground ($N = 0$), the tension must equal its weight: $T = 15 \\times 10 = 150\\text{ N}$. For the $10\\text{ kg}$ monkey, $T - 10g = 10a$, so $150 - 100 = 10a \\implies a = 5.0\\text{ m/s}^2$."
+  },
+  {
+    "id": "pcm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the $4T / 2T / T$ three-pulley equilibrium system where upward tensions $4T$, $2T$, and $T$ act on mass $m$ and a single tension $T$ supports a $2\\text{ kg}$ block on the other side, what must $m$ be for the system to remain at rest?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$7\\text{ kg}$"
+      },
+      {
+        "id": "B",
+        "text": "$10\\text{ kg}$"
+      },
+      {
+        "id": "C",
+        "text": "$14\\text{ kg}$"
+      },
+      {
+        "id": "D",
+        "text": "$16\\text{ kg}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "From equilibrium of the $2\\text{ kg}$ block, $T = 2g$. The total upward tension on mass $m$ is $4T + 2T + T = 7T$. For equilibrium of $m$, $7T = mg \\implies 7(2g) = mg \\implies m = 14\\text{ kg}$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "lgdf-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which logarithmic equation is equivalent to $2^{-3} = \\frac{1}{8}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\log_2\\left(\\frac{1}{8}\\right) = -3$"
+      },
+      {
+        "id": "B",
+        "text": "$\\log_{-3}\\left(\\frac{1}{8}\\right) = 2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\log_2(-3) = \\frac{1}{8}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\log_{1/8}(2) = -3$"
+      }
+    ],
+    "answer": "A",
+    "solution": "By definition, $a^x = N \\iff \\log_a N = x$ for $a > 0, a \\neq 1, N > 0$. Here the base is $a = 2$, the exponent is $x = -3$, and the argument is $N = \\frac{1}{8}$, which gives $\\log_2\\left(\\frac{1}{8}\\right) = -3$."
+  },
+  {
+    "id": "lgdf-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following expressions is meaningful (defined) in real numbers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\log_3(-27)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\log_1 16$"
+      },
+      {
+        "id": "C",
+        "text": "$\\log_7 1$"
+      },
+      {
+        "id": "D",
+        "text": "$\\log_2 0$"
+      }
+    ],
+    "answer": "C",
+    "solution": "A logarithm $\\log_a N$ is meaningful in $\\mathbb{R}$ if and only if $a > 0$, $a \\neq 1$, and $N > 0$. For $\\log_7 1$, the base $7 > 0$ and $7 \\neq 1$, and the argument $1 > 0$, so $\\log_7 1 = 0$ (since $7^0 = 1$). The others fail because $-27 < 0$, base is $1$, and argument is $0$, respectively."
+  },
+  {
+    "id": "lgdf-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $\\log_9 m = 1.5$, then the value of $m$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$13.5$"
+      },
+      {
+        "id": "B",
+        "text": "$27$"
+      },
+      {
+        "id": "C",
+        "text": "$81$"
+      },
+      {
+        "id": "D",
+        "text": "$3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Converting $\\log_9 m = 1.5$ to exponential form gives $m = 9^{1.5} = 9^{3/2} = (3^2)^{3/2} = 3^3 = 27$."
+  },
+  {
+    "id": "lgdf-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The expression $\\log_{x - 2}(6 - x)$ is meaningful in real numbers if and only if $x$ belongs to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(2, 6)$"
+      },
+      {
+        "id": "B",
+        "text": "$[1, 2]$"
+      },
+      {
+        "id": "C",
+        "text": "$(2, 3) \\cup (3, 6)$"
+      },
+      {
+        "id": "D",
+        "text": "$(3, 6)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For $\\log_{x-2}(6-x)$ to be defined, we need: (1) base $x - 2 > 0 \\implies x > 2$, (2) base $x - 2 \\neq 1 \\implies x \\neq 3$, and (3) argument $6 - x > 0 \\implies x < 6$. Taking the intersection gives $x \\in (2, 3) \\cup (3, 6)$."
+  },
+  {
+    "id": "lgdf-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $\\log_5 p = a$ and $\\log_2 q = a$, then $\\frac{p^4 q^4}{100}$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$100^{2a - 1}$"
+      },
+      {
+        "id": "B",
+        "text": "$10^{2a - 2}$"
+      },
+      {
+        "id": "C",
+        "text": "$100^{4a - 1}$"
+      },
+      {
+        "id": "D",
+        "text": "$10^{4a - 1}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "From the definition of logarithms, $p = 5^a$ and $q = 2^a$. Substituting into the expression gives $$\\frac{p^4 q^4}{100} = \\frac{5^{4a} \\times 2^{4a}}{100} = \\frac{(5 \\times 2)^{4a}}{100} = \\frac{10^{4a}}{100} = \\frac{(10^2)^{2a}}{100} = \\frac{100^{2a}}{100} = 100^{2a - 1}.$$"
+  },
+  {
+    "id": "lgdf-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $\\log_a\\left[1 + \\log_b\\left\\{1 + \\log_c\\left(1 + \\log_p N\\right)\\right\\}\\right] = 0$ (where $a, b, c, p > 0$ and $\\neq 1$), then $N$ equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4$"
+      },
+      {
+        "id": "B",
+        "text": "$3$"
+      },
+      {
+        "id": "C",
+        "text": "$2$"
+      },
+      {
+        "id": "D",
+        "text": "$1$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Unwrapping layer by layer: $1 + \\log_b\\{1 + \\log_c(1 + \\log_p N)\\} = a^0 = 1 \\implies \\log_b\\{1 + \\log_c(1 + \\log_p N)\\} = 0$. Continuing similarly: $1 + \\log_c(1 + \\log_p N) = b^0 = 1 \\implies \\log_c(1 + \\log_p N) = 0 \\implies 1 + \\log_p N = c^0 = 1 \\implies \\log_p N = 0 \\implies N = p^0 = 1$."
+  }
+]

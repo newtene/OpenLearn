@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ind-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which bond is taken as the reference (zero inductive effect) when classifying groups as $+I$ or $-I$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{C–C}$ bond"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{C–H}$ bond"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{C–F}$ bond"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{O–H}$ bond"
+      }
+    ],
+    "answer": "B",
+    "solution": "The $\\text{C–H}$ bond is taken as the standard reference for the inductive effect. Groups that withdraw electrons more strongly than hydrogen are $-I$ groups, while groups that donate electrons more strongly than hydrogen are $+I$ groups."
+  },
+  {
+    "id": "ind-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following correctly describes the inductive effect in a saturated carbon chain?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Temporary displacement of $\\pi$ electrons, observed up to $\\text{C}_6$"
+      },
+      {
+        "id": "B",
+        "text": "Permanent displacement of $\\sigma$ electrons, practically observed up to $\\text{C}_3$"
+      },
+      {
+        "id": "C",
+        "text": "Complete transfer of $\\sigma$ electrons, independent of distance"
+      },
+      {
+        "id": "D",
+        "text": "Permanent displacement of $\\pi$ electrons, with $50\\%$ transferred to each next atom"
+      }
+    ],
+    "answer": "B",
+    "solution": "The inductive effect is a permanent, weak, distance-dependent partial displacement of $\\sigma$ electrons. Only about $10\\%$ of the effect is transferred to each next atom, so it is practically observed only up to the $\\text{C}_3$ atom."
+  },
+  {
+    "id": "ind-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which is the correct decreasing order of $+I$ effect among the following groups?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-\\text{CH}_3 > -\\text{CD}_3 > -\\text{CT}_3$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\text{CT}_3 > -\\text{CD}_3 > -\\text{CH}_3$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\text{CD}_3 > -\\text{CT}_3 > -\\text{CH}_3$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\text{CCl}_3 > -\\text{CH}_3 > -\\text{SiH}_3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Heavier isotopes have lower oscillation frequency and better orbital overlap, creating a stronger, shorter bond and a larger $+I$ effect ($-\\text{T} > -\\text{D} > -\\text{H}$). Therefore, $-\\text{CT}_3 > -\\text{CD}_3 > -\\text{CH}_3$."
+  },
+  {
+    "id": "ind-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following amines has the highest basic strength based on the $+I$ effect?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{NH}_3$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CH}_3\\text{NH}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CH}_3\\text{CH}_2\\text{NH}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$(\\text{CH}_3)_2\\text{CHNH}_2$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Basic strength is directly proportional to the $+I$ effect. Among the given groups, the isopropyl group $-(\\text{CH}_3)_2\\text{CH}$ has the maximum $+I$ effect, making the nitrogen atom in $(\\text{CH}_3)_2\\text{CHNH}_2$ the most electron-dense."
+  },
+  {
+    "id": "ind-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the chain $\\text{F}^{-\\delta_5}-\\text{C}_1\\text{H}_2-\\text{C}_2\\text{H}_2-\\text{C}_3\\text{H}_2-\\text{C}_4\\text{H}_2-\\text{Cl}^{-\\delta_6}$, where $+\\delta_1, +\\delta_2, +\\delta_3$ are the partial positive charges on $\\text{C}_1, \\text{C}_2, \\text{C}_3$ due to $\\text{F}$ and $+\\delta_4$ is on $\\text{C}_4$ due to $\\text{Cl}$, what is the correct decreasing order of charge magnitudes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\delta_5 > \\delta_6 > \\delta_1 > \\delta_2 > \\delta_3 > \\delta_4$"
+      },
+      {
+        "id": "B",
+        "text": "$\\delta_5 > \\delta_1 > \\delta_6 > \\delta_4 > \\delta_2 > \\delta_3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\delta_5 > \\delta_6 > \\delta_1 > \\delta_4 > \\delta_2 > \\delta_3$"
+      },
+      {
+        "id": "D",
+        "text": "$\\delta_6 > \\delta_5 > \\delta_4 > \\delta_1 > \\delta_2 > \\delta_3$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Because $-\\text{F}$ has a stronger $-I$ effect than $-\\text{Cl}$, $\\delta_5 > \\delta_6$ and $\\delta_1 > \\delta_4$. Each halogen's total charge exceeds the individual carbon charges it induces, and $\\text{C}_4$ (directly attached to $\\text{Cl}$) carries a larger induced charge than $\\text{C}_2$ (two bonds from $\\text{F}$), giving $\\delta_5 > \\delta_6 > \\delta_1 > \\delta_4 > \\delta_2 > \\delta_3$."
+  },
+  {
+    "id": "ind-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following is the correct decreasing order of stability for the given carbanions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CH}_3-\\text{CH}_2^- > \\text{CH}_2\\text{=CH}^- > \\text{HC}\\equiv\\text{C}^-$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{HC}\\equiv\\text{C}^- > \\text{CH}_2\\text{=CH}^- > \\text{CH}_3-\\text{CH}_2^-$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CH}_2\\text{=CH}^- > \\text{HC}\\equiv\\text{C}^- > \\text{CH}_3-\\text{CH}_2^-$"
+      },
+      {
+        "id": "D",
+        "text": "$(\\text{CH}_3)_3\\text{C}^- > (\\text{CH}_3)_2\\text{CH}^- > \\text{CH}_3\\text{CH}_2^-$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Carbanion stability increases as the $+I$ effect decreases and electronegativity increases. Moving from $sp^3$ ($\\text{CH}_3-\\text{CH}_2^-$) to $sp^2$ ($\\text{CH}_2\\text{=CH}^-$) to $sp$ ($\\text{HC}\\equiv\\text{C}^-$) reduces the $+I$ effect and stabilizes the negative charge, giving $\\text{HC}\\equiv\\text{C}^- > \\text{CH}_2\\text{=CH}^- > \\text{CH}_3-\\text{CH}_2^-$."
+  }
+]

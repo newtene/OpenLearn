@@ -1,0 +1,158 @@
+[
+  {
+    "id": "crb-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a metal carbonyl, the $\\text{OC} \\rightarrow \\text{M}$ $\\sigma$ coordinate bond is formed by donation of a lone pair from:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The oxygen atom of $\\text{CO}$ to a vacant metal orbital"
+      },
+      {
+        "id": "B",
+        "text": "The carbon atom of $\\text{CO}$ to a vacant metal orbital"
+      },
+      {
+        "id": "C",
+        "text": "A filled metal $d$-orbital to the $\\pi^* 2p$ orbital of $\\text{CO}$"
+      },
+      {
+        "id": "D",
+        "text": "A filled metal $s$-orbital to the $\\sigma^*$ orbital of $\\text{CO}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In $\\text{CO}$, the carbon atom donates its lone pair of electrons into a vacant orbital of the transition metal atom $\\text{M}$ to form the $\\text{OC} \\rightarrow \\text{M}$ $\\sigma$ coordinate bond."
+  },
+  {
+    "id": "crb-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following complexes is an example of an imperfect complex that dissociates appreciably in aqueous solution to give qualitative tests for its simple metal ion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{K}_4[\\text{Fe(CN)}_6]$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{K}_2[\\text{Cd(CN)}_4]$"
+      },
+      {
+        "id": "C",
+        "text": "$[\\text{Ni(CO)}_4]$"
+      },
+      {
+        "id": "D",
+        "text": "$[\\text{Fe}(\\eta^5\\text{-C}_5\\text{H}_5)_2]$"
+      }
+    ],
+    "answer": "B",
+    "solution": "$\\text{K}_2[\\text{Cd(CN)}_4]$ is an imperfect complex because $[\\text{Cd(CN)}_4]^{2-}$ is less stable and reversibly dissociates appreciably into $\\text{Cd}^{2+}$ and $4\\text{CN}^-$ ions, responding to their usual qualitative tests. In contrast, $\\text{K}_4[\\text{Fe(CN)}_6]$ is a perfect complex."
+  },
+  {
+    "id": "crb-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "As a consequence of synergic bonding in a metal carbonyl, how do the $\\text{M–C}$ and $\\text{C–O}$ bond lengths change compared to a pure $\\text{M–C}$ single bond and free $\\text{CO}$, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{M–C}$ bond length increases; $\\text{C–O}$ bond length decreases"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{M–C}$ bond length decreases; $\\text{C–O}$ bond length decreases"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{M–C}$ bond length decreases; $\\text{C–O}$ bond length increases"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{M–C}$ bond length increases; $\\text{C–O}$ bond length increases"
+      }
+    ],
+    "answer": "C",
+    "solution": "Due to $\\text{M} \\rightarrow \\text{CO}$ $\\pi$ back-bonding, the $\\text{M–C}$ bond gains double-bond character, so its bond strength increases and its bond length decreases. Simultaneously, $\\text{CO}$ accepts electron density into its $\\pi^* 2p$ antibonding MO, decreasing the $\\text{C–O}$ bond order and increasing the $\\text{C–O}$ bond length."
+  },
+  {
+    "id": "crb-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In Zeise's salt $\\text{K}[\\text{PtCl}_3(\\eta^2\\text{-C}_2\\text{H}_4)]$ and ferrocene $[\\text{Fe}(\\eta^5\\text{-C}_5\\text{H}_5)_2]$, how many $\\pi$-electrons are donated by each $\\eta^2$-ethylene and $\\eta^5$-cyclopentadienyl ligand, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\pi$ electrons and $5\\pi$ electrons"
+      },
+      {
+        "id": "B",
+        "text": "$2\\pi$ electrons and $6\\pi$ electrons"
+      },
+      {
+        "id": "C",
+        "text": "$4\\pi$ electrons and $6\\pi$ electrons"
+      },
+      {
+        "id": "D",
+        "text": "$2\\pi$ electrons and $4\\pi$ electrons"
+      }
+    ],
+    "answer": "B",
+    "solution": "$\\eta^2$-ethylene ($\\text{H}_2\\text{C=CH}_2$) is a $2\\pi$-electron donor, while $\\eta^5$-cyclopentadienyl ($[\\text{C}_5\\text{H}_5]^-$) is a $6\\pi$-electron donor."
+  },
+  {
+    "id": "crb-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For the overall aqueous reaction $\\text{M(H}_2\\text{O)}_n + n\\text{L} \\rightleftharpoons \\text{ML}_n + n\\text{H}_2\\text{O}$ with stepwise formation constants $K_1, K_2, \\dots, K_n$, which expression correctly represents the overall stability constant $\\beta_n$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\beta_n = K_1 + K_2 + \\dots + K_n$"
+      },
+      {
+        "id": "B",
+        "text": "$\\beta_n = \\frac{[\\text{ML}_n][\\text{H}_2\\text{O}]^n}{[\\text{M(H}_2\\text{O)}_n][\\text{L}]^n}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\beta_n = K_1 \\times K_2 \\times \\dots \\times K_n = \\frac{[\\text{ML}_n]}{[\\text{M(H}_2\\text{O)}_n][\\text{L}]^n}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\beta_n = \\frac{1}{K_1 \\times K_2 \\times \\dots \\times K_n}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "By convention, $[\\text{H}_2\\text{O}]$ is omitted because its concentration remains essentially constant in aqueous solution. Multiplying the $n$ stepwise formation constants cancels intermediate species, yielding $\\beta_n = K_1 \\times K_2 \\times \\dots \\times K_n = \\frac{[\\text{ML}_n]}{[\\text{M(H}_2\\text{O)}_n][\\text{L}]^n}$."
+  },
+  {
+    "id": "crb-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A metal complex $[\\text{ML}_4]$ has an overall stability constant $\\beta_4 = 1.6 \\times 10^{12}$. If its first three stepwise stability constants are $K_1 = 4 \\times 10^4$, $K_2 = 2 \\times 10^3$, and $K_3 = 5 \\times 10^2$, what is the value of $K_4$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$40$"
+      },
+      {
+        "id": "B",
+        "text": "$4 \\times 10^2$"
+      },
+      {
+        "id": "C",
+        "text": "$4 \\times 10^{-2}$"
+      },
+      {
+        "id": "D",
+        "text": "$2.5 \\times 10^{-2}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $\\beta_4 = K_1 \\times K_2 \\times K_3 \\times K_4$, we have $K_1 \\times K_2 \\times K_3 = (4 \\times 10^4)(2 \\times 10^3)(5 \\times 10^2) = 40 \\times 10^9 = 4 \\times 10^{10}$. Therefore, $K_4 = \\frac{\\beta_4}{4 \\times 10^{10}} = \\frac{1.6 \\times 10^{12}}{4 \\times 10^{10}} = 40$."
+  }
+]

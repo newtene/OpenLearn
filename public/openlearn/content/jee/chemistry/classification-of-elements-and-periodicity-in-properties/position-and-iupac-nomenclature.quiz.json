@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pos-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "An element $X$ has the ground-state electronic configuration $1s^2 2s^2 2p^6 3s^2 3p^6 4s^2 3d^8$. Which period, block, and group does $X$ belong to?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Period 4, $d$-block, Group 10"
+      },
+      {
+        "id": "B",
+        "text": "Period 3, $d$-block, Group 8"
+      },
+      {
+        "id": "C",
+        "text": "Period 4, $s$-block, Group 2"
+      },
+      {
+        "id": "D",
+        "text": "Period 4, $d$-block, Group 8"
+      }
+    ],
+    "answer": "A",
+    "solution": "The highest principal quantum number is $n = 4$, so $X$ is in Period 4. Because $np$ and $(n-2)f$ are absent and the last electron enters $3d$, it is a $d$-block element. Its group number is $(n-1)d + ns = 8 + 2 = 10$."
+  },
+  {
+    "id": "pos-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the IUPAC systematic name and symbol for the element with atomic number $Z = 109$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Unnilnonium, Unn"
+      },
+      {
+        "id": "B",
+        "text": "Unnilennium, Une"
+      },
+      {
+        "id": "C",
+        "text": "Unennilium, Uen"
+      },
+      {
+        "id": "D",
+        "text": "Unniloctium, Uno"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using the IUPAC digit roots ($1 = \\text{un}$, $0 = \\text{nil}$, $9 = \\text{enn}$) and adding the $-\\text{ium}$ suffix gives Unnilennium, with the three-letter symbol Une."
+  },
+  {
+    "id": "pos-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Using the atomic number method, what are the period and group number of the element with $Z = 56$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Period 5, Group 2"
+      },
+      {
+        "id": "B",
+        "text": "Period 6, Group 12"
+      },
+      {
+        "id": "C",
+        "text": "Period 6, Group 2"
+      },
+      {
+        "id": "D",
+        "text": "Period 6, Group 3"
+      }
+    ],
+    "answer": "C",
+    "solution": "The next noble gas after $Z = 56$ is $\\text{Rn}$ ($Z = 86$), which ends Period 6. Applying the formula gives $18 + 56 - 86 = -12$. Since this is negative, replace $18$ with $32$: $\\text{Group} = 32 + 56 - 86 = 2$."
+  },
+  {
+    "id": "pos-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Identify the block and group number of the element with electronic configuration $[\\text{Rn}]\\, 7s^2 6d^4 5f^{14}$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$f$-block, Group 3"
+      },
+      {
+        "id": "B",
+        "text": "$d$-block, Group 4"
+      },
+      {
+        "id": "C",
+        "text": "$d$-block, Group 6"
+      },
+      {
+        "id": "D",
+        "text": "$f$-block, Group 6"
+      }
+    ],
+    "answer": "C",
+    "solution": "Here the $5f^{14}$ subshell is completely filled and the $(n-1)d$ subshell has 4 electrons ($6d^4$), which exceeds the $f$-block condition $(n-1)d^{0-2}$. Thus it is a $d$-block element, and its group number is $6d + 7s = 4 + 2 = 6$."
+  },
+  {
+    "id": "pos-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which pair of atomic numbers belongs to the **same** group of the modern periodic table?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$Z = 58$ and $Z = 92$"
+      },
+      {
+        "id": "B",
+        "text": "$Z = 30$ and $Z = 104$"
+      },
+      {
+        "id": "C",
+        "text": "$Z = 56$ and $Z = 112$"
+      },
+      {
+        "id": "D",
+        "text": "$Z = 71$ and $Z = 104$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Both $Z = 58$ (in the lanthanoid range $58$–$71$) and $Z = 92$ (in the actinoid range $90$–$103$) are $f$-block elements, and all $f$-block elements belong to Group 3 (IIIB). By contrast, $Z = 30$ is in Group 12, $Z = 104$ is in Group 4, $Z = 56$ is in Group 2, and $Z = 112$ is in Group 12."
+  },
+  {
+    "id": "pos-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An element has the IUPAC systematic symbol $\\text{Uuh}$. What are its atomic number, period, and group number?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$Z = 116$, Period 7, Group 16"
+      },
+      {
+        "id": "B",
+        "text": "$Z = 117$, Period 7, Group 17"
+      },
+      {
+        "id": "C",
+        "text": "$Z = 106$, Period 7, Group 6"
+      },
+      {
+        "id": "D",
+        "text": "$Z = 116$, Period 6, Group 16"
+      }
+    ],
+    "answer": "A",
+    "solution": "From the symbol $\\text{Uuh}$, the roots are $\\text{un}$ ($1$), $\\text{un}$ ($1$), and $\\text{hex}$ ($6$), giving $Z = 116$. Since $104 \\le 116 \\le 118$, the element lies in Period 7 and its group number equals the last two digits: Group 16."
+  }
+]

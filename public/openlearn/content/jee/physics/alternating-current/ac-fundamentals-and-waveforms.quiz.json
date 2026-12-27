@@ -1,0 +1,158 @@
+[
+  {
+    "id": "acw-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which set of conditions is required for a current or voltage to be classified as alternating?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Amplitude must be constant, and alternate half cycles must be positive and negative."
+      },
+      {
+        "id": "B",
+        "text": "Magnitude must change continuously, even if the direction stays positive."
+      },
+      {
+        "id": "C",
+        "text": "Amplitude must increase with every cycle while reversing direction."
+      },
+      {
+        "id": "D",
+        "text": "The graph must strictly be a sine wave; square and triangular waves cannot be AC."
+      }
+    ],
+    "answer": "A",
+    "solution": "A current or voltage is alternating only when its amplitude is constant and alternate half cycles are positive and negative (meaning it changes continuously in magnitude and periodically in direction). Square, triangular, and saw tooth waves with constant amplitude and alternating half cycles are all valid AC waveforms."
+  },
+  {
+    "id": "acw-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the periodic time $T$ of the standard household AC supply in India?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.01\\text{ s}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.02\\text{ s}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.0167\\text{ s}$"
+      },
+      {
+        "id": "D",
+        "text": "$0.05\\text{ s}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In India, the standard AC supply frequency is $f = 50\\text{ Hz}$ (at $220\\text{ V}$). Using $T = \\frac{1}{f}$, we get $T = \\frac{1}{50}\\text{ s} = 0.02\\text{ s}$."
+  },
+  {
+    "id": "acw-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An alternating current is given by $I = 10 \\sin(100\\pi t)\\text{ A}$. What are its peak-to-peak value and frequency?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10\\text{ A}$ and $100\\text{ Hz}$"
+      },
+      {
+        "id": "B",
+        "text": "$20\\text{ A}$ and $100\\text{ Hz}$"
+      },
+      {
+        "id": "C",
+        "text": "$20\\text{ A}$ and $50\\text{ Hz}$"
+      },
+      {
+        "id": "D",
+        "text": "$10\\text{ A}$ and $50\\text{ Hz}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Comparing with $I = I_0 \\sin(\\omega t)$, the peak value is $I_0 = 10\\text{ A}$, so the peak-to-peak value is $2I_0 = 20\\text{ A}$. The angular frequency is $\\omega = 100\\pi\\text{ rad/s}$, so the frequency is $f = \\frac{\\omega}{2\\pi} = \\frac{100\\pi}{2\\pi} = 50\\text{ Hz}$."
+  },
+  {
+    "id": "acw-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following periodic waveforms is NOT an alternating current?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A square wave oscillating symmetrically between $+5\\text{ A}$ and $-5\\text{ A}$"
+      },
+      {
+        "id": "B",
+        "text": "A triangular wave oscillating symmetrically between $+4\\text{ A}$ and $-4\\text{ A}$"
+      },
+      {
+        "id": "C",
+        "text": "A saw tooth wave oscillating symmetrically between $+6\\text{ A}$ and $-6\\text{ A}$"
+      },
+      {
+        "id": "D",
+        "text": "A periodic wave that varies smoothly between $+2\\text{ A}$ and $+8\\text{ A}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Square, triangular, and saw tooth waves that alternate symmetrically between positive and negative half cycles with constant amplitude are all AC. A wave varying between $+2\\text{ A}$ and $+8\\text{ A}$ never reverses direction (it has no negative half cycle), so it is not AC."
+  },
+  {
+    "id": "acw-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An alternating current is described by $I = I_0 \\cos(\\omega t)$ with a frequency of $50\\text{ Hz}$. What is the earliest positive time $t$ at which the instantaneous current equals $\\frac{I_0}{2}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{300}\\text{ s}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{600}\\text{ s}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{150}\\text{ s}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{200}\\text{ s}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Setting $I = \\frac{I_0}{2}$ in $I = I_0 \\cos(\\omega t)$ gives $\\cos(\\omega t) = \\frac{1}{2}$. The smallest positive angle is $\\omega t = \\frac{\\pi}{3}$. Since $\\omega = 2\\pi f = 2\\pi(50) = 100\\pi\\text{ rad/s}$, we have $100\\pi t = \\frac{\\pi}{3}$, which gives $t = \\frac{1}{300}\\text{ s}$."
+  },
+  {
+    "id": "acw-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Compared to the standard AC mains supply in India, the standard AC mains supply in the USA has:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lower frequency ($50\\text{ Hz}$ vs $60\\text{ Hz}$) and higher supply voltage ($220\\text{ V}$ vs $110\\text{ V}$)"
+      },
+      {
+        "id": "B",
+        "text": "Higher angular frequency ($120\\pi\\text{ rad/s}$ vs $100\\pi\\text{ rad/s}$) and lower supply voltage ($110\\text{ V}$ vs $220\\text{ V}$)"
+      },
+      {
+        "id": "C",
+        "text": "Longer periodic time ($20\\text{ ms}$ vs $16.7\\text{ ms}$) and lower supply voltage ($110\\text{ V}$ vs $220\\text{ V}$)"
+      },
+      {
+        "id": "D",
+        "text": "Higher angular frequency ($120\\pi\\text{ rad/s}$ vs $100\\pi\\text{ rad/s}$) and higher supply voltage ($220\\text{ V}$ vs $110\\text{ V}$)"
+      }
+    ],
+    "answer": "B",
+    "solution": "In India, the standard AC supply is $f = 50\\text{ Hz}$ ($\\omega = 2\\pi f = 100\\pi\\text{ rad/s}$) at $220\\text{ V}$. In the USA, the standard AC supply is $f = 60\\text{ Hz}$ ($\\omega = 2\\pi f = 120\\pi\\text{ rad/s}$) at $110\\text{ V}$. Thus the USA supply has a higher angular frequency and a lower supply voltage."
+  }
+]

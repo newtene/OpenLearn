@@ -1,0 +1,158 @@
+[
+  {
+    "id": "edo-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which non-metal is an exception to the rule that non-metals are non-conductors of electricity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sulfur"
+      },
+      {
+        "id": "B",
+        "text": "Graphite"
+      },
+      {
+        "id": "C",
+        "text": "Phosphorus"
+      },
+      {
+        "id": "D",
+        "text": "Wood"
+      }
+    ],
+    "answer": "B",
+    "solution": "Graphite is a non-metal that conducts electricity due to the motion of free electrons."
+  },
+  {
+    "id": "edo-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "During electrolytic conduction, toward which electrode do cations and anions move?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cations move to the cathode; anions move to the anode"
+      },
+      {
+        "id": "B",
+        "text": "Cations move to the anode; anions move to the cathode"
+      },
+      {
+        "id": "C",
+        "text": "Both cations and anions move to the cathode"
+      },
+      {
+        "id": "D",
+        "text": "Both cations and anions move to the anode"
+      }
+    ],
+    "answer": "A",
+    "solution": "On passing electric current through an electrolyte solution, positively charged cations move toward the negative electrode (cathode) and negatively charged anions move toward the positive electrode (anode)."
+  },
+  {
+    "id": "edo-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which solvent has the highest dielectric constant ($\\mu$), promoting the greatest degree of dissociation ($\\alpha$) for a dissolved electrolyte?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CCl}_4$ ($\\mu = 0$)"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{C}_6\\text{H}_6$ ($\\mu = 2.5$)"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{D}_2\\text{O}$ ($\\mu = 79$)"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{H}_2\\text{O}$ ($\\mu = 81$)"
+      }
+    ],
+    "answer": "D",
+    "solution": "A higher dielectric constant $\\mu$ leads to a larger degree of dissociation $\\alpha$. Among the listed solvents, $\\text{H}_2\\text{O}$ has the highest dielectric constant ($\\mu = 81$)."
+  },
+  {
+    "id": "edo-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When $\\text{HCl}$ is added to an aqueous solution of $\\text{NH}_4\\text{OH}$, what happens to the degree of dissociation ($\\alpha$) of $\\text{NH}_4\\text{OH}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It decreases due to the common ion effect"
+      },
+      {
+        "id": "B",
+        "text": "It increases due to the odd ion effect"
+      },
+      {
+        "id": "C",
+        "text": "It remains unchanged because $\\text{HCl}$ is a strong acid"
+      },
+      {
+        "id": "D",
+        "text": "It becomes zero immediately"
+      }
+    ],
+    "answer": "B",
+    "solution": "$\\text{H}^+$ ions from $\\text{HCl}$ react with $\\text{OH}^-$ ions from $\\text{NH}_4\\text{OH}$, decreasing $[\\text{OH}^-]$. By Le Chatelier's principle, the equilibrium $\\text{NH}_4\\text{OH} \\rightleftharpoons \\text{NH}_4^+ + \\text{OH}^-$ shifts forward, so $\\alpha$ increases (Odd Ion Effect)."
+  },
+  {
+    "id": "edo-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A weak acid $\\text{HA}$ has $K_a = 2.5 \\times 10^{-8}$. What is its percentage dissociation in a decimolar ($0.1\\text{ M}$) solution at $25^\\circ\\text{C}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.05\\%$"
+      },
+      {
+        "id": "B",
+        "text": "$0.5\\%$"
+      },
+      {
+        "id": "C",
+        "text": "$5\\%$"
+      },
+      {
+        "id": "D",
+        "text": "$0.005\\%$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using Ostwald's dilution law for $\\alpha \\ll 1$: $$\\alpha = \\sqrt{\\frac{K_a}{C}} = \\sqrt{\\frac{2.5 \\times 10^{-8}}{0.1}} = \\sqrt{2.5 \\times 10^{-7}} = 5 \\times 10^{-4}$$ Multiplying by $100\\%$ gives $0.05\\%$."
+  },
+  {
+    "id": "edo-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For a $10^{-6}\\text{ M}$ solution of $\\text{CH}_3\\text{COOH}$ ($K_a = 2 \\times 10^{-5}$), why does $\\alpha = \\sqrt{\\frac{K_a}{C}}$ fail, and what happens to $\\alpha$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It gives $\\alpha < 0$, so $\\alpha = 0$"
+      },
+      {
+        "id": "B",
+        "text": "It gives $\\alpha = \\sqrt{20} > 1$; using the exact equation $\\frac{C\\alpha^2}{1 - \\alpha} = K_a$ gives $\\alpha \\approx 0.95$"
+      },
+      {
+        "id": "C",
+        "text": "It gives $\\alpha = 0.05$, which is too small"
+      },
+      {
+        "id": "D",
+        "text": "Ostwald's dilution law does not apply to weak acids"
+      }
+    ],
+    "answer": "B",
+    "solution": "The approximation $\\alpha = \\sqrt{\\frac{K_a}{C}}$ assumes $\\alpha \\ll 1$. At $C = 10^{-6}\\text{ M}$, $\\sqrt{\\frac{2 \\times 10^{-5}}{10^{-6}}} = \\sqrt{20} > 1$, which is impossible. Solving the exact equation $\\frac{10^{-6}\\alpha^2}{1 - \\alpha} = 2 \\times 10^{-5}$ yields $\\alpha \\approx 0.95$ ($95\\%$)."
+  }
+]

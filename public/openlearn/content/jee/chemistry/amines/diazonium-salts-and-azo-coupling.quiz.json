@@ -1,0 +1,158 @@
+[
+  {
+    "id": "diaz-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which reagents and temperature range are used in the diazotisation of aniline ($\\text{C}_6\\text{H}_5\\text{NH}_2$) to form benzene diazonium chloride?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{NaNO}_2 + \\text{HCl}$ at $0\\text{–}5\\,^\\circ\\text{C}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{NaNO}_2 + \\text{HCl}$ at $60\\text{–}70\\,^\\circ\\text{C}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Cu}_2\\text{Cl}_2 + \\text{HCl}$ at $0\\text{–}5\\,^\\circ\\text{C}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{SnCl}_2 + \\text{HCl}$ at room temperature"
+      }
+    ],
+    "answer": "A",
+    "solution": "Diazotisation of aniline is carried out by reacting an ice-cooled solution of aniline in $\\text{HCl}$ with $\\text{NaNO}_2$ at $0\\text{–}5\\,^\\circ\\text{C}$ to form $\\text{C}_6\\text{H}_5\\text{N}_2\\text{Cl}$."
+  },
+  {
+    "id": "diaz-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Heating benzene diazonium chloride with $\\text{NaBF}_4$ or $\\text{HBF}_4$ to form fluorobenzene ($\\text{C}_6\\text{H}_5\\text{F}$) is known as the:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gattermann reaction"
+      },
+      {
+        "id": "B",
+        "text": "Balz-Schiemann reaction"
+      },
+      {
+        "id": "C",
+        "text": "Sandmeyer reaction"
+      },
+      {
+        "id": "D",
+        "text": "Schmidt reaction"
+      }
+    ],
+    "answer": "B",
+    "solution": "The conversion of benzene diazonium chloride to fluorobenzene using $\\text{NaBF}_4/\\Delta$ or $\\text{HBF}_4/\\Delta$ (with $\\text{BF}_3$ and $\\text{NaCl}$ or $\\text{HCl}$ as byproducts) is the Balz-Schiemann reaction."
+  },
+  {
+    "id": "diaz-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which reagent converts benzene diazonium chloride into phenylhydrazine ($\\text{C}_6\\text{H}_5\\text{NHNH}_2$) rather than benzene?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{C}_2\\text{H}_5\\text{OH}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{H}_3\\text{PO}_2 + \\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{SnCl}_2 + \\text{HCl}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{H}_2\\text{O}$ with heat"
+      }
+    ],
+    "answer": "C",
+    "solution": "Reduction with $\\text{SnCl}_2 + \\text{HCl}$ gives phenylhydrazine ($\\text{C}_6\\text{H}_5\\text{NHNH}_2$), whereas $\\text{C}_2\\text{H}_5\\text{OH}$ or $\\text{H}_3\\text{PO}_2 + \\text{H}_2\\text{O}$ reduces $\\text{C}_6\\text{H}_5\\text{N}_2\\text{Cl}$ to benzene, and $\\text{H}_2\\text{O}/\\Delta$ hydrolyses it to phenol."
+  },
+  {
+    "id": "diaz-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which pair of reaction conditions correctly distinguishes the Gattermann reaction from the Sandmeyer reaction for preparing chlorobenzene from $\\text{C}_6\\text{H}_5\\text{N}_2\\text{Cl}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gattermann uses $\\text{Cu}/\\text{HCl}$ with heat; Sandmeyer uses $\\text{Cu}_2\\text{Cl}_2/\\text{HCl}$ with heat"
+      },
+      {
+        "id": "B",
+        "text": "Gattermann uses $\\text{Cu}_2\\text{Cl}_2/\\text{HCl}$ with heat; Sandmeyer uses $\\text{Cu}/\\text{HCl}$ with heat"
+      },
+      {
+        "id": "C",
+        "text": "Gattermann uses $\\text{KI (aq.)}$ with heat; Sandmeyer uses $\\text{NaBF}_4$ with heat"
+      },
+      {
+        "id": "D",
+        "text": "Gattermann uses $\\text{CuCN}/\\text{KCN}$; Sandmeyer uses $\\text{Cu}/\\text{HBr}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In the Gattermann reaction, metallic copper powder ($\\text{Cu}/\\text{HCl}$ or $\\text{Cu}/\\text{HBr}$) with heat is used, whereas the Sandmeyer reaction uses copper(I) salts ($\\text{Cu}_2\\text{Cl}_2/\\text{HCl}$, $\\text{Cu}_2\\text{Br}_2/\\text{HBr}$, or $\\text{Cu}_2(\\text{CN})_2/\\text{HCN}$) with heat."
+  },
+  {
+    "id": "diaz-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When benzene diazonium chloride couples with phenol in $10\\%\\;\\text{NaOH}$ at $\\text{pH } 8\\text{–}10$ versus with aniline at $\\text{pH } 4\\text{–}5$, what are the respective products and dye colours?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phenol gives *p*-hydroxyazobenzene (orange dye); aniline gives *p*-aminoazobenzene (yellow dye)"
+      },
+      {
+        "id": "B",
+        "text": "Phenol gives *p*-hydroxyazobenzene (yellow dye); aniline gives *p*-aminoazobenzene (red-orange dye)"
+      },
+      {
+        "id": "C",
+        "text": "Phenol gives *o*-hydroxyazobenzene (red-orange dye); aniline gives phenylhydrazine (colourless)"
+      },
+      {
+        "id": "D",
+        "text": "Phenol gives *p*-aminoazobenzene (orange dye); aniline gives *p*-hydroxyazobenzene (yellow dye)"
+      }
+    ],
+    "answer": "A",
+    "solution": "Coupling $\\text{C}_6\\text{H}_5\\text{N}_2\\text{Cl}$ with phenol in $10\\%\\;\\text{NaOH}$ at $\\text{pH } 8\\text{–}10$ forms *p*-hydroxyazobenzene (an orange dye), whereas coupling with aniline at $\\text{pH } 4\\text{–}5$ forms *p*-aminoazobenzene (aniline yellow / yellow dye)."
+  },
+  {
+    "id": "diaz-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement about the mechanism of azo coupling is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The diazonium ion acts as a nucleophile and attacks the *meta* position of aniline"
+      },
+      {
+        "id": "B",
+        "text": "The diazonium ion acts as an electrophile; substitution occurs *para* to the activating group, or *ortho* if *para* is occupied, and fails if the pH is too low"
+      },
+      {
+        "id": "C",
+        "text": "Azo coupling proceeds fastest at very low pH ($\\text{pH} < 1$) because the diazonium ion is more stable"
+      },
+      {
+        "id": "D",
+        "text": "If the *para* position of phenol is already occupied, no coupling reaction can occur"
+      }
+    ],
+    "answer": "B",
+    "solution": "In azo coupling, the aromatic diazonium ion acts as an electrophile toward activated aromatics (phenols or anilines). Substitution normally occurs at the *para* position (or *ortho* if *para* is occupied), and the pH must be mildly acidic or neutral (or $\\text{pH } 8\\text{–}10$ for phenol) because no reaction takes place if the pH is too low."
+  }
+]

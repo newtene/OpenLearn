@@ -1,0 +1,158 @@
+[
+  {
+    "id": "soa-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When we shift the origin from $(0, 0)$ to $(h, k)$ without rotating the axes, what happens to the area enclosed by two curves?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It remains invariant (unchanged)"
+      },
+      {
+        "id": "B",
+        "text": "It shifts by $|hk|$ sq. units"
+      },
+      {
+        "id": "C",
+        "text": "It scales by a factor of $\\sqrt{h^2 + k^2}$"
+      },
+      {
+        "id": "D",
+        "text": "It increases if $h > 0$ and $k > 0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Shifting the origin ($X = x - h$, $Y = y - k$) is a pure translation of the coordinate axes, so $dx\\,dy = dX\\,dY$ and the area remains completely invariant."
+  },
+  {
+    "id": "soa-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "To simplify finding the common area between $x^2 + y^2 + 4x + 6y - 3 = 0$ and $x^2 + 4x = 6y + 14$, to which point should the origin be shifted?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(2, 3)$"
+      },
+      {
+        "id": "B",
+        "text": "$(-2, -3)$"
+      },
+      {
+        "id": "C",
+        "text": "$(-4, -6)$"
+      },
+      {
+        "id": "D",
+        "text": "$(2, -3)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Completing the square gives $(x + 2)^2 + (y + 3)^2 = 16$ and $(x + 2)^2 = 6(y + 3)$. Both conics are centred/vertexed at $(-2, -3)$, so shifting the origin to $(-2, -3)$ yields $X^2 + Y^2 = 16$ and $X^2 = 6Y$."
+  },
+  {
+    "id": "soa-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the area enclosed between the parabolas $y^2 = 4(x - 2)$ and $(x - 2)^2 = 16y$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{32}{3}$ sq. units"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{64}{3}$ sq. units"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{16}{3}$ sq. units"
+      },
+      {
+        "id": "D",
+        "text": "$64$ sq. units"
+      }
+    ],
+    "answer": "B",
+    "solution": "Shifting the origin to $(2, 0)$ gives $Y^2 = 4X$ ($a = 1$) and $X^2 = 16Y$ ($b = 4$). Using the standard area formula $A = \\frac{16ab}{3}$, we get $A = \\frac{16(1)(4)}{3} = \\frac{64}{3}$ sq. units."
+  },
+  {
+    "id": "soa-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For $C_1: 4(y^2 - 2y) = 3x - 7$ and $C_2: (x^2 - 2x) + 4(y^2 - 2y) = -1$, after shifting the origin to $(1, 1)$, at which points do the two curves intersect in the $(X, Y)$ plane?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\left(1, \\pm\\frac{\\sqrt{3}}{2}\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\left(2, \\pm\\frac{\\sqrt{3}}{2}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\left(-4, \\pm\\sqrt{3}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\left(1, \\pm\\frac{3}{2}\\right)$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In the shifted frame $(1, 1)$, the equations are $4Y^2 = 3X$ and $\\frac{X^2}{4} + Y^2 = 1$. Substituting $Y^2 = \\frac{3}{4}X$ gives $X^2 + 3X - 4 = 0 \\implies X = 1$ (since $X \\ge 0$). Then $Y^2 = \\frac{3}{4} \\implies Y = \\pm\\frac{\\sqrt{3}}{2}$."
+  },
+  {
+    "id": "soa-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the area of the region common to the circle $x^2 + y^2 + 4x + 6y - 3 = 0$ and the parabola $x^2 + 4x = 6y + 14$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{4\\sqrt{3}}{3} + \\frac{8\\pi}{3}$ sq. units"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{8\\sqrt{3}}{3} + \\frac{16\\pi}{3}$ sq. units"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{4\\sqrt{3}}{3} + \\frac{16\\pi}{3}$ sq. units"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2\\sqrt{3}}{3} + \\frac{16\\pi}{3}$ sq. units"
+      }
+    ],
+    "answer": "C",
+    "solution": "Shifting the origin to $(-2, -3)$ gives $X^2 + Y^2 = 16$ and $X^2 = 6Y$, which intersect at $(\\pm 2\\sqrt{3}, 2)$. Integrating along $Y$ with symmetry: $$A = 2\\left[\\int_0^2 \\sqrt{6Y}\\,dY + \\int_2^4 \\sqrt{16 - Y^2}\\,dY\\right] = 2\\left(\\frac{8\\sqrt{3}}{3} + \\frac{8\\pi}{3} - 2\\sqrt{3}\\right) = \\frac{4\\sqrt{3}}{3} + \\frac{16\\pi}{3} \\text{ sq. units.}$$"
+  },
+  {
+    "id": "soa-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Find the area common to the parabola $4(y^2 - 2y) = 3x - 7$ and the ellipse $(x^2 - 2x) + 4(y^2 - 2y) = -1$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\sqrt{3}}{3} + \\frac{2\\pi}{3}$ sq. units"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\sqrt{3}}{6} + \\frac{2\\pi}{3}$ sq. units"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\sqrt{3}}{6} + \\frac{4\\pi}{3}$ sq. units"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\sqrt{3}}{12} + \\frac{\\pi}{3}$ sq. units"
+      }
+    ],
+    "answer": "B",
+    "solution": "Shifting the origin to $(1, 1)$ gives $4Y^2 = 3X$ and $\\frac{X^2}{4} + Y^2 = 1$, meeting at $(1, \\pm\\frac{\\sqrt{3}}{2})$. Integrating along $X$ with symmetry: $$A = 2\\left[\\int_0^1 \\frac{\\sqrt{3}}{2}\\sqrt{X}\\,dX + \\int_1^2 \\frac{1}{2}\\sqrt{4 - X^2}\\,dX\\right] = 2\\left(\\frac{\\sqrt{3}}{3} + \\frac{\\pi}{3} - \\frac{\\sqrt{3}}{4}\\right) = \\frac{\\sqrt{3}}{6} + \\frac{2\\pi}{3} \\text{ sq. units.}$$"
+  }
+]

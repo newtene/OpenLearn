@@ -1,0 +1,158 @@
+[
+  {
+    "id": "def-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the principal solutions of $\\sin x = \\frac{1}{\\sqrt{2}}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\pi}{4}, \\frac{3\\pi}{4}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\pi}{4}, \\frac{5\\pi}{4}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\pi}{4}, \\frac{7\\pi}{4}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\pi}{6}, \\frac{5\\pi}{6}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Principal solutions lie in $[0, 2\\pi)$. Since $\\sin x = \\frac{1}{\\sqrt{2}} > 0$, $x$ lies in Quadrant I ($\\frac{\\pi}{4}$) and Quadrant II ($\\pi - \\frac{\\pi}{4} = \\frac{3\\pi}{4}$)."
+  },
+  {
+    "id": "def-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is the general solution of $\\cos \\theta = 0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\theta = n\\pi, \\; n \\in I$"
+      },
+      {
+        "id": "B",
+        "text": "$\\theta = 2n\\pi, \\; n \\in I$"
+      },
+      {
+        "id": "C",
+        "text": "$\\theta = (2n + 1)\\frac{\\pi}{2}, \\; n \\in I$"
+      },
+      {
+        "id": "D",
+        "text": "$\\theta = (4n + 1)\\frac{\\pi}{2}, \\; n \\in I$"
+      }
+    ],
+    "answer": "C",
+    "solution": "$\\cos \\theta = 0$ at all odd multiples of $\\frac{\\pi}{2}$, which is written as $\\theta = (2n + 1)\\frac{\\pi}{2}$ for $n \\in I$."
+  },
+  {
+    "id": "def-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the general solution of $\\sec 2\\theta = -\\frac{2}{\\sqrt{3}}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\theta = 2n\\pi \\pm \\frac{5\\pi}{6}, \\; n \\in I$"
+      },
+      {
+        "id": "B",
+        "text": "$\\theta = n\\pi \\pm \\frac{5\\pi}{12}, \\; n \\in I$"
+      },
+      {
+        "id": "C",
+        "text": "$\\theta = n\\pi \\pm \\frac{\\pi}{12}, \\; n \\in I$"
+      },
+      {
+        "id": "D",
+        "text": "$\\theta = n\\pi + (-1)^n \\frac{5\\pi}{12}, \\; n \\in I$"
+      }
+    ],
+    "answer": "B",
+    "solution": "$\\sec 2\\theta = -\\frac{2}{\\sqrt{3}} \\implies \\cos 2\\theta = -\\frac{\\sqrt{3}}{2} = \\cos\\frac{5\\pi}{6}$. Using $\\cos A = \\cos \\alpha \\implies A = 2n\\pi \\pm \\alpha$, we get $2\\theta = 2n\\pi \\pm \\frac{5\\pi}{6} \\implies \\theta = n\\pi \\pm \\frac{5\\pi}{12}, \\; n \\in I$."
+  },
+  {
+    "id": "def-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $n$ is an odd integer, what does $\\sin\\left(\\frac{n\\pi}{2} + \\theta\\right)$ simplify to?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(-1)^n \\sin\\theta$"
+      },
+      {
+        "id": "B",
+        "text": "$(-1)^{\\frac{n+1}{2}} \\sin\\theta$"
+      },
+      {
+        "id": "C",
+        "text": "$(-1)^{\\frac{n-1}{2}} \\cos\\theta$"
+      },
+      {
+        "id": "D",
+        "text": "$(-1)^{\\frac{n+1}{2}} \\cos\\theta$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For an odd integer $n$, $\\cos\\left(\\frac{n\\pi}{2}\\right) = 0$ and $\\sin\\left(\\frac{n\\pi}{2}\\right) = (-1)^{\\frac{n-1}{2}}$, so $\\sin\\left(\\frac{n\\pi}{2} + \\theta\\right) = (-1)^{\\frac{n-1}{2}}\\cos\\theta$."
+  },
+  {
+    "id": "def-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "How many solutions does the equation $\\sin\\theta + \\sin 5\\theta = \\sin 3\\theta$ have in the interval $[0, \\pi]$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4$"
+      },
+      {
+        "id": "B",
+        "text": "$5$"
+      },
+      {
+        "id": "C",
+        "text": "$6$"
+      },
+      {
+        "id": "D",
+        "text": "$8$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Rewriting as $(\\sin 5\\theta + \\sin\\theta) - \\sin 3\\theta = 0$ gives $2\\sin 3\\theta\\cos 2\\theta - \\sin 3\\theta = 0 \\implies \\sin 3\\theta(2\\cos 2\\theta - 1) = 0$. From $\\sin 3\\theta = 0$, we get $\\theta = 0, \\frac{\\pi}{3}, \\frac{2\\pi}{3}, \\pi$. From $\\cos 2\\theta = \\frac{1}{2}$, we get $\\theta = \\frac{\\pi}{6}, \\frac{5\\pi}{6}$. Thus there are $6$ distinct solutions in $[0, \\pi]$."
+  },
+  {
+    "id": "def-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the general solution of $6 - 10\\cos x = 3\\sin^2 x$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x = 2n\\pi \\pm \\cos^{-1}\\left(\\frac{1}{3}\\right), \\; n \\in I$"
+      },
+      {
+        "id": "B",
+        "text": "$x = n\\pi \\pm \\cos^{-1}\\left(\\frac{1}{3}\\right), \\; n \\in I$"
+      },
+      {
+        "id": "C",
+        "text": "$x = 2n\\pi \\pm \\cos^{-1}(3), \\; n \\in I$"
+      },
+      {
+        "id": "D",
+        "text": "$x = n\\pi + (-1)^n \\sin^{-1}\\left(\\frac{1}{3}\\right), \\; n \\in I$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Substituting $\\sin^2 x = 1 - \\cos^2 x$ gives $3\\cos^2 x - 10\\cos x + 3 = 0 \\implies (3\\cos x - 1)(\\cos x - 3) = 0$. Since $\\cos x = 3$ is impossible ($-1 \\le \\cos x \\le 1$), only $\\cos x = \\frac{1}{3}$ is valid, giving $x = 2n\\pi \\pm \\cos^{-1}\\left(\\frac{1}{3}\\right), \\; n \\in I$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cons-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is the fundamental property of any conservative force $\\vec{F}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The work done by the force along any closed path is zero."
+      },
+      {
+        "id": "B",
+        "text": "The force must have constant magnitude and constant direction everywhere."
+      },
+      {
+        "id": "C",
+        "text": "The work done by the force is always proportional to the distance traveled."
+      },
+      {
+        "id": "D",
+        "text": "The force must depend explicitly on the velocity of the particle."
+      }
+    ],
+    "answer": "A",
+    "solution": "By definition, the work done by a conservative force depends only on the initial and final positions, so moving around any closed loop back to the starting point yields $\\oint \\vec{F} \\cdot d\\vec{r} = 0$."
+  },
+  {
+    "id": "cons-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following forces is a non-conservative force?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gravitational force"
+      },
+      {
+        "id": "B",
+        "text": "Electrostatic (Coulomb) force"
+      },
+      {
+        "id": "C",
+        "text": "Spring restoring force"
+      },
+      {
+        "id": "D",
+        "text": "Kinetic friction"
+      }
+    ],
+    "answer": "D",
+    "solution": "Gravitational, electrostatic, and spring restoring forces are all conservative forces. Kinetic friction acts opposite to velocity and depends on the path length, making it non-conservative."
+  },
+  {
+    "id": "cons-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A particle moves from point $1$ to point $2$ along three different paths $A$, $B$, and $C$ under a conservative force, with work done $W_{1\\to 2, A}$, $W_{1\\to 2, B}$, and $W_{1\\to 2, C}$. If it returns from $2$ to $1$ along path $D$ with work $W_{2\\to 1, D}$, which relation is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$W_{1\\to 2, A} + W_{2\\to 1, D} = 2W_{1\\to 2, B}$"
+      },
+      {
+        "id": "B",
+        "text": "$W_{1\\to 2, A} = W_{1\\to 2, B} = W_{1\\to 2, C} = -W_{2\\to 1, D}$"
+      },
+      {
+        "id": "C",
+        "text": "$W_{1\\to 2, A} > W_{1\\to 2, B} > W_{1\\to 2, C}$"
+      },
+      {
+        "id": "D",
+        "text": "$W_{1\\to 2, A} - W_{2\\to 1, D} = 0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For a conservative force, work from $1$ to $2$ is path-independent ($W_{1\\to 2, A} = W_{1\\to 2, B} = W_{1\\to 2, C}$), and the return work along any path $D$ is equal in magnitude and opposite in sign ($-W_{2\\to 1, D}$)."
+  },
+  {
+    "id": "cons-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For which value of the constant $\\alpha$ is the two-dimensional force $\\vec{F} = (3x^2 + \\alpha y)\\hat{i} + (4x + 2y)\\hat{j}$ conservative?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\alpha = 2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\alpha = 3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\alpha = 4$"
+      },
+      {
+        "id": "D",
+        "text": "$\\alpha = 6$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using the curl condition $\\frac{\\partial F_x}{\\partial y} = \\frac{\\partial F_y}{\\partial x}$, we get $\\frac{\\partial}{\\partial y}(3x^2 + \\alpha y) = \\alpha$ and $\\frac{\\partial}{\\partial x}(4x + 2y) = 4$. Setting them equal gives $\\alpha = 4$."
+  },
+  {
+    "id": "cons-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For the force $\\vec{F} = x^2y\\hat{i} + xy^2\\hat{j}$, a particle is moved from $O(0,0)$ to $C(\\ell, \\ell/2)$ along path $OAC$ via $A(\\ell, 0)$ and along path $OBC$ via $B(0, \\ell/2)$. What is the ratio $W_{OAC} : W_{OBC}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1 : 1$"
+      },
+      {
+        "id": "B",
+        "text": "$1 : 4$"
+      },
+      {
+        "id": "C",
+        "text": "$4 : 1$"
+      },
+      {
+        "id": "D",
+        "text": "$1 : 2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Along $OAC$, $W_{OA} = 0$ and $W_{AC} = \\int_0^{\\ell/2} \\ell y^2\\,dy = \\frac{\\ell^4}{24}$. Along $OBC$, $W_{OB} = 0$ and $W_{BC} = \\int_0^{\\ell} x^2(\\frac{\\ell}{2})\\,dx = \\frac{\\ell^4}{6}$. Therefore, $W_{OAC} : W_{OBC} = \\frac{1}{24} : \\frac{1}{6} = 1 : 4$."
+  },
+  {
+    "id": "cons-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following three-dimensional force fields is conservative?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\vec{F} = yz\\hat{i} + xz\\hat{j} + xy\\hat{k}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\vec{F} = y\\hat{i} - x\\hat{j} + z\\hat{k}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\vec{F} = x^2y\\hat{i} + xy^2\\hat{j} + z\\hat{k}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\vec{F} = yz\\hat{i} + xz\\hat{j} + 2xy\\hat{k}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For $\\vec{F} = yz\\hat{i} + xz\\hat{j} + xy\\hat{k}$, we have $\\frac{\\partial F_x}{\\partial y} = z = \\frac{\\partial F_y}{\\partial x}$, $\\frac{\\partial F_y}{\\partial z} = x = \\frac{\\partial F_z}{\\partial y}$, and $\\frac{\\partial F_z}{\\partial x} = y = \\frac{\\partial F_x}{\\partial z}$. All three curl components vanish, so $\\vec{\\nabla} \\times \\vec{F} = \\vec{0}$."
+  }
+]

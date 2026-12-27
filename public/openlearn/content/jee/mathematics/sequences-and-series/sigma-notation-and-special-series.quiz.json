@@ -1,0 +1,158 @@
+[
+  {
+    "id": "sig-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the value of $\\sum_{r=1}^{10} (2r + 3)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$113$"
+      },
+      {
+        "id": "B",
+        "text": "$130$"
+      },
+      {
+        "id": "C",
+        "text": "$140$"
+      },
+      {
+        "id": "D",
+        "text": "$150$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using linearity, $\\sum_{r=1}^{10} (2r + 3) = 2\\sum_{r=1}^{10} r + \\sum_{r=1}^{10} 3 = 2 \\cdot \\frac{10 \\times 11}{2} + 3 \\times 10 = 110 + 30 = 140$."
+  },
+  {
+    "id": "sig-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Evaluate $\\sum_{r=1}^{10} r^2 - \\sum_{r=1}^{10} r$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$330$"
+      },
+      {
+        "id": "B",
+        "text": "$385$"
+      },
+      {
+        "id": "C",
+        "text": "$275$"
+      },
+      {
+        "id": "D",
+        "text": "$440$"
+      }
+    ],
+    "answer": "A",
+    "solution": "We have $\\sum_{r=1}^{10} r^2 = \\frac{10 \\times 11 \\times 21}{6} = 385$ and $\\sum_{r=1}^{10} r = \\frac{10 \\times 11}{2} = 55$. Subtracting gives $385 - 55 = 330$."
+  },
+  {
+    "id": "sig-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $\\sum_{r=1}^{n} r^3 = 3025$, what is the value of $\\sum_{r=1}^{n} r$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$45$"
+      },
+      {
+        "id": "B",
+        "text": "$55$"
+      },
+      {
+        "id": "C",
+        "text": "$65$"
+      },
+      {
+        "id": "D",
+        "text": "$75$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using the identity $\\sum_{r=1}^{n} r^3 = \\left(\\sum_{r=1}^{n} r\\right)^2$, we get $\\sum_{r=1}^{n} r = \\sqrt{3025} = 55$."
+  },
+  {
+    "id": "sig-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The $r^{\\text{th}}$ term of a series is $T_r = 3r^2 + 2r + 1$. What is the sum of its first $n$ terms?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{n(2n^2 + 5n + 3)}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{n(2n^2 + 3n + 5)}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{n(2n^2 + 5n + 5)}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$n(n^2 + 2n + 3)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "$S_n = 3\\frac{n(n+1)(2n+1)}{6} + 2\\frac{n(n+1)}{2} + n = \\frac{n}{2}\\left[(n+1)(2n+1) + 2(n+1) + 2\\right] = \\frac{n(2n^2 + 5n + 5)}{2}$."
+  },
+  {
+    "id": "sig-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the sum up to $10$ terms of the series $\\frac{1^3}{1} + \\frac{1^3 + 2^3}{1 + 3} + \\frac{1^3 + 2^3 + 3^3}{1 + 3 + 5} + \\dots$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{495}{4}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{505}{4}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{515}{4}$"
+      },
+      {
+        "id": "D",
+        "text": "$125$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The $r^{\\text{th}}$ term is $t_r = \\frac{r^2(r+1)^2 / 4}{r^2} = \\frac{(r+1)^2}{4}$. Summing from $r=1$ to $10$ gives $S_{10} = \\frac{1}{4}\\sum_{r=1}^{10} r^2 + \\frac{1}{2}\\sum_{r=1}^{10} r + \\frac{1}{4}(10) = \\frac{385}{4} + \\frac{55}{2} + \\frac{10}{4} = \\frac{505}{4}$."
+  },
+  {
+    "id": "sig-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $\\sum_{k=1}^{n} f(a+k) = 16(2^n - 1)$, where $f(x+y) = f(x)f(y)$ for all natural numbers $x, y$ and $f(1) = 2$, what is the natural number $a$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2$"
+      },
+      {
+        "id": "B",
+        "text": "$3$"
+      },
+      {
+        "id": "C",
+        "text": "$4$"
+      },
+      {
+        "id": "D",
+        "text": "$5$"
+      }
+    ],
+    "answer": "B",
+    "solution": "From $f(x+y) = f(x)f(y)$ and $f(1) = 2$, we get $f(k) = 2^k$. Thus $\\sum_{k=1}^{n} f(a+k) = 2^a \\sum_{k=1}^{n} 2^k = 2^a \\cdot 2(2^n - 1) = 2^{a+1}(2^n - 1)$. Equating to $16(2^n - 1)$ gives $2^{a+1} = 2^4$, so $a = 3$."
+  }
+]

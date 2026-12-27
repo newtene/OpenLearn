@@ -1,0 +1,158 @@
+[
+  {
+    "id": "geo-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following correctly describes configurational stereoisomers compared to conformational stereoisomers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Configurational isomers are non-interconvertible and resolvable, whereas conformational isomers are interconvertible and non-resolvable."
+      },
+      {
+        "id": "B",
+        "text": "Configurational isomers are interconvertible and non-resolvable, whereas conformational isomers are non-interconvertible and resolvable."
+      },
+      {
+        "id": "C",
+        "text": "Both configurational and conformational isomers are non-interconvertible and resolvable."
+      },
+      {
+        "id": "D",
+        "text": "Configurational isomers include only optical isomers, while geometrical isomers belong to conformational isomers."
+      }
+    ],
+    "answer": "A",
+    "solution": "Stereoisomers are classified into Configurational isomers (non-interconvertible at room temperature and resolvable, comprising Geometrical and Optical isomers) and Conformational isomers (interconvertible by single-bond rotation and non-resolvable)."
+  },
+  {
+    "id": "geo-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which general alkene substitution pattern exhibits geometrical isomerism?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$Caa=Caa$"
+      },
+      {
+        "id": "B",
+        "text": "$Caa=Cbd$"
+      },
+      {
+        "id": "C",
+        "text": "$Caa=Cbb$"
+      },
+      {
+        "id": "D",
+        "text": "$Cab=Cbd$"
+      }
+    ],
+    "answer": "D",
+    "solution": "For geometrical isomerism, each carbon of the restricted bond must carry two different groups ($a \\neq b$). In $Caa=Caa$, $Caa=Cbd$, and $Caa=Cbb$, at least one carbon has two identical groups ($a, a$). In $Cab=Cbd$, both ends have two different groups ($a \\neq b$ and $b \\neq d$), so it shows GI."
+  },
+  {
+    "id": "geo-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following compounds does NOT exhibit geometrical isomerism?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Azobenzene ($\\text{Ph}-\\text{N}=\\text{N}-\\text{Ph}$)"
+      },
+      {
+        "id": "B",
+        "text": "The oxime formed from acetone ($\\text{CH}_3\\text{COCH}_3$) and hydroxylamine ($\\text{NH}_2\\text{OH}$)"
+      },
+      {
+        "id": "C",
+        "text": "The imine formed from acetaldehyde ($\\text{CH}_3\\text{CHO}$) and ammonia ($\\text{NH}_3$)"
+      },
+      {
+        "id": "D",
+        "text": "1,2-Dimethylcyclopropane"
+      }
+    ],
+    "answer": "B",
+    "solution": "Acetone is a symmetrical ketone, so its oxime $(\\text{CH}_3)_2\\text{C}=\\text{N}-\\text{OH}$ has two identical $-\\text{CH}_3$ groups on the carbon atom and fails the condition $a \\neq b$. Azobenzene, the imine of acetaldehyde ($\\text{CH}_3\\text{CH}=\\text{NH}$), and 1,2-dimethylcyclopropane all satisfy the conditions for GI."
+  },
+  {
+    "id": "geo-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the minimum ring size required for a cycloalkene to exhibit geometrical isomerism across its endocyclic $C=C$ double bond?",
+    "options": [
+      {
+        "id": "A",
+        "text": "3 carbons"
+      },
+      {
+        "id": "B",
+        "text": "6 carbons"
+      },
+      {
+        "id": "C",
+        "text": "8 carbons"
+      },
+      {
+        "id": "D",
+        "text": "10 carbons"
+      }
+    ],
+    "answer": "C",
+    "solution": "In cycloalkenes, geometrical isomerism across the double bond exists when the ring size is equal to or greater than 8 carbon atoms ($n \\ge 8$). Smaller rings cannot form the trans isomer across the double bond due to excessive ring strain."
+  },
+  {
+    "id": "geo-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Assuming different substituent groups at both terminal ends ($a \\neq b$ and $d \\neq e$), which pair of systems will BOTH show geometrical isomerism?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$Cab=C=Cde$ and a 2-ring spiro compound"
+      },
+      {
+        "id": "B",
+        "text": "$Cab=C=C=Cde$ and a 3-ring spiro compound"
+      },
+      {
+        "id": "C",
+        "text": "$Cab=C=Cde$ and a 3-ring spiro compound"
+      },
+      {
+        "id": "D",
+        "text": "$Cab=C=C=Cde$ and a 2-ring spiro compound"
+      }
+    ],
+    "answer": "B",
+    "solution": "Condition 3 requires the terminal valencies to lie in the same plane. In cumulenes, an odd number of consecutive $\\pi$ bonds (such as 3 $\\pi$ bonds in $Cab=C=C=Cde$) keeps the terminal valencies coplanar, whereas an even number (2 $\\pi$ bonds) puts them in perpendicular planes. Similarly, a spiro compound with an odd number of rings (3 rings) has coplanar terminal valencies, while an even number of rings (2 rings) puts them in perpendicular planes."
+  },
+  {
+    "id": "geo-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A molecule has restricted rotation around a $C=C$ bond, and its two ends carry groups $(a, b)$ and $(d, e)$ with $a \\neq b$ and $d \\neq e$. Yet the molecule still fails to show geometrical isomerism. Which condition is most likely violated if this system is part of a cumulene?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Restricted rotation is absent because $\\pi$ bonds allow free rotation."
+      },
+      {
+        "id": "B",
+        "text": "The groups at each end are actually identical."
+      },
+      {
+        "id": "C",
+        "text": "The terminal valencies do not lie in the same plane because the cumulene has an even number of $\\pi$ bonds."
+      },
+      {
+        "id": "D",
+        "text": "The ring strain is too large for a trans configuration."
+      }
+    ],
+    "answer": "C",
+    "solution": "Even when restricted rotation and different end groups ($a \\neq b$, $d \\neq e$) are present, geometrical isomerism requires Condition 3: the terminal valencies must lie in the same plane. In a cumulene with an even number of consecutive $\\pi$ bonds, the terminal valencies lie in perpendicular planes, preventing GI."
+  }
+]

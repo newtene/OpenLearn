@@ -1,0 +1,158 @@
+[
+  {
+    "id": "xrm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "How are characteristic X-rays produced in an X-ray tube?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By the continuous deceleration of incident electrons near target nuclei"
+      },
+      {
+        "id": "B",
+        "text": "By an energetic electron knocking out an inner-shell electron, followed by a higher-shell electron dropping into the vacancy"
+      },
+      {
+        "id": "C",
+        "text": "By thermal excitation of free conduction electrons in the filament"
+      },
+      {
+        "id": "D",
+        "text": "By nuclear decay of the target atoms under high accelerating voltage"
+      }
+    ],
+    "answer": "B",
+    "solution": "Characteristic X-ray emission occurs when an energetic electron collides with a target atom and removes an inner-shell electron; the resulting vacancy is filled when an electron from a higher energy level drops into it, emitting a photon of characteristic wavelength."
+  },
+  {
+    "id": "xrm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For a given target material, which of the following correctly orders the wavelengths of the $K_\\alpha$, $K_\\beta$, and $L_\\alpha$ characteristic X-ray lines?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\lambda_{K_\\beta} < \\lambda_{K_\\alpha} < \\lambda_{L_\\alpha}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\lambda_{K_\\alpha} < \\lambda_{K_\\beta} < \\lambda_{L_\\alpha}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\lambda_{L_\\alpha} < \\lambda_{K_\\alpha} < \\lambda_{K_\\beta}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\lambda_{K_\\beta} < \\lambda_{L_\\alpha} < \\lambda_{K_\\alpha}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Since $\\lambda = \\frac{hc}{\\Delta E}$, a larger energy difference produces a shorter wavelength. Comparing the transition energies gives $\\Delta E_{K_\\beta} > \\Delta E_{K_\\alpha} > \\Delta E_{L_\\alpha}$, so $\\lambda_{K_\\beta} < \\lambda_{K_\\alpha} < \\lambda_{L_\\alpha}$."
+  },
+  {
+    "id": "xrm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In an X-ray tube operated at a fixed accelerating voltage $V$, a target of atomic number $Z$ is replaced by a target of atomic number $Z' < Z$. How do the cut-off wavelength $\\lambda_{\\min}$ and the characteristic peaks change?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both $\\lambda_{\\min}$ and the characteristic peaks shift to longer wavelengths"
+      },
+      {
+        "id": "B",
+        "text": "$\\lambda_{\\min}$ shifts to a shorter wavelength, while the characteristic peaks shift to longer wavelengths"
+      },
+      {
+        "id": "C",
+        "text": "$\\lambda_{\\min}$ remains unchanged, while the characteristic peaks shift to longer wavelengths"
+      },
+      {
+        "id": "D",
+        "text": "$\\lambda_{\\min}$ remains unchanged, while the characteristic peaks shift to shorter wavelengths"
+      }
+    ],
+    "answer": "C",
+    "solution": "The cut-off wavelength $\\lambda_{\\min} = \\frac{hc}{eV}$ depends only on the accelerating voltage $V$ and is independent of the target material, so it remains unchanged. For $Z' < Z$, Moseley's law gives a lower characteristic frequency $\\nu$ and therefore a longer characteristic wavelength $\\lambda$."
+  },
+  {
+    "id": "xrm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In Moseley's relation $\\sqrt{\\nu} = a(Z - b)$, what is the ratio $\\frac{a_{K_\\beta}}{a_{K_\\alpha}}$ of the constant $a$ for the $K_\\beta$ transition to that for the $K_\\alpha$ transition?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{27}{32}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sqrt{\\frac{32}{27}}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{32}{27}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sqrt{\\frac{27}{32}}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "From Bohr theory, $a = \\sqrt{cR\\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right)}$. For $K_\\alpha$ ($n_1 = 1, n_2 = 2$), $a_{K_\\alpha} = \\sqrt{\\frac{3}{4}cR}$. For $K_\\beta$ ($n_1 = 1, n_2 = 3$), $a_{K_\\beta} = \\sqrt{\\frac{8}{9}cR}$. Thus, $\\frac{a_{K_\\beta}}{a_{K_\\alpha}} = \\sqrt{\\frac{8/9}{3/4}} = \\sqrt{\\frac{32}{27}}$."
+  },
+  {
+    "id": "xrm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A target of atomic number $Z_1 = 25$ emits a $K_\\alpha$ line at wavelength $\\lambda_1 = 196\\text{ pm}$. A faint impurity $K_\\alpha$ line is also observed at $\\lambda_2 = 144\\text{ pm}$. Assuming the screening constant $b = 1$, what is the atomic number $Z_2$ of the impurity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$28$"
+      },
+      {
+        "id": "B",
+        "text": "$29$"
+      },
+      {
+        "id": "C",
+        "text": "$30$"
+      },
+      {
+        "id": "D",
+        "text": "$33$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using Moseley's law $\\sqrt{\\frac{c}{\\lambda}} = a(Z - 1)$, dividing the two equations gives $\\sqrt{\\frac{\\lambda_1}{\\lambda_2}} = \\frac{Z_2 - 1}{Z_1 - 1}$. Substituting the values: $\\sqrt{\\frac{196}{144}} = \\frac{14}{12} = \\frac{7}{6} = \\frac{Z_2 - 1}{25 - 1} = \\frac{Z_2 - 1}{24}$, which gives $Z_2 - 1 = 28$, so $Z_2 = 29$."
+  },
+  {
+    "id": "xrm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For a certain X-ray series, an element with $Z_1 = 32$ emits a characteristic line at wavelength $\\lambda_1$, and an element with $Z_2 = 22$ emits the same series line at wavelength $\\lambda_2$. If $\\frac{\\lambda_2}{\\lambda_1} = \\frac{9}{4}$, what is the screening constant $b$ in Moseley's law?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$4$"
+      },
+      {
+        "id": "D",
+        "text": "$7.4$"
+      }
+    ],
+    "answer": "B",
+    "solution": "From Moseley's law $\\sqrt{\\frac{c}{\\lambda}} = a(Z - b)$, taking the ratio for the two elements yields $\\sqrt{\\frac{\\lambda_2}{\\lambda_1}} = \\frac{Z_1 - b}{Z_2 - b}$. Substituting $\\frac{\\lambda_2}{\\lambda_1} = \\frac{9}{4}$ gives $\\frac{3}{2} = \\frac{32 - b}{22 - b}$. Cross-multiplying: $3(22 - b) = 2(32 - b) \\implies 66 - 3b = 64 - 2b \\implies b = 2$."
+  }
+]

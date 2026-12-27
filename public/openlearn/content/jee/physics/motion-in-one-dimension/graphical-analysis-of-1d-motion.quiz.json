@@ -1,0 +1,158 @@
+[
+  {
+    "id": "gam-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "On a position-time ($x$-$t$) graph, what does the slope of the secant line joining two points $P(t_i, x_i)$ and $Q(t_f, x_f)$ represent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Average velocity over the interval from $t_i$ to $t_f$"
+      },
+      {
+        "id": "B",
+        "text": "Instantaneous velocity at time $t_i$"
+      },
+      {
+        "id": "C",
+        "text": "Instantaneous acceleration at time $t_f$"
+      },
+      {
+        "id": "D",
+        "text": "Total distance travelled between $t_i$ and $t_f$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The slope of the secant line joining $P(t_i, x_i)$ and $Q(t_f, x_f)$ is $\\frac{x_f - x_i}{t_f - t_i} = \\frac{\\Delta x}{\\Delta t}$, which is by definition the average velocity over that time interval."
+  },
+  {
+    "id": "gam-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For a particle moving with constant non-zero acceleration ($a \\neq 0$), what are the shapes of its $x$-$t$ and $v$-$t$ graphs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Straight line for $x$-$t$ and horizontal line for $v$-$t$"
+      },
+      {
+        "id": "B",
+        "text": "Parabola for $x$-$t$ and inclined straight line for $v$-$t$"
+      },
+      {
+        "id": "C",
+        "text": "Inclined straight line for $x$-$t$ and parabola for $v$-$t$"
+      },
+      {
+        "id": "D",
+        "text": "Parabola for $x$-$t$ and parabola for $v$-$t$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For uniform acceleration $a \\neq 0$, position $x$ is a quadratic polynomial in $t$ (giving a parabolic $x$-$t$ graph) and velocity $v$ is a linear polynomial in $t$ (giving an inclined straight-line $v$-$t$ graph of slope $a$)."
+  },
+  {
+    "id": "gam-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A particle's acceleration-time ($a$-$t$) graph is a triangle starting at $a = 0$ at $t = 0$ and rising linearly to $a = 10\\text{ m/s}^2$ at $t = 10\\text{ s}$. If its initial velocity at $t = 0$ is $v_i = 5\\text{ m/s}$, what is its velocity at $t = 10\\text{ s}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$50\\text{ m/s}$"
+      },
+      {
+        "id": "B",
+        "text": "$55\\text{ m/s}$"
+      },
+      {
+        "id": "C",
+        "text": "$100\\text{ m/s}$"
+      },
+      {
+        "id": "D",
+        "text": "$105\\text{ m/s}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The area under the $a$-$t$ graph gives the change in velocity: $\\Delta v = v_f - v_i = \\frac{1}{2} \\times 10 \\times 10 = 50\\text{ m/s}$. Since $v_i = 5\\text{ m/s}$, $v_f = 5 + 50 = 55\\text{ m/s}$."
+  },
+  {
+    "id": "gam-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "At a point on a smooth $x$-$t$ curve, the tangent is horizontal ($\\frac{dx}{dt} = 0$) and the curve is concave upward ($\\frac{d^2x}{dt^2} > 0$). Which statement is true at this instant?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Velocity is zero and acceleration is negative"
+      },
+      {
+        "id": "B",
+        "text": "Velocity is positive and acceleration is positive"
+      },
+      {
+        "id": "C",
+        "text": "Velocity is zero and acceleration is positive"
+      },
+      {
+        "id": "D",
+        "text": "Both velocity and acceleration are zero"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since the tangent is horizontal, $v = \\frac{dx}{dt} = 0$. Since the $x$-$t$ curve is concave upward, the second derivative is positive, meaning $a = \\frac{d^2x}{dt^2} > 0$."
+  },
+  {
+    "id": "gam-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A particle moves along the $x$-axis with a $v$-$t$ graph forming a trapezium above the $t$-axis of area $32\\text{ m}$ from $t = 0$ to $6\\text{ s}$, followed by a triangle below the $t$-axis of area magnitude $10\\text{ m}$ from $t = 6$ to $10\\text{ s}$. What are the distance travelled and displacement from $t = 0$ to $10\\text{ s}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Distance $= 22\\text{ m}$, Displacement $= 42\\text{ m}$"
+      },
+      {
+        "id": "B",
+        "text": "Distance $= 42\\text{ m}$, Displacement $= 22\\text{ m}$"
+      },
+      {
+        "id": "C",
+        "text": "Distance $= 32\\text{ m}$, Displacement $= 10\\text{ m}$"
+      },
+      {
+        "id": "D",
+        "text": "Distance $= 42\\text{ m}$, Displacement $= -22\\text{ m}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Taking all areas positive gives distance $= 32 + 10 = 42\\text{ m}$. Taking the area below the $t$-axis negative gives displacement $= 32 - 10 = 22\\text{ m}$."
+  },
+  {
+    "id": "gam-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For the curve $y = \\frac{x^3}{3} - \\frac{3}{2}x^2 + 2x + 5$, where do the local maximum and local minimum occur?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Local maximum at $x = 1$, local minimum at $x = 2$"
+      },
+      {
+        "id": "B",
+        "text": "Local maximum at $x = 2$, local minimum at $x = 1$"
+      },
+      {
+        "id": "C",
+        "text": "Local maximum at $x = -1$, local minimum at $x = -2$"
+      },
+      {
+        "id": "D",
+        "text": "Local maximum at $x = 0$, local minimum at $x = 3$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Setting $\\frac{dy}{dx} = x^2 - 3x + 2 = 0$ gives $x = 1$ and $x = 2$. Using $\\frac{d^2y}{dx^2} = 2x - 3$: at $x = 1$, $\\frac{d^2y}{dx^2} = -1 < 0$ (local maximum); at $x = 2$, $\\frac{d^2y}{dx^2} = +1 > 0$ (local minimum)."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "vadd-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Two forces of magnitudes $5\\text{ N}$ and $12\\text{ N}$ act on a particle. What are the minimum and maximum possible magnitudes of their resultant force?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$7\\text{ N}$ and $17\\text{ N}$"
+      },
+      {
+        "id": "B",
+        "text": "$5\\text{ N}$ and $12\\text{ N}$"
+      },
+      {
+        "id": "C",
+        "text": "$0\\text{ N}$ and $17\\text{ N}$"
+      },
+      {
+        "id": "D",
+        "text": "$7\\text{ N}$ and $13\\text{ N}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The resultant magnitude $R$ of two vectors $A$ and $B$ lies between $R_{\\min} = |A - B|$ (at $\\theta = 180^\\circ$) and $R_{\\max} = A + B$ (at $\\theta = 0^\\circ$). Thus, $R_{\\min} = |12 - 5| = 7\\text{ N}$ and $R_{\\max} = 12 + 5 = 17\\text{ N}$."
+  },
+  {
+    "id": "vadd-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Two vectors of equal magnitude $a$ have a resultant whose magnitude is also $a$. What is the angle between the two vectors?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$60^\\circ$"
+      },
+      {
+        "id": "B",
+        "text": "$90^\\circ$"
+      },
+      {
+        "id": "C",
+        "text": "$120^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "$180^\\circ$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For two equal vectors of magnitude $a$, the resultant magnitude is $R = 2a\\cos(\\theta/2)$. Setting $R = a$ gives $2a\\cos(\\theta/2) = a \\implies \\cos(\\theta/2) = \\frac{1}{2} \\implies \\frac{\\theta}{2} = 60^\\circ \\implies \\theta = 120^\\circ$."
+  },
+  {
+    "id": "vadd-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $|\\hat{a} + \\hat{b}| = |\\hat{a} - \\hat{b}|$ for two unit vectors $\\hat{a}$ and $\\hat{b}$, what is the angle between $\\hat{a}$ and $\\hat{b}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$45^\\circ$"
+      },
+      {
+        "id": "B",
+        "text": "$60^\\circ$"
+      },
+      {
+        "id": "C",
+        "text": "$90^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "$120^\\circ$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using the magnitude formulas for unit vectors ($|\\hat{a}| = |\\hat{b}| = 1$): $$\\sqrt{1^2 + 1^2 + 2(1)(1)\\cos\\theta} = \\sqrt{1^2 + 1^2 - 2(1)(1)\\cos\\theta}$$ Squaring both sides gives $2 + 2\\cos\\theta = 2 - 2\\cos\\theta \\implies 4\\cos\\theta = 0 \\implies \\cos\\theta = 0$, so $\\theta = 90^\\circ$."
+  },
+  {
+    "id": "vadd-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two vectors $\\vec{A}$ and $\\vec{B}$ each have magnitude $10\\text{ N}$ and are inclined at an angle of $60^\\circ$ to each other. What is the magnitude of $\\vec{A} - \\vec{B}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10\\text{ N}$"
+      },
+      {
+        "id": "B",
+        "text": "$10\\sqrt{3}\\text{ N}$"
+      },
+      {
+        "id": "C",
+        "text": "$20\\text{ N}$"
+      },
+      {
+        "id": "D",
+        "text": "$5\\text{ N}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For two vectors of equal magnitude $a = 10\\text{ N}$ separated by $\\theta = 60^\\circ$, the difference magnitude is $|\\vec{A} - \\vec{B}| = 2a\\sin(\\theta/2) = 2(10)\\sin(30^\\circ) = 20 \\times \\frac{1}{2} = 10\\text{ N}$."
+  },
+  {
+    "id": "vadd-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the minimum number of non-coplanar vectors whose vector sum can be zero?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2$"
+      },
+      {
+        "id": "B",
+        "text": "$3$"
+      },
+      {
+        "id": "C",
+        "text": "$4$"
+      },
+      {
+        "id": "D",
+        "text": "$5$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The resultant of two vectors lies in their plane, and a third non-coplanar vector points out of that plane, so three non-coplanar vectors can never sum to zero. Therefore, at least $4$ non-coplanar vectors are needed for a zero resultant."
+  },
+  {
+    "id": "vadd-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The resultant $\\vec{R}$ of two vectors $\\vec{A}$ and $\\vec{B}$ is perpendicular to $\\vec{A}$, and its magnitude is $|\\vec{R}| = \\frac{\\sqrt{3}}{2}B$. What is the angle between $\\vec{A}$ and $\\vec{B}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$60^\\circ$"
+      },
+      {
+        "id": "B",
+        "text": "$120^\\circ$"
+      },
+      {
+        "id": "C",
+        "text": "$135^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "$150^\\circ$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $\\vec{R} = \\vec{A} + \\vec{B}$ is perpendicular to $\\vec{A}$, the vectors $\\vec{A}$, $\\vec{R}$, and $\\vec{B}$ form a right-angled triangle with hypotenuse $B$ and leg $R$ opposite the interior angle $\\phi$. Thus, $\\sin\\phi = \\frac{R}{B} = \\frac{\\sqrt{3}}{2} \\implies \\phi = 60^\\circ$. Placed tail-to-tail, the angle between $\\vec{A}$ and $\\vec{B}$ is $180^\\circ - 60^\\circ = 120^\\circ$."
+  }
+]

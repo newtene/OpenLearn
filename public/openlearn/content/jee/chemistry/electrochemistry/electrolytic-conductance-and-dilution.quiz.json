@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cnd-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A solution has a specific conductance of $0.02\\ \\Omega^{-1}\\text{ cm}^{-1}$. What is its specific conductance in the SI unit $\\text{S m}^{-1}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.0002\\text{ S m}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.2\\text{ S m}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\text{ S m}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$200\\text{ S m}^{-1}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using the conversion $1\\ \\Omega^{-1}\\text{ cm}^{-1} = 100\\text{ S m}^{-1}$, we multiply $0.02$ by $100$: $$\\kappa = 0.02 \\times 100 = 2\\text{ S m}^{-1}$$."
+  },
+  {
+    "id": "cnd-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the correct relation between the molar conductance ($\\Lambda_m$) and equivalent conductance ($\\Lambda_{eq}$) of $\\text{Al}_2(\\text{SO}_4)_3$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\Lambda_{eq} = \\frac{\\Lambda_m}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\Lambda_{eq} = \\frac{\\Lambda_m}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\Lambda_{eq} = \\frac{\\Lambda_m}{6}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\Lambda_{eq} = 6\\Lambda_m$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since $\\Lambda_{eq} = \\frac{\\Lambda_m}{n\\text{-factor}}$ and the total cationic (or anionic) charge of $\\text{Al}_2(\\text{SO}_4)_3$ is $2 \\times 3 = 6$, we have $n = 6$, giving $\\Lambda_{eq} = \\frac{\\Lambda_m}{6}$."
+  },
+  {
+    "id": "cnd-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The resistance of a $0.02\\text{ N}$ electrolyte solution in a cell with cell constant $0.5\\text{ cm}^{-1}$ is $250\\ \\Omega$. What is the equivalent conductance ($\\Lambda_{eq}$) of the solution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$100\\ \\Omega^{-1}\\text{ cm}^2\\text{ eq}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$200\\ \\Omega^{-1}\\text{ cm}^2\\text{ eq}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$50\\ \\Omega^{-1}\\text{ cm}^2\\text{ eq}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$400\\ \\Omega^{-1}\\text{ cm}^2\\text{ eq}^{-1}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "First find specific conductance: $$\\kappa = \\frac{1}{R} \\times G^* = \\frac{1}{250} \\times 0.5 = 2 \\times 10^{-3}\\ \\Omega^{-1}\\text{ cm}^{-1}$$ Then calculate equivalent conductance: $$\\Lambda_{eq} = \\frac{\\kappa \\times 1000}{N} = \\frac{2 \\times 10^{-3} \\times 1000}{0.02} = 100\\ \\Omega^{-1}\\text{ cm}^2\\text{ eq}^{-1}$$."
+  },
+  {
+    "id": "cnd-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When an aqueous solution of an electrolyte is diluted with water, which of the following statements is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both specific conductance ($\\kappa$) and molar conductance ($\\Lambda_m$) decrease."
+      },
+      {
+        "id": "B",
+        "text": "Specific conductance ($\\kappa$) decreases, while molar conductance ($\\Lambda_m$) increases."
+      },
+      {
+        "id": "C",
+        "text": "Specific conductance ($\\kappa$) increases, while molar conductance ($\\Lambda_m$) decreases."
+      },
+      {
+        "id": "D",
+        "text": "Both specific conductance ($\\kappa$) and molar conductance ($\\Lambda_m$) increase."
+      }
+    ],
+    "answer": "B",
+    "solution": "On dilution, the number of ions per $1\\text{ cm}^3$ of solution decreases, so specific conductance ($\\kappa$) decreases. Meanwhile, the volume containing $1\\text{ mole}$ of electrolyte increases (and interionic hindrance drops for strong electrolytes while ionisation rises for weak electrolytes), so molar conductance ($\\Lambda_m$) increases."
+  },
+  {
+    "id": "cnd-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For a strong electrolyte $AB_2$ in water at $25^\\circ\\text{C}$, $\\Lambda_m = 160\\ \\Omega^{-1}\\text{ cm}^2\\text{ mol}^{-1}$ at $C = 0.25\\text{ M}$ and $\\Lambda_m = 150\\ \\Omega^{-1}\\text{ cm}^2\\text{ mol}^{-1}$ at $C = 1\\text{ M}$. What is $\\Lambda_m^\\circ$ according to the Debye-Huckel-Onsager equation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$165\\ \\Omega^{-1}\\text{ cm}^2\\text{ mol}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$170\\ \\Omega^{-1}\\text{ cm}^2\\text{ mol}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$180\\ \\Omega^{-1}\\text{ cm}^2\\text{ mol}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$190\\ \\Omega^{-1}\\text{ cm}^2\\text{ mol}^{-1}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $\\Lambda_m = \\Lambda_m^\\circ - B\\sqrt{C}$: at $C = 0.25\\text{ M}$, $160 = \\Lambda_m^\\circ - 0.5B$; at $C = 1\\text{ M}$, $150 = \\Lambda_m^\\circ - B$. Subtracting gives $10 = 0.5B$, so $B = 20$ and $\\Lambda_m^\\circ = 150 + 20 = 170\\ \\Omega^{-1}\\text{ cm}^2\\text{ mol}^{-1}$."
+  },
+  {
+    "id": "cnd-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The equivalent conductance of $0.001\\text{ M}$ acetic acid at $298\\text{ K}$ is $49.2\\text{ S cm}^2\\text{ eq}^{-1}$. If $\\Lambda_{eq}^\\infty$ of acetic acid is $390.7\\text{ S cm}^2\\text{ eq}^{-1}$, what is its degree of dissociation ($\\alpha$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.26\\%$"
+      },
+      {
+        "id": "B",
+        "text": "$12.6\\%$"
+      },
+      {
+        "id": "C",
+        "text": "$25.2\\%$"
+      },
+      {
+        "id": "D",
+        "text": "$49.2\\%$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The degree of dissociation is the conductivity ratio: $$\\alpha = \\frac{\\Lambda_{eq}}{\\Lambda_{eq}^\\infty} = \\frac{49.2}{390.7} \\approx 0.126$$ Expressed as a percentage, $\\alpha = 12.6\\%$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "g2g-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is NOT one of the standard assumptions made when analyzing elementary ground-to-ground projectile motion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gravitational force is constant in magnitude and direction over the trajectory"
+      },
+      {
+        "id": "B",
+        "text": "All effects of air resistance are ignored"
+      },
+      {
+        "id": "C",
+        "text": "The horizontal acceleration is equal to $g$"
+      },
+      {
+        "id": "D",
+        "text": "The portion of the Earth's surface beneath the short-range path is flat"
+      }
+    ],
+    "answer": "C",
+    "solution": "In projectile motion, gravity acts vertically downward, so $a_y = -g$ while the horizontal acceleration is $a_x = 0$ (air resistance is ignored, gravitational force is constant, and the Earth is treated as flat over short ranges)."
+  },
+  {
+    "id": "g2g-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A projectile is launched from level ground with speed $u$ at an angle $\\theta$ above the horizontal. What is its speed at the highest point of its trajectory?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$u\\cos\\theta$"
+      },
+      {
+        "id": "C",
+        "text": "$u\\sin\\theta$"
+      },
+      {
+        "id": "D",
+        "text": "$u$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At the highest point, the vertical component of velocity becomes $v_y = 0$, while the horizontal component $v_x = u\\cos\\theta$ remains constant throughout the flight. Thus the speed at the peak is $u\\cos\\theta$."
+  },
+  {
+    "id": "g2g-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A body is projected with a speed of $30\\text{ m/s}$ at an angle of $30^\\circ$ with the vertical. Taking $g = 10\\text{ m/s}^2$, what is its horizontal range $R$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$45\\sqrt{3}\\text{ m}$"
+      },
+      {
+        "id": "B",
+        "text": "$90\\sqrt{3}\\text{ m}$"
+      },
+      {
+        "id": "C",
+        "text": "$45\\text{ m}$"
+      },
+      {
+        "id": "D",
+        "text": "$135/4\\text{ m}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The angle with the horizontal is $\\theta = 90^\\circ - 30^\\circ = 60^\\circ$. Using $R = \\frac{u^2\\sin(2\\theta)}{g}$: $$R = \\frac{30^2 \\times 2\\sin 60^\\circ\\cos 60^\\circ}{10} = 90 \\times 2 \\times \\frac{\\sqrt{3}}{2} \\times \\frac{1}{2} = 45\\sqrt{3}\\text{ m}$$"
+  },
+  {
+    "id": "g2g-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two projectiles are launched from level ground with the same speed $u$ at complementary angles $\\alpha$ and $(90^\\circ - \\alpha)$ with the horizontal (where $\\alpha \\neq 45^\\circ$). Which statement is true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They have the same maximum height and the same horizontal range"
+      },
+      {
+        "id": "B",
+        "text": "They have the same time of flight and the same maximum height"
+      },
+      {
+        "id": "C",
+        "text": "They have the same horizontal range, but different maximum heights"
+      },
+      {
+        "id": "D",
+        "text": "They have different horizontal ranges, but the same maximum height"
+      }
+    ],
+    "answer": "C",
+    "solution": "Because $\\sin 2(90^\\circ - \\alpha) = \\sin(180^\\circ - 2\\alpha) = \\sin(2\\alpha)$, both projectiles achieve the same horizontal range $R = \\frac{u^2\\sin(2\\theta)}{g}$. However, their maximum heights $H = \\frac{u^2\\sin^2\\theta}{2g}$ are different since $\\sin^2\\alpha \\neq \\sin^2(90^\\circ - \\alpha)$ for $\\alpha \\neq 45^\\circ$."
+  },
+  {
+    "id": "g2g-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A projectile is thrown with a speed of $100\\text{ m/s}$ making an angle of $60^\\circ$ with the horizontal. Taking $g = 10\\text{ m/s}^2$, what is the minimum time after which its inclination with the horizontal is $45^\\circ$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5(\\sqrt{3} + 1)\\text{ s}$"
+      },
+      {
+        "id": "B",
+        "text": "$5(\\sqrt{3} - 1)\\text{ s}$"
+      },
+      {
+        "id": "C",
+        "text": "$10(\\sqrt{3} - 1)\\text{ s}$"
+      },
+      {
+        "id": "D",
+        "text": "$5\\sqrt{3}\\text{ s}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Here $u_x = 100\\cos 60^\\circ = 50\\text{ m/s}$ and $u_y = 100\\sin 60^\\circ = 50\\sqrt{3}\\text{ m/s}$. At time $t$, $v_x = 50\\text{ m/s}$ and $v_y = 50\\sqrt{3} - gt$. For the minimum time, the velocity is $45^\\circ$ above the horizontal, so $\\tan 45^\\circ = \\frac{v_y}{v_x} = 1 \\implies v_y = v_x$: $$50\\sqrt{3} - 10t = 50 \\implies t = 5(\\sqrt{3} - 1)\\text{ s}$$"
+  },
+  {
+    "id": "g2g-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A large number of bullets are fired in all directions from ground level with the same speed $v$. What is the maximum area on the ground over which these bullets will spread?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\pi v^2}{g}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\pi v^4}{4g^2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\pi v^4}{g^2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2\\pi v^4}{g^2}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The maximum horizontal distance a bullet can reach at speed $v$ is $R_{\\max} = \\frac{v^2}{g}$ (at $45^\\circ$). Firing in all directions covers a circular region of radius $R_{\\max}$, giving a maximum area of: $$\\text{Area} = \\pi (R_{\\max})^2 = \\pi \\left(\\frac{v^2}{g}\\right)^2 = \\frac{\\pi v^4}{g^2}$$"
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "liq-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why can an ideal gas never be liquefied by increasing pressure or decreasing temperature?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its molecules have zero kinetic energy at all temperatures"
+      },
+      {
+        "id": "B",
+        "text": "There are no intermolecular forces of attraction between its molecules"
+      },
+      {
+        "id": "C",
+        "text": "Its critical temperature is infinitely high"
+      },
+      {
+        "id": "D",
+        "text": "Its compressibility factor is always greater than 1"
+      }
+    ],
+    "answer": "B",
+    "solution": "Liquefaction occurs when intermolecular forces of attraction become strong enough to hold molecules in the liquid state. Because ideal gases have zero intermolecular forces of attraction, they can never be liquefied."
+  },
+  {
+    "id": "liq-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In Andrews's isotherms for $\\text{CO}_2$ at $13.1^\\circ\\text{C}$ (curve $ABCF$), what does the steep segment $CF$ represent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The gaseous state being compressed"
+      },
+      {
+        "id": "B",
+        "text": "Liquid and vapour in equilibrium"
+      },
+      {
+        "id": "C",
+        "text": "The liquid state, which is nearly incompressible"
+      },
+      {
+        "id": "D",
+        "text": "The critical isotherm where $dP/dV = 0$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Along $AB$, $\\text{CO}_2$ is a gas; along $BC$, liquid and vapour coexist in equilibrium; at $C$, liquefaction is complete; and the steep line $CF$ represents the liquid state, whose steepness shows that liquids cannot be easily compressed."
+  },
+  {
+    "id": "liq-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following gives the correct expressions for $V_C$, $P_C$, and $T_C$ of a van der Waals gas?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$V_C = 3b$, $P_C = \\frac{a}{27b^2}$, $T_C = \\frac{8a}{27Rb}$"
+      },
+      {
+        "id": "B",
+        "text": "$V_C = b$, $P_C = \\frac{a}{9b^2}$, $T_C = \\frac{a}{Rb}$"
+      },
+      {
+        "id": "C",
+        "text": "$V_C = 3b$, $P_C = \\frac{a}{9b^2}$, $T_C = \\frac{8a}{27Rb}$"
+      },
+      {
+        "id": "D",
+        "text": "$V_C = 2b$, $P_C = \\frac{a}{27b^2}$, $T_C = \\frac{4a}{27Rb}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Comparing the van der Waals cubic equation with $(V_m - V_C)^3 = 0$ at the critical point yields $V_C = 3b$, $P_C = \\frac{a}{27b^2}$, and $T_C = \\frac{8a}{27Rb}$."
+  },
+  {
+    "id": "liq-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the value of the critical compressibility factor $Z_C = \\frac{P_C V_C}{R T_C}$ predicted by the van der Waals equation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.275$"
+      },
+      {
+        "id": "B",
+        "text": "$0.375$"
+      },
+      {
+        "id": "C",
+        "text": "$0.500$"
+      },
+      {
+        "id": "D",
+        "text": "$1.000$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Substituting $V_C = 3b$, $P_C = \\frac{a}{27b^2}$, and $T_C = \\frac{8a}{27Rb}$ gives $$Z_C = \\frac{(a/27b^2)(3b)}{R(8a/27Rb)} = \\frac{3}{8} = 0.375.$$"
+  },
+  {
+    "id": "liq-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For a van der Waals gas, the critical temperature is $T_C$ and critical pressure is $P_C$. Which expression equals the van der Waals co-volume $b$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{R T_C}{P_C}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{8 R T_C}{P_C}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{R T_C}{8 P_C}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{27 R T_C}{8 P_C}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Taking the ratio $\\frac{T_C}{P_C} = \\frac{8a/(27Rb)}{a/(27b^2)} = \\frac{8b}{R}$ and solving for $b$ gives $$b = \\frac{R T_C}{8 P_C}.$$"
+  },
+  {
+    "id": "liq-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Using the experimental critical constants table, which gas has the highest critical temperature $T_C$ and which has the lowest?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Highest: $\\text{NH}_3$ ($405.0\\text{ K}$); Lowest: $\\text{H}_2$ ($33.3\\text{ K}$)"
+      },
+      {
+        "id": "B",
+        "text": "Highest: $\\text{H}_2\\text{O}$ ($647.3\\text{ K}$); Lowest: $\\text{He}$ ($5.2\\text{ K}$)"
+      },
+      {
+        "id": "C",
+        "text": "Highest: $\\text{CO}_2$ ($304.2\\text{ K}$); Lowest: $\\text{Ne}$ ($44.4\\text{ K}$)"
+      },
+      {
+        "id": "D",
+        "text": "Highest: $\\text{H}_2\\text{O}$ ($647.3\\text{ K}$); Lowest: $\\text{H}_2$ ($33.3\\text{ K}$)"
+      }
+    ],
+    "answer": "B",
+    "solution": "From the experimental critical constants table, $\\text{H}_2\\text{O}$ has the highest critical temperature ($T_C = 647.3\\text{ K}$, $P_C = 218.0\\text{ atm}$), while $\\text{He}$ has the lowest ($T_C = 5.2\\text{ K}$, $P_C = 2.26\\text{ atm}$)."
+  }
+]

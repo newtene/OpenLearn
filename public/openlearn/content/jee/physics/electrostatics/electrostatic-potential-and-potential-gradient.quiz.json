@@ -1,0 +1,158 @@
+[
+  {
+    "id": "epg-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A $1\\ \\mu\\text{C}$ charge is shifted slowly from point $A$ to point $B$ against electrostatic forces, and the work done by the external agent is $40\\ \\mu\\text{J}$. What is the potential difference $V_A - V_B$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$+40\\text{ V}$"
+      },
+      {
+        "id": "B",
+        "text": "$-40\\text{ V}$"
+      },
+      {
+        "id": "C",
+        "text": "$+20\\text{ V}$"
+      },
+      {
+        "id": "D",
+        "text": "$-20\\text{ V}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $(W_{AB})_{\\text{ext}} = q(V_B - V_A)$, we have $40\\ \\mu\\text{J} = (1\\ \\mu\\text{C})(V_B - V_A)$, so $V_B - V_A = 40\\text{ V}$. Therefore, $V_A - V_B = -40\\text{ V}$."
+  },
+  {
+    "id": "epg-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following statements about equipotential surfaces is **incorrect**?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The electric field is always perpendicular to an equipotential surface."
+      },
+      {
+        "id": "B",
+        "text": "Two equipotential surfaces at different potentials never intersect each other."
+      },
+      {
+        "id": "C",
+        "text": "Work done in moving a charge along an equipotential surface is zero."
+      },
+      {
+        "id": "D",
+        "text": "The equipotential surfaces for an infinite line charge are concentric spheres."
+      }
+    ],
+    "answer": "D",
+    "solution": "For an infinite line charge, the potential depends only on the perpendicular distance from the line, so the equipotential surfaces are **coaxial cylinders**, not concentric spheres."
+  },
+  {
+    "id": "epg-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A uniform electric field of $5\\text{ N/C}$ points along the positive $x$-axis. What is the potential difference $V_B - V_A$ between $A(0\\text{ m}, 2\\text{ m})$ and $B(5\\text{ m}, 3\\text{ m})$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$+25\\text{ V}$"
+      },
+      {
+        "id": "B",
+        "text": "$-25\\text{ V}$"
+      },
+      {
+        "id": "C",
+        "text": "$-5\\text{ V}$"
+      },
+      {
+        "id": "D",
+        "text": "$-30\\text{ V}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "With $\\vec{E} = 5\\hat{i}\\text{ N/C}$ and $\\vec{AB} = (5\\hat{i} + \\hat{j})\\text{ m}$, we get $V_B - V_A = -\\vec{E}\\cdot\\vec{AB} = -(5)(5) = -25\\text{ V}$."
+  },
+  {
+    "id": "epg-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A thin rod of length $l$ carries a uniform positive charge $q$. What is the electric potential at a point on its axis at a distance $r$ from the nearer end?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{kq}{l}\\ln\\left(\\frac{l}{r}\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{kq}{l}\\ln\\left(\\frac{l+r}{r}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{kq}{r} - \\frac{kq}{l+r}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{kq}{l+r}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Taking an element $dx$ at distance $x$ from the point with $dq = (q/l)\\,dx$ and integrating $dV = k\\,dq/x$ from $x = r$ to $x = l + r$ yields $V = \\frac{kq}{l}\\ln\\left(\\frac{l+r}{r}\\right)$."
+  },
+  {
+    "id": "epg-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A point charge $q_0$ of mass $m$ ($Qq_0 > 0$) is placed at the center of a uniformly charged ring of charge $Q$ and radius $R$. If slightly displaced along the axis, what is its speed when it reaches a very large distance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sqrt{\\frac{kQq_0}{mR}}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sqrt{\\frac{2kQq_0}{mR}}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{kQq_0}{mR}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sqrt{\\frac{kQq_0}{2mR}}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By energy conservation, $\\frac{1}{2}mv^2 = q_0(V_{\\text{center}} - V_\\infty) = q_0\\left(\\frac{kQ}{R} - 0\\right)$, which gives $v = \\sqrt{\\frac{2kQq_0}{mR}}$."
+  },
+  {
+    "id": "epg-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Parallel equipotential surfaces tilted at $37^\\circ$ to the $+x$-axis cross the $x$-axis every $10\\text{ cm}$, with potential increasing from left to right by $60\\text{ V}$ between adjacent surfaces. What is the magnitude and direction of the electric field? (Use $\\sin 37^\\circ = 3/5$.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$600\\text{ V/m}$ at $53^\\circ$ with the $+x$-axis"
+      },
+      {
+        "id": "B",
+        "text": "$1000\\text{ V/m}$ at $53^\\circ$ with the $+x$-axis"
+      },
+      {
+        "id": "C",
+        "text": "$1000\\text{ V/m}$ at $127^\\circ$ with the $+x$-axis"
+      },
+      {
+        "id": "D",
+        "text": "$600\\text{ V/m}$ at $127^\\circ$ with the $+x$-axis"
+      }
+    ],
+    "answer": "C",
+    "solution": "The perpendicular spacing is $\\Delta d = (0.10\\text{ m})\\sin 37^\\circ = 0.06\\text{ m}$, so $|\\vec{E}| = \\frac{60\\text{ V}}{0.06\\text{ m}} = 1000\\text{ V/m}$. Since potential increases to the right, $\\vec{E}$ points perpendicular to the surfaces toward decreasing potential (up and left), making an angle of $37^\\circ + 90^\\circ = 127^\\circ$ with the $+x$-axis."
+  }
+]

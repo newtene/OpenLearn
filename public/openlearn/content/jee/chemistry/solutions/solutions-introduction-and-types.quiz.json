@@ -1,0 +1,158 @@
+[
+  {
+    "id": "sol-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A solution is defined as a homogeneous mixture of two or more:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chemically reacting substances"
+      },
+      {
+        "id": "B",
+        "text": "Chemically non-reacting substances"
+      },
+      {
+        "id": "C",
+        "text": "Immiscible liquids only"
+      },
+      {
+        "id": "D",
+        "text": "Solids dissolved in water only"
+      }
+    ],
+    "answer": "B",
+    "solution": "By definition, a solution is formed when two or more chemically non-reacting substances are mixed to form a homogeneous mixture."
+  },
+  {
+    "id": "sol-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which component of a solution determines its physical state?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The solute"
+      },
+      {
+        "id": "B",
+        "text": "The solvent"
+      },
+      {
+        "id": "C",
+        "text": "Always the solid component"
+      },
+      {
+        "id": "D",
+        "text": "Always the liquid component"
+      }
+    ],
+    "answer": "B",
+    "solution": "The solvent is generally the component present in the greater amount, and the physical state of the solution is determined by the solvent."
+  },
+  {
+    "id": "sol-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A solution prepared by mixing alcohol, water, glucose, and urea (with no chemical reaction) is classified as a:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Binary solution"
+      },
+      {
+        "id": "B",
+        "text": "Ternary solution"
+      },
+      {
+        "id": "C",
+        "text": "Quaternary solution"
+      },
+      {
+        "id": "D",
+        "text": "Heterogeneous mixture"
+      }
+    ],
+    "answer": "C",
+    "solution": "There are four chemically non-reacting components (alcohol, water, glucose, and urea) forming a homogeneous mixture, which is called a quaternary solution."
+  },
+  {
+    "id": "sol-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following pairs correctly matches a solution with its (Solvent, Solute) physical states?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mist: (Liquid, Gas)"
+      },
+      {
+        "id": "B",
+        "text": "Aerated drink: (Gas, Liquid)"
+      },
+      {
+        "id": "C",
+        "text": "Camphor $(s) + \\text{N}_2(g)$: (Gas, Solid)"
+      },
+      {
+        "id": "D",
+        "text": "Hydrogen over palladium: (Gas, Solid)"
+      }
+    ],
+    "answer": "C",
+    "solution": "In camphor $(s) + \\text{N}_2(g)$, nitrogen gas is the solvent (Gas) and solid camphor is the solute (Solid). Mist is (Gas, Liquid), aerated drink is (Liquid, Gas), and hydrogen over palladium is (Solid, Gas)."
+  },
+  {
+    "id": "sol-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "All amalgams, such as mercury in zinc or mercury in gold, belong to which type of solution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Solid solute in Liquid solvent"
+      },
+      {
+        "id": "B",
+        "text": "Liquid solute in Solid solvent"
+      },
+      {
+        "id": "C",
+        "text": "Solid solute in Solid solvent"
+      },
+      {
+        "id": "D",
+        "text": "Liquid solute in Liquid solvent"
+      }
+    ],
+    "answer": "B",
+    "solution": "In amalgams such as mercury in zinc or mercury in gold, mercury (a liquid) is the solute and the metal (zinc or gold, a solid) is the solvent."
+  },
+  {
+    "id": "sol-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following sets contains ONLY gaseous solutions (where gas is the solvent)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Air, mist, soda water"
+      },
+      {
+        "id": "B",
+        "text": "Air, $\\text{CHCl}_3(l) + \\text{N}_2(g)$, smoke"
+      },
+      {
+        "id": "C",
+        "text": "Smoke, hydrogen over palladium, camphor $(s) + \\text{N}_2(g)$"
+      },
+      {
+        "id": "D",
+        "text": "Mist, alcohol in water, $\\text{CHCl}_3(l) + \\text{N}_2(g)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Air (Gas in Gas), $\\text{CHCl}_3(l) + \\text{N}_2(g)$ (Liquid in Gas), and smoke (Solid in Gas) all have a gas as the solvent. Soda water and alcohol in water have liquid solvents, while hydrogen over palladium has a solid solvent."
+  }
+]

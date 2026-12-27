@@ -1,0 +1,158 @@
+[
+  {
+    "id": "inc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A projectile is launched up an inclined plane of angle $\\beta$ with the horizontal. If the $x$-axis is taken up the incline and the $y$-axis perpendicular to and away from the incline, what are the acceleration components $(a_x, a_y)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(-g\\sin\\beta,\\; -g\\cos\\beta)$"
+      },
+      {
+        "id": "B",
+        "text": "$(+g\\sin\\beta,\\; -g\\cos\\beta)$"
+      },
+      {
+        "id": "C",
+        "text": "$(-g\\cos\\beta,\\; -g\\sin\\beta)$"
+      },
+      {
+        "id": "D",
+        "text": "$(0,\\; -g\\cos\\beta)$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Gravity acts vertically downward with magnitude $g$. Resolving $\\vec{g}$ along the tilted axes gives a component $g\\sin\\beta$ pointing down the incline (so $a_x = -g\\sin\\beta$) and a component $g\\cos\\beta$ pointing into the incline (so $a_y = -g\\cos\\beta$)."
+  },
+  {
+    "id": "inc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A particle is projected at speed $u$ and angle $\\alpha$ with a plane inclined at angle $\\beta$ to the horizontal. How does the time of flight $T_{\\text{up}}$ (when projected up the incline) compare with $T_{\\text{down}}$ (when projected down the incline at the same speed $u$ and angle $\\alpha$ with the incline)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$T_{\\text{up}} > T_{\\text{down}}$"
+      },
+      {
+        "id": "B",
+        "text": "$T_{\\text{up}} < T_{\\text{down}}$"
+      },
+      {
+        "id": "C",
+        "text": "$T_{\\text{up}} = T_{\\text{down}} = \\frac{2u\\sin\\alpha}{g\\cos\\beta}$"
+      },
+      {
+        "id": "D",
+        "text": "$T_{\\text{up}} = \\frac{2u\\sin\\alpha}{g(1+\\sin\\beta)}$ and $T_{\\text{down}} = \\frac{2u\\sin\\alpha}{g(1-\\sin\\beta)}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The time of flight depends only on the motion perpendicular to the incline ($s_y = 0$), where $u_y = u\\sin\\alpha$ and $a_y = -g\\cos\\beta$ in both cases. Thus $T = \\frac{2u\\sin\\alpha}{g\\cos\\beta}$ for both up and down the incline."
+  },
+  {
+    "id": "inc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A projectile is launched with speed $u$ perpendicular to a plane inclined at angle $\\theta$ to the horizontal. What is its range along the inclined plane?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{u^2\\sin\\theta}{g\\cos^2\\theta}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2u^2\\sin\\theta}{g\\cos^2\\theta}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2u^2\\cos\\theta}{g\\sin^2\\theta}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{u^2}{g(1 - \\sin\\theta)}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Taking $x$ down the incline and $y$ perpendicular to it, $u_x = 0$, $u_y = u$, $a_x = g\\sin\\theta$, and $a_y = -g\\cos\\theta$. Setting $s_y = 0$ gives $T = \\frac{2u}{g\\cos\\theta}$. Then $R = \\frac{1}{2}a_x T^2 = \\frac{1}{2}g\\sin\\theta \\left(\\frac{2u}{g\\cos\\theta}\\right)^2 = \\frac{2u^2\\sin\\theta}{g\\cos^2\\theta}$."
+  },
+  {
+    "id": "inc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A particle is thrown horizontally with speed $15\\text{ m/s}$ and strikes a plane inclined at $37^\\circ$ to the horizontal perpendicularly. Taking $g = 10\\text{ m/s}^2$, what is the time of flight?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.5\\text{ s}$"
+      },
+      {
+        "id": "B",
+        "text": "$2.0\\text{ s}$"
+      },
+      {
+        "id": "C",
+        "text": "$2.5\\text{ s}$"
+      },
+      {
+        "id": "D",
+        "text": "$3.0\\text{ s}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since the particle strikes the $37^\\circ$ incline perpendicularly, its velocity vector at impact makes an angle of $90^\\circ - 37^\\circ = 53^\\circ$ below the horizontal. Thus $\\tan 53^\\circ = \\frac{v_y}{v_x} \\implies \\frac{4}{3} = \\frac{v_y}{15} \\implies v_y = 20\\text{ m/s}$. Since $u_y = 0$, $v_y = gT \\implies T = \\frac{20}{10} = 2.0\\text{ s}$."
+  },
+  {
+    "id": "inc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For a given launch speed $u$ on an inclined plane of angle $\\beta$, what is the ratio of the maximum range down the incline to the maximum range up the incline ($R_{\\max,\\text{down}} / R_{\\max,\\text{up}}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1 - \\sin\\beta}{1 + \\sin\\beta}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1 + \\sin\\beta}{1 - \\sin\\beta}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1 + \\cos\\beta}{1 - \\cos\\beta}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\cos(\\pi/4 + \\beta/2)}{\\cos(\\pi/4 - \\beta/2)}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The maximum range down the incline is $R_{\\max,\\text{down}} = \\frac{u^2}{g(1 - \\sin\\beta)}$, and the maximum range up the incline is $R_{\\max,\\text{up}} = \\frac{u^2}{g(1 + \\sin\\beta)}$. Dividing the two expressions gives $\\frac{1 + \\sin\\beta}{1 - \\sin\\beta}$."
+  },
+  {
+    "id": "inc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Particle $A$ is released from rest at point $P$ on a smooth plane inclined at angle $\\alpha$ to the horizontal. At the same instant, particle $B$ is projected from $P$ with speed $u$ at an angle $\\beta$ above the horizontal. Both particles collide again on the inclined plane. Which condition must hold?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\alpha - \\beta = \\frac{\\pi}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\alpha + \\beta = \\frac{\\pi}{4}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\alpha + \\beta = \\frac{\\pi}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\alpha + \\beta = \\frac{\\pi}{2}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Along the inclined plane, both $A$ and $B$ have acceleration $g\\sin\\alpha$. For $A$, the distance down the plane in time $t$ is $\\frac{1}{2}g\\sin\\alpha\\, t^2$. For $B$, the initial velocity component along the plane is $u\\cos(\\alpha + \\beta)$, so its displacement along the plane is $u\\cos(\\alpha + \\beta)t + \\frac{1}{2}g\\sin\\alpha\\, t^2$. Equating them for $t > 0$ gives $u\\cos(\\alpha + \\beta)t = 0$, so $\\alpha + \\beta = \\frac{\\pi}{2}$."
+  }
+]

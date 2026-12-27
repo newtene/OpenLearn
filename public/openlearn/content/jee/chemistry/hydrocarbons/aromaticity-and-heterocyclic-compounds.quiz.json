@@ -1,0 +1,158 @@
+[
+  {
+    "id": "arom-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to Hückel's rule, an aromatic compound must have a closed ring of how many $\\pi$ electrons (where $n = 0, 1, 2, \\dots$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(4n + 2)\\,\\pi$ electrons"
+      },
+      {
+        "id": "B",
+        "text": "$(2n + 4)\\,\\pi$ electrons"
+      },
+      {
+        "id": "C",
+        "text": "$4n\\,\\pi$ electrons"
+      },
+      {
+        "id": "D",
+        "text": "$(2n + 2)\\,\\pi$ electrons"
+      }
+    ],
+    "answer": "A",
+    "solution": "Hückel's rule states that aromaticity requires a closed ring of $(4n + 2)\\,\\pi$ electrons (giving $2, 6, 10, \\dots$ $\\pi$ electrons for $n = 0, 1, 2, \\dots$)."
+  },
+  {
+    "id": "arom-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Benzene undergoes substitution reactions more easily than addition reactions primarily because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "It has a cyclic structure"
+      },
+      {
+        "id": "B",
+        "text": "It has three double bonds"
+      },
+      {
+        "id": "C",
+        "text": "It has six hydrogen atoms"
+      },
+      {
+        "id": "D",
+        "text": "Of resonance stabilization of its closed shell of six $\\pi$ electrons"
+      }
+    ],
+    "answer": "D",
+    "solution": "If there were no resonance in benzene, its $\\pi$ electrons would be localized and readily undergo addition like ethylene. Resonance gives benzene's six-$\\pi$-electron closed shell special stability, and substitution regenerates this aromatic sextet."
+  },
+  {
+    "id": "arom-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the two-step general mechanism for electrophilic aromatic substitution of benzene, which statement correctly describes the arenium ion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is a transition state where all six ring carbons remain $sp^2$ hybridized"
+      },
+      {
+        "id": "B",
+        "text": "It is a true intermediate with one $sp^3$ carbon, formed in the slow endothermic step ($\\Delta G_1^\\neq > \\Delta G_2^\\neq$)"
+      },
+      {
+        "id": "C",
+        "text": "It is formed in an exothermic step because the ring gains resonance energy"
+      },
+      {
+        "id": "D",
+        "text": "It is a $\\pi$-complex in which the electrophile sits at right angles to the ring plane without forming a $\\sigma$ bond"
+      }
+    ],
+    "answer": "B",
+    "solution": "In Step 1 (slow, endothermic, $\\Delta G_1^\\neq \\gg \\Delta G_2^\\neq$), the electrophile forms a $\\sigma$ bond to one ring carbon, making it $sp^3$ hybridized and interrupting the $6\\,\\pi$ system. The resulting arenium ion is a true intermediate lying in an energy valley between two transition states."
+  },
+  {
+    "id": "arom-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following pairs consists of one benzenoid heteroaromatic compound (lone pair separated from the $\\pi$ system) and one non-benzenoid five-membered heteroaromatic compound (lone pair part of the $(4n+2)\\,\\pi$ sextet)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pyridine and quinoline"
+      },
+      {
+        "id": "B",
+        "text": "Pyrrole and thiophene"
+      },
+      {
+        "id": "C",
+        "text": "Pyrimidine and furan"
+      },
+      {
+        "id": "D",
+        "text": "Furan and thiophene"
+      }
+    ],
+    "answer": "C",
+    "solution": "Pyrimidine (along with pyridine and quinoline) is a six-membered benzenoid heteroaromatic compound whose nitrogen lone pairs are separated from the aromatic system. Furan (along with pyrrole and thiophene) is a five-membered non-benzenoid heteroaromatic compound in which one lone pair on oxygen becomes part of the $6\\,\\pi$-electron sextet."
+  },
+  {
+    "id": "arom-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why does electrophilic substitution in pyridine preferentially occur at the 3-position rather than the 4-position?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Attack at the 4-position produces a resonance structure in which nitrogen's valence is left unfilled, which is avoided in 3-position attack"
+      },
+      {
+        "id": "B",
+        "text": "Nitrogen donates its lone pair into the ring at the 3-position to form a $8\\,\\pi$-electron intermediate"
+      },
+      {
+        "id": "C",
+        "text": "Attack at the 3-position keeps all six ring atoms $sp^2$ hybridized in the intermediate"
+      },
+      {
+        "id": "D",
+        "text": "Pyridine is more reactive than benzene at the 3-position due to nitrogen's electronegativity"
+      }
+    ],
+    "answer": "A",
+    "solution": "In the intermediate formed by electrophilic attack at the 4-position of pyridine, one contributing resonance structure leaves the valence of the electronegative nitrogen atom unfilled. This unfavourable situation does not occur for attack at the 3-position, and nitrogen's electronegativity reduces pyridine's overall reactivity relative to benzene."
+  },
+  {
+    "id": "arom-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following reactions of benzene does NOT account for the presence of three $\\text{C}=\\text{C}$ double bonds in the molecule?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reaction with $3\\,\\text{H}_2$ in the presence of $\\text{Ni}$ to give cyclohexane"
+      },
+      {
+        "id": "B",
+        "text": "Vigorous ozonolysis with $3\\,\\text{O}_3$ followed by $\\text{H}_2\\text{O}$ to give three molecules of glyoxal"
+      },
+      {
+        "id": "C",
+        "text": "Reaction with $\\text{Br}_2$ in the presence of $\\text{FeBr}_3$ to give bromobenzene and $\\text{HBr}$"
+      },
+      {
+        "id": "D",
+        "text": "Formation of benzene triozonide ($\\text{C}_6\\text{H}_6\\text{O}_9$) upon treatment with ozone"
+      }
+    ],
+    "answer": "C",
+    "solution": "Hydrogenation ($3\\,\\text{H}_2$) and ozonolysis ($3\\,\\text{O}_3$ to benzene triozonide and glyoxal) are addition reactions that confirm three $\\text{C}=\\text{C}$ unsaturations. Bromination with $\\text{Br}_2/\\text{FeBr}_3$ is an electrophilic aromatic substitution that preserves the aromatic sextet and does not consume the three double bonds."
+  }
+]

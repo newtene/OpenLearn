@@ -1,0 +1,158 @@
+[
+  {
+    "id": "sec-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $A$ and $B$ have position vectors $\\vec{a} = 3\\hat{i} - 2\\hat{j} + \\hat{k}$ and $\\vec{b} = -\\hat{i} + 6\\hat{j} + 5\\hat{k}$, what is the position vector of the point $C$ that divides $AB$ internally in the ratio $3 : 1$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4\\hat{j} + 4\\hat{k}$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\hat{i} + 2\\hat{k}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\hat{i} + 2\\hat{j} + 3\\hat{k}$"
+      },
+      {
+        "id": "D",
+        "text": "$-2\\hat{i} + 10\\hat{j} + 7\\hat{k}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using the internal section formula $\\vec{r} = \\frac{m\\vec{b} + n\\vec{a}}{m + n}$ with $m = 3$ and $n = 1$:\n$$\\vec{r} = \\frac{3(-\\hat{i} + 6\\hat{j} + 5\\hat{k}) + 1(3\\hat{i} - 2\\hat{j} + \\hat{k})}{3 + 1} = \\frac{0\\hat{i} + 16\\hat{j} + 16\\hat{k}}{4} = 4\\hat{j} + 4\\hat{k}$$"
+  },
+  {
+    "id": "sec-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is a vector equation of the straight line passing through the points $(1, 0, -1)$ and $(2, 5, 1)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\vec{r} = (\\hat{i} - \\hat{k}) + \\lambda(2\\hat{i} + 5\\hat{j} + \\hat{k})$"
+      },
+      {
+        "id": "B",
+        "text": "$\\vec{r} = (2\\hat{i} + 5\\hat{j} + \\hat{k}) + \\lambda(\\hat{i} - \\hat{k})$"
+      },
+      {
+        "id": "C",
+        "text": "$\\vec{r} = (\\hat{i} - \\hat{k}) + \\lambda(\\hat{i} + 5\\hat{j} + 2\\hat{k})$"
+      },
+      {
+        "id": "D",
+        "text": "$\\vec{r} = (\\hat{i} + 5\\hat{j} + 2\\hat{k}) + \\lambda(\\hat{i} - \\hat{k})$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The direction vector from $A(1, 0, -1)$ to $B(2, 5, 1)$ is $\\vec{b} - \\vec{a} = (2\\hat{i} + 5\\hat{j} + \\hat{k}) - (\\hat{i} - \\hat{k}) = \\hat{i} + 5\\hat{j} + 2\\hat{k}$. Passing through $A(\\hat{i} - \\hat{k})$, the line is $\\vec{r} = (\\hat{i} - \\hat{k}) + \\lambda(\\hat{i} + 5\\hat{j} + 2\\hat{k})$."
+  },
+  {
+    "id": "sec-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $S$ is the circumcenter and $O$ is the orthocenter of $\\triangle ABC$, then $\\vec{SA} + \\vec{SB} + \\vec{SC}$ equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\vec{OS}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\vec{SO}$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\vec{SO}$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\vec{OS}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "We have $\\vec{SA} + \\vec{SB} + \\vec{SC} = (\\vec{A} + \\vec{B} + \\vec{C}) - 3\\vec{S} = 3\\vec{G} - 3\\vec{S}$. Using the Euler line relation $\\vec{G} = \\frac{\\vec{O} + 2\\vec{S}}{3}$ (so $3\\vec{G} = \\vec{O} + 2\\vec{S}$), we get $\\vec{SA} + \\vec{SB} + \\vec{SC} = \\vec{O} + 2\\vec{S} - 3\\vec{S} = \\vec{O} - \\vec{S} = \\vec{SO}$."
+  },
+  {
+    "id": "sec-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $P(\\vec{p})$, $Q(\\vec{q})$, $R(\\vec{r})$, and $S(\\vec{s})$ are four points in space such that $3\\vec{p} + 8\\vec{q} = 6\\vec{r} + 5\\vec{s}$, then the lines $PQ$ and $RS$ are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "skew"
+      },
+      {
+        "id": "B",
+        "text": "parallel and non-intersecting"
+      },
+      {
+        "id": "C",
+        "text": "intersecting"
+      },
+      {
+        "id": "D",
+        "text": "perpendicular"
+      }
+    ],
+    "answer": "C",
+    "solution": "Dividing both sides by $3 + 8 = 6 + 5 = 11$ gives $\\frac{3\\vec{p} + 8\\vec{q}}{8 + 3} = \\frac{6\\vec{r} + 5\\vec{s}}{5 + 6}$. Thus, the point dividing $PQ$ internally in the ratio $8 : 3$ coincides with the point dividing $RS$ internally in the ratio $5 : 6$, so the lines $PQ$ and $RS$ intersect."
+  },
+  {
+    "id": "sec-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If the points with position vectors $\\vec{a} = \\hat{i} - 2\\hat{j} + 3\\hat{k}$, $\\vec{b} = 2\\hat{i} + 3\\hat{j} - 4\\hat{k}$, and $\\vec{c} = -7\\hat{j} + \\alpha\\hat{k}$ are collinear, what is the value of $\\alpha$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10$"
+      },
+      {
+        "id": "B",
+        "text": "$-10$"
+      },
+      {
+        "id": "C",
+        "text": "$14$"
+      },
+      {
+        "id": "D",
+        "text": "$7$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Compute $\\vec{AB} = \\vec{b} - \\vec{a} = \\hat{i} + 5\\hat{j} - 7\\hat{k}$ and $\\vec{BC} = \\vec{c} - \\vec{b} = -2\\hat{i} - 10\\hat{j} + (\\alpha + 4)\\hat{k}$. For collinearity, $\\vec{BC} = \\lambda\\vec{AB}$. Comparing the $\\hat{i}$ components gives $\\lambda = -2$. Comparing the $\\hat{k}$ components gives $\\alpha + 4 = -2(-7) = 14 \\implies \\alpha = 10$."
+  },
+  {
+    "id": "sec-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The vector $\\vec{c}$ directed along the internal angle bisector of $\\vec{a} = 7\\hat{i} - 4\\hat{j} - 4\\hat{k}$ and $\\vec{b} = -2\\hat{i} - \\hat{j} + 2\\hat{k}$ with magnitude $|\\vec{c}| = 5\\sqrt{6}$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{5}{3}(\\hat{i} - \\hat{j} + 2\\hat{k})$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{5}{3}(5\\hat{i} + 5\\hat{j} + 2\\hat{k})$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{5}{3}(\\hat{i} - 7\\hat{j} + 2\\hat{k})$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{5}{3}(\\hat{i} + 7\\hat{j} + 2\\hat{k})$"
+      }
+    ],
+    "answer": "C",
+    "solution": "We have $|\\vec{a}| = \\sqrt{49 + 16 + 16} = 9$ and $|\\vec{b}| = \\sqrt{4 + 1 + 4} = 3$. The unit vector sum is $\\hat{a} + \\hat{b} = \\frac{7\\hat{i} - 4\\hat{j} - 4\\hat{k}}{9} + \\frac{-2\\hat{i} - \\hat{j} + 2\\hat{k}}{3} = \\frac{\\hat{i} - 7\\hat{j} + 2\\hat{k}}{9}$. Since $|\\hat{i} - 7\\hat{j} + 2\\hat{k}| = \\sqrt{1 + 49 + 4} = 3\\sqrt{6}$, scaling the unit vector along $\\hat{a} + \\hat{b}$ by $5\\sqrt{6}$ yields $\\vec{c} = 5\\sqrt{6} \\cdot \\frac{\\hat{i} - 7\\hat{j} + 2\\hat{k}}{3\\sqrt{6}} = \\frac{5}{3}(\\hat{i} - 7\\hat{j} + 2\\hat{k})$."
+  }
+]

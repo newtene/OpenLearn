@@ -1,0 +1,158 @@
+[
+  {
+    "id": "tbf-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the 8-step method for solving two-block friction problems, what should you do immediately after drawing the force diagrams and assigning an unknown static friction $f$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Assume kinetic friction $f_k = \\mu_k N$ acts immediately"
+      },
+      {
+        "id": "B",
+        "text": "Assume the two blocks move together and calculate their common acceleration"
+      },
+      {
+        "id": "C",
+        "text": "Set the normal force equal to $(m_A + m_B)g$ for the upper interface"
+      },
+      {
+        "id": "D",
+        "text": "Set $f = 0$ and solve each block independently"
+      }
+    ],
+    "answer": "B",
+    "solution": "Because we do not know initially whether the blocks slip, we first test Case 1 (Move Together) by computing the common acceleration $a = \\frac{F_{\\text{net, ext}}}{m_A + m_B}$ and checking if the required friction is within $(f_s)_{\\max}$."
+  },
+  {
+    "id": "tbf-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A $10\\text{ kg}$ block rests on a $20\\text{ kg}$ block on a smooth floor, with $\\mu = 0.5$ between the blocks ($g = 10\\text{ m/s}^2$). What is the maximum possible static friction force between the two blocks?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$30\\text{ N}$"
+      },
+      {
+        "id": "B",
+        "text": "$50\\text{ N}$"
+      },
+      {
+        "id": "C",
+        "text": "$100\\text{ N}$"
+      },
+      {
+        "id": "D",
+        "text": "$150\\text{ N}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The limiting friction between the two blocks depends on the normal force at their interface, $N = m_A g = 10 \\times 10 = 100\\text{ N}$. Therefore, $(f_s)_{\\max} = \\mu N = 0.5 \\times 100 = 50\\text{ N}$."
+  },
+  {
+    "id": "tbf-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A $10\\text{ kg}$ block $A$ rests on a $20\\text{ kg}$ block $B$ on a smooth horizontal floor ($\\mu = 0.5$, $g = 10\\text{ m/s}^2$). A horizontal force of $60\\text{ N}$ is applied to the upper block $A$. What are the accelerations $a_A$ and $a_B$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$a_A = 1\\text{ m/s}^2$, $a_B = 2.5\\text{ m/s}^2$"
+      },
+      {
+        "id": "B",
+        "text": "$a_A = 2\\text{ m/s}^2$, $a_B = 2\\text{ m/s}^2$"
+      },
+      {
+        "id": "C",
+        "text": "$a_A = 6\\text{ m/s}^2$, $a_B = 0\\text{ m/s}^2$"
+      },
+      {
+        "id": "D",
+        "text": "$a_A = 5\\text{ m/s}^2$, $a_B = 2.5\\text{ m/s}^2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Assuming they move together, $a = \\frac{60}{10 + 20} = 2\\text{ m/s}^2$. The friction required on the $20\\text{ kg}$ block is $f = 20 \\times 2 = 40\\text{ N}$. Since $40\\text{ N} < f_{\\max} = 50\\text{ N}$, they move together at $2\\text{ m/s}^2$."
+  },
+  {
+    "id": "tbf-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A $10\\text{ kg}$ block $A$ rests on a $10\\text{ kg}$ block $B$ on a smooth horizontal floor ($\\mu = 0.5$, $g = 10\\text{ m/s}^2$). If $101\\text{ N}$ is applied horizontally to $A$, what are the accelerations of $A$ and $B$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$a_A = 5.05\\text{ m/s}^2$, $a_B = 5.05\\text{ m/s}^2$"
+      },
+      {
+        "id": "B",
+        "text": "$a_A = 5.1\\text{ m/s}^2$, $a_B = 5\\text{ m/s}^2$"
+      },
+      {
+        "id": "C",
+        "text": "$a_A = 10.1\\text{ m/s}^2$, $a_B = 0\\text{ m/s}^2$"
+      },
+      {
+        "id": "D",
+        "text": "$a_A = 5\\text{ m/s}^2$, $a_B = 5.1\\text{ m/s}^2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "If they moved together, $a = \\frac{101}{20} = 5.05\\text{ m/s}^2$, requiring $f = 10 \\times 5.05 = 50.5\\text{ N} > 50\\text{ N}$. Thus they slip, and kinetic friction $f_k = 50\\text{ N}$ acts: $a_A = \\frac{101 - 50}{10} = 5.1\\text{ m/s}^2$ and $a_B = \\frac{50}{10} = 5\\text{ m/s}^2$."
+  },
+  {
+    "id": "tbf-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A $10\\text{ kg}$ upper block $A$ ($120\\text{ N}$ applied to the right) rests on a $20\\text{ kg}$ lower block $B$ on a smooth floor ($\\mu_s = \\mu_k = 0.3$, $g = 10\\text{ m/s}^2$). What minimum horizontal force $F$ must be applied to the right on $B$ so that both blocks just start moving together?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$30\\text{ N}$"
+      },
+      {
+        "id": "B",
+        "text": "$120\\text{ N}$"
+      },
+      {
+        "id": "C",
+        "text": "$150\\text{ N}$"
+      },
+      {
+        "id": "D",
+        "text": "$240\\text{ N}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Limiting friction is $f_{\\max} = 0.3 \\times 10 \\times 10 = 30\\text{ N}$. With $F < 150\\text{ N}$, $a_A = \\frac{120 - 30}{10} = 9\\text{ m/s}^2$. They just start moving together when $a_B = a_A$, giving $\\frac{F + 30}{20} = 9 \\implies F = 150\\text{ N}$."
+  },
+  {
+    "id": "tbf-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the system from the previous question ($120\\text{ N}$ on $10\\text{ kg}$ block $A$, $F$ on $20\\text{ kg}$ block $B$, $\\mu_s = \\mu_k = 0.3$, $g = 10\\text{ m/s}^2$), what happens as $F$ is increased above $150\\text{ N}$ until friction becomes zero?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The blocks slip immediately and kinetic friction stays at $30\\text{ N}$"
+      },
+      {
+        "id": "B",
+        "text": "Static friction decreases to zero while keeping the same direction, and the common acceleration reaches $12\\text{ m/s}^2$"
+      },
+      {
+        "id": "C",
+        "text": "Static friction reverses direction immediately at $F = 151\\text{ N}$"
+      },
+      {
+        "id": "D",
+        "text": "The common acceleration remains constant at $9\\text{ m/s}^2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $F > 150\\text{ N}$, static friction adjusts to keep the blocks moving together, reducing in magnitude while keeping the same direction until $f = 0$. At $f = 0$, the common acceleration is $a_A = \\frac{120}{10} = 12\\text{ m/s}^2$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cyc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which conformation of cyclohexane is free of angle strain, has all $\\text{C}-\\text{C}$ bonds perfectly staggered, and is the most stable?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chair conformation"
+      },
+      {
+        "id": "B",
+        "text": "Boat conformation"
+      },
+      {
+        "id": "C",
+        "text": "Twist-boat conformation"
+      },
+      {
+        "id": "D",
+        "text": "Half-chair conformation"
+      }
+    ],
+    "answer": "A",
+    "solution": "The chair conformation of cyclohexane is non-planar, free of angle strain, and has perfectly staggered $\\text{C}-\\text{C}$ bonds in every case. It sits at the global energy minimum ($0\\text{ kJ/mol}$) and is the most stable conformation."
+  },
+  {
+    "id": "cyc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the correct decreasing order of stability for the conformations of cyclohexane?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chair $>$ Boat $>$ Twist-boat $>$ Half-chair"
+      },
+      {
+        "id": "B",
+        "text": "Chair $>$ Twist-boat $>$ Boat $>$ Half-chair"
+      },
+      {
+        "id": "C",
+        "text": "Twist-boat $>$ Chair $>$ Boat $>$ Half-chair"
+      },
+      {
+        "id": "D",
+        "text": "Chair $>$ Half-chair $>$ Twist-boat $>$ Boat"
+      }
+    ],
+    "answer": "B",
+    "solution": "Relative to the chair ($0\\text{ kJ/mol}$), the twist-boat is at $23\\text{ kJ/mol}$, the boat is at $30\\text{ kJ/mol}$, and the half-chair is at $45.2\\text{ kJ/mol}$. Lower energy means higher stability, giving Chair $>$ Twist-boat $>$ Boat $>$ Half-chair."
+  },
+  {
+    "id": "cyc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "During conformational inversion (ring flipping) of cyclohexane at $25^\\circ\\text{C}$, which of the following statements is true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "All axial bonds remain axial, and all equatorial bonds remain equatorial."
+      },
+      {
+        "id": "B",
+        "text": "The activation energy is $12.5\\text{ kJ/mol}$ and the half-life is about $10^{-2}\\text{ s}$."
+      },
+      {
+        "id": "C",
+        "text": "All axial bonds convert to equatorial bonds and vice versa, with an activation energy of $\\sim 45\\text{ kJ/mol}$ and a half-life of $\\sim 10^{-5}\\text{ s}$."
+      },
+      {
+        "id": "D",
+        "text": "The ring must break a $\\text{C}-\\text{C}$ $\\sigma$ bond to pass through the boat form."
+      }
+    ],
+    "answer": "C",
+    "solution": "Chair-chair interconversion (ring flipping) converts all axial bonds into equatorial bonds and all equatorial bonds into axial bonds without breaking any bonds. Its activation energy is $\\sim 45\\text{ kJ/mol}$ and its half-life at $25^\\circ\\text{C}$ is $\\sim 10^{-5}\\text{ s}$."
+  },
+  {
+    "id": "cyc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How are the $12$ hydrogen atoms distributed in the boat conformation of cyclohexane?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6$ axial and $6$ equatorial"
+      },
+      {
+        "id": "B",
+        "text": "$6$ equatorial, $4$ axial, and $2$ flagpole"
+      },
+      {
+        "id": "C",
+        "text": "$4$ equatorial, $6$ axial, and $2$ flagpole"
+      },
+      {
+        "id": "D",
+        "text": "$8$ equatorial, $2$ axial, and $2$ flagpole"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the boat conformation of cyclohexane, $6$ hydrogens are equatorial, $4$ hydrogens are axial, and $2$ hydrogens are flagpole hydrogens."
+  },
+  {
+    "id": "cyc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly explains why the half-chair conformation represents the maximum energy ($45.2\\text{ kJ/mol}$) on the cyclohexane energy profile?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The carbon atoms at one end of the ring become coplanar, maximizing strain."
+      },
+      {
+        "id": "B",
+        "text": "It contains four flagpole hydrogens pointing toward the center of the ring."
+      },
+      {
+        "id": "C",
+        "text": "All six carbon atoms are forced into a single flat hexagon with $120^\\circ$ angles."
+      },
+      {
+        "id": "D",
+        "text": "All $12$ $\\text{C}-\\text{H}$ bonds become axial."
+      }
+    ],
+    "answer": "A",
+    "solution": "The positions of maximum energy ($45.2\\text{ kJ/mol}$ above the chair) are the half-chair conformations, in which the carbon atoms of one end of the ring become coplanar."
+  },
+  {
+    "id": "cyc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "At room temperature, methylcyclohexane exists as $95\\%$ equatorial and $5\\%$ axial conformer. What causes the axial conformer to be significantly less stable?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Angle strain at C-1 when the methyl group is axial"
+      },
+      {
+        "id": "B",
+        "text": "1,3-diaxial repulsion (van der Waals strain) between the axial $-\\text{CH}_3$ at C-1 and the axial hydrogens at C-3 and C-5"
+      },
+      {
+        "id": "C",
+        "text": "1,2-eclipsing between the axial $-\\text{CH}_3$ at C-1 and the equatorial hydrogen at C-2"
+      },
+      {
+        "id": "D",
+        "text": "Conversion of the chair ring into a boat conformation whenever $-\\text{CH}_3$ is axial"
+      }
+    ],
+    "answer": "B",
+    "solution": "In axial methylcyclohexane, the distance between the axial $-\\text{CH}_3$ group at C-1 and the two axial hydrogens at C-3 and C-5 is less than the sum of their van der Waals radii, causing van der Waals strain (1,3-diaxial repulsion). The equatorial conformer avoids this crowding."
+  }
+]

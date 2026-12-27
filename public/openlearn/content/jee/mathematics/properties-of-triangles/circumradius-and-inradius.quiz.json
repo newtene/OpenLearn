@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cir-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a triangle with sides $a = 5$, $b = 12$, and $c = 13$, what is the circumradius $R$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{13}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$13$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{5}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$6$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Since $5^2 + 12^2 = 13^2$, the triangle is right-angled with area $\\Delta = \\frac{1}{2}(5)(12) = 30$. Using $R = \\frac{abc}{4\\Delta}$, we get $R = \\frac{5 \\times 12 \\times 13}{4 \\times 30} = \\frac{13}{2}$."
+  },
+  {
+    "id": "cir-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If the area of $\\triangle ABC$ is $\\Delta = 24$ and its perimeter is $24$, what is the inradius $r$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$3$"
+      },
+      {
+        "id": "D",
+        "text": "$4$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The semi-perimeter is $s = \\frac{24}{2} = 12$. Using $r = \\frac{\\Delta}{s}$, we obtain $r = \\frac{24}{12} = 2$."
+  },
+  {
+    "id": "cir-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In $\\triangle ABC$, if the sides are in the ratio $a : b : c = 5 : 6 : 7$, what is the ratio $\\frac{R}{r}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{16}{7}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{35}{16}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{35}{8}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{21}{10}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Let $a = 5k$, $b = 6k$, $c = 7k$. Then $s = \\frac{5k+6k+7k}{2} = 9k$, so $s - a = 4k$, $s - b = 3k$, and $s - c = 2k$. Using $\\frac{R}{r} = \\frac{abc}{4(s-a)(s-b)(s-c)}$, we get $\\frac{R}{r} = \\frac{5 \\times 6 \\times 7}{4 \\times 4 \\times 3 \\times 2} = \\frac{210}{96} = \\frac{35}{16}$."
+  },
+  {
+    "id": "cir-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a right-angled isosceles triangle ($A = 90^\\circ, B = C = 45^\\circ$), what is the value of $\\frac{r}{R}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sqrt{2} - 1$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\sqrt{2} - 1}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$2 - \\sqrt{2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $\\frac{r}{R} = 4\\sin\\frac{A}{2}\\sin\\frac{B}{2}\\sin\\frac{C}{2}$, we have $\\frac{r}{R} = 4\\sin 45^\\circ \\sin^2 22.5^\\circ$. Since $\\sin 45^\\circ = \\frac{1}{\\sqrt{2}}$ and $\\sin^2 22.5^\\circ = \\frac{1 - \\cos 45^\\circ}{2} = \\frac{\\sqrt{2} - 1}{2\\sqrt{2}}$, we get $\\frac{r}{R} = 4 \\cdot \\frac{1}{\\sqrt{2}} \\cdot \\frac{\\sqrt{2} - 1}{2\\sqrt{2}} = \\sqrt{2} - 1$."
+  },
+  {
+    "id": "cir-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In $\\triangle ABC$, if $\\cos A + \\cos B + \\cos C = \\frac{23}{16}$, what is the value of $\\frac{R}{r}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{7}{16}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{16}{7}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{23}{16}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{16}{9}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using the identity $\\cos A + \\cos B + \\cos C = 1 + \\frac{r}{R}$, we have $1 + \\frac{r}{R} = \\frac{23}{16} \\implies \\frac{r}{R} = \\frac{7}{16}$. Taking the reciprocal gives $\\frac{R}{r} = \\frac{16}{7}$."
+  },
+  {
+    "id": "cir-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In $\\triangle ABC$, if $(s - a)\\tan\\frac{A}{2} = 3$ and the circumradius is $R = 6$, what is the value of $\\sin\\frac{A}{2}\\sin\\frac{B}{2}\\sin\\frac{C}{2}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{4}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{8}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{12}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since $r = (s - a)\\tan\\frac{A}{2}$, we have $r = 3$. Using $r = 4R\\sin\\frac{A}{2}\\sin\\frac{B}{2}\\sin\\frac{C}{2}$ with $R = 6$, we obtain $3 = 4(6)\\sin\\frac{A}{2}\\sin\\frac{B}{2}\\sin\\frac{C}{2}$, so $\\sin\\frac{A}{2}\\sin\\frac{B}{2}\\sin\\frac{C}{2} = \\frac{3}{24} = \\frac{1}{8}$."
+  }
+]

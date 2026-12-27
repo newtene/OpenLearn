@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pnip-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which pair of Group 15 elements consists strictly of metalloids?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{N}$ and $\\text{P}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{As}$ and $\\text{Sb}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Sb}$ and $\\text{Bi}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Bi}$ and $\\text{Mc}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Down Group 15, metallic character increases: $\\text{N}$ and $\\text{P}$ are non-metals, $\\text{As}$ and $\\text{Sb}$ are metalloids, and $\\text{Bi}$ and $\\text{Mc}$ are typical metals."
+  },
+  {
+    "id": "pnip-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why is the first ionisation enthalpy of Group 15 elements much greater than that of Group 14 elements in the corresponding periods?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Group 15 elements have larger atomic radii"
+      },
+      {
+        "id": "B",
+        "text": "Group 15 elements have completely filled $d$ orbitals"
+      },
+      {
+        "id": "C",
+        "text": "Group 15 elements have extra-stable half-filled $p$ orbitals ($ns^2 np^3$) and smaller size"
+      },
+      {
+        "id": "D",
+        "text": "Group 15 elements exhibit the inert pair effect in period 2"
+      }
+    ],
+    "answer": "C",
+    "solution": "Group 15 elements have a half-filled $p$-orbital configuration ($ns^2 np^3$) and smaller atomic size than the corresponding Group 14 elements, making electron removal significantly more endothermic."
+  },
+  {
+    "id": "pnip-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement correctly explains why phosphorus shows a greater tendency for catenation than nitrogen?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The $\\text{P}-\\text{P}$ single bond ($201.6\\text{ kJ mol}^{-1}$) is stronger than $\\text{N}-\\text{N}$ ($160.8\\text{ kJ mol}^{-1}$) because $\\text{N}-\\text{N}$ suffers from high interelectronic repulsion of non-bonding electrons"
+      },
+      {
+        "id": "B",
+        "text": "Nitrogen has vacant $d$ orbitals that destabilise $\\text{N}-\\text{N}$ chains"
+      },
+      {
+        "id": "C",
+        "text": "The $\\text{N}-\\text{N}$ single bond ($353.3\\text{ kJ mol}^{-1}$) is too rigid to form chains"
+      },
+      {
+        "id": "D",
+        "text": "Phosphorus forms stronger $p\\pi - p\\pi$ multiple bonds than nitrogen"
+      }
+    ],
+    "answer": "A",
+    "solution": "The $\\text{N}-\\text{N}$ single bond ($160.8\\text{ kJ mol}^{-1}$) is weaker than the $\\text{P}-\\text{P}$ single bond ($201.6\\text{ kJ mol}^{-1}$) due to high interelectronic repulsion of non-bonding electrons at nitrogen's short bond length, giving $\\text{P}$ the maximum catenation tendency in Group 15."
+  },
+  {
+    "id": "pnip-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "On heating orthophosphorous acid ($\\text{H}_3\\text{PO}_3$), it disproportionates according to $4\\text{H}_3\\text{PO}_3 \\rightarrow 3\\text{H}_3\\text{PO}_4 + \\text{PH}_3$. What are the oxidation states of phosphorus in the products?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$+3$ and $-3$"
+      },
+      {
+        "id": "B",
+        "text": "$+5$ and $-3$"
+      },
+      {
+        "id": "C",
+        "text": "$+5$ and $+1$"
+      },
+      {
+        "id": "D",
+        "text": "$+4$ and $-2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Intermediate oxidation states of phosphorus disproportionate into $+5$ and $-3$: $\\text{P}$ changes from $+3$ in $\\text{H}_3\\text{PO}_3$ to $+5$ in $\\text{H}_3\\text{PO}_4$ and $-3$ in $\\text{PH}_3$."
+  },
+  {
+    "id": "pnip-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following trends is INCORRECT for Group 15 elements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Covalent radius increases sharply from $\\text{N}$ to $\\text{P}$ and only slightly from $\\text{As}$ to $\\text{Bi}$"
+      },
+      {
+        "id": "B",
+        "text": "Electronegativity follows the order $\\text{N} > \\text{P} > \\text{As} > \\text{Sb} = \\text{Bi}$"
+      },
+      {
+        "id": "C",
+        "text": "Melting point increases continuously from $\\text{N}$ to $\\text{Bi}$"
+      },
+      {
+        "id": "D",
+        "text": "Only $\\text{BiF}_5$ is a well-characterised $\\text{Bi}(\\text{V})$ compound"
+      }
+    ],
+    "answer": "C",
+    "solution": "Melting point in Group 15 increases from $\\text{N}$ ($63\\text{ K}$) up to $\\text{As}$ ($1089\\text{ K}$) and then decreases to $\\text{Sb}$ ($904\\text{ K}$) and $\\text{Bi}$ ($544\\text{ K}$), so it does not increase continuously to $\\text{Bi}$."
+  },
+  {
+    "id": "pnip-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which combination correctly pairs a bonding type with Group 15 species?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$d\\pi - p\\pi$ bonding in $\\text{N}_2$ ($941.4\\text{ kJ mol}^{-1}$); $p\\pi - p\\pi$ bonding in $\\text{R}_3\\text{P}=\\text{O}$"
+      },
+      {
+        "id": "B",
+        "text": "$p\\pi - p\\pi$ bonding in $\\text{N}_2$; $d\\pi - p\\pi$ bonding in $\\text{R}_3\\text{P}=\\text{O}$; $d\\pi - d\\pi$ ligand bonding in $\\text{P}(\\text{C}_2\\text{H}_5)_3$ and $\\text{As}(\\text{C}_6\\text{H}_5)_3$"
+      },
+      {
+        "id": "C",
+        "text": "$d\\pi - d\\pi$ bonding in $\\text{HN}_3$; $p\\pi - p\\pi$ bonding in $\\text{PF}_6^-$"
+      },
+      {
+        "id": "D",
+        "text": "Maximum covalency of $6$ for $\\text{N}$ using $2d$ orbitals; maximum covalency of $4$ for $\\text{P}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Nitrogen forms $p\\pi - p\\pi$ multiple bonds (as in $\\text{N}_2$, $941.4\\text{ kJ mol}^{-1}$) and is limited to covalency $4$. Heavier elements have vacant $d$ orbitals, enabling $d\\pi - p\\pi$ bonding in $\\text{R}_3\\text{P}=\\text{O}$ or $\\text{R}_3\\text{P}=\\text{CH}_2$, covalency expansion as in $\\text{PF}_6^-$, and $d\\pi - d\\pi$ bonding with transition metals when $\\text{P}(\\text{C}_2\\text{H}_5)_3$ or $\\text{As}(\\text{C}_6\\text{H}_5)_3$ acts as a ligand."
+  }
+]

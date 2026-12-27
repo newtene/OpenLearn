@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ssd-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Approximately what percentage of the total transmitted power in a single-slit diffraction pattern is contained within the central bright band?",
+    "options": [
+      {
+        "id": "A",
+        "text": "50%"
+      },
+      {
+        "id": "B",
+        "text": "68%"
+      },
+      {
+        "id": "C",
+        "text": "85%"
+      },
+      {
+        "id": "D",
+        "text": "95%"
+      }
+    ],
+    "answer": "C",
+    "solution": "In a single-slit diffraction pattern, about $85\\%$ of the power in the transmitted beam lies within the central bright band (between the $m = 1$ and $m = -1$ intensity minima)."
+  },
+  {
+    "id": "ssd-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why can you hear someone speaking through an open doorway from around a corner, but you cannot see them?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sound waves travel faster than light waves in air."
+      },
+      {
+        "id": "B",
+        "text": "Speech sound waves have wavelengths comparable to or larger than the doorway width ($a < \\lambda$), whereas visible light has $\\lambda \\ll a$."
+      },
+      {
+        "id": "C",
+        "text": "Light waves are transverse and cannot undergo diffraction."
+      },
+      {
+        "id": "D",
+        "text": "Doorways absorb visible light waves at their edges."
+      }
+    ],
+    "answer": "B",
+    "solution": "Speech sound waves have wavelengths $\\lambda \\sim 1\\text{ m}$ or greater, which is larger than a typical doorway width ($a < 1\\text{ m}$), so the central diffraction maximum spreads over $180^\\circ$. Visible light has $\\lambda \\approx 5 \\times 10^{-7}\\text{ m} \\ll a$, so essentially no diffraction occurs through a doorway."
+  },
+  {
+    "id": "ssd-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a single-slit Fraunhofer diffraction pattern, if the central intensity is $I_0$, what is the exact intensity of the first side maximum and at what phase difference $\\beta$ does it occur?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.0450 I_0$ at $\\beta = \\pm \\pi$"
+      },
+      {
+        "id": "B",
+        "text": "$0.0472 I_0$ at $\\beta = \\pm 2.860\\pi$"
+      },
+      {
+        "id": "C",
+        "text": "$0.0165 I_0$ at $\\beta = \\pm 4.918\\pi$"
+      },
+      {
+        "id": "D",
+        "text": "$0.0450 I_0$ at $\\beta = \\pm 3\\pi$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Because of the $(\\beta/2)^2$ factor in the denominator of $I = I_0 [\\sin(\\beta/2)/(\\beta/2)]^2$, solving $\\frac{dI}{d\\beta} = 0$ numerically shows that the first side maxima occur at $\\beta = \\pm 2.860\\pi$ (slightly inward from $\\pm 3\\pi$) with an actual intensity of $0.0472 I_0$."
+  },
+  {
+    "id": "ssd-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Light of wavelength $5000\\text{ \\AA}$ is incident normally on a single slit of width $0.1\\text{ mm}$. What is the linear width of the central bright band on a screen placed $2\\text{ m}$ away?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5\\text{ mm}$"
+      },
+      {
+        "id": "B",
+        "text": "$10\\text{ mm}$"
+      },
+      {
+        "id": "C",
+        "text": "$20\\text{ mm}$"
+      },
+      {
+        "id": "D",
+        "text": "$40\\text{ mm}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The linear width of the central bright band is given by $$w_x = \\frac{2D\\lambda}{a} = \\frac{2 \\times 2\\text{ m} \\times 5 \\times 10^{-7}\\text{ m}}{10^{-4}\\text{ m}} = 2 \\times 10^{-2}\\text{ m} = 20\\text{ mm}.$$"
+  },
+  {
+    "id": "ssd-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A single-slit Fraunhofer diffraction pattern is formed at the focal plane of a converging lens of focal length $1\\text{ m}$. The slit width is $0.3\\text{ mm}$. If the third minimum is formed at a distance of $5\\text{ mm}$ from the central maximum, what is the wavelength of the light?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4000\\text{ \\AA}$"
+      },
+      {
+        "id": "B",
+        "text": "$5000\\text{ \\AA}$"
+      },
+      {
+        "id": "C",
+        "text": "$6000\\text{ \\AA}$"
+      },
+      {
+        "id": "D",
+        "text": "$7500\\text{ \\AA}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At the focal plane of a lens of focal length $f$, the $n$-th minimum is at $x_n = \\frac{n f \\lambda}{a}$. With $n = 3$, $f = 1\\text{ m}$, $a = 3 \\times 10^{-4}\\text{ m}$, and $x_3 = 5 \\times 10^{-3}\\text{ m}$: $$\\lambda = \\frac{a x_3}{3f} = \\frac{(3 \\times 10^{-4})(5 \\times 10^{-3})}{3 \\times 1} = 5 \\times 10^{-7}\\text{ m} = 5000\\text{ \\AA}.$$"
+  },
+  {
+    "id": "ssd-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a single-slit diffraction pattern, at a point $7.0^\\circ$ from the central maximum, the total phase difference between wavelets from the top and bottom edges of the slit is $\\beta = 66\\text{ rad}$. Approximately how many wavelengths wide is the slit ($a/\\lambda$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "21"
+      },
+      {
+        "id": "B",
+        "text": "43"
+      },
+      {
+        "id": "C",
+        "text": "86"
+      },
+      {
+        "id": "D",
+        "text": "172"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using $\\beta = \\frac{2\\pi}{\\lambda} a \\sin\\theta$, we solve for $a/\\lambda$: $$\\frac{a}{\\lambda} = \\frac{\\beta}{2\\pi \\sin\\theta} = \\frac{66\\text{ rad}}{2\\pi \\sin 7.0^\\circ} \\approx 86.$$"
+  }
+]

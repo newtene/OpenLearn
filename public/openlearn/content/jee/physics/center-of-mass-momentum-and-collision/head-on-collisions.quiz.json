@@ -1,0 +1,158 @@
+[
+  {
+    "id": "hoc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a one-dimensional head-on collision between two particles with initial velocities $u_1, u_2$ ($u_1 > u_2$) and final velocities $v_1, v_2$, what is the coefficient of restitution $e$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{v_2 - v_1}{u_1 - u_2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{u_1 - u_2}{v_2 - v_1}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{v_1 - v_2}{u_1 - u_2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{v_1 + v_2}{u_1 + u_2}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The coefficient of restitution $e$ is defined as the ratio of the velocity of separation along the line of impact ($v_2 - v_1$) to the velocity of approach along the line of impact ($u_1 - u_2$), giving $e = \\frac{v_2 - v_1}{u_1 - u_2}$."
+  },
+  {
+    "id": "hoc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Two identical balls moving along a straight line with velocities $+5\\text{ m/s}$ and $-3\\text{ m/s}$ undergo a head-on elastic collision. What are their final velocities?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$+1\\text{ m/s}$ and $+1\\text{ m/s}$"
+      },
+      {
+        "id": "B",
+        "text": "$-5\\text{ m/s}$ and $+3\\text{ m/s}$"
+      },
+      {
+        "id": "C",
+        "text": "$-3\\text{ m/s}$ and $+5\\text{ m/s}$"
+      },
+      {
+        "id": "D",
+        "text": "$0\\text{ m/s}$ and $+2\\text{ m/s}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "When two particles of equal mass ($m_1 = m_2$) collide elastically ($e = 1$) head-on, they exchange their velocities: $v_1 = u_2 = -3\\text{ m/s}$ and $v_2 = u_1 = +5\\text{ m/s}$."
+  },
+  {
+    "id": "hoc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A $3\\text{ kg}$ ball moving at $+4\\text{ m/s}$ collides head-on with a $1\\text{ kg}$ ball moving at $-4\\text{ m/s}$. If the collision is perfectly inelastic ($e = 0$), what is their common velocity after the collision?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$+1\\text{ m/s}$"
+      },
+      {
+        "id": "B",
+        "text": "$+2\\text{ m/s}$"
+      },
+      {
+        "id": "C",
+        "text": "$+3\\text{ m/s}$"
+      },
+      {
+        "id": "D",
+        "text": "$0\\text{ m/s}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For a perfectly inelastic collision ($e = 0$), both bodies move with a common velocity $v = \\frac{m_1 u_1 + m_2 u_2}{m_1 + m_2} = \\frac{3(4) + 1(-4)}{3 + 1} = \\frac{8}{4} = +2\\text{ m/s}$."
+  },
+  {
+    "id": "hoc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two balls of masses $2\\text{ kg}$ and $6\\text{ kg}$ move toward each other head-on with speeds $5\\text{ m/s}$ and $3\\text{ m/s}$ respectively. If the coefficient of restitution is $e = 0.5$, how much kinetic energy is lost in the collision?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$24\\text{ J}$"
+      },
+      {
+        "id": "B",
+        "text": "$36\\text{ J}$"
+      },
+      {
+        "id": "C",
+        "text": "$48\\text{ J}$"
+      },
+      {
+        "id": "D",
+        "text": "$12\\text{ J}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The reduced mass is $\\mu = \\frac{2 \\times 6}{2 + 6} = 1.5\\text{ kg}$, and the approach speed is $v_{\\text{app}} = 5 - (-3) = 8\\text{ m/s}$. Using $KE_{\\text{loss}} = \\frac{1}{2}\\mu v_{\\text{app}}^2 (1 - e^2) = \\frac{1}{2}(1.5)(64)(1 - 0.25) = 48 \\times 0.75 = 36\\text{ J}$."
+  },
+  {
+    "id": "hoc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A small ball moves at $3\\text{ m/s}$ toward a very heavy wall moving toward the ball at $2\\text{ m/s}$. If the coefficient of restitution is $e = 0.8$, what is the speed of the ball immediately after the collision?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4\\text{ m/s}$"
+      },
+      {
+        "id": "B",
+        "text": "$5\\text{ m/s}$"
+      },
+      {
+        "id": "C",
+        "text": "$6\\text{ m/s}$"
+      },
+      {
+        "id": "D",
+        "text": "$7\\text{ m/s}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In the limit $m_1 \\gg m_2$ (taking the heavy wall as $u_1 = -2\\text{ m/s}$ and the ball as $u_2 = +3\\text{ m/s}$), $v_2 = u_1 + e(u_1 - u_2) = -2 + 0.8(-2 - 3) = -2 - 4 = -6\\text{ m/s}$. Thus, the ball's speed after impact is $6\\text{ m/s}$."
+  },
+  {
+    "id": "hoc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A $2\\text{ kg}$ ball moving at $+6\\text{ m/s}$ collides head-on with a $4\\text{ kg}$ ball moving at $-3\\text{ m/s}$ on a frictionless surface, with $e = 0.5$. What is the maximum potential energy of deformation $U$ stored during the collision?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$27\\text{ J}$"
+      },
+      {
+        "id": "B",
+        "text": "$40.5\\text{ J}$"
+      },
+      {
+        "id": "C",
+        "text": "$54\\text{ J}$"
+      },
+      {
+        "id": "D",
+        "text": "$13.5\\text{ J}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "At maximum deformation, both balls share a common velocity $v = \\frac{2(6) + 4(-3)}{2 + 4} = 0\\text{ m/s}$. The maximum deformation potential energy equals the kinetic energy lost up to maximum deformation: $U = \\frac{1}{2}(2)(6)^2 + \\frac{1}{2}(4)(-3)^2 - \\frac{1}{2}(6)(0)^2 = 36 + 18 = 54\\text{ J}$."
+  }
+]

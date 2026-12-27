@@ -1,0 +1,158 @@
+[
+  {
+    "id": "deo-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the Wolff-Kishner and Clemmensen reductions, a carbonyl group ($C=O$) of an aldehyde or ketone is converted into which functional group?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A methylene group ($-\\text{CH}_2-$)"
+      },
+      {
+        "id": "B",
+        "text": "A hydroxyl group ($-\\text{OH}$)"
+      },
+      {
+        "id": "C",
+        "text": "A carboxyl group ($-\\text{COOH}$)"
+      },
+      {
+        "id": "D",
+        "text": "An imine group ($C=\\text{NH}$)"
+      }
+    ],
+    "answer": "A",
+    "solution": "Both the Wolff-Kishner reduction and the Clemmensen reduction convert the carbonyl group ($C=O$) of aldehydes and ketones into a methylene group ($-\\text{CH}_2-$), a process called deoxygenation because oxygen is removed from the reactant."
+  },
+  {
+    "id": "deo-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which set of reagents is used in the Clemmensen reduction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{NH}_2\\text{-NH}_2$ and $\\text{OH}^- / \\Delta$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Zn-Hg}$ and $\\text{conc. HCl}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{SnCl}_2$ and $\\text{HCl}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{H}_2$ and $\\text{Pd/BaSO}_4$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The Clemmensen reduction reduces the carbonyl groups of aldehydes and ketones to methylene groups using amalgamated zinc ($\\text{Zn-Hg}$) and concentrated hydrochloric acid ($\\text{conc. HCl}$)."
+  },
+  {
+    "id": "deo-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the major organic product when acetophenone ($\\text{Ph-COCH}_3$) is heated with $\\text{(i) NH}_2\\text{-NH}_2$ and $\\text{(ii) OH}^- / \\Delta$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1-Phenylethanol ($\\text{Ph-CH(OH)CH}_3$)"
+      },
+      {
+        "id": "B",
+        "text": "Toluene ($\\text{Ph-CH}_3$)"
+      },
+      {
+        "id": "C",
+        "text": "Ethylbenzene ($\\text{Ph-CH}_2\\text{CH}_3$)"
+      },
+      {
+        "id": "D",
+        "text": "Benzoic acid ($\\text{Ph-COOH}$)"
+      }
+    ],
+    "answer": "C",
+    "solution": "Heating acetophenone ($\\text{Ph-COCH}_3$) with hydrazine in a basic solution ($\\text{(i) NH}_2\\text{-NH}_2$, $\\text{(ii) OH}^- / \\Delta$) is the Wolff-Kishner reduction, which converts the $C=O$ group to a $-\\text{CH}_2-$ group to yield ethylbenzene ($\\text{Ph-CH}_2\\text{CH}_3$)."
+  },
+  {
+    "id": "deo-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is the Wolff-Kishner reduction described as a deoxygenation process?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because an oxygen atom is added to the carbonyl carbon"
+      },
+      {
+        "id": "B",
+        "text": "Because an oxygen atom is removed from the carbonyl reactant"
+      },
+      {
+        "id": "C",
+        "text": "Because atmospheric oxygen is used as an oxidizing agent"
+      },
+      {
+        "id": "D",
+        "text": "Because water is added across a double bond"
+      }
+    ],
+    "answer": "B",
+    "solution": "When a ketone or aldehyde is heated in a basic solution of hydrazine, the $C=O$ group is converted to a $-\\text{CH}_2-$ group. Because an oxygen atom is removed from the reactant, the process is called deoxygenation."
+  },
+  {
+    "id": "deo-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which pair of reactions correctly converts benzaldehyde ($\\text{Ph-CHO}$) into toluene ($\\text{Ph-CH}_3$) by removing the carbonyl oxygen?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Wolff-Kishner reduction and Clemmensen reduction"
+      },
+      {
+        "id": "B",
+        "text": "Rosenmund reduction and Stephen reduction"
+      },
+      {
+        "id": "C",
+        "text": "Etard reaction and Tollens test"
+      },
+      {
+        "id": "D",
+        "text": "Aldol condensation and Cannizzaro reaction"
+      }
+    ],
+    "answer": "A",
+    "solution": "Both the Wolff-Kishner reduction ($\\text{(i) NH}_2\\text{-NH}_2$, $\\text{(ii) OH}^- / \\Delta$) and the Clemmensen reduction ($\\text{Zn-Hg / conc. HCl}$) reduce the carbonyl group of aldehydes and ketones to a methylene group ($-\\text{CH}_2-$), converting $-\\text{CHO}$ into $-\\text{CH}_3$."
+  },
+  {
+    "id": "deo-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A student wants to convert a ketone ($\\text{R-CO-R}'$) into the corresponding alkane ($\\text{R-CH}_2\\text{-R}'$) in a basic medium. Which reagent system should be used?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Zn-Hg}$ and $\\text{conc. HCl}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{(i) NH}_2\\text{-NH}_2$, $\\text{(ii) OH}^- / \\Delta$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CrO}_3$ in acetic anhydride"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Cu}$ at $300^\\circ\\text{C}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The Wolff-Kishner reduction uses a basic solution of hydrazine ($\\text{(i) NH}_2\\text{-NH}_2$, $\\text{(ii) OH}^- / \\Delta$) to convert a ketone or aldehyde into a methylene compound, whereas the Clemmensen reduction uses acidic conditions ($\\text{Zn-Hg / conc. HCl}$)."
+  }
+]

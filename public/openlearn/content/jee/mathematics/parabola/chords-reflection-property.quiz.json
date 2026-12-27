@@ -1,0 +1,158 @@
+[
+  {
+    "id": "crp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the equation of the chord of contact of tangents drawn from $(3, 4)$ to the parabola $y^2 = 8x$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x - y + 3 = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$x + y - 3 = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$3x - 4y + 8 = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$4x - 3y + 12 = 0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For $y^2 = 8x$, $4a = 8 \\implies 2a = 4$. The chord of contact from $(x_1, y_1) = (3, 4)$ is given by $T = 0$: $$y(4) = 4(x + 3) \\implies y = x + 3 \\implies x - y + 3 = 0$$"
+  },
+  {
+    "id": "crp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Find the slope of the chord of the parabola $y^2 = 16x$ whose midpoint is $(5, 4)$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$4$"
+      },
+      {
+        "id": "D",
+        "text": "$-2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $y^2 = 16x$, $4a = 16 \\implies 2a = 8$. With midpoint $(h, k) = (5, 4)$, $S_1 = 4^2 - 16(5) = -64 < 0$ (valid). The slope is $$m = \\frac{2a}{k} = \\frac{8}{4} = 2$$"
+  },
+  {
+    "id": "crp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If the line $2x - y - 4 = 0$ intersects the parabola $y^2 = 12x$ at $P$ and $Q$, what is the point of intersection of the tangents at $P$ and $Q$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(-2, 3)$"
+      },
+      {
+        "id": "B",
+        "text": "$(2, -3)$"
+      },
+      {
+        "id": "C",
+        "text": "$(-3, 2)$"
+      },
+      {
+        "id": "D",
+        "text": "$(3, -2)$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Let $(h, k)$ be the intersection of the tangents at $P$ and $Q$. For $y^2 = 12x$, $2a = 6$, so the chord of contact is $yk = 6(x + h) \\implies 6x - ky + 6h = 0$. Comparing with $2x - y - 4 = 0$: $$\\frac{6}{2} = \\frac{-k}{-1} = \\frac{6h}{-4} \\implies k = 3, \\quad 3 = -\\frac{3h}{2} \\implies h = -2$$ Thus the point is $(-2, 3)$."
+  },
+  {
+    "id": "crp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Find the midpoint of the chord $2x - 3y + 4 = 0$ of the parabola $y^2 = 12x$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\left(\\frac{23}{2}, 9\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\left(\\frac{9}{2}, 3\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\left(9, \\frac{23}{2}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\left(-\\frac{23}{2}, 9\\right)$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For $y^2 = 12x$, $2a = 6$. The slope of $2x - 3y + 4 = 0$ is $m = \\frac{2}{3}$. Using $m = \\frac{2a}{k}$: $$\\frac{2}{3} = \\frac{6}{k} \\implies k = 9$$ Since $(h, 9)$ lies on $2x - 3y + 4 = 0$, we get $2h - 27 + 4 = 0 \\implies h = \\frac{23}{2}$. Thus the midpoint is $\\left(\\frac{23}{2}, 9\\right)$."
+  },
+  {
+    "id": "crp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A parabola passes through $(2, 1)$ and $(4, 5)$, and the tangents at these points intersect at $(-3, 7)$. What is the slope of the directrix of the parabola?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-\\frac{2}{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{3}{2}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The midpoint of the chord joining $(2, 1)$ and $(4, 5)$ is $M = (3, 3)$. The line joining $M(3, 3)$ and the tangent intersection $T(-3, 7)$ is parallel to the axis of the parabola, so $$\\text{Slope of axis} = \\frac{7 - 3}{-3 - 3} = \\frac{4}{-6} = -\\frac{2}{3}$$ Since the directrix is perpendicular to the axis, its slope is $\\frac{3}{2}$."
+  },
+  {
+    "id": "crp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A parabolic mirror has equation $y^2 = 8x$. Two light rays parallel to its axis are reflected along the same straight line. If one incident ray is at a distance of $4$ units from the axis, what is the distance of the other incident ray from the axis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$ unit"
+      },
+      {
+        "id": "B",
+        "text": "$2$ units"
+      },
+      {
+        "id": "C",
+        "text": "$4$ units"
+      },
+      {
+        "id": "D",
+        "text": "$8$ units"
+      }
+    ],
+    "answer": "C",
+    "solution": "For $y^2 = 8x$, $4a = 8 \\implies a = 2$, so the focus is $S(2, 0)$. Both reflected rays pass through $S(2, 0)$ along the same line, so the points of incidence $A(2t^2, 4t)$ and $B\\left(\\frac{2}{t^2}, -\\frac{4}{t}\\right)$ form a focal chord. Since $|4t| = 4$, we have $|t| = 1$. The distance of $B$ from the axis is $$\\left|-\\frac{4}{t}\\right| = \\frac{4}{1} = 4\\text{ units}$$"
+  }
+]

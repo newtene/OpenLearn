@@ -1,0 +1,158 @@
+[
+  {
+    "id": "str-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which pair of complexes illustrates ionisation isomerism?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[\\text{Co}(\\text{NH}_3)_4\\text{Br}_2]\\text{SO}_4$ and $[\\text{Co}(\\text{NH}_3)_4\\text{SO}_4]\\text{Br}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$[\\text{Co}(\\text{NH}_3)_5\\text{NO}_2]\\text{Cl}_2$ and $[\\text{Co}(\\text{NH}_3)_5\\text{ONO}]\\text{Cl}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$[\\text{Co}(\\text{NH}_3)_6][\\text{Cr}(\\text{CN})_6]$ and $[\\text{Cr}(\\text{NH}_3)_6][\\text{Co}(\\text{CN})_6]$"
+      },
+      {
+        "id": "D",
+        "text": "$[\\text{Cr}(\\text{H}_2\\text{O})_6]\\text{Cl}_3$ and $[\\text{Cr}(\\text{H}_2\\text{O})_5\\text{Cl}]\\text{Cl}_2.\\text{H}_2\\text{O}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Ionisation isomerism arises from the exchange of groups or ions between the coordination sphere and the ionisation sphere. $[\\text{Co}(\\text{NH}_3)_4\\text{Br}_2]\\text{SO}_4$ (red-violet) releases $\\text{SO}_4^{2-}$ ions, while $[\\text{Co}(\\text{NH}_3)_4\\text{SO}_4]\\text{Br}_2$ (red) releases $\\text{Br}^-$ ions."
+  },
+  {
+    "id": "str-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the colours of the three hydrate isomers $[\\text{Cr}(\\text{H}_2\\text{O})_6]\\text{Cl}_3$, $[\\text{Cr}(\\text{H}_2\\text{O})_5\\text{Cl}]\\text{Cl}_2.\\text{H}_2\\text{O}$, and $[\\text{Cr}(\\text{H}_2\\text{O})_4\\text{Cl}_2]\\text{Cl}.2\\text{H}_2\\text{O}$, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Green, violet, dark green"
+      },
+      {
+        "id": "B",
+        "text": "Violet, green, dark green"
+      },
+      {
+        "id": "C",
+        "text": "Dark green, green, violet"
+      },
+      {
+        "id": "D",
+        "text": "Yellow, red, violet"
+      }
+    ],
+    "answer": "B",
+    "solution": "As water molecules are progressively replaced inside the coordination sphere by $\\text{Cl}^-$ ligands, the colour of $\\text{Cr}(\\text{H}_2\\text{O})_6\\text{Cl}_3$ changes from violet ($[\\text{Cr}(\\text{H}_2\\text{O})_6]\\text{Cl}_3$) to green ($[\\text{Cr}(\\text{H}_2\\text{O})_5\\text{Cl}]\\text{Cl}_2.\\text{H}_2\\text{O}$) to dark green ($[\\text{Cr}(\\text{H}_2\\text{O})_4\\text{Cl}_2]\\text{Cl}.2\\text{H}_2\\text{O}$)."
+  },
+  {
+    "id": "str-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The ionisation isomer of $[\\text{Cr}(\\text{H}_2\\text{O})_4\\text{Cl}(\\text{NO}_2)]\\text{Cl}$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[\\text{Cr}(\\text{H}_2\\text{O})_4(\\text{O}_2\\text{N})]\\text{Cl}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$[\\text{Cr}(\\text{H}_2\\text{O})_4\\text{Cl}(\\text{ONO})]\\text{Cl}$"
+      },
+      {
+        "id": "C",
+        "text": "$[\\text{Cr}(\\text{H}_2\\text{O})_4\\text{Cl}_2](\\text{NO}_2)$"
+      },
+      {
+        "id": "D",
+        "text": "$[\\text{Cr}(\\text{H}_2\\text{O})_4\\text{Cl}_2(\\text{NO}_2)].\\text{H}_2\\text{O}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Exchanging the coordinated $\\text{NO}_2^-$ ligand inside the coordination sphere with the outer $\\text{Cl}^-$ counter-ion gives $[\\text{Cr}(\\text{H}_2\\text{O})_4\\text{Cl}_2](\\text{NO}_2)$, which releases $\\text{NO}_2^-$ ions in solution instead of $\\text{Cl}^-$ ions."
+  },
+  {
+    "id": "str-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement correctly distinguishes linkage isomers $[\\text{Co}(\\text{NH}_3)_5\\text{NO}_2]\\text{Cl}_2$ and $[\\text{Co}(\\text{NH}_3)_5\\text{ONO}]\\text{Cl}_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The nitro isomer is red and decomposed by acids; the nitrito isomer is yellow and stable to acids."
+      },
+      {
+        "id": "B",
+        "text": "The nitro isomer is yellow and stable to acids; the nitrito isomer is red and decomposed by acids."
+      },
+      {
+        "id": "C",
+        "text": "Both isomers are distinguished only by $\\text{AgNO}_3$ precipitation."
+      },
+      {
+        "id": "D",
+        "text": "Both donor atoms of $\\text{NO}_2^-$ bind to $\\text{Co}$ simultaneously in the nitrito isomer."
+      }
+    ],
+    "answer": "B",
+    "solution": "In linkage isomerism, an ambidentate ligand like $\\text{NO}_2^-$ binds through only one donor atom at a time and is distinguished by IR spectroscopy. The N-bonded nitro isomer ($-\\text{NO}_2$) is yellow and stable to acids, whereas the O-bonded nitrito isomer ($-\\text{ONO}$) is red and decomposed by acids."
+  },
+  {
+    "id": "str-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which types of isomerism are shown by $[\\text{Co}(\\text{NH}_3)_4\\text{Br}_2]\\text{Cl}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Geometrical and ionisation"
+      },
+      {
+        "id": "B",
+        "text": "Optical and ionisation"
+      },
+      {
+        "id": "C",
+        "text": "Geometrical and optical"
+      },
+      {
+        "id": "D",
+        "text": "Geometrical only"
+      }
+    ],
+    "answer": "A",
+    "solution": "First, $[\\text{Co}(\\text{NH}_3)_4\\text{Br}_2]\\text{Cl}$ shows ionisation isomerism by exchanging $\\text{Br}^-$ and $\\text{Cl}^-$ to form $[\\text{Co}(\\text{NH}_3)_4\\text{BrCl}]\\text{Br}$. Second, as an octahedral $[\\text{Ma}_4\\text{b}_2]$ complex, it exhibits cis-trans geometrical isomerism, while both geometrical isomers are optically inactive due to a plane of symmetry."
+  },
+  {
+    "id": "str-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why is the pair $[\\text{Pt}(\\text{NH}_3)_2\\text{Cl}_2]$ and $[\\text{Pt}(\\text{NH}_3)_4][\\text{PtCl}_4]$ classified under polymerisation isomerism rather than true structural isomerism?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They differ in the spatial orientation of $\\text{NH}_3$ ligands around $\\text{Pt}$."
+      },
+      {
+        "id": "B",
+        "text": "They contain ambidentate ligands that bind through different donor atoms."
+      },
+      {
+        "id": "C",
+        "text": "They have the same empirical formula but different molecular weights."
+      },
+      {
+        "id": "D",
+        "text": "They interchange ligands between two bridged metal nuclei of the same complex."
+      }
+    ],
+    "answer": "C",
+    "solution": "Polymerisation isomerism is not true isomerism because the compounds share the same empirical formula ($\\text{PtN}_2\\text{H}_6\\text{Cl}_2$) but have different molecular weights ($[\\text{Pt}(\\text{NH}_3)_4][\\text{PtCl}_4]$ has twice the molecular formula of $[\\text{Pt}(\\text{NH}_3)_2\\text{Cl}_2]$)."
+  }
+]

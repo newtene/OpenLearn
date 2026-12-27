@@ -1,0 +1,158 @@
+[
+  {
+    "id": "eqr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A relation $R$ on a non-empty set $A$ is an equivalence relation if and only if $R$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reflexive, symmetric, and transitive"
+      },
+      {
+        "id": "B",
+        "text": "Reflexive and symmetric only"
+      },
+      {
+        "id": "C",
+        "text": "Symmetric and transitive only"
+      },
+      {
+        "id": "D",
+        "text": "Reflexive, antisymmetric, and transitive"
+      }
+    ],
+    "answer": "A",
+    "solution": "By definition, a relation $R$ on a set $A$ is an equivalence relation if and only if it is reflexive, symmetric, and transitive."
+  },
+  {
+    "id": "eqr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following relations on the set $S$ of all triangles in a plane is an equivalence relation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is congruent to"
+      },
+      {
+        "id": "B",
+        "text": "Has strictly greater area than"
+      },
+      {
+        "id": "C",
+        "text": "Has perimeter at least equal to"
+      },
+      {
+        "id": "D",
+        "text": "None of these"
+      }
+    ],
+    "answer": "A",
+    "solution": "The relation 'is congruent to' ($\\Delta_1 \\cong \\Delta_2$) is reflexive ($\\Delta \\cong \\Delta$), symmetric ($\\Delta_1 \\cong \\Delta_2 \\Rightarrow \\Delta_2 \\cong \\Delta_1$), and transitive ($\\Delta_1 \\cong \\Delta_2$ and $\\Delta_2 \\cong \\Delta_3 \\Rightarrow \\Delta_1 \\cong \\Delta_3$), so it is an equivalence relation."
+  },
+  {
+    "id": "eqr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Consider the relation $R$ on $\\mathbb{R}$ defined by $a R b \\iff a \\geq b$. Which statement is true about $R$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$R$ is reflexive and transitive, but not symmetric"
+      },
+      {
+        "id": "B",
+        "text": "$R$ is an equivalence relation"
+      },
+      {
+        "id": "C",
+        "text": "$R$ is symmetric and transitive, but not reflexive"
+      },
+      {
+        "id": "D",
+        "text": "$R$ is reflexive and symmetric, but not transitive"
+      }
+    ],
+    "answer": "A",
+    "solution": "For all $a \\in \\mathbb{R}$, $a \\geq a$ (reflexive). If $a \\geq b$ and $b \\geq c$, then $a \\geq c$ (transitive). However, $3 \\geq 2$ does not imply $2 \\geq 3$, so $R$ is not symmetric."
+  },
+  {
+    "id": "eqr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Let $R$ be defined on $A = \\{a, b, c\\}$ by $R = \\{(a, b), (b, a), (a, c), (c, a)\\}$. Which property does $R$ satisfy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Symmetric only"
+      },
+      {
+        "id": "B",
+        "text": "Reflexive and symmetric"
+      },
+      {
+        "id": "C",
+        "text": "Symmetric and transitive"
+      },
+      {
+        "id": "D",
+        "text": "Transitive only"
+      }
+    ],
+    "answer": "A",
+    "solution": "Reversing every pair in $R$ gives a pair in $R$, so $R$ is symmetric. It is not reflexive because $(a, a) \\notin R$, and not transitive because $(c, a) \\in R$ and $(a, b) \\in R$ while $(c, b) \\notin R$."
+  },
+  {
+    "id": "eqr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $R$ be a relation on $\\mathbb{N} \\times \\mathbb{N}$ defined by $(a, b) R (c, d) \\iff ad = bc$. If $(3, 4) R (x, 12)$ and $(x, 12) R (15, y)$, what is the value of $x + y$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$29$"
+      },
+      {
+        "id": "B",
+        "text": "$24$"
+      },
+      {
+        "id": "C",
+        "text": "$20$"
+      },
+      {
+        "id": "D",
+        "text": "$31$"
+      }
+    ],
+    "answer": "A",
+    "solution": "From $(3, 4) R (x, 12)$, we get $3 \\times 12 = 4x \\Rightarrow x = 9$. Since $R$ is transitive, $(3, 4) R (15, y)$ holds, giving $3y = 4 \\times 15 = 60 \\Rightarrow y = 20$. Thus $x + y = 9 + 20 = 29$."
+  },
+  {
+    "id": "eqr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following statements is ALWAYS true for a relation $R$ on a non-empty set $A$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A relation that is symmetric and transitive need not be reflexive"
+      },
+      {
+        "id": "B",
+        "text": "Every symmetric and transitive relation is an equivalence relation"
+      },
+      {
+        "id": "C",
+        "text": "Every reflexive relation is an identity relation"
+      },
+      {
+        "id": "D",
+        "text": "The relation $a R b \\iff |a| = |b|$ on $\\mathbb{R}$ is not transitive"
+      }
+    ],
+    "answer": "A",
+    "solution": "A relation can be symmetric and transitive without being reflexive (for example, if some element $x \\in A$ has no pairs at all in $R$, then $(x, x) \\notin R$). Option C is false because an identity relation cannot contain $(a, b)$ for $a \\neq b$, and Option D is false because $|a| = |b|$ is an equivalence relation on $\\mathbb{R}$."
+  }
+]

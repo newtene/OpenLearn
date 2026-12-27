@@ -1,0 +1,158 @@
+[
+  {
+    "id": "lcr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A series $L$-$C$-$R$ circuit has resistance $R = 30\\,\\Omega$, inductive reactance $X_L = 50\\,\\Omega$, and capacitive reactance $X_C = 10\\,\\Omega$. What is the impedance $Z$ of the circuit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$50\\,\\Omega$"
+      },
+      {
+        "id": "B",
+        "text": "$90\\,\\Omega$"
+      },
+      {
+        "id": "C",
+        "text": "$70\\,\\Omega$"
+      },
+      {
+        "id": "D",
+        "text": "$40\\,\\Omega$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The impedance of a series $L$-$C$-$R$ circuit is $Z = \\sqrt{R^2 + (X_L - X_C)^2}$. Substituting the values gives $$Z = \\sqrt{30^2 + (50 - 10)^2} = \\sqrt{900 + 1600} = \\sqrt{2500} = 50\\,\\Omega.$$"
+  },
+  {
+    "id": "lcr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a parallel AC circuit containing an inductor and a capacitor, what is the phase difference between the inductive branch current $I_L$ and the capacitive branch current $I_C$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\pi}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\pi$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\pi}{4}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In a parallel AC circuit, $I_C$ leads the common voltage $V$ by $\\frac{\\pi}{2}$ while $I_L$ lags behind $V$ by $\\frac{\\pi}{2}$. Therefore, the phase difference between $I_L$ and $I_C$ is $\\pi$."
+  },
+  {
+    "id": "lcr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A series $L$-$C$-$R$ circuit has $R = 10\\,\\Omega$, $X_L = 30\\,\\Omega$, and $X_C = 20\\,\\Omega$. What is the phase angle $\\phi$ by which the applied emf leads the current?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$30^\\circ$"
+      },
+      {
+        "id": "B",
+        "text": "$45^\\circ$"
+      },
+      {
+        "id": "C",
+        "text": "$60^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "$90^\\circ$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For a series $L$-$C$-$R$ circuit, $$\\tan \\phi = \\frac{X_L - X_C}{R} = \\frac{30 - 20}{10} = 1.$$ Thus, $\\phi = 45^\\circ$."
+  },
+  {
+    "id": "lcr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a parallel $L$-$C$-$R$ circuit, if the inductive susceptance is greater than the capacitive susceptance ($S_L > S_C$), which statement is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$X_L > X_C$, $V$ lags $I$, and the circuit is capacitive"
+      },
+      {
+        "id": "B",
+        "text": "$X_L < X_C$, $V$ leads $I$, and the circuit is inductive"
+      },
+      {
+        "id": "C",
+        "text": "$X_L < X_C$, $V$ lags $I$, and the circuit is capacitive"
+      },
+      {
+        "id": "D",
+        "text": "$X_L > X_C$, $V$ leads $I$, and the circuit is inductive"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $S_L = \\frac{1}{X_L}$ and $S_C = \\frac{1}{X_C}$, the condition $S_L > S_C$ is equivalent to $X_L < X_C$. In a parallel $L$-$C$-$R$ circuit, this means $V$ leads $I$ ($\\phi$ is positive) and the circuit is inductive in nature."
+  },
+  {
+    "id": "lcr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a series $L$-$C$-$R$ circuit connected to an AC source, the RMS voltages across $R$, $L$, and $C$ are $V_R = 40\\text{ V}$, $V_L = 100\\text{ V}$, and $V_C = 70\\text{ V}$. What is the RMS source voltage $E$, and why can $V_L$ exceed $E$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$E = 50\\text{ V}$; $V_L$ can exceed $E$ because both $L$ and $C$ are present"
+      },
+      {
+        "id": "B",
+        "text": "$E = 210\\text{ V}$; $V_L$ can never exceed $E$"
+      },
+      {
+        "id": "C",
+        "text": "$E = 50\\text{ V}$; $V_L$ can exceed $E$ even if $C$ is removed"
+      },
+      {
+        "id": "D",
+        "text": "$E = 70\\text{ V}$; $V_L$ can exceed $E$ because $V_R$ is in phase with $V_L$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The resultant source voltage is $$E = \\sqrt{V_R^2 + (V_L - V_C)^2} = \\sqrt{40^2 + (100 - 70)^2} = \\sqrt{1600 + 900} = 50\\text{ V}.$$ Here $V_L = 100\\text{ V} > E$, which is possible only when both $L$ and $C$ are present in the circuit."
+  },
+  {
+    "id": "lcr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A series $L$-$C$-$R$ circuit with $R = 400\\,\\Omega$, $L = 2.0\\text{ H}$, and $C = 20\\,\\mu\\text{F}$ is connected to an AC source of $E_{\\text{rms}} = 100\\text{ V}$ and frequency $f = \\frac{50}{\\pi}\\text{ Hz}$. What is the RMS current in the circuit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.1\\text{ A}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.2\\text{ A}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.25\\text{ A}$"
+      },
+      {
+        "id": "D",
+        "text": "$0.5\\text{ A}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "First find $\\omega = 2\\pi f = 2\\pi \\times \\frac{50}{\\pi} = 100\\text{ rad/s}$. Then $X_L = \\omega L = 100 \\times 2.0 = 200\\,\\Omega$ and $$X_C = \\frac{1}{\\omega C} = \\frac{1}{100 \\times 20 \\times 10^{-6}} = 500\\,\\Omega.$$ The impedance is $$Z = \\sqrt{400^2 + (200 - 500)^2} = \\sqrt{400^2 + (-300)^2} = 500\\,\\Omega,$$ so $I_{\\text{rms}} = \\frac{E_{\\text{rms}}}{Z} = \\frac{100}{500} = 0.2\\text{ A}$."
+  }
+]

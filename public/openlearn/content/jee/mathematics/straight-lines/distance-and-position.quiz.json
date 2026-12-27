@@ -1,0 +1,158 @@
+[
+  {
+    "id": "dst-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If the points $(2, 1)$ and $(-1, k)$ lie on the same side of the line $3x - 2y + 1 = 0$, then $k$ satisfies:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$k < -1$"
+      },
+      {
+        "id": "B",
+        "text": "$k > -1$"
+      },
+      {
+        "id": "C",
+        "text": "$k = -1$"
+      },
+      {
+        "id": "D",
+        "text": "$k < 1$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Let $L(x, y) = 3x - 2y + 1$. At $(2, 1)$, $L(2, 1) = 3(2) - 2(1) + 1 = 5 > 0$. For $(-1, k)$ to lie on the same side, we need $L(-1, k) > 0$, so $3(-1) - 2k + 1 > 0 \\implies -2k - 2 > 0 \\implies k < -1$."
+  },
+  {
+    "id": "dst-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the perpendicular distance from the origin $(0, 0)$ to the line $5x - 12y + 26 = 0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{26}{17}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{13}{5}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The perpendicular distance from the origin to $ax + by + c = 0$ is $\\frac{|c|}{\\sqrt{a^2 + b^2}}$. Here $a = 5$, $b = -12$, $c = 26$, so $p = \\frac{|26|}{\\sqrt{5^2 + (-12)^2}} = \\frac{26}{\\sqrt{169}} = \\frac{26}{13} = 2$."
+  },
+  {
+    "id": "dst-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The distance between the parallel lines $4x + 3y - 11 = 0$ and $8x + 6y + 15 = 0$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{26}{5}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{37}{10}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{37}{5}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{4}{5}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "First make the coefficients of $x$ and $y$ equal by multiplying the first equation by $2$: $8x + 6y - 22 = 0$ and $8x + 6y + 15 = 0$. The distance is $d = \\frac{|-22 - 15|}{\\sqrt{8^2 + 6^2}} = \\frac{37}{10}$."
+  },
+  {
+    "id": "dst-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For what values of $a$ do the points $(1, 2)$ and $(3, 4)$ lie on opposite sides of the line $3x - 5y + a = 0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$a < 7$ or $a > 11$"
+      },
+      {
+        "id": "B",
+        "text": "$7 < a < 11$"
+      },
+      {
+        "id": "C",
+        "text": "$a = 7$ or $a = 11$"
+      },
+      {
+        "id": "D",
+        "text": "$-11 < a < -7$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For opposite sides, $(3(1) - 5(2) + a)(3(3) - 5(4) + a) < 0$, which simplifies to $(a - 7)(a - 11) < 0$. Hence $7 < a < 11$."
+  },
+  {
+    "id": "dst-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If the algebraic sum of the perpendiculars from the points $(1, 2)$, $(3, 4)$, and $(5, 0)$ to a variable line $ax + by + c = 0$ is zero, then the line always passes through the fixed point:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(3, 2)$"
+      },
+      {
+        "id": "B",
+        "text": "$(2, 3)$"
+      },
+      {
+        "id": "C",
+        "text": "$(9, 6)$"
+      },
+      {
+        "id": "D",
+        "text": "$(3, 3)$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Setting $\\sum_{i=1}^3 \\frac{ax_i + by_i + c}{\\sqrt{a^2 + b^2}} = 0$ gives $a(1 + 3 + 5) + b(2 + 4 + 0) + 3c = 0 \\implies 9a + 6b + 3c = 0 \\implies 3a + 2b + c = 0$. Thus the line always passes through $(3, 2)$."
+  },
+  {
+    "id": "dst-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Three lines $x + 2y + 3 = 0$, $x + 2y - 7 = 0$, and $2x - y - 4 = 0$ form three sides of two squares. What are the equations of the fourth sides of these two squares?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2x - y + 6 = 0$ and $2x - y - 14 = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$2x - y + 10 = 0$ and $2x - y - 10 = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$x + 2y + 13 = 0$ and $x + 2y - 17 = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$2x - y + 4 = 0$ and $2x - y - 12 = 0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The distance between the parallel lines $x + 2y + 3 = 0$ and $x + 2y - 7 = 0$ is $\\frac{|3 - (-7)|}{\\sqrt{1^2 + 2^2}} = 2\\sqrt{5}$, which is the side length of each square. The fourth side is parallel to $2x - y - 4 = 0$, so it has the form $2x - y + k = 0$ at distance $2\\sqrt{5}$ from $2x - y - 4 = 0$: $\\frac{|k + 4|}{\\sqrt{5}} = 2\\sqrt{5} \\implies |k + 4| = 10 \\implies k = 6$ or $k = -14$."
+  }
+]

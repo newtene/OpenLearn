@@ -1,0 +1,158 @@
+[
+  {
+    "id": "coox-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Small-scale preparation of pure carbon monoxide ($\\text{CO}$) is carried out by dehydrating formic acid ($\\text{HCOOH}$) with concentrated $\\text{H}_2\\text{SO}_4$ at:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$273\\text{ K}$"
+      },
+      {
+        "id": "B",
+        "text": "$373\\text{ K}$"
+      },
+      {
+        "id": "C",
+        "text": "$673\\text{ K}$"
+      },
+      {
+        "id": "D",
+        "text": "$1273\\text{ K}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "On a small scale, pure $\\text{CO}$ is prepared by the dehydration of formic acid ($\\text{HCOOH}$) with concentrated $\\text{H}_2\\text{SO}_4$ at $373\\text{ K}$: $\\text{HCOOH} \\xrightarrow{373\\text{ K},\\text{ conc. }\\text{H}_2\\text{SO}_4} \\text{H}_2\\text{O} + \\text{CO}$."
+  },
+  {
+    "id": "coox-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the composition of carbogene, used as an antidote for carbon monoxide poisoning?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$95\\%\\text{ O}_2 + 5\\%\\text{ CO}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$95\\%\\text{ CO}_2 + 5\\%\\text{ O}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$50\\%\\text{ CO} + 50\\%\\text{ H}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$80\\%\\text{ N}_2 + 20\\%\\text{ O}_2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Carbogene consists of $95\\%\\text{ O}_2$ and $5\\%\\text{ CO}_2$ and is used as an antidote for $\\text{CO}$ poisoning."
+  },
+  {
+    "id": "coox-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When $\\text{CO}$ is passed through an aqueous solution of $\\text{PdCl}_2$, which product causes the characteristic black precipitate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{PdO}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Pd}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{PdCO}_3$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{H}_2\\text{PdCl}_4$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Carbon monoxide reduces $\\text{PdCl}_2$ in water to metallic palladium ($\\text{Pd}$), which appears as a black precipitate: $\\text{CO} + \\text{PdCl}_2 + \\text{H}_2\\text{O} \\rightarrow \\text{CO}_2\\uparrow + \\text{Pd}\\downarrow + 2\\text{HCl}$."
+  },
+  {
+    "id": "coox-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which buffer system in human blood uses dissolved $\\text{CO}_2$ to maintain blood pH between $7.26$ and $7.42$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{H}_2\\text{CO}_3 / \\text{CO}_3^{2-}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{HCO}_3^- / \\text{CO}_3^{2-}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{H}_2\\text{CO}_3 / \\text{HCO}_3^-$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{CO}_2 / \\text{CO}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Carbon dioxide dissolves in water to form weak dibasic carbonic acid ($\\text{H}_2\\text{CO}_3$), and the $\\text{H}_2\\text{CO}_3 / \\text{HCO}_3^-$ buffer system helps maintain blood pH between $7.26$ and $7.42$."
+  },
+  {
+    "id": "coox-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why must dilute $\\text{H}_2\\text{SO}_4$ NEVER be used when heating $\\text{K}_4[\\text{Fe}(\\text{CN})_6]$ to prepare $\\text{CO}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It forms an explosive mixture of $\\text{CO}$ and $\\text{H}_2$"
+      },
+      {
+        "id": "B",
+        "text": "It evolves highly poisonous $\\text{HCN}$ gas instead of dehydrating formic acid to $\\text{CO}$"
+      },
+      {
+        "id": "C",
+        "text": "It oxidises $\\text{CO}$ directly into $\\text{CO}_2$"
+      },
+      {
+        "id": "D",
+        "text": "It precipitates insoluble $\\text{Fe}_2(\\text{SO}_4)_3$ that stops the reaction"
+      }
+    ],
+    "answer": "B",
+    "solution": "Heating $\\text{K}_4[\\text{Fe}(\\text{CN})_6]$ with dilute $\\text{H}_2\\text{SO}_4$ stops at the formation of highly poisonous $\\text{HCN}$ gas. Concentrated $\\text{H}_2\\text{SO}_4$ is required to complete the hydrolysis and dehydration of $\\text{HCOOH}$ to $\\text{CO}$."
+  },
+  {
+    "id": "coox-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the quantitative estimation of $\\text{CO}$ using $\\text{I}_2\\text{O}_5$, how many moles of $\\text{CO}$ are required to liberate $2\\text{ mol}$ of $\\text{I}_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\text{ mol}$"
+      },
+      {
+        "id": "B",
+        "text": "$5\\text{ mol}$"
+      },
+      {
+        "id": "C",
+        "text": "$10\\text{ mol}$"
+      },
+      {
+        "id": "D",
+        "text": "$12\\text{ mol}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "From the balanced estimation equation $\\text{I}_2\\text{O}_5 + 5\\text{CO} \\rightarrow \\text{I}_2 + 5\\text{CO}_2$, $5\\text{ mol}$ of $\\text{CO}$ liberate $1\\text{ mol}$ of $\\text{I}_2$. Therefore, liberating $2\\text{ mol}$ of $\\text{I}_2$ requires $5 \\times 2 = 10\\text{ mol}$ of $\\text{CO}$."
+  }
+]

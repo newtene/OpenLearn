@@ -1,0 +1,158 @@
+[
+  {
+    "id": "chmt-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $\\log_{10} N = -3.72$, what are the characteristic and mantissa of $\\log_{10} N$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Characteristic $= -3$, Mantissa $= -0.72$"
+      },
+      {
+        "id": "B",
+        "text": "Characteristic $= -4$, Mantissa $= 0.28$"
+      },
+      {
+        "id": "C",
+        "text": "Characteristic $= -3$, Mantissa $= 0.72$"
+      },
+      {
+        "id": "D",
+        "text": "Characteristic $= -4$, Mantissa $= 0.72$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The mantissa $m$ must satisfy $0 \\le m < 1$. Rewriting $-3.72 = -3 - 0.72 = (-3 - 1) + (1 - 0.72) = -4 + 0.28$, we get characteristic $= -4$ and mantissa $= 0.28$."
+  },
+  {
+    "id": "chmt-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Given $\\log_{10} 2 \\approx 0.3010$, how many digits are there in $5^{20}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$13$"
+      },
+      {
+        "id": "B",
+        "text": "$14$"
+      },
+      {
+        "id": "C",
+        "text": "$15$"
+      },
+      {
+        "id": "D",
+        "text": "$20$"
+      }
+    ],
+    "answer": "B",
+    "solution": "We have $\\log_{10} 5 = \\log_{10}(10/2) = 1 - 0.3010 = 0.6990$. Then $\\log_{10}(5^{20}) = 20 \\times 0.6990 = 13.98$. Since the characteristic is $C = 13$, the number of digits is $C + 1 = 14$."
+  },
+  {
+    "id": "chmt-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Given $\\log_{10} 2 \\approx 0.3010$, find the number of zeros after the decimal point before the first significant digit in $(0.2)^{15}$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$9$"
+      },
+      {
+        "id": "B",
+        "text": "$10$"
+      },
+      {
+        "id": "C",
+        "text": "$11$"
+      },
+      {
+        "id": "D",
+        "text": "$12$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $0.2 = 2/10$, $\\log_{10}(0.2) = 0.3010 - 1 = -0.6990$. Multiplying by $15$ gives $\\log_{10}((0.2)^{15}) = -10.485 = -11 + 0.515$. The signed characteristic is $-11$, so the number of zeros is $|-11 + 1| = 10$."
+  },
+  {
+    "id": "chmt-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Given $\\log_{10} 2 \\approx 0.3010$ and $\\log_{10} 3 \\approx 0.4771$, what is the first non-zero digit after the decimal point in $3^{-10}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$3$"
+      },
+      {
+        "id": "D",
+        "text": "$4$"
+      }
+    ],
+    "answer": "A",
+    "solution": "$\\log_{10}(3^{-10}) = -10 \\times 0.4771 = -4.771 = -5 + 0.229$. The mantissa is $m = 0.229$. Since $\\log_{10} 1 = 0 < 0.229 < 0.3010 = \\log_{10} 2$, we have $1 < 10^m < 2$, so the first non-zero digit is $1$."
+  },
+  {
+    "id": "chmt-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "How many positive integers $N$ have characteristic $3$ when the logarithm is taken to base $5$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$499$"
+      },
+      {
+        "id": "B",
+        "text": "$500$"
+      },
+      {
+        "id": "C",
+        "text": "$501$"
+      },
+      {
+        "id": "D",
+        "text": "$625$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Characteristic $3$ means $3 \\le \\log_5 N < 4$. Exponentiating with base $5 > 1$ gives $5^3 \\le N < 5^4$, i.e., $125 \\le N < 625$. The number of integers in $$ is $624 - 125 + 1 = 500$."
+  },
+  {
+    "id": "chmt-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Given $\\log_{10} 2 \\approx 0.3010$ and $\\log_{10} 3 \\approx 0.4771$, find the least positive integer $n$ such that $18^n$ has at least $25$ digits.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$19$"
+      },
+      {
+        "id": "B",
+        "text": "$20$"
+      },
+      {
+        "id": "C",
+        "text": "$21$"
+      },
+      {
+        "id": "D",
+        "text": "$25$"
+      }
+    ],
+    "answer": "B",
+    "solution": "First, $\\log_{10} 18 = \\log_{10} 2 + 2\\log_{10} 3 \\approx 0.3010 + 2(0.4771) = 1.2552$. For $18^n$ to have at least $25$ digits, we need characteristic $C \\ge 24$, so $n \\log_{10} 18 \\ge 24 \\implies 1.2552 n \\ge 24 \\implies n \\ge 19.12$. The least such positive integer is $n = 20$."
+  }
+]

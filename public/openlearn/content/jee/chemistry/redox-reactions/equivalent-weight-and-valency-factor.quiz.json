@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ewv-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the valency factor (n-factor) of $\\text{H}_3\\text{PO}_3$ as an acid assuming complete dissociation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$3$"
+      },
+      {
+        "id": "D",
+        "text": "$4$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In $\\text{H}_3\\text{PO}_3$, only two hydrogen atoms are bonded to oxygen ($-\\text{OH}$ groups) and are replaceable as $\\text{H}^+$ ions, while the third hydrogen is bonded directly to phosphorus. Hence, its valency factor is $2$."
+  },
+  {
+    "id": "ewv-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following gives the correct equivalent weight of $\\text{KMnO}_4$ (molar mass $= 158$) in acidic medium?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$158$"
+      },
+      {
+        "id": "B",
+        "text": "$52.7$"
+      },
+      {
+        "id": "C",
+        "text": "$31.6$"
+      },
+      {
+        "id": "D",
+        "text": "$79.0$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In acidic medium, $\\text{MnO}_4^-$ ($+7$) is reduced to $\\text{Mn}^{2+}$ ($+2$), gaining $5$ electrons per mole. Therefore, $E = \\frac{158}{5} = 31.6$."
+  },
+  {
+    "id": "ewv-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the reaction $2\\text{NaOH} + \\text{H}_3\\text{PO}_4 \\rightarrow \\text{Na}_2\\text{HPO}_4 + 2\\text{H}_2\\text{O}$, what is the equivalent weight of $\\text{H}_3\\text{PO}_4$ (molecular weight $= M$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$M / 1$"
+      },
+      {
+        "id": "B",
+        "text": "$M / 2$"
+      },
+      {
+        "id": "C",
+        "text": "$M / 3$"
+      },
+      {
+        "id": "D",
+        "text": "$2M / 3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "One molecule of $\\text{H}_3\\text{PO}_4$ replaces two $\\text{OH}^-$ ions from $\\text{NaOH}$ in this reaction, so its valency factor is $2$ and $E = \\frac{M}{2}$."
+  },
+  {
+    "id": "ewv-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the correct order of oxidising strength of $\\text{KMnO}_4$ across different media?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alkaline $>$ Neutral $>$ Acidic"
+      },
+      {
+        "id": "B",
+        "text": "Neutral $>$ Acidic $>$ Alkaline"
+      },
+      {
+        "id": "C",
+        "text": "Acidic $>$ Neutral $>$ Alkaline"
+      },
+      {
+        "id": "D",
+        "text": "Acidic $>$ Alkaline $>$ Neutral"
+      }
+    ],
+    "answer": "C",
+    "solution": "$\\text{KMnO}_4$ gains $5\\text{e}^-$ in acidic medium, $3\\text{e}^-$ in neutral medium, and $1\\text{e}^-$ in alkaline medium, so its oxidant strength follows the order acidic $>$ neutral $>$ alkaline."
+  },
+  {
+    "id": "ewv-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Compare the $n$-factors for the two conversions: (I) $\\text{FeSO}_4 \\rightarrow \\text{Fe}_2\\text{O}_3$ and (II) $\\text{Fe}_2\\text{O}_3 \\rightarrow \\text{FeSO}_4$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$ and $1$"
+      },
+      {
+        "id": "B",
+        "text": "$1$ and $2$"
+      },
+      {
+        "id": "C",
+        "text": "$2$ and $1$"
+      },
+      {
+        "id": "D",
+        "text": "$2$ and $2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In (I), $\\text{FeSO}_4$ has $1$ $\\text{Fe}$ atom going from $+2$ to $+3$, so $n = |1(+2) - 1(+3)| = 1$. In (II), $\\text{Fe}_2\\text{O}_3$ has $2$ $\\text{Fe}$ atoms going from $+3$ to $+2$, so $n = |2(+3) - 2(+2)| = 2$."
+  },
+  {
+    "id": "ewv-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In what molar ratio will $\\text{Ba}_3(\\text{PO}_4)_2$ and $\\text{AlCl}_3$ react with each other?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2 : 1$"
+      },
+      {
+        "id": "B",
+        "text": "$1 : 2$"
+      },
+      {
+        "id": "C",
+        "text": "$3 : 2$"
+      },
+      {
+        "id": "D",
+        "text": "$1 : 3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The $n$-factor of $\\text{Ba}_3(\\text{PO}_4)_2$ is $n_1 = 3 \\times (+2) = 6$, and the $n$-factor of $\\text{AlCl}_3$ is $n_2 = 1 \\times (+3) = 3$. Since the molar ratio is the inverse of the $n$-factor ratio, $\\text{moles}_1 : \\text{moles}_2 = n_2 : n_1 = 3 : 6 = 1 : 2$."
+  }
+]

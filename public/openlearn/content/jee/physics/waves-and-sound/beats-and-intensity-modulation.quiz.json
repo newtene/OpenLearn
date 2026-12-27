@@ -1,0 +1,158 @@
+[
+  {
+    "id": "btm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Two sound waves of frequencies $340\\text{ Hz}$ and $346\\text{ Hz}$ travel in the same direction and superpose at a point. What are the beat frequency and the beat period?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6\\text{ Hz}$ and $\\frac{1}{6}\\text{ s}$"
+      },
+      {
+        "id": "B",
+        "text": "$3\\text{ Hz}$ and $\\frac{1}{3}\\text{ s}$"
+      },
+      {
+        "id": "C",
+        "text": "$343\\text{ Hz}$ and $\\frac{1}{343}\\text{ s}$"
+      },
+      {
+        "id": "D",
+        "text": "$12\\text{ Hz}$ and $\\frac{1}{12}\\text{ s}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The beat frequency is $f_b = |f_1 - f_2| = |340 - 346| = 6\\text{ Hz}$, and the beat period is $T = \\frac{1}{f_b} = \\frac{1}{6}\\text{ s}$."
+  },
+  {
+    "id": "btm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Two waves of equal amplitude $A$ and frequencies $17\\text{ Hz}$ and $19\\text{ Hz}$ superpose to form $y = 2A \\cos(2\\pi f_A t) \\sin(2\\pi f_{av} t)$. What are the values of $f_A$ and $f_{av}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$f_A = 2\\text{ Hz},\\ f_{av} = 18\\text{ Hz}$"
+      },
+      {
+        "id": "B",
+        "text": "$f_A = 1\\text{ Hz},\\ f_{av} = 18\\text{ Hz}$"
+      },
+      {
+        "id": "C",
+        "text": "$f_A = 18\\text{ Hz},\\ f_{av} = 1\\text{ Hz}$"
+      },
+      {
+        "id": "D",
+        "text": "$f_A = 1\\text{ Hz},\\ f_{av} = 36\\text{ Hz}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $f_A = \\frac{|f_1 - f_2|}{2} = \\frac{|17 - 19|}{2} = 1\\text{ Hz}$ and $f_{av} = \\frac{f_1 + f_2}{2} = \\frac{17 + 19}{2} = 18\\text{ Hz}$."
+  },
+  {
+    "id": "btm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two sound waves of amplitudes $A_1 = 3\\text{ mm}$ and $A_2 = 1\\text{ mm}$ and frequencies $250\\text{ Hz}$ and $254\\text{ Hz}$ interfere at a point. What is the ratio of maximum intensity to minimum intensity, and what is the time interval $t_0$ between a maximum and the adjacent minimum?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4 : 1$ and $0.25\\text{ s}$"
+      },
+      {
+        "id": "B",
+        "text": "$4 : 1$ and $0.125\\text{ s}$"
+      },
+      {
+        "id": "C",
+        "text": "$9 : 1$ and $0.125\\text{ s}$"
+      },
+      {
+        "id": "D",
+        "text": "$4 : 1$ and $0.5\\text{ s}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The maximum and minimum amplitudes are $A_{\\max} = A_1 + A_2 = 4\\text{ mm}$ and $A_{\\min} = A_1 - A_2 = 2\\text{ mm}$, so $\\frac{I_{\\max}}{I_{\\min}} = \\left(\\frac{4}{2}\\right)^2 = 4 : 1$. The beat period is $T = \\frac{1}{|250 - 254|} = 0.25\\text{ s}$, so the time between a maximum and the adjacent minimum is $t_0 = \\frac{T}{2} = 0.125\\text{ s}$."
+  },
+  {
+    "id": "btm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An air column and a tuning fork produce $4\\text{ beats/s}$ at $15^\\circ\\text{C}$ and $3\\text{ beats/s}$ at $10^\\circ\\text{C}$. If the tuning fork gives the lower note and has frequency $f$, which relation correctly determines $f$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sqrt{\\frac{288}{283}} = \\frac{f + 4}{f + 3}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sqrt{\\frac{283}{288}} = \\frac{f + 4}{f + 3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{\\frac{15}{10}} = \\frac{f + 4}{f + 3}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sqrt{\\frac{288}{283}} = \\frac{f - 4}{f - 3}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Since the tuning fork gives the lower note, the air column frequency is $f + 4$ at $15^\\circ\\text{C}$ ($288\\text{ K}$) and $f + 3$ at $10^\\circ\\text{C}$ ($283\\text{ K}$). Because $\\lambda$ is fixed and $v \\propto \\sqrt{T_K}$, $\\frac{v_{15}}{v_{10}} = \\sqrt{\\frac{288}{283}} = \\frac{f + 4}{f + 3}$."
+  },
+  {
+    "id": "btm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two radio stations broadcast at the same amplitude $A$ and frequencies $\\omega_1$ and $\\omega_2$ with $\\omega_2 - \\omega_1 = 500\\text{ Hz}$. A detector can only register signals of intensity $I > 2A^2$. For how long does the detector remain idle in each intensity cycle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2 \\times 10^{-3}\\text{ s}$"
+      },
+      {
+        "id": "B",
+        "text": "$1 \\times 10^{-3}\\text{ s}$"
+      },
+      {
+        "id": "C",
+        "text": "$5 \\times 10^{-4}\\text{ s}$"
+      },
+      {
+        "id": "D",
+        "text": "$2.5 \\times 10^{-4}\\text{ s}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The resultant intensity is $I \\propto 4A^2 \\cos^2(\\pi(\\omega_2 - \\omega_1)t)$. Setting $I = 2A^2$ gives crossings at $t = \\frac{1}{4(\\omega_2 - \\omega_1)}$ and $t = \\frac{3}{4(\\omega_2 - \\omega_1)}$, so the idle duration per cycle is $\\Delta t = \\frac{1}{2(\\omega_2 - \\omega_1)} = \\frac{1}{2 \\times 500} = 10^{-3}\\text{ s}$."
+  },
+  {
+    "id": "btm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Three sound sources of equal intensity (amplitude $A$ each) have frequencies $400\\text{ Hz}$, $401\\text{ Hz}$, and $402\\text{ Hz}$ and are sounded together. Which statement accurately describes the resultant intensity $I(t)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "All maxima equal $9A^2$, minima equal $0$, and the beat frequency is $1\\text{ Hz}$."
+      },
+      {
+        "id": "B",
+        "text": "Maxima alternate between $9A^2$ and $A^2$, minima equal $0$, and the beat frequency is $2\\text{ Hz}$."
+      },
+      {
+        "id": "C",
+        "text": "Maxima alternate between $4A^2$ and $A^2$, minima equal $0$, and the beat frequency is $2\\text{ Hz}$."
+      },
+      {
+        "id": "D",
+        "text": "All maxima equal $9A^2$, minima equal $A^2$, and the beat frequency is $1\\text{ Hz}$."
+      }
+    ],
+    "answer": "B",
+    "solution": "Superposing the three waves gives $y = A[1 + 2\\cos(2\\pi t)]\\sin(2\\pi \\cdot 401 t)$, so $I \\propto A^2(1 + 2\\cos(2\\pi t))^2$. Setting $\\frac{dI}{dt} = 0$ yields zero minima at $t = \\frac{1}{3}, \\frac{2}{3}, \\dots\\text{ s}$ and maxima alternating between $9A^2$ (at $t = 0, 1, 2, \\dots\\text{ s}$) and $A^2$ (at $t = \\frac{1}{2}, \\frac{3}{2}, \\dots\\text{ s}$), giving $2$ beats per second ($2\\text{ Hz}$)."
+  }
+]

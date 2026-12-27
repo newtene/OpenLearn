@@ -1,0 +1,158 @@
+[
+  {
+    "id": "alk-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which reagent and condition selectively converts toluene ($\\text{C}_6\\text{H}_5\\text{CH}_3$) into benzyl bromide ($\\text{C}_6\\text{H}_5\\text{CH}_2\\text{Br}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{NBS} / h\\nu$ in $\\text{CCl}_4$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Br}_2 / \\text{FeBr}_3$ in the dark"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{KMnO}_4$ with prolonged heating"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{H}_2 / \\text{Ni}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Side-chain bromination of alkyl benzenes such as toluene is carried out using N-bromosuccinimide ($\\text{NBS}$) in $\\text{CCl}_4$ in the presence of light ($h\\nu$), yielding benzyl bromide."
+  },
+  {
+    "id": "alk-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Ozonolysis of benzene under vigorous conditions followed by decomposition with water yields:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Glycerol"
+      },
+      {
+        "id": "B",
+        "text": "Glycol"
+      },
+      {
+        "id": "C",
+        "text": "Glyoxal"
+      },
+      {
+        "id": "D",
+        "text": "Glycerine"
+      }
+    ],
+    "answer": "C",
+    "solution": "Benzene adds three molecules of ozone to form benzene triozonide ($\\text{C}_6\\text{H}_6\\text{O}_9$), which on decomposition with $\\text{H}_2\\text{O}$ gives three molecules of glyoxal ($\\text{OHC}-\\text{CHO}$)."
+  },
+  {
+    "id": "alk-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When ethylbenzene reacts with $\\text{Cl}_2$ in the presence of light, the main product is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$o$- and $p$-Chloroethylbenzene"
+      },
+      {
+        "id": "B",
+        "text": "1-Chloroethylbenzene"
+      },
+      {
+        "id": "C",
+        "text": "2-Chloroethylbenzene"
+      },
+      {
+        "id": "D",
+        "text": "$m$-Chloroethylbenzene"
+      }
+    ],
+    "answer": "B",
+    "solution": "Under light, chlorination proceeds via a free-radical mechanism at the side chain. The benzylic free radical leading to 1-chloroethylbenzene is much more stable (bond dissociation energy $19\\text{ kcal/mol}$ lower) than the primary free radical leading to 2-chloroethylbenzene."
+  },
+  {
+    "id": "alk-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following statements is NOT correctly matched?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hydrolysis of phenylmagnesium iodide   benzene"
+      },
+      {
+        "id": "B",
+        "text": "$\\gamma$-Isomer of BHC   lindane"
+      },
+      {
+        "id": "C",
+        "text": "$(2n + 4)\\pi$ Rule   aromaticity"
+      },
+      {
+        "id": "D",
+        "text": "Trimerisation of propyne   mesitylene"
+      }
+    ],
+    "answer": "C",
+    "solution": "Hückel's rule for aromaticity requires a closed ring of $(4n + 2)\\pi$ electrons, not $(2n + 4)\\pi$ electrons. All other matches (hydrolysis of $\\text{C}_6\\text{H}_5\\text{MgI}$ to benzene, $\\gamma$-BHC as lindane, and trimerisation of propyne to mesitylene) are correct."
+  },
+  {
+    "id": "alk-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Complete chlorination of toluene in the presence of light and heat followed by treatment with aqueous $\\text{NaOH}$ gives:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$o$-Cresol"
+      },
+      {
+        "id": "B",
+        "text": "$p$-Cresol"
+      },
+      {
+        "id": "C",
+        "text": "2,4-Dihydroxytoluene"
+      },
+      {
+        "id": "D",
+        "text": "Benzoic acid"
+      }
+    ],
+    "answer": "D",
+    "solution": "Successive side-chain chlorination of toluene in light and heat converts $\\text{C}_6\\text{H}_5\\text{CH}_3$ to benzyl chloride ($\\text{C}_6\\text{H}_5\\text{CH}_2\\text{Cl}$), benzal chloride ($\\text{C}_6\\text{H}_5\\text{CHCl}_2$), and finally benzotrichloride ($\\text{C}_6\\text{H}_5\\text{CCl}_3$). Hydrolysis of benzotrichloride with aqueous $\\text{NaOH}$ gives benzoic acid ($\\text{C}_6\\text{H}_5\\text{COOH}$)."
+  },
+  {
+    "id": "alk-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the reaction sequence $\\text{C}_6\\text{H}_5\\text{CH}_3 \\xrightarrow{\\text{KMnO}_4,\\ \\Delta} A \\xrightarrow{\\text{Soda lime},\\ \\Delta} B$, what is compound $B$, and which of the following hydrocarbons would fail to undergo the first step ($A$ formation)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$B$ is benzene; *tert*-butylbenzene fails the first step"
+      },
+      {
+        "id": "B",
+        "text": "$B$ is toluene; ethylbenzene fails the first step"
+      },
+      {
+        "id": "C",
+        "text": "$B$ is benzoic acid; *tert*-butylbenzene fails the first step"
+      },
+      {
+        "id": "D",
+        "text": "$B$ is benzene; *o*-xylene fails the first step"
+      }
+    ],
+    "answer": "A",
+    "solution": "Toluene is oxidized by $\\text{KMnO}_4$ to benzoic acid ($A$), which undergoes soda lime decarboxylation to yield benzene ($B$). *tert*-Butylbenzene ($\\text{C}_6\\text{H}_5\\text{C(CH}_3)_3$) gives no reaction with $\\text{KMnO}_4$ because it lacks a benzylic hydrogen atom."
+  }
+]

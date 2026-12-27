@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ner-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For a metal–metal ion electrode $\\text{M}^{n+}(\\text{aq}) \\mid \\text{M}(\\text{s})$, how does the reduction potential $E_{\\text{M}^{n+}/\\text{M}}$ at $298\\text{ K}$ change if $[\\text{M}^{n+}]$ is increased?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It increases because $\\log(1/[\\text{M}^{n+}])$ becomes more negative."
+      },
+      {
+        "id": "B",
+        "text": "It decreases because $\\log(1/[\\text{M}^{n+}])$ becomes more positive."
+      },
+      {
+        "id": "C",
+        "text": "It remains unchanged because $E^\\circ$ is constant."
+      },
+      {
+        "id": "D",
+        "text": "It becomes zero regardless of $n$."
+      }
+    ],
+    "answer": "A",
+    "solution": "From the Nernst equation $E_{\\text{M}^{n+}/\\text{M}} = E^\\circ - \\frac{0.059}{n} \\log \\frac{1}{[\\text{M}^{n+}]}$, increasing $[\\text{M}^{n+}]$ makes $\\frac{1}{[\\text{M}^{n+}]}$ smaller, so $\\log \\frac{1}{[\\text{M}^{n+}]}$ becomes more negative and $E_{\\text{M}^{n+}/\\text{M}}$ increases."
+  },
+  {
+    "id": "ner-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement correctly describes an oxidation–reduction (redox) electrode?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A metal rod dipped in a solution of its own cations."
+      },
+      {
+        "id": "B",
+        "text": "An inert metal like $\\text{Pt}$ dipped in a solution containing the same element in two different oxidation states."
+      },
+      {
+        "id": "C",
+        "text": "A gas bubbled over a reactive metal electrode."
+      },
+      {
+        "id": "D",
+        "text": "A metal coated with its insoluble salt in contact with a soluble salt of another metal."
+      }
+    ],
+    "answer": "B",
+    "solution": "An oxidation–reduction (redox) electrode, such as $\\text{Pt}(\\text{s}) \\mid \\text{Fe}^{2+}(\\text{aq}), \\text{Fe}^{3+}(\\text{aq})$, uses an inert conductor like $\\text{Pt}$ immersed in a solution containing the same element in two different oxidation states."
+  },
+  {
+    "id": "ner-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The EMF of the cell $\\text{Pt} \\mid \\text{H}_2(\\text{g}, 1\\text{ atm}) \\mid \\text{H}^+(\\text{pH} = x) \\parallel \\text{Normal calomel electrode}$ is $0.64\\text{ V}$ at $25^\\circ\\text{C}$. If the standard reduction potential of the normal calomel electrode is $0.28\\text{ V}$ and $\\frac{2.303RT}{F} = 0.06\\text{ V}$, what is the pH of the anodic solution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4$"
+      },
+      {
+        "id": "B",
+        "text": "$5$"
+      },
+      {
+        "id": "C",
+        "text": "$6$"
+      },
+      {
+        "id": "D",
+        "text": "$8$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For the hydrogen anode at $1\\text{ atm}$, $E_{\\text{H}^+/\\text{H}_2} = -0.06\\,\\text{pH}$. Using $E_{\\text{cell}} = E_{\\text{cathode}} - E_{\\text{anode}}$, we get $0.64 = 0.28 - (-0.06\\,\\text{pH})$, so $0.06\\,\\text{pH} = 0.36$ and $\\text{pH} = 6$."
+  },
+  {
+    "id": "ner-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Given $E^\\circ_{\\text{MnO}_4^-|\\text{Mn}^{2+}} = 1.51\\text{ V}$ (for $5\\text{e}^-$ reduction) and $E^\\circ_{\\text{MnO}_2|\\text{Mn}^{2+}} = 1.23\\text{ V}$ (for $2\\text{e}^-$ reduction), what is $E^\\circ$ for $\\text{MnO}_4^- \\mid \\text{MnO}_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.28\\text{ V}$"
+      },
+      {
+        "id": "B",
+        "text": "$1.37\\text{ V}$"
+      },
+      {
+        "id": "C",
+        "text": "$1.70\\text{ V}$"
+      },
+      {
+        "id": "D",
+        "text": "$2.74\\text{ V}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Subtracting $\\text{MnO}_2 + 4\\text{H}^+ + 2\\text{e}^- \\rightarrow \\text{Mn}^{2+} + 2\\text{H}_2\\text{O}$ from $\\text{MnO}_4^- + 8\\text{H}^+ + 5\\text{e}^- \\rightarrow \\text{Mn}^{2+} + 4\\text{H}_2\\text{O}$ gives $\\text{MnO}_4^- + 4\\text{H}^+ + 3\\text{e}^- \\rightarrow \\text{MnO}_2 + 2\\text{H}_2\\text{O}$ ($n_3 = 3$). Using $\\Delta G^\\circ_3 = \\Delta G^\\circ_1 - \\Delta G^\\circ_2$, we obtain $E^\\circ = \\frac{5(1.51) - 2(1.23)}{3} = \\frac{5.09}{3} \\approx 1.70\\text{ V}$."
+  },
+  {
+    "id": "ner-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A disposable galvanic cell $\\text{Zn} \\mid \\text{Zn}^{2+} \\parallel \\text{Sn}^{2+} \\mid \\text{Sn}$ is made using $1.0\\text{ mL}$ of $0.5\\text{ M}$ $\\text{Zn(NO}_3)_2$ and $1.0\\text{ mL}$ of $0.50\\text{ M}$ $\\text{Sn(NO}_3)_2$. Given $E^\\circ_{\\text{Zn}^{2+}|\\text{Zn}} = -0.76\\text{ V}$ and $E^\\circ_{\\text{Sn}^{2+}|\\text{Sn}} = -0.14\\text{ V}$, what is $[\\text{Zn}^{2+}]$ when the cell voltage drops to $0.50\\text{ V}$ at $298\\text{ K}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.25\\text{ M}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.50\\text{ M}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.75\\text{ M}$"
+      },
+      {
+        "id": "D",
+        "text": "$1.0\\text{ M}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Here $E^\\circ_{\\text{cell}} = -0.14 - (-0.76) = 0.62\\text{ V}$ and $n = 2$. Letting $x\\text{ M}$ react, $0.50 = 0.62 - \\frac{0.059}{2} \\log \\frac{0.5 + x}{0.5 - x}$, which gives $\\log \\frac{0.5 + x}{0.5 - x} \\approx 4$, so $\\frac{0.5 + x}{0.5 - x} = 10^4$ and $x \\approx 0.5\\text{ M}$. Thus $[\\text{Zn}^{2+}] = 0.5 + 0.5 = 1.0\\text{ M}$."
+  },
+  {
+    "id": "ner-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A $100\\text{ mL}$ solution contains $\\text{A}^+$ and $\\text{B}^+$ ($[\\text{B}^+]_{\\text{initial}} = 0.1\\text{ M}$) such that both deposit simultaneously. If $9.65\\text{ A}$ is passed for $55\\text{ s}$, find the final concentration of $\\text{A}^+$. (Given: $E^\\circ_{\\text{A}^+|\\text{A}} = -0.5\\text{ V}$, $E^\\circ_{\\text{B}^+|\\text{B}} = -0.56\\text{ V}$, $\\frac{2.303RT}{F} = 0.06\\text{ V}$.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.01\\text{ M}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.005\\text{ M}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.05\\text{ M}$"
+      },
+      {
+        "id": "D",
+        "text": "$0.001\\text{ M}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Equating the reduction potentials gives $-0.5 - 0.06\\log\\frac{1}{[\\text{A}^+]} = -0.56 - 0.06\\log\\frac{1}{[\\text{B}^+]}$, so $\\frac{[\\text{B}^+]}{[\\text{A}^+]} = 10$ and $[\\text{A}^+]_{\\text{initial}} = 0.01\\text{ M}$. Total initial moles of $\\text{A}^+ + \\text{B}^+$ in $0.1\\text{ L}$ is $(0.01 + 0.1) \\times 0.1 = 0.011\\text{ mol}$. Moles of electrons passed $= \\frac{9.65 \\times 55}{96500} = 0.0055\\text{ mol}$, leaving $0.0055\\text{ mol}$ of cations in $0.1\\text{ L}$ ($0.055\\text{ M}$ total). Maintaining $[\\text{B}^+]_f / [\\text{A}^+]_f = 10$, $11[\\text{A}^+]_f = 0.055\\text{ M} \\implies [\\text{A}^+]_f = 0.005\\text{ M}$."
+  }
+]

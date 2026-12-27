@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ssg-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "On a stress-strain curve, what happens if a wire is loaded to a point between the limit of proportionality $A$ and the elastic limit $B$, and then unloaded?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stress is not proportional to strain in $AB$, yet the wire regains its original length."
+      },
+      {
+        "id": "B",
+        "text": "Stress is proportional to strain in $AB$, and the wire suffers permanent deformation."
+      },
+      {
+        "id": "C",
+        "text": "The wire begins to flow like a viscous fluid and snaps immediately."
+      },
+      {
+        "id": "D",
+        "text": "The wire retains half of its elongation permanently."
+      }
+    ],
+    "answer": "A",
+    "solution": "From $A$ to $B$, the stress-strain graph is non-linear (stress is not proportional to strain), but since $B$ is the elastic limit, removing the deforming force still allows the wire to return to its original length."
+  },
+  {
+    "id": "ssg-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "At which point on the stress-strain curve does a material begin to flow like a viscous fluid, producing a very large strain for a very small increase in stress?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Limit of proportionality ($A$)"
+      },
+      {
+        "id": "B",
+        "text": "Elastic limit ($B$)"
+      },
+      {
+        "id": "C",
+        "text": "Yield point ($C$)"
+      },
+      {
+        "id": "D",
+        "text": "Fracture point ($E$)"
+      }
+    ],
+    "answer": "C",
+    "solution": "Beyond the elastic limit $B$, around the yield point $C$, even a very small increase in stress produces a very large strain and the wire begins to flow like a viscous fluid."
+  },
+  {
+    "id": "ssg-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A wire of radius $r$ made of a given material has a breaking force $F$. Another wire of the same material has radius $2r$. What are the breaking stress and breaking force of the second wire compared to the first?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Breaking stress is $4$ times; breaking force is $4F$."
+      },
+      {
+        "id": "B",
+        "text": "Breaking stress is the same; breaking force is $4F$."
+      },
+      {
+        "id": "C",
+        "text": "Breaking stress is the same; breaking force is $2F$."
+      },
+      {
+        "id": "D",
+        "text": "Breaking stress is $\\frac{1}{4}$ times; breaking force is $F$."
+      }
+    ],
+    "answer": "B",
+    "solution": "Breaking stress is constant for a given material, so it remains unchanged. Since cross-sectional area $A = \\pi r^2$, doubling the radius increases the area by a factor of $4$, making the breaking force $4F$."
+  },
+  {
+    "id": "ssg-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A material has a breaking stress of $6.0 \\times 10^8\\text{ N m}^{-2}$. An engineer designs a rod with a safety factor of $4$ to support a maximum load of $3.0 \\times 10^4\\text{ N}$. What is the minimum cross-sectional area required?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5.0 \\times 10^{-5}\\text{ m}^2$"
+      },
+      {
+        "id": "B",
+        "text": "$2.0 \\times 10^{-4}\\text{ m}^2$"
+      },
+      {
+        "id": "C",
+        "text": "$8.0 \\times 10^{-4}\\text{ m}^2$"
+      },
+      {
+        "id": "D",
+        "text": "$1.5 \\times 10^{-4}\\text{ m}^2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "First find the working stress: $$\\text{Working stress} = \\frac{\\text{Breaking stress}}{\\text{Safety factor}} = \\frac{6.0 \\times 10^8}{4} = 1.5 \\times 10^8\\text{ N m}^{-2}$$ Then the minimum area is: $$A = \\frac{F}{\\text{Working stress}} = \\frac{3.0 \\times 10^4}{1.5 \\times 10^8} = 2.0 \\times 10^{-4}\\text{ m}^2$$"
+  },
+  {
+    "id": "ssg-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two materials $X$ and $Y$ are stretched until they break. Material $X$ has a large plastic range $CD$, whereas material $Y$ breaks almost immediately after crossing its elastic limit. Which statement correctly describes $X$ and $Y$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$X$ is brittle and breaks without permanent deformation; $Y$ is ductile."
+      },
+      {
+        "id": "B",
+        "text": "$X$ is ductile and gets permanently deformed before breaking; $Y$ is brittle."
+      },
+      {
+        "id": "C",
+        "text": "Both $X$ and $Y$ are ductile, but $Y$ has a higher breaking strain."
+      },
+      {
+        "id": "D",
+        "text": "Both $X$ and $Y$ obey Hooke's law all the way to fracture."
+      }
+    ],
+    "answer": "B",
+    "solution": "A material with a relatively high plastic range $CD$ is ductile and undergoes permanent deformation before breaking, whereas a material with a very small plastic range that breaks as soon as the elastic limit is crossed is brittle."
+  },
+  {
+    "id": "ssg-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why are bridges declared unsafe after a long period of use, even when individual loads remain below the initial breaking load?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Repeated strains cause elastic fatigue, leading to a loss of strength of the bridge material."
+      },
+      {
+        "id": "B",
+        "text": "The Young's modulus of steel increases without limit over time."
+      },
+      {
+        "id": "C",
+        "text": "The safety factor of the bridge increases above its breaking stress."
+      },
+      {
+        "id": "D",
+        "text": "The cross-sectional area of the bridge beams increases due to plastic flow."
+      }
+    ],
+    "answer": "A",
+    "solution": "The loss of strength of a material due to repeated strains on it is called elastic fatigue. Over long use, bridge materials lose their elastic strength, so bridges are declared unsafe."
+  }
+]

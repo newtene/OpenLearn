@@ -1,0 +1,158 @@
+[
+  {
+    "id": "hess-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to the Lavoisier and Laplace law, if $\\text{H}_2\\text{(g)} \\rightarrow 2\\text{H(g)}$ has $\\Delta H = +104\\text{ kcal}$, what is $\\Delta H$ for $2\\text{H(g)} \\rightarrow \\text{H}_2\\text{(g)}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$+104\\text{ kcal}$"
+      },
+      {
+        "id": "B",
+        "text": "$-104\\text{ kcal}$"
+      },
+      {
+        "id": "C",
+        "text": "$-52\\text{ kcal}$"
+      },
+      {
+        "id": "D",
+        "text": "$+208\\text{ kcal}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By the Lavoisier and Laplace law, the heat absorbed or evolved in a process is equal in magnitude and opposite in sign when the process is reversed. Reversing $\\text{H}_2\\text{(g)} \\rightarrow 2\\text{H(g)}$ ($\\Delta H = +104\\text{ kcal}$) gives $\\Delta H = -104\\text{ kcal}$."
+  },
+  {
+    "id": "hess-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Hess's law of constant heat summation is a direct consequence of which fundamental principle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Law of mass action"
+      },
+      {
+        "id": "B",
+        "text": "Law of conservation of energy"
+      },
+      {
+        "id": "C",
+        "text": "Le Chatelier's principle"
+      },
+      {
+        "id": "D",
+        "text": "Ideal gas law"
+      }
+    ],
+    "answer": "B",
+    "solution": "Hess's law states that the heat change of a process is the same whether it occurs in one step or several steps, which is a direct consequence of the law of conservation of energy (and enthalpy being a state function)."
+  },
+  {
+    "id": "hess-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Given $\\text{C(s)} + \\text{O}_2\\text{(g)} \\rightarrow \\text{CO}_2\\text{(g)}$ ($\\Delta H = -94\\text{ kcal}$) and $\\text{C(s)} + \\frac{1}{2}\\text{O}_2\\text{(g)} \\rightarrow \\text{CO(g)}$ ($\\Delta H_1 = -26.4\\text{ kcal}$), what is $\\Delta H_2$ for $\\text{CO(g)} + \\frac{1}{2}\\text{O}_2\\text{(g)} \\rightarrow \\text{CO}_2\\text{(g)}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-120.4\\text{ kcal}$"
+      },
+      {
+        "id": "B",
+        "text": "$+67.6\\text{ kcal}$"
+      },
+      {
+        "id": "C",
+        "text": "$-67.6\\text{ kcal}$"
+      },
+      {
+        "id": "D",
+        "text": "$-47.0\\text{ kcal}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "By Hess's law, $\\Delta H = \\Delta H_1 + \\Delta H_2$. Substituting the given values: $-94 = -26.4 + \\Delta H_2$, which gives $\\Delta H_2 = -94 + 26.4 = -67.6\\text{ kcal}$."
+  },
+  {
+    "id": "hess-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For the hydrogenation of acetylene to ethylene, $\\text{C}_2\\text{H}_2\\text{(g)} + \\text{H}_2\\text{(g)} \\rightarrow \\text{C}_2\\text{H}_4\\text{(g)}$, $\\Delta H = -174.6\\text{ kJ mol}^{-1}$ at $25^\\circ\\text{C}$. What is the heat of reaction at constant volume ($\\Delta E$) at $25^\\circ\\text{C}$? ($R = 8.314 \\times 10^{-3}\\text{ kJ mol}^{-1}\\text{ K}^{-1}$)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-177.08\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$-172.12\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$-174.60\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$+172.12\\text{ kJ mol}^{-1}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $\\text{C}_2\\text{H}_2\\text{(g)} + \\text{H}_2\\text{(g)} \\rightarrow \\text{C}_2\\text{H}_4\\text{(g)}$, $\\Delta n_g = 1 - (1 + 1) = -1$. Using $\\Delta E = \\Delta H - (\\Delta n_g)RT$ at $T = 298\\text{ K}$: $\\Delta E = -174.6 - (-1)(8.314 \\times 10^{-3})(298) = -174.6 + 2.48 = -172.12\\text{ kJ mol}^{-1}$."
+  },
+  {
+    "id": "hess-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Using the equations:\\n(i) $2\\text{Fe(s)} + \\frac{3}{2}\\text{O}_2\\text{(g)} \\rightarrow \\text{Fe}_2\\text{O}_3\\text{(s)}$ ($\\Delta H^\\circ = -822.2\\text{ kJ mol}^{-1}$)\\n(ii) $2\\text{FeO(s)} + \\frac{1}{2}\\text{O}_2\\text{(g)} \\rightarrow \\text{Fe}_2\\text{O}_3\\text{(s)}$ ($\\Delta H^\\circ = -284.2\\text{ kJ mol}^{-1}$)\\n(iii) $\\text{H}_2\\text{(g)} + \\frac{1}{2}\\text{O}_2\\text{(g)} \\rightarrow \\text{H}_2\\text{O(l)}$ ($\\Delta H^\\circ = -286.0\\text{ kJ mol}^{-1}$)\\n(iv) $\\text{Fe(s)} + 2\\text{H}^+\\text{(aq)} \\rightarrow \\text{Fe}^{2+}\\text{(aq)} + \\text{H}_2\\text{(g)}$ ($\\Delta H^\\circ = -284.1\\text{ kJ mol}^{-1}$)\\nWhat is $\\Delta H^\\circ$ for $\\text{FeO(s)} + 2\\text{H}^+\\text{(aq)} \\rightarrow \\text{H}_2\\text{O(l)} + \\text{Fe}^{2+}\\text{(aq)}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-570.1\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$-301.1\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$-32.1\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$+301.1\\text{ kJ mol}^{-1}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Combining $\\text{Eq. (iii)} + \\text{Eq. (iv)} - \\frac{1}{2}\\text{Eq. (i)} + \\frac{1}{2}\\text{Eq. (ii)}$ yields the target equation. Thus, $\\Delta H^\\circ = (-286.0) + (-284.1) - \\frac{1}{2}(-822.2) + \\frac{1}{2}(-284.2) = -286.0 - 284.1 + 411.1 - 142.1 = -301.1\\text{ kJ mol}^{-1}$."
+  },
+  {
+    "id": "hess-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "At $298\\text{ K}$, the combustion of $\\text{B}_2\\text{H}_6\\text{(g)}$ according to $\\text{B}_2\\text{H}_6\\text{(g)} + 3\\text{O}_2\\text{(g)} \\rightarrow \\text{B}_2\\text{O}_3\\text{(s)} + 3\\text{H}_2\\text{O(g)}$ has $\\Delta H^\\circ = -1941\\text{ kJ mol}^{-1}$. Given $\\Delta_f H^\\circ(\\text{B}_2\\text{O}_3, \\text{s}) = -2368\\text{ kJ mol}^{-1}$ and $\\Delta_f H^\\circ(\\text{H}_2\\text{O}, \\text{g}) = -241.8\\text{ kJ mol}^{-1}$, what is $\\Delta_f H^\\circ(\\text{B}_2\\text{H}_6, \\text{g})$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-1152.4\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$+1152.4\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$-668.4\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$-3093.4\\text{ kJ mol}^{-1}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $\\Delta_r H^\\circ = \\sum \\Delta_f H^\\circ(\\text{products}) - \\sum \\Delta_f H^\\circ(\\text{reactants})$ and $\\Delta_f H^\\circ(\\text{O}_2, \\text{g}) = 0$: $-1941 = [(-2368) + 3(-241.8)] - \\Delta_f H^\\circ(\\text{B}_2\\text{H}_6, \\text{g}) = -3093.4 - \\Delta_f H^\\circ(\\text{B}_2\\text{H}_6, \\text{g})$. Solving gives $\\Delta_f H^\\circ(\\text{B}_2\\text{H}_6, \\text{g}) = -3093.4 + 1941 = -1152.4\\text{ kJ mol}^{-1}$."
+  }
+]

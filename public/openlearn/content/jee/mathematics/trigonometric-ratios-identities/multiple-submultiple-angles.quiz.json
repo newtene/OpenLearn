@@ -1,0 +1,158 @@
+[
+  {
+    "id": "msa-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the exact value of $-6\\sin 40^\\circ + 8\\sin^3 40^\\circ$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-\\sqrt{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sqrt{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\frac{\\sqrt{3}}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$-1$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Factor out $-2$: $-6\\sin 40^\\circ + 8\\sin^3 40^\\circ = -2(3\\sin 40^\\circ - 4\\sin^3 40^\\circ) = -2\\sin(3 \\times 40^\\circ) = -2\\sin 120^\\circ = -2 \\times \\frac{\\sqrt{3}}{2} = -\\sqrt{3}$."
+  },
+  {
+    "id": "msa-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following equals $\\cos^2 48^\\circ - \\sin^2 12^\\circ$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\sqrt{5}-1}{8}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\sqrt{5}+1}{8}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\sqrt{5}+1}{4}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\sqrt{3}+1}{4}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $\\cos^2 A - \\sin^2 B = \\cos(A+B)\\cos(A-B)$: $\\cos^2 48^\\circ - \\sin^2 12^\\circ = \\cos 60^\\circ \\cos 36^\\circ = \\frac{1}{2} \\times \\frac{\\sqrt{5}+1}{4} = \\frac{\\sqrt{5}+1}{8}$."
+  },
+  {
+    "id": "msa-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For $\\sin\\theta \\neq 0$, the expression $\\frac{3\\cos\\theta + \\cos 3\\theta}{3\\sin\\theta - \\sin 3\\theta}$ simplifies to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1 + \\cot^2\\theta$"
+      },
+      {
+        "id": "B",
+        "text": "$\\cot^4\\theta$"
+      },
+      {
+        "id": "C",
+        "text": "$\\cot^3\\theta$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\cot\\theta$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Substitute $\\cos 3\\theta = 4\\cos^3\\theta - 3\\cos\\theta$ and $\\sin 3\\theta = 3\\sin\\theta - 4\\sin^3\\theta$: $$\\frac{3\\cos\\theta + (4\\cos^3\\theta - 3\\cos\\theta)}{3\\sin\\theta - (3\\sin\\theta - 4\\sin^3\\theta)} = \\frac{4\\cos^3\\theta}{4\\sin^3\\theta} = \\cot^3\\theta$$."
+  },
+  {
+    "id": "msa-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the value of $\\sin 67\\frac{1}{2}^\\circ + \\cos 67\\frac{1}{2}^\\circ$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2}\\sqrt{4 + 2\\sqrt{2}}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{2}\\sqrt{4 - 2\\sqrt{2}}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{4}\\sqrt{4 + 2\\sqrt{2}}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{4}\\sqrt{4 - 2\\sqrt{2}}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Squaring gives $(\\sin 67.5^\\circ + \\cos 67.5^\\circ)^2 = 1 + \\sin 135^\\circ = 1 + \\frac{1}{\\sqrt{2}} = \\frac{4 + 2\\sqrt{2}}{4}$. Since $67.5^\\circ$ is in Quadrant I, both sine and cosine are positive, so the sum is $\\frac{1}{2}\\sqrt{4 + 2\\sqrt{2}}$."
+  },
+  {
+    "id": "msa-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the value of $\\sin 78^\\circ - \\sin 66^\\circ - \\sin 42^\\circ + \\sin 6^\\circ$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\frac{1}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\sqrt{5}-1}{4}$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Group as $(\\sin 78^\\circ - \\sin 42^\\circ) - (\\sin 66^\\circ - \\sin 6^\\circ) = 2\\cos 60^\\circ \\sin 18^\\circ - 2\\cos 36^\\circ \\sin 30^\\circ = \\sin 18^\\circ - \\cos 36^\\circ = \\frac{\\sqrt{5}-1}{4} - \\frac{\\sqrt{5}+1}{4} = -\\frac{1}{2}$."
+  },
+  {
+    "id": "msa-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the exact value of $(4\\cos^2 9^\\circ - 3)(4\\cos^2 27^\\circ - 3)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\cot 9^\\circ$"
+      },
+      {
+        "id": "B",
+        "text": "$\\tan 27^\\circ$"
+      },
+      {
+        "id": "C",
+        "text": "$\\tan 9^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "$1$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Multiply numerator and denominator by $\\cos 9^\\circ \\cos 27^\\circ$: $$\\frac{(4\\cos^3 9^\\circ - 3\\cos 9^\\circ)(4\\cos^3 27^\\circ - 3\\cos 27^\\circ)}{\\cos 9^\\circ \\cos 27^\\circ} = \\frac{\\cos 27^\\circ}{\\cos 9^\\circ} \\cdot \\frac{\\cos 81^\\circ}{\\cos 27^\\circ} = \\frac{\\sin 9^\\circ}{\\cos 9^\\circ} = \\tan 9^\\circ$$."
+  }
+]

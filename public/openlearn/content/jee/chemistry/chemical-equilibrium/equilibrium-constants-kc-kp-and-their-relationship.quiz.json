@@ -1,0 +1,158 @@
+[
+  {
+    "id": "kckp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following equilibria has dimensionless $K_C$ and $K_P$ (no units)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$N_2O_4(g) \\rightleftharpoons 2NO_2(g)$"
+      },
+      {
+        "id": "B",
+        "text": "$CaCO_3(s) \\rightleftharpoons CaO(s) + CO_2(g)$"
+      },
+      {
+        "id": "C",
+        "text": "$H_2(g) + I_2(g) \\rightleftharpoons 2HI(g)$"
+      },
+      {
+        "id": "D",
+        "text": "$N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For $H_2(g) + I_2(g) \\rightleftharpoons 2HI(g)$, $\\Delta n_g = 2 - (1 + 1) = 0$. Since the units of $K_C$ and $K_P$ are $\\text{M}^{\\Delta n_g}$ and $\\text{atm}^{\\Delta n_g}$, both constants have no units when $\\Delta n_g = 0$."
+  },
+  {
+    "id": "kckp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the units of $K_C$ and $K_P$ (with concentration in $\\text{mol/L}$ and pressure in $\\text{atm}$) for $CaCO_3(s) \\rightleftharpoons CaO(s) + CO_2(g)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$K_C$: $\\text{mol/L}$, $K_P$: $\\text{atm}$"
+      },
+      {
+        "id": "B",
+        "text": "$K_C$: $(\\text{mol/L})^2$, $K_P$: $\\text{atm}^2$"
+      },
+      {
+        "id": "C",
+        "text": "$K_C$: unitless, $K_P$: unitless"
+      },
+      {
+        "id": "D",
+        "text": "$K_C$: $(\\text{mol/L})^{-1}$, $K_P$: $\\text{atm}^{-1}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Pure solids $CaCO_3(s)$ and $CaO(s)$ are omitted from the equilibrium expressions, so $K_C = [CO_2]$ and $K_P = P_{CO_2}$. Since $\\Delta n_g = 1 - 0 = 1$, $K_C$ has units of $\\text{mol/L}$ and $K_P$ has units of $\\text{atm}$."
+  },
+  {
+    "id": "kckp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "At $25^\\circ\\text{C}$ ($298\\text{ K}$), for which of the following reactions is $K_P > K_C$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$H_2(g) + I_2(g) \\rightleftharpoons 2HI(g)$"
+      },
+      {
+        "id": "B",
+        "text": "$N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)$"
+      },
+      {
+        "id": "C",
+        "text": "$H_2(g) + I_2(s) \\rightleftharpoons 2HI(g)$"
+      },
+      {
+        "id": "D",
+        "text": "$2NO(g) \\rightleftharpoons N_2(g) + O_2(g)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "At $298\\text{ K}$, $RT = 0.0821 \\times 298 > 1$, so $K_P > K_C$ when $\\Delta n_g > 0$. For $H_2(g) + I_2(s) \\rightleftharpoons 2HI(g)$, solid $I_2$ is excluded, giving $\\Delta n_g = 2 - 1 = +1 > 0$. The other choices have $\\Delta n_g \\le 0$."
+  },
+  {
+    "id": "kckp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For $PCl_5(g) \\rightleftharpoons PCl_3(g) + Cl_2(g)$, which statement comparing $K_P$ and $K_C$ is strictly true across all temperatures?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$K_P > K_C$ at all temperatures"
+      },
+      {
+        "id": "B",
+        "text": "$K_P < K_C$ at all temperatures"
+      },
+      {
+        "id": "C",
+        "text": "$K_P = K_C$ at all temperatures"
+      },
+      {
+        "id": "D",
+        "text": "Any of $K_P > K_C$, $K_P = K_C$, or $K_P < K_C$ is possible depending on temperature"
+      }
+    ],
+    "answer": "D",
+    "solution": "Since $\\Delta n_g = 2 - 1 = 1$, $K_P = K_C(RT)$. When $T = 1/R \\approx 12.2\\text{ K}$, $RT = 1$ and $K_P = K_C$. For $T > 12.2\\text{ K}$, $K_P > K_C$; for $T < 12.2\\text{ K}$, $K_P < K_C$."
+  },
+  {
+    "id": "kckp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For the equilibrium $C(s) + O_2(g) \\rightleftharpoons CO_2(g)$, the mixture at equilibrium contains $5\\text{ mol}$ of $O_2$ and $10\\text{ mol}$ of $CO_2$. What are the values of $K_P$ and $K_C$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$K_P = 2$, $K_C = 2$"
+      },
+      {
+        "id": "B",
+        "text": "$K_P = 2$, $K_C = 2/(RT)$"
+      },
+      {
+        "id": "C",
+        "text": "$K_P = 0.5$, $K_C = 0.5$"
+      },
+      {
+        "id": "D",
+        "text": "$K_P = 2 P_T$, $K_C = 2 P_T$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Total gaseous moles $n_T = 5 + 10 = 15$. Thus $P_{CO_2} = (10/15)P_T$ and $P_{O_2} = (5/15)P_T$, so $K_P = P_{CO_2}/P_{O_2} = 2$. Because $\\Delta n_g = 1 - 1 = 0$, $K_C = K_P/(RT)^0 = 2$."
+  },
+  {
+    "id": "kckp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For a gaseous reaction, $K_P = 0.4\\text{ atm}^3$ at $27^\\circ\\text{C}$. What is the value of $K_C$ (use $R = 0.0821\\text{ L atm mol}^{-1}\\text{ K}^{-1}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.62 \\times 10^{-2}\\text{ M}^3$"
+      },
+      {
+        "id": "B",
+        "text": "$2.68 \\times 10^{-5}\\text{ M}^3$"
+      },
+      {
+        "id": "C",
+        "text": "$5.98 \\times 10^{3}\\text{ M}^3$"
+      },
+      {
+        "id": "D",
+        "text": "$6.60 \\times 10^{-4}\\text{ M}^3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "From the unit $\\text{atm}^3$, $\\Delta n_g = 3$. At $T = 27 + 273 = 300\\text{ K}$, $RT = 0.0821 \\times 300 = 24.63$. Thus $K_C = K_P / (RT)^3 = 0.4 / (24.63)^3 \\approx 2.68 \\times 10^{-5}\\text{ M}^3$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "col-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why are external non-impulsive forces such as gravity neglected during a collision?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gravity disappears whenever two objects touch each other."
+      },
+      {
+        "id": "B",
+        "text": "The collision duration $\\Delta t$ is negligible, so the average impulsive force is much larger than gravity."
+      },
+      {
+        "id": "C",
+        "text": "Gravity always acts along the common tangent, not the line of impact."
+      },
+      {
+        "id": "D",
+        "text": "Non-impulsive forces only act after the reformation phase ends."
+      }
+    ],
+    "answer": "B",
+    "solution": "During a collision, the duration $\\Delta t$ is negligible compared to normal observation times, and the average impulsive force responsible for the collision is much larger than external non-impulsive forces like gravity, so gravity's effect during $\\Delta t$ is neglected."
+  },
+  {
+    "id": "col-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following factors determines the value of the coefficient of restitution $e$ for two colliding bodies?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The masses of the colliding bodies only"
+      },
+      {
+        "id": "B",
+        "text": "The shapes and radii of the colliding bodies"
+      },
+      {
+        "id": "C",
+        "text": "The pair of materials of the colliding bodies"
+      },
+      {
+        "id": "D",
+        "text": "The initial relative velocity of approach"
+      }
+    ],
+    "answer": "C",
+    "solution": "The coefficient of restitution $e$ is independent of the shape and mass of the objects and is a constant for a given pair of colliding materials."
+  },
+  {
+    "id": "col-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A block of mass $m_1 = 2\\text{ kg}$ moving at $6\\text{ m/s}$ collides head-on with a block of mass $m_2 = 4\\text{ kg}$ moving at $3\\text{ m/s}$ in the same direction. If the coefficient of restitution is $e = 0.5$, what is the magnitude of the impulse of reformation $J_R$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\text{ N s}$"
+      },
+      {
+        "id": "B",
+        "text": "$4\\text{ N s}$"
+      },
+      {
+        "id": "C",
+        "text": "$6\\text{ N s}$"
+      },
+      {
+        "id": "D",
+        "text": "$8\\text{ N s}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The common velocity at maximum deformation is $$v = \\frac{m_1 u_1 + m_2 u_2}{m_1 + m_2} = \\frac{2(6) + 4(3)}{2 + 4} = 4\\text{ m/s}.$$ The impulse of deformation is $J_D = m_1(u_1 - v) = 2(6 - 4) = 4\\text{ N s}$. Therefore, the impulse of reformation is $J_R = e J_D = 0.5 \\times 4 = 2\\text{ N s}$."
+  },
+  {
+    "id": "col-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A smooth ball hits a horizontal floor with a speed of $10\\text{ m/s}$ at an angle of $60^\\circ$ with the normal to the floor. If the coefficient of restitution is $e = 0.5$, what is the component of the ball's velocity along the normal (line of impact) just after the collision?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2.5\\text{ m/s}$"
+      },
+      {
+        "id": "B",
+        "text": "$5.0\\text{ m/s}$"
+      },
+      {
+        "id": "C",
+        "text": "$5\\sqrt{3}\\text{ m/s}$"
+      },
+      {
+        "id": "D",
+        "text": "$2.5\\sqrt{3}\\text{ m/s}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The component of the initial velocity along the common normal (line of impact) is $u_n = u\\cos 60^\\circ = 10 \\times 0.5 = 5\\text{ m/s}$. Since the floor is stationary, the normal component after collision is $v_n = e u_n = 0.5 \\times 5 = 2.5\\text{ m/s}$."
+  },
+  {
+    "id": "col-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A particle $B$ collides with a moving rod at point $C$. Along the line of impact (taken as the $+x$-axis), particle $B$ and point $C$ have velocities $u_{1x} = 8\\text{ m/s}$ and $u_{2x} = 2\\text{ m/s}$ just before collision. Just after collision, their velocity components along the line of impact are $v_{1x} = -1\\text{ m/s}$ and $v_{2x} = 3.5\\text{ m/s}$. What is the coefficient of restitution $e$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.45$"
+      },
+      {
+        "id": "B",
+        "text": "$0.60$"
+      },
+      {
+        "id": "C",
+        "text": "$0.75$"
+      },
+      {
+        "id": "D",
+        "text": "$0.90$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Resolving the velocities of the points of contact ($B$ and $C$) along the line of impact, $$e = \\frac{v_{2x} - v_{1x}}{u_{1x} - u_{2x}} = \\frac{3.5 - (-1)}{8 - 2} = \\frac{4.5}{6} = 0.75.$$"
+  },
+  {
+    "id": "col-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A sphere undergoes an oblique collision with a rough horizontal surface, with coefficient of restitution $e = 1$. How does the final kinetic energy $k_f$ of the sphere compare to its initial kinetic energy $k_i$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$k_f = k_i$ because $e = 1$ always means no energy is lost."
+      },
+      {
+        "id": "B",
+        "text": "$k_f < k_i$ because friction on the rough surface acts as an impulsive force during impact."
+      },
+      {
+        "id": "C",
+        "text": "$k_f > k_i$ because impulsive friction adds rotational kinetic energy."
+      },
+      {
+        "id": "D",
+        "text": "$k_f = k_i$ only if the angle of incidence is greater than $45^\\circ$."
+      }
+    ],
+    "answer": "B",
+    "solution": "Even when $e = 1$ along the line of impact, the presence of a rough surface means friction is impulsive during the collision and dissipates energy, resulting in $k_f < k_i$."
+  }
+]

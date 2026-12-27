@@ -1,0 +1,158 @@
+[
+  {
+    "id": "emp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to energy band theory, the valence band and conduction band in a solid are formed respectively by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Antibonding molecular orbitals and bonding molecular orbitals"
+      },
+      {
+        "id": "B",
+        "text": "Bonding molecular orbitals and antibonding molecular orbitals"
+      },
+      {
+        "id": "C",
+        "text": "Inner core orbitals and nuclear spin states"
+      },
+      {
+        "id": "D",
+        "text": "Paired electrons and unpaired protons"
+      }
+    ],
+    "answer": "B",
+    "solution": "When a large number of outermost atomic orbitals superimpose in a solid, the bonding molecular orbitals together form the lower-energy valence band, while the antibonding molecular orbitals form the higher-energy conduction band."
+  },
+  {
+    "id": "emp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is the correct value of one Bohr magneton ($\\mu_B$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$9.27 \\times 10^{-24}\\ \\text{A m}^2$"
+      },
+      {
+        "id": "B",
+        "text": "$9.27 \\times 10^{-20}\\ \\text{A m}^2$"
+      },
+      {
+        "id": "C",
+        "text": "$6.023 \\times 10^{23}\\ \\text{A m}^2$"
+      },
+      {
+        "id": "D",
+        "text": "$1.60 \\times 10^{-19}\\ \\text{A m}^2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The magnetic moment of an electron arising from its orbital and spin motions is measured in Bohr magnetons ($\\mu_B$), where $\\mu_B = 9.27 \\times 10^{-24}\\ \\text{A m}^2$."
+  },
+  {
+    "id": "emp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When silicon is doped with arsenic ($\\text{As}$), which statement accurately describes the resulting material?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It forms a $p$-type semiconductor because $\\text{As}$ has 3 valence electrons."
+      },
+      {
+        "id": "B",
+        "text": "It forms an $n$-type semiconductor because 4 of the 5 valence electrons of $\\text{As}$ form covalent bonds and the 5th becomes delocalised."
+      },
+      {
+        "id": "C",
+        "text": "It becomes an insulator because $\\text{As}$ widens the forbidden energy gap."
+      },
+      {
+        "id": "D",
+        "text": "It forms a $p$-type semiconductor with positively charged electron holes."
+      }
+    ],
+    "answer": "B",
+    "solution": "Silicon (Group 14) has 4 valence electrons. Arsenic (Group 15) has 5 valence electrons; 4 form covalent bonds with neighboring $\\text{Si}$ atoms, and the 5th extra electron becomes delocalised, producing an $n$-type semiconductor."
+  },
+  {
+    "id": "emp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How does an increase in temperature affect the electrical conductance of metallic conductors, insulators, and intrinsic semiconductors, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increases, no effect, decreases"
+      },
+      {
+        "id": "B",
+        "text": "Decreases, no effect, increases"
+      },
+      {
+        "id": "C",
+        "text": "Decreases, increases, increases"
+      },
+      {
+        "id": "D",
+        "text": "No effect, no effect, increases"
+      }
+    ],
+    "answer": "B",
+    "solution": "With rising temperature, the conductance of conductors decreases, insulators show no effect on conduction, and semiconductors show an increase in conductance because more electrons jump across the small band gap into the conduction band."
+  },
+  {
+    "id": "emp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which set of substances correctly pairs a diamagnetic, a ferromagnetic, and an antiferromagnetic solid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{O}_2$, $\\text{Fe}_3\\text{O}_4$, $\\text{MnO}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{NaCl}$, $\\text{CrO}_2$, $\\text{MnO}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{C}_6\\text{H}_6$, $\\text{MnO}$, $\\text{Gd}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Cu}^{2+}$, $\\text{Ni}$, $\\text{MgFe}_2\\text{O}_4$"
+      }
+    ],
+    "answer": "B",
+    "solution": "$\\text{NaCl}$ has all electrons paired and is diamagnetic; $\\text{CrO}_2$ is ferromagnetic (strongly attracted and permanently magnetised); and $\\text{MnO}$ is antiferromagnetic (domains are oppositely oriented in equal pairs, giving zero net moment)."
+  },
+  {
+    "id": "emp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why does $\\text{Fe}_3\\text{O}_4$ (magnetite) exhibit a smaller net magnetic moment than $\\text{Fe}$ and lose its ferrimagnetism upon heating?",
+    "options": [
+      {
+        "id": "A",
+        "text": "All electrons in $\\text{Fe}_3\\text{O}_4$ are paired, and heating creates electron holes."
+      },
+      {
+        "id": "B",
+        "text": "Its domains are aligned in parallel and antiparallel directions in equal numbers, and heating turns it diamagnetic."
+      },
+      {
+        "id": "C",
+        "text": "Its domains are aligned in parallel and antiparallel directions in unequal numbers, and heating disrupts domain ordering to make it paramagnetic."
+      },
+      {
+        "id": "D",
+        "text": "Its valence band overlaps with its conduction band, and heating decreases its conductance."
+      }
+    ],
+    "answer": "C",
+    "solution": "Ferrimagnetic substances such as $\\text{Fe}_3\\text{O}_4$ have domain magnetic moments aligned in parallel and antiparallel directions in unequal numbers, leaving a small net magnetic moment. On heating, they lose ferrimagnetism and become paramagnetic."
+  }
+]

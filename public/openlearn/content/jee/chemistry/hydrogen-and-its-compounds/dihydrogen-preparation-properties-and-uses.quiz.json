@@ -1,0 +1,158 @@
+[
+  {
+    "id": "dih-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following metals does NOT liberate $\\text{H}_2$ gas when treated with dilute $\\text{H}_2\\text{SO}_4$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Zn}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Fe}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Cu}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Mg}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Only metals placed above hydrogen in the electrochemical series liberate $\\text{H}_2$ from dilute acids. Copper ($\\text{Cu}$) lies below hydrogen in the electrochemical series, so $\\text{Cu} + \\text{H}_2\\text{SO}_4 \\rightarrow \\text{No reaction}$."
+  },
+  {
+    "id": "dih-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the laboratory preparation of dihydrogen, impure granulated zinc is preferred over pure zinc because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pure zinc does not react with dilute $\\text{H}_2\\text{SO}_4$ at all"
+      },
+      {
+        "id": "B",
+        "text": "The rate of reaction with pure zinc is very slow"
+      },
+      {
+        "id": "C",
+        "text": "Pure zinc forms an insoluble coating of $\\text{ZnSO}_4$"
+      },
+      {
+        "id": "D",
+        "text": "Impure zinc produces $\\text{H}_2$ without needing any acid"
+      }
+    ],
+    "answer": "B",
+    "solution": "Impure granulated zinc reacts readily with dilute $\\text{H}_2\\text{SO}_4$ to produce $\\text{H}_2$ gas, whereas the rate of reaction with pure zinc is very slow."
+  },
+  {
+    "id": "dih-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When silicon ($\\text{Si}$) and aluminium ($\\text{Al}$) are separately boiled with aqueous $\\text{NaOH}$, the respective sodium salts formed are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Na}_2\\text{SiO}_3$ and $\\text{NaAlO}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{NaSiO}_2$ and $\\text{Na}_2\\text{AlO}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Na}_2\\text{SiO}_3$ and $\\text{Na}_3\\text{AlO}_3$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Na}_4\\text{SiO}_4$ and $\\text{NaAlO}_2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The balanced equations with boiling $\\text{NaOH}$ are $\\text{Si} + 2\\text{NaOH} + \\text{H}_2\\text{O} \\rightarrow \\text{Na}_2\\text{SiO}_3 + 2\\text{H}_2\\uparrow$ (sodium silicate) and $2\\text{Al} + 2\\text{NaOH} + 2\\text{H}_2\\text{O} \\rightarrow 2\\text{NaAlO}_2 + 3\\text{H}_2\\uparrow$ (sodium meta-aluminate)."
+  },
+  {
+    "id": "dih-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the Bosch process, $\\text{CO}_2$ formed during the water-gas shift reaction at $673\\text{ K}$ is removed by scrubbing with:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Concentrated $\\text{H}_2\\text{SO}_4$"
+      },
+      {
+        "id": "B",
+        "text": "Sodium arsenite solution"
+      },
+      {
+        "id": "C",
+        "text": "Anhydrous $\\text{CaCl}_2$"
+      },
+      {
+        "id": "D",
+        "text": "Ammoniacal $\\text{CuCl}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the Bosch process, after converting $\\text{CO}$ of syngas with steam at $673\\text{ K}$ over an iron chromate catalyst into $\\text{CO}_2$ and $\\text{H}_2$, the $\\text{CO}_2$ is removed by scrubbing with sodium arsenite solution."
+  },
+  {
+    "id": "dih-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Consider the two industrial reactions at $1270\\text{ K}$ over a $\\text{Ni}$ catalyst: (I) $1\\text{ mol}$ of $\\text{C}_2\\text{H}_2$ with steam, and (II) $1\\text{ mol}$ of $\\text{C}_2\\text{H}_6$ with steam. The difference in moles of $\\text{H}_2$ produced between (II) and (I) is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1\\text{ mol}$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\text{ mol}$"
+      },
+      {
+        "id": "C",
+        "text": "$3\\text{ mol}$"
+      },
+      {
+        "id": "D",
+        "text": "$4\\text{ mol}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $\\text{C}_n\\text{H}_{2n-2}$ ($\\text{C}_2\\text{H}_2$, $n=2$), the equation is $\\text{C}_n\\text{H}_{2n-2} + n\\text{H}_2\\text{O} \\rightarrow n\\text{CO} + (2n-1)\\text{H}_2$, giving $2(2)-1 = 3\\text{ mol}$ of $\\text{H}_2$. For natural gas alkane $\\text{C}_n\\text{H}_{2n+2}$ ($\\text{C}_2\\text{H}_6$, $n=2$), the equation is $\\text{C}_n\\text{H}_{2n+2} + n\\text{H}_2\\text{O} \\rightarrow n\\text{CO} + (2n+1)\\text{H}_2$, giving $2(2)+1 = 5\\text{ mol}$ of $\\text{H}_2$. The difference is $5 - 3 = 2\\text{ mol}$."
+  },
+  {
+    "id": "dih-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly describes Lane's process and the industrial share of dihydrogen production?",
+    "options": [
+      {
+        "id": "A",
+        "text": "In Lane's process, $\\text{Fe}_3\\text{O}_4$ is reduced back to $\\text{Fe}$ using water gas; petrochemicals account for $\\sim 77\\%$ of industrial $\\text{H}_2$"
+      },
+      {
+        "id": "B",
+        "text": "In Lane's process, $\\text{Fe}_2\\text{O}_3$ is formed at $673\\text{ K}$; coal accounts for $\\sim 77\\%$ of industrial $\\text{H}_2$"
+      },
+      {
+        "id": "C",
+        "text": "In Lane's process, $\\text{Fe}$ is regenerated using pure $\\text{O}_2$; electrolysis accounts for $18\\%$ of industrial $\\text{H}_2$"
+      },
+      {
+        "id": "D",
+        "text": "In Lane's process, steam reacts with $\\text{Fe}$ at $1270\\text{ K}$ to form $\\text{FeO}$; petrochemicals account for $18\\%$ of industrial $\\text{H}_2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In Lane's process, steam reacts with hot iron at $1023\\text{--}1073\\text{ K}$ to form $\\text{Fe}_3\\text{O}_4 + 4\\text{H}_2$, and $\\text{Fe}$ is continuously regenerated by reducing $\\text{Fe}_3\\text{O}_4$ with water gas ($\\text{CO} + \\text{H}_2$). Globally, $\\sim 77\\%$ of industrial $\\text{H}_2$ comes from petrochemicals, $18\\%$ from coal, $4\\%$ from electrolysis, and $1\\%$ from other sources."
+  }
+]

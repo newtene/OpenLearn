@@ -1,0 +1,158 @@
+[
+  {
+    "id": "rec-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are receptors in the context of the body's communication system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Proteins vital for the communication system in the body"
+      },
+      {
+        "id": "B",
+        "text": "Carbohydrates that store energy inside neurons"
+      },
+      {
+        "id": "C",
+        "text": "Lipids that carry messages directly into the cell nucleus"
+      },
+      {
+        "id": "D",
+        "text": "Inorganic salts that neutralize stomach acid"
+      }
+    ],
+    "answer": "A",
+    "solution": "Receptors are defined as proteins that are vital for the communication system in the body."
+  },
+  {
+    "id": "rec-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why does a receptor show selectivity for one chemical messenger over another?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because the messenger permanently destroys all other receptors"
+      },
+      {
+        "id": "B",
+        "text": "Because receptor binding sites have different shape, structure, and amino acid composition"
+      },
+      {
+        "id": "C",
+        "text": "Because chemical messengers only bind at temperatures above $40^\\circ\\text{C}$"
+      },
+      {
+        "id": "D",
+        "text": "Because receptors actively pump messengers into the cytoplasm"
+      }
+    ],
+    "answer": "B",
+    "solution": "Receptors show selectivity for one chemical messenger over another because their binding sites have different shape, structure, and amino acid composition."
+  },
+  {
+    "id": "rec-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "During message transfer between two neurons or from a neuron to a muscle, what happens when a chemical messenger binds to a receptor?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The messenger enters the cell through the receptor and reacts with DNA"
+      },
+      {
+        "id": "B",
+        "text": "The receptor breaks down permanently and a new receptor must be synthesized"
+      },
+      {
+        "id": "C",
+        "text": "The shape of the receptor site changes, transferring the message into the cell without the messenger entering the cell"
+      },
+      {
+        "id": "D",
+        "text": "The receptor detaches from the cell membrane and carries the messenger to another neuron"
+      }
+    ],
+    "answer": "C",
+    "solution": "To accommodate a chemical messenger, the shape of the receptor site changes, which brings about the transfer of the message into the cell without the chemical messenger entering the cell. After removal of the messenger, the receptor regains its original structure."
+  },
+  {
+    "id": "rec-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement correctly distinguishes an antagonist from an agonist?",
+    "options": [
+      {
+        "id": "A",
+        "text": "An antagonist mimics the natural messenger; an agonist blocks the receptor site"
+      },
+      {
+        "id": "B",
+        "text": "An antagonist binds to the receptor site and inhibits its natural function; an agonist mimics the natural messenger by switching on the receptor"
+      },
+      {
+        "id": "C",
+        "text": "An antagonist enters the cell; an agonist remains outside the cell"
+      },
+      {
+        "id": "D",
+        "text": "An antagonist is used when the natural messenger is lacking; an agonist is used when blocking of a message is required"
+      }
+    ],
+    "answer": "B",
+    "solution": "Antagonists are drugs that bind to the receptor site and inhibit its natural function (useful when blocking of a message is required). Agonists are drugs that mimic the natural messenger by switching on the receptor (useful when there is a lack of the natural chemical messenger)."
+  },
+  {
+    "id": "rec-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Cimetidine (Tegamet) reduces stomach acidity by preventing histamine from interacting with receptors in the stomach wall. Based on its mechanism, cimetidine acts as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "An agonist, because it mimics histamine at the stomach wall receptor"
+      },
+      {
+        "id": "B",
+        "text": "An antagonist, because it binds to the receptor site and inhibits histamine's natural function"
+      },
+      {
+        "id": "C",
+        "text": "An enzyme that degrades histamine inside the stomach lumen"
+      },
+      {
+        "id": "D",
+        "text": "A chemical messenger that enters parietal cells to neutralize $\\text{HCl}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Cimetidine prevents the interaction of histamine with receptors present in the stomach wall, blocking the signal that stimulates pepsin and hydrochloric acid release. Blocking a receptor's natural function is the defining action of an antagonist."
+  },
+  {
+    "id": "rec-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why do antiallergic antihistamines such as brompheniramine (Dimetapp) and terfenadine (Seldane) NOT reduce acid secretion in the stomach?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are agonists that stimulate stomach acid secretion instead"
+      },
+      {
+        "id": "B",
+        "text": "They are degraded by stomach acid before reaching any receptor"
+      },
+      {
+        "id": "C",
+        "text": "Antiallergic and antacid drugs work on different receptors"
+      },
+      {
+        "id": "D",
+        "text": "Histamine does not bind to any receptors in the stomach wall"
+      }
+    ],
+    "answer": "C",
+    "solution": "Antiallergic antihistamines and antacid drugs (like cimetidine and ranitidine) work on different receptors, so antiallergic antihistamines do not affect acid secretion in the stomach."
+  }
+]

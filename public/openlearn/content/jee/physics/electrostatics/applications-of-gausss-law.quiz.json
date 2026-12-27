@@ -1,0 +1,158 @@
+[
+  {
+    "id": "agl-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A uniformly charged thin spherical shell of radius $R$ carries a total charge $Q$. What is the magnitude of the electric field at a point inside the shell at a distance $r = \\frac{R}{2}$ from its center?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{kQ}{2R^2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{kQ}{4R^2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{4kQ}{R^2}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For a uniformly charged spherical shell, all charge resides on the surface at radius $R$. A concentric spherical Gaussian surface of radius $r = \\frac{R}{2} < R$ encloses zero charge ($q_{\\text{in}} = 0$). By Gauss's law, $E(4\\pi r^2) = \\frac{q_{\\text{in}}}{\\varepsilon_0} = 0$, so $E = 0$."
+  },
+  {
+    "id": "agl-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "An infinitely long straight wire has a uniform linear charge density $\\lambda$. Using a coaxial cylindrical Gaussian surface of radius $r$, what is the electric field magnitude at a perpendicular distance $r$ from the wire?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\lambda}{4\\pi\\varepsilon_0 r^2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\lambda}{2\\pi\\varepsilon_0 r}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\lambda}{\\pi\\varepsilon_0 r}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\lambda}{2\\varepsilon_0}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For a coaxial cylindrical Gaussian surface of radius $r$ and length $\\ell$, the flux through the two flat end caps is zero because $\\vec{E}$ is radial. The flux through the curved surface is $E(2\\pi r\\ell)$ and the enclosed charge is $q_{\\text{in}} = \\lambda\\ell$. By Gauss's law, $E(2\\pi r\\ell) = \\frac{\\lambda\\ell}{\\varepsilon_0}$, giving $E = \\frac{\\lambda}{2\\pi\\varepsilon_0 r}$."
+  },
+  {
+    "id": "agl-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two concentric uniformly charged spherical shells of radii $R_1$ and $R_2$ ($R_2 > R_1$) carry total charges $+2Q$ and $-3Q$, respectively. What is the electric field at a distance $r$ from the center such that $R_1 < r < R_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{kQ}{r^2}$ radially inward"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2kQ}{r^2}$ radially outward"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{5kQ}{r^2}$ radially outward"
+      }
+    ],
+    "answer": "C",
+    "solution": "A concentric spherical Gaussian surface of radius $r$ with $R_1 < r < R_2$ encloses only the inner shell of charge $Q_1 = +2Q$. The outer shell of charge $-3Q$ lies outside the Gaussian surface and produces zero field in its interior. Therefore, $E = \\frac{kQ_1}{r^2} = \\frac{2kQ}{r^2}$ radially outward."
+  },
+  {
+    "id": "agl-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A uniformly charged thin spherical shell of radius $R$ and total charge $+Q$ has a point charge $-q$ placed at its center $C$. What is the force $F$ on the central charge $-q$ and the magnitude of the electric field $E_A$ at an interior point $A$ at distance $r < R$ from $C$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$F = 0$, $E_A = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$F = \\frac{kQq}{R^2}$, $E_A = \\frac{kq}{r^2}$"
+      },
+      {
+        "id": "C",
+        "text": "$F = 0$, $E_A = \\frac{k(Q - q)}{r^2}$"
+      },
+      {
+        "id": "D",
+        "text": "$F = 0$, $E_A = \\frac{kq}{r^2}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "The electric field at the center $C$ due to the uniformly charged spherical shell is zero, so the force on $-q$ is $F = 0$. At an interior point $A$ ($r < R$), the shell produces zero field ($E_{\\text{sphere}} = 0$), so by superposition $E_A = E_{\\text{sphere}} + E_q = \\frac{kq}{r^2}$."
+  },
+  {
+    "id": "agl-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An infinitely long hollow cylindrical tube of radius $R$ carries a uniform surface charge density $\\sigma$. At what distance $r > R$ from the axis of the tube is the electric field magnitude equal to $\\frac{\\sigma}{4\\varepsilon_0}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$r = 2R$"
+      },
+      {
+        "id": "B",
+        "text": "$r = 4R$"
+      },
+      {
+        "id": "C",
+        "text": "$r = \\frac{R}{4}$"
+      },
+      {
+        "id": "D",
+        "text": "$r = 8R$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Outside an infinitely long charged tube of radius $R$ and surface charge density $\\sigma$, the electric field is $E = \\frac{\\sigma R}{r\\varepsilon_0}$. Setting $\\frac{\\sigma R}{r\\varepsilon_0} = \\frac{\\sigma}{4\\varepsilon_0}$ gives $\\frac{R}{r} = \\frac{1}{4}$, so $r = 4R$."
+  },
+  {
+    "id": "agl-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A solid non-conducting sphere of radius $R$ has a total charge $Q$ distributed uniformly throughout its volume. At what two distances from the center (one inside and one outside the sphere) is the magnitude of the electric field equal to $\\frac{kQ}{4R^2}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$r = \\frac{R}{4}$ and $r = 2R$"
+      },
+      {
+        "id": "B",
+        "text": "$r = \\frac{R}{2}$ and $r = 2R$"
+      },
+      {
+        "id": "C",
+        "text": "$r = \\frac{R}{4}$ and $r = 4R$"
+      },
+      {
+        "id": "D",
+        "text": "$r = \\frac{R}{2}$ and $r = 4R$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Inside the solid non-conducting sphere ($r < R$), $E_{\\text{in}} = \\frac{kQr}{R^3}$. Setting $\\frac{kQr}{R^3} = \\frac{kQ}{4R^2}$ gives $r = \\frac{R}{4}$. Outside the sphere ($r > R$), $E_{\\text{out}} = \\frac{kQ}{r^2}$. Setting $\\frac{kQ}{r^2} = \\frac{kQ}{4R^2}$ gives $r^2 = 4R^2$, so $r = 2R$."
+  }
+]

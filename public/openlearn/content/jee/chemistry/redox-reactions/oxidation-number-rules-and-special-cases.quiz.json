@@ -1,0 +1,158 @@
+[
+  {
+    "id": "onr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the oxidation state of manganese in $\\text{MnO}_4^-$ and $\\text{MnO}_4^{2-}$, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$+7$ and $+6$"
+      },
+      {
+        "id": "B",
+        "text": "$+6$ and $+7$"
+      },
+      {
+        "id": "C",
+        "text": "$+7$ and $+5$"
+      },
+      {
+        "id": "D",
+        "text": "$+5$ and $+4$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For $\\text{MnO}_4^-$, $x + 4(-2) = -1 \\implies x = +7$. For $\\text{MnO}_4^{2-}$, $x + 4(-2) = -2 \\implies x = +6$."
+  },
+  {
+    "id": "onr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following statements about oxidation number is true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It represents a real charge in covalent compounds and an imaginary charge in ionic compounds."
+      },
+      {
+        "id": "B",
+        "text": "The oxidation state of neutral ligands such as $\\text{NH}_3$ and $\\text{CO}$ in complex compounds is $+1$."
+      },
+      {
+        "id": "C",
+        "text": "It represents a real charge in ionic compounds and an imaginary charge in covalent compounds."
+      },
+      {
+        "id": "D",
+        "text": "Hydrogen always exhibits an oxidation state of $+1$ in all compounds, including metallic hydrides."
+      }
+    ],
+    "answer": "C",
+    "solution": "Oxidation number represents the real charge in ionic compounds and the imaginary charge in covalent compounds. Neutral ligands like $\\text{NH}_3$ and $\\text{CO}$ have an oxidation state of $0$, and hydrogen is $-1$ in metallic hydrides."
+  },
+  {
+    "id": "onr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In sodium thiosulfate ($\\text{Na}_2\\text{S}_2\\text{O}_3$), what are the individual oxidation states of the two sulfur atoms, $\\text{S}_1$ (donor) and $\\text{S}_2$ (acceptor)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$+2$ and $+2$"
+      },
+      {
+        "id": "B",
+        "text": "$+6$ and $-2$"
+      },
+      {
+        "id": "C",
+        "text": "$+5$ and $0$"
+      },
+      {
+        "id": "D",
+        "text": "$+4$ and $0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In $\\text{Na}_2\\text{S}_2\\text{O}_3$, $\\text{S}_1$ forms a coordinate bond donating an electron pair to $\\text{S}_2$ (same electronegativity), giving $\\text{S}_1$ a contribution of $+2$ and $\\text{S}_2$ an oxidation state of $-2$. Including its other bonds, $\\text{S}_1 = +6$ and $\\text{S}_2 = -2$, with an average of $+2$."
+  },
+  {
+    "id": "onr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the oxidation number of sulfur in peroxymonosulfuric acid ($\\text{H}_2\\text{SO}_5$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$+8$"
+      },
+      {
+        "id": "B",
+        "text": "$+4$"
+      },
+      {
+        "id": "C",
+        "text": "$+6$"
+      },
+      {
+        "id": "D",
+        "text": "$+5$"
+      }
+    ],
+    "answer": "C",
+    "solution": "From its structure, $\\text{H}_2\\text{SO}_5$ has one peroxide linkage ($-2$), two $\\text{S}=\\text{O}$ double bonds ($-2$ each), one $-\\text{OH}$ group ($-2 + 1$), and one $\\text{H}$ on the peroxide ($+1$). Thus, $+1 - 2 + x + 2(-2) - 2 + 1 = 0 \\implies x = +6$."
+  },
+  {
+    "id": "onr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which set correctly lists the individual oxidation states of all atoms of the highlighted element in $\\text{C}_3\\text{O}_2$ (carbon), $\\text{Br}_3\\text{O}_8$ (bromine), and $\\text{S}_4\\text{O}_6^{2-}$ (sulfur)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{C}$: $+2, 0, +2$; $\\text{Br}$: $+6, +4, +6$; $\\text{S}$: $+5, 0, 0, +5$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{C}$: $+4/3, +4/3, +4/3$; $\\text{Br}$: $+16/3, +16/3, +16/3$; $\\text{S}$: $+2.5, +2.5, +2.5, +2.5$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{C}$: $+2, +2, 0$; $\\text{Br}$: $+6, +6, +4$; $\\text{S}$: $+6, -2, -2, +6$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{C}$: $+4, 0, 0$; $\\text{Br}$: $+7, +2, +7$; $\\text{S}$: $+5, +1, +1, +5$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Fractional oxidation states are averages. Structurally, $\\text{C}_3\\text{O}_2$ has two terminal carbons at $+2$ and one middle carbon at $0$; $\\text{Br}_3\\text{O}_8$ has two terminal bromines at $+6$ and one middle bromine at $+4$; and $\\text{S}_4\\text{O}_6^{2-}$ has two terminal sulfurs at $+5$ and two middle sulfurs at $0$."
+  },
+  {
+    "id": "onr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If the oxidation number of $\\text{Cr}$ in $\\text{CrO}_5$ is $a$ and in $\\text{K}_3\\text{CrO}_8$ is $b$, what is the value of $a + b$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10$"
+      },
+      {
+        "id": "B",
+        "text": "$11$"
+      },
+      {
+        "id": "C",
+        "text": "$12$"
+      },
+      {
+        "id": "D",
+        "text": "$15$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In $\\text{CrO}_5$, there are two peroxide linkages ($-2$ each) and one $\\text{Cr}=\\text{O}$ bond ($-2$), so $a = +6$. In $\\text{K}_3\\text{CrO}_8$ ($\\text{CrO}_8^{3-}$), there are four peroxide linkages ($-2$ each), so $b + 4(-2) = -3 \\implies b = +5$. Therefore, $a + b = 6 + 5 = 11$."
+  }
+]

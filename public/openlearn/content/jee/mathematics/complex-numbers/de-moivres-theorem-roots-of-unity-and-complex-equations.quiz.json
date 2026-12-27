@@ -1,0 +1,158 @@
+[
+  {
+    "id": "dmu-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the simplified value of $\\left(1 + \\cos\\frac{\\pi}{3} + i\\sin\\frac{\\pi}{3}\\right)^6$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$27$"
+      },
+      {
+        "id": "B",
+        "text": "$-27$"
+      },
+      {
+        "id": "C",
+        "text": "$27(1 + i)$"
+      },
+      {
+        "id": "D",
+        "text": "$-27i$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using half-angle identities, $1 + \\cos\\frac{\\pi}{3} + i\\sin\\frac{\\pi}{3} = 2\\cos\\frac{\\pi}{6}\\left(\\cos\\frac{\\pi}{6} + i\\sin\\frac{\\pi}{6}\\right) = \\sqrt{3}\\left(\\cos\\frac{\\pi}{6} + i\\sin\\frac{\\pi}{6}\\right)$. Raising to the $6$-th power by De Moivre's Theorem gives $(\\sqrt{3})^6(\\cos\\pi + i\\sin\\pi) = 27(-1) = -27$."
+  },
+  {
+    "id": "dmu-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $1, \\omega, \\omega^2$ are the cube roots of unity, then $(1 - \\omega)(1 - \\omega^2)(1 - \\omega^4)(1 - \\omega^8)$ equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3$"
+      },
+      {
+        "id": "B",
+        "text": "$4$"
+      },
+      {
+        "id": "C",
+        "text": "$9$"
+      },
+      {
+        "id": "D",
+        "text": "$16$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since $\\omega^3 = 1$, we have $\\omega^4 = \\omega$ and $\\omega^8 = \\omega^2$. Thus the product becomes $[(1 - \\omega)(1 - \\omega^2)]^2 = (1 - \\omega - \\omega^2 + \\omega^3)^2 = (1 - (-1) + 1)^2 = 3^2 = 9$."
+  },
+  {
+    "id": "dmu-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $(\\cos\\theta + i\\sin\\theta)(\\cos 2\\theta + i\\sin 2\\theta)\\cdots(\\cos n\\theta + i\\sin n\\theta) = 1$, then $\\theta$ is equal to (where $m \\in \\mathbb{Z}$):",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4m\\pi$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2m\\pi}{n(n+1)}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{4m\\pi}{n(n+1)}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{m\\pi}{n(n+1)}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The product equals $e^{i\\theta(1+2+\\cdots+n)} = e^{i\\frac{n(n+1)}{2}\\theta} = 1$. Hence $\\frac{n(n+1)}{2}\\theta = 2m\\pi$, which gives $\\theta = \\frac{4m\\pi}{n(n+1)}$ for $m \\in \\mathbb{Z}$."
+  },
+  {
+    "id": "dmu-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The total number of solutions of the complex equation $z^5 + \\bar{z} = 0$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5$"
+      },
+      {
+        "id": "B",
+        "text": "$6$"
+      },
+      {
+        "id": "C",
+        "text": "$7$"
+      },
+      {
+        "id": "D",
+        "text": "$3$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Writing $z = re^{i\\theta}$ gives $r(r^4e^{i5\\theta} + e^{-i\\theta}) = 0$. Either $r = 0$ (giving $z = 0$) or $r^4 e^{i6\\theta} = -1$, which yields $r = 1$ and $6$ distinct values of $\\theta = \\frac{(2n+1)\\pi}{6}$ ($n = 0,1,2,3,4,5$) in $[0, 2\\pi)$. Total solutions $= 1 + 6 = 7$."
+  },
+  {
+    "id": "dmu-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $z$ satisfy $z^3 - (3 + i)z + m + 2i = 0$ where $m \\in \\mathbb{R}$. If the equation has a real root $\\alpha$, then $\\alpha^4 + m^4$ equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$16$"
+      },
+      {
+        "id": "B",
+        "text": "$32$"
+      },
+      {
+        "id": "C",
+        "text": "$8$"
+      },
+      {
+        "id": "D",
+        "text": "$64$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Substituting $z = \\alpha \\in \\mathbb{R}$ gives $(\\alpha^3 - 3\\alpha + m) + i(-\\alpha + 2) = 0$. Equating real and imaginary parts to zero gives $\\alpha = 2$ and $8 - 6 + m = 0 \\implies m = -2$. Thus $\\alpha^4 + m^4 = 2^4 + (-2)^4 = 32$."
+  },
+  {
+    "id": "dmu-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $z$ be a complex number satisfying $\\left(z + \\frac{1}{z}\\right)\\left(z + \\frac{1}{z} + 1\\right) = 1$. Then the value of $\\left(3z^{100} + \\frac{2}{z^{100}} + 1\\right)\\left(z^{100} + \\frac{2}{z^{100}} + 3\\right)$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$25$"
+      },
+      {
+        "id": "B",
+        "text": "$30$"
+      },
+      {
+        "id": "C",
+        "text": "$36$"
+      },
+      {
+        "id": "D",
+        "text": "$50$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Multiplying by $z^2$ gives $(z^2+1)(z^2+z+1) = z^2 \\implies z^4 + z^3 + z^2 + z + 1 = 0$. Multiplying by $(z-1)$ yields $z^5 = 1$, so $z^{100} = (z^5)^{20} = 1$. Substituting $z^{100} = 1$ gives $(3 + 2 + 1)(1 + 2 + 3) = 36$."
+  }
+]

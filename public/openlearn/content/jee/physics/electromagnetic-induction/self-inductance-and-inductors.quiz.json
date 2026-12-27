@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ind-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A coil carries a steady current of $2\\text{ A}$ and its total self-flux linkage is $0.04\\text{ Wb}$. What is the self-inductance of the coil?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.02\\text{ H}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.08\\text{ H}$"
+      },
+      {
+        "id": "C",
+        "text": "$50\\text{ H}$"
+      },
+      {
+        "id": "D",
+        "text": "$0.04\\text{ H}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "From the definition of self-inductance, $\\phi = L I$, we have $L = \\frac{\\phi}{I} = \\frac{0.04\\text{ Wb}}{2\\text{ A}} = 0.02\\text{ H}$."
+  },
+  {
+    "id": "ind-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which circuit symbol feature indicates an inductor with a ferromagnetic core, and what physical property does self-inductance represent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A diagonal arrow across the coil; it amplifies sudden changes in current"
+      },
+      {
+        "id": "B",
+        "text": "Parallel lines adjacent to the coil; it opposes sudden changes in current"
+      },
+      {
+        "id": "C",
+        "text": "Parallel lines adjacent to the coil; it allows current to jump instantaneously"
+      },
+      {
+        "id": "D",
+        "text": "A diagonal arrow across the coil; it keeps voltage constant"
+      }
+    ],
+    "answer": "B",
+    "solution": "An inductor with a ferromagnetic core is drawn with parallel lines adjacent to the coiled symbol (a diagonal arrow indicates a variable inductor). Self-inductance opposes any change in current, so current cannot change suddenly in an inductor."
+  },
+  {
+    "id": "ind-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A real inductor has self-inductance $L = 2\\text{ H}$ and internal resistance $R = 3\\,\\Omega$. At an instant when the current $I = 4\\text{ A}$ is decreasing at a rate of $2\\text{ A/s}$, what is the potential drop $V$ across the inductor in the direction of $I$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$16\\text{ V}$"
+      },
+      {
+        "id": "B",
+        "text": "$12\\text{ V}$"
+      },
+      {
+        "id": "C",
+        "text": "$8\\text{ V}$"
+      },
+      {
+        "id": "D",
+        "text": "$4\\text{ V}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The potential drop across a real inductor in the direction of current is $V = L\\frac{dI}{dt} + R I$. Since the current is decreasing, $\\frac{dI}{dt} = -2\\text{ A/s}$. Thus, $V = (2)(-2) + (3)(4) = -4 + 12 = 8\\text{ V}$."
+  },
+  {
+    "id": "ind-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If the number of turns per unit length $n$ of a long air-core solenoid is doubled while keeping its length $l$ and cross-sectional area $A$ unchanged, its self-inductance $L$ becomes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$L/2$"
+      },
+      {
+        "id": "B",
+        "text": "$2L$"
+      },
+      {
+        "id": "C",
+        "text": "$4L$"
+      },
+      {
+        "id": "D",
+        "text": "$8L$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The self-inductance of a long solenoid is $L = \\mu_0 n^2 l A$. Since $L \\propto n^2$, doubling $n$ increases $L$ by a factor of $2^2 = 4$, giving $4L$."
+  },
+  {
+    "id": "ind-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A toroid of rectangular cross-section has $N$ turns, height $h$, inner radius $a$, and outer radius $b = 2a$. What is its exact self-inductance $L$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\mu_0 N^2 h \\ln 2}{2\\pi}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\mu_0 N^2 h}{2\\pi}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\mu_0 N^2 h \\ln 2}{\\pi}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\mu_0 N^2 a h}{2\\pi}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The exact self-inductance of a toroid with rectangular cross-section is $L = \\frac{\\mu_0 N^2 h}{2\\pi} \\ln\\left(\\frac{b}{a}\\right)$. Substituting $b = 2a$ gives $L = \\frac{\\mu_0 N^2 h \\ln 2}{2\\pi}$."
+  },
+  {
+    "id": "ind-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the thin-toroid limit ($b - a \\ll a$), a toroid of rectangular cross-sectional area $A = h(b - a)$, inner radius $a$, and $N$ turns has self-inductance $L = \\frac{\\mu_0 N^2 A}{2\\pi a}$. Expressing $n = \\frac{N}{2\\pi a}$ as the turns per unit length, what is its inductance per unit length?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\mu_0 n A$"
+      },
+      {
+        "id": "B",
+        "text": "$\\mu_0 n^2 A$"
+      },
+      {
+        "id": "C",
+        "text": "$\\mu_0 n^2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\mu_0 n^2 A}{2\\pi}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Dividing $L = \\frac{\\mu_0 N^2 A}{2\\pi a}$ by the circumference $2\\pi a$ gives $\\frac{L}{2\\pi a} = \\mu_0 \\left(\\frac{N}{2\\pi a}\\right)^2 A = \\mu_0 n^2 A$, which equals the inductance per unit length of an infinitely long solenoid."
+  }
+]

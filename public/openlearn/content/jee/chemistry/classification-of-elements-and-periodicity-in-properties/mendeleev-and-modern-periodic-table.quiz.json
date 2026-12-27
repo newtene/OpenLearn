@@ -1,0 +1,158 @@
+[
+  {
+    "id": "mod-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to Mendeleev's Periodic Law (1869), the physical and chemical properties of elements are a periodic function of their:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Atomic number"
+      },
+      {
+        "id": "B",
+        "text": "Atomic weight"
+      },
+      {
+        "id": "C",
+        "text": "Atomic volume"
+      },
+      {
+        "id": "D",
+        "text": "Number of valence electrons"
+      }
+    ],
+    "answer": "B",
+    "solution": "Mendeleev's Periodic Law states that the physical and chemical properties of elements are a periodic function of their atomic weight. Atomic number was introduced later by Moseley in 1913."
+  },
+  {
+    "id": "mod-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which scientist introduced inert (noble) gases into the periodic table as the 0 group?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Moseley"
+      },
+      {
+        "id": "B",
+        "text": "Mendeleev"
+      },
+      {
+        "id": "C",
+        "text": "Ramsay"
+      },
+      {
+        "id": "D",
+        "text": "Rang and Werner"
+      }
+    ],
+    "answer": "C",
+    "solution": "Inert gases were not known when Mendeleev published his 1869 table. They were later introduced into the periodic table by Ramsay in the 0 group."
+  },
+  {
+    "id": "mod-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In Moseley's X-ray experiment (1913), a straight-line plot was obtained between:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\nu$ and relative atomic mass $A$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sqrt{\\nu}$ and relative atomic mass $A$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{\\nu}$ and atomic number $Z$"
+      },
+      {
+        "id": "D",
+        "text": "$\\nu^2$ and atomic number $Z$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Moseley bombarded high-speed electrons on metal surfaces and found that the square root of the characteristic X-ray frequency is directly proportional to the atomic number: $\\sqrt{\\nu} \\propto Z$."
+  },
+  {
+    "id": "mod-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Mendeleev left a gap at atomic weight $72$ in the silicon group and named the predicted element Eka-silicon. Which element was later discovered to fill this gap?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gallium ($\\text{Ga}$)"
+      },
+      {
+        "id": "B",
+        "text": "Scandium ($\\text{Sc}$)"
+      },
+      {
+        "id": "C",
+        "text": "Germanium ($\\text{Ge}$)"
+      },
+      {
+        "id": "D",
+        "text": "Technetium ($\\text{Tc}$)"
+      }
+    ],
+    "answer": "C",
+    "solution": "Eka-silicon was discovered later and named Germanium ($\\text{Ge}$). Eka-aluminium is Gallium ($\\text{Ga}$), Eka-boron is Scandium ($\\text{Sc}$), and Eka-manganese is Technetium ($\\text{Tc}$)."
+  },
+  {
+    "id": "mod-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An element has an equivalent weight of $4.5$ and was initially assumed to be trivalent, giving an atomic weight of $13.5$ that did not fit Mendeleev's table. After correcting its valency to $2$, its atomic weight became $9$. Which element is this, and where did it fit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Be}$, between $\\text{Li}$ and $\\text{B}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{In}$, between $\\text{Cd}$ and $\\text{Sn}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{B}$, between $\\text{Be}$ and $\\text{C}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{U}$, in the actinide series"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $\\text{Atomic Weight} = \\text{Valency} \\times \\text{Equivalent Weight}$, changing the valency of Beryllium ($\\text{Be}$) from $3$ to $2$ gives $2 \\times 4.5 = 9$, placing it between $\\text{Li}$ and $\\text{B}$."
+  },
+  {
+    "id": "mod-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the Long Form of the periodic table, which statement is INCORRECT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Old Group VIIIB corresponds to IUPAC groups $8$, $9$, and $10$."
+      },
+      {
+        "id": "B",
+        "text": "Group IIIB (Group $3$) is the largest group with $32$ elements, including lanthanides and actinides."
+      },
+      {
+        "id": "C",
+        "text": "Helium ($1s^2$) has a different electronic configuration from other inert gases ($ns^2 np^6$)."
+      },
+      {
+        "id": "D",
+        "text": "Lanthanides and actinides are placed inside the main frame of the Long Form periodic table."
+      }
+    ],
+    "answer": "D",
+    "solution": "A key demerit of the Long Form of the periodic table is that lanthanides and actinides are still not placed inside the main frame (they are placed separately at the bottom, even though they belong to Group IIIB / Group $3$)."
+  }
+]

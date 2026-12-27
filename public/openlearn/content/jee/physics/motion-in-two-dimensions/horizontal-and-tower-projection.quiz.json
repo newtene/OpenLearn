@@ -1,0 +1,158 @@
+[
+  {
+    "id": "twr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A ball is projected horizontally with speed $u$ from the top of a tower of height $h$. Which of the following determines its time of flight $t$ (neglecting air resistance)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only the height $h$ and acceleration due to gravity $g$"
+      },
+      {
+        "id": "B",
+        "text": "Only the horizontal projection speed $u$"
+      },
+      {
+        "id": "C",
+        "text": "Both the horizontal speed $u$ and the height $h$"
+      },
+      {
+        "id": "D",
+        "text": "The mass of the ball and the horizontal speed $u$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For horizontal projection, $u_y = 0$ and $a_y = -g$. From $S_y = u_y t + \\frac{1}{2}a_y t^2$, we get $-h = -\\frac{1}{2}gt^2$, so $t = \\sqrt{\\frac{2h}{g}}$, which depends only on $h$ and $g$."
+  },
+  {
+    "id": "twr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A projectile is thrown horizontally with a speed of $20\\text{ m/s}$ from a height of $80\\text{ m}$. What is its horizontal range on the ground? (Take $g = 10\\text{ m/s}^2$.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$40\\text{ m}$"
+      },
+      {
+        "id": "B",
+        "text": "$60\\text{ m}$"
+      },
+      {
+        "id": "C",
+        "text": "$80\\text{ m}$"
+      },
+      {
+        "id": "D",
+        "text": "$160\\text{ m}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "First find the time of flight: $t = \\sqrt{\\frac{2h}{g}} = \\sqrt{\\frac{2 \\times 80}{10}} = \\sqrt{16} = 4\\text{ s}$. Then the horizontal range is $R = u \\cdot t = 20 \\times 4 = 80\\text{ m}$."
+  },
+  {
+    "id": "twr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A particle is projected horizontally from a cliff with speed $10\\text{ m/s}$. After $t = 1\\text{ s}$, what angle $\\theta$ does its velocity vector make below the horizontal? (Take $g = 10\\text{ m/s}^2$.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$30^\\circ$"
+      },
+      {
+        "id": "B",
+        "text": "$37^\\circ$"
+      },
+      {
+        "id": "C",
+        "text": "$45^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "$60^\\circ$"
+      }
+    ],
+    "answer": "C",
+    "solution": "At $t = 1\\text{ s}$, $v_x = u = 10\\text{ m/s}$ and $|v_y| = gt = 10 \\times 1 = 10\\text{ m/s}$. Thus $\\tan\\theta = \\frac{|v_y|}{v_x} = \\frac{10}{10} = 1$, which gives $\\theta = 45^\\circ$."
+  },
+  {
+    "id": "twr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A ball is thrown from the top of a $40\\text{ m}$ tower with speed $10\\text{ m/s}$ at an angle of $53^\\circ$ above the horizontal. What is its speed just before striking the ground? (Take $g = 10\\text{ m/s}^2$.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$20\\text{ m/s}$"
+      },
+      {
+        "id": "B",
+        "text": "$25\\text{ m/s}$"
+      },
+      {
+        "id": "C",
+        "text": "$30\\text{ m/s}$"
+      },
+      {
+        "id": "D",
+        "text": "$40\\text{ m/s}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For projection from a tower of height $h$, the impact speed is $v_B = \\sqrt{u^2 + 2gh}$ regardless of the launch angle. Substituting $u = 10\\text{ m/s}$, $g = 10\\text{ m/s}^2$, and $h = 40\\text{ m}$ gives $v_B = \\sqrt{10^2 + 2(10)(40)} = \\sqrt{900} = 30\\text{ m/s}$."
+  },
+  {
+    "id": "twr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A stone is thrown from the top of a $40\\text{ m}$ high tower at $20\\text{ m/s}$ at an angle of $30^\\circ$ below the horizontal. What is the horizontal range on the ground? (Take $g = 10\\text{ m/s}^2$.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10\\sqrt{3}\\text{ m}$"
+      },
+      {
+        "id": "B",
+        "text": "$20\\text{ m}$"
+      },
+      {
+        "id": "C",
+        "text": "$20\\sqrt{3}\\text{ m}$"
+      },
+      {
+        "id": "D",
+        "text": "$40\\text{ m}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using Case (iii) with $h = 40\\text{ m}$, $u = 20\\text{ m/s}$, and $\\theta = 30^\\circ$: $h = (u\\sin\\theta)T + \\frac{1}{2}gT^2 \\implies 40 = 20\\left(\\frac{1}{2}\\right)T + 5T^2 \\implies 5T^2 + 10T - 40 = 0 \\implies T^2 + 2T - 8 = 0$. Factoring gives $(T + 4)(T - 2) = 0$, so $T = 2\\text{ s}$. Then $R = (u\\cos 30^\\circ)T = 20\\left(\\frac{\\sqrt{3}}{2}\\right)(2) = 20\\sqrt{3}\\text{ m}$."
+  },
+  {
+    "id": "twr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A ball is projected from the top of a tower of height $h$ with speed $25\\text{ m/s}$ at an angle of $37^\\circ$ above the horizontal. It hits the ground $80\\text{ m}$ from the base of the tower. Find the height $h$ of the tower. (Take $g = 10\\text{ m/s}^2$, $\\cos 37^\\circ = \\frac{4}{5}$, $\\sin 37^\\circ = \\frac{3}{5}$.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$15\\text{ m}$"
+      },
+      {
+        "id": "B",
+        "text": "$20\\text{ m}$"
+      },
+      {
+        "id": "C",
+        "text": "$25\\text{ m}$"
+      },
+      {
+        "id": "D",
+        "text": "$30\\text{ m}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The initial velocity components are $u_x = 25\\cos 37^\\circ = 20\\text{ m/s}$ and $u_y = 25\\sin 37^\\circ = 15\\text{ m/s}$. From $R = u_x T$, we get $T = \\frac{80}{20} = 4\\text{ s}$. Using $-h = u_y T - \\frac{1}{2}gT^2$ gives $-h = 15(4) - 5(4^2) = 60 - 80 = -20$, so $h = 20\\text{ m}$."
+  }
+]

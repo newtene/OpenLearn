@@ -1,0 +1,158 @@
+[
+  {
+    "id": "simq-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a container where two equilibria $A(s) \\rightleftharpoons X(g) + Y(g)$ and $B(s) \\rightleftharpoons Z(g) + Y(g)$ exist simultaneously, what is the concentration of the common species $Y(g)$ used in both equilibrium expressions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only the concentration of $Y(g)$ produced by the reaction with the larger $K_C$"
+      },
+      {
+        "id": "B",
+        "text": "The sum of the concentrations of $Y(g)$ produced by both equilibria"
+      },
+      {
+        "id": "C",
+        "text": "The difference between the concentrations of $Y(g)$ from the two equilibria"
+      },
+      {
+        "id": "D",
+        "text": "The average of the concentrations of $Y(g)$ from the two equilibria"
+      }
+    ],
+    "answer": "B",
+    "solution": "When two or more equilibria exist simultaneously in the same container and share a common species, the concentration of that common species in every equilibrium expression is the total concentration arising from all the equilibria combined ($t + u$)."
+  },
+  {
+    "id": "simq-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For the sequential equilibria $A(s) \\rightleftharpoons B(g) + C(g)$ (with $x\\text{ M}$ of $A$ dissociated) and $C(g) \\rightleftharpoons D(g)$ (with $y\\text{ M}$ of $C$ dissociated) in a $1\\text{ L}$ vessel, what is the correct expression for $K_{C1}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x^2$"
+      },
+      {
+        "id": "B",
+        "text": "$x(x + y)$"
+      },
+      {
+        "id": "C",
+        "text": "$x(x - y)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{y}{x - y}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "At equilibrium, $[B] = x$ and the remaining concentration of $C$ after $y\\text{ M}$ reacts to form $D$ is $[C] = x - y$. Since $A(s)$ is a pure solid, $K_{C1} = [B][C] = x(x - y)$."
+  },
+  {
+    "id": "simq-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two solids $A(s)$ and $B(s)$ dissociate at $20^\\circ\\text{C}$ as $A(s) \\rightleftharpoons A'(g) + H_2S(g)$ and $B(s) \\rightleftharpoons B'(g) + H_2S(g)$. Alone, $A$ gives an equilibrium pressure of $50\\text{ mm}$ and $B$ gives $68\\text{ mm}$. What is the ratio of moles of $A'(g)$ to $B'(g)$ in the vapour phase over a mixture of both solids?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{25}{34}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{50}{68}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{625}{1156}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1156}{625}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "From the individual equilibria, $K_{P1} = (50/2)^2 = 625\\text{ mm}^2$ and $K_{P2} = (68/2)^2 = 1156\\text{ mm}^2$. Over the mixture, $K_{P1} = P_{A'} P_{H_2S}$ and $K_{P2} = P_{B'} P_{H_2S}$. Dividing gives $\\frac{n_{A'}}{n_{B'}} = \\frac{P_{A'}}{P_{B'}} = \\frac{K_{P1}}{K_{P2}} = \\frac{625}{1156}$."
+  },
+  {
+    "id": "simq-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two solids $M(s)$ and $N(s)$ dissociate simultaneously in a closed vessel at constant temperature as $M(s) \\rightleftharpoons P(g) + G(g)$ ($K_{P1} = 16\\text{ atm}^2$) and $N(s) \\rightleftharpoons Q(g) + G(g)$ ($K_{P2} = 9\\text{ atm}^2$). What is the total equilibrium pressure over the solid mixture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5\\text{ atm}$"
+      },
+      {
+        "id": "B",
+        "text": "$7\\text{ atm}$"
+      },
+      {
+        "id": "C",
+        "text": "$10\\text{ atm}$"
+      },
+      {
+        "id": "D",
+        "text": "$14\\text{ atm}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For two $1:1$ solid dissociations sharing a common gas $G(g)$, $P_T = 2\\sqrt{K_{P1} + K_{P2}} = 2\\sqrt{16 + 9} = 2\\sqrt{25} = 10\\text{ atm}$."
+  },
+  {
+    "id": "simq-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "$102\\text{ g}$ of $NH_4HS(s)$ (molar mass $51\\text{ g mol}^{-1}$) is placed in a $2\\text{ L}$ evacuated flask at $57^\\circ\\text{C}$, establishing $NH_4HS(s) \\rightleftharpoons NH_3(g) + H_2S(g)$ and $NH_3(g) \\rightleftharpoons \\frac{1}{2}N_2(g) + \\frac{3}{2}H_2(g)$. If $1\\text{ mol}$ of solid decomposes and $0.75\\text{ mol}$ of $H_2$ is found at equilibrium, what is $K_{C1}$ for the first reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.5\\text{ mol}^2\\text{ L}^{-2}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.25\\text{ mol}^2\\text{ L}^{-2}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.125\\text{ mol}^2\\text{ L}^{-2}$"
+      },
+      {
+        "id": "D",
+        "text": "$0.0625\\text{ mol}^2\\text{ L}^{-2}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "When $1\\text{ mol}$ of $NH_4HS(s)$ decomposes, $1\\text{ mol}$ each of $NH_3$ and $H_2S$ form. If $x\\text{ mol}$ of $NH_3$ dissociates in the second reaction, moles of $H_2 = \\frac{3x}{2} = 0.75 \\implies x = 0.5\\text{ mol}$. At equilibrium in the $2\\text{ L}$ flask, $[NH_3] = \\frac{1 - 0.5}{2} = 0.25\\text{ M}$ and $[H_2S] = \\frac{1}{2} = 0.5\\text{ M}$. Thus, $K_{C1} = [NH_3][H_2S] = 0.25 \\times 0.5 = 0.125\\text{ mol}^2\\text{ L}^{-2}$."
+  },
+  {
+    "id": "simq-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "$1\\text{ mol}$ of $A(g)$ in a $1\\text{ L}$ vessel at constant temperature establishes $A(g) \\rightleftharpoons B(g) + 2C(g)$ ($K_{C1}$) and $C(g) \\rightleftharpoons 2D(g) + 3B(g)$ ($K_{C2}$). If $a\\text{ mol}$ of $A$ dissociates in the first reaction and $b\\text{ mol}$ of $C$ dissociates in the second, what is the total number of gaseous moles at equilibrium?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1 + a + 3b$"
+      },
+      {
+        "id": "B",
+        "text": "$1 + 2a + 4b$"
+      },
+      {
+        "id": "C",
+        "text": "$1 + 2a + 2b$"
+      },
+      {
+        "id": "D",
+        "text": "$1 + 3a + 4b$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At equilibrium, the moles of each gas are: $n_A = 1 - a$, $n_B = a + 3b$, $n_C = 2a - b$, and $n_D = 2b$. Summing all four gives $n_{\\text{eq}} = (1 - a) + (a + 3b) + (2a - b) + 2b = 1 + 2a + 4b$."
+  }
+]

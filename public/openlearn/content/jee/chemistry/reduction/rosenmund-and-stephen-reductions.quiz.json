@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ros-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In Rosenmund's reduction, what is the role of quinoline or sulphur added to $\\text{Pd}/\\text{BaSO}_4$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It acts as a catalyst poison to prevent further reduction of the aldehyde to an alcohol"
+      },
+      {
+        "id": "B",
+        "text": "It oxidizes the acyl chloride directly into a carboxylic acid"
+      },
+      {
+        "id": "C",
+        "text": "It supplies extra hydrogen atoms to speed up alcohol formation"
+      },
+      {
+        "id": "D",
+        "text": "It neutralizes the $HCl$ byproduct by forming an imine"
+      }
+    ],
+    "answer": "A",
+    "solution": "Quinoline or sulphur acts as a catalyst poison for $\\text{Pd}/\\text{BaSO}_4$, lowering its activity so that reduction stops at the aldehyde ($RCHO$) stage instead of proceeding to the primary alcohol ($RCH_2OH$)."
+  },
+  {
+    "id": "ros-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which reagent pair is used in Stephen's reduction to convert an alkyl cyanide ($R\\text{-}C\\equiv N$) into an aldehyde ($RCHO$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{H}_2/\\text{Pd}$ followed by $\\text{NaOH}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{SnCl}_2/\\text{HCl}$ followed by $\\text{H}_3\\text{O}^+$ hydrolysis"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Ni}/\\text{H}_2$ followed by $\\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Pd}/\\text{BaSO}_4$ poisoned with quinoline"
+      }
+    ],
+    "answer": "B",
+    "solution": "In Stephen's reduction, alkyl cyanides are reduced by $\\text{SnCl}_2/\\text{HCl}$ to imine intermediates ($R\\text{-}CH=NH$), which upon $\\text{H}_3\\text{O}^+$ hydrolysis yield $RCHO + NH_3\\uparrow$."
+  },
+  {
+    "id": "ros-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why can formaldehyde ($HCHO$) NOT be prepared by Rosenmund's reduction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Formaldehyde is immediately oxidized to $CO_2$ by $\\text{BaSO}_4$"
+      },
+      {
+        "id": "B",
+        "text": "Quinoline reacts irreversibly with $HCHO$ to form a cyanohydrin"
+      },
+      {
+        "id": "C",
+        "text": "The required acyl chloride, $HCOCl$, is highly unstable at room temperature and decomposes into $CO + HCl$"
+      },
+      {
+        "id": "D",
+        "text": "Hydrogen gas cannot react with one-carbon acyl chlorides over $\\text{Pd}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Preparing $HCHO$ by Rosenmund's reduction would require formyl chloride ($HCOCl$). However, $HCOCl$ is highly unstable at room temperature and decomposes into $CO + HCl$."
+  },
+  {
+    "id": "ros-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When propionyl chloride ($C_2H_5COCl$) is treated with $\\text{H}_2$ over unpoisoned $\\text{Pd}$ (without quinoline or sulphur), what is the final organic product?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Propanal ($C_2H_5CHO$)"
+      },
+      {
+        "id": "B",
+        "text": "1-Propanol ($C_2H_5CH_2OH$)"
+      },
+      {
+        "id": "C",
+        "text": "Propanoic acid ($C_2H_5COOH$)"
+      },
+      {
+        "id": "D",
+        "text": "Propanenitrile ($C_2H_5CN$)"
+      }
+    ],
+    "answer": "B",
+    "solution": "If only unpoisoned $\\text{Pd}$ is used, $RCOCl + H_2 \\xrightarrow{\\text{Pd}} RCHO \\xrightarrow{\\text{H}_2/\\text{Pd}} RCH_2OH$. Thus, $C_2H_5COCl$ is reduced via propanal all the way to 1-propanol ($C_2H_5CH_2OH$)."
+  },
+  {
+    "id": "ros-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the Stephen reduction of $C_2H_5\\text{-}C\\equiv N$, what are the intermediate and the final products formed after $\\text{SnCl}_2/\\text{HCl}$ and $\\text{H}_3\\text{O}^+$ treatment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Intermediate: $C_2H_5CH_2NH_2$; Final products: $C_2H_5OH + NH_3\\uparrow$"
+      },
+      {
+        "id": "B",
+        "text": "Intermediate: $C_2H_5CH=NH$; Final products: $CH_3CHO + NH_3\\uparrow$"
+      },
+      {
+        "id": "C",
+        "text": "Intermediate: $C_2H_5CH=NH$; Final products: $C_2H_5CHO + NH_3\\uparrow$"
+      },
+      {
+        "id": "D",
+        "text": "Intermediate: $C_2H_5COCl$; Final products: $C_2H_5CHO + HCl$"
+      }
+    ],
+    "answer": "C",
+    "solution": "$C_2H_5\\text{-}C\\equiv N$ is reduced by $\\text{SnCl}_2/\\text{HCl}$ to the imine intermediate $C_2H_5CH=NH$, which upon $\\text{H}_3\\text{O}^+$ hydrolysis yields propanal ($C_2H_5CHO$) and ammonia gas ($NH_3\\uparrow$)."
+  },
+  {
+    "id": "ros-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A carbonyl compound is treated with $\\text{HCN}$ (in the presence of $\\text{NaCN}$) to form a cyanohydrin, which is then reduced with $\\text{Ni}/\\text{H}_2$ to give 1-amino-2-propanol. What functional group class does 1-amino-2-propanol belong to, and which group in the cyanohydrin is reduced?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\beta$-amino alcohol; the $-CN$ group is reduced to $-CH_2NH_2$ while $-OH$ remains intact"
+      },
+      {
+        "id": "B",
+        "text": "$\\alpha$-hydroxy acid; the $-CN$ group is hydrolyzed to $-COOH$"
+      },
+      {
+        "id": "C",
+        "text": "$\\alpha$-hydroxy amide; the $-CN$ group is partially hydrolyzed to $-CONH_2$"
+      },
+      {
+        "id": "D",
+        "text": "Aldehyde; the $-CN$ group is converted to $-CHO$ with loss of $NH_3$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Catalytic reduction of a cyanohydrin with $\\text{Ni}/\\text{H}_2$ converts the $-CN$ group into $-CH_2NH_2$ while keeping the $-OH$ group intact, forming a $\\beta$-amino alcohol (specifically 1-amino-2-propanol from acetaldehyde cyanohydrin)."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "roc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the rate of change of the circumference $C = 2\\pi r$ of a circle with respect to its radius $r$ at $r = 3\\text{ cm}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\pi\\text{ cm/cm}$"
+      },
+      {
+        "id": "B",
+        "text": "$6\\pi\\text{ cm/cm}$"
+      },
+      {
+        "id": "C",
+        "text": "$3\\pi\\text{ cm/cm}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\pi\\text{ cm/cm}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Differentiating $C = 2\\pi r$ with respect to $r$ gives $\\frac{dC}{dr} = 2\\pi$, which is constant for all $r > 0$. Thus, at $r = 3\\text{ cm}$, the rate is $2\\pi\\text{ cm/cm}$."
+  },
+  {
+    "id": "roc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $y = x^3 - 3x + 2$, what is the rate of change of $y$ with respect to $x$ at $x = 2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4$"
+      },
+      {
+        "id": "B",
+        "text": "$6$"
+      },
+      {
+        "id": "C",
+        "text": "$9$"
+      },
+      {
+        "id": "D",
+        "text": "$12$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The rate of change of $y$ with respect to $x$ is $\\frac{dy}{dx} = 3x^2 - 3$. Evaluating at $x = 2$ gives $\\left.\\frac{dy}{dx}\\right|_{x=2} = 3(2)^2 - 3 = 12 - 3 = 9$."
+  },
+  {
+    "id": "roc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The volume of a cube is increasing at $9\\text{ cm}^3/\\text{s}$. How fast is its total surface area increasing when the edge length is $3\\text{ cm}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6\\text{ cm}^2/\\text{s}$"
+      },
+      {
+        "id": "B",
+        "text": "$9\\text{ cm}^2/\\text{s}$"
+      },
+      {
+        "id": "C",
+        "text": "$12\\text{ cm}^2/\\text{s}$"
+      },
+      {
+        "id": "D",
+        "text": "$18\\text{ cm}^2/\\text{s}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Let $x$ be the edge length. Since $V = x^3$, $\\frac{dV}{dt} = 3x^2\\frac{dx}{dt} = 9 \\implies \\frac{dx}{dt} = \\frac{3}{x^2}$. For surface area $S = 6x^2$, $\\frac{dS}{dt} = 12x\\frac{dx}{dt} = 12x \\cdot \\frac{3}{x^2} = \\frac{36}{x}$. At $x = 3\\text{ cm}$, $\\frac{dS}{dt} = \\frac{36}{3} = 12\\text{ cm}^2/\\text{s}$."
+  },
+  {
+    "id": "roc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If the area of a circle increases at a rate of $6\\text{ cm}^2/\\text{s}$, at what rate does the area of the inscribed square increase?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{6}{\\pi}\\text{ cm}^2/\\text{s}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{12}{\\pi}\\text{ cm}^2/\\text{s}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3}{\\pi}\\text{ cm}^2/\\text{s}$"
+      },
+      {
+        "id": "D",
+        "text": "$12\\pi\\text{ cm}^2/\\text{s}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For a circle of radius $r$, $A_1 = \\pi r^2 \\implies \\frac{dA_1}{dt} = 2\\pi r\\frac{dr}{dt} = 6 \\implies r\\frac{dr}{dt} = \\frac{3}{\\pi}$. The inscribed square has area $A_2 = 2r^2$, so $\\frac{dA_2}{dt} = 4r\\frac{dr}{dt} = 4\\left(\\frac{3}{\\pi}\\right) = \\frac{12}{\\pi}\\text{ cm}^2/\\text{s}$."
+  },
+  {
+    "id": "roc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Sand pours from a pipe at $18\\text{ cm}^3/\\text{s}$ to form a right circular cone on the ground such that its height $h$ is always one-third of its base radius $r$. How fast is the height increasing when $h = 2\\text{ cm}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2\\pi}\\text{ cm/s}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{4\\pi}\\text{ cm/s}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{6\\pi}\\text{ cm/s}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{3}{2\\pi}\\text{ cm/s}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Given $h = \\frac{r}{3}$, we have $r = 3h$. Substituting into $V = \\frac{1}{3}\\pi r^2 h$ gives $V = \\frac{1}{3}\\pi(3h)^2 h = 3\\pi h^3$. Differentiating with respect to $t$ yields $\\frac{dV}{dt} = 9\\pi h^2\\frac{dh}{dt}$. With $\\frac{dV}{dt} = 18$ and $h = 2$, we get $18 = 9\\pi(4)\\frac{dh}{dt} = 36\\pi\\frac{dh}{dt}$, so $\\frac{dh}{dt} = \\frac{1}{2\\pi}\\text{ cm/s}$."
+  },
+  {
+    "id": "roc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The total surface area of a cube is increasing at $24\\text{ cm}^2/\\text{s}$. How fast is its volume increasing when the length of an edge is $5\\text{ cm}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$15\\text{ cm}^3/\\text{s}$"
+      },
+      {
+        "id": "B",
+        "text": "$20\\text{ cm}^3/\\text{s}$"
+      },
+      {
+        "id": "C",
+        "text": "$25\\text{ cm}^3/\\text{s}$"
+      },
+      {
+        "id": "D",
+        "text": "$30\\text{ cm}^3/\\text{s}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Let $x$ be the edge length. Since $S = 6x^2$, $\\frac{dS}{dt} = 12x\\frac{dx}{dt} = 24 \\implies \\frac{dx}{dt} = \\frac{2}{x}$. For volume $V = x^3$, $\\frac{dV}{dt} = 3x^2\\frac{dx}{dt} = 3x^2\\left(\\frac{2}{x}\\right) = 6x$. At $x = 5\\text{ cm}$, $\\frac{dV}{dt} = 6(5) = 30\\text{ cm}^3/\\text{s}$."
+  }
+]

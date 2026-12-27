@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cyc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For an ideal gas completing one full cyclic process, which of the following statements is always true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\Delta U = 0$ and $\\Delta Q_{\\text{cyclic}} = \\Delta W_{\\text{cyclic}}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\Delta Q_{\\text{cyclic}} = 0$ and $\\Delta W_{\\text{cyclic}} = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$\\Delta U = \\Delta W_{\\text{cyclic}}$ and $\\Delta Q_{\\text{cyclic}} = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$T_f > T_i$ and $U_f > U_i$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In a cyclic process, the system returns to its initial state, so $T_i = T_f$ and $U_i = U_f$, giving $\\Delta U = 0$. From the First Law of Thermodynamics ($\\Delta Q = \\Delta U + \\Delta W$), it follows that $\\Delta Q_{\\text{cyclic}} = \\Delta W_{\\text{cyclic}}$."
+  },
+  {
+    "id": "cyc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which two conditions must a thermodynamic process satisfy to be considered reversible?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Isobaric and isothermal"
+      },
+      {
+        "id": "B",
+        "text": "Quasi-static and non-dissipative"
+      },
+      {
+        "id": "C",
+        "text": "Rapid and adiabatic"
+      },
+      {
+        "id": "D",
+        "text": "Cyclic and isochoric"
+      }
+    ],
+    "answer": "B",
+    "solution": "A process is reversible if and only if it is both quasi-static (carried out very slowly so the system remains in near-thermodynamic equilibrium with unique $P, V, T$ values) and non-dissipative (no heat dissipation takes place)."
+  },
+  {
+    "id": "cyc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An ideal gas undergoes a counter-clockwise rectangular cycle on a standard $P$-$V$ diagram ($P$ on the vertical axis, $V$ on the horizontal axis). The pressure ranges from $2 \\times 10^5\\text{ Pa}$ to $5 \\times 10^5\\text{ Pa}$, and the volume ranges from $1\\text{ l}$ to $4\\text{ l}$. What is the net work done by the gas in one cycle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$+900\\text{ J}$"
+      },
+      {
+        "id": "B",
+        "text": "$-900\\text{ J}$"
+      },
+      {
+        "id": "C",
+        "text": "$+9 \\times 10^5\\text{ J}$"
+      },
+      {
+        "id": "D",
+        "text": "$0\\text{ J}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The area of the rectangle is $\\Delta P \\times \\Delta V = (3 \\times 10^5\\text{ Pa}) \\times (3 \\times 10^{-3}\\text{ m}^3) = 900\\text{ J}$. Because the loop is counter-clockwise on a $P$-$V$ diagram, the net work done by the gas is negative: $\\Delta W = -900\\text{ J}$."
+  },
+  {
+    "id": "cyc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A gas is taken through a clockwise triangular cycle on a $V$-$P$ diagram ($V$ on the vertical axis, $P$ on the horizontal axis). If the area enclosed by the triangle is $400\\text{ J}$, what is the net heat absorbed by the gas over one full cycle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$+400\\text{ J}$"
+      },
+      {
+        "id": "B",
+        "text": "$-400\\text{ J}$"
+      },
+      {
+        "id": "C",
+        "text": "$+200\\text{ J}$"
+      },
+      {
+        "id": "D",
+        "text": "$0\\text{ J}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "On a $V$-$P$ diagram, the sign of work is reversed compared to a $P$-$V$ diagram. Therefore, a clockwise loop on a $V$-$P$ diagram corresponds to negative work: $\\Delta W_{\\text{cyclic}} = -400\\text{ J}$. Since $\\Delta U = 0$ for a cycle, $\\Delta Q_{\\text{cyclic}} = \\Delta W_{\\text{cyclic}} = -400\\text{ J}$."
+  },
+  {
+    "id": "cyc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a bowtie cyclic process $1432$ on a $P$-$V$ diagram (intersecting at $O$), the lower triangle $\\triangle 1O2$ is traversed clockwise with base $V_2 - V_1 = 8\\text{ l}$ at $P_1 = 10^5\\text{ Pa}$ and intersection pressure $P_0 = 3 \\times 10^5\\text{ Pa}$. The upper triangle $\\triangle 3O4$ is traversed counter-clockwise at $P_3 = 4 \\times 10^5\\text{ Pa}$. Using similar triangles, what is the net work done by the gas in one complete cycle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$+1000\\text{ J}$"
+      },
+      {
+        "id": "B",
+        "text": "$+600\\text{ J}$"
+      },
+      {
+        "id": "C",
+        "text": "$+800\\text{ J}$"
+      },
+      {
+        "id": "D",
+        "text": "$+200\\text{ J}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The lower triangle has height $h_1 = P_0 - P_1 = 2 \\times 10^5\\text{ Pa}$ and base $8 \\times 10^{-3}\\text{ m}^3$, giving CW work $W_1 = +\\frac{1}{2}(2 \\times 10^5)(8 \\times 10^{-3}) = +800\\text{ J}$. The upper triangle has height $h_2 = P_3 - P_0 = 10^5\\text{ Pa}$. By similar triangles, its base is $b_2 = 8\\text{ l} \\times \\frac{10^5}{2 \\times 10^5} = 4\\text{ l} = 4 \\times 10^{-3}\\text{ m}^3$. Its CCW work is $W_2 = -\\frac{1}{2}(10^5)(4 \\times 10^{-3}) = -200\\text{ J}$. Thus, $W_{\\text{net}} = 800 - 200 = +600\\text{ J}$."
+  },
+  {
+    "id": "cyc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why must a reversible process be represented as a bidirectional curve on a $P$-$V$ diagram only when it is carried out quasi-statically and without dissipation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because fast processes always keep temperature constant"
+      },
+      {
+        "id": "B",
+        "text": "Because only a very slow, non-dissipative process maintains near-equilibrium with unique $(P, V, T)$ values at every instant so the exact same path can be retraced in reverse"
+      },
+      {
+        "id": "C",
+        "text": "Because quasi-static processes always have zero net work"
+      },
+      {
+        "id": "D",
+        "text": "Because non-dissipative processes violate the First Law of Thermodynamics when reversed"
+      }
+    ],
+    "answer": "B",
+    "solution": "If a process occurs rapidly, different parts of the gas do not share the same $P, V, T$ simultaneously, so intermediate states are not in thermodynamic equilibrium and cannot be plotted as a well-defined reversible path. Carrying it out very slowly (quasi-statically) with no heat dissipation (non-dissipative) ensures unique $(P, V, T)$ states that can be retraced in inverse order."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "lqs-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following correctly orders diethyl ether, ethyl alcohol, and water in terms of INCREASING intermolecular forces?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Water < Ethyl alcohol < Diethyl ether"
+      },
+      {
+        "id": "B",
+        "text": "Diethyl ether < Ethyl alcohol < Water"
+      },
+      {
+        "id": "C",
+        "text": "Ethyl alcohol < Diethyl ether < Water"
+      },
+      {
+        "id": "D",
+        "text": "Diethyl ether < Water < Ethyl alcohol"
+      }
+    ],
+    "answer": "B",
+    "solution": "Intermolecular attractive forces increase in the order Diethyl ether < Ethyl alcohol < Water. Because ether has the weakest intermolecular forces, it evaporates fastest and has the highest vapour pressure at a given temperature."
+  },
+  {
+    "id": "lqs-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What happens to the heat of vaporisation of a liquid as its temperature increases, and what is its value at the critical temperature $T_C$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It increases with temperature and becomes maximum at $T_C$."
+      },
+      {
+        "id": "B",
+        "text": "It remains constant with temperature and equals the heat of fusion at $T_C$."
+      },
+      {
+        "id": "C",
+        "text": "It decreases with temperature and becomes zero at $T_C$."
+      },
+      {
+        "id": "D",
+        "text": "It decreases with temperature and becomes equal to $RT_C$ at $T_C$."
+      }
+    ],
+    "answer": "C",
+    "solution": "The heat of vaporisation generally decreases with an increase in temperature because molecules already possess greater thermal energy, and it becomes zero at the critical temperature $T_C$."
+  },
+  {
+    "id": "lqs-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement accurately describes boiling and evaporation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Evaporation occurs only at the boiling point, whereas boiling occurs at all temperatures."
+      },
+      {
+        "id": "B",
+        "text": "Both evaporation and boiling are strictly surface phenomena."
+      },
+      {
+        "id": "C",
+        "text": "Boiling occurs readily when a liquid is heated in a closed vessel."
+      },
+      {
+        "id": "D",
+        "text": "Evaporation is a surface phenomenon at all temperatures, whereas boiling involves bubble formation below the surface when vapour pressure equals atmospheric pressure."
+      }
+    ],
+    "answer": "D",
+    "solution": "Evaporation takes place spontaneously at all temperatures only at the liquid surface. Boiling occurs at a specific temperature where vapour pressure equals external pressure and involves bubble formation below the surface. Note that boiling does not occur in a closed vessel."
+  },
+  {
+    "id": "lqs-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why do soaps and detergents help clean greasy stains from fabric?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They increase the surface tension of water so droplets become spherical."
+      },
+      {
+        "id": "B",
+        "text": "They lower the surface tension of water, allowing the solution to penetrate fibres and surround grease."
+      },
+      {
+        "id": "C",
+        "text": "They increase the viscosity of water so it flows more slowly."
+      },
+      {
+        "id": "D",
+        "text": "They raise the boiling point of water above $100^\\circ\\text{C}$."
+      }
+    ],
+    "answer": "B",
+    "solution": "Adding soaps or detergents lowers the surface tension of water. Because of this lower surface tension, the solution penetrates into fabric fibres, surrounds greasy substances, and washes them away."
+  },
+  {
+    "id": "lqs-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Diethyl ether has a vapour pressure of $185.3\\text{ mm Hg}$ at $0^\\circ\\text{C}$ ($273\\text{ K}$) and $442.2\\text{ mm Hg}$ at $20^\\circ\\text{C}$ ($293\\text{ K}$). Using the Clausius-Clapeyron equation ($R = 8.314\\text{ J mol}^{-1}\\text{ K}^{-1}$), what is its approximate molar heat of vaporisation $\\Delta H$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$12.5\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$28.9\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$41.6\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$57.8\\text{ kJ mol}^{-1}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $\\log\\left(\\frac{P_2}{P_1}\\right) = \\frac{\\Delta H}{2.303 R}\\left(\\frac{1}{T_1} - \\frac{1}{T_2}\\right)$: $\\log\\left(\\frac{442.2}{185.3}\\right) = 0.3777$, and $\\frac{1}{273} - \\frac{1}{293} = 2.500 \\times 10^{-4}\\text{ K}^{-1}$. Solving gives $\\Delta H = \\frac{0.3777 \\times 2.303 \\times 8.314}{2.500 \\times 10^{-4}} \\approx 28930\\text{ J mol}^{-1} \\approx 28.9\\text{ kJ mol}^{-1}$."
+  },
+  {
+    "id": "lqs-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A liquid of viscosity $5\\text{ poise}$ is in laminar flow over a plate of area $0.04\\text{ m}^2$. What tangential force is needed to maintain a velocity gradient of $100\\text{ s}^{-1}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2.0\\text{ N}$"
+      },
+      {
+        "id": "B",
+        "text": "$20.0\\text{ N}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.2\\text{ N}$"
+      },
+      {
+        "id": "D",
+        "text": "$200\\text{ N}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "First convert $\\eta$ to SI units: $5\\text{ poise} = 5 \\times 10^{-1}\\text{ kg m}^{-1}\\text{ s}^{-1} = 0.5\\text{ N s m}^{-2}$. Applying $F = \\eta A \\frac{du}{dz}$ gives $F = 0.5 \\times 0.04 \\times 100 = 2.0\\text{ N}$."
+  }
+]

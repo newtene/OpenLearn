@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ngt-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the binomial expansion of $(I + II)^n$ ($n \\in \\mathbb{N}$), if $\\frac{n+1}{1 + |I/II|} = m$ is an integer, which term(s) is/are numerically greatest?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only $T_m$"
+      },
+      {
+        "id": "B",
+        "text": "Only $T_{m+1}$"
+      },
+      {
+        "id": "C",
+        "text": "Both $T_m$ and $T_{m+1}$"
+      },
+      {
+        "id": "D",
+        "text": "Both $T_{m+1}$ and $T_{m+2}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "When $\\frac{n+1}{1 + |I/II|} = m$ is an integer, the inequality $\\frac{n+1}{1 + |I/II|} - 1 \\le r \\le \\frac{n+1}{1 + |I/II|}$ becomes $m - 1 \\le r \\le m$. Both integers $r = m - 1$ and $r = m$ satisfy this, yielding $T_m$ and $T_{m+1}$ with equal maximum magnitude."
+  },
+  {
+    "id": "ngt-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Find the numerically greatest term in the expansion of $(1 + x)^{10}$ when $x = \\frac{1}{2}$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$T_3$"
+      },
+      {
+        "id": "B",
+        "text": "$T_4$"
+      },
+      {
+        "id": "C",
+        "text": "$T_5$"
+      },
+      {
+        "id": "D",
+        "text": "$T_3$ and $T_4$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Here $n = 10$, $I = 1$, and $II = \\frac{1}{2}$, so $|I/II| = 2$. Then $\\frac{n+1}{1 + |I/II|} = \\frac{11}{1 + 2} = \\frac{11}{3} = 3.67\\ldots$, which is non-integral with integral part $m = 3$. Thus $T_{3+1} = T_4$ is the unique numerically greatest term."
+  },
+  {
+    "id": "ngt-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which term(s) is/are numerically greatest in the expansion of $(3 - 5x)^{11}$ when $x = \\frac{1}{5}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only $T_3$"
+      },
+      {
+        "id": "B",
+        "text": "Only $T_4$"
+      },
+      {
+        "id": "C",
+        "text": "$T_3$ and $T_4$"
+      },
+      {
+        "id": "D",
+        "text": "$T_4$ and $T_5$"
+      }
+    ],
+    "answer": "C",
+    "solution": "At $x = \\frac{1}{5}$, $I = 3$ and $II = -5(\\frac{1}{5}) = -1$, so $|I/II| = 3$. Computing $\\frac{n+1}{1 + |I/II|} = \\frac{11+1}{1+3} = \\frac{12}{4} = 3$, which is an integer ($m = 3$). Therefore, $2 \\le r \\le 3$, so both $T_3$ and $T_4$ are numerically greatest."
+  },
+  {
+    "id": "ngt-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Find the numerically greatest term in the expansion of $(2 + 3x)^9$ when $x = \\frac{3}{2}$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$T_6$"
+      },
+      {
+        "id": "B",
+        "text": "$T_7$"
+      },
+      {
+        "id": "C",
+        "text": "$T_8$"
+      },
+      {
+        "id": "D",
+        "text": "$T_6$ and $T_7$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At $x = \\frac{3}{2}$, $I = 2$ and $II = 3 \\cdot \\frac{3}{2} = \\frac{9}{2}$, so $|I/II| = \\frac{4}{9}$. Then $\\frac{n+1}{1 + |I/II|} = \\frac{10}{1 + 4/9} = \\frac{90}{13} \\approx 6.92$, which is non-integral with integral part $m = 6$. Hence $T_{6+1} = T_7$ is the unique numerically greatest term."
+  },
+  {
+    "id": "ngt-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If only the 7th term in the expansion of $\\left(\\frac{x}{4} + \\frac{3}{4}\\right)^n$ has the numerically greatest coefficient, find the positive integer $n$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$7$"
+      },
+      {
+        "id": "B",
+        "text": "$8$"
+      },
+      {
+        "id": "C",
+        "text": "$9$"
+      },
+      {
+        "id": "D",
+        "text": "$10$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Setting $x = 1$ gives $I = \\frac{1}{4}$ and $II = \\frac{3}{4}$, so $|I/II| = \\frac{1}{3}$. Since only $T_7$ ($r = 6$) is greatest, we require $6 < \\frac{n+1}{1 + 1/3} < 7 \\implies 6 < \\frac{3(n+1)}{4} < 7$. Multiplying by $\\frac{4}{3}$ gives $8 < n + 1 < \\frac{28}{3} = 9.33\\ldots$, so $7 < n < 8.33\\ldots$, which yields $n = 8$."
+  },
+  {
+    "id": "ngt-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For what range of positive real values of $x$ is $T_5$ the unique numerically greatest term in the expansion of $(1 + x)^8$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{3}{4} < x < \\frac{4}{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{4}{5} < x < \\frac{5}{4}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{4}{5} \\le x \\le \\frac{5}{4}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{5}{4} < x < \\frac{4}{3}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Here $n = 8$, $I = 1$, $II = x > 0$, so $|I/II| = \\frac{1}{x}$. For $T_5$ ($r = 4$) to be the unique numerically greatest term, we need $4 < \\frac{8+1}{1 + 1/x} < 5 \\implies 4 < \\frac{9x}{x+1} < 5$. From $4x + 4 < 9x$, we get $x > \\frac{4}{5}$. From $9x < 5x + 5$, we get $x < \\frac{5}{4}$. Thus $\\frac{4}{5} < x < \\frac{5}{4}$."
+  }
+]

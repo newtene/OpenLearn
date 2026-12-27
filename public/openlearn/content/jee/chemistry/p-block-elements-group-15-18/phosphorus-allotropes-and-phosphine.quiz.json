@@ -1,0 +1,158 @@
+[
+  {
+    "id": "phos-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which property correctly distinguishes white phosphorus from red phosphorus?",
+    "options": [
+      {
+        "id": "A",
+        "text": "White phosphorus is insoluble in $\\text{CS}_2$, whereas red phosphorus is soluble in $\\text{CS}_2$"
+      },
+      {
+        "id": "B",
+        "text": "White phosphorus is odourless, whereas red phosphorus has a garlic odour"
+      },
+      {
+        "id": "C",
+        "text": "White phosphorus glows in the dark and is soluble in $\\text{CS}_2$, whereas red phosphorus does neither"
+      },
+      {
+        "id": "D",
+        "text": "White phosphorus is a complex polymer, whereas red phosphorus consists of discrete $\\text{P}_4$ tetrahedra"
+      }
+    ],
+    "answer": "C",
+    "solution": "White phosphorus consists of discrete $\\text{P}_4$ molecules, has a garlic odour, is soluble in $\\text{CS}_2$, and shows phosphorescence (glows in the dark). Red phosphorus is an odourless complex polymer that is insoluble in $\\text{CS}_2$ and does not glow in the dark."
+  },
+  {
+    "id": "phos-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the correct increasing order of stability, melting point, and density among the allotropes of phosphorus?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Black} < \\text{Red} < \\text{White}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{White} < \\text{Red} < \\text{Black}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Red} < \\text{White} < \\text{Black}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{White} < \\text{Black} < \\text{Red}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "As the structure progresses from discrete strained $\\text{P}_4$ molecules (white) to a complex polymer (red) to compact crystalline layers (black), stability, melting point, and density all increase in the order $\\text{White} < \\text{Red} < \\text{Black}$."
+  },
+  {
+    "id": "phos-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How are $\\alpha$-black phosphorus and $\\beta$-black phosphorus prepared respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\alpha$-black from white P at $473\\text{ K}$ under high pressure; $\\beta$-black from red P at $803\\text{ K}$ in a sealed tube"
+      },
+      {
+        "id": "B",
+        "text": "$\\alpha$-black from red P at $803\\text{ K}$ in a sealed tube; $\\beta$-black from white P at $473\\text{ K}$ under high pressure"
+      },
+      {
+        "id": "C",
+        "text": "$\\alpha$-black from white P at $573\\text{ K}$ in an inert medium; $\\beta$-black from red P at $673\\text{ K}$ in air"
+      },
+      {
+        "id": "D",
+        "text": "Both are formed by heating white P at $803\\text{ K}$ in an open vessel"
+      }
+    ],
+    "answer": "B",
+    "solution": "Heating red phosphorus in a sealed tube at $803\\text{ K}$ produces $\\alpha$-black phosphorus, whereas heating white phosphorus under high pressure at $473\\text{ K}$ produces $\\beta$-black phosphorus."
+  },
+  {
+    "id": "phos-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which reaction produces the purest sample of phosphine ($\\text{PH}_3$) free from inflammable $\\text{P}_2\\text{H}_4$ and $\\text{P}_4$ impurities?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{P}_4 + 3\\text{NaOH} + 3\\text{H}_2\\text{O} \\longrightarrow \\text{PH}_3 + 3\\text{NaH}_2\\text{PO}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Ca}_3\\text{P}_2 + 6\\text{H}_2\\text{O} \\longrightarrow 3\\text{Ca(OH)}_2 + 2\\text{PH}_3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{PH}_4\\text{I} + \\text{KOH} \\longrightarrow \\text{KI} + \\text{PH}_3 + \\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\text{AlP} + 3\\text{H}_2\\text{SO}_4 \\longrightarrow \\text{Al}_2(\\text{SO}_4)_3 + 2\\text{PH}_3$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Crude $\\text{PH}_3$ is absorbed in $\\text{HI}$ to form phosphonium iodide ($\\text{PH}_4\\text{I}$), leaving impurities behind. Treating $\\text{PH}_4\\text{I}$ with $\\text{KOH}$ then liberates the purest $\\text{PH}_3$."
+  },
+  {
+    "id": "phos-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When phosphine ($\\text{PH}_3$) is passed into an aqueous $\\text{AgNO}_3$ solution, a yellow precipitate initially forms and turns black on standing. What are the yellow and black precipitates, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Ag}_3\\text{P}$ (yellow) and $\\text{Ag}_2\\text{O}$ (black)"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Ag}_3\\text{P}\\cdot 3\\text{AgNO}_3$ (yellow) and metallic $\\text{Ag}$ (black)"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Ag}_3\\text{PO}_4$ (yellow) and $\\text{Ag}_3\\text{P}$ (black)"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Ag}_2\\text{HPO}_3$ (yellow) and $\\text{Ag}$ (black)"
+      }
+    ],
+    "answer": "B",
+    "solution": "Phosphine reacts with $\\text{AgNO}_3$ via $\\text{PH}_3 + 6\\text{AgNO}_3 \\longrightarrow [\\text{Ag}_3\\text{P}\\cdot 3\\text{AgNO}_3\\downarrow] + 3\\text{HNO}_3$ to give a yellow precipitate, which on standing in water decomposes: $\\text{Ag}_3\\text{P}\\cdot 3\\text{AgNO}_3 + 3\\text{H}_2\\text{O} \\longrightarrow 6\\text{Ag}\\downarrow + 3\\text{HNO}_3 + \\text{H}_3\\text{PO}_3$, forming a black precipitate of metallic silver."
+  },
+  {
+    "id": "phos-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the reaction $\\text{PH}_3 + 4\\text{HCHO} + \\text{HCl} \\longrightarrow \\text{X}$, what is the product $\\text{X}$ and its practical application?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[\\text{P(CH}_2\\text{OH)}_4]^+\\text{Cl}^-$, used for making fireproof cotton fabrics"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{PH}_4\\text{Cl}$, used in Holme's signals"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{PCl}_3$, used in smoke screens"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{H}_3\\text{PO}_4$, used as a dehydrating agent"
+      }
+    ],
+    "answer": "A",
+    "solution": "Phosphine reacts with formaldehyde and $\\text{HCl}$ according to $\\text{PH}_3 + 4\\text{HCHO} + \\text{HCl} \\longrightarrow [\\text{P(CH}_2\\text{OH)}_4]^+\\text{Cl}^-$, a white/colourless solid used to make fireproof cotton fabrics."
+  }
+]

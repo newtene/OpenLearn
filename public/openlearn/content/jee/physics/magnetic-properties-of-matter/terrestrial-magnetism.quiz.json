@@ -1,0 +1,158 @@
+[
+  {
+    "id": "tm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Who first suggested that Earth behaves as a magnet, and how is Earth's magnetic dipole oriented relative to its rotation axis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dr. William Gilbert; inclined at $11.5^\\circ$ with its magnetic south pole in the northern hemisphere"
+      },
+      {
+        "id": "B",
+        "text": "Dr. William Gilbert; inclined at $11.5^\\circ$ with its magnetic north pole in the northern hemisphere"
+      },
+      {
+        "id": "C",
+        "text": "Dr. William Gilbert; exactly aligned with the rotation axis ($0^\\circ$) with its magnetic south pole in the northern hemisphere"
+      },
+      {
+        "id": "D",
+        "text": "Michael Faraday; inclined at $42^\\circ$ with its magnetic south pole in the southern hemisphere"
+      }
+    ],
+    "answer": "A",
+    "solution": "Dr. William Gilbert first suggested towards the end of the sixteenth century that Earth is magnetised. Earth behaves as a magnetic dipole inclined at $11.5^\\circ$ to its rotation axis, with its magnetic south pole located in the northern hemisphere."
+  },
+  {
+    "id": "tm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the values of the angle of dip $\\phi$ at the magnetic equator and at the magnetic poles, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$90^\\circ$ and $0^\\circ$"
+      },
+      {
+        "id": "B",
+        "text": "$0^\\circ$ and $90^\\circ$"
+      },
+      {
+        "id": "C",
+        "text": "$45^\\circ$ and $90^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "$0^\\circ$ and $42^\\circ$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Near the magnetic equator, Earth's magnetic field lines are parallel to the surface, so $\\phi = 0^\\circ$. Near the magnetic poles, the field lines are perpendicular to the surface, so $\\phi = 90^\\circ$."
+  },
+  {
+    "id": "tm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The magnetic declination at London is $10^\\circ\\text{ W}$. What does this indicate about a compass needle at London?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The north pole of the needle dips $10^\\circ$ downward below the horizontal"
+      },
+      {
+        "id": "B",
+        "text": "The north pole of the needle points $10^\\circ$ to the east (right) of geographical north"
+      },
+      {
+        "id": "C",
+        "text": "The north pole of the needle points $10^\\circ$ to the west (left) of geographical north"
+      },
+      {
+        "id": "D",
+        "text": "The magnetic equator passes $10^\\circ$ west of London"
+      }
+    ],
+    "answer": "C",
+    "solution": "Declination $\\theta$ is the angle between the geographical meridian (GM) and the magnetic meridian (MM). A declination of $10^\\circ\\text{ W}$ means the north pole of the compass needle points $10^\\circ$ west (left) of geographical north."
+  },
+  {
+    "id": "tm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "At a certain place, the horizontal component of Earth's magnetic field is $35\\ \\mu\\text{T}$ and the angle of dip is $60^\\circ$. What is the magnitude of the resultant magnetic field $B_I$ at this place?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$17.5\\ \\mu\\text{T}$"
+      },
+      {
+        "id": "B",
+        "text": "$35\\sqrt{3}\\ \\mu\\text{T}$"
+      },
+      {
+        "id": "C",
+        "text": "$70\\ \\mu\\text{T}$"
+      },
+      {
+        "id": "D",
+        "text": "$35\\sqrt{2}\\ \\mu\\text{T}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using $B_H = B_I \\cos\\phi$, we have $B_I = \\frac{B_H}{\\cos 60^\\circ} = \\frac{35\\ \\mu\\text{T}}{0.5} = 70\\ \\mu\\text{T}$."
+  },
+  {
+    "id": "tm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "At a location in the Southern Hemisphere (SHS), the vertical component $B_V$ and horizontal component $B_H$ satisfy $B_H = \\sqrt{3}\\,B_V$. Find the angle of dip $\\phi$ and the resultant field $B_I$ in terms of $B_H$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\phi = 30^\\circ$, $B_I = \\frac{2}{\\sqrt{3}}B_H$"
+      },
+      {
+        "id": "B",
+        "text": "$\\phi = 60^\\circ$, $B_I = 2B_H$"
+      },
+      {
+        "id": "C",
+        "text": "$\\phi = 30^\\circ$, $B_I = \\frac{\\sqrt{3}}{2}B_H$"
+      },
+      {
+        "id": "D",
+        "text": "$\\phi = 45^\\circ$, $B_I = \\sqrt{2}B_H$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $\\tan\\phi = \\frac{B_V}{B_H} = \\frac{1}{\\sqrt{3}}$, we get $\\phi = 30^\\circ$. Then $B_I = \\frac{B_H}{\\cos 30^\\circ} = \\frac{B_H}{\\sqrt{3}/2} = \\frac{2}{\\sqrt{3}}B_H$."
+  },
+  {
+    "id": "tm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A Dip-Circle is placed in a vertical plane making an angle of $60^\\circ$ with the magnetic meridian at a place where the true angle of dip is $30^\\circ$. What is the tangent of the apparent angle of dip $\\phi'$ in this plane?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2\\sqrt{3}}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2}{\\sqrt{3}}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\sqrt{3}}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sqrt{3}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In a vertical plane at angle $\\alpha = 60^\\circ$ to the magnetic meridian, $B_V$ is unchanged while the effective horizontal component is $B_H' = B_H \\cos 60^\\circ = \\frac{B_H}{2}$. Therefore, $\\tan\\phi' = \\frac{B_V}{B_H'} = \\frac{\\tan\\phi}{\\cos 60^\\circ} = \\frac{\\tan 30^\\circ}{1/2} = \\frac{1/\\sqrt{3}}{1/2} = \\frac{2}{\\sqrt{3}}$."
+  }
+]

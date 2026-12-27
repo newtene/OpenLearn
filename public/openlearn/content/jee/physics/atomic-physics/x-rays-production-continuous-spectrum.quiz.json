@@ -1,0 +1,158 @@
+[
+  {
+    "id": "xrc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following correctly describes the wavelength range and nature of X-rays?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Invisible electromagnetic waves with wavelengths between $0.1\\text{ \\AA}$ and $10\\text{ \\AA}$"
+      },
+      {
+        "id": "B",
+        "text": "Mechanical waves with wavelengths between $100\\text{ \\AA}$ and $1000\\text{ \\AA}$"
+      },
+      {
+        "id": "C",
+        "text": "Visible electromagnetic waves with photon energy equal to visible light"
+      },
+      {
+        "id": "D",
+        "text": "Streams of fast-moving protons with speed $3 \\times 10^8\\text{ m/s}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "X-rays (discovered by Roentgen) are invisible electromagnetic waves traveling at $c = 3 \\times 10^8\\text{ m/s}$ in vacuum, with wavelengths between $0.1\\text{ \\AA}$ and $10\\text{ \\AA}$ and photon energies around $1000$ times greater than visible light."
+  },
+  {
+    "id": "xrc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a Coolidge tube, why is a copper block and copper rod attached behind the metallic target?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To collimate the electron beam before it hits the target"
+      },
+      {
+        "id": "B",
+        "text": "To conduct away and absorb the heat generated when electrons strike the target"
+      },
+      {
+        "id": "C",
+        "text": "To increase the accelerating voltage between the filament and target"
+      },
+      {
+        "id": "D",
+        "text": "To emit additional electrons from the target surface"
+      }
+    ],
+    "answer": "B",
+    "solution": "When fast-moving electrons strike the target, a large part of their kinetic energy is converted into heat. The copper block and copper rod conduct this heat away and absorb it so the target does not overheat."
+  },
+  {
+    "id": "xrc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "To increase the number of X-ray photons emitted per second in a Coolidge tube without changing the cutoff wavelength $\\lambda_{\\min}$, one should increase:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The accelerating voltage between the filament and target"
+      },
+      {
+        "id": "B",
+        "text": "The atomic number $Z$ of the target"
+      },
+      {
+        "id": "C",
+        "text": "The voltage across the filament"
+      },
+      {
+        "id": "D",
+        "text": "The specific heat capacity of the target"
+      }
+    ],
+    "answer": "C",
+    "solution": "Increasing the voltage across the filament heats it further and emits more electrons per second, thereby increasing the number of X-ray photons. Since the accelerating voltage $V$ is unchanged, $\\lambda_{\\min} = \\frac{hc}{eV}$ remains the same."
+  },
+  {
+    "id": "xrc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An X-ray tube operates at an accelerating potential of $25\\text{ kV}$. What is the minimum (cutoff) wavelength $\\lambda_{\\min}$ of the emitted X-rays? (Use $hc = 12400\\text{ eV}\\cdot\\text{\\AA}$)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.25\\text{ \\AA}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.496\\text{ \\AA}$"
+      },
+      {
+        "id": "C",
+        "text": "$2.02\\text{ \\AA}$"
+      },
+      {
+        "id": "D",
+        "text": "$496\\text{ \\AA}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Converting $V = 25\\text{ kV} = 25000\\text{ V}$, we apply $\\lambda_{\\min} = \\frac{12400}{V\\text{ (in volts)}}\\text{ \\AA} = \\frac{12400}{25000}\\text{ \\AA} = 0.496\\text{ \\AA}$."
+  },
+  {
+    "id": "xrc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An X-ray tube operates at $40\\text{ kV}$. An electron loses $10\\%$ of its kinetic energy in its first collision with the target to emit an X-ray photon. What is the wavelength of this photon? (Take $hc = 1242\\text{ eV}\\cdot\\text{nm}$)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.031\\text{ nm}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.31\\text{ nm}$"
+      },
+      {
+        "id": "C",
+        "text": "$3.1\\text{ nm}$"
+      },
+      {
+        "id": "D",
+        "text": "$31\\text{ nm}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The kinetic energy of the electron is $K = eV = 40 \\times 10^3\\text{ eV}$. The photon energy is $10\\%$ of $K$, so $E = 0.10 \\times 40 \\times 10^3\\text{ eV} = 4 \\times 10^3\\text{ eV}$. Therefore, $\\lambda = \\frac{hc}{E} = \\frac{1242\\text{ eV}\\cdot\\text{nm}}{4 \\times 10^3\\text{ eV}} = 0.3105\\text{ nm} \\approx 0.31\\text{ nm}$."
+  },
+  {
+    "id": "xrc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a Coolidge tube, the target of atomic number $Z$ is replaced by a different target of atomic number $Z' > Z$, and simultaneously the accelerating voltage is doubled from $V$ to $2V$. How does the cutoff wavelength $\\lambda_{\\min}$ change?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It becomes half of its initial value"
+      },
+      {
+        "id": "B",
+        "text": "It doubles"
+      },
+      {
+        "id": "C",
+        "text": "It remains unchanged"
+      },
+      {
+        "id": "D",
+        "text": "It decreases by a factor of $2(Z'/Z)$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The cutoff wavelength $\\lambda_{\\min} = \\frac{hc}{eV}$ is independent of the target atomic number $Z$ and inversely proportional to the accelerating voltage $V$. Replacing $Z$ with $Z'$ has no effect on $\\lambda_{\\min}$, while doubling $V$ to $2V$ halves $\\lambda_{\\min}$."
+  }
+]

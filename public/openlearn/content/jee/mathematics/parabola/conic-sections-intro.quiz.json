@@ -1,0 +1,158 @@
+[
+  {
+    "id": "csi-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A double right circular cone has semi-vertical angle $\\phi = 30^\\circ$. A plane $P$ not passing through the vertex makes an angle $\\theta = 30^\\circ$ with the vertical axis. Which conic section is formed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Circle"
+      },
+      {
+        "id": "B",
+        "text": "Ellipse"
+      },
+      {
+        "id": "C",
+        "text": "Parabola"
+      },
+      {
+        "id": "D",
+        "text": "Hyperbola"
+      }
+    ],
+    "answer": "C",
+    "solution": "When a plane $P$ does not pass through the vertex and makes an angle $\\theta = \\phi$ with the vertical axis, it is parallel to a generator of the cone and forms a **parabola**."
+  },
+  {
+    "id": "csi-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the mathematical definition of a conic $\\frac{PS}{PM} = e$, what is the straight line passing through the focus $S$ and perpendicular to the directrix called?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vertex"
+      },
+      {
+        "id": "B",
+        "text": "Axis"
+      },
+      {
+        "id": "C",
+        "text": "Latus rectum"
+      },
+      {
+        "id": "D",
+        "text": "Double ordinate"
+      }
+    ],
+    "answer": "B",
+    "solution": "By definition, the line passing through the focus and perpendicular to the directrix is called the **axis** of the conic."
+  },
+  {
+    "id": "csi-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the locus of a point that moves such that the ratio of its distance from $(0, 3)$ to its perpendicular distance from the line $x - 3y + 9 = 0$ is $4$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A hyperbola"
+      },
+      {
+        "id": "B",
+        "text": "An ellipse"
+      },
+      {
+        "id": "C",
+        "text": "A pair of real and distinct straight lines"
+      },
+      {
+        "id": "D",
+        "text": "A pair of coincident straight lines"
+      }
+    ],
+    "answer": "C",
+    "solution": "Substituting $(0, 3)$ into $x - 3y + 9 = 0$ gives $0 - 3(3) + 9 = 0$, so the focus lies on the directrix ($\\Delta = 0$). Since $e = 4 > 1$, the locus is a **pair of real and distinct straight lines**."
+  },
+  {
+    "id": "csi-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which conic section is represented by the equation $x^2 + 2y^2 - 2xy + 8x + 10y - 36 = 0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Parabola"
+      },
+      {
+        "id": "B",
+        "text": "Ellipse"
+      },
+      {
+        "id": "C",
+        "text": "Hyperbola"
+      },
+      {
+        "id": "D",
+        "text": "Pair of straight lines"
+      }
+    ],
+    "answer": "B",
+    "solution": "Here $a = 1$, $b = 2$, $h = -1$, $g = 4$, $f = 5$, $c = -36$. Computing $\\Delta = abc + 2fgh - af^2 - bg^2 - ch^2 = -72 - 40 - 25 - 32 + 36 = -133 \\neq 0$. Also $h^2 = 1 < 2 = ab$. Since $\\Delta \\neq 0$ and $h^2 < ab$, it is an **ellipse**."
+  },
+  {
+    "id": "csi-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When the focus $S$ lies on the directrix and the eccentricity is $e = 2$, what is the angle $\\theta$ that each of the resulting real and distinct lines makes with the directrix?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$30^\\circ$"
+      },
+      {
+        "id": "B",
+        "text": "$45^\\circ$"
+      },
+      {
+        "id": "C",
+        "text": "$60^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "$90^\\circ$"
+      }
+    ],
+    "answer": "A",
+    "solution": "When the focus $S$ lies on the directrix, $e = \\frac{PS}{PM} = \\csc\\theta$. Setting $\\csc\\theta = 2$ gives $\\sin\\theta = \\frac{1}{2}$, so $\\theta = 30^\\circ$."
+  },
+  {
+    "id": "csi-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A conic has the $y$-axis as its directrix and the origin as its focus. If its equation is $y^2 = 3x^2$, what is its eccentricity $e$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sqrt{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$4$"
+      }
+    ],
+    "answer": "B",
+    "solution": "With the $y$-axis ($x = 0$) as directrix and origin as focus, $x^2 + y^2 = e^2 x^2 \\implies y^2 = (e^2 - 1)x^2$. Comparing with $y^2 = 3x^2$ gives $e^2 - 1 = 3 \\implies e^2 = 4 \\implies e = 2$ (since $e \\ge 0$)."
+  }
+]

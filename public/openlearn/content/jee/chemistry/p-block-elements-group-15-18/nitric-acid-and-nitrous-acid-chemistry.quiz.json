@@ -1,0 +1,158 @@
+[
+  {
+    "id": "nita-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the Ostwald process for the manufacture of nitric acid, which catalyst and conditions are used for the oxidation of $NH_3$ to $NO$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Iron oxide with $K_2O$ and $Al_2O_3$ at $700\\text{ K}$ and $200\\text{ bar}$"
+      },
+      {
+        "id": "B",
+        "text": "$Pt/Rh$ gauze catalyst at $500\\text{ K}$ and $9\\text{ bar}$"
+      },
+      {
+        "id": "C",
+        "text": "$V_2O_5$ catalyst at $720\\text{ K}$ and $2\\text{ bar}$"
+      },
+      {
+        "id": "D",
+        "text": "Electric arc at $3000^\\circ\\text{C}$ without any catalyst"
+      }
+    ],
+    "answer": "B",
+    "solution": "In Ostwald's process, ammonia is catalytically oxidised by atmospheric oxygen over a $Pt/Rh$ gauze catalyst at $500\\text{ K}$ and $9\\text{ bar}$: $4NH_3(g) + 5O_2(g) \\rightarrow 4NO(g) + 6H_2O(g)$."
+  },
+  {
+    "id": "nita-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the composition of aqua regia, which dissolves noble metals like gold and platinum?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$75\\%$ conc. $HNO_3$ and $25\\%$ conc. $HCl$"
+      },
+      {
+        "id": "B",
+        "text": "$50\\%$ conc. $HNO_3$ and $50\\%$ conc. $H_2SO_4$"
+      },
+      {
+        "id": "C",
+        "text": "$25\\%$ conc. $HNO_3$ and $75\\%$ conc. $HCl$"
+      },
+      {
+        "id": "D",
+        "text": "$25\\%$ conc. $HCl$ and $75\\%$ conc. $H_2SO_4$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Aqua regia consists of $1$ part concentrated $HNO_3$ ($25\\%$) and $3$ parts concentrated $HCl$ ($75\\%$) by volume."
+  },
+  {
+    "id": "nita-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When zinc reacts with dilute $HNO_3$ and concentrated $HNO_3$ separately, the gaseous nitrogen-containing products formed are respectively:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$NO$ and $NO_2$"
+      },
+      {
+        "id": "B",
+        "text": "$N_2O$ and $NO_2$"
+      },
+      {
+        "id": "C",
+        "text": "$N_2$ and $NO$"
+      },
+      {
+        "id": "D",
+        "text": "$NH_3$ and $N_2O$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Zinc reacts with dilute $HNO_3$ to give nitrous oxide ($N_2O$): $4Zn + 10HNO_3(\\text{dil.}) \\rightarrow 4Zn(NO_3)_2 + N_2O + 5H_2O$, and with concentrated $HNO_3$ to give nitrogen dioxide ($NO_2$): $Zn + 4HNO_3(\\text{conc.}) \\rightarrow Zn(NO_3)_2 + 2NO_2 + 2H_2O$."
+  },
+  {
+    "id": "nita-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following pairs correctly matches the non-metal or metalloid with the oxyacid formed when it is oxidised by hot, concentrated $HNO_3$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$I_2 \\rightarrow HI$ and $P \\rightarrow H_3PO_3$"
+      },
+      {
+        "id": "B",
+        "text": "$S \\rightarrow H_2SO_3$ and $As \\rightarrow H_3AsO_3$"
+      },
+      {
+        "id": "C",
+        "text": "$I_2 \\rightarrow HIO_3$ and $Sn \\rightarrow H_2SnO_3$"
+      },
+      {
+        "id": "D",
+        "text": "$C \\rightarrow H_2C_2O_4$ and $Sb \\rightarrow H_3SbO_3$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Hot, concentrated $HNO_3$ oxidises non-metals and metalloids to their oxyacids in the highest oxidation state: $I_2$ forms iodic acid ($HIO_3$) and $Sn$ forms meta-stannic acid ($H_2SnO_3$). $P$ forms $H_3PO_4$, $S$ forms $H_2SO_4$, $As$ forms $H_3AsO_4$, $Sb$ forms $H_3SbO_4$, and $C$ forms $H_2CO_3$."
+  },
+  {
+    "id": "nita-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In which of the following reactions does nitrous acid ($HNO_2$) act as a REDUCING agent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reaction with acidified $KI$"
+      },
+      {
+        "id": "B",
+        "text": "Reaction with $SnCl_2$ in $HCl$"
+      },
+      {
+        "id": "C",
+        "text": "Reaction with $H_2S$"
+      },
+      {
+        "id": "D",
+        "text": "Reaction with acidified $K_2Cr_2O_7$"
+      }
+    ],
+    "answer": "D",
+    "solution": "With acidified $K_2Cr_2O_7$, $HNO_2$ (nitrogen in $+3$) is oxidised to $HNO_3$ (nitrogen in $+5$): $K_2Cr_2O_7 + 3HNO_2 + 4H_2SO_4 \\rightarrow K_2SO_4 + Cr_2(SO_4)_3 + 3HNO_3 + 4H_2O$. In the other three reactions, $HNO_2$ acts as an oxidising agent and is reduced to $NO$."
+  },
+  {
+    "id": "nita-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When $SnCl_2$ is oxidised by $HNO_3$ in the presence of $HCl$, what are the nitrogen-containing products formed according to the overall balanced equation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$NO$ and $NO_2$"
+      },
+      {
+        "id": "B",
+        "text": "$NH_2OH$ and $NH_4NO_3$"
+      },
+      {
+        "id": "C",
+        "text": "$N_2O$ and $N_2$"
+      },
+      {
+        "id": "D",
+        "text": "$NH_4Cl$ and $N_2O$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Stannous chloride in $HCl$ reduces $HNO_3$ to hydroxylamine ($NH_2OH$) and ammonia, which combines with $HNO_3$ to form ammonium nitrate ($NH_4NO_3$): $7SnCl_2 + 14HCl + 3HNO_3 \\rightarrow 7SnCl_4 + NH_2OH + NH_4NO_3 + 5H_2O$."
+  }
+]

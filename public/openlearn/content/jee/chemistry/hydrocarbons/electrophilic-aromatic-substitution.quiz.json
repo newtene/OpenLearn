@@ -1,0 +1,158 @@
+[
+  {
+    "id": "easr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the $\\pi$-complex formed between benzene and molecular bromine ($\\mathrm{Br_2}$), how is the bromine molecule oriented with respect to the benzene ring?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Coplanar with the benzene ring and bonded to a single carbon atom"
+      },
+      {
+        "id": "B",
+        "text": "Located centrally and at right angles (perpendicular) to the plane of the benzene ring"
+      },
+      {
+        "id": "C",
+        "text": "Parallel to the benzene ring directly above two adjacent carbons"
+      },
+      {
+        "id": "D",
+        "text": "Dissociated into free $\\mathrm{Br^+}$ and $\\mathrm{Br^-}$ ions outside the ring"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the donor-acceptor $\\pi$-complex (charge-transfer complex) between benzene and bromine, the halogen molecule is located centrally and at right angles (perpendicular) to the plane of the benzene ring."
+  },
+  {
+    "id": "easr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the active electrophile in the nitration of benzene using a mixture of concentrated $\\mathrm{HNO_3}$ and concentrated $\\mathrm{H_2SO_4}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\mathrm{NO_3^-}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\mathrm{HNO_2^+}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\mathrm{NO_2^+}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\mathrm{NO^+}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In mixed acid, $\\mathrm{HNO_3}$ acts as a base toward $\\mathrm{H_2SO_4}$ to generate the nitronium ion ($\\mathrm{NO_2^+}$) according to $\\mathrm{HNO_3 + 2H_2SO_4 \\rightleftharpoons NO_2^+ + H_3O^+ + 2HSO_4^-}$."
+  },
+  {
+    "id": "easr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why does sulphonation of deuterated benzene ($\\mathrm{C_6D_6}$) show a kinetic isotope effect, unlike nitration or halogenation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Step I involves cleavage of the $\\mathrm{C-D}$ bond and becomes slower"
+      },
+      {
+        "id": "B",
+        "text": "The $\\sigma$-complex energy barriers on both sides are comparable, so raising the Step II barrier ($\\mathrm{C-D}$ cleavage) makes reversion to reactants faster than product formation"
+      },
+      {
+        "id": "C",
+        "text": "$\\mathrm{SO_3}$ cannot form a $\\sigma$-complex with $\\mathrm{C_6D_6}$"
+      },
+      {
+        "id": "D",
+        "text": "Step III protonation of benzenesulphonate becomes the rate-determining step"
+      }
+    ],
+    "answer": "B",
+    "solution": "In sulphonation, the barriers on either side of the $\\sigma$-complex are roughly equal ($\\Delta G_1^\\neq \\approx \\Delta G_2^\\neq$). Cleaving a $\\mathrm{C-D}$ bond in Step II raises its activation barrier while Step I remains unchanged, so the intermediate reverts to reactants faster than it forms product, making Step II the rate-determining step."
+  },
+  {
+    "id": "easr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When benzene reacts with $n$-propyl chloride in the presence of anhydrous $\\mathrm{AlCl_3}$, what is the predominant product?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$n$-Propylbenzene"
+      },
+      {
+        "id": "B",
+        "text": "Isopropylbenzene"
+      },
+      {
+        "id": "C",
+        "text": "3-Propyl-1-chlorobenzene"
+      },
+      {
+        "id": "D",
+        "text": "No reaction"
+      }
+    ],
+    "answer": "B",
+    "solution": "The developing $1^\\circ$ propyl carbocation-like complex undergoes a $1,2$-hydride shift to the more stable $2^\\circ$ isopropyl carbocation, which attacks benzene to give isopropylbenzene predominantly."
+  },
+  {
+    "id": "easr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following correctly explains why Friedel-Crafts acylation stops cleanly at monoacylation, whereas Friedel-Crafts alkylation often leads to polyalkylation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acylium ions ($\\mathrm{R-C\\equiv O^+}$) are too bulky to attack a monosubstituted ring"
+      },
+      {
+        "id": "B",
+        "text": "Alkyl groups deactivate the ring, whereas acyl groups activate it"
+      },
+      {
+        "id": "C",
+        "text": "The introduced acyl group is electron-withdrawing, and its complexation with $\\mathrm{AlCl_3}$ makes it even more strongly electron-withdrawing, inhibiting further substitution"
+      },
+      {
+        "id": "D",
+        "text": "Acylation is irreversible whereas alkylation is reversible"
+      }
+    ],
+    "answer": "C",
+    "solution": "An acyl group ($\\mathrm{RCO-}$) is electron-withdrawing, and complexation with $\\mathrm{AlCl_3}$ in the final step makes it even more electron-withdrawing, strongly inhibiting further substitution. By contrast, an alkyl group is electron-releasing and activates the ring toward polyalkylation."
+  },
+  {
+    "id": "easr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which set of substrates/reagents will ALL fail to give a Friedel-Crafts alkylation product with $\\mathrm{AlCl_3}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nitrobenzene + $\\mathrm{CH_3Cl}$; Aniline + $\\mathrm{CH_3Cl}$; Benzene + chlorobenzene"
+      },
+      {
+        "id": "B",
+        "text": "Benzene + propene/$\\mathrm{HF}$; Toluene + $\\mathrm{CH_3Cl}$; Benzene + $t$-butyl chloride"
+      },
+      {
+        "id": "C",
+        "text": "Benzene + isopropanol/$\\mathrm{BF_3}$; Benzene + $n$-butyl bromide; Anisole + $\\mathrm{CH_3Cl}$"
+      },
+      {
+        "id": "D",
+        "text": "Toluene + $\\mathrm{CH_3COCl}$; Benzene + $\\mathrm{C_2H_5Cl}$; Benzene + cyclohexene/$\\mathrm{HF}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Nitrobenzene has a strong electron-withdrawing $-\\mathrm{NO_2}$ group, aniline ($-\\mathrm{NH_2}$) forms a strongly deactivating anilinium-$\\mathrm{AlCl_3}$ complex, and aryl halides (chlorobenzene) do not readily form carbocations so all three fail in Friedel-Crafts alkylation."
+  }
+]

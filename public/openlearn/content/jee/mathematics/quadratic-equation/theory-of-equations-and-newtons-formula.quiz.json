@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ten-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $\\alpha, \\beta, \\gamma$ are the roots of the cubic equation $2x^3 - 5x^2 + 7x - 9 = 0$, what is the value of $(\\alpha\\beta + \\beta\\gamma + \\gamma\\alpha) + \\alpha\\beta\\gamma$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$8$"
+      },
+      {
+        "id": "C",
+        "text": "$-1$"
+      },
+      {
+        "id": "D",
+        "text": "$-8$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By Vieta's formulas for $a_0 x^3 + a_1 x^2 + a_2 x + a_3 = 0$ with $a_0 = 2, a_1 = -5, a_2 = 7, a_3 = -9$, we have $\\alpha\\beta + \\beta\\gamma + \\gamma\\alpha = \\frac{a_2}{a_0} = \\frac{7}{2}$ and $\\alpha\\beta\\gamma = -\\frac{a_3}{a_0} = -\\left(-\\frac{9}{2}\\right) = \\frac{9}{2}$. Adding them gives $\\frac{7}{2} + \\frac{9}{2} = 8$."
+  },
+  {
+    "id": "ten-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If the equation $(k^2 - 9)x^2 + (k^2 - 5k + 6)x + (k - 3) = 0$ is satisfied by more than two distinct values of $x$, then $k$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-3$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$3$"
+      },
+      {
+        "id": "D",
+        "text": "$\\pm 3$"
+      }
+    ],
+    "answer": "C",
+    "solution": "An equation of degree $2$ with more than $2$ distinct roots must be an identity, so every coefficient equals $0$: $k^2 - 9 = 0 \\implies k = \\pm 3$; $k^2 - 5k + 6 = 0 \\implies k = 2, 3$; and $k - 3 = 0 \\implies k = 3$. The only common value is $k = 3$."
+  },
+  {
+    "id": "ten-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A cubic polynomial $f(x) = 0$ has rational coefficients, and two of its roots are $2$ and $1 - \\sqrt{3}$. What is the sum of all three roots of $f(x) = 0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3 - \\sqrt{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$4$"
+      },
+      {
+        "id": "C",
+        "text": "$2 + 2\\sqrt{3}$"
+      },
+      {
+        "id": "D",
+        "text": "$3 + \\sqrt{3}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since the polynomial has rational coefficients and $1 - \\sqrt{3}$ is an irrational root, its conjugate $1 + \\sqrt{3}$ must also be a root. Thus the three roots are $2$, $1 - \\sqrt{3}$, and $1 + \\sqrt{3}$, and their sum is $2 + (1 - \\sqrt{3}) + (1 + \\sqrt{3}) = 4$."
+  },
+  {
+    "id": "ten-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $\\alpha, \\beta, \\gamma$ are the roots of $x^3 - 4x^2 + 5x - 2 = 0$, find the value of $\\alpha^3 + \\beta^3 + \\gamma^3$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10$"
+      },
+      {
+        "id": "B",
+        "text": "$14$"
+      },
+      {
+        "id": "C",
+        "text": "$6$"
+      },
+      {
+        "id": "D",
+        "text": "$2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Comparing with $x^3 - px^2 + qx - r = 0$, we have $p = 4$, $q = 5$, and $r = 2$. Using $\\alpha^3 + \\beta^3 + \\gamma^3 = p^3 - 3pq + 3r$, we get $4^3 - 3(4)(5) + 3(2) = 64 - 60 + 6 = 10$."
+  },
+  {
+    "id": "ten-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $\\alpha$ and $\\beta$ be the roots of $x^2 - 5x - 2 = 0$. If $S_n = \\alpha^n + \\beta^n$, what is the value of $\\frac{S_{10} - 2S_8}{S_9}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3$"
+      },
+      {
+        "id": "B",
+        "text": "$5$"
+      },
+      {
+        "id": "C",
+        "text": "$7$"
+      },
+      {
+        "id": "D",
+        "text": "$10$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By Newton's Formula for $x^2 - 5x - 2 = 0$, $S_{n+2} - 5S_{n+1} - 2S_n = 0$. Putting $n = 8$ gives $S_{10} - 5S_9 - 2S_8 = 0 \\implies S_{10} - 2S_8 = 5S_9$. Dividing by $S_9$ gives $5$."
+  },
+  {
+    "id": "ten-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $\\alpha$ and $\\beta$ be the roots of $x^2 - 3x + 1 = 0$, and let $S_n = \\alpha^n + \\beta^n$. What is the value of $\\frac{S_{12} + S_8}{S_{10}}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5$"
+      },
+      {
+        "id": "B",
+        "text": "$6$"
+      },
+      {
+        "id": "C",
+        "text": "$7$"
+      },
+      {
+        "id": "D",
+        "text": "$9$"
+      }
+    ],
+    "answer": "C",
+    "solution": "By Newton's Formula for $x^2 - 3x + 1 = 0$, $S_{n+2} - 3S_{n+1} + S_n = 0$. Hence $S_{12} = 3S_{11} - S_{10}$ and $S_8 = 3S_9 - S_{10}$, so $S_{12} + S_8 = 3(S_{11} + S_9) - 2S_{10}$. Also, $S_{11} - 3S_{10} + S_9 = 0 \\implies S_{11} + S_9 = 3S_{10}$. Substituting this gives $S_{12} + S_8 = 3(3S_{10}) - 2S_{10} = 7S_{10}$, so the ratio is $7$."
+  }
+]

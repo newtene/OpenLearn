@@ -1,0 +1,158 @@
+[
+  {
+    "id": "clhc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A circular loop of radius $R$ carries a steady current $I$ in the anticlockwise direction when viewed along its axis. What is the magnetic field at its centre?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\mu_0 I}{2R}$, directed towards the viewer ($\\odot$)"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\mu_0 I}{2R}$, directed away from the viewer ($\\otimes$)"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\mu_0 I}{4R}$, directed towards the viewer ($\\odot$)"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\mu_0 I}{2\\pi R}$, directed away from the viewer ($\\otimes$)"
+      }
+    ],
+    "answer": "A",
+    "solution": "For a complete circular loop ($N = 1$), the magnetic field at the centre is $B = \\frac{\\mu_0 I}{2R}$. By the face-view rule, an anticlockwise current produces a magnetic field towards the viewer ($\\odot$)."
+  },
+  {
+    "id": "clhc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If the magnetic field at the centre of a full circular coil is $B_0$, what is the magnetic field at the centre of a quarter-circle arc of the same radius carrying the same current?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{B_0}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{B_0}{4}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{B_0}{6}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{B_0}{8}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "A quarter-circle subtends an angle $\\theta = \\frac{\\pi}{2}$ ($90^\\circ$), corresponding to $N = \\frac{1}{4}$ turn. Using $B_{\\text{arc}} = \\frac{B_0}{2\\pi}\\theta = \\frac{B_0}{2\\pi}\\left(\\frac{\\pi}{2}\\right) = \\frac{B_0}{4}$."
+  },
+  {
+    "id": "clhc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the ratio $\\frac{B_{\\text{centre}}}{B_{\\text{axis}}}$ for a circular coil of radius $a$ at an axial distance $x = \\frac{a}{\\sqrt{2}}$ from its centre?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\sqrt{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{5\\sqrt{5}}{8}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\left(\\frac{3}{2}\\right)^{3/2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{3}{2}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using $\\frac{B_{\\text{centre}}}{B_{\\text{axis}}} = \\left(1 + \\frac{x^2}{a^2}\\right)^{3/2}$ at $x = \\frac{a}{\\sqrt{2}}$, we get $\\left(1 + \\frac{1}{2}\\right)^{3/2} = \\left(\\frac{3}{2}\\right)^{3/2}$."
+  },
+  {
+    "id": "clhc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "At what axial distance $x$ from the centre of a circular coil of radius $r$ does the magnetic field equal $\\frac{B_{\\text{centre}}}{27}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\pm r\\sqrt{8}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\pm r\\sqrt{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\pm 3r$"
+      },
+      {
+        "id": "D",
+        "text": "$\\pm r\\sqrt{26}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using the inverse formula for $B_a = \\frac{B_c}{n}$ with $n = 27$: $$x = \\pm r\\sqrt{n^{2/3} - 1} = \\pm r\\sqrt{27^{2/3} - 1} = \\pm r\\sqrt{9 - 1} = \\pm r\\sqrt{8}$$"
+  },
+  {
+    "id": "clhc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For a circular coil of radius $r$ carrying current $i$ with $N$ turns, where are the points of inflection on the $B$-$x$ curve located, and what is the magnetic field at those points?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x = \\pm r$, $B = \\frac{\\mu_0 N i}{4\\sqrt{2}\\,r}$"
+      },
+      {
+        "id": "B",
+        "text": "$x = \\pm \\frac{r}{2}$, $B = \\frac{4\\mu_0 N i}{5\\sqrt{5}\\,r}$"
+      },
+      {
+        "id": "C",
+        "text": "$x = \\pm \\frac{r}{2}$, $B = \\frac{8\\mu_0 N i}{5\\sqrt{5}\\,r}$"
+      },
+      {
+        "id": "D",
+        "text": "$x = \\pm \\frac{r}{\\sqrt{2}}$, $B = \\frac{\\mu_0 N i}{3\\sqrt{3}\\,r}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Points of inflection ($\\frac{d^2 B}{dx^2} = 0$) occur at $x = \\pm \\frac{r}{2}$. Substituting $x = \\frac{r}{2}$ into $B = \\frac{\\mu_0 N i r^2}{2(r^2 + x^2)^{3/2}}$ gives $B = \\frac{\\mu_0 N i r^2}{2(5r^2/4)^{3/2}} = \\frac{4\\mu_0 N i}{5\\sqrt{5}\\,r}$."
+  },
+  {
+    "id": "clhc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two coaxial circular coils of radius $R$ and $N$ turns each are separated by a distance $R$ and carry equal currents $i$ in the same direction (Helmholtz coils). If $B_c = \\frac{\\mu_0 N i}{2R}$ is the centre field of one coil, what is the resultant magnetic field at the axial midpoint $O$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.716\\,B_c$"
+      },
+      {
+        "id": "B",
+        "text": "$1.432\\,B_c$"
+      },
+      {
+        "id": "C",
+        "text": "$2.000\\,B_c$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{4\\mu_0 N i}{5\\sqrt{5}\\,R}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At the midpoint $O$ ($x = R/2$ from each coil), each coil produces $B_1 = \\frac{4\\mu_0 N i}{5\\sqrt{5}\\,R}$. Because the currents flow in the same direction, the fields add: $$B = 2B_1 = \\frac{8\\mu_0 N i}{5\\sqrt{5}\\,R} = 0.716\\frac{\\mu_0 N i}{R} = 1.432\\,B_c$$"
+  }
+]

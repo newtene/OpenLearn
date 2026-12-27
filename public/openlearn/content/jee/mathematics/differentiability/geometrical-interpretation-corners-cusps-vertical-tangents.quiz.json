@@ -1,0 +1,158 @@
+[
+  {
+    "id": "geo-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $Rf'(a) = p$ and $Lf'(a) = q$ are both finite and $p \\neq q$, which of the following is true about $f(x)$ at $x = a$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$f$ is continuous and differentiable at $x = a$"
+      },
+      {
+        "id": "B",
+        "text": "$f$ is continuous at $x = a$ with a corner, and not differentiable at $x = a$"
+      },
+      {
+        "id": "C",
+        "text": "$f$ is discontinuous and not differentiable at $x = a$"
+      },
+      {
+        "id": "D",
+        "text": "$f$ has a vertical tangent at $x = a$"
+      }
+    ],
+    "answer": "B",
+    "solution": "When both one-sided derivatives $p = Rf'(a)$ and $q = Lf'(a)$ are finite, $f$ is guaranteed to be continuous at $x = a$. Because $p \\neq q$, the curve does not have a unique tangent at $x = a$, which geometrically implies a corner and non-differentiability."
+  },
+  {
+    "id": "geo-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement correctly describes the behavior of $f(x) = x^{1/3}$ at $x = 0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is differentiable at $x = 0$ with slope $0$"
+      },
+      {
+        "id": "B",
+        "text": "It has a corner at $x = 0$ with finite unequal derivatives"
+      },
+      {
+        "id": "C",
+        "text": "It has a cusp at $x = 0$ because $Rf'(0) \\to +\\infty$ and $Lf'(0) \\to -\\infty$"
+      },
+      {
+        "id": "D",
+        "text": "It has a unique vertical tangent at $x = 0$ without a corner or cusp, and is non-differentiable"
+      }
+    ],
+    "answer": "D",
+    "solution": "For $f(x) = x^{1/3}$, $f$ is continuous at $x = 0$, and both $Rf'(0) = \\lim_{h \\to 0^+} \\frac{h^{1/3}}{h} \\to +\\infty$ and $Lf'(0) = \\lim_{h \\to 0^+} \\frac{(-h)^{1/3}}{-h} \\to +\\infty$. Because both approach $+\\infty$, $f(x)$ has a unique vertical tangent without a corner or cusp, and is non-differentiable at $x = 0$."
+  },
+  {
+    "id": "geo-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For $g(x) = x^{2/3}$ at $x = 0$, what are the behaviors of $g'_+(0)$ and $g'_-(0)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$g'_+(0) \\to +\\infty$ and $g'_-(0) \\to -\\infty$ (vertical tangent with a cusp)"
+      },
+      {
+        "id": "B",
+        "text": "$g'_+(0) \\to +\\infty$ and $g'_-(0) \\to +\\infty$ (vertical tangent without a cusp)"
+      },
+      {
+        "id": "C",
+        "text": "$g'_+(0) = 0$ and $g'_-(0) = 0$ (horizontal tangent)"
+      },
+      {
+        "id": "D",
+        "text": "$g'_+(0) = 1$ and $g'_-(0) = -1$ (corner)"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using the limit definition at $x = 0$, $$g'_+(0) = \\lim_{h \\to 0^+} \\frac{h^{2/3}}{h} = \\lim_{h \\to 0^+} \\frac{1}{h^{1/3}} \\to +\\infty$$ and $$g'_-(0) = \\lim_{h \\to 0^+} \\frac{(-h)^{2/3}}{-h} = \\lim_{h \\to 0^+} \\left(-\\frac{1}{h^{1/3}}\\right) \\to -\\infty.$$ Since one tends to $+\\infty$ and the other to $-\\infty$, $g(x)$ has a vertical tangent and a cusp at $x = 0$."
+  },
+  {
+    "id": "geo-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For what triplets $(a, b, c)$ with $a \\neq 0$ is $f(x) = \\begin{cases} x, & x \\le 1 \\\\ ax^2 + bx + c, & x > 1 \\end{cases}$ differentiable for all $x \\in \\mathbb{R}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(a, 1 - 2a, 0)$"
+      },
+      {
+        "id": "B",
+        "text": "$(a, 1 - 2a, a)$"
+      },
+      {
+        "id": "C",
+        "text": "$(a, 2a - 1, a)$"
+      },
+      {
+        "id": "D",
+        "text": "$(a, b, 1 - a - b)$ for any $b \\in \\mathbb{R}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Continuity at $x = 1$ requires $a + b + c = 1$. Differentiability at $x = 1$ requires $Rf'(1) = Lf'(1)$, so $2a(1) + b = 1 \\implies b = 1 - 2a$. Substituting into $a + b + c = 1$ gives $c = 1 - a - (1 - 2a) = a$. Thus the triplets are $(a, 1 - 2a, a)$."
+  },
+  {
+    "id": "geo-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Given $f(x) = \\begin{cases} x - 3, & x < 0 \\\\ x^2 - 3x + 2, & x \\ge 0 \\end{cases}$, at which points is $|f(x)|$ continuous but NOT differentiable?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x = 0$ only"
+      },
+      {
+        "id": "B",
+        "text": "$x = 0, 1, 2$"
+      },
+      {
+        "id": "C",
+        "text": "$x = 1, 2$ only"
+      },
+      {
+        "id": "D",
+        "text": "$x = -1, 1, 2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "At $x = 0$, $\\lim_{x \\to 0^-} |f(x)| = \\lim_{x \\to 0^-} (3 - x) = 3 \\neq 2 = |f(0)|$, so $|f(x)|$ is discontinuous at $x = 0$. At $x = 1$, $Lf'(1) = -1$ and $Rf'(1) = 1$, and at $x = 2$, $Lf'(2) = -1$ and $Rf'(2) = 1$. Because the one-sided derivatives at $x = 1$ and $x = 2$ are finite and unequal, $|f(x)|$ is continuous (with corners) but not differentiable at $x = 1$ and $x = 2$."
+  },
+  {
+    "id": "geo-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The function $f(x) = (x^2 - 1)|x^2 - 3x + 2| + \\cos(|x|)$ is NOT differentiable at:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x = -1$"
+      },
+      {
+        "id": "B",
+        "text": "$x = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$x = 1$"
+      },
+      {
+        "id": "D",
+        "text": "$x = 2$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Since $\\cos(|x|) = \\cos(x)$, it is differentiable everywhere, including at $x = 0$. Factoring the first term gives $(x - 1)(x + 1)|(x - 1)(x - 2)|$. At $x = 1$, the product $(x - 1)|x - 1|$ is differentiable (with derivative $0$ from both sides). At $x = 2$, $|x - 2|$ is multiplied by $(x^2 - 1)|x - 1|$, which is nonzero at $x = 2$, so $f(x)$ has a corner and is not differentiable at $x = 2$."
+  }
+]

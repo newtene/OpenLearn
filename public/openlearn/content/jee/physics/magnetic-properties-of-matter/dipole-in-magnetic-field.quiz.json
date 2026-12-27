@@ -1,0 +1,158 @@
+[
+  {
+    "id": "dmf-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A bar magnet of magnetic dipole moment $M$ is placed in a uniform magnetic field $B$ at an angle $\\theta = 60^\\circ$. What is the net translational force acting on the magnet?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$MB \\sin 60^\\circ$"
+      },
+      {
+        "id": "C",
+        "text": "$MB \\cos 60^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "$2MB$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In a uniform external magnetic field, the North pole ($+m$) experiences force $+m\\vec{B}$ and the South pole ($-m$) experiences force $-m\\vec{B}$. These two forces are equal in magnitude and opposite in direction for any angle $\\theta$, so $\\vec{F}_{\\text{res}} = \\vec{0}$."
+  },
+  {
+    "id": "dmf-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For a magnetic dipole $\\vec{M}$ in a uniform magnetic field $\\vec{B}$, which orientation corresponds to unstable equilibrium?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\theta = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\theta = \\frac{\\pi}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\theta = \\pi$"
+      },
+      {
+        "id": "D",
+        "text": "$\\theta = \\frac{3\\pi}{2}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The potential energy is $U = -MB\\cos\\theta$ and torque is $\\tau = MB\\sin\\theta$. At $\\theta = \\pi$, $\\tau = 0$ and $U = +MB$ is maximum, so any small displacement drives the dipole away from $\\theta = \\pi$. Thus, $\\theta = \\pi$ is unstable equilibrium."
+  },
+  {
+    "id": "dmf-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A magnetic dipole of moment $M$ is released from rest at an angle $\\theta = 120^\\circ$ in a uniform magnetic field $B$. What is its kinetic energy when it passes through $\\theta = 0^\\circ$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{MB}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$MB$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3MB}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$2MB$"
+      }
+    ],
+    "answer": "C",
+    "solution": "By conservation of mechanical energy between $\\theta = 120^\\circ$ and $\\theta = 0^\\circ$: $-MB\\cos 120^\\circ + 0 = -MB\\cos 0^\\circ + \\text{KE}_{\\max}$. Since $\\cos 120^\\circ = -\\frac{1}{2}$ and $\\cos 0^\\circ = 1$, we get $\\frac{MB}{2} = -MB + \\text{KE}_{\\max}$, giving $\\text{KE}_{\\max} = \\frac{3MB}{2}$."
+  },
+  {
+    "id": "dmf-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A bar magnet of magnetic moment $1.0 \\times 10^{-4}\\text{ J/T}$ is free to rotate in a horizontal plane in a uniform horizontal magnetic field $B = 4 \\times 10^{-5}\\text{ T}$. What is the work done in slowly rotating it from $\\theta = 0^\\circ$ to $\\theta = 60^\\circ$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.0 \\times 10^{-9}\\text{ J}$"
+      },
+      {
+        "id": "B",
+        "text": "$2.0 \\times 10^{-9}\\text{ J}$"
+      },
+      {
+        "id": "C",
+        "text": "$4.0 \\times 10^{-9}\\text{ J}$"
+      },
+      {
+        "id": "D",
+        "text": "$8.0 \\times 10^{-9}\\text{ J}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Work done equals the change in potential energy: $W = (-MB\\cos 60^\\circ) - (-MB\\cos 0^\\circ) = MB(1 - \\cos 60^\\circ) = \\frac{1}{2}MB$. Substituting $M = 1.0 \\times 10^{-4}\\text{ J/T}$ and $B = 4 \\times 10^{-5}\\text{ T}$ gives $W = \\frac{1}{2} \\times 1.0 \\times 10^{-4} \\times 4 \\times 10^{-5} = 2.0 \\times 10^{-9}\\text{ J}$."
+  },
+  {
+    "id": "dmf-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A rectangular bar magnet of length $7.0\\text{ cm}$, width $1.0\\text{ cm}$, and height $0.50\\text{ cm}$ oscillates in a magnetometer with time period $T = \\frac{\\pi}{2}\\text{ s}$ when its $1.0\\text{ cm}$ edge is horizontal. If it is placed so that its $0.50\\text{ cm}$ edge is horizontal instead, what is the new time period $T'$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.25\\pi\\text{ s}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.496\\pi\\text{ s}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.500\\pi\\text{ s}$"
+      },
+      {
+        "id": "D",
+        "text": "$0.504\\pi\\text{ s}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $T = 2\\pi\\sqrt{\\frac{I}{MB}}$ and $M, B$ remain constant, $\\frac{T'}{T} = \\sqrt{\\frac{I'}{I}} = \\sqrt{\\frac{L^2 + b'^2}{L^2 + b^2}} = \\sqrt{\\frac{7.0^2 + 0.50^2}{7.0^2 + 1.0^2}} = \\sqrt{\\frac{49.25}{50}} = 0.992$. Thus $T' = 0.992 \\times \\frac{\\pi}{2}\\text{ s} = 0.496\\pi\\text{ s}$."
+  },
+  {
+    "id": "dmf-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A short magnetic dipole of moment $M_1$ lies on the equatorial line of another short magnetic dipole of moment $M_2$ at a large centre-to-centre distance $r$, with the axis of $M_1$ perpendicular to $M_2$. What is the torque on $M_1$ due to $M_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\mu_0 M_1 M_2}{4\\pi r^3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\mu_0 M_1 M_2}{2\\pi r^3}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{3\\mu_0 M_1 M_2}{2\\pi r^4}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Treating $M_1$ as poles $+m$ and $-m$ separated by $2a$ ($M_1 = 2ma$), the equatorial field of $M_2$ at distance $r \\pm a$ is $B \\approx \\frac{\\mu_0 M_2}{4\\pi r^3}$ for $a \\ll r$. The forces $F_1 \\approx mB$ and $F_2 \\approx mB$ act in opposite directions perpendicular to $M_1$, producing torque $\\tau = (F_1 + F_2)a = 2maB = \\frac{\\mu_0 M_1 M_2}{4\\pi r^3}$."
+  }
+]

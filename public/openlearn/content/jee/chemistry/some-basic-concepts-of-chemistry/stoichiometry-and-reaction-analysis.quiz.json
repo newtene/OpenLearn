@@ -1,0 +1,158 @@
+[
+  {
+    "id": "sto-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For the balanced reaction $2\\text{H}_2(g) + \\text{O}_2(g) \\rightarrow 2\\text{H}_2\\text{O}(g)$, if $4\\text{ mol}$ of $\\text{H}_2(g)$ reacts completely, how many moles of $\\text{O}_2(g)$ are consumed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1\\text{ mol}$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\text{ mol}$"
+      },
+      {
+        "id": "C",
+        "text": "$4\\text{ mol}$"
+      },
+      {
+        "id": "D",
+        "text": "$8\\text{ mol}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $\\frac{n_{\\text{H}_2}}{2} = \\frac{n_{\\text{O}_2}}{1}$, we get $n_{\\text{O}_2} = \\frac{4}{2} = 2\\text{ mol}$."
+  },
+  {
+    "id": "sto-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the balanced chemical equation $aA + bB \\rightarrow cC + dD$, if $n_A$ moles of $A$ react completely, how many moles of $C$ are produced?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$n_A \\times \\frac{a}{c}$"
+      },
+      {
+        "id": "B",
+        "text": "$n_A \\times \\frac{c}{a}$"
+      },
+      {
+        "id": "C",
+        "text": "$n_A \\times \\frac{b}{c}$"
+      },
+      {
+        "id": "D",
+        "text": "$n_A \\times \\frac{c}{d}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "From the fundamental relation $\\frac{n_A}{a} = \\frac{n_C}{c}$, solving for $n_C$ gives $n_C = n_A \\times \\frac{c}{a}$."
+  },
+  {
+    "id": "sto-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What mass of $\\text{CaO}$ (molar mass $56\\text{ g/mol}$) is formed by heating $25\\text{ g}$ of $\\text{CaCO}_3$ (molar mass $100\\text{ g/mol}$) according to $\\text{CaCO}_3(s) \\rightarrow \\text{CaO}(s) + \\text{CO}_2(g)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$14\\text{ g}$"
+      },
+      {
+        "id": "B",
+        "text": "$28\\text{ g}$"
+      },
+      {
+        "id": "C",
+        "text": "$56\\text{ g}$"
+      },
+      {
+        "id": "D",
+        "text": "$12.5\\text{ g}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Moles of $\\text{CaCO}_3 = \\frac{25}{100} = 0.25\\text{ mol}$. Because the stoichiometric ratio is $1:1$, $0.25\\text{ mol}$ of $\\text{CaO}$ is formed, which has a mass of $0.25 \\times 56 = 14\\text{ g}$."
+  },
+  {
+    "id": "sto-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What volume of $\\text{CO}_2(g)$ at STP (molar volume $= 22.7\\text{ L/mol}$) is produced by the complete thermal decomposition of $50\\text{ g}$ of $\\text{CaCO}_3$ (molar mass $100\\text{ g/mol}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5.675\\text{ L}$"
+      },
+      {
+        "id": "B",
+        "text": "$11.35\\text{ L}$"
+      },
+      {
+        "id": "C",
+        "text": "$22.7\\text{ L}$"
+      },
+      {
+        "id": "D",
+        "text": "$45.4\\text{ L}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Moles of $\\text{CaCO}_3 = \\frac{50}{100} = 0.5\\text{ mol}$, which produces $0.5\\text{ mol}$ of $\\text{CO}_2$. At STP, $V_{\\text{CO}_2} = 0.5 \\times 22.7 = 11.35\\text{ L}$."
+  },
+  {
+    "id": "sto-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "At constant temperature and pressure, $10\\text{ L}$ of $\\text{NH}_3(g)$ decomposes completely according to $\\text{NH}_3(g) \\rightarrow \\frac{1}{2}\\text{N}_2(g) + \\frac{3}{2}\\text{H}_2(g)$. What is the total volume of gaseous products formed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10\\text{ L}$"
+      },
+      {
+        "id": "B",
+        "text": "$15\\text{ L}$"
+      },
+      {
+        "id": "C",
+        "text": "$20\\text{ L}$"
+      },
+      {
+        "id": "D",
+        "text": "$25\\text{ L}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "By Gay-Lussac's law, $V_{\\text{NH}_3} : V_{\\text{N}_2} : V_{\\text{H}_2} = 1 : \\frac{1}{2} : \\frac{3}{2}$. Thus, $10\\text{ L}$ of $\\text{NH}_3$ produces $5\\text{ L}$ of $\\text{N}_2$ and $15\\text{ L}$ of $\\text{H}_2$, for a total volume of $5 + 15 = 20\\text{ L}$."
+  },
+  {
+    "id": "sto-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For the reaction $2A(s) + 3B(g) \\rightarrow 4C(g)$, if $4\\text{ mol}$ of $A$ reacts completely, what volume of $C(g)$ is produced at STP (molar volume $= 22.7\\text{ L/mol}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$45.4\\text{ L}$"
+      },
+      {
+        "id": "B",
+        "text": "$90.8\\text{ L}$"
+      },
+      {
+        "id": "C",
+        "text": "$136.2\\text{ L}$"
+      },
+      {
+        "id": "D",
+        "text": "$181.6\\text{ L}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Using $\\frac{n_A}{2} = \\frac{n_C}{4}$, we get $n_C = 4 \\times \\frac{4}{2} = 8\\text{ mol}$. At STP, $V_C = 8 \\times 22.7 = 181.6\\text{ L}$."
+  }
+]

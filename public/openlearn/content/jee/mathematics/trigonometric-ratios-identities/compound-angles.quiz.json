@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cmp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Evaluate $\\sin 99^\\circ \\cos 21^\\circ + \\cos 99^\\circ \\sin 21^\\circ$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\sqrt{3}}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\frac{\\sqrt{3}}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{\\sqrt{2}}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $\\sin A \\cos B + \\cos A \\sin B = \\sin(A + B)$ with $A = 99^\\circ$ and $B = 21^\\circ$, we get $\\sin(99^\\circ + 21^\\circ) = \\sin 120^\\circ = \\frac{\\sqrt{3}}{2}$."
+  },
+  {
+    "id": "cmp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $A + B = 45^\\circ$, what is the value of $(1 + \\tan A)(1 + \\tan B)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$4$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Expanding gives $1 + \\tan A + \\tan B + \\tan A \\tan B$. Since $\\tan(A+B) = \\tan 45^\\circ = 1$, we have $\\frac{\\tan A + \\tan B}{1 - \\tan A \\tan B} = 1 \\implies \\tan A + \\tan B = 1 - \\tan A \\tan B$. Substituting this in gives $1 + (1 - \\tan A \\tan B) + \\tan A \\tan B = 2$."
+  },
+  {
+    "id": "cmp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The expression $\\sin((n+1)A)\\sin((n+2)A) + \\cos((n+1)A)\\cos((n+2)A)$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sin A$"
+      },
+      {
+        "id": "B",
+        "text": "$\\cos A$"
+      },
+      {
+        "id": "C",
+        "text": "$\\cos((2n+3)A)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sin((2n+3)A)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $\\cos(X - Y) = \\cos X \\cos Y + \\sin X \\sin Y$ with $X = (n+2)A$ and $Y = (n+1)A$, the expression simplifies to $\\cos((n+2)A - (n+1)A) = \\cos A$."
+  },
+  {
+    "id": "cmp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the value of $\\frac{\\cos^2 1^\\circ - \\cos^2 2^\\circ}{2\\sin 3^\\circ \\sin 1^\\circ}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$2$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{1}{2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Rewrite the numerator as $(1 - \\sin^2 1^\\circ) - (1 - \\sin^2 2^\\circ) = \\sin^2 2^\\circ - \\sin^2 1^\\circ = \\sin(2^\\circ + 1^\\circ)\\sin(2^\\circ - 1^\\circ) = \\sin 3^\\circ \\sin 1^\\circ$. Dividing by $2\\sin 3^\\circ \\sin 1^\\circ$ yields $\\frac{1}{2}$."
+  },
+  {
+    "id": "cmp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For all $x$ such that $3x$ is not an integer multiple of $\\frac{\\pi}{2}$, the value of $\\cot x \\cot 2x - \\cot 2x \\cot 3x - \\cot 3x \\cot x$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-1$"
+      },
+      {
+        "id": "B",
+        "text": "$0$"
+      },
+      {
+        "id": "C",
+        "text": "$1$"
+      },
+      {
+        "id": "D",
+        "text": "$2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Factor out $\\cot x \\cot 2x \\cot 3x$ to get $\\cot x \\cot 2x \\cot 3x (\\tan 3x - \\tan x - \\tan 2x)$. Since $\\tan 3x = \\tan(x + 2x) = \\frac{\\tan x + \\tan 2x}{1 - \\tan x \\tan 2x}$, we have $\\tan 3x - \\tan x - \\tan 2x = \\tan x \\tan 2x \\tan 3x$. Multiplying by $\\cot x \\cot 2x \\cot 3x$ gives $1$."
+  },
+  {
+    "id": "cmp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $\\sin\\alpha = A\\sin(\\alpha + \\beta)$ with $A \\neq 0$, then $\\tan\\beta$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\sin\\alpha(1 + A\\cos\\beta)}{A\\cos\\alpha\\cos\\beta}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\sin\\alpha(1 - A\\cos\\beta)}{A\\cos\\alpha\\cos\\beta}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\cos\\alpha(1 - A\\sin\\beta)}{A\\cos\\alpha\\cos\\beta}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\cos\\alpha(1 + A\\sin\\beta)}{A\\cos\\alpha\\cos\\beta}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Expanding $\\sin(\\alpha + \\beta)$ gives $\\sin\\alpha = A\\sin\\alpha\\cos\\beta + A\\cos\\alpha\\sin\\beta$, so $\\sin\\alpha(1 - A\\cos\\beta) = A\\cos\\alpha\\sin\\beta$. Dividing both sides by $A\\cos\\alpha\\cos\\beta$ yields $\\tan\\beta = \\frac{\\sin\\alpha(1 - A\\cos\\beta)}{A\\cos\\alpha\\cos\\beta}$."
+  }
+]

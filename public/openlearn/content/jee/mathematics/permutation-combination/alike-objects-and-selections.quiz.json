@@ -1,0 +1,158 @@
+[
+  {
+    "id": "alk-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "How many distinct arrangements can be formed using all the letters of the word `BANANA`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$60$"
+      },
+      {
+        "id": "B",
+        "text": "$120$"
+      },
+      {
+        "id": "C",
+        "text": "$720$"
+      },
+      {
+        "id": "D",
+        "text": "$360$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The word `BANANA` has $6$ letters in total, with $3$ `A`s, $2$ `N`s, and $1$ `B`. Using the formula for permutations of alike objects, the number of arrangements is $$\\frac{6!}{3! \\, 2!} = \\frac{720}{6 \\times 2} = 60.$$"
+  },
+  {
+    "id": "alk-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In how many ways can a student select zero or more coins from $7$ identical gold coins?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$7$"
+      },
+      {
+        "id": "B",
+        "text": "$8$"
+      },
+      {
+        "id": "C",
+        "text": "$127$"
+      },
+      {
+        "id": "D",
+        "text": "$128$"
+      }
+    ],
+    "answer": "B",
+    "solution": "When all $n$ objects are identical, selecting $r$ objects ($0 \\le r \\le n$) can be done in only $1$ way for each value of $r$. Thus, selecting $0, 1, 2, \\dots, 7$ coins gives $n + 1 = 7 + 1 = 8$ ways."
+  },
+  {
+    "id": "alk-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Find the number of ways of selecting at least one letter from the letters of the word `MATHEMATICS`.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$864$"
+      },
+      {
+        "id": "B",
+        "text": "$863$"
+      },
+      {
+        "id": "C",
+        "text": "$2047$"
+      },
+      {
+        "id": "D",
+        "text": "$431$"
+      }
+    ],
+    "answer": "B",
+    "solution": "`MATHEMATICS` has $2$ `M`s, $2$ `A`s, $2$ `T`s, and $5$ distinct letters (`H`, `E`, `I`, `C`, `S`). Using $(p+1)(q+1)(r+1)2^s - 1$: $$(2+1)(2+1)(2+1)2^5 - 1 = 27 \\times 32 - 1 = 864 - 1 = 863.$$"
+  },
+  {
+    "id": "alk-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In how many ways can the letters of the word `CORPORATION` be arranged without changing the relative positions of vowels and consonants?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3600$"
+      },
+      {
+        "id": "B",
+        "text": "$7200$"
+      },
+      {
+        "id": "C",
+        "text": "$14400$"
+      },
+      {
+        "id": "D",
+        "text": "$1800$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In `CORPORATION`, there are $5$ vowels (`O`, `O`, `A`, `I`, `O` with $3$ `O`s) and $6$ consonants (`C`, `R`, `P`, `R`, `T`, `N` with $2$ `R`s). Vowels can be arranged in their slots in $\\frac{5!}{3!} = 20$ ways, and consonants in their slots in $\\frac{6!}{2!} = 360$ ways. Total arrangements $= 20 \\times 360 = 7200$."
+  },
+  {
+    "id": "alk-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "There are $5$ identical apples, $4$ identical oranges, and $3$ distinct bananas. In how many ways can a selection be made containing at least one apple, at least one orange, and at least one banana?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$140$"
+      },
+      {
+        "id": "B",
+        "text": "$139$"
+      },
+      {
+        "id": "C",
+        "text": "$160$"
+      },
+      {
+        "id": "D",
+        "text": "$60$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For at least one identical apple, there are $5$ ways ($1$ to $5$). For at least one identical orange, there are $4$ ways ($1$ to $4$). For at least one banana from $3$ distinct bananas, there are $2^3 - 1 = 7$ ways. Total ways $= 5 \\times 4 \\times 7 = 140$."
+  },
+  {
+    "id": "alk-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "There are $3$ identical Mathematics books, $2$ identical Physics books, and $4$ distinct Chemistry books. Find the number of ways to make a collection containing at least $2$ Mathematics books and at least $1$ Chemistry book.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$45$"
+      },
+      {
+        "id": "B",
+        "text": "$89$"
+      },
+      {
+        "id": "C",
+        "text": "$90$"
+      },
+      {
+        "id": "D",
+        "text": "$96$"
+      }
+    ],
+    "answer": "C",
+    "solution": "At least $2$ identical Mathematics books out of $3$ can be chosen in $2$ ways (pick $2$ or $3$). Physics books ($0, 1,$ or $2$ out of $2$ identical) can be chosen in $2 + 1 = 3$ ways. At least $1$ Chemistry book out of $4$ distinct books can be chosen in $2^4 - 1 = 15$ ways. Since the selection is guaranteed to be non-empty, total ways $= 2 \\times 3 \\times 15 = 90$."
+  }
+]

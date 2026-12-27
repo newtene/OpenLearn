@@ -1,0 +1,158 @@
+[
+  {
+    "id": "intm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which electronic effects stabilize a carbocation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only $-I$ and $-R$"
+      },
+      {
+        "id": "B",
+        "text": "Electron-donating groups ($+R$, $+H$, $+I$)"
+      },
+      {
+        "id": "C",
+        "text": "Only $-R$"
+      },
+      {
+        "id": "D",
+        "text": "Increased $s$-character at the positively charged carbon"
+      }
+    ],
+    "answer": "B",
+    "solution": "A carbocation has an incomplete octet ($6e^-$) and a positive charge, so its stability is proportional to electron-donating groups ($+R$, $+H$, $+I$) and inversely proportional to $-I$ effects."
+  },
+  {
+    "id": "intm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the correct decreasing order of stability for the carbanions $\\text{CH}_3\\text{-CH}_2^-$, $\\text{CH}_2=\\text{CH}^-$, and $\\text{CH}\\equiv\\text{C}^-$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CH}_3\\text{-CH}_2^- > \\text{CH}_2=\\text{CH}^- > \\text{CH}\\equiv\\text{C}^-$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CH}_2=\\text{CH}^- > \\text{CH}\\equiv\\text{C}^- > \\text{CH}_3\\text{-CH}_2^-$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CH}\\equiv\\text{C}^- > \\text{CH}_2=\\text{CH}^- > \\text{CH}_3\\text{-CH}_2^-$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{CH}\\equiv\\text{C}^- > \\text{CH}_3\\text{-CH}_2^- > \\text{CH}_2=\\text{CH}^-$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Carbanion stability increases with increasing $s$-character ($sp > sp^2 > sp^3$) because greater electronegativity holds the negative charge closer to the nucleus. Thus, $\\text{CH}\\equiv\\text{C}^- > \\text{CH}_2=\\text{CH}^- > \\text{CH}_3\\text{-CH}_2^-$."
+  },
+  {
+    "id": "intm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement correctly describes the stabilization of a carbon free radical?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is stabilized only by $-I$ groups"
+      },
+      {
+        "id": "B",
+        "text": "It is stabilized by $+R$, $+I$, and $-R$ effects"
+      },
+      {
+        "id": "C",
+        "text": "It is destabilized by $+R$ groups"
+      },
+      {
+        "id": "D",
+        "text": "Its stability increases as $s$-character increases from $sp^3$ to $sp$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Carbon free radicals are stabilized by electron-donating groups ($+R$, $+I$) as well as resonance-withdrawing groups ($-R$), because both delocalize the unpaired electron."
+  },
+  {
+    "id": "intm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is tricyclopropylmethyl carbocation more stable than monocyclopropylmethyl carbocation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It has more $\\alpha$-hydrogens for hyperconjugation"
+      },
+      {
+        "id": "B",
+        "text": "It has three cyclopropyl rings participating in sigma (dancing) resonance"
+      },
+      {
+        "id": "C",
+        "text": "It has an $sp$-hybridized carbocation center"
+      },
+      {
+        "id": "D",
+        "text": "It is stabilized by Bredt's Rule"
+      }
+    ],
+    "answer": "B",
+    "solution": "In cyclopropylmethyl carbocations, strained C–C $\\sigma$ bonds delocalize into the empty $p$-orbital (sigma resonance). Increasing the number of cyclopropyl rings increases sigma resonance, giving the order tri- > di- > monocyclopropylmethyl carbocation."
+  },
+  {
+    "id": "intm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "According to Bredt's Rule, which bridgehead species is REAL (can exist) in a bicyclic compound with fewer than 8 carbons?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A bridgehead carbocation"
+      },
+      {
+        "id": "B",
+        "text": "A bridgehead $\\text{C}=\\text{C}$ double bond"
+      },
+      {
+        "id": "C",
+        "text": "A localized bridgehead carbanion"
+      },
+      {
+        "id": "D",
+        "text": "A resonance contributor placing a $p$-orbital at the bridgehead"
+      }
+    ],
+    "answer": "C",
+    "solution": "Bredt's Rule states that planarity (and a $p$-orbital) cannot be achieved at a bridgehead center of a bicyclic compound with fewer than 8 carbons. Bridgehead carbocations, $\\pi$ bonds, and resonance structures requiring a bridgehead $p$-orbital are unreal, whereas a localized $sp^3$-hybridized bridgehead carbanion is pyramidal and real."
+  },
+  {
+    "id": "intm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which decreasing stability order is correct for the hybridized carbocations $\\text{CH}_3\\text{-CH}_2^+$, $\\text{CH}_2=\\text{CH}^+$, and $\\text{CH}\\equiv\\text{C}^+$, and the corresponding free radicals?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carbocations: $\\text{CH}\\equiv\\text{C}^+ > \\text{CH}_2=\\text{CH}^+ > \\text{CH}_3\\text{-CH}_2^+$; Radicals: $\\text{CH}_3\\text{-CH}_2^\\bullet > \\text{CH}_2=\\text{CH}^\\bullet > \\text{CH}\\equiv\\text{C}^\\bullet$"
+      },
+      {
+        "id": "B",
+        "text": "Both follow $\\text{CH}_3\\text{-CH}_2^+ > \\text{CH}_2=\\text{CH}^+ > \\text{CH}\\equiv\\text{C}^+$ and $\\text{CH}_3\\text{-CH}_2^\\bullet > \\text{CH}_2=\\text{CH}^\\bullet > \\text{CH}\\equiv\\text{C}^\\bullet$"
+      },
+      {
+        "id": "C",
+        "text": "Both follow $sp > sp^2 > sp^3$"
+      },
+      {
+        "id": "D",
+        "text": "Carbocations: $\\text{CH}_3\\text{-CH}_2^+ > \\text{CH}_2=\\text{CH}^+ > \\text{CH}\\equiv\\text{C}^+$; Radicals: $\\text{CH}\\equiv\\text{C}^\\bullet > \\text{CH}_2=\\text{CH}^\\bullet > \\text{CH}_3\\text{-CH}_2^\\bullet$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Both carbocations ($6e^-$) and carbon free radicals ($7e^-$) are electron-deficient, so their stability decreases as $s$-character (electronegativity) increases from $sp^3$ to $sp^2$ to $sp$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "int-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which two opposing tendencies determine whether a substance exists as a solid, liquid, or gas?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gravitational force and magnetic force"
+      },
+      {
+        "id": "B",
+        "text": "Intermolecular forces and thermal energy"
+      },
+      {
+        "id": "C",
+        "text": "Atmospheric pressure and container volume"
+      },
+      {
+        "id": "D",
+        "text": "Molar mass and chemical reactivity"
+      }
+    ],
+    "answer": "B",
+    "solution": "Intermolecular forces tend to keep molecules together, whereas thermal energy (responsible for thermal motion) tends to keep them apart. The three states of matter result from the balance between these two opposing tendencies."
+  },
+  {
+    "id": "int-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why are liquids and solids much harder to compress than gases?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Their molecules have zero thermal energy at room temperature"
+      },
+      {
+        "id": "B",
+        "text": "Their molecules are already in close contact, so further compression rapidly increases short-range repulsive forces"
+      },
+      {
+        "id": "C",
+        "text": "They only experience attractive van der Waals forces and no repulsive forces"
+      },
+      {
+        "id": "D",
+        "text": "Their melting points are always below room temperature"
+      }
+    ],
+    "answer": "B",
+    "solution": "In solids and liquids, molecules are already in close contact. Attempting to compress them further brings the molecules even closer, causing short-range repulsive interactions to rise very rapidly and resist compression."
+  },
+  {
+    "id": "int-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "At what temperature do the Celsius ($^\\circ\\text{C}$) and Fahrenheit ($^\\circ\\text{F}$) scales give the exact same numerical value?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$-32$"
+      },
+      {
+        "id": "C",
+        "text": "$-40$"
+      },
+      {
+        "id": "D",
+        "text": "$-273$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Set $^\\circ\\text{C} = ^\\circ\\text{F} = x$ in the relation $\\frac{^\\circ\\text{C}}{5} = \\frac{^\\circ\\text{F} - 32}{9}$: $$\\frac{x}{5} = \\frac{x - 32}{9} \\implies 9x = 5x - 160 \\implies 4x = -160 \\implies x = -40$$ Thus, $-40^\\circ\\text{C} = -40^\\circ\\text{F}$."
+  },
+  {
+    "id": "int-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A gas completely fills a container of volume $2.5\\text{ dm}^3$. What is this volume in $\\text{cm}^3$ and $\\text{m}^3$, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$250\\text{ cm}^3$ and $2.5 \\times 10^{-2}\\text{ m}^3$"
+      },
+      {
+        "id": "B",
+        "text": "$2500\\text{ cm}^3$ and $2.5 \\times 10^{-3}\\text{ m}^3$"
+      },
+      {
+        "id": "C",
+        "text": "$2500\\text{ cm}^3$ and $2.5 \\times 10^{-6}\\text{ m}^3$"
+      },
+      {
+        "id": "D",
+        "text": "$2.5 \\times 10^6\\text{ cm}^3$ and $2.5 \\times 10^{-3}\\text{ m}^3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $1\\text{ dm}^3 = 1\\text{ L} = 1000\\text{ mL} = 1000\\text{ cm}^3 = 10^{-3}\\text{ m}^3$: $$2.5\\text{ dm}^3 = 2.5 \\times 1000\\text{ cm}^3 = 2500\\text{ cm}^3$$ $$2.5\\text{ dm}^3 = 2.5 \\times 10^{-3}\\text{ m}^3$$"
+  },
+  {
+    "id": "int-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a mercury barometer measuring constant atmospheric pressure, the glass tube is replaced with another tube having twice the cross-sectional area. How does the vertical height $h$ of the mercury column change?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It becomes half as tall ($h/2$)"
+      },
+      {
+        "id": "B",
+        "text": "It becomes twice as tall ($2h$)"
+      },
+      {
+        "id": "C",
+        "text": "It remains unchanged ($h$)"
+      },
+      {
+        "id": "D",
+        "text": "It decreases by a factor of $\\sqrt{2}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Atmospheric pressure is given by $P = h\\rho g$, which is independent of the tube's cross-sectional area $A$. Doubling the area doubles both the volume and mass of mercury, but this doubled weight rests on twice the area, so the pressure and vertical height $h$ remain unchanged."
+  },
+  {
+    "id": "int-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A gas sample exerts a pressure equivalent to $38\\text{ cm of Hg}$. What is this pressure in pascals ($\\text{Pa}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5.065 \\times 10^4\\text{ Pa}$"
+      },
+      {
+        "id": "B",
+        "text": "$2.026 \\times 10^5\\text{ Pa}$"
+      },
+      {
+        "id": "C",
+        "text": "$5.065 \\times 10^5\\text{ Pa}$"
+      },
+      {
+        "id": "D",
+        "text": "$1.013 \\times 10^5\\text{ Pa}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Since $1\\text{ atm} = 76\\text{ cm of Hg} = 1.013 \\times 10^5\\text{ Pa}$: $$P = \\frac{38\\text{ cm of Hg}}{76\\text{ cm of Hg atm}^{-1}} = 0.5\\text{ atm}$$ $$P = 0.5 \\times 1.013 \\times 10^5\\text{ Pa} = 5.065 \\times 10^4\\text{ Pa}$$"
+  }
+]

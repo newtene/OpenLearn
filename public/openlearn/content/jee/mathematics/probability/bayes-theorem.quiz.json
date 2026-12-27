@@ -1,0 +1,158 @@
+[
+  {
+    "id": "bay-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the framing of Bayes' Theorem $P(B_i \\mid A) = \\frac{P(B_i)P(A \\mid B_i)}{\\sum_{j=1}^{n} P(B_j)P(A \\mid B_j)}$, what do the events $A$ and $B_i$ represent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$A$ is the event what we have (observed), and $B_i$ is the event what we want"
+      },
+      {
+        "id": "B",
+        "text": "$A$ is the event what we want, and $B_i$ is the event what we have (observed)"
+      },
+      {
+        "id": "C",
+        "text": "$A$ and $B_i$ must always be independent events"
+      },
+      {
+        "id": "D",
+        "text": "$B_1, B_2, \\dots, B_n$ can overlap as long as their union is $S$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In Bayes' Theorem, $A$ represents the observed outcome ('event what we have') and $B_i$ represents the specific cause ('event what we want') from a mutually exclusive and exhaustive partition $B_1, B_2, \\dots, B_n$."
+  },
+  {
+    "id": "bay-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A box contains $5$ double-headed coins, $3$ double-tailed coins, and $2$ normal coins. A coin is drawn at random and tossed, and it falls head-wise. What is the probability that it was a normal coin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{6}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{5}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{10}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{5}{6}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Let $X, Y, Z$ denote double-headed, double-tailed, and normal coins with priors $\\frac{5}{10}, \\frac{3}{10}, \\frac{2}{10}$. Then $P(H) = \\frac{5}{10}(1) + \\frac{3}{10}(0) + \\frac{2}{10}\\left(\\frac{1}{2}\\right) = \\frac{6}{10}$, and $P(Z \\mid H) = \\frac{1/10}{6/10} = \\frac{1}{6}$."
+  },
+  {
+    "id": "bay-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Three identical boxes I, II, and III each contain two coins. Box I has $2$ gold coins, Box II has $2$ silver coins, and Box III has $1$ gold and $1$ silver coin. A box is chosen at random and a coin is drawn. If the coin is gold, what is the probability that the other coin in the box is also gold?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{3}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{3}{4}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The other coin is gold if and only if Box I ($E_1$) was chosen. With $P(E_1) = P(E_2) = P(E_3) = \\frac{1}{3}$ and $P(A \\mid E_1) = 1$, $P(A \\mid E_2) = 0$, $P(A \\mid E_3) = \\frac{1}{2}$, Bayes' Theorem gives $P(E_1 \\mid A) = \\frac{1/3}{1/3 + 0 + 1/6} = \\frac{2}{3}$."
+  },
+  {
+    "id": "bay-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a bolt factory, machines $A$, $B$, and $C$ manufacture $25\\%$, $35\\%$, and $40\\%$ of the total bolts, with defective rates of $5\\%$, $4\\%$, and $2\\%$ respectively. A bolt is drawn at random and found to be defective. What is the probability that it was manufactured by machine $B$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{25}{69}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{16}{69}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{28}{69}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{14}{35}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "By Bayes' Theorem, $P(B_2 \\mid E) = \\frac{0.35 \\times 0.04}{0.25 \\times 0.05 + 0.35 \\times 0.04 + 0.40 \\times 0.02} = \\frac{0.0140}{0.0125 + 0.0140 + 0.0080} = \\frac{0.0140}{0.0345} = \\frac{28}{69}$."
+  },
+  {
+    "id": "bay-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a test, an examinee either guesses, copies, or knows the answer to a $4$-choice MCQ. The probability of guessing is $\\frac{1}{3}$, copying is $\\frac{1}{6}$, and answering correctly given he copied is $\\frac{1}{8}$. What is the probability that he knew the answer given that he answered correctly?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{24}{29}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{4}{29}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{29}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{25}{29}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Here $P(A_1) = \\frac{1}{3}$, $P(A_2) = \\frac{1}{6}$, so $P(A_3) = 1 - \\frac{1}{3} - \\frac{1}{6} = \\frac{1}{2}$. With $P(A \\mid A_1) = \\frac{1}{4}$, $P(A \\mid A_2) = \\frac{1}{8}$, $P(A \\mid A_3) = 1$, Bayes' Theorem gives $P(A_3 \\mid A) = \\frac{1/2}{(1/3)(1/4) + (1/6)(1/8) + 1/2} = \\frac{1/2}{29/48} = \\frac{24}{29}$."
+  },
+  {
+    "id": "bay-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Bag $A$ contains $1$ red and $9$ green balls, and Bag $B$ contains $10$ green balls. $9$ balls are transferred from $A$ to $B$, and then $9$ balls are transferred from $B$ to $A$. Given that the red ball is in Bag $A$ after both transfers, what is the probability that it never left Bag $A$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{10}{19}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{19}{100}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{81}{100}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{10}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Case 1 ($9G$ from $A$ to $B$): $P(E_1 \\cap F) = \\frac{1}{10} \\times 1 = \\frac{1}{10}$. Case 2 ($1R+8G$ from $A$ to $B$, then $1R+8G$ back): $P(E_2 \\cap F) = \\frac{9}{10} \\times \\frac{{}^{18}C_8}{{}^{19}C_9} = \\frac{9}{10} \\times \\frac{9}{19} = \\frac{81}{190}$. Total $P(F) = \\frac{1}{10} + \\frac{81}{190} = \\frac{10}{19}$. Thus $P(E_1 \\mid F) = \\frac{1/10}{10/19} = \\frac{19}{100}$."
+  }
+]

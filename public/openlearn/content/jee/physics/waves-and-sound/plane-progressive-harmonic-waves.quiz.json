@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pph-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A plane progressive harmonic wave is described by $y(x, t) = 0.02 \\sin(12t + 4x)$ in SI units. In which direction does the wave travel, and what is its wave speed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Positive $x$-direction with speed $3\\text{ m/s}$"
+      },
+      {
+        "id": "B",
+        "text": "Negative $x$-direction with speed $3\\text{ m/s}$"
+      },
+      {
+        "id": "C",
+        "text": "Positive $x$-direction with speed $48\\text{ m/s}$"
+      },
+      {
+        "id": "D",
+        "text": "Negative $x$-direction with speed $0.33\\text{ m/s}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Because the $t$ and $x$ terms have the same sign ($+$), the wave propagates along the negative $x$-direction. The wave speed is $v = \\frac{\\omega}{k} = \\frac{12}{4} = 3\\text{ m/s}$."
+  },
+  {
+    "id": "pph-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the phase difference between two points on a progressive wave that are separated by a distance of $\\Delta x = \\frac{\\lambda}{4}$ along the direction of propagation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\pi}{4}\\text{ rad}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\pi}{2}\\text{ rad}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\pi\\text{ rad}$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\pi\\text{ rad}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using the phase difference formula $\\Delta\\phi = \\frac{2\\pi}{\\lambda}\\Delta x$, substituting $\\Delta x = \\frac{\\lambda}{4}$ gives $\\Delta\\phi = \\frac{2\\pi}{\\lambda} \\cdot \\frac{\\lambda}{4} = \\frac{\\pi}{2}\\text{ rad}$."
+  },
+  {
+    "id": "pph-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For a plane progressive wave $y = A \\sin(\\omega t - kx)$, under what condition is the maximum particle velocity equal to the wave velocity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$A = \\lambda$"
+      },
+      {
+        "id": "B",
+        "text": "$A = \\frac{\\lambda}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$A = \\frac{\\lambda}{2\\pi}$"
+      },
+      {
+        "id": "D",
+        "text": "$A = 2\\pi\\lambda$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The maximum particle velocity is $(v_{pa})_{\\max} = A\\omega$ and the wave velocity is $v = \\frac{\\omega}{k}$. Setting them equal gives $A\\omega = \\frac{\\omega}{k} \\implies A = \\frac{1}{k} = \\frac{\\lambda}{2\\pi}$."
+  },
+  {
+    "id": "pph-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A progressive wave travelling at $300\\text{ m/s}$ with wavelength $0.6\\text{ m}$ enters a second medium where its speed becomes $450\\text{ m/s}$. What is its wavelength in the second medium?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.4\\text{ m}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.6\\text{ m}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.9\\text{ m}$"
+      },
+      {
+        "id": "D",
+        "text": "$1.2\\text{ m}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "When a wave passes from one medium to another, its frequency $f$ remains unchanged, so $\\frac{v_1}{v_2} = \\frac{\\lambda_1}{\\lambda_2}$. Thus, $\\lambda_2 = \\lambda_1 \\frac{v_2}{v_1} = 0.6 \\times \\frac{450}{300} = 0.9\\text{ m}$."
+  },
+  {
+    "id": "pph-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A sinusoidal wave travels along the positive $x$-direction. At a certain instant, a particle on the wave has positive displacement ($y > 0$) and lies on a section where the $y$-$x$ curve has a positive slope ($\\frac{\\partial y}{\\partial x} > 0$). What are the directions of its particle velocity $v_p$ and particle acceleration $a_p$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$v_p$ is upwards ($+y$) and $a_p$ is upwards ($+y$)"
+      },
+      {
+        "id": "B",
+        "text": "$v_p$ is downwards ($-y$) and $a_p$ is downwards ($-y$)"
+      },
+      {
+        "id": "C",
+        "text": "$v_p$ is upwards ($+y$) and $a_p$ is downwards ($-y$)"
+      },
+      {
+        "id": "D",
+        "text": "$v_p$ is downwards ($-y$) and $a_p$ is upwards ($+y$)"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since the wave travels in the $+x$-direction, $v_p = -v\\left(\\frac{\\partial y}{\\partial x}\\right)$. With $v > 0$ and positive slope, $v_p < 0$ (downwards). Because $y > 0$, the particle acceleration $a_p = -\\omega^2 y < 0$ is also downwards."
+  },
+  {
+    "id": "pph-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A harmonic wave of amplitude $A = 0.2\\text{ m}$ and angular frequency $\\omega = 10\\text{ rad/s}$ propagates through a medium. At an instant when a particle is at displacement $y = 0.1\\text{ m}$, what are the magnitude of its particle velocity and its particle acceleration?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$|v_{pa}| = \\sqrt{3}\\text{ m/s}$, $a_p = -10\\text{ m/s}^2$"
+      },
+      {
+        "id": "B",
+        "text": "$|v_{pa}| = 2\\text{ m/s}$, $a_p = -10\\text{ m/s}^2$"
+      },
+      {
+        "id": "C",
+        "text": "$|v_{pa}| = \\sqrt{3}\\text{ m/s}$, $a_p = -20\\text{ m/s}^2$"
+      },
+      {
+        "id": "D",
+        "text": "$|v_{pa}| = 1\\text{ m/s}$, $a_p = -5\\text{ m/s}^2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $|v_{pa}| = \\omega\\sqrt{A^2 - y^2} = 10\\sqrt{(0.2)^2 - (0.1)^2} = 10\\sqrt{0.03} = \\sqrt{3}\\text{ m/s}$. The particle acceleration is $a_p = -\\omega^2 y = -(10)^2(0.1) = -10\\text{ m/s}^2$."
+  }
+]

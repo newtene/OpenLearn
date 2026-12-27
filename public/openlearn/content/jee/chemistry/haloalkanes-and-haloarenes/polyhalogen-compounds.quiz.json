@@ -1,0 +1,158 @@
+[
+  {
+    "id": "phc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which poisonous gas is formed when chloroform ($\\text{CHCl}_3$) is exposed to air?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chloropicrin ($\\text{Cl}_3\\text{C}-\\text{NO}_2$)"
+      },
+      {
+        "id": "B",
+        "text": "Phosgene ($\\text{COCl}_2$)"
+      },
+      {
+        "id": "C",
+        "text": "Freon-12 ($\\text{CCl}_2\\text{F}_2$)"
+      },
+      {
+        "id": "D",
+        "text": "Acetylene ($\\text{C}_2\\text{H}_2$)"
+      }
+    ],
+    "answer": "B",
+    "solution": "Chloroform undergoes oxidation in air to form **phosgene** ($\\text{COCl}_2$), a toxic gas whose presence in anaesthetic chloroform can cause cardiac failure."
+  },
+  {
+    "id": "phc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which pair of compounds can be distinguished by the iodoform test ($\\text{I}_2 + \\text{NaOH}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Methanol and 1-Propanol"
+      },
+      {
+        "id": "B",
+        "text": "Benzophenone and Propanal"
+      },
+      {
+        "id": "C",
+        "text": "2-Pentanol and 3-Pentanol"
+      },
+      {
+        "id": "D",
+        "text": "Dichloromethane and Carbon tetrachloride"
+      }
+    ],
+    "answer": "C",
+    "solution": "2-Pentanol contains the $\\text{CH}_3\\text{CH}(\\text{OH})-$ group and gives yellow crystals of $\\text{CHI}_3$ with $\\text{I}_2 + \\text{NaOH}$, whereas 3-pentanol does not."
+  },
+  {
+    "id": "phc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What are the products when chloroform ($\\text{CHCl}_3$) is reduced with (i) $\\text{Zn}/\\text{HCl}$ and (ii) $\\text{Zn}/\\text{H}_2\\text{O}$, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "(i) $\\text{CH}_3\\text{Cl}$, (ii) $\\text{CH}_2\\text{Cl}_2$"
+      },
+      {
+        "id": "B",
+        "text": "(i) $\\text{CH}_2\\text{Cl}_2$, (ii) $\\text{CH}_4$"
+      },
+      {
+        "id": "C",
+        "text": "(i) $\\text{CH}_4$, (ii) $\\text{CH}_3\\text{Cl}$"
+      },
+      {
+        "id": "D",
+        "text": "(i) $\\text{CH}_2\\text{Cl}_2$, (ii) $\\text{CH}_3\\text{Cl}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Reduction of $\\text{CHCl}_3$ with $\\text{Zn}/\\text{HCl}$ gives $\\text{CH}_2\\text{Cl}_2$, whereas reduction with $\\text{Zn}/\\text{H}_2\\text{O}$ gives $\\text{CH}_4$ (and $\\text{Zn}/\\text{HCl(alc.)}$ gives $\\text{CH}_3\\text{Cl}$)."
+  },
+  {
+    "id": "phc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Using the Freon-$cba$ nomenclature rule, what is the Freon code for $\\text{C}_2\\text{Cl}_4\\text{F}_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Freon-112"
+      },
+      {
+        "id": "B",
+        "text": "Freon-121"
+      },
+      {
+        "id": "C",
+        "text": "Freon-212"
+      },
+      {
+        "id": "D",
+        "text": "Freon-102"
+      }
+    ],
+    "answer": "A",
+    "solution": "For $\\text{C}_2\\text{Cl}_4\\text{F}_2$: $c = (\\text{C atoms}) - 1 = 2 - 1 = 1$, $b = 1 + (\\text{H atoms}) = 1 + 0 = 1$, and $a = (\\text{F atoms}) = 2$. Thus $cba = 112$, giving **Freon-112**."
+  },
+  {
+    "id": "phc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which reaction correctly pairs the polyhalogen reagent and phenol/$\\text{KOH}$ with its product?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CHCl}_3$ + phenol + $\\text{KOH}$ gives salicylic acid; $\\text{CCl}_4$ + phenol + $\\text{KOH}$ gives salicylaldehyde"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CHCl}_3$ + phenol + $\\text{KOH}$ gives salicylaldehyde; $\\text{CCl}_4$ + phenol + $\\text{KOH}$ gives salicylic acid"
+      },
+      {
+        "id": "C",
+        "text": "Both $\\text{CHCl}_3$ and $\\text{CCl}_4$ with phenol + $\\text{KOH}$ give only salicylaldehyde"
+      },
+      {
+        "id": "D",
+        "text": "Both $\\text{CHCl}_3$ and $\\text{CCl}_4$ with phenol + $\\text{KOH}$ give only salicylic acid"
+      }
+    ],
+    "answer": "B",
+    "solution": "Phenol with $\\text{CHCl}_3/\\text{KOH}$ undergoes the **Reimer–Tiemann reaction** to give **salicylaldehyde**, whereas phenol with $\\text{CCl}_4/\\text{KOH}$ yields **salicylic acid** ($o$- and $p$-hydroxybenzoic acid)."
+  },
+  {
+    "id": "phc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly explains the reaction of $\\text{CHI}_3$ and $\\text{CHCl}_3$ with aqueous $\\text{AgNO}_3$, and the synthesis of DDT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CHCl}_3$ gives a white $\\text{AgCl}$ precipitate due to lower thermal stability; DDT is made from acetone and chlorobenzene"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CHI}_3$ gives a yellow $\\text{AgI}$ precipitate due to lower thermal stability than $\\text{CHCl}_3$; DDT is made from chloral and chlorobenzene with $\\text{H}_2\\text{SO}_4/\\Delta$"
+      },
+      {
+        "id": "C",
+        "text": "Neither $\\text{CHI}_3$ nor $\\text{CHCl}_3$ reacts with $\\text{AgNO}_3$; DDT is made from chloral and benzene with $\\text{AlCl}_3$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{CHI}_3$ gives a yellow $\\text{AgI}$ precipitate because $\\text{CHI}_3$ is more thermally stable than $\\text{CHCl}_3$; DDT is made from chloroform and chlorobenzene"
+      }
+    ],
+    "answer": "B",
+    "solution": "$\\text{CHI}_3$ gives a yellow precipitate of $\\text{AgI}$ with $\\text{AgNO}_3$ (while $\\text{CHCl}_3$ does not give $\\text{AgCl}$) because $\\text{CHI}_3$ is **thermally less stable** than $\\text{CHCl}_3$. DDT is synthesised from **chloral** ($\\text{CCl}_3\\text{CHO}$) and **chlorobenzene** in the presence of $\\text{H}_2\\text{SO}_4$ and heat."
+  }
+]

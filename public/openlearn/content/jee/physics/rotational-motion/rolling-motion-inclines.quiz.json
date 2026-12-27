@@ -1,0 +1,158 @@
+[
+  {
+    "id": "rmi-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A wheel rolls without slipping on a flat horizontal road with its center of mass moving at speed $v_{CM}$. What is the speed of the topmost point of the wheel relative to the road?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$v_{CM}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{2}\\,v_{CM}$"
+      },
+      {
+        "id": "D",
+        "text": "$2v_{CM}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "For pure rolling on a stationary surface, $\\omega R = v_{CM}$. At the topmost point, both the translational velocity $v_{CM}$ and the rotational velocity $\\omega R$ point forward in the same direction, so $v_{\\text{top}} = v_{CM} + \\omega R = 2v_{CM}$."
+  },
+  {
+    "id": "rmi-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A uniform solid sphere rolls without slipping on a horizontal surface. What fraction of its total kinetic energy is rotational kinetic energy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2}{7}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2}{5}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{5}{7}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For a solid sphere, $\\frac{K^2}{R^2} = \\frac{2}{5}$. The ratio of rotational to total kinetic energy is $$\\frac{E_{\\text{rot}}}{E_{\\text{total}}} = \\frac{K^2/R^2}{1 + K^2/R^2} = \\frac{2/5}{1 + 2/5} = \\frac{2}{7}.$$"
+  },
+  {
+    "id": "rmi-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A constant horizontal force $F$ acts tangentially at the highest point of a uniform disc of mass $m$ kept on a rough horizontal surface. If the disc rolls without slipping, what is the acceleration of its center of mass?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{2F}{3m}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{F}{m}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{4F}{3m}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{8F}{3m}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Static friction $f$ acts forward at the contact point. Translation gives $F + f = ma$, and rotation about the center gives $Fr - fr = \\frac{1}{2}mr^2\\left(\\frac{a}{r}\\right) \\implies F - f = \\frac{1}{2}ma$. Adding both equations yields $2F = \\frac{3}{2}ma$, so $a = \\frac{4F}{3m}$."
+  },
+  {
+    "id": "rmi-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A solid sphere, a solid cylinder, a hollow sphere, and a hollow cylinder are released from rest from the top of the same rough inclined plane and roll without slipping. Which body reaches the bottom first?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Solid sphere"
+      },
+      {
+        "id": "B",
+        "text": "Solid cylinder"
+      },
+      {
+        "id": "C",
+        "text": "Hollow sphere"
+      },
+      {
+        "id": "D",
+        "text": "Hollow cylinder"
+      }
+    ],
+    "answer": "A",
+    "solution": "The acceleration down the incline is $a_R = \\frac{g\\sin\\theta}{1 + K^2/R^2}$ and the descent time is $t_R = \\frac{1}{\\sin\\theta}\\sqrt{\\frac{2h}{g}(1 + K^2/R^2)}$. Among the four bodies, the solid sphere has the smallest $K^2/R^2 = \\frac{2}{5}$, giving it the largest acceleration and the shortest descent time."
+  },
+  {
+    "id": "rmi-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the minimum coefficient of static friction $\\mu_{\\min}$ required for a solid cylinder to roll without slipping down an inclined plane of inclination $\\theta$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\tan\\theta}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\tan\\theta}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2\\tan\\theta}{3}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2\\tan\\theta}{7}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For pure rolling on an incline, $\\mu_{\\min} = \\frac{\\tan\\theta}{1 + R^2/K^2}$. For a solid cylinder, $\\frac{K^2}{R^2} = \\frac{1}{2}$, so $\\frac{R^2}{K^2} = 2$. Therefore, $\\mu_{\\min} = \\frac{\\tan\\theta}{1 + 2} = \\frac{\\tan\\theta}{3}$."
+  },
+  {
+    "id": "rmi-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A thin light cord is wound around the top of a uniform cylinder placed on rough horizontal ground. When the free end of the cord is pulled horizontally by a constant force $F$, the cylinder rolls without slipping and its center shifts by distance $x$. What is the work done by the tension in the cord?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{Fx}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$Fx$"
+      },
+      {
+        "id": "D",
+        "text": "$2Fx$"
+      }
+    ],
+    "answer": "D",
+    "solution": "In pure rolling, the top point moves with velocity $v_A = 2v_{CM}$. Since the cord is inextensible, when the center shifts by distance $x$, the free end of the cord shifts by $2x$. Because tension $T = F$, the work done is $W_T = F(2x) = 2Fx$."
+  }
+]

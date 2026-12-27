@@ -1,0 +1,158 @@
+[
+  {
+    "id": "msg-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the domain and range of the function $f(x) = \\frac{1}{|x|}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Domain: $\\mathbb{R}$, Range: $[0, \\infty)$"
+      },
+      {
+        "id": "B",
+        "text": "Domain: $\\mathbb{R} - \\{0\\}$, Range: $(0, \\infty)$"
+      },
+      {
+        "id": "C",
+        "text": "Domain: $\\mathbb{R} - \\{0\\}$, Range: $\\mathbb{R} - \\{0\\}$"
+      },
+      {
+        "id": "D",
+        "text": "Domain: $(0, \\infty)$, Range: $(0, \\infty)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The denominator $|x|$ is zero only when $x = 0$, so the domain is $\\mathbb{R} - \\{0\\}$. For all $x \\neq 0$, $|x| > 0$, so $\\frac{1}{|x|}$ takes all strictly positive real values, giving the range $(0, \\infty)$."
+  },
+  {
+    "id": "msg-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For any real number $x$, which of the following is always equal to $(\\operatorname{sgn}(x))x$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x$"
+      },
+      {
+        "id": "B",
+        "text": "$[x]$"
+      },
+      {
+        "id": "C",
+        "text": "$|x|$"
+      },
+      {
+        "id": "D",
+        "text": "$\\{x\\}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For $x > 0$, $(\\operatorname{sgn}(x))x = (1)x = x$; for $x = 0$, $(\\operatorname{sgn}(0))\\cdot 0 = 0$; and for $x < 0$, $(\\operatorname{sgn}(x))x = (-1)x = -x$. Thus $(\\operatorname{sgn}(x))x = |x|$ for all $x \\in \\mathbb{R}$."
+  },
+  {
+    "id": "msg-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $y = 2[x] + 3$ and $y = 3[x - 2] + 5$, where $[\\cdot]$ denotes the greatest integer function, what is the value of $[x + y]$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$11$"
+      },
+      {
+        "id": "B",
+        "text": "$14$"
+      },
+      {
+        "id": "C",
+        "text": "$15$"
+      },
+      {
+        "id": "D",
+        "text": "$16$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using $[x - 2] = [x] - 2$, we get $y = 3([x] - 2) + 5 = 3[x] - 1$. Equating $3[x] - 1 = 2[x] + 3$ yields $[x] = 4$, so $4 \\le x < 5$ and $y = 2(4) + 3 = 11$. Hence $15 \\le x + y < 16$, which gives $[x + y] = 15$."
+  },
+  {
+    "id": "msg-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the domain of the function $f(x) = \\frac{1}{\\sqrt{x - [x]}}$, where $[\\cdot]$ denotes the greatest integer function?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\mathbb{R}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\mathbb{R} - \\mathbb{Z}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\mathbb{Z}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\mathbb{R} - \\mathbb{N}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $x - [x] = \\{x\\}$, the expression becomes $\\frac{1}{\\sqrt{\\{x\\}}}$. For this to be real and defined, we require $\\{x\\} > 0$. Because $0 \\le \\{x\\} < 1$ and $\\{x\\} = 0$ if and only if $x \\in \\mathbb{Z}$, the domain is $\\mathbb{R} - \\mathbb{Z}$."
+  },
+  {
+    "id": "msg-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "How many real solutions does the equation $|2x - 1| = 3[x] + 2\\{x\\}$ have, where $[\\cdot]$ and $\\{\\cdot\\}$ denote the greatest integer and fractional part functions respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$2$"
+      },
+      {
+        "id": "D",
+        "text": "Infinitely many"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $x \\le \\frac{1}{2}$, $1 - 2([x] + \\{x\\}) = 3[x] + 2\\{x\\} \\implies \\{x\\} = \\frac{1 - 5[x]}{4}$. Using $0 \\le \\{x\\} < 1$ gives $-\\frac{3}{5} < [x] \\le \\frac{1}{5}$, so $[x] = 0$, $\\{x\\} = \\frac{1}{4}$, and $x = \\frac{1}{4}$ (valid since $\\frac{1}{4} \\le \\frac{1}{2}$). For $x > \\frac{1}{2}$, $2[x] + 2\\{x\\} - 1 = 3[x] + 2\\{x\\} \\implies [x] = -1$, which contradicts $x > \\frac{1}{2}$. Thus there is exactly $1$ solution."
+  },
+  {
+    "id": "msg-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $f(x) = ax^7 + bx^3 + cx - 5$ (where $a, b, c$ are real constants) and $f(-7) = 7$, what is the maximum value of $|f(7) + 17\\cos x|$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$17$"
+      },
+      {
+        "id": "B",
+        "text": "$24$"
+      },
+      {
+        "id": "C",
+        "text": "$34$"
+      },
+      {
+        "id": "D",
+        "text": "$44$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since $f(x) + 5 = ax^7 + bx^3 + cx$ is odd, $f(-x) = -(f(x) + 5) - 5 = -f(x) - 10$. Putting $x = 7$ gives $f(-7) = -f(7) - 10 \\implies 7 = -f(7) - 10 \\implies f(7) = -17$. Thus $f(7) + 17\\cos x = 17(\\cos x - 1) \\in [-34, 0]$, so the maximum value of $|f(7) + 17\\cos x|$ is $34$."
+  }
+]

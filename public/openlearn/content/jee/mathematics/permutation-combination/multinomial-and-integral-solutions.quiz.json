@@ -1,0 +1,158 @@
+[
+  {
+    "id": "mlt-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In how many ways can $12$ identical coins be distributed among $4$ persons if each person can receive any number of coins (including zero)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$^{15}C_{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$^{11}C_{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$^{12}C_{4}$"
+      },
+      {
+        "id": "D",
+        "text": "$4^{12}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For distributing $n$ identical objects among $r$ persons where each can get $0$ or more objects, the number of ways is $^{n+r-1}C_{r-1}$. With $n = 12$ and $r = 4$, this gives $^{12+4-1}C_{4-1} = {}^{15}C_{3}$."
+  },
+  {
+    "id": "mlt-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In how many ways can $7$ identical balls be placed into $3$ different boxes so that no box remains empty?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$15$"
+      },
+      {
+        "id": "B",
+        "text": "$21$"
+      },
+      {
+        "id": "C",
+        "text": "$36$"
+      },
+      {
+        "id": "D",
+        "text": "$10$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Place $1$ ball in each of the $3$ boxes first, leaving $7 - 3 = 4$ identical balls to distribute freely among $3$ boxes. The number of ways is $^{4+3-1}C_{3-1} = {}^{6}C_{2} = \\frac{6 \\times 5}{2} = 15$."
+  },
+  {
+    "id": "mlt-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the number of integral solutions of $x + y + z = 20$ satisfying $x > -1$, $y \\ge 0$, and $z > 3$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$^{17}C_{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$^{18}C_{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$^{19}C_{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$^{22}C_{2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For integers, $x > -1 \\implies x \\ge 0$ and $z > 3 \\implies z \\ge 4$. Setting $z = z' + 4$ ($z' \\ge 0$) gives $x + y + z' = 16$. The number of non-negative integral solutions is $^{16+3-1}C_{3-1} = {}^{18}C_{2}$."
+  },
+  {
+    "id": "mlt-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How many non-negative odd integral solutions does the equation $x + y + z = 21$ have?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$45$"
+      },
+      {
+        "id": "B",
+        "text": "$55$"
+      },
+      {
+        "id": "C",
+        "text": "$66$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Substitute $x = 2p + 1$, $y = 2q + 1$, $z = 2r + 1$ with $p, q, r \\ge 0$. Then $2(p + q + r) + 3 = 21 \\implies p + q + r = 9$. The number of solutions is $^{9+3-1}C_{3-1} = {}^{11}C_{2} = \\frac{11 \\times 10}{2} = 55$."
+  },
+  {
+    "id": "mlt-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $n$ identical dice are rolled, what is the total number of possible outcomes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6^n$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{6^n}{n!}$"
+      },
+      {
+        "id": "C",
+        "text": "$^{n+5}C_{5}$"
+      },
+      {
+        "id": "D",
+        "text": "$^{n-1}C_{5}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Let $a_i \\ge 0$ be the number of dice showing face $i$ for $i = 1, 2, 3, 4, 5, 6$. Since the dice are identical, each outcome corresponds uniquely to a non-negative integral solution of $a_1 + a_2 + a_3 + a_4 + a_5 + a_6 = n$, which has $^{n+6-1}C_{6-1} = {}^{n+5}C_{5}$ solutions."
+  },
+  {
+    "id": "mlt-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Find the total number of positive integral solutions of $15 < x_1 + x_2 + x_3 \\le 20$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$455$"
+      },
+      {
+        "id": "B",
+        "text": "$685$"
+      },
+      {
+        "id": "C",
+        "text": "$1140$"
+      },
+      {
+        "id": "D",
+        "text": "$1595$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Write $x_1 + x_2 + x_3 = 20 - t$ for $t = 0, 1, 2, 3, 4$. For each $t$, the number of positive integral solutions is $^{19-t}C_{2}$. Summing over $t = 0$ to $4$ using the hockey-stick identity gives $\\sum_{t=0}^{4} {}^{19-t}C_{2} = {}^{20}C_{3} - {}^{15}C_{3} = 1140 - 455 = 685$."
+  }
+]

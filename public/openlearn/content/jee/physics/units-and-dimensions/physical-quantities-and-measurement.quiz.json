@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pqm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In Feynman's analogy comparing physics to a game of chess, what do the 'moves of the game' represent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The mathematical equations invented by scientists"
+      },
+      {
+        "id": "B",
+        "text": "The events taking place in nature"
+      },
+      {
+        "id": "C",
+        "text": "The seven CGPM fundamental units"
+      },
+      {
+        "id": "D",
+        "text": "Laboratory measuring instruments"
+      }
+    ],
+    "answer": "B",
+    "solution": "In Feynman's analogy, nature is like a grand chess game, the events in nature are the moves of the game, and the laws of physics are the basic rules we deduce by observing those moves."
+  },
+  {
+    "id": "pqm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is NOT one of the seven fundamental quantities chosen by CGPM?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Luminous Intensity"
+      },
+      {
+        "id": "B",
+        "text": "Amount of Substance"
+      },
+      {
+        "id": "C",
+        "text": "Pressure"
+      },
+      {
+        "id": "D",
+        "text": "Electrical current"
+      }
+    ],
+    "answer": "C",
+    "solution": "CGPM's seven fundamental quantities are Length, Time, Mass, Temperature, Electrical current, Luminous Intensity, and Amount of Substance. Pressure is a derived quantity ($\\text{Force}/\\text{Area}$)."
+  },
+  {
+    "id": "pqm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A physical quantity has magnitude $n_1 u_1$ in one unit and $n_2 u_2$ in another unit. If $u_1$ is smaller than $u_2$, which statement is always true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$n_1 < n_2$ and $n_1 u_1 < n_2 u_2$"
+      },
+      {
+        "id": "B",
+        "text": "$n_1 > n_2$ and $n_1 u_1 = n_2 u_2$"
+      },
+      {
+        "id": "C",
+        "text": "$n_1 < n_2$ and $n_1 u_1 = n_2 u_2$"
+      },
+      {
+        "id": "D",
+        "text": "$n_1 > n_2$ and $n_1 u_1 > n_2 u_2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The magnitude of a physical quantity always remains constant ($n_1 u_1 = n_2 u_2$). Since $n \\propto \\frac{1}{u}$, a smaller unit $u_1 < u_2$ requires a larger numerical value $n_1 > n_2$."
+  },
+  {
+    "id": "pqm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the SI derived unit of pressure expressed solely in terms of CGPM base units?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{kg m}^{-3}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{kg m s}^{-2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{kg m}^{-1}\\text{s}^{-2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{kg m}^2\\text{s}^{-2}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Pressure is defined as $\\frac{\\text{Force}}{\\text{Area}}$. Force has units $\\text{kg m s}^{-2}$ and Area has units $\\text{m}^2$, so Pressure has units $\\frac{\\text{kg m s}^{-2}}{\\text{m}^2} = \\text{kg m}^{-1}\\text{s}^{-2}$."
+  },
+  {
+    "id": "pqm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following sets CANNOT be chosen as fundamental (basic) quantities?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Length ($L$), Mass ($M$), Time ($T$)"
+      },
+      {
+        "id": "B",
+        "text": "Area ($A$), Velocity ($V$), Density ($\\rho$)"
+      },
+      {
+        "id": "C",
+        "text": "Length ($L$), Area ($A$), Velocity ($V$)"
+      },
+      {
+        "id": "D",
+        "text": "Specific Heat Capacity ($S$), Resistance ($R$), Mole ($mol$)"
+      }
+    ],
+    "answer": "C",
+    "solution": "Fundamental quantities must be independent of each other. In the set $\\{L, A, V\\}$, Area is related to Length by $\\text{Area} = (\\text{Length})^2$, so they are not independent."
+  },
+  {
+    "id": "pqm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "On a hypothetical planet, scientists choose Area ($A$), Velocity ($V$), Density ($\\rho$), Specific Heat Capacity ($S$), Resistance ($R$), Luminous Intensity ($Cd$), and Mole ($mol$) as their seven basic quantities. Why is this choice valid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because CGPM officially requires Area and Velocity to be basic quantities"
+      },
+      {
+        "id": "B",
+        "text": "Because these seven quantities are mutually independent and other physical quantities can be derived from them"
+      },
+      {
+        "id": "C",
+        "text": "Because none of these quantities have units"
+      },
+      {
+        "id": "D",
+        "text": "Because Area equals Velocity divided by Density"
+      }
+    ],
+    "answer": "B",
+    "solution": "Any set of independent quantities can be chosen as basic quantities as long as none can be derived solely from the others in the set and all other physical quantities can be derived from them."
+  }
+]

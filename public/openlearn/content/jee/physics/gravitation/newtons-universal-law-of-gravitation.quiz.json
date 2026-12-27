@@ -1,0 +1,158 @@
+[
+  {
+    "id": "nlg-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the dimensional formula of the universal gravitational constant $G$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[\\text{M}^{-1}\\text{L}^{3}\\text{T}^{-2}]$"
+      },
+      {
+        "id": "B",
+        "text": "$[\\text{M}^{1}\\text{L}^{3}\\text{T}^{-2}]$"
+      },
+      {
+        "id": "C",
+        "text": "$[\\text{M}^{-1}\\text{L}^{2}\\text{T}^{-2}]$"
+      },
+      {
+        "id": "D",
+        "text": "$[\\text{M}^{1}\\text{L}^{2}\\text{T}^{-1}]$"
+      }
+    ],
+    "answer": "A",
+    "solution": "From $F = \\frac{G m_1 m_2}{r^2}$, we get $G = \\frac{F r^2}{m_1 m_2}$. Substituting dimensions: $[G] = \\frac{[\\text{M L T}^{-2}][\\text{L}^2]}{[\\text{M}^2]} = [\\text{M}^{-1}\\text{L}^3\\text{T}^{-2}]$."
+  },
+  {
+    "id": "nlg-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following statements about the gravitational force between two bodies is INCORRECT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It forms an action-reaction pair with equal magnitude and opposite direction."
+      },
+      {
+        "id": "B",
+        "text": "It is a central force acting along the line joining the centers of the two bodies."
+      },
+      {
+        "id": "C",
+        "text": "It depends on the nature of the medium between the two bodies."
+      },
+      {
+        "id": "D",
+        "text": "It does not depend upon the presence of other nearby bodies."
+      }
+    ],
+    "answer": "C",
+    "solution": "Gravitational force between two bodies is independent of the nature of the medium in which they lie. All other statements are true characteristics of gravitational force."
+  },
+  {
+    "id": "nlg-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two particles of masses $1\\ \\text{kg}$ and $2\\ \\text{kg}$ are placed $50\\ \\text{cm}$ apart. If only mutual gravitational forces act on them, what is the initial acceleration of the $2\\ \\text{kg}$ particle? (Take $G = 6.67 \\times 10^{-11}\\ \\text{N m}^2\\text{ kg}^{-2}$)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5.3 \\times 10^{-10}\\ \\text{m s}^{-2}$"
+      },
+      {
+        "id": "B",
+        "text": "$2.65 \\times 10^{-10}\\ \\text{m s}^{-2}$"
+      },
+      {
+        "id": "C",
+        "text": "$1.33 \\times 10^{-10}\\ \\text{m s}^{-2}$"
+      },
+      {
+        "id": "D",
+        "text": "$6.67 \\times 10^{-11}\\ \\text{m s}^{-2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "First, $r = 50\\ \\text{cm} = 0.5\\ \\text{m}$. The mutual force is $F = \\frac{G m_1 m_2}{r^2} = \\frac{6.67 \\times 10^{-11} \\times 1 \\times 2}{(0.5)^2} \\approx 5.3 \\times 10^{-10}\\ \\text{N}$. The initial acceleration of the $2\\ \\text{kg}$ mass is $a = \\frac{F}{m_2} = \\frac{5.3 \\times 10^{-10}}{2} = 2.65 \\times 10^{-10}\\ \\text{m s}^{-2}$."
+  },
+  {
+    "id": "nlg-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two stationary particles of masses $M_1$ and $M_2$ are separated by a distance $d$. A third particle of mass $m$ placed on the line joining them experiences zero net gravitational force. What is its distance from $M_1$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$d \\left(\\frac{M_1}{M_1 + M_2}\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$d \\left(\\frac{\\sqrt{M_2}}{\\sqrt{M_1} + \\sqrt{M_2}}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$d \\left(\\frac{\\sqrt{M_1}}{\\sqrt{M_1} + \\sqrt{M_2}}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{d}{2}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Equating the magnitudes of the two opposing gravitational forces gives $\\frac{G M_1 m}{r^2} = \\frac{G M_2 m}{(d - r)^2}$, so $\\frac{d - r}{r} = \\sqrt{\\frac{M_2}{M_1}}$. Solving for $r$ yields $r = d \\left(\\frac{\\sqrt{M_1}}{\\sqrt{M_1} + \\sqrt{M_2}}\\right)$."
+  },
+  {
+    "id": "nlg-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Three particles, each of mass $m$, are placed at the vertices of an equilateral triangle of side $a$. They move in a circle under their mutual gravitational attraction while maintaining their separation $a$. What is the time period of their circular motion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\pi \\sqrt{\\frac{a^3}{G m}}$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\pi \\sqrt{\\frac{a^3}{3 G m}}$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\pi \\sqrt{\\frac{3 a^3}{G m}}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\pi \\sqrt{\\frac{a^3}{3 G m}}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The net gravitational force on each particle is $F_{\\text{net}} = \\frac{\\sqrt{3}\\,G m^2}{a^2}$, and the orbital radius is $r = \\frac{a}{\\sqrt{3}}$. Equating $\\frac{m v^2}{r} = F_{\\text{net}}$ gives $v = \\sqrt{\\frac{G m}{a}}$. Therefore, $T = \\frac{2\\pi r}{v} = \\frac{2\\pi (a/\\sqrt{3})}{\\sqrt{G m / a}} = 2\\pi \\sqrt{\\frac{a^3}{3 G m}}$."
+  },
+  {
+    "id": "nlg-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A point mass $m$ is placed along the axis of a uniform rod of mass $M$ and length $l$ at a distance $a$ from the nearest end of the rod. What is the magnitude of the gravitational force between the point mass and the rod?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{G M m}{(a + l/2)^2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{G M m}{a^2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{G M m}{l(a + l)}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{G M m}{a(l + a)}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Taking an element of length $dx$ and mass $dM = \\frac{M}{l}\\,dx$ at distance $x$ from the near end, $dF = \\frac{G M m}{l}\\frac{dx}{(x + a)^2}$. Integrating from $x = 0$ to $x = l$ gives $F = \\frac{G M m}{l}\\left(\\frac{1}{a} - \\frac{1}{l + a}\\right) = \\frac{G M m}{a(l + a)}$."
+  }
+]

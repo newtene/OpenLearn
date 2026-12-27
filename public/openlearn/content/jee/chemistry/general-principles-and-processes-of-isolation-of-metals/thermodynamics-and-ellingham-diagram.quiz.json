@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ted-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In an Ellingham diagram for metal oxides, the standard Gibbs free energy change ($\\Delta G^\\circ$) is plotted against temperature ($T$) for the consumption of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "1 mole of the metal"
+      },
+      {
+        "id": "B",
+        "text": "1 mole of dioxygen ($\\text{O}_2$)"
+      },
+      {
+        "id": "C",
+        "text": "1 mole of the metal oxide formed"
+      },
+      {
+        "id": "D",
+        "text": "1 mole of carbon"
+      }
+    ],
+    "answer": "B",
+    "solution": "An Ellingham diagram for oxides plots $\\Delta G^\\circ$ versus temperature for the formation of metal oxides using one mole (one gram molecule) of a common reactant, dioxygen ($\\text{O}_2$)."
+  },
+  {
+    "id": "ted-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why do metal oxide formation lines ($\\text{M} + \\text{O}_2 \\rightarrow \\text{MO}$) slope upwards in an Ellingham diagram?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\Delta H$ increases sharply with temperature"
+      },
+      {
+        "id": "B",
+        "text": "$\\Delta S$ is positive because a solid oxide forms"
+      },
+      {
+        "id": "C",
+        "text": "$\\Delta S$ is negative because gaseous $\\text{O}_2$ is consumed, making $-T\\Delta S$ positive"
+      },
+      {
+        "id": "D",
+        "text": "The equilibrium constant $K$ increases with temperature"
+      }
+    ],
+    "answer": "C",
+    "solution": "Consuming gaseous $\\text{O}_2$ to form a solid oxide decreases randomness, so $\\Delta S < 0$. In $\\Delta G = \\Delta H - T\\Delta S$, rising $T$ makes $-T\\Delta S$ more positive, so $\\Delta G$ increases and the line slopes upwards."
+  },
+  {
+    "id": "ted-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What does a sudden bend or change in slope along a straight metal oxide line in an Ellingham diagram indicate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The oxide has crossed the $\\Delta G = 0$ line"
+      },
+      {
+        "id": "B",
+        "text": "A phase change (melting or vaporization) of the material"
+      },
+      {
+        "id": "C",
+        "text": "The reaction has stopped due to slow kinetics"
+      },
+      {
+        "id": "D",
+        "text": "Carbon has started acting as a reducing agent"
+      }
+    ],
+    "answer": "B",
+    "solution": "Each $\\Delta G^\\circ$ vs. $T$ plot follows a straight line unless the metal or oxide melts or vaporizes, which changes $\\Delta S$ and alters the slope."
+  },
+  {
+    "id": "ted-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement correctly compares carbon ($\\text{C}$) and carbon monoxide ($\\text{CO}$) as reducing agents around $983\\text{ K}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{C}$ is a better reducing agent than $\\text{CO}$ below $983\\text{ K}$, and $\\text{CO}$ is better above $983\\text{ K}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CO}$ is a better reducing agent than $\\text{C}$ below $983\\text{ K}$, and $\\text{C}$ is better above $983\\text{ K}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CO}$ is always a better reducing agent than $\\text{C}$ at all temperatures"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{C}$ and $\\text{CO}$ have identical reducing power at all temperatures above $983\\text{ K}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Below $983\\text{ K}$, $2\\text{CO} + \\text{O}_2 \\rightarrow 2\\text{CO}_2$ has a more negative $\\Delta G^\\circ$, making $\\text{CO}$ the better reducing agent. Above $983\\text{ K}$, $2\\text{C}(s) + \\text{O}_2 \\rightarrow 2\\text{CO}$ has the more negative $\\Delta G^\\circ$, making $\\text{C}$ the better reducing agent."
+  },
+  {
+    "id": "ted-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "At $800^\\circ\\text{C}$, aluminium ($\\text{Al}$) can reduce $\\text{Cr}_2\\text{O}_3$ but cannot reduce $\\text{MgO}$ or $\\text{CaO}$. What does this imply about their positions on the Ellingham diagram at $800^\\circ\\text{C}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The $\\text{Al}$ line lies above the $\\text{Cr}$ line and below the $\\text{Mg}$ and $\\text{Ca}$ lines"
+      },
+      {
+        "id": "B",
+        "text": "The $\\text{Al}$ line lies below the $\\text{Cr}$ line and above the $\\text{Mg}$ and $\\text{Ca}$ lines"
+      },
+      {
+        "id": "C",
+        "text": "The $\\text{Al}$ line lies below all three lines ($\\text{Cr}$, $\\text{Mg}$, and $\\text{Ca}$)"
+      },
+      {
+        "id": "D",
+        "text": "The $\\text{Al}$ line crosses $\\Delta G = 0$ at $800^\\circ\\text{C}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "A metal reduces the oxide of a metal lying above it in the Ellingham diagram. Since $\\text{Al}$ reduces $\\text{Cr}_2\\text{O}_3$ but not $\\text{MgO}$ or $\\text{CaO}$ at $800^\\circ\\text{C}$, the $\\text{Al}$ line lies below the $\\text{Cr}$ line and above the $\\text{Mg}$ and $\\text{Ca}$ lines."
+  },
+  {
+    "id": "ted-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Carbon reduction of $\\text{MgO}$ ($\\text{MgO} + \\text{C} \\rightleftharpoons \\text{Mg} + \\text{CO}$) becomes feasible around $2000^\\circ\\text{C}$, and the gaseous product mixture is subjected to rapid quenching (shock-cooling). Why is shock-cooling necessary?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To increase the entropy of solid magnesium"
+      },
+      {
+        "id": "B",
+        "text": "To prevent the reversible reaction from shifting back to the left during slow cooling"
+      },
+      {
+        "id": "C",
+        "text": "To convert $\\text{CO}$ into $\\text{CO}_2$ so it escapes more easily"
+      },
+      {
+        "id": "D",
+        "text": "To lower the melting point of $\\text{MgO}$ below $983\\text{ K}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The reaction $\\text{MgO} + \\text{C} \\rightleftharpoons \\text{Mg} + \\text{CO}$ is reversible. If cooled slowly, the equilibrium shifts back to the left, re-forming $\\text{MgO}$. Rapid quenching (shock-cooling) deposits pure $\\text{Mg}$ before the reverse reaction can occur."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "acpr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which reagent is considered the best for converting a carboxylic acid ($R\\text{COOH}$) into an acyl chloride ($R\\text{COCl}$) because all of its by-products are gases?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{PCl}_5$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{PCl}_3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{SOCl}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{SO}_2\\text{Cl}_2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Thionyl chloride ($\\text{SOCl}_2$) reacts with $R\\text{COOH}$ to form $R\\text{COCl} + \\text{SO}_2\\uparrow + \\text{HCl}\\uparrow$. Because both $\\text{SO}_2$ and $\\text{HCl}$ are gaseous, they escape from the reaction mixture, leaving pure $R\\text{COCl}$."
+  },
+  {
+    "id": "acpr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the major organic product formed when an acyl chloride ($R\\text{COCl}$) reacts with sodium carboxylate ($R\\text{COONa}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ester ($R\\text{COOR}$)"
+      },
+      {
+        "id": "B",
+        "text": "Acid anhydride ($R-\\text{CO}-\\text{O}-\\text{CO}-R$)"
+      },
+      {
+        "id": "C",
+        "text": "Amide ($R\\text{CONH}_2$)"
+      },
+      {
+        "id": "D",
+        "text": "Aldehyde ($R\\text{CHO}$)"
+      }
+    ],
+    "answer": "B",
+    "solution": "The carboxylate ion ($R\\text{COO}^-$) acts as a nucleophile and attacks the acyl carbon of $R\\text{COCl}$, displacing $\\text{Cl}^-$ to form an acid anhydride ($R-\\text{CO}-\\text{O}-\\text{CO}-R$) and $\\text{NaCl}$."
+  },
+  {
+    "id": "acpr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why are acyl chlorides ($R\\text{COCl}$) the most reactive among carboxylic acid derivatives ($R\\text{COZ}$) toward nucleophilic acyl substitution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Cl}^-$ is the strongest base and therefore the best leaving group."
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Cl}^-$ is the weakest base among $\\text{Cl}^-$, $\\text{CH}_3\\text{COO}^-$, $\\text{C}_2\\text{H}_5\\text{O}^-$, and $\\text{NH}_2^-$, making it the best leaving group."
+      },
+      {
+        "id": "C",
+        "text": "The carbonyl carbon of $R\\text{COCl}$ is $sp^3$-hybridized before nucleophilic attack."
+      },
+      {
+        "id": "D",
+        "text": "Acyl chlorides react by an $\\text{S}_\\text{N}1$ carbocation mechanism without forming a tetrahedral intermediate."
+      }
+    ],
+    "answer": "B",
+    "solution": "Nucleophilic acyl substitution proceeds via a tetrahedral $sp^3$ intermediate followed by elimination of $Z^-$. Because weak bases are good leaving groups and basicity follows $\\text{Cl}^- < \\text{CH}_3\\text{COO}^- < \\text{C}_2\\text{H}_5\\text{O}^- < \\text{NH}_2^-$, $\\text{Cl}^-$ is the best leaving group."
+  },
+  {
+    "id": "acpr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which set of conditions selectively reduces an acyl chloride ($R\\text{COCl}$) to an aldehyde ($R\\text{CHO}$) without further reduction to a primary alcohol?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{LiAlH}_4$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{NaBH}_4$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{H}_2$ over $\\text{Pd}/\\text{BaSO}_4$ (Rosenmund's reduction)"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Na}/\\text{C}_2\\text{H}_5\\text{OH}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Rosenmund's reduction ($\\text{H}_2$ over $\\text{Pd}/\\text{BaSO}_4$) selectively reduces $R\\text{COCl}$ to $R\\text{CHO} + \\text{HCl}$, whereas $\\text{LiAlH}_4$, $\\text{NaBH}_4$, and $\\text{Na}/\\text{C}_2\\text{H}_5\\text{OH}$ reduce $R\\text{COCl}$ completely to $R\\text{CH}_2\\text{OH}$."
+  },
+  {
+    "id": "acpr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When acetyl chloride ($\\text{CH}_3\\text{COCl}$) is treated first with $\\text{KCN}$ and then hydrolyzed with $\\text{H}_3\\text{O}^+$, what is the final organic product?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acetic acid ($\\text{CH}_3\\text{COOH}$)"
+      },
+      {
+        "id": "B",
+        "text": "Pyruvic acid ($\\text{CH}_3-\\text{CO}-\\text{COOH}$)"
+      },
+      {
+        "id": "C",
+        "text": "Acetaldehyde ($\\text{CH}_3\\text{CHO}$)"
+      },
+      {
+        "id": "D",
+        "text": "Ethanol ($\\text{CH}_3\\text{CH}_2\\text{OH}$)"
+      }
+    ],
+    "answer": "B",
+    "solution": "Reaction of $\\text{CH}_3\\text{COCl}$ with $\\text{KCN}$ gives acetyl cyanide ($\\text{CH}_3-\\text{CO}-\\text{CN}$), and subsequent $\\text{H}_3\\text{O}^+$ hydrolysis converts the nitrile group into a carboxyl group to yield pyruvic acid ($\\text{CH}_3-\\text{CO}-\\text{COOH}$), an $\\alpha$-keto acid."
+  },
+  {
+    "id": "acpr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the complete reduction of $R\\text{COCl}$ with $\\text{LiAlH}_4$, which statement correctly describes the mechanism and stoichiometry?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A single hydride transfer directly yields $R\\text{CH}_2\\text{OH}$ without any intermediate."
+      },
+      {
+        "id": "B",
+        "text": "It proceeds by a 2-step hydride addition–elimination mechanism via an intermediate aldehyde ($R\\text{CHO}$), consuming $4[\\text{H}]$ overall to give $R\\text{CH}_2\\text{OH} + \\text{HCl}$."
+      },
+      {
+        "id": "C",
+        "text": "It stops at the tetrahedral intermediate $R\\text{CH}(\\text{O}^-)\\text{Cl}$ until $\\text{AgNO}_3$ is added."
+      },
+      {
+        "id": "D",
+        "text": "It requires $\\text{Pd}/\\text{BaSO}_4$ as a co-catalyst to eliminate $\\text{Cl}^-$."
+      }
+    ],
+    "answer": "B",
+    "solution": "In the $\\text{LiAlH}_4$ reduction of $R\\text{COCl}$, the first hydride ion attacks the carbonyl carbon and eliminates $\\text{Cl}^-$ to form an intermediate aldehyde ($R\\text{CHO}$). A second hydride ion then reduces $R\\text{CHO}$ to the primary alcohol $R\\text{CH}_2\\text{OH}$."
+  }
+]

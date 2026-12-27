@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pis-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following correctly defines the repeating simple units that combine to form a polymer?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Resins"
+      },
+      {
+        "id": "B",
+        "text": "Monomers"
+      },
+      {
+        "id": "C",
+        "text": "Fibres"
+      },
+      {
+        "id": "D",
+        "text": "Networks"
+      }
+    ],
+    "answer": "B",
+    "solution": "Polymers are formed by the repeated combination of simplest units called monomers, and the process of forming polymers from monomers is called polymerization."
+  },
+  {
+    "id": "pis-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which set consists ONLY of semi-synthetic polymers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cellulose and starch"
+      },
+      {
+        "id": "B",
+        "text": "Nylon-6,6 and Dacron"
+      },
+      {
+        "id": "C",
+        "text": "Cellulose acetate (rayon) and cellulose nitrate"
+      },
+      {
+        "id": "D",
+        "text": "Polyethylene and polyacrylonitrile (PAN)"
+      }
+    ],
+    "answer": "C",
+    "solution": "Semi-synthetic polymers are found in plants and animals and then modified in the laboratory. Cellulose acetate (rayon) and cellulose nitrate are semi-synthetic polymers, whereas cellulose and starch are natural, and Nylon-6,6, Dacron, polyethylene, and PAN are synthetic."
+  },
+  {
+    "id": "pis-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the laboratory synthesis of polyacrylonitrile (PAN), which monomer and polymer representation are correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Monomer: $\\text{CH}_2=\\text{CH}_2$; Polymer: $\\text{-(CH}_2\\text{-CH}_2)_n\\text{-}$"
+      },
+      {
+        "id": "B",
+        "text": "Monomer: $\\text{CH}_2=\\text{CH-CN}$; Polymer: $\\text{-(CH}_2\\text{-CH(CN))}_n\\text{-}$"
+      },
+      {
+        "id": "C",
+        "text": "Monomer: $\\text{CH}_2=\\text{CH-CN}$; Polymer: $\\text{-(CH}_2\\text{-CH}_2)_n\\text{-}$"
+      },
+      {
+        "id": "D",
+        "text": "Monomer: $\\text{CH}_2=\\text{CH}_2$; Polymer: $\\text{-(CH}_2\\text{-CH(CN))}_n\\text{-}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Polyacrylonitrile (PAN) is a synthetic polymer prepared from acrylonitrile ($\\text{CH}_2=\\text{CH-CN}$) via $n\\text{CH}_2=\\text{CH-CN} \\rightarrow \\text{-(CH}_2\\text{-CH(CN))}_n\\text{-}$."
+  },
+  {
+    "id": "pis-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why do branched chain polymers such as amylopectin, glycogen, and low density polyethylene have lower densities and lower melting points than linear polymers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Their chains are joined into a rigid 3D network"
+      },
+      {
+        "id": "B",
+        "text": "They are always prepared in the laboratory"
+      },
+      {
+        "id": "C",
+        "text": "The presence of branches prevents the chains from packing well"
+      },
+      {
+        "id": "D",
+        "text": "They can only be formed by condensation polymerization"
+      }
+    ],
+    "answer": "C",
+    "solution": "Due to the presence of branches, branched chain polymers do not pack well together, which gives them lower melting points, low densities, and lower tensile strength compared to close-packed linear polymers."
+  },
+  {
+    "id": "pis-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement about linear and cross-linked polymers is INCORRECT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "All fibres are linear polymers, such as cellulose, silk, nylon, and terylene"
+      },
+      {
+        "id": "B",
+        "text": "Linear polymers may be condensation as well as addition polymers"
+      },
+      {
+        "id": "C",
+        "text": "Cross-linked polymers are hard, rigid, and brittle"
+      },
+      {
+        "id": "D",
+        "text": "Cross-linked polymers may be formed by addition as well as condensation polymerization"
+      }
+    ],
+    "answer": "D",
+    "solution": "Cross-linked or three-dimensional network polymers (such as urea-formaldehyde resin and phenol-formaldehyde resin) are always condensation polymers, not addition polymers. Linear and branched chain polymers may be formed by either addition or condensation polymerization."
+  },
+  {
+    "id": "pis-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A student classifies four polymers as follows: (1) Silk is a linear polymer convertible into fibres, (2) Glycogen is a branched chain polymer, (3) Urea-formaldehyde resin is a cross-linked condensation polymer, and (4) Cellulose is a semi-synthetic polymer. Which classification is wrong?",
+    "options": [
+      {
+        "id": "A",
+        "text": "(1) only"
+      },
+      {
+        "id": "B",
+        "text": "(2) only"
+      },
+      {
+        "id": "C",
+        "text": "(3) only"
+      },
+      {
+        "id": "D",
+        "text": "(4) only"
+      }
+    ],
+    "answer": "D",
+    "solution": "Cellulose is a natural polymer (found in plants and animals), not a semi-synthetic polymer. Modifying cellulose in the laboratory produces semi-synthetic polymers such as cellulose acetate (rayon) and cellulose nitrate. Statements (1), (2), and (3) are all correct."
+  }
+]

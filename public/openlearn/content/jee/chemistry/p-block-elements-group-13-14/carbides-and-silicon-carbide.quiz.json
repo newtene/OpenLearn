@@ -1,0 +1,158 @@
+[
+  {
+    "id": "carb-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is a covalent carbide?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CaC}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{SiC}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Al}_4\\text{C}_3$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Mg}_2\\text{C}_3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Silicon carbide ($\\text{SiC}$) and boron carbide ($\\text{B}_4\\text{C}$) are covalent carbides, whereas $\\text{CaC}_2$, $\\text{Al}_4\\text{C}_3$, and $\\text{Mg}_2\\text{C}_3$ are ionic (salt-like) carbides."
+  },
+  {
+    "id": "carb-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the colour of a pure sample of silicon carbide ($\\text{SiC}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dark purple"
+      },
+      {
+        "id": "B",
+        "text": "Dark green"
+      },
+      {
+        "id": "C",
+        "text": "Pale yellow to colourless"
+      },
+      {
+        "id": "D",
+        "text": "Jet black"
+      }
+    ],
+    "answer": "C",
+    "solution": "Pure samples of $\\text{SiC}$ are pale yellow to colourless. Dark purple, black, or dark green colours appear due to traces of $\\text{Fe}$ and other impurities."
+  },
+  {
+    "id": "carb-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which pair of carbides yields methane ($\\text{CH}_4$) upon hydrolysis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CaC}_2$ and $\\text{BaC}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Be}_2\\text{C}$ and $\\text{Al}_4\\text{C}_3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Mg}_2\\text{C}_3$ and $\\text{CaC}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{SiC}$ and $\\text{B}_4\\text{C}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Both $\\text{Be}_2\\text{C}$ and $\\text{Al}_4\\text{C}_3$ are $C_1$ unit ionic carbides that hydrolyse to give methane ($\\text{CH}_4$). $\\text{CaC}_2$ and $\\text{BaC}_2$ yield ethyne, while $\\text{Mg}_2\\text{C}_3$ yields propyne."
+  },
+  {
+    "id": "carb-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Silicon carbide (carborundum) is chemically inert and unaffected by all acids EXCEPT:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{HCl}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{H}_2\\text{SO}_4$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{HNO}_3$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{H}_3\\text{PO}_4$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Carborundum ($\\text{SiC}$) is very inert and is not affected by any acid except phosphoric acid ($\\text{H}_3\\text{PO}_4$)."
+  },
+  {
+    "id": "carb-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "How many moles of methane ($\\text{CH}_4$) and propyne ($\\text{CH}_3\\text{-C}\\equiv\\text{CH}$) are produced respectively when $1\\text{ mol}$ of $\\text{Al}_4\\text{C}_3$ and $2\\text{ mol}$ of $\\text{Mg}_2\\text{C}_3$ are completely hydrolysed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3\\text{ mol}$ of $\\text{CH}_4$ and $2\\text{ mol}$ of propyne"
+      },
+      {
+        "id": "B",
+        "text": "$1\\text{ mol}$ of $\\text{CH}_4$ and $2\\text{ mol}$ of propyne"
+      },
+      {
+        "id": "C",
+        "text": "$3\\text{ mol}$ of $\\text{CH}_4$ and $1\\text{ mol}$ of propyne"
+      },
+      {
+        "id": "D",
+        "text": "$4\\text{ mol}$ of $\\text{CH}_4$ and $3\\text{ mol}$ of propyne"
+      }
+    ],
+    "answer": "A",
+    "solution": "From the balanced equations: $$\\text{Al}_4\\text{C}_3 + 12\\text{H}_2\\text{O} \\rightarrow 4\\text{Al(OH)}_3 + 3\\text{CH}_4$$ gives $3\\text{ mol}$ of $\\text{CH}_4$ per mole of $\\text{Al}_4\\text{C}_3$. Similarly, $$\\text{Mg}_2\\text{C}_3 + 4\\text{H}_2\\text{O} \\rightarrow 2\\text{Mg(OH)}_2 + \\text{CH}_3\\text{-C}\\equiv\\text{CH}$$ gives $1\\text{ mol}$ of propyne per mole of $\\text{Mg}_2\\text{C}_3$, so $2\\text{ mol}$ of $\\text{Mg}_2\\text{C}_3$ produces $2\\text{ mol}$ of propyne."
+  },
+  {
+    "id": "carb-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly explains why interstitial carbides preserve the metallic lustre and electrical conductivity of transition metals?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carbon donates four valence electrons into the conduction band via ionic bonds."
+      },
+      {
+        "id": "B",
+        "text": "No chemical bond is formed between the metal and carbon, so metallic properties remain unchanged."
+      },
+      {
+        "id": "C",
+        "text": "They adopt a wurtzite-type covalent network that conducts electricity."
+      },
+      {
+        "id": "D",
+        "text": "Trace $\\text{Fe}$ impurities create free electrons in the lattice."
+      }
+    ],
+    "answer": "B",
+    "solution": "In interstitial carbides (formed by transition or inner transition elements), no chemical bond is present between the metal and carbon, so there is no change in metallic lustre or electrical conductivity."
+  }
+]

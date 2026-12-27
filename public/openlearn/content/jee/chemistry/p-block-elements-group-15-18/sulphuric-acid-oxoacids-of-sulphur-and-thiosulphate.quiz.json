@@ -1,0 +1,158 @@
+[
+  {
+    "id": "sula-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the Contact Process for manufacturing $\\text{H}_2\\text{SO}_4$, which catalyst and operating conditions are used in the catalytic converter for $2\\text{SO}_2(\\text{g}) + \\text{O}_2(\\text{g}) \\rightleftharpoons 2\\text{SO}_3(\\text{g})$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Fe}$ catalyst at $773\\text{ K}$ and $200\\text{ bar}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{V}_2\\text{O}_5$ catalyst at $720\\text{ K}$ and $2\\text{ bar}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Pt}$ catalyst at $298\\text{ K}$ and $1\\text{ bar}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{MnO}_2$ catalyst at $611\\text{ K}$ and $5\\text{ bar}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the Contact Process, $\\text{SO}_2$ is oxidised by $\\text{O}_2$ over a $\\text{V}_2\\text{O}_5$ catalyst at $720\\text{ K}$ and $2\\text{ bar}$."
+  },
+  {
+    "id": "sula-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which material is used in the arsenic purifier of a Contact Process plant to remove arsenic impurities?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Concentrated $\\text{H}_2\\text{SO}_4$ spray"
+      },
+      {
+        "id": "B",
+        "text": "Quartz packing"
+      },
+      {
+        "id": "C",
+        "text": "Gelatinous hydrated ferric oxide"
+      },
+      {
+        "id": "D",
+        "text": "Powdered $\\text{P}_2\\text{O}_5$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In the Contact Process flow diagram, the arsenic purifier contains gelatinous hydrated ferric oxide to remove arsenic impurities before the gas reaches the $\\text{V}_2\\text{O}_5$ catalytic converter."
+  },
+  {
+    "id": "sula-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement correctly describes the structures of peroxodisulphuric acid ($\\text{H}_2\\text{S}_2\\text{O}_8$) and pyrosulphuric acid ($\\text{H}_2\\text{S}_2\\text{O}_7$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{H}_2\\text{S}_2\\text{O}_8$ contains an $-\\text{O}-\\text{O}-$ peroxo bridge, whereas $\\text{H}_2\\text{S}_2\\text{O}_7$ contains an $-\\text{O}-$ oxo bridge"
+      },
+      {
+        "id": "B",
+        "text": "Both $\\text{H}_2\\text{S}_2\\text{O}_8$ and $\\text{H}_2\\text{S}_2\\text{O}_7$ contain a direct $\\text{S}-\\text{S}$ bond"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{H}_2\\text{S}_2\\text{O}_8$ has four $-\\text{OH}$ groups and $\\text{H}_2\\text{S}_2\\text{O}_7$ has two $-\\text{OH}$ groups"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{H}_2\\text{S}_2\\text{O}_7$ contains an $-\\text{O}-\\text{O}-$ bridge, whereas $\\text{H}_2\\text{S}_2\\text{O}_8$ contains an $-\\text{O}-$ bridge"
+      }
+    ],
+    "answer": "A",
+    "solution": "Peroxodisulphuric acid ($\\text{H}_2\\text{S}_2\\text{O}_8$) has two $\\text{S}$ centres linked by a peroxo $-\\text{O}-\\text{O}-$ bridge, while pyrosulphuric acid (oleum, $\\text{H}_2\\text{S}_2\\text{O}_7$) has two $\\text{S}$ centres linked by an oxo $-\\text{O}-$ bridge; both have two $-\\text{OH}$ groups."
+  },
+  {
+    "id": "sula-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When concentrated $\\text{H}_2\\text{SO}_4$ is treated with $\\text{P}_2\\text{O}_5$, which products are formed, and what does this show?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{H}_3\\text{PO}_4 + \\text{SO}_2$; $\\text{H}_2\\text{SO}_4$ oxidises $\\text{P}_2\\text{O}_5$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\text{HPO}_3 + \\text{SO}_3$; $\\text{P}_2\\text{O}_5$ is a stronger dehydrating agent than $\\text{H}_2\\text{SO}_4$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{SO}_2\\text{Cl}_2 + \\text{POCl}_3$; $\\text{P}_2\\text{O}_5$ chlorinates $\\text{H}_2\\text{SO}_4$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{H}_2\\text{S}_2\\text{O}_7 + \\text{H}_3\\text{PO}_4$; $\\text{H}_2\\text{SO}_4$ is a stronger dehydrating agent than $\\text{P}_2\\text{O}_5$"
+      }
+    ],
+    "answer": "B",
+    "solution": "$\\text{P}_2\\text{O}_5$ is a stronger dehydrating agent than $\\text{H}_2\\text{SO}_4$ and extracts water from it according to $\\text{H}_2\\text{SO}_4 + \\text{P}_2\\text{O}_5 \\rightarrow 2\\text{HPO}_3 + \\text{SO}_3$."
+  },
+  {
+    "id": "sula-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What are the products of (i) heating anhydrous $\\text{Na}_2\\text{S}_2\\text{O}_3$ strongly and (ii) treating $\\text{Na}_2\\text{S}_2\\text{O}_3$ with $\\text{I}_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "(i) $\\text{Na}_2\\text{SO}_3 + \\text{S}$; (ii) $\\text{SO}_4^{2-} + 2\\text{I}^-$"
+      },
+      {
+        "id": "B",
+        "text": "(i) $\\text{Na}_2\\text{S}_5 + 3\\text{Na}_2\\text{SO}_4$; (ii) $\\text{S}_4\\text{O}_6^{2-} + 2\\text{I}^-$"
+      },
+      {
+        "id": "C",
+        "text": "(i) $\\text{Na}_2\\text{S} + \\text{SO}_2$; (ii) $\\text{S}_4\\text{O}_6^{2-} + 2\\text{I}^-$"
+      },
+      {
+        "id": "D",
+        "text": "(i) $\\text{Na}_2\\text{S}_5 + 3\\text{Na}_2\\text{SO}_4$; (ii) $\\text{SO}_4^{2-} + \\text{S} + 2\\text{HI}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "On heating, $4\\text{Na}_2\\text{S}_2\\text{O}_3 \\xrightarrow{\\Delta} \\text{Na}_2\\text{S}_5 + 3\\text{Na}_2\\text{SO}_4$. With $\\text{I}_2$, thiosulphate is oxidised to tetrathionate: $2\\text{S}_2\\text{O}_3^{2-} + \\text{I}_2 \\rightarrow \\text{S}_4\\text{O}_6^{2-} + 2\\text{I}^-$."
+  },
+  {
+    "id": "sula-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the Spring reaction used to prepare sodium thiosulphate, which reactants are combined?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Na}_2\\text{SO}_4 + 4\\text{C}$ followed by $\\text{SO}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{NaOH} + \\text{S}$ on boiling"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Na}_2\\text{SO}_3 + \\text{Na}_2\\text{S} + \\text{I}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Na}_2\\text{CO}_3 + \\text{SO}_2 + \\text{O}_2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The Spring reaction prepares sodium thiosulphate by reacting sodium sulphite, sodium sulphide, and iodine: $\\text{Na}_2\\text{SO}_3 + \\text{Na}_2\\text{S} + \\text{I}_2 \\rightarrow \\text{Na}_2\\text{S}_2\\text{O}_3 + 2\\text{NaI}$."
+  }
+]

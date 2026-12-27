@@ -1,0 +1,158 @@
+[
+  {
+    "id": "dco-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If a function $f(x)$ is differentiable at $x = a$, which of the following statements is always true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$f(x)$ is continuous at $x = a$"
+      },
+      {
+        "id": "B",
+        "text": "$f'(a) \\neq 0$"
+      },
+      {
+        "id": "C",
+        "text": "$f(x)$ is differentiable for all $x \\in \\mathbb{R}$"
+      },
+      {
+        "id": "D",
+        "text": "$f(x)$ is discontinuous at $x = a$"
+      }
+    ],
+    "answer": "A",
+    "solution": "By the fundamental theorem of differentiability and continuity, if $f(x)$ is derivable at $x = a$, then $\\lim_{h \\to 0} [f(a + h) - f(a)] = \\lim_{h \\to 0} \\left(\\frac{f(a + h) - f(a)}{h}\\right) h = f'(a) \\times 0 = 0$, so $\\lim_{h \\to 0} f(a + h) = f(a)$, meaning $f(x)$ is continuous at $x = a$."
+  },
+  {
+    "id": "dco-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following logical implications is FALSE in general?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Differentiable at $x = a$ $\\implies$ Continuous at $x = a$"
+      },
+      {
+        "id": "B",
+        "text": "Not continuous at $x = a$ $\\implies$ Not differentiable at $x = a$"
+      },
+      {
+        "id": "C",
+        "text": "Continuous at $x = a$ $\\implies$ Differentiable at $x = a$"
+      },
+      {
+        "id": "D",
+        "text": "Every polynomial function is continuous and differentiable on $\\mathbb{R}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Continuity does not imply differentiability. A function can be continuous at $x = a$ and still fail to be differentiable there due to a sharp corner (e.g., $|x|$ at $x = 0$) or a vertical tangent (e.g., $x^{1/3}$ at $x = 0$)."
+  },
+  {
+    "id": "dco-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For the piecewise function $f(x) = \\begin{cases} 1 - x, & x < 1 \\\\ (1 - x)(2 - x), & 1 \\le x \\le 2 \\\\ 3 - x, & x > 2 \\end{cases}$, which statement is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$f(x)$ is continuous at both $x = 1$ and $x = 2$, but non-differentiable at $x = 2$"
+      },
+      {
+        "id": "B",
+        "text": "$f(x)$ is continuous and differentiable at $x = 1$, and both discontinuous and non-differentiable at $x = 2$"
+      },
+      {
+        "id": "C",
+        "text": "$f(x)$ is discontinuous at $x = 1$ and continuous at $x = 2$"
+      },
+      {
+        "id": "D",
+        "text": "$f(x)$ is differentiable at both $x = 1$ and $x = 2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At $x = 1$, $\\text{LHL} = \\text{RHL} = f(1) = 0$ and $Lf'(1) = Rf'(1) = -1$, so $f$ is continuous and differentiable at $x = 1$. At $x = 2$, $\\text{LHL} = 0$ while $\\text{RHL} = 1$, so $f$ is discontinuous (and hence non-differentiable) at $x = 2$."
+  },
+  {
+    "id": "dco-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The number of points of non-differentiability of $f(x) = ||x| - 1|$ on $\\mathbb{R}$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$3$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Expanding $f(x) = ||x| - 1|$ piecewise gives $-x - 1$ for $x < -1$, $x + 1$ for $-1 \\le x < 0$, $1 - x$ for $0 \\le x < 1$, and $x - 1$ for $x \\ge 1$. At $x = -1, 0, 1$, the left-hand and right-hand derivatives are unequal ($-1$ vs $+1$, $+1$ vs $-1$, and $-1$ vs $+1$ respectively), giving $3$ sharp corners on its W-shaped graph."
+  },
+  {
+    "id": "dco-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $a \\neq 0$. The function $f(x) = \\begin{cases} x, & x \\le 1 \\\\ ax^2 + bx + c, & x > 1 \\end{cases}$ is differentiable for all real $x$ if and only if $(a, b, c)$ equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(a, 1 - 2a, a)$"
+      },
+      {
+        "id": "B",
+        "text": "$(a, 2a - 1, a)$"
+      },
+      {
+        "id": "C",
+        "text": "$(a, 1 - a, 2a)$"
+      },
+      {
+        "id": "D",
+        "text": "$(a, 1 - 2a, -a)$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Continuity at $x = 1$ requires $\\text{LHL} = \\text{RHL}$, giving $a + b + c = 1$. Differentiability at $x = 1$ requires $Lf'(1) = Rf'(1)$, which gives $1 = 2a + b$, so $b = 1 - 2a$. Substituting into $a + b + c = 1$ yields $a + (1 - 2a) + c = 1 \\implies c = a$. Thus $(a, b, c) = (a, 1 - 2a, a)$."
+  },
+  {
+    "id": "dco-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $f: \\mathbb{R} \\to \\mathbb{R}$ be a differentiable function satisfying $|f(x) - f(y)| \\le |x - y|^3$ for all $x, y \\in \\mathbb{R}$. If $f(10) = 100$, what is the value of $f(20)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$10$"
+      },
+      {
+        "id": "C",
+        "text": "$20$"
+      },
+      {
+        "id": "D",
+        "text": "$100$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Setting $x \\to x + h$ and $y \\to x$ gives $|f(x + h) - f(x)| \\le |h|^3$. Dividing by $|h| > 0$ and taking $h \\to 0$ yields $|f'(x)| \\le \\lim_{h \\to 0} |h|^2 = 0$, so $f'(x) = 0$ for all $x \\in \\mathbb{R}$. Hence $f$ is a constant function, and $f(20) = f(10) = 100$."
+  }
+]

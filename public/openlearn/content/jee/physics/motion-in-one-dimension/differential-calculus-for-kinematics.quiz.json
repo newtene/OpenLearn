@@ -1,0 +1,158 @@
+[
+  {
+    "id": "dck-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Geometrically, what does the instantaneous rate of change $\\frac{dy}{dx}$ at a point on a $y$-$x$ graph represent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The slope of the secant line joining two distant points on the curve"
+      },
+      {
+        "id": "B",
+        "text": "The slope of the tangent line to the curve at that point"
+      },
+      {
+        "id": "C",
+        "text": "The area enclosed under the curve up to that point"
+      },
+      {
+        "id": "D",
+        "text": "The y-intercept of the curve"
+      }
+    ],
+    "answer": "B",
+    "solution": "The average rate of change $\\frac{\\Delta y}{\\Delta x}$ gives the slope of the secant line over an interval, whereas the instantaneous rate of change $\\frac{dy}{dx}$ at a point equals $\\tan\\theta$, the slope of the tangent line to the curve at that point."
+  },
+  {
+    "id": "dck-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following pairs correctly matches the average and instantaneous expressions for electric current ($q$ = charge, $t$ = time)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\langle I \\rangle = \\frac{\\Delta t}{\\Delta q}$ and $I = \\frac{dt}{dq}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\langle I \\rangle = \\frac{dq}{dt}$ and $I = \\frac{\\Delta q}{\\Delta t}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\langle I \\rangle = \\frac{\\Delta q}{\\Delta t}$ and $I = \\frac{dq}{dt}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\langle I \\rangle = \\Delta q \\Delta t$ and $I = q \\frac{dq}{dt}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Average current over a time interval is $\\langle I \\rangle = \\frac{\\Delta q}{\\Delta t}$, and instantaneous current at an instant is $I = \\frac{dq}{dt}$."
+  },
+  {
+    "id": "dck-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is $\\frac{dy}{dx}$ if $y = x^2 + 4x^{-1/2} - 3x^{-2}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2x - 2x^{-3/2} + 6x^{-3}$"
+      },
+      {
+        "id": "B",
+        "text": "$2x + 2x^{-3/2} - 6x^{-3}$"
+      },
+      {
+        "id": "C",
+        "text": "$2x - 2x^{1/2} + 6x^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$2x - 4x^{-3/2} + 6x^{-3}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Applying the Sum/Subtraction rule and Power rule term by term: $\\frac{dy}{dx} = 2x + 4\\left(-\\frac{1}{2}\\right)x^{-1/2 - 1} - 3(-2)x^{-2 - 1} = 2x - 2x^{-3/2} + 6x^{-3}$."
+  },
+  {
+    "id": "dck-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If the position of a particle is $x = \\sqrt{t} + \\frac{1}{\\sqrt{t}} + 1$, what is $\\frac{dx}{dt}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2\\sqrt{t}} + \\frac{1}{2t^{3/2}}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{2\\sqrt{t}}\\left(1 - \\frac{1}{t}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{2\\sqrt{t}}\\left(1 + \\frac{1}{t}\\right) + 1$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{\\sqrt{t}} - \\frac{1}{t^{3/2}}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Rewrite $x = t^{1/2} + t^{-1/2} + 1$. Differentiating w.r.t. $t$ gives $\\frac{dx}{dt} = \\frac{1}{2}t^{-1/2} - \\frac{1}{2}t^{-3/2} + 0 = \\frac{1}{2\\sqrt{t}}\\left(1 - \\frac{1}{t}\\right)$."
+  },
+  {
+    "id": "dck-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Using the Quotient rule, what is $\\frac{dy}{dx}$ for $y = \\frac{x^2}{\\sin x}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{2x}{\\cos x}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{x^2 \\cos x - 2x \\sin x}{\\sin^2 x}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2x \\sin x - x^2 \\cos x}{\\sin^2 x}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2x \\sin x + x^2 \\cos x}{\\sin^2 x}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "By the Quotient rule, $\\frac{d}{dx}\\left[\\frac{f(x)}{g(x)}\\right] = \\frac{g(x)f'(x) - f(x)g'(x)}{[g(x)]^2}$. With $f(x) = x^2$ and $g(x) = \\sin x$, we get $\\frac{dy}{dx} = \\frac{2x\\sin x - x^2\\cos x}{\\sin^2 x}$."
+  },
+  {
+    "id": "dck-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $y = c \\sin(ax + b)$ where $a, b, c$ are constants, what is $\\frac{dy}{dx}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$c \\cos(ax + b)$"
+      },
+      {
+        "id": "B",
+        "text": "$-ac \\cos(ax + b)$"
+      },
+      {
+        "id": "C",
+        "text": "$ac \\sin(ax + b)$"
+      },
+      {
+        "id": "D",
+        "text": "$ac \\cos(ax + b)$"
+      }
+    ],
+    "answer": "D",
+    "solution": "By the Chain rule, differentiate the outer function $\\sin(ax + b)$ to $\\cos(ax + b)$ and multiply by the derivative of the inner function $\\frac{d}{dx}(ax + b) = a$. Thus $\\frac{dy}{dx} = ac\\cos(ax + b)$."
+  }
+]

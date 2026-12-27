@@ -1,0 +1,158 @@
+[
+  {
+    "id": "sub-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In disubstituted benzene nomenclature, which position pair corresponds to the *meta* ($m$) isomer?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1,2-disubstituted"
+      },
+      {
+        "id": "B",
+        "text": "1,3-disubstituted"
+      },
+      {
+        "id": "C",
+        "text": "1,4-disubstituted"
+      },
+      {
+        "id": "D",
+        "text": "1,5-disubstituted"
+      }
+    ],
+    "answer": "B",
+    "solution": "Disubstituted benzenes with substituents at positions (1, 2), (1, 3), and (1, 4) are called *ortho* ($o$, next to), *meta* ($m$, between), and *para* ($p$, opposite), respectively."
+  },
+  {
+    "id": "sub-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following substituents is a moderately activating *ortho/para* director in electrophilic aromatic substitution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-\\text{NO}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\text{Cl}$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\text{NHCOR}$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\text{CHO}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "$-\\text{NHCOR}$ and $-\\text{OCOR}$ are moderately activating *ortho/para* directors. $-\\text{NO}_2$ is strongly deactivating (*meta*), $-\\text{CHO}$ is moderately deactivating (*meta*), and $-\\text{Cl}$ is weakly deactivating (*ortho/para*)."
+  },
+  {
+    "id": "sub-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why does an electron-releasing substituent $S$ increase the rate of electrophilic aromatic substitution relative to benzene?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It destabilizes the reactants while leaving the transition state unchanged."
+      },
+      {
+        "id": "B",
+        "text": "It stabilizes the arenium ion and the rate-determining transition state, lowering $\\Delta G_1^{\\neq}$."
+      },
+      {
+        "id": "C",
+        "text": "It converts the two-step mechanism into a concerted one-step reaction."
+      },
+      {
+        "id": "D",
+        "text": "It increases the free energy of activation $\\Delta G_2^{\\neq}$ for proton loss."
+      }
+    ],
+    "answer": "B",
+    "solution": "The rate-determining step is the formation of the carbocationic arenium ion. Because the transition state resembles the arenium ion, an electron-releasing substituent $S$ stabilizes both the arenium ion and the transition state, decreasing $\\Delta G_1^{\\neq}$ and increasing the reaction rate."
+  },
+  {
+    "id": "sub-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Chlorobenzene reacts slower than benzene in EAS, yet yields predominantly *ortho* and *para* products. Which statement best explains this behavior?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chlorine has both a $-I$ effect and a $+R$ effect, and at the time of attack $+R > -I$, creating *ortho/para* negative charge centers."
+      },
+      {
+        "id": "B",
+        "text": "Chlorine donates electrons inductively ($+I$) but withdraws electrons by resonance ($-R$)."
+      },
+      {
+        "id": "C",
+        "text": "Chlorine is a strongly activating group that blocks the *meta* position sterically."
+      },
+      {
+        "id": "D",
+        "text": "Chlorine undergoes hyperconjugation with the benzene ring."
+      }
+    ],
+    "answer": "A",
+    "solution": "Halogens exhibit an electron-attracting $-I$ effect (which deactivates the ring overall) and an electron-pair-releasing $+R$ effect. At the time of electrophilic attack, $+R > -I$, creating centers of negative charge at the *ortho* and *para* positions."
+  },
+  {
+    "id": "sub-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the correct decreasing order of reactivity toward electrophilic aromatic substitution for $\\text{Ph}-\\text{CH}_3$ (I), $\\text{Ph}-\\text{CH}_2\\text{CH}_3$ (II), $\\text{Ph}-\\text{CH(CH}_3)_2$ (III), and $\\text{Ph}-\\text{C(CH}_3)_3$ (IV)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{IV} > \\text{III} > \\text{II} > \\text{I}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{I} > \\text{II} > \\text{III} > \\text{IV}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{II} > \\text{I} > \\text{III} > \\text{IV}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{III} > \\text{II} > \\text{I} > \\text{IV}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The number of $\\alpha$-hydrogens on $-\\text{CH}_3$, $-\\text{CH}_2\\text{CH}_3$, $-\\text{CH(CH}_3)_2$, and $-\\text{C(CH}_3)_3$ is 3, 2, 1, and 0, respectively. More $\\alpha$-hydrogens produce stronger hyperconjugation, making the benzene ring more electron-rich and more reactive toward electrophiles: $\\text{I} > \\text{II} > \\text{III} > \\text{IV}$."
+  },
+  {
+    "id": "sub-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why does aniline ($\\text{C}_6\\text{H}_5\\text{NH}_2$) fail to undergo Friedel-Crafts alkylation with $\\text{RCl}$ and $\\text{AlCl}_3$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The $-\\text{NH}_2$ group is already *meta* directing and deactivating in neutral media."
+      },
+      {
+        "id": "B",
+        "text": "Aniline reacts with $\\text{AlCl}_3$ to form an anilinium complex that is *meta* directing and more strongly electron-withdrawing than a halogen."
+      },
+      {
+        "id": "C",
+        "text": "The carbocation rearranges before it can attack the ring."
+      },
+      {
+        "id": "D",
+        "text": "Aniline undergoes rapid polyacylation instead of alkylation."
+      }
+    ],
+    "answer": "B",
+    "solution": "Aromatic rings containing $-\\text{NH}_2$, $-\\text{NHR}$, or $-\\text{NR}_2$ do not undergo Friedel-Crafts alkylation because they react with $\\text{AlCl}_3$ to form an anilinium complex ($-\\text{NH}_2^+-\\text{AlCl}_3^-$), which is *meta* directing and more strongly electron-withdrawing than a halogen."
+  }
+]

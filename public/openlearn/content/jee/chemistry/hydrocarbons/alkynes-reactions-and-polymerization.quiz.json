@@ -1,0 +1,158 @@
+[
+  {
+    "id": "alyr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why are alkynes less reactive than alkenes toward electrophilic addition reactions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The $sp$-hybridized carbons hold the $\\pi$ electrons more tightly, making them less available to electrophiles"
+      },
+      {
+        "id": "B",
+        "text": "Alkynes have a longer carbon–carbon bond length than alkenes"
+      },
+      {
+        "id": "C",
+        "text": "Alkynes lack $\\pi$ electrons in their carbon–carbon bond"
+      },
+      {
+        "id": "D",
+        "text": "Alkynes have only $25\\%$ $s$-character at the triple-bonded carbons"
+      }
+    ],
+    "answer": "A",
+    "solution": "In alkynes, the triple-bonded carbons are $sp$-hybridized ($50\\%$ $s$-character). Because $s$ electrons are closer to the nucleus, the $\\pi$ electrons are more tightly held by the carbon nuclei and are less easily available for reaction with electrophiles."
+  },
+  {
+    "id": "alyr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which alkyne undergoes Kucherov hydration ($1\\%\\text{ HgSO}_4 + 40\\%\\text{ H}_2\\text{SO}_4$) to produce an aldehyde (ethanal) as the major product?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Propyne"
+      },
+      {
+        "id": "B",
+        "text": "2-Butyne"
+      },
+      {
+        "id": "C",
+        "text": "Acetylene (Ethyne)"
+      },
+      {
+        "id": "D",
+        "text": "1-Butyne"
+      }
+    ],
+    "answer": "C",
+    "solution": "Acetylene ($\\text{HC}\\equiv\\text{CH}$) adds $\\text{H}-\\text{OH}$ to form vinyl alcohol ($\\text{CH}_2=\\text{CH}-\\text{OH}$), which tautomerizes to ethanal ($\\text{CH}_3-\\text{CHO}$). Higher alkynes such as propyne and 2-butyne give ketones."
+  },
+  {
+    "id": "alyr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When $2$-butyne is treated with $\\text{BH}_3/\\text{THF}$ followed by $\\text{H}^+/\\text{H}_2\\text{O}$, what is the major organic product?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2-Butanone"
+      },
+      {
+        "id": "B",
+        "text": "trans-2-Butene"
+      },
+      {
+        "id": "C",
+        "text": "cis-2-Butene"
+      },
+      {
+        "id": "D",
+        "text": "Butanal"
+      }
+    ],
+    "answer": "C",
+    "solution": "Hydroboration of an internal alkyne with $\\text{BH}_3/\\text{THF}$ gives a trialkenyl borane via syn-addition. Subsequent protonolysis with $\\text{H}^+/\\text{H}_2\\text{O}$ cleaves the $\\text{C}-\\text{B}$ bond with retention of configuration to yield a cis-alkene (cis-2-butene)."
+  },
+  {
+    "id": "alyr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Excess acetic acid ($\\text{CH}_3\\text{COOH}$) reacts with acetylene ($\\text{HC}\\equiv\\text{CH}$) in the presence of $\\text{Hg}^{2+}$. What is the final product?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CH}_2=\\text{CH}(\\text{OOCCH}_3)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CH}_3\\text{CH}(\\text{OOCCH}_3)_2$"
+      },
+      {
+        "id": "C",
+        "text": "$(\\text{CH}_3\\text{COO})\\text{CH}_2-\\text{CH}_2(\\text{OOCCH}_3)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{CH}_3-\\text{CHO}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "With excess $\\text{CH}_3\\text{COOH}$ in the presence of $\\text{Hg}^{2+}$, two molecules of acetic acid add to acetylene. Both protons go to the same carbon atom, yielding ethylidene diacetate, $\\text{CH}_3\\text{CH}(\\text{OOCCH}_3)_2$."
+  },
+  {
+    "id": "alyr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Propyne reacts with aqueous chlorine ($\\text{HOCl}$) to form which major product?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1,1,2,2$-Tetrachloropropane"
+      },
+      {
+        "id": "B",
+        "text": "$1,2$-Dichloropropene"
+      },
+      {
+        "id": "C",
+        "text": "$1,1$-Dichloropropanone"
+      },
+      {
+        "id": "D",
+        "text": "$2,2$-Dichloropropanone"
+      }
+    ],
+    "answer": "C",
+    "solution": "Propyne adds two equivalents of $\\text{HOCl}$ to form the unstable geminal diol $\\text{CH}_3-\\text{C}(\\text{OH})_2-\\text{CHCl}_2$ (favored by the stronger $+\\text{M}$ effect of $-\\text{OH}$ over $-\\text{Cl}$), which loses $\\text{H}_2\\text{O}$ to give $1,1$-dichloropropanone ($\\text{CH}_3-\\text{CO}-\\text{CHCl}_2$)."
+  },
+  {
+    "id": "alyr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which set of transformations correctly converts $1$-butyne to $2$-butyne and $2$-butyne back to $1$-butyne?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$-Butyne $\\xrightarrow{\\text{NaNH}_2,\\ \\Delta}$ $2$-butyne; $2$-butyne $\\xrightarrow{\\text{alc. KOH},\\ \\Delta}$ $1$-butyne"
+      },
+      {
+        "id": "B",
+        "text": "$1$-Butyne $\\xrightarrow{\\text{alc. KOH},\\ \\Delta}$ $2$-butyne; $2$-butyne $\\xrightarrow{\\text{NaNH}_2,\\ \\Delta}$ $1$-butyne"
+      },
+      {
+        "id": "C",
+        "text": "$1$-Butyne $\\xrightarrow{\\text{Cu}_2\\text{Cl}_2/\\text{NH}_4\\text{Cl}}$ $2$-butyne; $2$-butyne $\\xrightarrow{\\text{H}_2\\text{O}_2/\\text{OH}^-}$ $1$-butyne"
+      },
+      {
+        "id": "D",
+        "text": "$1$-Butyne $\\xrightarrow{\\text{BF}_3/\\text{HgO}}$ $2$-butyne; $2$-butyne $\\xrightarrow{\\text{Zn}/\\text{H}_2\\text{O}}$ $1$-butyne"
+      }
+    ],
+    "answer": "B",
+    "solution": "Heating a $1$-alkyne ($1$-butyne) with alcoholic $\\text{KOH}$ isomerizes it to a $2$-alkyne ($2$-butyne). Conversely, heating a $2$-alkyne ($2$-butyne) with sodamide ($\\text{NaNH}_2$) isomerizes it back to a $1$-alkyne ($1$-butyne)."
+  }
+]

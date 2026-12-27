@@ -1,0 +1,158 @@
+[
+  {
+    "id": "extm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which impurity is removed from cassiterite ($\\text{SnO}_2$) by electromagnetic separation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Silica ($\\text{SiO}_2$)"
+      },
+      {
+        "id": "B",
+        "text": "Wolframite ($\\text{FeWO}_4 + \\text{MnWO}_4$)"
+      },
+      {
+        "id": "C",
+        "text": "Copper sulphate ($\\text{CuSO}_4$)"
+      },
+      {
+        "id": "D",
+        "text": "Calcium silicate ($\\text{CaSiO}_3$)"
+      }
+    ],
+    "answer": "B",
+    "solution": "Wolframite ($\\text{FeWO}_4 + \\text{MnWO}_4$) is magnetic whereas cassiterite ($\\text{SnO}_2$) is non-magnetic, so electromagnetic separation removes wolframite from the concentrated ore."
+  },
+  {
+    "id": "extm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In Down's cell for the extraction of sodium, why is $\\text{CaCl}_2$ mixed with fused $\\text{NaCl}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To oxidise $\\text{Cl}^-$ ions at the cathode"
+      },
+      {
+        "id": "B",
+        "text": "To lower the melting point of $\\text{NaCl}$, enhance conductivity, and reduce corrosion"
+      },
+      {
+        "id": "C",
+        "text": "To form a protective slag over molten sodium"
+      },
+      {
+        "id": "D",
+        "text": "To precipitate calcium metal instead of sodium"
+      }
+    ],
+    "answer": "B",
+    "solution": "Adding $\\text{CaCl}_2$ to molten $\\text{NaCl}$ in Down's cell lowers the melting point of the main electrolyte, enhances its electrical conductivity, and reduces corrosion troubles."
+  },
+  {
+    "id": "extm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why must $\\text{MgCl}_2\\cdot 6\\text{H}_2\\text{O}$ be calcined in a current of dry $\\text{HCl}(g)$ in Dow's process?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To reduce $\\text{Mg}^{2+}$ directly to $\\text{Mg}$"
+      },
+      {
+        "id": "B",
+        "text": "To prevent hydrolysis of $\\text{MgCl}_2\\cdot 6\\text{H}_2\\text{O}$ into $\\text{MgO} + 5\\text{H}_2\\text{O} + 2\\text{HCl}$"
+      },
+      {
+        "id": "C",
+        "text": "To convert $\\text{Mg(OH)}_2$ into $\\text{CaCl}_2$"
+      },
+      {
+        "id": "D",
+        "text": "To lower the boiling point of magnesium during vacuum distillation"
+      }
+    ],
+    "answer": "B",
+    "solution": "Simple heating of $\\text{MgCl}_2\\cdot 6\\text{H}_2\\text{O}$ causes hydrolysis: $\\text{MgCl}_2\\cdot 6\\text{H}_2\\text{O} \\xrightarrow{\\Delta} \\text{MgO} + 5\\text{H}_2\\text{O} + 2\\text{HCl}$. Heating in dry $\\text{HCl}(g)$ suppresses hydrolysis and yields anhydrous $\\text{MgCl}_2$."
+  },
+  {
+    "id": "extm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the extraction of lead from low-impurity galena ($\\text{PbS}$) by self-reduction, which reaction produces metallic lead after air is turned off?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\text{PbO} + \\text{C} \\rightarrow 2\\text{Pb} + \\text{CO}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{PbS} + 2\\text{PbO} \\rightarrow 3\\text{Pb} + \\text{SO}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{PbO} + \\text{SiO}_2 \\rightarrow \\text{PbSiO}_3$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\text{PbS} + 3\\text{O}_2 \\rightarrow 2\\text{PbO} + 2\\text{SO}_2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "After partial roasting in air converts some $\\text{PbS}$ to $\\text{PbO}$ (and $\\text{PbSO}_4$), the air is turned off and unroasted $\\text{PbS}$ reduces $\\text{PbO}$ via $\\text{PbS} + 2\\text{PbO} \\rightarrow 3\\text{Pb} + \\text{SO}_2$ (and in parallel, $\\text{PbS} + \\text{PbSO}_4 \\rightarrow 2\\text{Pb} + 2\\text{SO}_2$)."
+  },
+  {
+    "id": "extm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly explains Parke's process for extracting silver from argentiferous lead?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Molten $\\text{Ag}$ is more soluble in molten $\\text{Zn}$ than in $\\text{Pb}$, and the $\\text{Zn/Ag}$ alloy forms the upper layer and freezes first"
+      },
+      {
+        "id": "B",
+        "text": "Molten $\\text{Pb}$ is oxidised to $\\text{PbO}$ by an air blast in a bone-ash cupel"
+      },
+      {
+        "id": "C",
+        "text": "Pure $\\text{Pb}$ crystallises out first on cooling while $\\text{Ag}$ concentrates in the remaining liquid"
+      },
+      {
+        "id": "D",
+        "text": "Silver is leached with $\\text{NaCN}$ and displaced by scrap copper"
+      }
+    ],
+    "answer": "A",
+    "solution": "Parke's process is based on the distribution law: molten $\\text{Ag}$ is more soluble in molten $\\text{Zn}$ than in molten $\\text{Pb}$. The $\\text{Zn/Ag}$ alloy has lower density than $\\text{Pb}$ (upper layer) and a higher melting point (freezes first), after which $\\text{Zn}$ is removed by distillation."
+  },
+  {
+    "id": "extm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the Pidgeon process, calcined dolomite ($\\text{CaO}\\cdot\\text{MgO}$) is reduced at $1150^\\circ\\text{C}$ under reduced pressure using ferrosilicon ($\\text{Fe-Si}$). What are the products formed alongside $\\text{Mg}$ vapour?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Fe}$ and $\\text{Ca}_2\\text{SiO}_4$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{FeSiO}_3$ and $\\text{CaO}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Fe}_2\\text{O}_3$ and $\\text{CaSiO}_3$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{FeCl}_2$ and $\\text{CaCl}_2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In the Pidgeon process, the balanced reduction of calcined dolomite by ferrosilicon under reduced pressure is $2\\text{CaO}\\cdot\\text{MgO} + \\text{Fe-Si} \\xrightarrow{1150^\\circ\\text{C}} 2\\text{Mg}\\uparrow + \\text{Fe} + \\text{Ca}_2\\text{SiO}_4$."
+  }
+]

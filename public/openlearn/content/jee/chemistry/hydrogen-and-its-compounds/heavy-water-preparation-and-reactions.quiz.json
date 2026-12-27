@@ -1,0 +1,158 @@
+[
+  {
+    "id": "hvy-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Approximately how much ordinary water must be electrolysed in the multistage process to obtain $1\\text{ L}$ of $99\\%$ pure heavy water ($\\text{D}_2\\text{O}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6{,}000\\text{ L}$"
+      },
+      {
+        "id": "B",
+        "text": "$15{,}000\\text{ L}$"
+      },
+      {
+        "id": "C",
+        "text": "$29{,}000\\text{ L}$"
+      },
+      {
+        "id": "D",
+        "text": "$50{,}000\\text{ L}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In the multistage electrolysis of impure ordinary water (completed in seven stages and repeated six times), approximately $29{,}000\\text{ L}$ of water is electrolysed to obtain $1\\text{ L}$ of $99\\%$ pure $\\text{D}_2\\text{O}$. Note that $1$ part in $6000$ is the natural abundance of $\\text{D}_2\\text{O}$ in normal water."
+  },
+  {
+    "id": "hvy-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which property is LOWER for heavy water ($\\text{D}_2\\text{O}$) compared to ordinary water ($\\text{H}_2\\text{O}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Boiling point"
+      },
+      {
+        "id": "B",
+        "text": "Density at $298\\text{ K}$"
+      },
+      {
+        "id": "C",
+        "text": "Viscosity"
+      },
+      {
+        "id": "D",
+        "text": "Solubility of ionic compounds"
+      }
+    ],
+    "answer": "D",
+    "solution": "Nearly all physical constants (boiling point, melting point, density, and viscosity) are higher for $\\text{D}_2\\text{O}$ than for $\\text{H}_2\\text{O}$, except the dielectric constant ($78.06$ vs $78.39$), and ionic compounds are less soluble in $\\text{D}_2\\text{O}$ than in $\\text{H}_2\\text{O}$."
+  },
+  {
+    "id": "hvy-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "During the repeated electrolysis of impure water to concentrate $\\text{D}_2\\text{O}$, why do $\\text{H}^+$ and $\\text{OH}^-$ discharge faster than $\\text{D}^+$ and $\\text{OD}^-$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{D}^+$ and $\\text{OD}^-$ have higher mass and therefore lower ionic mobility"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{D}_2\\text{O}$ does not ionise at all in water"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{H}^+$ has a higher atomic number than $\\text{D}^+$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{D}_2\\text{O}$ has a lower boiling point than $\\text{H}_2\\text{O}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Because $\\text{D}^+$ and $\\text{OD}^-$ have greater mass than $\\text{H}^+$ and $\\text{OH}^-$, they have lower mobility. Thus, $\\text{H}^+$ and $\\text{OH}^-$ migrate and discharge faster at the cathode and anode, leaving $\\text{D}^+$ and $\\text{OD}^-$ in solution."
+  },
+  {
+    "id": "hvy-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which set of products is formed when $\\text{Al}_4\\text{C}_3$ reacts with $\\text{D}_2\\text{O}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Al(OD)}_3$ and $\\text{C}_2\\text{D}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Al(OD)}_3$ and $\\text{CD}_4$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Al}_2\\text{O}_3$ and $\\text{CD}_4$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Al(OD)}_3$ and $\\text{D}_2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Aluminium carbide reacts with heavy water according to $\\text{Al}_4\\text{C}_3 + 12\\text{D}_2\\text{O} \\longrightarrow 4\\text{Al(OD)}_3 + 3\\text{CD}_4$, forming aluminium deuteroxide and deutero methane ($\\text{CD}_4$)."
+  },
+  {
+    "id": "hvy-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When $\\text{D}_2\\text{O}$ containing dissolved $\\text{Na}_2\\text{CO}_3$ is electrolysed, what are the products at the cathode and anode, and how does the reaction rate of $\\text{D}_2\\text{O}$ with $\\text{SO}_3$ compare to that of $\\text{H}_2\\text{O}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cathode: $\\text{D}_2$, Anode: $\\text{O}_2$; $\\text{D}_2\\text{O}$ reacts slower with $\\text{SO}_3$"
+      },
+      {
+        "id": "B",
+        "text": "Cathode: $\\text{O}_2$, Anode: $\\text{D}_2$; $\\text{D}_2\\text{O}$ reacts faster with $\\text{SO}_3$"
+      },
+      {
+        "id": "C",
+        "text": "Cathode: $\\text{D}_2$, Anode: $\\text{O}_2$; $\\text{D}_2\\text{O}$ reacts faster with $\\text{SO}_3$"
+      },
+      {
+        "id": "D",
+        "text": "Cathode: $\\text{Na}$, Anode: $\\text{O}_2$; $\\text{D}_2\\text{O}$ reacts at the same rate as $\\text{H}_2\\text{O}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Electrolysis of $\\text{D}_2\\text{O}$ containing $\\text{Na}_2\\text{CO}_3$ follows $2\\text{D}_2\\text{O} \\longrightarrow 2\\text{D}_2 + \\text{O}_2$, evolving heavy hydrogen ($\\text{D}_2$) at the cathode and $\\text{O}_2$ at the anode. Chemically, $\\text{D}_2\\text{O}$ reacts slower than $\\text{H}_2\\text{O}$ in all chemical reactions, including with acidic oxides such as $\\text{SO}_3$."
+  },
+  {
+    "id": "hvy-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $1\\text{ mol}$ of $\\text{Mg}_3\\text{N}_2$ and $1\\text{ mol}$ of $\\text{Ca}_3\\text{P}_2$ are each treated separately with excess $\\text{D}_2\\text{O}$, what is the total number of moles of $\\text{D}_2\\text{O}$ consumed and the gaseous deutero hydrides formed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6\\text{ mol}$ $\\text{D}_2\\text{O}$; $2\\text{ mol}$ $\\text{ND}_3$ and $2\\text{ mol}$ $\\text{PD}_3$"
+      },
+      {
+        "id": "B",
+        "text": "$12\\text{ mol}$ $\\text{D}_2\\text{O}$; $2\\text{ mol}$ $\\text{ND}_3$ and $2\\text{ mol}$ $\\text{PD}_3$"
+      },
+      {
+        "id": "C",
+        "text": "$12\\text{ mol}$ $\\text{D}_2\\text{O}$; $3\\text{ mol}$ $\\text{ND}_3$ and $3\\text{ mol}$ $\\text{PD}_3$"
+      },
+      {
+        "id": "D",
+        "text": "$9\\text{ mol}$ $\\text{D}_2\\text{O}$; $2\\text{ mol}$ $\\text{ND}_3$ and $1\\text{ mol}$ $\\text{PD}_3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The balanced equations are $\\text{Mg}_3\\text{N}_2 + 6\\text{D}_2\\text{O} \\longrightarrow 3\\text{Mg(OD)}_2 + 2\\text{ND}_3$ and $\\text{Ca}_3\\text{P}_2 + 6\\text{D}_2\\text{O} \\longrightarrow 3\\text{Ca(OD)}_2 + 2\\text{PD}_3$. Thus, $6 + 6 = 12\\text{ mol}$ of $\\text{D}_2\\text{O}$ are consumed in total, producing $2\\text{ mol}$ of deutero ammonia ($\\text{ND}_3$) and $2\\text{ mol}$ of deutero phosphine ($\\text{PD}_3$)."
+  }
+]

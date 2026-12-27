@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ozd-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "At what altitude range above sea level does the stratosphere lie, and approximately what percentage of harmful solar UV radiation does stratospheric ozone prevent from reaching Earth's surface?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$ to $10\\text{ km}$; about $75\\%$"
+      },
+      {
+        "id": "B",
+        "text": "$10$ to $50\\text{ km}$; about $99.5\\%$"
+      },
+      {
+        "id": "C",
+        "text": "$50$ to $100\\text{ km}$; about $90\\%$"
+      },
+      {
+        "id": "D",
+        "text": "$10$ to $50\\text{ km}$; about $50\\%$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The troposphere extends up to $\\sim 10\\text{ km}$ from sea level, and the stratosphere lies between $10$ and $50\\text{ km}$ above sea level. The presence of ozone in the stratosphere prevents about $99.5\\%$ of the Sun's harmful UV radiations ($\\lambda = 255\\text{ nm}$) from reaching Earth's surface."
+  },
+  {
+    "id": "ozd-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which property of chlorofluorocarbons (CFCs or freons) allows them to reach the stratosphere intact before causing ozone depletion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are highly acidic and dissolve readily in tropospheric rainwater."
+      },
+      {
+        "id": "B",
+        "text": "They are nonreactive, non-flammable, and non-toxic organic molecules."
+      },
+      {
+        "id": "C",
+        "text": "They react rapidly with tropospheric $\\text{SO}_2$ to form stable aerosols."
+      },
+      {
+        "id": "D",
+        "text": "They are thermodynamically unstable and decompose spontaneously at sea level."
+      }
+    ],
+    "answer": "B",
+    "solution": "CFCs (freons) are nonreactive, non-flammable, and non-toxic organic molecules. Because they do not break down in the lower atmosphere, they drift up to the stratosphere where powerful UV radiation breaks them down to release $\\text{Cl}^\\bullet$ radicals."
+  },
+  {
+    "id": "ozd-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the catalytic breakdown of ozone initiated by $\\text{CF}_2\\text{Cl}_2$, which species acts as the regenerated catalyst and which acts as the intermediate in the propagation steps?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Catalyst: $\\text{CF}_2\\text{Cl}^\\bullet$; Intermediate: $\\text{Cl}^\\bullet$"
+      },
+      {
+        "id": "B",
+        "text": "Catalyst: $\\text{ClO}^\\bullet$; Intermediate: $\\text{Cl}^\\bullet$"
+      },
+      {
+        "id": "C",
+        "text": "Catalyst: $\\text{Cl}^\\bullet$; Intermediate: $\\text{ClO}^\\bullet$"
+      },
+      {
+        "id": "D",
+        "text": "Catalyst: $\\text{O}(\\text{g})$; Intermediate: $\\text{O}_2(\\text{g})$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In step (ii), $\\text{Cl}^\\bullet(\\text{g}) + \\text{O}_3(\\text{g}) \\rightarrow \\text{ClO}^\\bullet(\\text{g}) + \\text{O}_2(\\text{g})$, $\\text{Cl}^\\bullet$ is consumed and $\\text{ClO}^\\bullet$ is formed. In step (iii), $\\text{ClO}^\\bullet(\\text{g}) + \\text{O}(\\text{g}) \\rightarrow \\text{Cl}^\\bullet(\\text{g}) + \\text{O}_2(\\text{g})$, $\\text{ClO}^\\bullet$ is consumed and $\\text{Cl}^\\bullet$ is regenerated. Thus, $\\text{Cl}^\\bullet$ is the catalyst and $\\text{ClO}^\\bullet$ is the intermediate."
+  },
+  {
+    "id": "ozd-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "During the summer season, which pair of gases forms chlorine sinks that slow down ozone depletion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{SO}_2$ and $\\text{CO}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{NO}_2$ and $\\text{CH}_4$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{HOCl}$ and $\\text{Cl}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{HNO}_3$ and $\\text{H}_2\\text{O}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In summer, $\\text{NO}_2$ reacts with $\\text{ClO}^\\bullet$ to form $\\text{ClONO}_2(\\text{g})$, and $\\text{CH}_4$ reacts with $\\text{Cl}^\\bullet$ to form $\\text{CH}_3^\\bullet(\\text{g}) + \\text{HCl}(\\text{g})$. Both $\\text{ClONO}_2$ and $\\text{HCl}$ act as chlorine sinks, preventing much ozone depletion."
+  },
+  {
+    "id": "ozd-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the Antarctic winter, polar stratospheric clouds provide surfaces for heterogeneous reactions of chlorine nitrate ($\\text{ClONO}_2$). Which set of products is formed when $\\text{ClONO}_2$ reacts separately with $\\text{H}_2\\text{O}$ and with $\\text{HCl}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{HOCl} + \\text{HNO}_3$ (with $\\text{H}_2\\text{O}$), and $\\text{Cl}_2 + \\text{HNO}_3$ (with $\\text{HCl}$)"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Cl}_2 + \\text{HNO}_3$ (with $\\text{H}_2\\text{O}$), and $\\text{HOCl} + \\text{HNO}_3$ (with $\\text{HCl}$)"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{ClO}^\\bullet + \\text{HNO}_3$ (with $\\text{H}_2\\text{O}$), and $\\text{Cl}^\\bullet + \\text{NO}_2$ (with $\\text{HCl}$)"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{HOCl} + \\text{NO}_2$ (with $\\text{H}_2\\text{O}$), and $\\text{Cl}_2 + \\text{NO}_2$ (with $\\text{HCl}$)"
+      }
+    ],
+    "answer": "A",
+    "solution": "On polar stratospheric clouds in winter, hydrolysis gives $\\text{ClONO}_2(\\text{g}) + \\text{H}_2\\text{O}(\\text{g}) \\rightarrow \\text{HOCl}(\\text{g}) + \\text{HNO}_3(\\text{g})$ (vi), and reaction with $\\text{HCl}$ gives $\\text{ClONO}_2(\\text{g}) + \\text{HCl}(\\text{g}) \\rightarrow \\text{Cl}_2(\\text{g}) + \\text{HNO}_3(\\text{g})$ (vii)."
+  },
+  {
+    "id": "ozd-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When sunlight returns to Antarctica in the spring, which photolysis reactions directly generate the free radicals that initiate the ozone depletion chain reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{HNO}_3(\\text{g}) \\xrightarrow{h\\nu} \\text{OH}^\\bullet(\\text{g}) + \\text{NO}_2(\\text{g})$ and $\\text{HCl}(\\text{g}) \\xrightarrow{h\\nu} \\text{H}^\\bullet(\\text{g}) + \\text{Cl}^\\bullet(\\text{g})$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{ClONO}_2(\\text{g}) \\xrightarrow{h\\nu} \\text{ClO}^\\bullet(\\text{g}) + \\text{NO}_2(\\text{g})$ and $\\text{CH}_4(\\text{g}) \\xrightarrow{h\\nu} \\text{CH}_3^\\bullet(\\text{g}) + \\text{H}^\\bullet(\\text{g})$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{HOCl}(\\text{g}) \\xrightarrow{h\\nu} \\text{OH}^\\bullet(\\text{g}) + \\text{Cl}^\\bullet(\\text{g})$ and $\\text{Cl}_2(\\text{g}) \\xrightarrow{h\\nu} 2\\text{Cl}^\\bullet(\\text{g})$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{O}_3(\\text{g}) \\xrightarrow{h\\nu} \\text{O}_2(\\text{g}) + \\text{O}(\\text{g})$ and $\\text{CF}_2\\text{Cl}_2(\\text{g}) \\xrightarrow{h\\nu} \\text{CF}_2^\\bullet(\\text{g}) + \\text{Cl}_2(\\text{g})$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In Antarctic spring, sunlight breaks up the polar stratospheric clouds and photolyses $\\text{HOCl}$ and $\\text{Cl}_2$: $\\text{HOCl}(\\text{g}) \\xrightarrow{h\\nu} \\text{OH}^\\bullet(\\text{g}) + \\text{Cl}^\\bullet(\\text{g})$ (viii) and $\\text{Cl}_2(\\text{g}) \\xrightarrow{h\\nu} 2\\text{Cl}^\\bullet(\\text{g})$ (ix). The $\\text{Cl}^\\bullet$ radicals formed initiate the ozone depletion chain reaction."
+  }
+]

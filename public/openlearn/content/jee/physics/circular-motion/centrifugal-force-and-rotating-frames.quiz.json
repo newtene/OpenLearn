@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cfg-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A body is moving in a horizontal circle when the centripetal force suddenly vanishes. How does the subsequent motion appear to an inertial observer A (not rotating) and a rotating observer B (moving with the body)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Observer A sees it fly off tangentially; observer B sees it thrown radially outward."
+      },
+      {
+        "id": "B",
+        "text": "Observer A sees it thrown radially outward; observer B sees it fly off tangentially."
+      },
+      {
+        "id": "C",
+        "text": "Both observers A and B see it fly off tangentially."
+      },
+      {
+        "id": "D",
+        "text": "Both observers A and B see it remain stationary."
+      }
+    ],
+    "answer": "A",
+    "solution": "To the non-rotating inertial observer A, no force acts after the centripetal force vanishes, so the body flies off tangentially at the point of release. To the rotating observer B, the body appears to be thrown radially outward away from the center."
+  },
+  {
+    "id": "cfg-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement correctly describes the centrifugal force acting on a particle of mass $m$ at distance $r$ from the axis of a frame rotating with angular velocity $\\omega$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is a real force of magnitude $m\\omega^2 r$ directed radially inward."
+      },
+      {
+        "id": "B",
+        "text": "It is a fictitious pseudo force of magnitude $m\\omega^2 r$ directed radially outward."
+      },
+      {
+        "id": "C",
+        "text": "It is a real force of magnitude $m\\omega r^2$ directed tangentially."
+      },
+      {
+        "id": "D",
+        "text": "It is a pseudo force applied in both inertial and non-inertial frames."
+      }
+    ],
+    "answer": "B",
+    "solution": "Centrifugal force is an inertial/fictitious pseudo force of magnitude $\\frac{mv^2}{r} = m\\omega^2 r$ directed radially outward, applied only in a non-inertial rotating frame of reference."
+  },
+  {
+    "id": "cfg-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is the centrifugal force introduced when analyzing dynamics in a rotating frame of reference?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because real contact forces disappear in a rotating frame."
+      },
+      {
+        "id": "B",
+        "text": "To make Newton's laws of motion applicable inside the non-inertial rotating frame."
+      },
+      {
+        "id": "C",
+        "text": "To balance gravity in all vertical circular motion problems."
+      },
+      {
+        "id": "D",
+        "text": "Because angular velocity is zero in a rotating frame."
+      }
+    ],
+    "answer": "B",
+    "solution": "A rotating frame is non-inertial. Assuming a radially outward pseudo force of magnitude $m\\omega^2 r$ allows us to apply Newton's laws of motion inside that rotating frame."
+  },
+  {
+    "id": "cfg-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A particle of mass $0.5\\text{ kg}$ is at rest at a distance of $2\\text{ m}$ from the vertical axis of a rotating platform spinning at a constant angular velocity of $3\\text{ rad/s}$. In the frame of the platform, what is the centrifugal force on the particle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3\\text{ N}$ radially inward"
+      },
+      {
+        "id": "B",
+        "text": "$9\\text{ N}$ radially outward"
+      },
+      {
+        "id": "C",
+        "text": "$18\\text{ N}$ radially outward"
+      },
+      {
+        "id": "D",
+        "text": "$9\\text{ N}$ tangentially"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the rotating frame, the centrifugal force has magnitude $F_{\\text{cf}} = m\\omega^2 r = 0.5 \\times (3)^2 \\times 2 = 9\\text{ N}$, directed radially outward."
+  },
+  {
+    "id": "cfg-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A ring is placed at the midpoint ($L/2$) of a smooth rod of length $L$ rotating with constant angular velocity $\\omega$ about a vertical axis through one end. When the ring is released from rest at the midpoint, what is its net speed $v'$ just as it leaves the rod?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\sqrt{3}}{2}\\omega L$"
+      },
+      {
+        "id": "B",
+        "text": "$\\omega L$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\sqrt{7}}{2}\\omega L$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\sqrt{5}}{2}\\omega L$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Integrating $\\omega^2 x\\,dx = v\\,dv$ from $x = L/2$ to $x = L$ gives the radial velocity $v = \\frac{\\sqrt{3}}{2}\\omega L$. At $x = L$, the ring also has a perpendicular tangential velocity $\\omega L$. Thus, the net speed is $v' = \\sqrt{(\\omega L)^2 + \\left(\\frac{\\sqrt{3}}{2}\\omega L\\right)^2} = \\frac{\\sqrt{7}}{2}\\omega L$."
+  },
+  {
+    "id": "cfg-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A ring is released from rest at a distance $L/3$ from the vertical axis of a smooth rod of length $L$ rotating at constant angular velocity $\\omega$ about that end. What is the net speed of the ring just as it leaves the rod at $x = L$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{2\\sqrt{2}}{3}\\omega L$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\sqrt{17}}{3}\\omega L$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\sqrt{7}}{3}\\omega L$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{4}{3}\\omega L$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Integrating $\\int_{0}^{v} v\\,dv = \\int_{L/3}^{L} \\omega^2 x\\,dx$ gives $\\frac{v^2}{2} = \\frac{\\omega^2}{2}\\left(L^2 - \\frac{L^2}{9}\\right) = \\frac{4}{9}\\omega^2 L^2$, so the radial velocity is $v^2 = \\frac{8}{9}\\omega^2 L^2$. Combining this with the perpendicular tangential velocity $\\omega L$ at $x = L$ gives $v' = \\sqrt{\\omega^2 L^2 + \\frac{8}{9}\\omega^2 L^2} = \\frac{\\sqrt{17}}{3}\\omega L$."
+  }
+]

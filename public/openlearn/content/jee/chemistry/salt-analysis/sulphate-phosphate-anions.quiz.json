@@ -1,0 +1,158 @@
+[
+  {
+    "id": "spa-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When Steps I (dilute $\\mathrm{H_2SO_4}$) and II (concentrated $\\mathrm{H_2SO_4}$) yield no positive result during anion analysis, which pair of anions is tested in Step-III?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carbonate ($\\mathrm{CO_3^{2-}}$) and Chloride ($\\mathrm{Cl^-}$)"
+      },
+      {
+        "id": "B",
+        "text": "Sulphate ($\\mathrm{SO_4^{2-}}$) and Phosphate ($\\mathrm{PO_4^{3-}}$)"
+      },
+      {
+        "id": "C",
+        "text": "Sulphite ($\\mathrm{SO_3^{2-}}$) and Nitrite ($\\mathrm{NO_2^-}$)"
+      },
+      {
+        "id": "D",
+        "text": "Oxalate ($\\mathrm{C_2O_4^{2-}}$) and Nitrate ($\\mathrm{NO_3^-}$)"
+      }
+    ],
+    "answer": "B",
+    "solution": "According to the systematic anion analysis scheme, if no positive test is obtained in Step-I (dil. $\\mathrm{H_2SO_4}$) and Step-II (conc. $\\mathrm{H_2SO_4}$), Step-III tests for sulphate ($\\mathrm{SO_4^{2-}}$) and phosphate ($\\mathrm{PO_4^{3-}}$)."
+  },
+  {
+    "id": "spa-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the confirmatory test for phosphate ($\\mathrm{PO_4^{3-}}$), acidifying the extract with concentrated $\\mathrm{HNO_3}$, adding ammonium molybdate solution, and heating to boiling produces a:",
+    "options": [
+      {
+        "id": "A",
+        "text": "White precipitate insoluble in conc. $\\mathrm{HCl}$"
+      },
+      {
+        "id": "B",
+        "text": "Brown-red precipitate on boiling"
+      },
+      {
+        "id": "C",
+        "text": "Canary yellow precipitate of ammonium phosphomolybdate"
+      },
+      {
+        "id": "D",
+        "text": "Purple or violet colouration"
+      }
+    ],
+    "answer": "C",
+    "solution": "Phosphate ions react with ammonium molybdate in the presence of concentrated $\\mathrm{HNO_3}$ upon boiling to form a canary yellow precipitate of ammonium phosphomolybdate, $(\\mathrm{NH_4})_3[\\mathrm{P(Mo_3O_{10})_4}]$."
+  },
+  {
+    "id": "spa-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A white precipitate is obtained when $\\mathrm{BaCl_2}$ solution is added to an acidified water extract. Which observation specifically confirms that the anion is sulphate ($\\mathrm{SO_4^{2-}}$) rather than sulphite ($\\mathrm{SO_3^{2-}}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The white precipitate dissolves in dilute $\\mathrm{HCl}$ with evolution of $\\mathrm{SO_2}$ gas."
+      },
+      {
+        "id": "B",
+        "text": "The white precipitate is insoluble in concentrated $\\mathrm{HCl}$ or concentrated $\\mathrm{HNO_3}$."
+      },
+      {
+        "id": "C",
+        "text": "The white precipitate turns black on exposure to $\\mathrm{H_2S}$."
+      },
+      {
+        "id": "D",
+        "text": "The white precipitate dissolves in excess $\\mathrm{NH_4OH}$."
+      }
+    ],
+    "answer": "B",
+    "solution": "Both $\\mathrm{SO_3^{2-}}$ and $\\mathrm{SO_4^{2-}}$ form white precipitates with $\\mathrm{BaCl_2}$. However, $\\mathrm{BaSO_3}$ dissolves in dilute $\\mathrm{HCl}$ evolving $\\mathrm{SO_2}$ gas, whereas $\\mathrm{BaSO_4}$ is insoluble in concentrated $\\mathrm{HCl}$ and concentrated $\\mathrm{HNO_3}$."
+  },
+  {
+    "id": "spa-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the second confirmatory test for sulphate ($\\mathrm{SO_4^{2-}}$), the aqueous solution or sodium carbonate extract is neutralised with acetic acid and treated with lead acetate, $\\mathrm{(CH_3COO)_2Pb}$. What is the formula and colour of the precipitate formed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Yellow $\\mathrm{PbI_2}$"
+      },
+      {
+        "id": "B",
+        "text": "Black $\\mathrm{PbS}$"
+      },
+      {
+        "id": "C",
+        "text": "White $\\mathrm{PbSO_4}$"
+      },
+      {
+        "id": "D",
+        "text": "Yellow $\\mathrm{PbCrO_4}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Sulphate ions react with lead acetate in an acetic-acid-neutralised extract according to $$\\mathrm{Na_2SO_4 + (CH_3COO)_2Pb \\rightarrow PbSO_4 \\downarrow + 2CH_3COONa}$$, giving a white precipitate of lead sulphate ($\\mathrm{PbSO_4}$)."
+  },
+  {
+    "id": "spa-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the balanced chemical equation for the ammonium molybdate confirmatory test starting from $\\mathrm{Na_2HPO_4}$: $$\\mathrm{Na_2HPO_4} + x\\mathrm{(NH_4)_2MoO_4} + y\\mathrm{HNO_3} \\longrightarrow \\mathrm{(NH_4)_3[P(Mo_3O_{10})_4]} + 2\\mathrm{NaNO_3} + z\\mathrm{NH_4NO_3} + 12\\mathrm{H_2O}$$ what are the stoichiometric coefficients $x$, $y$, and $z$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x = 12,\\ y = 21,\\ z = 21$"
+      },
+      {
+        "id": "B",
+        "text": "$x = 12,\\ y = 23,\\ z = 21$"
+      },
+      {
+        "id": "C",
+        "text": "$x = 12,\\ y = 23,\\ z = 23$"
+      },
+      {
+        "id": "D",
+        "text": "$x = 4,\\ y = 23,\\ z = 21$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The balanced equation is $$\\mathrm{Na_2HPO_4 + 12(NH_4)_2MoO_4 + 23HNO_3 \\longrightarrow (NH_4)_3[P(Mo_3O_{10})_4] + 2NaNO_3 + 21NH_4NO_3 + 12H_2O}$$. Thus $x = 12$, $y = 23$, and $z = 21$."
+  },
+  {
+    "id": "spa-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $0.10\\text{ mol}$ of $\\mathrm{Na_2HPO_4}$ in an extract is completely converted into canary yellow ammonium phosphomolybdate, how many moles of $\\mathrm{HNO_3}$ are consumed and how many molybdenum atoms are present per formula unit of the precipitate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2.3\\text{ mol}$ of $\\mathrm{HNO_3}$ and $12$ $\\mathrm{Mo}$ atoms"
+      },
+      {
+        "id": "B",
+        "text": "$2.1\\text{ mol}$ of $\\mathrm{HNO_3}$ and $12$ $\\mathrm{Mo}$ atoms"
+      },
+      {
+        "id": "C",
+        "text": "$2.3\\text{ mol}$ of $\\mathrm{HNO_3}$ and $3$ $\\mathrm{Mo}$ atoms"
+      },
+      {
+        "id": "D",
+        "text": "$1.2\\text{ mol}$ of $\\mathrm{HNO_3}$ and $4$ $\\mathrm{Mo}$ atoms"
+      }
+    ],
+    "answer": "A",
+    "solution": "From the balanced equation, $1\\text{ mol}$ of $\\mathrm{Na_2HPO_4}$ consumes $23\\text{ mol}$ of $\\mathrm{HNO_3}$, so $0.10\\text{ mol}$ consumes $23 \\times 0.10 = 2.3\\text{ mol}$ of $\\mathrm{HNO_3}$. In $(\\mathrm{NH_4})_3[\\mathrm{P(Mo_3O_{10})_4}]$, each of the 4 oxygens of phosphate is replaced by a $\\mathrm{Mo_3O_{10}}$ group, giving $4 \\times 3 = 12$ $\\mathrm{Mo}$ atoms per formula unit."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "amp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the correct formula for the displacement current $I_d$ through any surface?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$I_d = \\varepsilon_0 \\frac{d\\Phi_E}{dt}$"
+      },
+      {
+        "id": "B",
+        "text": "$I_d = \\mu_0 \\frac{d\\Phi_E}{dt}$"
+      },
+      {
+        "id": "C",
+        "text": "$I_d = \\frac{1}{\\varepsilon_0} \\frac{d\\Phi_E}{dt}$"
+      },
+      {
+        "id": "D",
+        "text": "$I_d = \\varepsilon_0 \\Phi_E$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The displacement current through any surface is defined as $I_d = \\varepsilon_0 \\frac{d\\Phi_E}{dt}$, where $\\varepsilon_0$ is the permittivity of free space and $\\frac{d\\Phi_E}{dt}$ is the time rate of change of electric flux through that surface."
+  },
+  {
+    "id": "amp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which equation represents the general form of Ampere's law (the Ampere-Maxwell law)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\oint \\vec{B} \\cdot d\\vec{l} = \\mu_0 I$"
+      },
+      {
+        "id": "B",
+        "text": "$\\oint \\vec{B} \\cdot d\\vec{l} = \\mu_0 \\left(I + \\varepsilon_0 \\frac{d\\Phi_E}{dt}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\oint \\vec{B} \\cdot d\\vec{l} = \\varepsilon_0 \\left(I + \\mu_0 \\frac{d\\Phi_E}{dt}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\oint \\vec{B} \\cdot d\\vec{l} = \\mu_0 \\left(I - \\frac{d\\Phi_E}{dt}\\right)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The Ampere-Maxwell law includes both the conduction current $I$ and the displacement current $I_d = \\varepsilon_0 \\frac{d\\Phi_E}{dt}$: $\\oint \\vec{B} \\cdot d\\vec{l} = \\mu_0 (I + I_d) = \\mu_0 \\left(I + \\varepsilon_0 \\frac{d\\Phi_E}{dt}\\right)$."
+  },
+  {
+    "id": "amp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When applying the Ampere-Maxwell law to a charging capacitor, why do we consider a bulging surface $S_2$ that passes between the plates without intersecting the wire?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To make the magnetic field $\\vec{B}$ along the boundary loop equal to zero"
+      },
+      {
+        "id": "B",
+        "text": "To ensure both conduction current and electric flux are zero through $S_2$"
+      },
+      {
+        "id": "C",
+        "text": "To identify the displacement current as a source of the magnetic field when conduction current is zero"
+      },
+      {
+        "id": "D",
+        "text": "To prove that $\\mu_0$ changes inside the capacitor gap"
+      }
+    ],
+    "answer": "C",
+    "solution": "Through surface $S_2$ between the capacitor plates, the conduction current is $I = 0$, yet the magnetic field along the boundary loop is non-zero. Considering $S_2$ directly identifies the displacement current $I_d = \\varepsilon_0 \\frac{d\\Phi_E}{dt}$ as a source of the magnetic field."
+  },
+  {
+    "id": "amp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The electric flux through a surface varies with time as $\\Phi_E(t) = (2t^2) \\times 10^{10}\\text{ N}\\cdot\\text{m}^2/\\text{C}$, where $t$ is in seconds. What is the displacement current through the surface at $t = 3\\text{ s}$? (Take $\\varepsilon_0 = 8.85 \\times 10^{-12}\\text{ C}^2/(\\text{N}\\cdot\\text{m}^2)$.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.354\\text{ A}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.708\\text{ A}$"
+      },
+      {
+        "id": "C",
+        "text": "$1.062\\text{ A}$"
+      },
+      {
+        "id": "D",
+        "text": "$1.593\\text{ A}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "First differentiate $\\Phi_E(t)$: $\\frac{d\\Phi_E}{dt} = 4t \\times 10^{10}$. At $t = 3\\text{ s}$, $\\frac{d\\Phi_E}{dt} = 12 \\times 10^{10}\\text{ N}\\cdot\\text{m}^2/(\\text{C}\\cdot\\text{s})$. Thus, $I_d = \\varepsilon_0 \\frac{d\\Phi_E}{dt} = (8.85 \\times 10^{-12})(12 \\times 10^{10}) = 1.062\\text{ A}$."
+  },
+  {
+    "id": "amp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A circular parallel-plate capacitor of plate radius $R$ is being charged by a steady current $I$. What is the magnitude of the magnetic field $B$ between the plates at a radial distance $r = R/2$ from the central axis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\mu_0 I}{\\pi R}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\mu_0 I}{2\\pi R}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\mu_0 I}{4\\pi R}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\mu_0 I}{8\\pi R}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For a circular Amperian loop of radius $r < R$ between the plates, the enclosed displacement current is $I_{d,\\text{enc}} = I \\frac{r^2}{R^2}$. By the Ampere-Maxwell law, $B(2\\pi r) = \\mu_0 I \\frac{r^2}{R^2}$, so $B = \\frac{\\mu_0 I r}{2\\pi R^2}$. Substituting $r = R/2$ gives $B = \\frac{\\mu_0 I (R/2)}{2\\pi R^2} = \\frac{\\mu_0 I}{4\\pi R}$."
+  },
+  {
+    "id": "amp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A parallel-plate capacitor with plate area $A$ and plate separation $d$ has a time-varying voltage $V(t) = V_0 \\sin(\\omega t)$ across it. Using $I_d = \\varepsilon_0 \\frac{d\\Phi_E}{dt}$ for a surface $S_2$ between the plates, what is the displacement current $I_d(t)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\varepsilon_0 A V_0 \\omega}{d} \\cos(\\omega t)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\varepsilon_0 A V_0}{d \\omega} \\cos(\\omega t)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\varepsilon_0 d V_0 \\omega}{A} \\sin(\\omega t)$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The uniform electric field between the plates is $E(t) = \\frac{V(t)}{d} = \\frac{V_0}{d} \\sin(\\omega t)$, so the electric flux through $S_2$ is $\\Phi_E(t) = E(t) A = \\frac{A V_0}{d} \\sin(\\omega t)$. Differentiating gives $I_d(t) = \\varepsilon_0 \\frac{d\\Phi_E}{dt} = \\frac{\\varepsilon_0 A V_0 \\omega}{d} \\cos(\\omega t)$."
+  }
+]

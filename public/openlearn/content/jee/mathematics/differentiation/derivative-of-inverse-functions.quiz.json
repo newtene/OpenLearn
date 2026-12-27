@@ -1,0 +1,158 @@
+[
+  {
+    "id": "invf-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $y = f(x)$ is an invertible differentiable function with inverse $x = g(y)$ and $f'(x) \\neq 0$, which expression equals $g'(y)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{f'(x)}$"
+      },
+      {
+        "id": "B",
+        "text": "$f'(x)$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\frac{1}{f'(x)}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{f'(y)}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Differentiating $g(f(x)) = x$ with respect to $x$ by the Chain Rule gives $g'(f(x)) \\cdot f'(x) = 1$, so $g'(y) = g'(f(x)) = \\frac{1}{f'(x)}$."
+  },
+  {
+    "id": "invf-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Let $g(x) = f^{-1}(x)$ where $f(x) = x^3 + 5x$. What is the value of $g(6)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$6$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{8}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Set $g(6) = k$, so $f(k) = 6$, which gives $k^3 + 5k = 6$. By inspection, $k = 1$ satisfies $1 + 5 = 6$. Since $f'(x) = 3x^2 + 5 > 0$, $f$ is strictly increasing and $k = 1$ is unique."
+  },
+  {
+    "id": "invf-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Let $f(x) = x^3 + x + e^x$ for $x \\in \\mathbb{R}$ and let $g = f^{-1}$. What is the value of $g'(1)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$1$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{3}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "First find $x$ such that $f(x) = 1$: $x^3 + x + e^x = 1$. Testing $x = 0$ gives $0 + 0 + e^0 = 1$, and since $f'(x) = 3x^2 + 1 + e^x > 0$, $x = 0$ is unique. Now $f'(0) = 3(0)^2 + 1 + e^0 = 2$, so $g'(1) = \\frac{1}{f'(0)} = \\frac{1}{2}$."
+  },
+  {
+    "id": "invf-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $y = f(x) = x^3 + 3x + 2$ and $g$ is the inverse of $f$, what is $g'(6)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{6}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{12}$"
+      },
+      {
+        "id": "D",
+        "text": "$6$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Solve $f(x) = 6$: $x^3 + 3x + 2 = 6 \\implies x^3 + 3x - 4 = 0 \\implies (x - 1)(x^2 + x + 4) = 0$, giving $x = 1$. Since $f'(x) = 3x^2 + 3$, we have $f'(1) = 6$, so $g'(6) = \\frac{1}{f'(1)} = \\frac{1}{6}$."
+  },
+  {
+    "id": "invf-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $f(x) = \\exp(x^5 + x^3 + x)$ for $x \\in \\mathbb{R}$ and let $g = f^{-1}$. What is the value of $g'(e^3)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{9}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{9e^3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{3e^3}$"
+      },
+      {
+        "id": "D",
+        "text": "$9e^3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Setting $f(x) = e^3$ gives $e^{x^5 + x^3 + x} = e^3 \\implies x^5 + x^3 + x = 3$. By inspection $x = 1$, which is unique because $5x^4 + 3x^2 + 1 > 0$. Differentiating gives $f'(x) = e^{x^5 + x^3 + x}(5x^4 + 3x^2 + 1)$, so $f'(1) = 9e^3$. Hence $g'(e^3) = \\frac{1}{f'(1)} = \\frac{1}{9e^3}$."
+  },
+  {
+    "id": "invf-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $f(x) = x \\cos x$ for $x \\in \\left(0, \\frac{\\pi}{4}\\right)$ and let $g$ be the inverse of $f$ on this interval. What is the value of $g'\\left(\\frac{\\pi\\sqrt{3}}{12}\\right)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{12}{6\\sqrt{3} - \\pi}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{12}{6\\sqrt{3} + \\pi}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{6\\sqrt{3} - \\pi}{12}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{6}{\\sqrt{3}\\pi - 6}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "At $x = \\frac{\\pi}{6} \\in \\left(0, \\frac{\\pi}{4}\\right)$, $f\\left(\\frac{\\pi}{6}\\right) = \\frac{\\pi}{6} \\cos\\left(\\frac{\\pi}{6}\\right) = \\frac{\\pi\\sqrt{3}}{12}$. Differentiating by the Product Rule gives $f'(x) = \\cos x - x \\sin x > 0$ on $\\left(0, \\frac{\\pi}{4}\\right)$. At $x = \\frac{\\pi}{6}$, $f'\\left(\\frac{\\pi}{6}\\right) = \\frac{\\sqrt{3}}{2} - \\frac{\\pi}{12} = \\frac{6\\sqrt{3} - \\pi}{12}$. Therefore, $g'\\left(\\frac{\\pi\\sqrt{3}}{12}\\right) = \\frac{1}{f'(\\pi/6)} = \\frac{12}{6\\sqrt{3} - \\pi}$."
+  }
+]

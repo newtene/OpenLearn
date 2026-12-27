@@ -1,0 +1,158 @@
+[
+  {
+    "id": "lmm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A charged particle moves in a uniform magnetic field. Which of the following statements about the magnetic force $\\vec{F}$ on the particle is always true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\vec{F}$ increases the kinetic energy of the particle."
+      },
+      {
+        "id": "B",
+        "text": "$\\vec{F}$ is perpendicular to both $\\vec{v}$ and $\\vec{B}$, and does zero work."
+      },
+      {
+        "id": "C",
+        "text": "$\\vec{F}$ is parallel to $\\vec{B}$ when the particle moves in a circle."
+      },
+      {
+        "id": "D",
+        "text": "$\\vec{F}$ is nonzero even when the particle is stationary."
+      }
+    ],
+    "answer": "B",
+    "solution": "From $\\vec{F} = q(\\vec{v} \\times \\vec{B})$, the cross product guarantees $\\vec{F} \\perp \\vec{v}$ and $\\vec{F} \\perp \\vec{B}$. Therefore, power $P = \\vec{F} \\cdot \\vec{v} = 0$, work done is zero, and kinetic energy remains constant."
+  },
+  {
+    "id": "lmm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A particle of mass $m$ and charge $q$ moves in a circular path of radius $R$ perpendicular to a uniform magnetic field $B$. If its speed is doubled while $B$ is kept constant, how does its time period $T$ change?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It doubles."
+      },
+      {
+        "id": "B",
+        "text": "It becomes half."
+      },
+      {
+        "id": "C",
+        "text": "It remains unchanged."
+      },
+      {
+        "id": "D",
+        "text": "It becomes four times."
+      }
+    ],
+    "answer": "C",
+    "solution": "The time period of circular motion in a uniform magnetic field is $T = \\frac{2\\pi m}{qB}$, which is independent of the particle's speed $v$ and radius $R$."
+  },
+  {
+    "id": "lmm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A proton ($p$), a deuteron ($D$, mass $2m_p$, charge $q_p$), and an alpha particle ($\\alpha$, mass $4m_p$, charge $2q_p$) move in circular paths with the same kinetic energy in the same uniform magnetic field. What is the ratio of their time periods $T_p : T_\\alpha : T_D$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1 : 1 : 2$"
+      },
+      {
+        "id": "B",
+        "text": "$1 : 2 : 2$"
+      },
+      {
+        "id": "C",
+        "text": "$1 : 1 : \\sqrt{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$2 : 1 : 1$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $T = \\frac{2\\pi m}{qB} \\propto \\frac{m}{q}$, we have $T_p : T_\\alpha : T_D = \\frac{m_p}{q_p} : \\frac{4m_p}{2q_p} : \\frac{2m_p}{q_p} = 1 : 2 : 2$."
+  },
+  {
+    "id": "lmm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A particle of mass $m$ and charge $q$ is accelerated from rest through a potential difference $V_0$ and enters a uniform magnetic field $B$ at an angle $\\theta$ to the field. What is the pitch $P$ of its helical path?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{2\\pi}{B}\\sqrt{\\frac{2mV_0}{q}}\\cos\\theta$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2\\pi}{B}\\sqrt{\\frac{2mV_0}{q}}\\sin\\theta$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{B}\\sqrt{\\frac{2mV_0}{q}}\\sin\\theta$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\pi}{B}\\sqrt{\\frac{mV_0}{q}}\\cos\\theta$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The entry speed is $v = \\sqrt{\\frac{2qV_0}{m}}$, so $v_\\parallel = v\\cos\\theta$. Multiplying by the time period $T = \\frac{2\\pi m}{qB}$ gives $P = v_\\parallel T = \\frac{2\\pi}{B}\\sqrt{\\frac{2mV_0}{q}}\\cos\\theta$."
+  },
+  {
+    "id": "lmm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Particle $A$ (charge $q$, mass $m_A$) and particle $B$ (charge $3q$, mass $m_B$) are accelerated from rest by the same potential difference $\\Delta V$ and deflected into semicircular paths by a uniform perpendicular magnetic field. If their radii are $R$ and $3R$ respectively, what is the ratio $m_A / m_B$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1/3$"
+      },
+      {
+        "id": "B",
+        "text": "$1/9$"
+      },
+      {
+        "id": "C",
+        "text": "$1/27$"
+      },
+      {
+        "id": "D",
+        "text": "$3/1$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using $r = \\frac{1}{B}\\sqrt{\\frac{2m\\Delta V}{q}}$, we get $m \\propto q r^2$. Thus $\\frac{m_A}{m_B} = \\left(\\frac{q}{3q}\\right)\\left(\\frac{R}{3R}\\right)^2 = \\frac{1}{3} \\times \\frac{1}{9} = \\frac{1}{27}$."
+  },
+  {
+    "id": "lmm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A particle of positive charge $q$ and mass $m$ is at a perpendicular distance $x_0$ from a long straight wire carrying steady current $i$, and is projected directly toward the wire with speed $v$. What is the minimum separation between the particle and the wire?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x_0 \\exp\\left(-\\frac{\\pi m v}{\\mu_0 q i}\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$x_0 \\exp\\left(-\\frac{2\\pi m v}{\\mu_0 q i}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$x_0 \\exp\\left(\\frac{2\\pi m v}{\\mu_0 q i}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2\\pi m v}{\\mu_0 q i}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "With $\\lambda = \\frac{\\mu_0 q i}{2\\pi m}$, Newton's second law gives $a_x = v_x\\frac{dv_x}{dx} = \\frac{\\lambda v_y}{x}$. Using $v_x^2 + v_y^2 = v^2$ so $v_x\\,dv_x = -v_y\\,dv_y$, we obtain $\\frac{dx}{x} = -\\frac{dv_y}{\\lambda}$. Integrating from $x_0$ (where $v_y=0$) to $x_{\\min}$ (where $v_x=0, v_y=v$) yields $x_{\\min} = x_0 \\exp\\left(-\\frac{2\\pi m v}{\\mu_0 q i}\\right)$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "iso-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement correctly describes the subatomic composition and electronic configuration of a neutral protium ($^1_1\\text{H}$) atom?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$ electron, $1$ proton, $0$ neutrons, configuration $1s^1$"
+      },
+      {
+        "id": "B",
+        "text": "$1$ electron, $1$ proton, $1$ neutron, configuration $1s^1$"
+      },
+      {
+        "id": "C",
+        "text": "$1$ electron, $1$ proton, $0$ neutrons, configuration $1s^2$"
+      },
+      {
+        "id": "D",
+        "text": "$1$ electron, $2$ protons, $0$ neutrons, configuration $1s^1$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Protium ($^1_1\\text{H}$) is the simplest atom, containing $1$ electron, $1$ proton, and $0$ neutrons, with electronic configuration $1s^1$ ($1$ orbital, $1$ shell, $1$ subshell)."
+  },
+  {
+    "id": "iso-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which isotope of hydrogen is radioactive, and what particle does it emit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Deuterium; emits $\\alpha$ particles"
+      },
+      {
+        "id": "B",
+        "text": "Tritium; emits low-energy $\\beta^-$ particles"
+      },
+      {
+        "id": "C",
+        "text": "Protium; emits low-energy $\\beta^-$ particles"
+      },
+      {
+        "id": "D",
+        "text": "Tritium; emits $\\alpha$ particles"
+      }
+    ],
+    "answer": "B",
+    "solution": "Among the three isotopes of hydrogen, only tritium ($^3_1\\text{H}$ or $\\text{T}$) is radioactive, and it emits low-energy $\\beta^-$ particles."
+  },
+  {
+    "id": "iso-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In terms of ionization enthalpy ($\\Delta_i H$), hydrogen ($1312\\text{ kJ mol}^{-1}$) resembles halogens more than alkali metals. Which pair of values correctly represents $\\Delta_i H$ for $\\text{Li}$ and $\\text{F}$ respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$520\\text{ kJ mol}^{-1}$ and $1680\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$1680\\text{ kJ mol}^{-1}$ and $520\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$1312\\text{ kJ mol}^{-1}$ and $520\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$436\\text{ kJ mol}^{-1}$ and $1312\\text{ kJ mol}^{-1}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The ionization enthalpy of $\\text{Li}$ is $520\\text{ kJ mol}^{-1}$ and that of $\\text{F}$ is $1680\\text{ kJ mol}^{-1}$, placing hydrogen ($1312\\text{ kJ mol}^{-1}$) much closer to halogens than to alkali metals."
+  },
+  {
+    "id": "iso-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why does $\\text{H}^+$ never exist freely and always remain associated with other atoms or molecules?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its ionization enthalpy is lower than that of alkali metals."
+      },
+      {
+        "id": "B",
+        "text": "Its covalent radius of $208\\text{ pm}$ makes it too large to remain isolated."
+      },
+      {
+        "id": "C",
+        "text": "Its bare nuclear size is $\\sim 1.5 \\times 10^{-3}\\text{ pm}$, extremely small compared to normal atomic and ionic sizes of $50\\text{ to }200\\text{ pm}$."
+      },
+      {
+        "id": "D",
+        "text": "It rapidly undergoes $\\beta^-$ decay into helium."
+      }
+    ],
+    "answer": "C",
+    "solution": "Loss of the electron from a hydrogen atom leaves a bare nucleus ($\\text{H}^+$) of size $\\sim 1.5 \\times 10^{-3}\\text{ pm}$, which is extremely small compared to normal atomic and ionic sizes ($50\\text{ to }200\\text{ pm}$). Consequently, $\\text{H}^+$ does not exist freely."
+  },
+  {
+    "id": "iso-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Consider the chlorination reactions: (1) $\\text{CH}_4 + \\text{Cl}_2 \\rightarrow \\text{CH}_3\\text{Cl} + \\text{HCl}$ and (2) $\\text{CD}_4 + \\text{Cl}_2 \\rightarrow \\text{CD}_3\\text{Cl} + \\text{DCl}$. Which statement is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reaction (2) is faster because $\\text{C–D}$ bond energy is less than $\\text{C–H}$ bond energy."
+      },
+      {
+        "id": "B",
+        "text": "Reaction (1) is faster because $\\text{C–H}$ bond energy is less than $\\text{C–D}$ bond energy."
+      },
+      {
+        "id": "C",
+        "text": "Both reactions occur at the exact same rate because $\\text{H}$ and $\\text{D}$ have the same $1s^1$ electronic configuration."
+      },
+      {
+        "id": "D",
+        "text": "Reaction (1) is faster because $\\text{H}_2$ has a shorter bond length than $\\text{D}_2$."
+      }
+    ],
+    "answer": "B",
+    "solution": "Although isotopes have the same electronic configuration ($1s^1$) and similar chemical properties, their reaction rates differ due to different bond dissociation enthalpies. Reaction (1) is faster because the $\\text{C–H}$ bond energy is lower than the $\\text{C–D}$ bond energy."
+  },
+  {
+    "id": "iso-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement comparing the diatomic molecules $\\text{H}_2$, $\\text{D}_2$, and $\\text{T}_2$ is FALSE?",
+    "options": [
+      {
+        "id": "A",
+        "text": "All three have the same internuclear distance of $74.14\\text{ pm}$ (bond length $74\\text{ pm}$)."
+      },
+      {
+        "id": "B",
+        "text": "Their densities increase in the ratio $0.09 : 0.18 : 0.27\\text{ g L}^{-1}$ from $\\text{H}_2$ to $\\text{T}_2$."
+      },
+      {
+        "id": "C",
+        "text": "Their bond dissociation enthalpies at $298.2\\text{ K}$ follow the order $\\text{H}_2 > \\text{D}_2 > \\text{T}_2$."
+      },
+      {
+        "id": "D",
+        "text": "Their melting points and boiling points both increase from $\\text{H}_2$ to $\\text{D}_2$ to $\\text{T}_2$."
+      }
+    ],
+    "answer": "C",
+    "solution": "The bond dissociation enthalpies at $298.2\\text{ K}$ increase with mass: $\\text{H}_2$ ($435.88\\text{ kJ mol}^{-1}$) $<$ $\\text{D}_2$ ($443.35\\text{ kJ mol}^{-1}$) $<$ $\\text{T}_2$ ($446.09\\text{ kJ mol}^{-1}$). Therefore, claiming $\\text{H}_2 > \\text{D}_2 > \\text{T}_2$ is false."
+  }
+]

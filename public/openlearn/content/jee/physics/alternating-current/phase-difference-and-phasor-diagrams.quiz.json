@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pha-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the alternating current equation $I = I_0 \\sin(\\omega t + \\phi)$, which statement about phase is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\phi$ is the instantaneous phase and changes with time; its unit is ampere."
+      },
+      {
+        "id": "B",
+        "text": "$\\omega t + \\phi$ is the initial phase and does not change with time; its unit is radian."
+      },
+      {
+        "id": "C",
+        "text": "$\\phi$ is the initial phase (constant) and $\\omega t + \\phi$ is the instantaneous phase (changes with time); the unit of phase is radian."
+      },
+      {
+        "id": "D",
+        "text": "Phase decides only the magnitude of current, not its sign."
+      }
+    ],
+    "answer": "C",
+    "solution": "In $I = I_0 \\sin(\\omega t \\pm \\phi)$, $\\phi$ is the initial phase (which does not change with time) and $\\omega t \\pm \\phi$ is the instantaneous phase (which changes with time). Phase determines both the value and sign of the alternating quantity, and its unit is radian."
+  },
+  {
+    "id": "pha-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Given $V = V_0 \\sin(\\omega t)$ and $I = I_0 \\sin(\\omega t - \\phi)$ with $\\phi > 0$, which statement correctly describes their phase relationship?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$V$ leads $I$ by $\\phi$ (equivalently, $I$ lags $V$ by $\\phi$)."
+      },
+      {
+        "id": "B",
+        "text": "$I$ leads $V$ by $\\phi$ (equivalently, $V$ lags $I$ by $\\phi$)."
+      },
+      {
+        "id": "C",
+        "text": "$V$ and $I$ are in the same phase."
+      },
+      {
+        "id": "D",
+        "text": "$I$ reaches its maximum before $V$."
+      }
+    ],
+    "answer": "A",
+    "solution": "For $V = V_0 \\sin(\\omega t)$ and $I = I_0 \\sin(\\omega t - \\phi)$, the phase difference of $I$ with respect to $V$ is $(-\\phi) - 0 = -\\phi$. Thus $V$ reaches its maximum before $I$, meaning $V$ leads $I$ (or $I$ lags $V$) by $\\phi$."
+  },
+  {
+    "id": "pha-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If an alternating emf is given by $E = 500 \\sin(100\\pi t)\\text{ V}$, what is the time taken for $E$ to reach from zero to its maximum value?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{50}\\text{ s}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{100}\\text{ s}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{200}\\text{ s}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{400}\\text{ s}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Comparing with $E = E_0 \\sin(\\omega t)$, we have $\\omega = 100\\pi\\text{ rad/s}$. The time period is $$T = \\frac{2\\pi}{\\omega} = \\frac{2\\pi}{100\\pi} = \\frac{1}{50}\\text{ s}.$$ The time taken to go from zero to maximum is one-quarter of a period: $$t = \\frac{T}{4} = \\frac{1}{4 \\times 50} = \\frac{1}{200}\\text{ s}.$$"
+  },
+  {
+    "id": "pha-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $I = I_0 \\sin(\\omega t)$ and $E = E_0 \\cos\\left(\\omega t + \\frac{\\pi}{3}\\right)$, what is the phase difference between $E$ and $I$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\pi}{6}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\pi}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2\\pi}{3}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{5\\pi}{6}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Convert $E$ to a sine function using $\\cos\\theta = \\sin\\left(\\frac{\\pi}{2} + \\theta\\right)$: $$E = E_0 \\sin\\left(\\frac{\\pi}{2} + \\omega t + \\frac{\\pi}{3}\\right) = E_0 \\sin\\left(\\omega t + \\frac{5\\pi}{6}\\right).$$ Comparing with $I = I_0 \\sin(\\omega t)$, the phase difference is $\\frac{\\pi}{2} + \\frac{\\pi}{3} = \\frac{5\\pi}{6}$."
+  },
+  {
+    "id": "pha-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a phasor diagram for $I = 4\\sin\\left(100\\pi t + \\frac{\\pi}{3}\\right)\\text{ A}$, what do the length of the phasor and its projection on the $y$-axis represent, and what is the $y$-axis projection at $t = 0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Length $= 4\\text{ A}$ (peak value); $y$-projection $=$ instantaneous current; at $t = 0$, projection $= 2\\sqrt{3}\\text{ A}$."
+      },
+      {
+        "id": "B",
+        "text": "Length $= 2\\sqrt{2}\\text{ A}$ (RMS value); $y$-projection $=$ instantaneous current; at $t = 0$, projection $= 2\\text{ A}$."
+      },
+      {
+        "id": "C",
+        "text": "Length $= 4\\text{ A}$ (peak value); $y$-projection $=$ RMS current; at $t = 0$, projection $= 2\\sqrt{2}\\text{ A}$."
+      },
+      {
+        "id": "D",
+        "text": "Length $= 4\\text{ A}$ (peak value); $y$-projection $=$ instantaneous current; at $t = 0$, projection $= 2\\text{ A}$."
+      }
+    ],
+    "answer": "A",
+    "solution": "In a phasor diagram, the length of the phasor equals the peak (maximum) value ($I_0 = 4\\text{ A}$), and its projection on the $y$-axis gives the instantaneous value. At $t = 0$, $$I = 4\\sin\\left(0 + \\frac{\\pi}{3}\\right) = 4 \\times \\frac{\\sqrt{3}}{2} = 2\\sqrt{3}\\text{ A}.$$"
+  },
+  {
+    "id": "pha-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An alternating current $I = I_0 \\sin(\\omega t)$ flows through a resistor $R$. What is the average heat produced per second over one complete cycle, and how does it relate to an equivalent DC?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$H_{av} = 0$, because the average of $\\sin(\\omega t)$ over a full cycle is zero."
+      },
+      {
+        "id": "B",
+        "text": "$H_{av} = I_0^2 R$, which equals the heat produced by a DC of value $I = I_0$."
+      },
+      {
+        "id": "C",
+        "text": "$H_{av} = \\frac{1}{2}I_0^2 R = I_{rms}^2 R$, which equals the heat produced by a DC of value $I = I_{rms}$."
+      },
+      {
+        "id": "D",
+        "text": "$H_{av} = \\frac{2}{\\pi}I_0^2 R$, which equals the heat produced by a DC of value $I = I_{av}$."
+      }
+    ],
+    "answer": "C",
+    "solution": "Instantaneous heat produced per second is $H = I^2 R = I_0^2 \\sin^2(\\omega t) R$. Averaging over one full cycle $T$ gives $$H_{av} = \\frac{\\int_0^T I_0^2 \\sin^2(\\omega t) R\\,dt}{T} = \\frac{1}{2}I_0^2 R = \\left(\\frac{I_0}{\\sqrt{2}}\\right)^2 R = I_{rms}^2 R.$$ This equals $H_{DC} = I^2 R$ when $I = I_{rms}$."
+  }
+]

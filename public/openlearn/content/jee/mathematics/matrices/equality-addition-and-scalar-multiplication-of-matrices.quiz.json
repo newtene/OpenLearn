@@ -1,0 +1,158 @@
+[
+  {
+    "id": "mata-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $\\begin{bmatrix} x + 3 & 2y + x \\\\ z - 1 & 4w - 8 \\end{bmatrix} = \\begin{bmatrix} -x - 1 & 0 \\\\ 3 & 2w \\end{bmatrix}$, then what is the value of $x + y + z + w$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$7$"
+      },
+      {
+        "id": "B",
+        "text": "$5$"
+      },
+      {
+        "id": "C",
+        "text": "$9$"
+      },
+      {
+        "id": "D",
+        "text": "$3$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Equating corresponding entries gives $x + 3 = -x - 1 \\implies x = -2$, $2y + x = 0 \\implies y = 1$, $z - 1 = 3 \\implies z = 4$, and $4w - 8 = 2w \\implies w = 4$. Thus $x + y + z + w = -2 + 1 + 4 + 4 = 7$."
+  },
+  {
+    "id": "mata-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $A = \\begin{bmatrix} 1 & 2 & 3 \\\\ 2 & 3 & 1 \\end{bmatrix}$ and $B = \\begin{bmatrix} 3 & -1 & 3 \\\\ -1 & 0 & 2 \\end{bmatrix}$, what is the sum of all entries in the first row of $2A - B$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5$"
+      },
+      {
+        "id": "B",
+        "text": "$7$"
+      },
+      {
+        "id": "C",
+        "text": "$9$"
+      },
+      {
+        "id": "D",
+        "text": "$11$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The first row of $2A$ is $[1-3]$ and the first row of $B$ is $[3, -1, 3]$. Subtracting entry by entry gives $[2 - 3, 4 - (-1), 6 - 3] = [-1, 5, 3]$, whose sum is $-1 + 5 + 3 = 7$."
+  },
+  {
+    "id": "mata-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $A = \\begin{bmatrix} 1 & 3 \\\\ 3 & 2 \\\\ 2 & 5 \\end{bmatrix}$ and $B = \\begin{bmatrix} -1 & -2 \\\\ 0 & 5 \\\\ 3 & 1 \\end{bmatrix}$ satisfy $A + B - D = O$ (zero matrix), then what is the $(1, 2)$ entry of $D$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$2$"
+      },
+      {
+        "id": "D",
+        "text": "$-1$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $A + B - D = O$, we have $D = A + B$. The $(1, 2)$ entry of $D$ is $a_{12} + b_{12} = 3 + (-2) = 1$."
+  },
+  {
+    "id": "mata-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following statements about matrix addition and scalar multiplication is ALWAYS true for matrices $A, B, C$ of the same order $m \\times n$ and scalars $k_1, k_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "If $A + B = A + C$, then $B$ and $C$ can still be different matrices."
+      },
+      {
+        "id": "B",
+        "text": "$(k_1 + k_2)A = k_1 A + k_2 A$ and $(k_1 k_2)A = k_1(k_2 A)$."
+      },
+      {
+        "id": "C",
+        "text": "The additive identity $O$ can be a zero matrix of any order."
+      },
+      {
+        "id": "D",
+        "text": "Matrix addition is associative, so $(A + B) + C = A + (B + C)$, but not commutative."
+      }
+    ],
+    "answer": "B",
+    "solution": "Both $(k_1 + k_2)A = k_1 A + k_2 A$ and $(k_1 k_2)A = k_1(k_2 A)$ are properties of scalar multiplication. Left cancellation holds for addition ($B = C$), $O$ must have order $m \\times n$, and matrix addition is commutative."
+  },
+  {
+    "id": "mata-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $A + B = \\begin{bmatrix} 1 & 2 \\\\ 2 & 4 \\end{bmatrix}$ and $A - B = \\begin{bmatrix} 3 & 2 \\\\ -2 & 0 \\end{bmatrix}$, then what is the sum of all four elements of $2A - 3B$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3$"
+      },
+      {
+        "id": "B",
+        "text": "$5$"
+      },
+      {
+        "id": "C",
+        "text": "$-1$"
+      },
+      {
+        "id": "D",
+        "text": "$11$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Adding the equations gives $2A = \\begin{bmatrix} 4 & 4 \\\\ 0 & 4 \\end{bmatrix}$. Subtracting gives $2B = \\begin{bmatrix} -2 & 0 \\\\ 4 & 4 \\end{bmatrix}$, so $B = \\begin{bmatrix} -1 & 0 \\\\ 2 & 2 \\end{bmatrix}$ and $3B = \\begin{bmatrix} -3 & 0 \\\\ 6 & 6 \\end{bmatrix}$. Thus $2A - 3B = \\begin{bmatrix} 7 & 4 \\\\ -6 & -2 \\end{bmatrix}$, and the sum of its elements is $7 + 4 - 6 - 2 = 3$."
+  },
+  {
+    "id": "mata-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "How many ordered triples $(x, y, z)$ of real numbers satisfy the matrix equality $\\begin{bmatrix} x^2 - 5x & y + 2 \\\\ 3 & z^2 - 1 \\end{bmatrix} = \\begin{bmatrix} -6 & 2y - 3 \\\\ 3 & 8 \\end{bmatrix}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2$"
+      },
+      {
+        "id": "B",
+        "text": "$4$"
+      },
+      {
+        "id": "C",
+        "text": "$6$"
+      },
+      {
+        "id": "D",
+        "text": "$8$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Equating corresponding entries gives $x^2 - 5x + 6 = 0 \\implies x \\in \\{2, 3\\}$, $y + 2 = 2y - 3 \\implies y = 5$, and $z^2 - 1 = 8 \\implies z \\in \\{3, -3\\}$. Combining $2$ choices for $x$, $1$ choice for $y$, and $2$ choices for $z$ yields $2 \\times 1 \\times 2 = 4$ ordered triples."
+  }
+]

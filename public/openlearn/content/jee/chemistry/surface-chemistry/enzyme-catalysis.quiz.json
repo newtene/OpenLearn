@@ -1,0 +1,158 @@
+[
+  {
+    "id": "enz-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Chemically, enzymes are best described as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Low molecular mass inorganic salts forming true solutions in water"
+      },
+      {
+        "id": "B",
+        "text": "Complex nitrogenous organic compounds (high molecular mass proteins) forming colloidal solutions in water"
+      },
+      {
+        "id": "C",
+        "text": "Simple carbohydrates that act as negative catalysts"
+      },
+      {
+        "id": "D",
+        "text": "Synthetic zeolites with honeycomb pore structures"
+      }
+    ],
+    "answer": "B",
+    "solution": "Enzymes are complex nitrogenous organic compounds produced by living plants and animals. They are protein molecules of high molecular mass and form colloidal solutions in water."
+  },
+  {
+    "id": "enz-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which enzyme converts glucose into ethyl alcohol and carbon dioxide?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Invertase"
+      },
+      {
+        "id": "B",
+        "text": "Diastase"
+      },
+      {
+        "id": "C",
+        "text": "Zymase"
+      },
+      {
+        "id": "D",
+        "text": "Maltase"
+      }
+    ],
+    "answer": "C",
+    "solution": "Zymase (from yeast) catalyses the conversion of glucose into ethyl alcohol and carbon dioxide. Invertase converts sucrose to glucose and fructose, diastase converts starch to maltose, and maltase converts maltose to glucose."
+  },
+  {
+    "id": "enz-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why does the enzyme urease catalyse the hydrolysis of urea only, and not of any other amide?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because enzymes change the equilibrium constant only for urea"
+      },
+      {
+        "id": "B",
+        "text": "Because enzymes have a specific active site on their surface where only the matching substrate binds"
+      },
+      {
+        "id": "C",
+        "text": "Because urease requires a temperature above $350\\text{ K}$ for other amides"
+      },
+      {
+        "id": "D",
+        "text": "Because other amides act as co-enzymes rather than substrates"
+      }
+    ],
+    "answer": "B",
+    "solution": "Enzymes are highly specific catalysts because substrates bind to a specific region on the enzyme surface called the active site. Urease's active site is tailored specifically to urea and does not catalyse the hydrolysis of any other amide."
+  },
+  {
+    "id": "enz-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Under which set of temperature and $\\text{pH}$ conditions do enzyme-catalysed reactions generally show maximum activity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$273\\text{--}280\\text{ K}$ and $\\text{pH } 1\\text{--}3$"
+      },
+      {
+        "id": "B",
+        "text": "$298\\text{--}310\\text{ K}$ and $\\text{pH } 5\\text{--}7$"
+      },
+      {
+        "id": "C",
+        "text": "$350\\text{--}373\\text{ K}$ and $\\text{pH } 5\\text{--}7$"
+      },
+      {
+        "id": "D",
+        "text": "$298\\text{--}310\\text{ K}$ and $\\text{pH } 10\\text{--}12$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The optimum temperature range for enzymatic activity is $298\\text{--}310\\text{ K}$ (matching human body temperature at $310\\text{ K}$), and the optimum $\\text{pH}$ lies between $5$ and $7$."
+  },
+  {
+    "id": "enz-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Consider the two-step mechanism of enzyme catalysis: Step 1: $E + S \\rightarrow ES^{\\#}$ and Step 2: $ES^{\\#} \\rightarrow E + P$. Which statement is INCORRECT about this process?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$ES^{\\#}$ represents an activated enzyme-substrate complex"
+      },
+      {
+        "id": "B",
+        "text": "The enzyme $E$ is regenerated unchanged at the end of Step 2"
+      },
+      {
+        "id": "C",
+        "text": "Adding $E$ increases the equilibrium constant for $S \\rightleftharpoons P$"
+      },
+      {
+        "id": "D",
+        "text": "Small amounts of $E$ can transform up to $10^6$ molecules of $S$ per minute per enzyme molecule"
+      }
+    ],
+    "answer": "C",
+    "solution": "A catalyst (including an enzyme) helps attain equilibrium quickly by increasing the reaction rate, but it cannot change the equilibrium state or the equilibrium constant of the reaction."
+  },
+  {
+    "id": "enz-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which pair correctly matches a non-protein vitamin enhancer and a metal ion activator that increase enzymatic catalytic activity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Co-enzyme: $\\text{Co}^{2+}$; Activator: Vitamin"
+      },
+      {
+        "id": "B",
+        "text": "Co-enzyme: Vitamin; Activator: $\\text{Na}^+$, $\\text{Co}^{2+}$, or $\\text{Cu}^{2+}$"
+      },
+      {
+        "id": "C",
+        "text": "Co-enzyme: Pepsin; Activator: $\\text{HCN}$"
+      },
+      {
+        "id": "D",
+        "text": "Co-enzyme: $\\text{As}_2\\text{S}_3$; Activator: $\\text{Cu}^{2+}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "A small non-protein (vitamin) present along with an enzyme acts as a co-enzyme and enhances catalytic activity, while metal ions such as $\\text{Na}^+$, $\\text{Co}^{2+}$, and $\\text{Cu}^{2+}$ weakly bonded to enzyme molecules act as activators."
+  }
+]

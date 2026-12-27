@@ -1,0 +1,158 @@
+[
+  {
+    "id": "nasr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which functional group is present in all functional derivatives of carboxylic acids ($\\text{R-COCl}$, $(\\text{R-CO})_2\\text{O}$, $\\text{R-COOR}'$, and $\\text{R-CONH}_2$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hydroxyl group ($-\\text{OH}$)"
+      },
+      {
+        "id": "B",
+        "text": "Acyl group ($\\text{R-C(=O)-}$)"
+      },
+      {
+        "id": "C",
+        "text": "Alkoxy group ($-\\text{OR}$)"
+      },
+      {
+        "id": "D",
+        "text": "Amino group ($-\\text{NH}_2$)"
+      }
+    ],
+    "answer": "B",
+    "solution": "Functional derivatives of carboxylic acids are formed by replacing the $-\\text{OH}$ group of $\\text{R-COOH}$ with $-\\text{Cl}$, $-\\text{OCOR}$, $-\\text{OR}'$, or $-\\text{NH}_2$. All of them retain the common acyl group, $\\text{R-C(=O)-}$, and convert back to $\\text{R-COOH}$ upon simple hydrolysis."
+  },
+  {
+    "id": "nasr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the correct decreasing order of reactivity of carboxylic acid derivatives toward nucleophilic acyl substitution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CH}_3\\text{CONH}_2 > \\text{CH}_3\\text{COOC}_2\\text{H}_5 > \\text{CH}_3\\text{COOCOCH}_3 > \\text{CH}_3\\text{COCl}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CH}_3\\text{COCl} > \\text{CH}_3\\text{COOC}_2\\text{H}_5 > \\text{CH}_3\\text{COOCOCH}_3 > \\text{CH}_3\\text{CONH}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CH}_3\\text{COCl} > \\text{CH}_3\\text{COOCOCH}_3 > \\text{CH}_3\\text{COOC}_2\\text{H}_5 > \\text{CH}_3\\text{CONH}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{CH}_3\\text{COOCOCH}_3 > \\text{CH}_3\\text{COCl} > \\text{CH}_3\\text{CONH}_2 > \\text{CH}_3\\text{COOC}_2\\text{H}_5$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Reactivity in nucleophilic acyl substitution follows the order: acid chloride $>$ acid anhydride $>$ ester $>$ amide, i.e., $\\text{CH}_3\\text{COCl} > \\text{CH}_3\\text{COOCOCH}_3 > \\text{CH}_3\\text{COOC}_2\\text{H}_5 > \\text{CH}_3\\text{CONH}_2$."
+  },
+  {
+    "id": "nasr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "During nucleophilic acyl substitution of $\\text{CH}_3\\text{-C(=O)-Z}$ by a nucleophile $\\text{Nu}^-$, what change in hybridization occurs at the carbonyl carbon from the reactant to the intermediate and then to the final product?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$sp^2 \\rightarrow sp^3 \\rightarrow sp^2$"
+      },
+      {
+        "id": "B",
+        "text": "$sp^3 \\rightarrow sp^2 \\rightarrow sp^3$"
+      },
+      {
+        "id": "C",
+        "text": "$sp^2 \\rightarrow sp \\rightarrow sp^2$"
+      },
+      {
+        "id": "D",
+        "text": "$sp^2 \\rightarrow sp^2 \\rightarrow sp^3$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In the addition step, $\\text{Nu}^-$ attacks the $sp^2$-hybridized carbonyl carbon to form an $sp^3$-hybridized tetrahedral intermediate $\\text{CH}_3\\text{-C(O}^-\\text{)(Nu)-Z}$. In the elimination step, the leaving group $\\text{Z}^-$ departs and the $\\text{C=O}$ bond reforms, restoring $sp^2$ hybridization."
+  },
+  {
+    "id": "nasr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which option correctly matches the order of **basicity** of the leaving groups with their **leaving power** order?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Basicity: $\\text{Cl}^- > \\text{RCOO}^- > \\text{RO}^- > \\text{H}_2\\text{N}^-$; Leaving power: $\\text{Cl}^- > \\text{RCOO}^- > \\text{RO}^- > \\text{H}_2\\text{N}^-$"
+      },
+      {
+        "id": "B",
+        "text": "Basicity: $\\text{H}_2\\text{N}^- > \\text{RO}^- > \\text{RCOO}^- > \\text{Cl}^-$; Leaving power: $\\text{Cl}^- > \\text{RCOO}^- > \\text{RO}^- > \\text{H}_2\\text{N}^-$"
+      },
+      {
+        "id": "C",
+        "text": "Basicity: $\\text{H}_2\\text{N}^- > \\text{RO}^- > \\text{RCOO}^- > \\text{Cl}^-$; Leaving power: $\\text{H}_2\\text{N}^- > \\text{RO}^- > \\text{RCOO}^- > \\text{Cl}^-$"
+      },
+      {
+        "id": "D",
+        "text": "Basicity: $\\text{RO}^- > \\text{H}_2\\text{N}^- > \\text{Cl}^- > \\text{RCOO}^-$; Leaving power: $\\text{RCOO}^- > \\text{Cl}^- > \\text{H}_2\\text{N}^- > \\text{RO}^-$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Weaker bases are better leaving groups. The basicity order is $\\text{H}_2\\text{N}^- > \\text{RO}^- > \\text{RCOO}^- > \\text{Cl}^-$, so the leaving power (leaving tendency) follows the exact reverse order: $\\text{Cl}^- > \\text{RCOO}^- > \\text{RO}^- > \\text{H}_2\\text{N}^-$."
+  },
+  {
+    "id": "nasr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why is an acyl chloride ($\\text{R-COCl}$) the most reactive among carboxylic acid derivatives from the standpoint of resonance and inductive effects?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The $\\text{C}-\\text{Cl}$ bond has the highest partial double-bond character, which destabilizes the tetrahedral intermediate."
+      },
+      {
+        "id": "B",
+        "text": "Resonance stabilization is greatest in $\\text{R-COCl}$, lowering the activation energy for nucleophilic attack."
+      },
+      {
+        "id": "C",
+        "text": "Due to the strong $-I$ effect of $\\text{Cl}$, resonance stabilization of $\\text{R-COCl}$ is the least, giving the highest reactivity."
+      },
+      {
+        "id": "D",
+        "text": "The $+I$ effect of $\\text{Cl}$ increases electron density on the carbonyl carbon, attracting nucleophiles."
+      }
+    ],
+    "answer": "C",
+    "solution": "Delocalization of the leaving group's lone pair into $\\text{C=O}$ imparts partial double-bond character to the $\\text{C}-\\text{L}$ bond and stabilizes the molecule; greater stabilization lowers reactivity. In $\\text{R-COCl}$, the strong $-I$ effect of $\\text{Cl}$ makes resonance stabilization the least, so its reactivity is the highest."
+  },
+  {
+    "id": "nasr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "How does acid catalysis accelerate nucleophilic acyl substitution in less reactive carboxylic acid derivatives such as esters?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The acid protonates the nucleophile, making it a stronger base."
+      },
+      {
+        "id": "B",
+        "text": "The acid protonates the acyl carbonyl oxygen, which facilitates nucleophilic attack on the carbonyl carbon."
+      },
+      {
+        "id": "C",
+        "text": "The acid converts the $sp^2$ carbonyl carbon directly into a carbocation without forming a tetrahedral intermediate."
+      },
+      {
+        "id": "D",
+        "text": "The acid increases the resonance stabilization of the ester ground state."
+      }
+    ],
+    "answer": "B",
+    "solution": "Nucleophilic acyl substitution is catalyzed by acids because protonation of the acyl carbonyl oxygen increases the electrophilic character of the carbonyl carbon and facilitates nucleophilic attack."
+  }
+]

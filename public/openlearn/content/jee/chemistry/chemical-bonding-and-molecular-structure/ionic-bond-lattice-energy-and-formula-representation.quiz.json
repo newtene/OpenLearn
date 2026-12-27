@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ion-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which pair of periodic table groups forms the maximum number of ionic compounds due to the largest electronegativity difference?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Group IA and Group VIIA"
+      },
+      {
+        "id": "B",
+        "text": "Group IIIA and Group IVA"
+      },
+      {
+        "id": "C",
+        "text": "Group IVA and Group VA"
+      },
+      {
+        "id": "D",
+        "text": "Group IIA and Group IIA"
+      }
+    ],
+    "answer": "A",
+    "solution": "Electronegativity difference is directly proportional to ionic character. Because Group IA (strongly electropositive alkali metals) and Group VIIA (strongly electronegative halogens) have the largest electronegativity difference, they form the maximum number of ionic compounds."
+  },
+  {
+    "id": "ion-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the formation of $\\text{CaCl}_2$, what are the electrovalencies of calcium and chlorine respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$ and $2$"
+      },
+      {
+        "id": "B",
+        "text": "$2$ and $1$"
+      },
+      {
+        "id": "C",
+        "text": "$2$ and $2$"
+      },
+      {
+        "id": "D",
+        "text": "$1$ and $1$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Calcium ($2, 8, 8, 2$) loses $2e^-$ (one to each of two $\\text{Cl}$ atoms), so its electrovalency is $2$. Each chlorine atom ($2, 8, 7$) gains $1e^-$, so its electrovalency is $1$."
+  },
+  {
+    "id": "ion-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following correctly represents the decreasing order of cation formation tendency?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Li}^+ > \\text{Na}^+ > \\text{K}^+ > \\text{Rb}^+ > \\text{Cs}^+$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Al}^{3+} > \\text{Mg}^{2+} > \\text{Na}^+$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Cs}^+ > \\text{Rb}^+ > \\text{K}^+ > \\text{Na}^+ > \\text{Li}^+$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Na}^+ > \\text{Cs}^+ > \\text{K}^+ > \\text{Rb}^+ > \\text{Li}^+$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Lesser ionisation energy gives a greater tendency to form a cation. Down Group IA, atomic size increases and ionisation energy decreases, so cation formation tendency follows $\\text{Cs}^+ > \\text{Rb}^+ > \\text{K}^+ > \\text{Na}^+ > \\text{Li}^+$."
+  },
+  {
+    "id": "ion-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which order correctly ranks the tendency of halide ions to form anions based on electron affinity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{F}^- > \\text{Cl}^- > \\text{Br}^- > \\text{I}^-$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Cl}^- > \\text{F}^- > \\text{Br}^- > \\text{I}^-$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{I}^- > \\text{Br}^- > \\text{Cl}^- > \\text{F}^-$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Cl}^- > \\text{Br}^- > \\text{F}^- > \\text{I}^-$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Higher electron affinity leads to a greater tendency to form an anion. Because chlorine has a higher electron affinity than fluorine, the correct order is $\\text{Cl}^- > \\text{F}^- > \\text{Br}^- > \\text{I}^-$."
+  },
+  {
+    "id": "ion-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following compounds has the highest lattice energy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{NaCl}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{MgCl}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{AlCl}_3$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{CsCl}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Lattice energy is directly proportional to the product of ionic charges ($U \\propto q_1 q_2$). With the $\\text{Cl}^-$ anion constant, cation charge increases from $\\text{Na}^+$ ($+1$) and $\\text{Cs}^+$ ($+1$) to $\\text{Mg}^{2+}$ ($+2$) to $\\text{Al}^{3+}$ ($+3$), giving $\\text{AlCl}_3$ the highest lattice energy."
+  },
+  {
+    "id": "ion-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why does lattice energy decrease in the order $\\text{LiCl} > \\text{NaCl} > \\text{KCl} > \\text{RbCl} > \\text{CsCl}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The charge on the alkali metal cation decreases down the group."
+      },
+      {
+        "id": "B",
+        "text": "The size of the $\\text{Cl}^-$ anion increases down the series."
+      },
+      {
+        "id": "C",
+        "text": "The size of the cation increases, increasing inter-ionic distance $r$ in $U = -\\frac{k q_1 q_2}{r}$."
+      },
+      {
+        "id": "D",
+        "text": "The ionisation energy of the metal increases down the group."
+      }
+    ],
+    "answer": "C",
+    "solution": "Across $\\text{LiCl}$ to $\\text{CsCl}$, the charges ($+1$ and $-1$) and the anion ($ext{Cl}^-$) remain constant, while the cation size increases from $\\text{Li}^+$ to $\\text{Cs}^+$. Since $U = -\\frac{k q_1 q_2}{r}$, a larger inter-ionic distance $r$ decreases the lattice energy."
+  }
+]

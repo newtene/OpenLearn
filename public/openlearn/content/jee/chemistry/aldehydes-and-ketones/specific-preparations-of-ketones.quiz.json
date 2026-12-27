@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ket-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When a Grignard reagent ($RMgX$) reacts with a nitrile ($R-C\\equiv N$) followed by acidic hydrolysis ($H_2O/H^+$), what are the products formed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ketone ($RCOR$), $NH_3$, and $Mg(OH)X$"
+      },
+      {
+        "id": "B",
+        "text": "Tertiary alcohol ($R_3COH$), $NH_3$, and $MgX_2$"
+      },
+      {
+        "id": "C",
+        "text": "Aldehyde ($RCHO$), $NH_4X$, and $MgO$"
+      },
+      {
+        "id": "D",
+        "text": "Carboxylic acid ($RCOOH$) and $Mg(OH)X$"
+      }
+    ],
+    "answer": "A",
+    "solution": "A Grignard reagent ($RMgX$) adds to $R-C\\equiv N$ to form an imine salt intermediate $R-C(=N-MgX)-R$, which upon acidic hydrolysis ($H_2O/H^+$) yields the ketone ($RCOR$), ammonia ($NH_3$), and $Mg(OH)X$."
+  },
+  {
+    "id": "ket-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which combination of reagents converts benzene into acetophenone ($C_6H_5COCH_3$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$C_6H_5COCl$ / dry $AlCl_3$"
+      },
+      {
+        "id": "B",
+        "text": "$CH_3COCl$ / dry $AlCl_3$"
+      },
+      {
+        "id": "C",
+        "text": "$COCl_2$ (excess) / dry $AlCl_3$"
+      },
+      {
+        "id": "D",
+        "text": "$(CH_3COO)_2Ca$ / $\\Delta$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Friedel-Crafts acylation of benzene with acetyl chloride ($CH_3COCl$) in the presence of dry $AlCl_3$ yields acetophenone ($C_6H_5COCH_3$) and $HCl$."
+  },
+  {
+    "id": "ket-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is dialkylcadmium ($R_2Cd$) preferred over a Grignard reagent ($RMgX$) for preparing ketones from acid chlorides ($R'COCl$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dialkylcadmium reacts faster with ketones than with acid chlorides"
+      },
+      {
+        "id": "B",
+        "text": "Grignard reagents do not react with acid chlorides at all"
+      },
+      {
+        "id": "C",
+        "text": "Ketones formed with a Grignard reagent react further with it to form $3^\\circ$ alcohols"
+      },
+      {
+        "id": "D",
+        "text": "Dialkylcadmium hydrolyzes nitriles directly without acid"
+      }
+    ],
+    "answer": "C",
+    "solution": "Preparing ketones from acid chlorides using $R_2Cd$ ($R'COCl + R_2Cd \\rightarrow RCOR' + RCdCl$) is superior because ketones formed in a Grignard reaction react further with the Grignard reagent to form $3^\\circ$ alcohols."
+  },
+  {
+    "id": "ket-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What are the organic products when phenol is treated with $CH_3COCl$ in the presence of anhydrous $AlCl_3$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Benzophenone only"
+      },
+      {
+        "id": "B",
+        "text": "*m*-hydroxyacetophenone only"
+      },
+      {
+        "id": "C",
+        "text": "*o*-hydroxyacetophenone and *p*-hydroxyacetophenone"
+      },
+      {
+        "id": "D",
+        "text": "Acetophenone and $H_2O$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Phenol undergoes Friedel-Crafts acylation with $CH_3COCl$ and anhydrous $AlCl_3$ to yield a mixture of *o*-hydroxyacetophenone and *p*-hydroxyacetophenone."
+  },
+  {
+    "id": "ket-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Dry distillation of a mixture of $(RCOO)_2Ca$ and $(HCOO)_2Ca$ produces $RCHO$, $HCHO$, $RCOR$, and $2CaCO_3$. Which statement is correct regarding the organic products?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$RCOR$ is the major product because ketones are more stable than aldehydes"
+      },
+      {
+        "id": "B",
+        "text": "$RCHO$ is the major product because the cross-coupling product usually predominates"
+      },
+      {
+        "id": "C",
+        "text": "$HCHO$ is the major product because calcium formate decomposes fastest"
+      },
+      {
+        "id": "D",
+        "text": "Only $RCOR$ and $HCHO$ are formed; $RCHO$ is not formed"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the dry distillation of a mixture of calcium salts, a mixture of carbonyl products is formed and the cross product here the aldehyde $RCHO$ is usually the major product."
+  },
+  {
+    "id": "ket-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A chemist wants to synthesize benzophenone ($C_6H_5COC_6H_5$) via Friedel-Crafts acylation using phosgene ($COCl_2$) and dry $AlCl_3$, and separately prepare ethyl methyl ketone using $CH_3COCl$ and $(C_2H_5)_2Cd$. Which reagent condition and byproduct pair is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Excess $C_6H_6$ for benzophenone; $C_2H_5CdCl$ as byproduct with $(C_2H_5)_2Cd$"
+      },
+      {
+        "id": "B",
+        "text": "Excess $COCl_2$ for benzophenone; $CdCl_2$ as sole byproduct with $(C_2H_5)_2Cd$"
+      },
+      {
+        "id": "C",
+        "text": "Equimolar $C_6H_6$ for benzophenone; $C_2H_5MgCl$ as byproduct"
+      },
+      {
+        "id": "D",
+        "text": "Excess $C_6H_6$ for benzophenone; $CH_3CdCl$ as byproduct with $(C_2H_5)_2Cd$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Benzophenone synthesis from phosgene ($COCl_2$) and dry $AlCl_3$ requires excess benzene ($C_6H_6$). Reaction of $CH_3COCl$ with $(C_2H_5)_2Cd$ yields ethyl methyl ketone ($CH_3COC_2H_5$) and $C_2H_5CdCl$."
+  }
+]

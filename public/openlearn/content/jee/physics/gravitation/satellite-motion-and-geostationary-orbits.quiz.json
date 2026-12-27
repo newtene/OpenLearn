@@ -1,0 +1,158 @@
+[
+  {
+    "id": "sat-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the two essential conditions for any satellite to remain in a stable circular orbit around the Earth?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The orbit must be elliptical and pass over the poles."
+      },
+      {
+        "id": "B",
+        "text": "The orbit's centre must coincide with Earth's centre, and the orbital plane must pass through Earth's centre."
+      },
+      {
+        "id": "C",
+        "text": "The satellite must travel faster than escape velocity and stay above $36000\\text{ km}$."
+      },
+      {
+        "id": "D",
+        "text": "The satellite must revolve from East to West in a plane parallel to the equator."
+      }
+    ],
+    "answer": "B",
+    "solution": "Gravity always acts toward Earth's centre, so the centre of the satellite's orbit must coincide with Earth's centre and the orbital plane must pass through Earth's centre."
+  },
+  {
+    "id": "sat-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For a geostationary satellite orbiting the Earth, which set of parameters is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$T = 24\\text{ h}$, height $h \\approx 36000\\text{ km}$ ($5.6 R_e$), West-to-East in the equatorial plane"
+      },
+      {
+        "id": "B",
+        "text": "$T = 12\\text{ h}$, height $h = 6.6 R_e$, East-to-West in a polar plane"
+      },
+      {
+        "id": "C",
+        "text": "$T = 24\\text{ h}$, height $h = R_e$, West-to-East in any inclined plane"
+      },
+      {
+        "id": "D",
+        "text": "$T = 24\\text{ h}$, orbital radius $r = 5.6 R_e$, orbital speed $7.9\\text{ km/s}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "A geostationary satellite revolves West-to-East in the equatorial plane with $T = 24\\text{ h}$, orbital radius $r = 6.6 R_e$, height $h = 5.6 R_e \\approx 36000\\text{ km}$, and orbital speed $3.1\\text{ km/s}$."
+  },
+  {
+    "id": "sat-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A satellite of mass $m$ moves in a circular orbit of radius $r$ with angular momentum $L$. Which expression correctly equals its binding energy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{L^2}{mr^2}$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\frac{L^2}{2mr^2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{L^2}{2mr^2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2L^2}{mr^2}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Binding energy is $BE = -TE = KE = \\frac{1}{2}mv_0^2$. Since angular momentum $L = mv_0 r$, we have $v_0 = \\frac{L}{mr}$, so $BE = \\frac{L^2}{2mr^2}$."
+  },
+  {
+    "id": "sat-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the minimum kinetic energy required to launch a satellite of mass $m$ from rest on the Earth's surface into a circular orbit at a height equal to the Earth's radius $R$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2}mgR$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{3}{4}mgR$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{4}mgR$"
+      },
+      {
+        "id": "D",
+        "text": "$mgR$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By energy conservation, $-\\frac{GMm}{R} + K_i = -\\frac{GMm}{2R} + \\frac{1}{2}m\\left(\\frac{GM}{2R}\\right)$, which gives $K_i = \\frac{3GMm}{4R} = \\frac{3}{4}mgR$."
+  },
+  {
+    "id": "sat-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An artificial satellite of mass $m$ orbits a planet of radius $R$ in a circular orbit of radius $nR$. Under cosmic dust resistance $F = av^2$, how long does it take to fall onto the planet's surface?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{m}{a\\sqrt{gR}}(\\sqrt{n} - 1)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{m}{2a\\sqrt{gR}}(\\sqrt{n} - 1)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{m}{a\\sqrt{gR}}(n - 1)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2m}{a\\sqrt{gR}}(\\sqrt{n} + 1)$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Equating energy loss $dE = \\frac{GMm}{2r^2}\\,dr$ to drag work $dW = -\\frac{(GM)^{3/2}a}{r^{3/2}}\\,dt$ and integrating from $r = nR$ to $r = R$ gives $t = \\frac{m}{a\\sqrt{gR}}(\\sqrt{n} - 1)$."
+  },
+  {
+    "id": "sat-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two coplanar satellites $S_1$ and $S_2$ revolve around a planet in the same sense with periods $T_1 = 1\\text{ h}$ and $T_2 = 8\\text{ h}$. If $S_1$ has orbital radius $R_1 = 10^4\\text{ km}$, what is the angular speed of $S_2$ as observed by an astronaut in $S_1$ at closest approach?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\pi}{4}\\text{ rad/h}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\pi}{2}\\text{ rad/h}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\pi}{3}\\text{ rad/h}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\pi\\text{ rad/h}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "By Kepler's third law, $R_2 = 4R_1 = 4 \\times 10^4\\text{ km}$. Speeds are $v_1 = 2\\pi \\times 10^4\\text{ km/h}$ and $v_2 = \\pi \\times 10^4\\text{ km/h}$. At closest approach, $v_{\\text{rel}} = \\pi \\times 10^4\\text{ km/h}$ and separation is $R_2 - R_1 = 3 \\times 10^4\\text{ km}$, so $\\omega = \\frac{\\pi \\times 10^4}{3 \\times 10^4} = \\frac{\\pi}{3}\\text{ rad/h}$."
+  }
+]

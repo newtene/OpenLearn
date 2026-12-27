@@ -1,0 +1,158 @@
+[
+  {
+    "id": "vmr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the four-step method for variable mass systems, if the mass of the main body is decreasing and the ejected mass has velocity $\\vec{v}_r$ relative to the body, what is the direction of the thrust force $\\vec{F}_t$ acting on the main body?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Along $\\vec{v}_r$"
+      },
+      {
+        "id": "B",
+        "text": "Along $-\\vec{v}_r$"
+      },
+      {
+        "id": "C",
+        "text": "Perpendicular to $\\vec{v}_r$"
+      },
+      {
+        "id": "D",
+        "text": "Always in the direction of the body's velocity $\\vec{v}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "When mass is decreasing, the thrust force $\\vec{F}_t$ acts in the direction of $-\\vec{v}_r$ (opposite to the relative velocity of the ejected mass). When mass is increasing, $\\vec{F}_t$ acts along $\\vec{v}_r$."
+  },
+  {
+    "id": "vmr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A cart of initial mass $m_0$ loaded with sand is pulled along a frictionless horizontal floor by a constant force $F$. Sand leaks out through a hole in the bottom at a constant rate $\\mu\\text{ kg/s}$. What is the magnitude of the horizontal thrust force $F_t$ on the cart?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\mu v$"
+      },
+      {
+        "id": "B",
+        "text": "$F$"
+      },
+      {
+        "id": "C",
+        "text": "$0$"
+      },
+      {
+        "id": "D",
+        "text": "$\\mu g$"
+      }
+    ],
+    "answer": "C",
+    "solution": "When sand leaks through a hole in the bottom of the cart, it acquires the same horizontal velocity as the cart at that instant. Therefore, its horizontal relative velocity with respect to the cart is $v_r = 0$, giving $F_t = v_r\\frac{dm}{dt} = 0$."
+  },
+  {
+    "id": "vmr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A flat car of mass $m_0 = 4\\text{ kg}$ starts moving from rest to the right under a constant horizontal force $F = 12\\text{ N}$ on a frictionless track. Sand spills vertically onto the car from a stationary hopper at a constant rate $\\mu = 1\\text{ kg/s}$. What is the acceleration of the flat car at $t = 2\\text{ s}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{4}{3}\\text{ m/s}^2$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\text{ m/s}^2$"
+      },
+      {
+        "id": "C",
+        "text": "$3\\text{ m/s}^2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{8}{3}\\text{ m/s}^2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For a flat car collecting sand from a stationary hopper, the acceleration at time $t$ is given by $$a = \\frac{Fm_0}{(m_0 + \\mu t)^2}$$. Substituting $F = 12\\text{ N}$, $m_0 = 4\\text{ kg}$, $\\mu = 1\\text{ kg/s}$, and $t = 2\\text{ s}$ gives $$a = \\frac{12 \\times 4}{(4 + 1 \\times 2)^2} = \\frac{48}{36} = \\frac{4}{3}\\text{ m/s}^2$$."
+  },
+  {
+    "id": "vmr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A rocket of initial mass $m_0 = 1000\\text{ kg}$ ejects exhaust gases at a constant rate of $10\\text{ kg/s}$ with an exhaust speed $v_r = 2000\\text{ m/s}$ relative to the rocket. Taking $g = 10\\text{ m/s}^2$, what is the initial upward acceleration of the rocket at $t = 0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$20\\text{ m/s}^2$"
+      },
+      {
+        "id": "B",
+        "text": "$10\\text{ m/s}^2$"
+      },
+      {
+        "id": "C",
+        "text": "$30\\text{ m/s}^2$"
+      },
+      {
+        "id": "D",
+        "text": "$15\\text{ m/s}^2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The net upward acceleration of a rocket is $$\\frac{dv}{dt} = \\frac{v_r}{m}\\left(-\\frac{dm}{dt}\\right) - g$$. At $t = 0$, $m = m_0 = 1000\\text{ kg}$ and $-\\frac{dm}{dt} = 10\\text{ kg/s}$, so $$a = \\frac{2000}{1000}(10) - 10 = 20 - 10 = 10\\text{ m/s}^2$$."
+  },
+  {
+    "id": "vmr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A cart of initial mass $m_0$ (including sand) starts from rest at $t = 0$ and moves along a frictionless horizontal floor under a constant force $F$ in the direction of motion. Sand leaks out through a hole in the bottom at a constant rate $\\mu\\text{ kg/s}$. What is the velocity of the cart at time $t$ (while sand is still leaking)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{Ft}{m_0 - \\mu t}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{F}{\\mu}\\ln\\left(\\frac{m_0}{m_0 + \\mu t}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{F}{\\mu}\\ln\\left(\\frac{m_0}{m_0 - \\mu t}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{Ft}{m_0 + \\mu t}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since the leaking sand has $v_r = 0$, the thrust force is $F_t = 0$ and $F_{\\text{net}} = F$. With $m = m_0 - \\mu t$, Newton's second law gives $(m_0 - \\mu t)\\frac{dv}{dt} = F$. Integrating from $v = 0$ at $t = 0$ to $v$ at $t$ yields $$v = \\int_0^t \\frac{F\\,dt}{m_0 - \\mu t} = \\frac{F}{\\mu}\\ln\\left(\\frac{m_0}{m_0 - \\mu t}\\right)$$."
+  },
+  {
+    "id": "vmr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A rocket starts from rest ($u = 0$) in a uniform gravitational field $g$ and ejects exhaust gases at constant speed $v_r$ relative to the rocket. If its mass decreases from $m_0$ to $m$ in time $t$, which expression gives its upward velocity $v$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$v_r\\ln\\left(\\frac{m_0}{m}\\right) - gt$"
+      },
+      {
+        "id": "B",
+        "text": "$v_r\\ln\\left(\\frac{m}{m_0}\\right) - gt$"
+      },
+      {
+        "id": "C",
+        "text": "$v_r\\ln\\left(\\frac{m_0}{m}\\right) + gt$"
+      },
+      {
+        "id": "D",
+        "text": "$v_r\\left(\\frac{m_0 - m}{m}\\right) - gt$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Integrating the rocket equation $$\\frac{dv}{dt} = \\frac{v_r}{m}\\left(-\\frac{dm}{dt}\\right) - g$$ from $v = u$ at $t = 0, m = m_0$ to $v$ at $t, m$ gives $$v = u - gt + v_r\\ln\\left(\\frac{m_0}{m}\\right)$$. Setting $u = 0$ yields $$v = v_r\\ln\\left(\\frac{m_0}{m}\\right) - gt$$."
+  }
+]

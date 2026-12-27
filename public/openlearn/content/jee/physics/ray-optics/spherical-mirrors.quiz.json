@@ -1,0 +1,158 @@
+[
+  {
+    "id": "spm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Under the Cartesian sign convention, where is the origin taken and which direction is positive along the principal axis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Origin at the pole $P$; positive direction along the incident light"
+      },
+      {
+        "id": "B",
+        "text": "Origin at the center of curvature $C$; positive direction opposite to incident light"
+      },
+      {
+        "id": "C",
+        "text": "Origin at the focus $F$; positive direction always to the right"
+      },
+      {
+        "id": "D",
+        "text": "Origin at the pole $P$; positive direction always toward the object"
+      }
+    ],
+    "answer": "A",
+    "solution": "In the coordinate sign convention for spherical mirrors, the pole $P$ is taken as the origin $(0,0)$, the $x$-axis lies along the principal axis, and the positive direction is taken along the direction of the incident light."
+  },
+  {
+    "id": "spm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For a spherical mirror, if the lateral magnification is $m = +2$, what are the orientation and size of the image?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inverted and diminished"
+      },
+      {
+        "id": "B",
+        "text": "Erect and enlarged"
+      },
+      {
+        "id": "C",
+        "text": "Inverted and enlarged"
+      },
+      {
+        "id": "D",
+        "text": "Erect and diminished"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $m > 0$, the image and object are on the same side of the principal axis (erect). Since $|m| = 2 > 1$, the image is enlarged."
+  },
+  {
+    "id": "spm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An extended object is placed perpendicular to the principal axis of a concave mirror of radius of curvature $20\\text{ cm}$ at a distance of $15\\text{ cm}$ from the pole. What is the lateral magnification produced?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$+2$"
+      },
+      {
+        "id": "B",
+        "text": "$-0.5$"
+      },
+      {
+        "id": "C",
+        "text": "$-2$"
+      },
+      {
+        "id": "D",
+        "text": "$+0.5$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For a concave mirror, $f = \\frac{R}{2} = -10\\text{ cm}$ and $u = -15\\text{ cm}$. Using $m = \\frac{f}{f - u}$, we get $m = \\frac{-10}{-10 - (-15)} = \\frac{-10}{5} = -2$."
+  },
+  {
+    "id": "spm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the graphical determination of the focal length $f$ of a concave mirror using real images, what is the slope and intersection point of a $45^\\circ$ line from the origin on the $\\frac{1}{v}$ versus $\\frac{1}{u}$ graph?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Slope $+1$, intersecting at $(2f, 2f)$"
+      },
+      {
+        "id": "B",
+        "text": "Slope $-1$, intersecting at $\\left(\\frac{1}{2f}, \\frac{1}{2f}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "Slope $-1$, intersecting at $\\left(\\frac{1}{f}, \\frac{1}{f}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "Slope $+1$, intersecting at $\\left(\\frac{1}{2f}, \\frac{1}{2f}\\right)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "From $\\frac{1}{v} = -\\frac{1}{u} + \\frac{1}{f}$, the graph is a straight line with slope $-1$ and intercepts $\\frac{1}{f}$. A $45^\\circ$ line from the origin ($\\frac{1}{v} = \\frac{1}{u}$) intersects it at $C\\left(\\frac{1}{2f}, \\frac{1}{2f}\\right)$."
+  },
+  {
+    "id": "spm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An image of a candle on a screen is double its size. When the candle is shifted by $5\\text{ cm}$, the image on the screen becomes triple its size. What are the nature and radius of curvature of the mirror?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Concave mirror with radius of curvature $30\\text{ cm}$"
+      },
+      {
+        "id": "B",
+        "text": "Convex mirror with radius of curvature $60\\text{ cm}$"
+      },
+      {
+        "id": "C",
+        "text": "Concave mirror with radius of curvature $60\\text{ cm}$"
+      },
+      {
+        "id": "D",
+        "text": "Concave mirror with radius of curvature $45\\text{ cm}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since the image is formed on a screen, it is real, which requires a concave mirror. Using $m = \\frac{f}{f - u}$, initially $-2 = \\frac{f}{f - u} \\implies u = 1.5f$. To increase the real image size, the object moves closer so its coordinate becomes $u + 5$: $-3 = \\frac{f}{f - (u + 5)} \\implies 3u + 15 = 4f$. Substituting $u = 1.5f$ gives $4.5f + 15 = 4f \\implies f = -30\\text{ cm}$, so $R = 2f = -60\\text{ cm}$ (radius of curvature $60\\text{ cm}$)."
+  },
+  {
+    "id": "spm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A point object on the principal axis is $30\\text{ cm}$ in front of a concave mirror ($f = 20\\text{ cm}$). The object moves at $15\\text{ m/s}$ at $53^\\circ$ above the principal axis toward the mirror, while the mirror moves toward the object at $2\\text{ m/s}$. What is the velocity of the image relative to the ground?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(-44\\hat{i} - 24\\hat{j})\\text{ m/s}$"
+      },
+      {
+        "id": "B",
+        "text": "$(-46\\hat{i} - 24\\hat{j})\\text{ m/s}$"
+      },
+      {
+        "id": "C",
+        "text": "$(-42\\hat{i} + 24\\hat{j})\\text{ m/s}$"
+      },
+      {
+        "id": "D",
+        "text": "$(-46\\hat{i} + 24\\hat{j})\\text{ m/s}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Taking $+x$ along incident light (to the right): $\\vec{v}_O = (9\\hat{i} + 12\\hat{j})\\text{ m/s}$ and $\\vec{v}_M = -2\\hat{i}\\text{ m/s}$, so $\\vec{v}_{O/M} = (11\\hat{i} + 12\\hat{j})\\text{ m/s}$. Here $m = \\frac{-20}{-20 - (-30)} = -2$. Thus $(\\vec{v}_{I/M})_\\parallel = -m^2 (11\\hat{i}) = -44\\hat{i}\\text{ m/s}$ and $(\\vec{v}_{I/M})_\\perp = m(12\\hat{j}) = -24\\hat{j}\\text{ m/s}$. Adding $\\vec{v}_M = -2\\hat{i}\\text{ m/s}$ gives $\\vec{v}_I = (-46\\hat{i} - 24\\hat{j})\\text{ m/s}$."
+  }
+]

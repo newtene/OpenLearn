@@ -1,0 +1,158 @@
+[
+  {
+    "id": "drg-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to the chapter 'Chemistry in Everyday Life', what are medicines or drugs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chemical substances helping a human body or an animal either for treatment or diagnosis of diseases"
+      },
+      {
+        "id": "B",
+        "text": "Only natural plant extracts used strictly for curing human infections"
+      },
+      {
+        "id": "C",
+        "text": "Chemical substances used exclusively to relieve pain without affecting diagnosis"
+      },
+      {
+        "id": "D",
+        "text": "Any chemical compound that destroys all living cells in a biological system"
+      }
+    ],
+    "answer": "A",
+    "solution": "Medicines or drugs are defined as chemical substances helping a human body or an animal either for the treatment or diagnosis of diseases."
+  },
+  {
+    "id": "drg-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is meant by the 'therapeutic effect' of a drug?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Any unintended side effect observed after taking a chemical substance"
+      },
+      {
+        "id": "B",
+        "text": "The desirable or beneficial effect of a drug, such as treatment of symptoms and cure of a disease, on a living body"
+      },
+      {
+        "id": "C",
+        "text": "The chemical breakdown of a drug inside the stomach"
+      },
+      {
+        "id": "D",
+        "text": "The use of a chemical solely to diagnose a disease without treating it"
+      }
+    ],
+    "answer": "B",
+    "solution": "A therapeutic effect is the desirable or beneficial effect of a drug on a living body, such as the treatment of symptoms and the cure of a disease."
+  },
+  {
+    "id": "drg-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which condition must be satisfied for a disease treatment to be classified as chemotherapy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The chemical compound must be administered only in gaseous form"
+      },
+      {
+        "id": "B",
+        "text": "The chemical compound must destroy the microorganism without attacking the tissue of the human body"
+      },
+      {
+        "id": "C",
+        "text": "The chemical compound must act only as a diagnostic marker without killing any microbes"
+      },
+      {
+        "id": "D",
+        "text": "The chemical compound must destroy both microorganisms and surrounding human tissue equally"
+      }
+    ],
+    "answer": "B",
+    "solution": "Chemotherapy is defined as the treatment of disease by a chemical compound that destroys the microorganism without attacking the tissue of the human body."
+  },
+  {
+    "id": "drg-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A compound $P$ is used in veterinary medicine to diagnose a disease in cattle. Based on the chapter definition, how is compound $P$ classified?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is not a drug because it is used on animals rather than humans"
+      },
+      {
+        "id": "B",
+        "text": "It is not a drug because it is used for diagnosis rather than treatment"
+      },
+      {
+        "id": "C",
+        "text": "It is a medicine or drug because it helps an animal for the diagnosis of a disease"
+      },
+      {
+        "id": "D",
+        "text": "It is a chemotherapeutic agent because it diagnoses disease without attacking tissue"
+      }
+    ],
+    "answer": "C",
+    "solution": "The definition of medicines or drugs explicitly covers chemical substances helping a human body or an animal either for treatment or diagnosis of diseases."
+  },
+  {
+    "id": "drg-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Consider the following statements:\nI. All chemotherapeutic agents are used in chemotherapy.\nII. A chemical that destroys bacteria but also severely damages human body tissue is an ideal chemotherapeutic agent.\nIII. A therapeutic effect includes both the treatment of symptoms and the cure of a disease.\nWhich of these statements are correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "I and II only"
+      },
+      {
+        "id": "B",
+        "text": "I and III only"
+      },
+      {
+        "id": "C",
+        "text": "II and III only"
+      },
+      {
+        "id": "D",
+        "text": "I, II, and III"
+      }
+    ],
+    "answer": "B",
+    "solution": "Statement I is correct because chemotherapeutic agents are the compounds used in chemotherapy. Statement II is incorrect because chemotherapy requires destroying microorganisms without attacking human body tissue. Statement III is correct by the definition of therapeutic effect."
+  },
+  {
+    "id": "drg-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A newly tested chemical compound $Z$ kills a pathogenic bacterium in a petri dish, but when applied to human tissue it destroys the tissue at the same rate. Another compound $W$ relieves a patient's fever and cures the bacterial infection without harming human tissue. Which statement is most accurate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Compound $Z$ is a chemotherapeutic agent, while compound $W$ shows no therapeutic effect"
+      },
+      {
+        "id": "B",
+        "text": "Both $Z$ and $W$ are chemotherapeutic agents because both kill bacteria"
+      },
+      {
+        "id": "C",
+        "text": "Compound $W$ acts as a chemotherapeutic agent and produces a therapeutic effect, whereas $Z$ fails the requirement of sparing human tissue"
+      },
+      {
+        "id": "D",
+        "text": "Neither $Z$ nor $W$ can be called a medicine because neither is used for diagnosis"
+      }
+    ],
+    "answer": "C",
+    "solution": "Compound $W$ destroys the microorganism without attacking human tissue (chemotherapy / chemotherapeutic agent) and produces desirable effects relieving fever (treatment of symptoms) and curing the infection (therapeutic effect). Compound $Z$ attacks human tissue, so it does not satisfy the definition of chemotherapy."
+  }
+]

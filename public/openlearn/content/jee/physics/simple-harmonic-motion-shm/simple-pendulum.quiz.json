@@ -1,0 +1,158 @@
+[
+  {
+    "id": "smp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A solid iron bob of a simple pendulum is replaced by a solid aluminium bob of the exact same radius. How does the time period of small oscillations change?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It decreases because aluminium is lighter"
+      },
+      {
+        "id": "B",
+        "text": "It increases because aluminium has lower density"
+      },
+      {
+        "id": "C",
+        "text": "It remains unchanged"
+      },
+      {
+        "id": "D",
+        "text": "It becomes zero"
+      }
+    ],
+    "answer": "C",
+    "solution": "The time period of a simple pendulum is $T = 2\\pi\\sqrt{\\frac{l}{g}}$, which is independent of the mass of the bob. Because the radius (and therefore the position of the centre of mass and effective length $l$) is unchanged, the time period remains unchanged."
+  },
+  {
+    "id": "smp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the approximate length of a second's pendulum on the surface of the Moon, given $g_{\\text{Moon}} = \\frac{g_{\\text{Earth}}}{6}$ and the length of a second's pendulum on Earth is $1\\text{ m}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6\\text{ m}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sqrt{6}\\text{ m}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{\\sqrt{6}}\\text{ m}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{6}\\text{ m}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "For a second's pendulum, $T = 2\\text{ s} = 2\\pi\\sqrt{\\frac{l}{g}}$, so $l = \\frac{g}{\\pi^2}$. On Earth, $l_E = \\frac{g_E}{\\pi^2} \\approx 1\\text{ m}$. On the Moon, $l_M = \\frac{g_E / 6}{\\pi^2} = \\frac{l_E}{6} \\approx \\frac{1}{6}\\text{ m}$."
+  },
+  {
+    "id": "smp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If the length of a simple pendulum is increased by $21\\%$, what is the percentage increase in its time period?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10\\%$"
+      },
+      {
+        "id": "B",
+        "text": "$10.5\\%$"
+      },
+      {
+        "id": "C",
+        "text": "$21\\%$"
+      },
+      {
+        "id": "D",
+        "text": "$42\\%$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Since $l_2 = 1.21\\,l_1$, we have $\\frac{T_2}{T_1} = \\sqrt{\\frac{l_2}{l_1}} = \\sqrt{1.21} = 1.1$. Thus, the percentage increase is $\\frac{T_2 - T_1}{T_1} \\times 100 = (1.1 - 1) \\times 100 = 10\\%$."
+  },
+  {
+    "id": "smp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A simple pendulum is suspended from the ceiling of a truck accelerating forward with horizontal acceleration $a$. What is its time period of small oscillations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\pi\\sqrt{\\frac{l}{g + a}}$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\pi\\sqrt{\\frac{l}{g - a}}$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\pi\\sqrt{\\frac{l}{\\sqrt{g^2 + a^2}}}$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\pi\\sqrt{\\frac{l}{g}}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In the truck's non-inertial frame, a horizontal backward pseudo-acceleration $a$ acts perpendicular to vertical gravity $g$. The effective gravity is $g_{\\text{eff}} = \\sqrt{g^2 + a^2}$, giving $T = 2\\pi\\sqrt{\\frac{l}{\\sqrt{g^2 + a^2}}}$."
+  },
+  {
+    "id": "smp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A simple pendulum is suspended in a lift at rest and has time period $T$. With what upward acceleration must the lift move so that its time period becomes $\\frac{T}{3}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2g$"
+      },
+      {
+        "id": "B",
+        "text": "$3g$"
+      },
+      {
+        "id": "C",
+        "text": "$8g$"
+      },
+      {
+        "id": "D",
+        "text": "$9g$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For an upward-accelerating lift, $T' = 2\\pi\\sqrt{\\frac{l}{g + a}}$. Dividing $T = 2\\pi\\sqrt{\\frac{l}{g}}$ by $T' = \\frac{T}{3}$ gives $3 = \\sqrt{\\frac{g + a}{g}} \\implies 9g = g + a \\implies a = 8g$."
+  },
+  {
+    "id": "smp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the maximum possible time period of a simple pendulum of infinite length ($l \\to \\infty$) near Earth's surface (radius $R_e$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\infty$"
+      },
+      {
+        "id": "B",
+        "text": "$84.6\\text{ minutes}$"
+      },
+      {
+        "id": "C",
+        "text": "$42.3\\text{ minutes}$"
+      },
+      {
+        "id": "D",
+        "text": "$24\\text{ hours}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For a pendulum of length $l$ comparable to Earth's radius $R_e$, $T = 2\\pi\\sqrt{\\frac{R_e}{g(1 + R_e/l)}}$. As $l \\to \\infty$, $\\frac{R_e}{l} \\to 0$, giving $T_{\\max} = 2\\pi\\sqrt{\\frac{R_e}{g}} = 84.6\\text{ minutes}$."
+  }
+]

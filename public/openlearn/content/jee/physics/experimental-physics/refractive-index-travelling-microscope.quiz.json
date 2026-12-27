@@ -1,0 +1,158 @@
+[
+  {
+    "id": "trm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the travelling microscope experiment to find the refractive index of a glass slab, why is fine lycopodium powder sprinkled on the top surface of the slab?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To polish the glass surface and prevent internal reflection"
+      },
+      {
+        "id": "B",
+        "text": "To provide visible particles at the top surface of the slab for measuring reading $r_3$"
+      },
+      {
+        "id": "C",
+        "text": "To increase the apparent shift of the cross mark"
+      },
+      {
+        "id": "D",
+        "text": "To eliminate the zero error of the Vernier scale"
+      }
+    ],
+    "answer": "B",
+    "solution": "The powder particles sit on the top surface of the glass slab, giving a sharp target to focus on so the top-surface reading $r_3$ can be recorded."
+  },
+  {
+    "id": "trm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $r_1$, $r_2$, and $r_3$ are the travelling microscope readings when focused on the cross mark on paper, the apparent image through the glass slab, and the lycopodium powder on top of the slab respectively, which expression gives the refractive index $\\mu$ of the glass slab?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\mu = \\frac{r_3 - r_2}{r_3 - r_1}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\mu = \\frac{r_2 - r_1}{r_3 - r_2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\mu = \\frac{r_3 - r_1}{r_3 - r_2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\mu = \\frac{r_3 - r_1}{r_2 - r_1}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Real depth is the thickness of the slab $r_3 - r_1$, and apparent depth is $r_3 - r_2$. Since $\\mu = \\frac{\\text{Real depth}}{\\text{Apparent depth}}$, we get $\\mu = \\frac{r_3 - r_1}{r_3 - r_2}$."
+  },
+  {
+    "id": "trm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A travelling microscope has $20$ Vernier scale divisions coinciding with $19$ main scale divisions. If $1\\text{ M.S.D.} = 0.05\\text{ cm}$, what is the least count of the microscope?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.001\\text{ cm}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.0025\\text{ cm}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.005\\text{ cm}$"
+      },
+      {
+        "id": "D",
+        "text": "$0.025\\text{ cm}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Here $N = 20$ and $1\\text{ M.S.D.} = 0.05\\text{ cm}$. Therefore, $\\text{L.C.} = \\frac{1\\text{ M.S.D.}}{N} = \\frac{0.05\\text{ cm}}{20} = 0.0025\\text{ cm}$."
+  },
+  {
+    "id": "trm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a travelling microscope experiment, the readings are $r_1 = 2.40\\text{ cm}$, $r_2 = 4.00\\text{ cm}$, and $r_3 = 7.20\\text{ cm}$. What is the refractive index of the glass slab?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.33$"
+      },
+      {
+        "id": "B",
+        "text": "$1.50$"
+      },
+      {
+        "id": "C",
+        "text": "$1.60$"
+      },
+      {
+        "id": "D",
+        "text": "$1.80$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Real depth $= r_3 - r_1 = 7.20 - 2.40 = 4.80\\text{ cm}$. Apparent depth $= r_3 - r_2 = 7.20 - 4.00 = 3.20\\text{ cm}$. Thus $\\mu = \\frac{4.80}{3.20} = 1.50$."
+  },
+  {
+    "id": "trm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A travelling microscope with $\\text{L.C.} = 0.001\\text{ cm}$ records $\\text{M.S.R.} = 2.00\\text{ cm}$ with the $10\\text{th}$ Vernier division coinciding for the cross mark on paper ($r_1$), $\\text{M.S.R.} = 3.00\\text{ cm}$ with the $10\\text{th}$ division coinciding for the apparent image ($r_2$), and $\\text{M.S.R.} = 5.00\\text{ cm}$ with the $10\\text{th}$ division coinciding for the lycopodium powder ($r_3$). What is the refractive index of the slab?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.40$"
+      },
+      {
+        "id": "B",
+        "text": "$1.50$"
+      },
+      {
+        "id": "C",
+        "text": "$1.67$"
+      },
+      {
+        "id": "D",
+        "text": "$2.00$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Computing each reading: $r_1 = 2.00 + 10(0.001) = 2.010\\text{ cm}$, $r_2 = 3.00 + 10(0.001) = 3.010\\text{ cm}$, and $r_3 = 5.00 + 10(0.001) = 5.010\\text{ cm}$. Real depth $= 5.010 - 2.010 = 3.000\\text{ cm}$ and apparent depth $= 5.010 - 3.010 = 2.000\\text{ cm}$. Hence $\\mu = \\frac{3.000}{2.000} = 1.50$."
+  },
+  {
+    "id": "trm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A travelling microscope has a least count of $0.001\\text{ cm}$. If $r_1 = 1.500\\text{ cm}$ and $r_3 = 4.500\\text{ cm}$, what is the real depth of the glass slab including its maximum absolute error?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3.000 \\pm 0.000\\text{ cm}$"
+      },
+      {
+        "id": "B",
+        "text": "$3.000 \\pm 0.001\\text{ cm}$"
+      },
+      {
+        "id": "C",
+        "text": "$3.000 \\pm 0.002\\text{ cm}$"
+      },
+      {
+        "id": "D",
+        "text": "$3.000 \\pm 0.005\\text{ cm}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The real depth is $r_3 - r_1 = 4.500 - 1.500 = 3.000\\text{ cm}$. Since each reading has an absolute error equal to the least count ($0.001\\text{ cm}$), the maximum error in the subtraction $r_3 - r_1$ is the sum of the individual errors: $0.001 + 0.001 = 0.002\\text{ cm}$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "itc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For which type of body is the Perpendicular Axis Theorem ($I_z = I_x + I_y$) valid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only three-dimensional symmetric bodies such as spheres and cylinders"
+      },
+      {
+        "id": "B",
+        "text": "Only planar (two-dimensional) laminar bodies"
+      },
+      {
+        "id": "C",
+        "text": "Any rigid body, provided the axes intersect at the center of mass"
+      },
+      {
+        "id": "D",
+        "text": "Only bodies with uniform mass density"
+      }
+    ],
+    "answer": "B",
+    "solution": "The Perpendicular Axis Theorem ($I_z = I_x + I_y$) applies strictly to planar (two-dimensional) laminar bodies. The intersection point of the three mutually perpendicular axes does not need to be the center of mass."
+  },
+  {
+    "id": "itc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the moment of inertia of a uniform circular ring of mass $M$ and radius $R$ about any diameter?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$MR^2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{4}MR^2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{2}MR^2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{3}{2}MR^2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "About the central axis perpendicular to the ring, $I_z = MR^2$. By symmetry, two perpendicular diameters have equal moments of inertia $I_x = I_y = I$. Using the Perpendicular Axis Theorem, $I_x + I_y = I_z \\implies 2I = MR^2 \\implies I = \\frac{1}{2}MR^2$."
+  },
+  {
+    "id": "itc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two uniform identical rods, each of mass $M$ and length $L$, are joined perpendicularly at their centers to form a cross. What is the moment of inertia of the cross about an angle bisector lying in the plane of the cross?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{ML^2}{6}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{ML^2}{12}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{ML^2}{24}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{ML^2}{3}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "About the axis perpendicular to the plane of the cross through its center, each rod contributes $\\frac{ML^2}{12}$, so $I_z = \\frac{ML^2}{6}$. By symmetry, the two perpendicular in-plane bisectors have equal moments of inertia $I$. By the Perpendicular Axis Theorem, $2I = \\frac{ML^2}{6} \\implies I = \\frac{ML^2}{12}$."
+  },
+  {
+    "id": "itc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A uniform square plate has mass $m$ and side $a$. What is the ratio of its moment of inertia about an axis perpendicular to the plate through its center of mass to its moment of inertia about a diagonal in the plane of the plate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1 : 1$"
+      },
+      {
+        "id": "B",
+        "text": "$2 : 1$"
+      },
+      {
+        "id": "C",
+        "text": "$1 : 2$"
+      },
+      {
+        "id": "D",
+        "text": "$4 : 1$"
+      }
+    ],
+    "answer": "B",
+    "solution": "About the central perpendicular axis through the CM, $I_{\\perp} = \\frac{ma^2}{6}$. Any in-plane axis through the CM (including a diagonal) has $I_{\\text{diagonal}} = \\frac{ma^2}{12}$ by the Perpendicular Axis Theorem ($2I_{\\text{diagonal}} = I_{\\perp}$). Therefore, the ratio $I_{\\perp} : I_{\\text{diagonal}}$ is $2 : 1$."
+  },
+  {
+    "id": "itc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A uniform right-angled isosceles triangular plate of mass $M$ has two equal sides of length $a$. What is its moment of inertia about an axis $CC'$ lying in the plane of the plate, parallel to the hypotenuse $AA'$, and passing through the center of mass of the triangle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{Ma^2}{12}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{Ma^2}{18}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{Ma^2}{36}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{Ma^2}{6}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Completing the triangle into a square of mass $2M$ and side $a$ gives $I_{AA'} = \\frac{1}{2}\\left(\\frac{(2M)a^2}{12}\\right) = \\frac{Ma^2}{12}$. The COM lies at a perpendicular distance $d = \\frac{a}{3\\sqrt{2}}$ from $AA'$. By the Parallel Axis Theorem, $I_{CC'} = I_{AA'} - Md^2 = \\frac{Ma^2}{12} - M\\left(\\frac{a^2}{18}\\right) = \\frac{Ma^2}{36}$."
+  },
+  {
+    "id": "itc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A spherical cavity of radius $R/2$ is cut from a uniform solid sphere of radius $R$ such that the cavity touches the outer surface. If the mass of the remaining part is $M$, what is the moment of inertia of the remaining body about an axis passing through the center $O$ of the original sphere (perpendicular to the line joining the centers)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{57}{140}MR^2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{16}{35}MR^2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{20}MR^2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{57}{160}MR^2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The density is $\\rho = \\frac{M}{\\frac{4}{3}\\pi R^3(1 - 1/8)} = \\frac{6M}{7\\pi R^3}$. Thus $M_{\\text{complete}} = \\frac{8}{7}M$ and $M_{\\text{removed}} = \\frac{1}{7}M$. About $O$, $I_{\\text{complete}} = \\frac{2}{5}\\left(\\frac{8}{7}M\\right)R^2 = \\frac{16}{35}MR^2$. For the cavity at distance $d = R/2$ from $O$, $I_{\\text{removed}} = \\frac{2}{5}\\left(\\frac{1}{7}M\\right)\\left(\\frac{R}{2}\\right)^2 + \\left(\\frac{1}{7}M\\right)\\left(\\frac{R}{2}\\right)^2 = \\frac{1}{20}MR^2$. Hence $I_{\\text{net}} = \\frac{16}{35}MR^2 - \\frac{1}{20}MR^2 = \\frac{57}{140}MR^2$."
+  }
+]

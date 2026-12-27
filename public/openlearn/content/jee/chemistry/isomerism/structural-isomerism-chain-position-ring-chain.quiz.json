@@ -1,0 +1,158 @@
+[
+  {
+    "id": "str-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which pair of compounds represents **chain isomers**?",
+    "options": [
+      {
+        "id": "A",
+        "text": "But-1-ene and but-2-ene"
+      },
+      {
+        "id": "B",
+        "text": "1-Butanol and 2-methyl-1-propanol"
+      },
+      {
+        "id": "C",
+        "text": "1-Chlorobutane and 2-chlorobutane"
+      },
+      {
+        "id": "D",
+        "text": "Propene and cyclopropane"
+      }
+    ],
+    "answer": "B",
+    "solution": "1-Butanol (4-carbon main chain) and 2-methyl-1-propanol (3-carbon main chain) share the same molecular formula ($\\text{C}_4\\text{H}_{10}\\text{O}$), same functional group ($-\\text{OH}$), and same locant position (C-1), differing only in their carbon chain."
+  },
+  {
+    "id": "str-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Propene ($\\text{CH}_3\\text{–CH=CH}_2$) and cyclopropane ($\\text{C}_3\\text{H}_6$) are examples of which type of structural isomerism?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chain isomerism"
+      },
+      {
+        "id": "B",
+        "text": "Position isomerism"
+      },
+      {
+        "id": "C",
+        "text": "Ring-chain isomerism"
+      },
+      {
+        "id": "D",
+        "text": "Metamerism"
+      }
+    ],
+    "answer": "C",
+    "solution": "Propene is an open-chain compound and cyclopropane is a closed-chain (ring) compound with the same molecular formula ($\\text{C}_3\\text{H}_6$), so they are ring-chain isomers."
+  },
+  {
+    "id": "str-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How many total structural isomers are possible for the molecular formula $\\text{C}_6\\text{H}_{14}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "3"
+      },
+      {
+        "id": "B",
+        "text": "4"
+      },
+      {
+        "id": "C",
+        "text": "5"
+      },
+      {
+        "id": "D",
+        "text": "6"
+      }
+    ],
+    "answer": "C",
+    "solution": "The 5 structural isomers of $\\text{C}_6\\text{H}_{14}$ are hexane, 2-methylpentane, 3-methylpentane, 2,3-dimethylbutane, and 2,2-dimethylbutane."
+  },
+  {
+    "id": "str-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the structural isomers of $\\text{C}_6\\text{H}_{14}$, what is the relationship between **2,3-dimethylbutane** and **2,2-dimethylbutane**?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chain isomers"
+      },
+      {
+        "id": "B",
+        "text": "Position isomers"
+      },
+      {
+        "id": "C",
+        "text": "Ring-chain isomers"
+      },
+      {
+        "id": "D",
+        "text": "Functional isomers"
+      }
+    ],
+    "answer": "B",
+    "solution": "Both 2,3-dimethylbutane and 2,2-dimethylbutane have the same 4-carbon parent chain (butane) and differ only in the locant positions of the two methyl substituents, making them position isomers."
+  },
+  {
+    "id": "str-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What are the minimum numbers of carbon atoms required for **chain isomerism** and **position isomerism** in **alkynes**, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4, 4$"
+      },
+      {
+        "id": "B",
+        "text": "$4, 5$"
+      },
+      {
+        "id": "C",
+        "text": "$5, 4$"
+      },
+      {
+        "id": "D",
+        "text": "$5, 5$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Alkynes require a minimum of 5 carbons for chain isomerism (pent-1-yne vs. 3-methylbut-1-yne) and 4 carbons for position isomerism (but-1-yne vs. but-2-yne)."
+  },
+  {
+    "id": "str-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which condition distinguishes **metamerism** from **tautomerism** in structural isomerism?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Metamerism involves different alkyl groups around a polyvalent functional group, whereas tautomerism involves dynamic equilibrium via atom migration (usually H)."
+      },
+      {
+        "id": "B",
+        "text": "Metamerism requires an open-chain and closed-chain pair, whereas tautomerism requires different parent chain lengths."
+      },
+      {
+        "id": "C",
+        "text": "Metamerism ignores functional groups completely, whereas tautomerism requires identical alkyl groups."
+      },
+      {
+        "id": "D",
+        "text": "Metamerism occurs only in alkanes, whereas tautomerism occurs only in alkenes."
+      }
+    ],
+    "answer": "A",
+    "solution": "Metamerism arises from different alkyl groups attached on either side of a polyvalent functional group, while tautomerism arises from the rapid oscillation of an atom (usually hydrogen) between two polyvalent atoms in dynamic equilibrium."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "adr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the domain of the function $f(x) = \\frac{1}{\\log(2 - x)} + \\sqrt{x + 1}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[-1, 2)$"
+      },
+      {
+        "id": "B",
+        "text": "$[-1, 1) \\cup (1, 2)$"
+      },
+      {
+        "id": "C",
+        "text": "$(-1, 1) \\cup (1, 2)$"
+      },
+      {
+        "id": "D",
+        "text": "$[-1, 1) \\cup (1, 2]$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $\\sqrt{x + 1}$ to be real, $x + 1 \\ge 0 \\implies x \\ge -1$. For $\\frac{1}{\\log(2 - x)}$ to be defined, $2 - x > 0 \\implies x < 2$ and $\\log(2 - x) \\neq 0 \\implies 2 - x \\neq 1 \\implies x \\neq 1$. Intersecting $[-1, \\infty)$ with $(-\\infty, 1) \\cup (1, 2)$ gives $[-1, 1) \\cup (1, 2)$."
+  },
+  {
+    "id": "adr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "The range of $f(x) = \\frac{1}{8 - 3\\sin x}$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\left[\\frac{1}{11}, \\frac{1}{5}\\right]$"
+      },
+      {
+        "id": "B",
+        "text": "$\\left[-\\frac{1}{5}, \\frac{1}{11}\\right]$"
+      },
+      {
+        "id": "C",
+        "text": "$\\left(\\frac{1}{11}, \\frac{1}{5}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\left(-\\infty, \\frac{1}{11}\\right] \\cup \\left[\\frac{1}{5}, \\infty\\right)$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Since $-1 \\le \\sin x \\le 1$, we have $-3 \\le -3\\sin x \\le 3$, so $5 \\le 8 - 3\\sin x \\le 11$. Because the denominator is always positive, taking reciprocals reverses the inequalities to give $\\frac{1}{11} \\le \\frac{1}{8 - 3\\sin x} \\le \\frac{1}{5}$."
+  },
+  {
+    "id": "adr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The domain of definition of the function $f(x) = \\frac{3}{4 - x^2} + \\log_{10}(x^3 - x)$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(1, 2)$"
+      },
+      {
+        "id": "B",
+        "text": "$(-1, 0) \\cup (1, 2)$"
+      },
+      {
+        "id": "C",
+        "text": "$(1, 2) \\cup (2, \\infty)$"
+      },
+      {
+        "id": "D",
+        "text": "$(-1, 0) \\cup (1, 2) \\cup (2, \\infty)$"
+      }
+    ],
+    "answer": "D",
+    "solution": "From the denominator, $4 - x^2 \\neq 0 \\implies x \\neq \\pm 2$. From the logarithm, $x^3 - x = x(x - 1)(x + 1) > 0 \\implies x \\in (-1, 0) \\cup (1, \\infty)$. Removing $x = 2$ from this set gives $(-1, 0) \\cup (1, 2) \\cup (2, \\infty)$."
+  },
+  {
+    "id": "adr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The range of $f(x) = \\frac{x^2 + x + 1}{x^2 + x - 1}$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\left(-\\infty, -\\frac{3}{5}\\right] \\cup [1, \\infty)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\left(-\\infty, -\\frac{3}{5}\\right] \\cup (1, \\infty)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\left[-\\frac{3}{5}, 1\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\mathbb{R} - \\{1\\}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The numerator and denominator share no common factor. Cross-multiplying $y = \\frac{x^2 + x + 1}{x^2 + x - 1}$ gives $(y - 1)x^2 + (y - 1)x - (y + 1) = 0$. For $y = 1$, we get $-2 = 0$ (impossible). For $y \\neq 1$, $D = (y - 1)^2 + 4(y - 1)(y + 1) = (y - 1)(5y + 3) \\ge 0 \\implies y \\le -\\frac{3}{5}$ or $y \\ge 1$. Excluding $y = 1$ gives $\\left(-\\infty, -\\frac{3}{5}\\right] \\cup (1, \\infty)$."
+  },
+  {
+    "id": "adr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The number of integers in the range of the function $f(x) = \\frac{x^3 + 2x^2 + 3x + 2}{x^3 + 2x^2 + 2x + 1}$ for $x \\in \\mathbb{R} - \\{0\\}$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$2$"
+      },
+      {
+        "id": "D",
+        "text": "$3$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Factoring numerator and denominator gives $f(x) = \\frac{(x^2 + x + 2)(x + 1)}{(x^2 + x + 1)(x + 1)} = \\frac{x^2 + x + 2}{x^2 + x + 1}$ for $x \\in \\mathbb{R} - \\{0, -1\\}$. Cross-multiplying yields $(y - 1)x^2 + (y - 1)x + (y - 2) = 0$. Setting $D \\ge 0$ (with $y \\neq 1$) gives $(y - 1)(7 - 3y) \\ge 0 \\implies 1 < y \\le \\frac{7}{3}$. However, $y = 2$ occurs only when $x(x + 1) = 0 \\implies x = 0, -1$, both of which are excluded from the domain. Thus the range is $\\left(1, \\frac{7}{3}\\right] - \\{2\\}$, which contains $0$ integers."
+  },
+  {
+    "id": "adr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $f(x) = \\frac{1}{x^2 + 1}$ and $g(x) = \\sin\\pi x + 8\\left\\{\\frac{x}{2}\\right\\}$, where $\\{\\cdot\\}$ denotes the fractional part function. What is the range of $f(g(x))$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\left[\\frac{1}{65}, 1\\right]$"
+      },
+      {
+        "id": "B",
+        "text": "$\\left(\\frac{1}{65}, 1\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\left(\\frac{1}{65}, 1\\right]$"
+      },
+      {
+        "id": "D",
+        "text": "$\\left[\\frac{1}{64}, 1\\right]$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since $g(x)$ has period $2$, we examine $0 \\le x < 2$, where $g(x) = \\sin\\pi x + 4x$. Its derivative is $g'(x) = \\pi\\cos\\pi x + 4 > 0$ everywhere, so $g$ is strictly increasing on $[0, 2)$ with $g(0) = 0$ and $g(2^-) = 8$. Hence $g(x) \\in [0, 8)$. Feeding $[0, 8)$ into $f(u) = \\frac{1}{u^2 + 1}$ yields $\\left(\\frac{1}{1 + 64}, 1\\right] = \\left(\\frac{1}{65}, 1\\right]$."
+  }
+]

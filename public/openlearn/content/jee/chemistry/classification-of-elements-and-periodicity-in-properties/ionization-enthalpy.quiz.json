@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ion-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement correctly defines the second ionization enthalpy ($\\text{IE}_2$) of an element $M$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The energy required to remove an electron from a unipositive gaseous ion $M^+(g)$"
+      },
+      {
+        "id": "B",
+        "text": "The energy required to remove two electrons simultaneously from $M(g)$"
+      },
+      {
+        "id": "C",
+        "text": "The energy released when $M^+(g)$ gains an electron"
+      },
+      {
+        "id": "D",
+        "text": "The energy required to remove an electron from a solid atom $M(s)$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Second ionization enthalpy ($\\text{IE}_2$) is defined as the minimum energy required to remove the most loosely bound electron from an isolated unipositive gaseous ion: $M^+(g) + E_2 \\rightarrow M^{2+}(g) + e^-$."
+  },
+  {
+    "id": "ion-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Among the elements with the following electronic configurations, which one has the highest first ionization enthalpy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[\\text{Ne}] 3s^2 3p^1$"
+      },
+      {
+        "id": "B",
+        "text": "$[\\text{Ne}] 3s^2 3p^2$"
+      },
+      {
+        "id": "C",
+        "text": "$[\\text{Ne}] 3s^2 3p^3$"
+      },
+      {
+        "id": "D",
+        "text": "$[\\text{Ar}] 3d^{10} 4s^2 4p^3$"
+      }
+    ],
+    "answer": "C",
+    "solution": "$[\\text{Ne}] 3s^2 3p^3$ (phosphorus) has a stable half-filled $3p^3$ subshell and a smaller atomic size (shell $n=3$) than $[\\text{Ar}] 3d^{10} 4s^2 4p^3$ (arsenic, $n=4$). Therefore, it has the highest $\\text{IE}_1$."
+  },
+  {
+    "id": "ion-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the correct order of first ionization enthalpy ($\\text{IE}_1$) for $\\text{Na}, \\text{Mg},$ and $\\text{Al}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Na} < \\text{Mg} < \\text{Al}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Na} < \\text{Al} < \\text{Mg}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Al} < \\text{Na} < \\text{Mg}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Mg} < \\text{Al} < \\text{Na}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Magnesium ($3s^2$) has a completely filled $3s$ orbital with higher penetration power than the $3p^1$ electron in aluminium ($3s^2 3p^1$), while sodium ($3s^1$) has the largest size and lowest $Z_{\\text{eff}}$. Thus, $\\text{Na} < \\text{Al} < \\text{Mg}$."
+  },
+  {
+    "id": "ion-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following is the correct order of second ionization enthalpy ($\\text{IE}_2$) among $\\text{Na}, \\text{Mg},$ and $\\text{Al}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Mg}^+ < \\text{Al}^+ < \\text{Na}^+$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Na}^+ < \\text{Mg}^+ < \\text{Al}^+$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Al}^+ < \\text{Mg}^+ < \\text{Na}^+$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Na}^+ < \\text{Al}^+ < \\text{Mg}^+$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For $\\text{IE}_2$, we compare the unipositive ions: $\\text{Na}^+$ ($2,8$) has a stable noble-gas configuration, $\\text{Al}^+$ ($2,8,2$) has a completely filled $3s^2$ subshell, and $\\text{Mg}^+$ ($2,8,1$) has a single $3s$ electron. Thus, $\\text{Mg}^+ < \\text{Al}^+ < \\text{Na}^+$."
+  },
+  {
+    "id": "ion-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which order correctly represents the first ionization enthalpy of $s$-block elements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Be} > \\text{Mg} > \\text{Ca} > \\text{Sr} > \\text{Ba} > \\text{Li} > \\text{Na} > \\text{K} > \\text{Rb} > \\text{Cs}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Be} > \\text{Mg} > \\text{Li} > \\text{Ca} > \\text{Sr} > \\text{Ba} > \\text{Na} > \\text{K} > \\text{Rb} > \\text{Cs}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Be} > \\text{Mg} > \\text{Ca} > \\text{Sr} > \\text{Li} > \\text{Ba} > \\text{Na} > \\text{K} > \\text{Rb} > \\text{Cs}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Li} > \\text{Be} > \\text{Mg} > \\text{Ca} > \\text{Sr} > \\text{Ba} > \\text{Na} > \\text{K} > \\text{Rb} > \\text{Cs}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In the $s$-block, the complete ionization enthalpy order (with $\\text{H}$ at the top) is $\\text{H} > \\text{Be} > \\text{Mg} > \\text{Ca} > \\text{Sr} > \\text{Li} > \\text{Ba} > \\text{Na} > \\text{K} > \\text{Rb} > \\text{Cs}$. Notice that $\\text{Li}$ falls between $\\text{Sr}$ and $\\text{Ba}$."
+  },
+  {
+    "id": "ion-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For the first transition ($3d$) series, which pair of trends is correct for $\\text{IE}_1$ and $\\text{IE}_2$ respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{IE}_1$: $\\text{Cr} < \\text{Mn} < \\text{Fe}$; $\\text{IE}_2$: $\\text{Mn} < \\text{Fe} < \\text{Cr}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{IE}_1$: $\\text{Mn} < \\text{Cr} < \\text{Fe}$; $\\text{IE}_2$: $\\text{Cr} < \\text{Mn} < \\text{Fe}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{IE}_1$: $\\text{Cr} < \\text{Mn} < \\text{Fe}$; $\\text{IE}_2$: $\\text{Cu} < \\text{Zn}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{IE}_1$: $\\text{Cu} > \\text{Zn}$; $\\text{IE}_2$: $\\text{Mn} < \\text{Fe} < \\text{Cr}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In the $3d$ series, the 1st ionization enthalpy follows $\\text{Cr} < \\text{Mn} < \\text{Fe}$ (and $\\text{Cu} < \\text{Zn}$), whereas the 2nd ionization enthalpy follows $\\text{Mn} < \\text{Fe} < \\text{Cr}$ (and $\\text{Cu} > \\text{Zn}$)."
+  }
+]

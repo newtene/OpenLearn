@@ -1,0 +1,158 @@
+[
+  {
+    "id": "lgid-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the value of $7^{\\\\log_7 11} + \\\\log_5 1 - \\\\log_9 9$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10$"
+      },
+      {
+        "id": "B",
+        "text": "$11$"
+      },
+      {
+        "id": "C",
+        "text": "$12$"
+      },
+      {
+        "id": "D",
+        "text": "$9$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using the Fundamental Logarithmic Identity $a^{\\\\log_a N} = N$, we have $7^{\\\\log_7 11} = 11$. By Deduction 1, $\\\\log_5 1 = 0$. By Deduction 2, $\\\\log_9 9 = 1$. Therefore, $11 + 0 - 1 = 10$."
+  },
+  {
+    "id": "lgid-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following expressions is undefined in the set of real numbers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\\\log_{1/2} 2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\\\log_1 5$"
+      },
+      {
+        "id": "C",
+        "text": "$\\\\log_5 1$"
+      },
+      {
+        "id": "D",
+        "text": "$3^{\\\\log_3 4}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $\\\\log_a N$ to be defined in real numbers, we require $a > 0$, $a \\\\neq 1$, and $N > 0$. In $\\\\log_1 5$, the base is $a = 1$, which violates $a \\\\neq 1$ (since $1^x = 5$ has no real solution). All other options satisfy the domain conditions: $\\\\log_{1/2} 2 = -1$, $\\\\log_5 1 = 0$, and $3^{\\\\log_3 4} = 4$."
+  },
+  {
+    "id": "lgid-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Evaluate $25^{\\\\log_5 3} + \\\\log_{1/7} 7$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10$"
+      },
+      {
+        "id": "B",
+        "text": "$8$"
+      },
+      {
+        "id": "C",
+        "text": "$6$"
+      },
+      {
+        "id": "D",
+        "text": "$4$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Rewrite $25 = 5^2$, so $25^{\\\\log_5 3} = 5^{2\\\\log_5 3} = 5^{\\\\log_5 (3^2)} = 3^2 = 9$. By Deduction 3 (reciprocal base), $\\\\log_{1/7} 7 = -1$. Thus, $9 + (-1) = 8$."
+  },
+  {
+    "id": "lgid-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $\\\\log_2\\\\left[1 + \\\\log_3\\\\{1 + \\\\log_5(x - 2)\\\\}\\\\right] = 0$, then the value of $x$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$3$"
+      },
+      {
+        "id": "D",
+        "text": "$7$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using $\\\\log_a 1 = 0$ repeatedly from outside in: $1 + \\\\log_3\\\\{1 + \\\\log_5(x - 2)\\\\} = 2^0 = 1 \\\\implies \\\\log_3\\\\{1 + \\\\log_5(x - 2)\\\\} = 0 \\\\implies 1 + \\\\log_5(x - 2) = 3^0 = 1 \\\\implies \\\\log_5(x - 2) = 0 \\\\implies x - 2 = 5^0 = 1 \\\\implies x = 3$. At $x = 3$, all arguments are positive, so $x = 3$ is valid."
+  },
+  {
+    "id": "lgid-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Find the number of real solutions of the equation $\\\\log_x(x^2 - 3x + 3) = 1$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$2$"
+      },
+      {
+        "id": "D",
+        "text": "Infinitely many"
+      }
+    ],
+    "answer": "B",
+    "solution": "Domain conditions require $x > 0$, $x \\\\neq 1$, and $x^2 - 3x + 3 > 0$ (which holds for all real $x$ since the discriminant is $9 - 12 = -3 < 0$). Setting argument equal to base: $x^2 - 3x + 3 = x \\\\implies x^2 - 4x + 3 = 0 \\\\implies (x - 1)(x - 3) = 0 \\\\implies x = 1$ or $x = 3$. Since $x \\\\neq 1$, $x = 1$ is rejected. Only $x = 3$ is valid, giving $1$ real solution."
+  },
+  {
+    "id": "lgid-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The value of $81^{1/\\\\log_5 3} + 27^{\\\\log_9 36} + 3^{4/\\\\log_7 9}$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$841$"
+      },
+      {
+        "id": "B",
+        "text": "$890$"
+      },
+      {
+        "id": "C",
+        "text": "$910$"
+      },
+      {
+        "id": "D",
+        "text": "$865$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Simplify each term to base $3$: (1) $81^{1/\\\\log_5 3} = (3^4)^{\\\\log_3 5} = 3^{\\\\log_3 5^4} = 625$; (2) $27^{\\\\log_9 36} = 3^{3 \\\\cdot \\\\frac{1}{2}\\\\log_3 36} = 3^{\\\\log_3 (36^{3/2})} = 6^3 = 216$; (3) $3^{4/\\\\log_7 9} = 3^{4\\\\log_9 7} = 3^{2\\\\log_3 7} = 3^{\\\\log_3 7^2} = 49$. Adding all three gives $625 + 216 + 49 = 890$."
+  }
+]

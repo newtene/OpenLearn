@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ads-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following statements correctly distinguishes antiseptics from disinfectants?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Antiseptics are applied to living tissues, whereas disinfectants are applied to inanimate objects"
+      },
+      {
+        "id": "B",
+        "text": "Antiseptics are always ingested orally, whereas disinfectants are applied to skin"
+      },
+      {
+        "id": "C",
+        "text": "Disinfectants are weaker than antiseptics and are used on eyes"
+      },
+      {
+        "id": "D",
+        "text": "Antiseptics only kill viruses, whereas disinfectants only kill bacteria"
+      }
+    ],
+    "answer": "A",
+    "solution": "Antiseptics are applied to living tissues such as wounds, cuts, ulcers, and diseased skin surfaces (and are not ingested), whereas disinfectants are applied to inanimate objects such as floors, drainage systems, and instruments."
+  },
+  {
+    "id": "ads-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Dettol, a commonly used antiseptic, is a mixture of which two compounds?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phenol and boric acid"
+      },
+      {
+        "id": "B",
+        "text": "Chloroxylenol and terpineol"
+      },
+      {
+        "id": "C",
+        "text": "Bithionol and iodoform"
+      },
+      {
+        "id": "D",
+        "text": "Iodine and sulphur dioxide"
+      }
+    ],
+    "answer": "B",
+    "solution": "Dettol is a mixture of chloroxylenol and terpineol."
+  },
+  {
+    "id": "ads-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which concentration of phenol acts as an antiseptic, and which concentration acts as a disinfectant?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1\\%$ acts as an antiseptic; $0.2\\%$ acts as a disinfectant"
+      },
+      {
+        "id": "B",
+        "text": "$0.2\\text{ ppm}$ acts as an antiseptic; $0.4\\text{ ppm}$ acts as a disinfectant"
+      },
+      {
+        "id": "C",
+        "text": "$0.2\\%$ acts as an antiseptic; $1\\%$ acts as a disinfectant"
+      },
+      {
+        "id": "D",
+        "text": "$2\\text{--}3\\%$ acts as an antiseptic; $10\\%$ acts as a disinfectant"
+      }
+    ],
+    "answer": "C",
+    "solution": "The same substance can act as an antiseptic as well as a disinfectant by varying its concentration: a $0.2\\%$ solution of phenol is an antiseptic, whereas a $1\\%$ solution of phenol is a disinfectant."
+  },
+  {
+    "id": "ads-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following pairs correctly matches the antimicrobial substance with its specific use?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dilute aqueous boric acid   weak antiseptic for eyes"
+      },
+      {
+        "id": "B",
+        "text": "Bithionol   $0.2$ to $0.4\\text{ ppm}$ disinfectant for drainage systems"
+      },
+      {
+        "id": "C",
+        "text": "Tincture of iodine   $1\\%$ aqueous solution for floors"
+      },
+      {
+        "id": "D",
+        "text": "Furacine   ingested orally like an antibiotic"
+      }
+    ],
+    "answer": "A",
+    "solution": "Boric acid in dilute aqueous solution is used as a weak antiseptic for eyes. Bithionol is added to soaps for antiseptic properties, tincture of iodine is a $2\\text{--}3\\%$ solution of iodine in an alcohol-water mixture for wounds, and furacine is a topical antiseptic (not ingested)."
+  },
+  {
+    "id": "ads-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A $500\\text{ g}$ sample of tincture of iodine contains $2.5\\%$ iodine by mass in an alcohol-water mixture. What mass of iodine is present in this sample?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2.5\\text{ g}$"
+      },
+      {
+        "id": "B",
+        "text": "$10.0\\text{ g}$"
+      },
+      {
+        "id": "C",
+        "text": "$12.5\\text{ g}$"
+      },
+      {
+        "id": "D",
+        "text": "$25.0\\text{ g}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using the mass percentage formula, $$\\text{Mass of iodine} = \\frac{2.5 \\times 500\\text{ g}}{100} = 12.5\\text{ g}$$. Notice that $2.5\\%$ lies within the $2\\text{--}3\\%$ range characteristic of tincture of iodine."
+  },
+  {
+    "id": "ads-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A municipal tank contains $2000\\text{ kg}$ of water. If chlorine is added to achieve the minimum disinfectant concentration of $0.2\\text{ ppm}$ (within the $0.2$ to $0.4\\text{ ppm}$ range), how much chlorine is required?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.2\\text{ g}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.4\\text{ g}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.8\\text{ g}$"
+      },
+      {
+        "id": "D",
+        "text": "$4.0\\text{ g}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Converting $2000\\text{ kg}$ to grams gives $2 \\times 10^6\\text{ g}$. Using the ppm definition, $$\\text{Mass of chlorine} = \\frac{0.2 \\times 2 \\times 10^6\\text{ g}}{10^6} = 0.4\\text{ g}$$."
+  }
+]

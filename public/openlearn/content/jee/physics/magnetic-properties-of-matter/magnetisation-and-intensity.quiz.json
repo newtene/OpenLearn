@@ -1,0 +1,158 @@
+[
+  {
+    "id": "mi-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following correctly gives the SI unit and dimensional formula of the magnetisation vector $M$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{A m}^{-1}$ and $L^{-1}A$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{A m}^{2}$ and $L^{2}A$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{N A}^{-2}$ and $MLT^{-2}A^{-2}$"
+      },
+      {
+        "id": "D",
+        "text": "Dimensionless"
+      }
+    ],
+    "answer": "A",
+    "solution": "Magnetisation is defined as net magnetic moment per unit volume, $M = \\frac{m_{\\text{net}}}{V}$. Since $m_{\\text{net}}$ has units $\\text{A m}^2$ and volume $V$ has units $\\text{m}^3$, $M$ has units $\\text{A m}^{-1}$ and dimensions $L^{-1}A$."
+  },
+  {
+    "id": "mi-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to the classification of magnetic materials, which statement is true about a diamagnetic substance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its magnetic susceptibility $\\chi$ is small and positive, and $\\mu_r > 1$."
+      },
+      {
+        "id": "B",
+        "text": "Its magnetic susceptibility $\\chi$ is small and negative, and $0 \\le \\mu_r < 1$."
+      },
+      {
+        "id": "C",
+        "text": "Its magnetic susceptibility $\\chi$ is very large and positive, and $\\mu_r \\gg 1$."
+      },
+      {
+        "id": "D",
+        "text": "Its relative permeability $\\mu_r$ is equal to $\\chi$."
+      }
+    ],
+    "answer": "B",
+    "solution": "For diamagnetic substances (such as Bismuth, Copper, and Silicon), $-1 \\le \\chi < 0$. Since $\\mu_r = 1 + \\chi$, it follows that $0 \\le \\mu_r < 1$."
+  },
+  {
+    "id": "mi-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A long solenoid with $800\\text{ turns/m}$ carries a current of $2.5\\text{ A}$ and has a core of relative permeability $\\mu_r = 301$. What are the magnetic intensity $H$ and magnetisation $M$ in the core?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$H = 2.0 \\times 10^3\\text{ A/m}$, $M = 6.02 \\times 10^5\\text{ A/m}$"
+      },
+      {
+        "id": "B",
+        "text": "$H = 6.02 \\times 10^5\\text{ A/m}$, $M = 2.0 \\times 10^3\\text{ A/m}$"
+      },
+      {
+        "id": "C",
+        "text": "$H = 2.0 \\times 10^3\\text{ A/m}$, $M = 6.00 \\times 10^5\\text{ A/m}$"
+      },
+      {
+        "id": "D",
+        "text": "$H = 3.2 \\times 10^2\\text{ A/m}$, $M = 9.6 \\times 10^4\\text{ A/m}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The magnetic intensity is $H = nI = 800 \\times 2.5 = 2.0 \\times 10^3\\text{ A/m}$. Using $\\chi = \\mu_r - 1 = 301 - 1 = 300$, the magnetisation is $M = \\chi H = 300 \\times 2.0 \\times 10^3 = 6.00 \\times 10^5\\text{ A/m}$."
+  },
+  {
+    "id": "mi-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A magnetising field of $2000\\text{ A/m}$ produces a magnetic flux of $3.0 \\times 10^{-5}\\text{ Wb}$ in an iron bar of cross-sectional area $0.25\\text{ cm}^2$. What is the absolute magnetic permeability $\\mu$ of the bar?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6.0 \\times 10^{-4}\\text{ N/A}^2$"
+      },
+      {
+        "id": "B",
+        "text": "$1.2\\text{ N/A}^2$"
+      },
+      {
+        "id": "C",
+        "text": "$6.0 \\times 10^{-8}\\text{ N/A}^2$"
+      },
+      {
+        "id": "D",
+        "text": "$1.5 \\times 10^{-4}\\text{ N/A}^2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "First convert the area: $A = 0.25\\text{ cm}^2 = 0.25 \\times 10^{-4}\\text{ m}^2$. The magnetic field is $B = \\frac{\\Phi}{A} = \\frac{3.0 \\times 10^{-5}}{0.25 \\times 10^{-4}} = 1.2\\text{ T}$. Then the permeability is $\\mu = \\frac{B}{H} = \\frac{1.2}{2000} = 6.0 \\times 10^{-4}\\text{ N/A}^2$."
+  },
+  {
+    "id": "mi-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The core of a toroid of $2000$ turns has inner and outer radii of $9\\text{ cm}$ and $11\\text{ cm}$, respectively. A current of $0.5\\text{ A}$ produces a magnetic field of $1.5\\text{ T}$ in the core. What is the relative permeability $\\mu_r$ of the core? (Take $\\mu_0 = 4\\pi \\times 10^{-7}\\text{ T m A}^{-1}$.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$375$"
+      },
+      {
+        "id": "B",
+        "text": "$750$"
+      },
+      {
+        "id": "C",
+        "text": "$1500$"
+      },
+      {
+        "id": "D",
+        "text": "$675$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The mean radius is $r = \\frac{9 + 11}{2} = 10\\text{ cm} = 0.10\\text{ m}$, so $n = \\frac{2000}{2\\pi (0.10)}\\text{ m}^{-1}$. From $B = \\mu_0 \\mu_r n i_0$, we get $$\\mu_r = \\frac{B}{\\mu_0 n i_0} = \\frac{1.5}{(4\\pi \\times 10^{-7}) \\times \\frac{2000}{2\\pi \\times 0.10} \\times 0.5} = \\frac{1.5 \\times 0.10}{2 \\times 10^{-7} \\times 2000 \\times 0.5} = 750$$."
+  },
+  {
+    "id": "mi-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A solenoid with a core of relative permeability $\\mu_r = 500$ carries a steady current $I = 1.5\\text{ A}$ through its windings. What additional magnetising current $I_M$ would need to be passed through the windings in the absence of the core to produce the exact same magnetic field $B$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$750\\text{ A}$"
+      },
+      {
+        "id": "B",
+        "text": "$748.5\\text{ A}$"
+      },
+      {
+        "id": "C",
+        "text": "$500\\text{ A}$"
+      },
+      {
+        "id": "D",
+        "text": "$498.5\\text{ A}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "With the core, $B = \\mu_r \\mu_0 n I$. Without the core, to achieve the same $B$ with total current $I + I_M$, we need $B = \\mu_0 n (I + I_M)$. Equating the two gives $I + I_M = \\mu_r I$, so $I_M = (\\mu_r - 1)I = (500 - 1) \\times 1.5 = 499 \\times 1.5 = 748.5\\text{ A}$."
+  }
+]

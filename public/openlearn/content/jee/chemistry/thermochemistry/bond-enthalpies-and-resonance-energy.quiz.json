@@ -1,0 +1,158 @@
+[
+  {
+    "id": "bond-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For which type of molecule is the bond dissociation enthalpy always identical to the enthalpy of atomization?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Diatomic molecules such as $\\text{H}_2(g)$ and $\\text{Cl}_2(g)$"
+      },
+      {
+        "id": "B",
+        "text": "Tetrahedral molecules such as $\\text{CH}_4(g)$"
+      },
+      {
+        "id": "C",
+        "text": "All hydrocarbons in the gas phase"
+      },
+      {
+        "id": "D",
+        "text": "Any solid ionic crystal"
+      }
+    ],
+    "answer": "A",
+    "solution": "Breaking one mole of covalent bonds in a gaseous diatomic molecule directly produces separated gaseous atoms (for example, $\\text{H}_2(g) \\rightarrow 2\\text{H}(g)$, $\\Delta_{\\text{H–H}}H^\\ominus = \\Delta_a H^\\ominus = 435.0\\text{ kJ mol}^{-1}$)."
+  },
+  {
+    "id": "bond-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which formula correctly gives the enthalpy of a gaseous reaction using mean bond enthalpies?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\Delta_r H = \\sum \\Delta_{\\text{bond}} H(\\text{Products}) - \\sum \\Delta_{\\text{bond}} H(\\text{Reactants})$"
+      },
+      {
+        "id": "B",
+        "text": "$\\Delta_r H = \\sum \\Delta_{\\text{bond}} H(\\text{Reactants}) - \\sum \\Delta_{\\text{bond}} H(\\text{Products})$"
+      },
+      {
+        "id": "C",
+        "text": "$\\Delta_r H = \\sum \\Delta_{\\text{bond}} H(\\text{Reactants}) + \\sum \\Delta_{\\text{bond}} H(\\text{Products})$"
+      },
+      {
+        "id": "D",
+        "text": "$\\Delta_r H = \\frac{1}{2}\\left[\\sum \\Delta_{\\text{bond}} H(\\text{Products}) - \\sum \\Delta_{\\text{bond}} H(\\text{Reactants})\\right]$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Breaking bonds in reactants absorbs energy ($+$) and forming bonds in products releases energy ($-$), so $\\Delta_r H = \\sum \\Delta_{\\text{bond}} H(\\text{Reactants}) - \\sum \\Delta_{\\text{bond}} H(\\text{Products})$."
+  },
+  {
+    "id": "bond-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The four successive $\\text{C–H}$ bond dissociation enthalpies of $\\text{CH}_4(g)$ are $+427$, $+439$, $+452$, and $+347\\text{ kJ mol}^{-1}$. What are the enthalpy of atomization of $\\text{CH}_4(g)$ and the mean $\\text{C–H}$ bond enthalpy, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1665\\text{ kJ mol}^{-1}$ and $416\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$1665\\text{ kJ mol}^{-1}$ and $427\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$416\\text{ kJ mol}^{-1}$ and $1665\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$1318\\text{ kJ mol}^{-1}$ and $347\\text{ kJ mol}^{-1}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Summing the four steps gives $\\Delta_a H^\\ominus = 427 + 439 + 452 + 347 = 1665\\text{ kJ mol}^{-1}$. Dividing by $4$ gives the mean $\\text{C–H}$ bond enthalpy: $\\frac{1665}{4} = 416\\text{ kJ mol}^{-1}$."
+  },
+  {
+    "id": "bond-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why does the mean $\\text{C–H}$ bond enthalpy in $\\text{CH}_3\\text{CH}_2\\text{Cl}$ or $\\text{CH}_3\\text{NO}_2$ differ slightly from $416\\text{ kJ mol}^{-1}$ (its value in $\\text{CH}_4$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because mean bond enthalpies are only defined for diatomic molecules"
+      },
+      {
+        "id": "B",
+        "text": "Because mean $\\text{C–H}$ bond enthalpies vary slightly from compound to compound depending on molecular environment"
+      },
+      {
+        "id": "C",
+        "text": "Because carbon has a different enthalpy of atomization in $\\text{CH}_3\\text{NO}_2$"
+      },
+      {
+        "id": "D",
+        "text": "Because $\\text{C–H}$ bonds in $\\text{CH}_4$ have unequal bond lengths"
+      }
+    ],
+    "answer": "B",
+    "solution": "In $\\text{CH}_4$, all four $\\text{C–H}$ bonds have identical bond length and energy, giving a mean bond enthalpy of $416\\text{ kJ mol}^{-1}$. Across different compounds such as $\\text{CH}_3\\text{CH}_2\\text{Cl}$ and $\\text{CH}_3\\text{NO}_2$, mean $\\text{C–H}$ bond enthalpies differ slightly, though not by a great deal."
+  },
+  {
+    "id": "bond-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Given $E_{\\text{C–C}} = 344\\text{ kJ mol}^{-1}$, $E_{\\text{C–H}} = 415\\text{ kJ mol}^{-1}$, $\\Delta_a H(\\text{C}, s) = 716\\text{ kJ mol}^{-1}$, and $\\Delta_a H(\\text{H}_2, g) = 433\\text{ kJ mol}^{-1}$, what is the enthalpy of formation of propane, $\\text{C}_3\\text{H}_8(g)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$+128\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$-216\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$-128\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$-472\\text{ kJ mol}^{-1}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For $3\\text{C}(s) + 4\\text{H}_2(g) \\rightarrow \\text{C}_3\\text{H}_8(g)$, atomizing the reactants requires $3(716) + 4(433) = 2148 + 1732 = 3880\\text{ kJ}$. Forming $2$ $\\text{C–C}$ bonds and $8$ $\\text{C–H}$ bonds releases $2(344) + 8(415) = 688 + 3320 = 4008\\text{ kJ}$. Thus $\\Delta_f H = 3880 - 4008 = -128\\text{ kJ mol}^{-1}$."
+  },
+  {
+    "id": "bond-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If a reaction component is stabilized or destabilized by resonance, hyperconjugation, or strain, how is the corresponding effect energy $\\Delta H_{\\text{effect}}$ defined?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\Delta H_{\\text{effect}} = \\Delta_r H_{\\text{theo}} - \\Delta_r H_{\\text{exp}}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\Delta H_{\\text{effect}} = \\Delta_r H_{\\text{exp}} - \\Delta_r H_{\\text{theo}}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\Delta H_{\\text{effect}} = \\Delta_r H_{\\text{exp}} + \\Delta_r H_{\\text{theo}}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\Delta H_{\\text{effect}} = \\frac{\\Delta_r H_{\\text{exp}}}{\\Delta_r H_{\\text{theo}}}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Effect energy (such as resonance energy or strain energy) is the difference between the experimental reaction enthalpy and the theoretical value calculated from mean bond enthalpies: $\\Delta H_{\\text{effect}} = \\Delta_r H_{\\text{exp}} - \\Delta_r H_{\\text{theo}}$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "dcr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If a line makes angles $\\alpha, \\beta, \\gamma$ with the positive directions of the coordinate axes, what is the value of $\\sin^2\\alpha + \\sin^2\\beta + \\sin^2\\gamma$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$3$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $\\sin^2\\theta = 1 - \\cos^2\\theta$, we get $\\sin^2\\alpha + \\sin^2\\beta + \\sin^2\\gamma = 3 - (\\cos^2\\alpha + \\cos^2\\beta + \\cos^2\\gamma) = 3 - 1 = 2$."
+  },
+  {
+    "id": "dcr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "The direction ratios of the line joining the points $(4, 3, -5)$ and $(-2, 1, -8)$ are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{6}{7}, -\\frac{2}{7}, \\frac{3}{7}$"
+      },
+      {
+        "id": "B",
+        "text": "$6, 2, 3$"
+      },
+      {
+        "id": "C",
+        "text": "$2, 4, -13$"
+      },
+      {
+        "id": "D",
+        "text": "$6, -2, -3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Direction ratios of the line joining $(x_1, y_1, z_1)$ and $(x_2, y_2, z_2)$ are $a = 4 - (-2) = 6$, $b = 3 - 1 = 2$, and $c = -5 - (-8) = 3$."
+  },
+  {
+    "id": "dcr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $\\alpha, \\beta, \\gamma$ are the direction angles of a vector with $\\cos\\alpha = \\frac{14}{15}$ and $\\cos\\beta = \\frac{1}{3}$, then $\\cos\\gamma$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\pm\\frac{2}{15}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{5}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\pm\\frac{1}{15}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\pm\\frac{4}{15}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "From $\\cos^2\\alpha + \\cos^2\\beta + \\cos^2\\gamma = 1$, we have $\\cos^2\\gamma = 1 - \\left(\\frac{14}{15}\\right)^2 - \\left(\\frac{1}{3}\\right)^2 = 1 - \\frac{196}{225} - \\frac{25}{225} = \\frac{4}{225}$, so $\\cos\\gamma = \\pm\\frac{2}{15}$."
+  },
+  {
+    "id": "dcr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If the projections of a line segment on the coordinate axes are $2, -1, 2$, then the length of the line segment is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3$"
+      },
+      {
+        "id": "B",
+        "text": "$4$"
+      },
+      {
+        "id": "C",
+        "text": "$2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{2}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The length of the line segment is $r = \\sqrt{2^2 + (-1)^2 + 2^2} = \\sqrt{4 + 1 + 4} = \\sqrt{9} = 3$."
+  },
+  {
+    "id": "dcr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The length of the projection of the line segment joining $(-1, 0, 3)$ and $(2, 5, 1)$ on the line whose direction ratios are $6, 2, 3$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{22}{7}$"
+      },
+      {
+        "id": "B",
+        "text": "$22$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{16}{7}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{34}{7}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "First normalize the D.R.'s $(6, 2, 3)$ by $\\sqrt{6^2 + 2^2 + 3^2} = 7$ to get D.C.'s $l = \\frac{6}{7}, m = \\frac{2}{7}, n = \\frac{3}{7}$. Then the projection is $|\\frac{6}{7}(2 - (-1)) + \\frac{2}{7}(5 - 0) + \\frac{3}{7}(1 - 3)| = |\\frac{18 + 10 - 6}{7}| = \\frac{22}{7}$."
+  },
+  {
+    "id": "dcr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If the coordinates of points $A, B, C, D$ are $(2, 3, -1)$, $(3, 5, -3)$, $(1, 2, 3)$, and $(3, 5, 7)$ respectively, then the projection of $AB$ on $CD$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$2$"
+      },
+      {
+        "id": "D",
+        "text": "$3$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The D.R.'s of $AB$ are $(3-2, 5-3, -3-(-1)) = (1, 2, -2)$ and the D.R.'s of $CD$ are $(3-1, 5-2, 7-3) = (2, 3, 4)$. Their dot product is $1(2) + 2(3) + (-2)(4) = 2 + 6 - 8 = 0$, so $AB \\perp CD$ and the projection of $AB$ on $CD$ is $0$."
+  }
+]

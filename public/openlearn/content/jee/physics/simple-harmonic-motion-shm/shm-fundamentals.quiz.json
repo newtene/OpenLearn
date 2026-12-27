@@ -1,0 +1,158 @@
+[
+  {
+    "id": "shm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which two conditions must be satisfied for a particle's motion to be Simple Harmonic Motion (SHM)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The force is constant in magnitude and always acts in the positive direction."
+      },
+      {
+        "id": "B",
+        "text": "The magnitude of force is directly proportional to the distance from a fixed point, and its direction is always toward that fixed point."
+      },
+      {
+        "id": "C",
+        "text": "The magnitude of force is inversely proportional to the distance from a fixed point, and its direction is away from that point."
+      },
+      {
+        "id": "D",
+        "text": "The velocity is directly proportional to the displacement from the mean position."
+      }
+    ],
+    "answer": "B",
+    "solution": "For SHM, the restoring force must have a magnitude directly proportional to the displacement from the fixed equilibrium point and must always be directed toward that fixed point ($F = -kx$)."
+  },
+  {
+    "id": "shm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the SI unit and dimensions of the time period $T$ of a particle performing SHM?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Hz}$ and $[M^0 L^0 T^{-1}]$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{m}$ and $[M^0 L^1 T^0]$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{second}$ and $[M^0 L^0 T^1]$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{N/m}$ and $[M^1 L^0 T^{-2}]$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The time period $T$ is the time taken to complete one oscillation. Its SI unit is $\\text{second}$ and its dimensions are $[M^0 L^0 T^1]$."
+  },
+  {
+    "id": "shm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the differential equation of linear SHM, $\\frac{d^2x}{dt^2} + \\frac{k}{m}x = 0$, what is the angular frequency $\\omega$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\omega = \\frac{k}{m}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\omega = \\sqrt{\\frac{m}{k}}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\omega = \\sqrt{\\frac{k}{m}}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\omega = 2\\pi\\sqrt{\\frac{k}{m}}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Comparing $\\frac{d^2x}{dt^2} + \\frac{k}{m}x = 0$ with the standard form $\\frac{d^2x}{dt^2} + \\omega^2 x = 0$, we get $\\omega^2 = \\frac{k}{m}$, so $\\omega = \\sqrt{\\frac{k}{m}}$."
+  },
+  {
+    "id": "shm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A particle performs SHM with amplitude $A$ and time period $T$. Starting from the mean position $x = 0$, how much time does it take to reach $x = \\frac{A}{2}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{T}{4}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{T}{6}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{T}{8}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{T}{12}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Using $x = A\\sin(\\omega t)$, at $x = \\frac{A}{2}$ we have $\\sin(\\omega t) = \\frac{1}{2}$, so $\\omega t = \\frac{\\pi}{6}$. Substituting $\\omega = \\frac{2\\pi}{T}$ gives $\\frac{2\\pi}{T}t = \\frac{\\pi}{6}$, hence $t = \\frac{T}{12}$."
+  },
+  {
+    "id": "shm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A particle of mass $2\\text{ kg}$ moves under the force $F = (8 - 2x)\\text{ N}$ and is released from rest at $x = 6\\text{ m}$. What are its equilibrium position, amplitude, and time period?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Equilibrium: $x = 4\\text{ m}$, Amplitude: $2\\text{ m}$, Period: $2\\pi\\text{ s}$"
+      },
+      {
+        "id": "B",
+        "text": "Equilibrium: $x = 0\\text{ m}$, Amplitude: $6\\text{ m}$, Period: $\\pi\\text{ s}$"
+      },
+      {
+        "id": "C",
+        "text": "Equilibrium: $x = 4\\text{ m}$, Amplitude: $6\\text{ m}$, Period: $2\\pi\\text{ s}$"
+      },
+      {
+        "id": "D",
+        "text": "Equilibrium: $x = 2\\text{ m}$, Amplitude: $4\\text{ m}$, Period: $4\\pi\\text{ s}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Factoring gives $F = -2(x - 4)$, so $k = 2\\text{ N/m}$ and the equilibrium position ($F = 0$) is $x = 4\\text{ m}$. Released from rest at $x = 6\\text{ m}$ makes $x = 6\\text{ m}$ an extreme position, so $A = 6 - 4 = 2\\text{ m}$. Finally, $\\omega = \\sqrt{\\frac{k}{m}} = \\sqrt{\\frac{2}{2}} = 1\\text{ s}^{-1}$, giving $T = \\frac{2\\pi}{\\omega} = 2\\pi\\text{ s}$."
+  },
+  {
+    "id": "shm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A particle executes linear SHM with a path length (range) of $12\\text{ cm}$ and a frequency of $2\\text{ Hz}$. If its equation of motion is $x = A\\sin(\\omega t)$, what are $A$ and $\\omega$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$A = 12\\text{ cm}$, $\\omega = 2\\pi\\text{ rad/s}$"
+      },
+      {
+        "id": "B",
+        "text": "$A = 6\\text{ cm}$, $\\omega = 4\\pi\\text{ rad/s}$"
+      },
+      {
+        "id": "C",
+        "text": "$A = 6\\text{ cm}$, $\\omega = 2\\pi\\text{ rad/s}$"
+      },
+      {
+        "id": "D",
+        "text": "$A = 12\\text{ cm}$, $\\omega = 4\\pi\\text{ rad/s}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Path length is $2A = 12\\text{ cm}$, so amplitude $A = 6\\text{ cm}$. Angular frequency is $\\omega = 2\\pi f = 2\\pi(2) = 4\\pi\\text{ rad/s}$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "mom-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement correctly describes the relationship between minerals and ores?",
+    "options": [
+      {
+        "id": "A",
+        "text": "All minerals are ores, but all ores are not minerals."
+      },
+      {
+        "id": "B",
+        "text": "All ores are minerals, but all minerals are not ores."
+      },
+      {
+        "id": "C",
+        "text": "Minerals and ores are completely unrelated terms."
+      },
+      {
+        "id": "D",
+        "text": "Gangue is a pure ore free of earthy impurities."
+      }
+    ],
+    "answer": "B",
+    "solution": "A mineral is any naturally occurring compound of a metal, whereas an ore is a mineral from which a metal can be economically and conveniently extracted. Therefore, every ore is a mineral, but not every mineral qualifies as an ore."
+  },
+  {
+    "id": "mom-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following sets contains ONLY metals that commonly occur as native ores?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\mathrm{Na}$, $\\mathrm{K}$, $\\mathrm{Ca}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\mathrm{Fe}$, $\\mathrm{Zn}$, $\\mathrm{Pb}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\mathrm{Ag}$, $\\mathrm{Au}$, $\\mathrm{Pt}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\mathrm{Al}$, $\\mathrm{Mg}$, $\\mathrm{Ti}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Unreactive metals such as silver ($\\mathrm{Ag}$), gold ($\\mathrm{Au}$), and platinum ($\\mathrm{Pt}$) occur in the free state as native ores, whereas more reactive metals occur as combined ores."
+  },
+  {
+    "id": "mom-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Match the ore name with its correct chemical formula: (1) Calamine, (2) Anglesite, (3) Cinnabar, (4) Carnalite.",
+    "options": [
+      {
+        "id": "A",
+        "text": "(1) $\\mathrm{ZnCO_3}$, (2) $\\mathrm{PbSO_4}$, (3) $\\mathrm{HgS}$, (4) $\\mathrm{KCl \\cdot MgCl_2 \\cdot 6H_2O}$"
+      },
+      {
+        "id": "B",
+        "text": "(1) $\\mathrm{ZnO}$, (2) $\\mathrm{PbCO_3}$, (3) $\\mathrm{PbS}$, (4) $\\mathrm{Na_3AlF_6}$"
+      },
+      {
+        "id": "C",
+        "text": "(1) $\\mathrm{ZnS}$, (2) $\\mathrm{BaSO_4}$, (3) $\\mathrm{HgS}$, (4) $\\mathrm{KCl}$"
+      },
+      {
+        "id": "D",
+        "text": "(1) $\\mathrm{ZnCO_3}$, (2) $\\mathrm{PbS}$, (3) $\\mathrm{Cu_2O}$, (4) $\\mathrm{CaF_2}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Calamine is $\\mathrm{ZnCO_3}$ (carbonate ore), Anglesite is $\\mathrm{PbSO_4}$ (sulphate ore), Cinnabar is $\\mathrm{HgS}$ (sulphide ore), and Carnalite is $\\mathrm{KCl \\cdot MgCl_2 \\cdot 6H_2O}$ (halide ore)."
+  },
+  {
+    "id": "mom-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which pair of ores consists exclusively of carbonate ores of copper?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cuprite ($\\mathrm{Cu_2O}$) and Copper glance ($\\mathrm{Cu_2S}$)"
+      },
+      {
+        "id": "B",
+        "text": "Malachite ($\\mathrm{Cu(OH)_2 \\cdot CuCO_3}$) and Azurite ($\\mathrm{Cu(OH)_2 \\cdot 2CuCO_3}$)"
+      },
+      {
+        "id": "C",
+        "text": "Chalcopyrite ($\\mathrm{CuFeS_2}$) and Malachite ($\\mathrm{Cu(OH)_2 \\cdot CuCO_3}$)"
+      },
+      {
+        "id": "D",
+        "text": "Cerrusite ($\\mathrm{PbCO_3}$) and Siderite ($\\mathrm{FeCO_3}$)"
+      }
+    ],
+    "answer": "B",
+    "solution": "Both Malachite ($\\mathrm{Cu(OH)_2 \\cdot CuCO_3}$) and Azurite ($\\mathrm{Cu(OH)_2 \\cdot 2CuCO_3}$) are basic copper carbonate ores. Cuprite is an oxide ore, Copper glance and Chalcopyrite are sulphide ores, and Cerrusite and Siderite are carbonate ores of lead and iron, respectively."
+  },
+  {
+    "id": "mom-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the hydrometallurgical extraction of silver from horn silver ($\\mathrm{AgCl}$), what are the complex formed in step 1 and the metal used to displace silver in step 2?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\mathrm{Na_2[Zn(CN)_4]}$ and $\\mathrm{Cu}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\mathrm{Na[Ag(CN)_2]}$ and $\\mathrm{Zn}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\mathrm{Na_3AlF_6}$ and $\\mathrm{Fe}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\mathrm{Na[Ag(CN)_2]}$ and $\\mathrm{Pb}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the cyanide process for $\\mathrm{AgCl}$: Step 1 forms sodium argento cyanide via $\\mathrm{AgCl} \\xrightarrow{\\mathrm{NaCN}} \\mathrm{Na[Ag(CN)_2]}$, and Step 2 displaces silver using zinc via $2\\mathrm{Na[Ag(CN)_2]} \\xrightarrow{\\mathrm{Zn}} \\mathrm{Ag}\\downarrow + \\mathrm{Na_2[Zn(CN)_4]}$."
+  },
+  {
+    "id": "mom-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following combinations of metal and metallurgical method is INCORRECT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aluminium ($\\mathrm{Al}$)   Electrical metallurgy (electrolysis of fused salt/anhydrous medium)"
+      },
+      {
+        "id": "B",
+        "text": "Gold ($\\mathrm{Au}$)   Hydrometallurgy (cyanide process)"
+      },
+      {
+        "id": "C",
+        "text": "Iron ($\\mathrm{Fe}$)   Pyrometallurgy (using heat energy)"
+      },
+      {
+        "id": "D",
+        "text": "Sodium ($\\mathrm{Na}$)   Pyrometallurgy (calcination and carbon reduction)"
+      }
+    ],
+    "answer": "D",
+    "solution": "Sodium ($\\mathrm{Na}$) is a highly electropositive $s$-block metal, so it is extracted by electrical metallurgy (electrolysis of fused salt/anhydrous medium), not by pyrometallurgy, which is used for less reactive metals such as $\\mathrm{Cu}$, $\\mathrm{Fe}$, $\\mathrm{Co}$, $\\mathrm{Ni}$, $\\mathrm{Zn}$, $\\mathrm{Sn}$, and $\\mathrm{Pb}$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cell-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following changes will decrease the internal resistance $r$ of an electric cell?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increasing the area $S$ of the electrodes"
+      },
+      {
+        "id": "B",
+        "text": "Increasing the distance $d$ between the electrodes"
+      },
+      {
+        "id": "C",
+        "text": "Increasing the concentration $c$ of the electrolyte"
+      },
+      {
+        "id": "D",
+        "text": "Decreasing the temperature of the electrolyte"
+      }
+    ],
+    "answer": "A",
+    "solution": "The internal resistance of a cell satisfies $r \\propto d$, $r \\propto \\frac{1}{S}$, $r \\propto c$, and $r \\propto \\frac{1}{\\text{Temp.}}$. Therefore, increasing the electrode area $S$ decreases $r$, whereas all the other changes increase $r$."
+  },
+  {
+    "id": "cell-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A battery is rated at $20\\text{ Amp-hr}$. For how long can it supply a steady current of $2.5\\text{ A}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4\\text{ hours}$"
+      },
+      {
+        "id": "B",
+        "text": "$8\\text{ hours}$"
+      },
+      {
+        "id": "C",
+        "text": "$10\\text{ hours}$"
+      },
+      {
+        "id": "D",
+        "text": "$50\\text{ hours}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The $\\text{Amp-hr}$ rating equals the product of current and operating time: $I \\times t = 20\\text{ Amp-hr}$. For $I = 2.5\\text{ A}$, $t = \\frac{20}{2.5} = 8\\text{ hours}$."
+  },
+  {
+    "id": "cell-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "During the charging of a cell of EMF $E$ and internal resistance $r$ by a current $I$, what is the relationship between its terminal potential difference $V$ and its EMF $E$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$V = E - Ir$, so $V < E$"
+      },
+      {
+        "id": "B",
+        "text": "$V = E$, regardless of the current $I$"
+      },
+      {
+        "id": "C",
+        "text": "$V = E + Ir$, so $V > E$"
+      },
+      {
+        "id": "D",
+        "text": "$V = 0$"
+      }
+    ],
+    "answer": "C",
+    "solution": "When a cell is being charged, current is supplied to it from anode to cathode inside the cell, so $I = \\frac{V - E}{r}$, which gives $V = E + Ir$. Thus, the terminal potential difference is greater than the EMF."
+  },
+  {
+    "id": "cell-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two cells of EMFs $12\\text{ V}$ and $4\\text{ V}$, each having an internal resistance of $2\\ \\Omega$, are connected in parallel with opposite polarities. What is the magnitude of the equivalent EMF of the combination?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4\\text{ V}$"
+      },
+      {
+        "id": "B",
+        "text": "$8\\text{ V}$"
+      },
+      {
+        "id": "C",
+        "text": "$16\\text{ V}$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\text{ V}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $\\varepsilon_{\\text{eq}} = \\frac{\\frac{\\varepsilon_1}{r_1} + \\frac{\\varepsilon_2}{r_2}}{\\frac{1}{r_1} + \\frac{1}{r_2}}$ with opposite polarities ($\\varepsilon_1 = +12\\text{ V}$, $\\varepsilon_2 = -4\\text{ V}$): $$\\varepsilon_{\\text{eq}} = \\frac{\\frac{12}{2} + \\frac{-4}{2}}{\\frac{1}{2} + \\frac{1}{2}} = \\frac{6 - 2}{1} = 4\\text{ V}$$"
+  },
+  {
+    "id": "cell-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A cell sends a current of $1.0\\text{ A}$ through a $4\\ \\Omega$ resistor and a current of $0.5\\text{ A}$ through a $9\\ \\Omega$ resistor. What are the internal resistance $r$ and EMF $E$ of the cell?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$r = 1\\ \\Omega,\\ E = 5\\text{ V}$"
+      },
+      {
+        "id": "B",
+        "text": "$r = 0.5\\ \\Omega,\\ E = 4.5\\text{ V}$"
+      },
+      {
+        "id": "C",
+        "text": "$r = 2\\ \\Omega,\\ E = 6\\text{ V}$"
+      },
+      {
+        "id": "D",
+        "text": "$r = 1\\ \\Omega,\\ E = 4.5\\text{ V}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $I = \\frac{E}{R + r}$ for both cases gives $E = 1.0(4 + r)$ and $E = 0.5(9 + r)$. Equating them: $4 + r = 4.5 + 0.5r \\implies 0.5r = 0.5 \\implies r = 1\\ \\Omega$. Substituting back gives $E = 1.0(4 + 1) = 5\\text{ V}$."
+  },
+  {
+    "id": "cell-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Thirty-six identical cells, each of EMF $2\\text{ V}$ and internal resistance $1\\ \\Omega$, are connected in a mixed grouping ($n$ rows of $m$ cells in series) to deliver maximum current to an external resistor $R = 4\\ \\Omega$. What is the maximum current?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.5\\text{ A}$"
+      },
+      {
+        "id": "B",
+        "text": "$3\\text{ A}$"
+      },
+      {
+        "id": "C",
+        "text": "$6\\text{ A}$"
+      },
+      {
+        "id": "D",
+        "text": "$9\\text{ A}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Here $mn = 36$, $r = 1\\ \\Omega$, and $R = 4\\ \\Omega$. For maximum current, $\\frac{mr}{n} = R \\implies \\frac{m(1)}{n} = 4 \\implies m = 4n$. Substituting into $mn = 36$ gives $4n^2 = 36 \\implies n = 3$ and $m = 12$. Therefore, $$I_{\\max} = \\frac{nE}{2r} = \\frac{3 \\times 2}{2 \\times 1} = 3\\text{ A}$$"
+  }
+]

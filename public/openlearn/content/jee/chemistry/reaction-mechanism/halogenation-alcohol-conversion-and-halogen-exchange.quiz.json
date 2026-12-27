@@ -1,0 +1,158 @@
+[
+  {
+    "id": "prp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the direct free-radical halogenation of alkanes ($R\\text{ H} + X_2 \\xrightarrow{h\\nu} R\\text{ }X + HX$), what is the correct reactivity order of different types of hydrogen atoms?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1^\\circ > 2^\\circ > 3^\\circ$"
+      },
+      {
+        "id": "B",
+        "text": "$3^\\circ > 2^\\circ > 1^\\circ$"
+      },
+      {
+        "id": "C",
+        "text": "$2^\\circ > 3^\\circ > 1^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "$3^\\circ > 1^\\circ > 2^\\circ$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The reactivity of hydrogens toward replacement in direct halogenation follows the order $3^\\circ > 2^\\circ > 1^\\circ$ (tertiary $>$ secondary $>$ primary)."
+  },
+  {
+    "id": "prp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which reagent is used in the Swarts reaction to convert an alkyl chloride or bromide into an alkyl fluoride?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{NaI}$ in acetone"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{HCl} + \\text{ZnCl}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{AgF}$ (or $\\text{Hg}_2\\text{F}_2$, $\\text{CoF}_2$, $\\text{SbF}_3$) with heating"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{PCl}_5$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The Swarts reaction synthesizes alkyl fluorides by heating an alkyl chloride or bromide with a metallic fluoride such as $\\text{AgF}$, $\\text{Hg}_2\\text{F}_2$, $\\text{CoF}_2$, or $\\text{SbF}_3$."
+  },
+  {
+    "id": "prp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the Lucas test ($\\text{HCl} + \\text{ZnCl}_2$), what is the dual role of anhydrous $\\text{ZnCl}_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It oxidises $\\text{HCl}$ to $\\text{Cl}_2$ and acts as a radical initiator"
+      },
+      {
+        "id": "B",
+        "text": "It acts as a dehydrating agent (absorbing $\\text{H}_2\\text{O}$) and generates $H^+$ from $\\text{HCl}$ as $\\text{ZnCl}_3^-$"
+      },
+      {
+        "id": "C",
+        "text": "It precipitates $\\text{H}_2\\text{O}$ and prevents carbocation formation"
+      },
+      {
+        "id": "D",
+        "text": "It reduces the alcohol directly to an alkane"
+      }
+    ],
+    "answer": "B",
+    "solution": "$\\text{ZnCl}_2$ acts as a dehydrating agent by absorbing $\\text{H}_2\\text{O}$ from the reaction for a good yield of halide, and it generates $H^+$ from $\\text{HCl}$ according to $\\text{HCl} + \\text{ZnCl}_2 \\rightarrow \\text{ZnCl}_3^- + H^+$."
+  },
+  {
+    "id": "prp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is acetone specifically used as the solvent in the Finkelstein reaction ($R\\text{ Br} + \\text{NaI} \\xrightarrow{\\text{Acetone}} R\\text{ I} + \\text{NaBr}\\downarrow$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acetone protonates the leaving bromide ion to accelerate $\\text{S}_\\text{N}1$ ionization"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{NaI}$ is insoluble in acetone while $\\text{NaBr}$ and $\\text{NaCl}$ are soluble"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{NaI}$ is soluble in acetone while $\\text{NaBr}$ and $\\text{NaCl}$ are insoluble and precipitate out, preventing the reverse reaction"
+      },
+      {
+        "id": "D",
+        "text": "Acetone oxidises $\\text{I}^-$ to $\\text{I}_2$ to drive the reaction"
+      }
+    ],
+    "answer": "C",
+    "solution": "In the Finkelstein reaction, $\\text{NaI}$ is soluble in acetone whereas $\\text{NaBr}$ and $\\text{NaCl}$ are insoluble and precipitate out, eliminating the reverse reaction."
+  },
+  {
+    "id": "prp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An alcohol $R\\text{ OH}$ is treated with $\\text{PBr}_3$ (or $\\text{P} + \\text{Br}_2$) in one flask and with $\\text{HBr}$ in a second flask. Which statement accurately compares the two reactions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both reactions proceed via a carbocation intermediate and show $H^-$ or $\\text{CH}_3^-$ rearrangement"
+      },
+      {
+        "id": "B",
+        "text": "The $\\text{PBr}_3$ reaction is free from carbocation rearrangement, whereas the $\\text{HBr}$ reaction forms a carbocation intermediate that can rearrange"
+      },
+      {
+        "id": "C",
+        "text": "The $\\text{HBr}$ reaction is free from rearrangement, whereas $\\text{PBr}_3$ forms a carbocation"
+      },
+      {
+        "id": "D",
+        "text": "Both reactions reduce the alcohol to an alkane $R\\text{ H}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Alcohols reacting with $HX$ form a carbocation intermediate, allowing $H^-$ or $\\text{CH}_3^-$ shift rearrangements. By contrast, phosphorus halides ($\\text{PCl}_5$, $\\text{PCl}_3$, $\\text{PBr}_3$, $\\text{PI}_3$) do not involve a carbocation intermediate and are free from rearrangement."
+  },
+  {
+    "id": "prp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which combination of substrate and reagent will fail to undergo an $\\text{S}_\\text{N}2$ Finkelstein halogen exchange, and which reaction yields an alkane instead of an alkyl iodide?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3^\\circ$ $R\\text{ Br} + \\text{NaI}$ in acetone fails; $R\\text{ OH} + \\text{HI}$ (excess) yields an alkane $R\\text{ H} + \\text{I}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Ph CH}_2\\text{ Br} + \\text{NaI}$ in acetone fails; $R\\text{ OH} + \\text{PI}_3$ yields an alkane"
+      },
+      {
+        "id": "C",
+        "text": "$1^\\circ$ $R\\text{ Cl} + \\text{NaI}$ in acetone fails; $R\\text{ H} + \\text{I}_2 / \\text{HIO}_3$ yields an alkane"
+      },
+      {
+        "id": "D",
+        "text": "$2^\\circ$ chiral deuterated bromide $+ \\text{NaI}$ in acetone fails; $R\\text{ OH} + \\text{HCl}/\\text{ZnCl}_2$ yields an alkane"
+      }
+    ],
+    "answer": "A",
+    "solution": "The Finkelstein reaction follows an $\\text{S}_\\text{N}2$ mechanism and is restricted to $1^\\circ$ and $2^\\circ$ $RX$, so a $3^\\circ$ alkyl bromide fails. Meanwhile, heating an alcohol with excess $\\text{HI}$ reduces the initially formed $R\\text{ I}$ to the alkane $R\\text{ H} + \\text{I}_2$."
+  }
+]

@@ -1,0 +1,176 @@
+import React from 'react'
+import { Link, NavLink } from 'react-router-dom'
+import { MessageSquare, Search, Sun, Moon, Settings } from 'lucide-react'
+import { toggleOppositeTheme } from '@/features/appearance/theme'
+
+export function GitHubIcon({ className = '' }) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="currentColor"
+      aria-hidden="true"
+      className={className}
+    >
+      <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+    </svg>
+  )
+}
+
+const NAV_ITEMS = [
+  { to: '/', label: 'Home', end: true },
+  { to: '/library', label: 'Library' },
+  { to: '/flashcards', label: 'Cards' },
+  { to: '/review', label: 'Review' },
+  { to: '/progress', label: 'Progress' },
+  { to: '/rewards', label: 'Rewards' },
+]
+
+export default function Header({
+  onSearch,
+  onThemeChange,
+  resolvedTheme = 'dark',
+  showFlashcards = true,
+  showReview = true,
+  showRewards = true,
+  dueCount = 0,
+  rewardCoins = 0,
+  rewardFreeRolls = 0,
+  showDave = false,
+  onAskDave,
+}) {
+  const items = NAV_ITEMS.filter((i) => {
+    if (!showFlashcards && i.to === '/flashcards') return false
+    if (!showReview && i.to === '/review') return false
+    if (!showRewards && i.to === '/rewards') return false
+    return true
+  })
+  const nextTheme = toggleOppositeTheme(resolvedTheme)
+
+  return (
+    <header className="sticky top-0 z-30 bg-panel border-b border-[var(--line)] no-print">
+      <div className="max-w-[1160px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+        <div className="flex items-center gap-6 lg:gap-8 min-w-0">
+          <Link
+            to="/"
+            className="inline-flex items-center gap-2.5 text-[var(--text-strong)] font-semibold tracking-tight hover:opacity-85 transition-opacity shrink-0 min-h-[44px]"
+          >
+            <img
+              src="/favicon.svg"
+              alt=""
+              width="24"
+              height="24"
+              aria-hidden="true"
+              className="w-6 h-6 shrink-0"
+            />
+            <span className="text-[15px]">OpenLearn</span>
+          </Link>
+
+          <nav aria-label="Primary" className="hidden md:flex items-center gap-1">
+            {items.map((item) => (
+              <NavLink
+                key={item.to}
+                to={item.to}
+                end={item.end}
+                className={({ isActive }) =>
+                  `relative inline-flex items-center gap-1.5 px-3 min-h-[44px] text-sm transition-colors ${
+                    isActive
+                      ? 'text-[var(--text-strong)] font-medium'
+                      : 'text-[var(--muted)] hover:text-[var(--text-strong)]'
+                  }`
+                }
+              >
+                {({ isActive }) => (
+                  <>
+                    <span>{item.label}</span>
+                    {item.to === '/review' && dueCount > 0 && (
+                      <span className="text-[11px] font-medium text-[var(--accent)] tabular-nums">
+                        {dueCount}
+                      </span>
+                    )}
+                    {item.to === '/rewards' && (rewardCoins > 0 || rewardFreeRolls > 0) && (
+                      <span className="text-[11px] font-semibold text-[var(--warning)] tabular-nums">
+                        {rewardFreeRolls > 0 ? `+${rewardFreeRolls}` : rewardCoins}
+                      </span>
+                    )}
+                    {isActive && (
+                      <span
+                        aria-hidden="true"
+                        className="absolute left-3 right-3 bottom-0 h-[2px] bg-[var(--accent)]"
+                      />
+                    )}
+                  </>
+                )}
+              </NavLink>
+            ))}
+          </nav>
+        </div>
+
+        <div className="flex items-center gap-1 sm:gap-1.5 shrink-0">
+          {showDave && onAskDave && (
+            <button
+              type="button"
+              onClick={onAskDave}
+              aria-label="Ask Dave"
+              title="Ask Dave"
+              className="inline-flex items-center gap-1.5 px-2.5 sm:px-3 min-h-[44px] min-w-[44px] justify-center rounded-lg border border-line bg-transparent hover:bg-[var(--hover)] text-sm text-[var(--muted)] hover:text-[var(--text-strong)] transition-colors"
+            >
+              <MessageSquare className="w-4 h-4 shrink-0" aria-hidden="true" />
+              <span className="hidden sm:inline">Ask Dave</span>
+            </button>
+          )}
+
+          {onSearch && (
+            <button
+              type="button"
+              onClick={onSearch}
+              aria-label="Search lessons (press /)"
+              className="inline-flex items-center gap-2 px-2.5 sm:px-3 min-h-[44px] min-w-[44px] justify-center rounded-lg border border-line bg-transparent hover:bg-[var(--hover)] text-sm text-[var(--muted)] hover:text-[var(--text-strong)] transition-colors"
+            >
+              <Search className="w-4 h-4 shrink-0" aria-hidden="true" />
+              <span className="hidden sm:inline">Search</span>
+              <kbd className="hidden lg:inline text-[11px] font-mono text-[var(--muted)]">
+                /
+              </kbd>
+            </button>
+          )}
+
+          {onThemeChange && (
+            <button
+              type="button"
+              onClick={() => onThemeChange(nextTheme)}
+              aria-label={`Switch to ${nextTheme} theme`}
+              title={`Switch to ${nextTheme} theme`}
+              className="inline-flex items-center justify-center min-h-[44px] min-w-[44px] rounded-lg text-[var(--muted)] hover:text-[var(--text-strong)] hover:bg-[var(--hover)] transition-colors"
+            >
+              {resolvedTheme === 'dark' ? (
+                <Sun className="w-[18px] h-[18px]" aria-hidden="true" />
+              ) : (
+                <Moon className="w-[18px] h-[18px]" aria-hidden="true" />
+              )}
+            </button>
+          )}
+
+          <Link
+            to="/settings"
+            aria-label="Settings"
+            title="Settings"
+            className="inline-flex items-center justify-center min-h-[44px] min-w-[44px] rounded-lg text-[var(--muted)] hover:text-[var(--text-strong)] hover:bg-[var(--hover)] transition-colors"
+          >
+            <Settings className="w-[18px] h-[18px]" aria-hidden="true" />
+          </Link>
+
+          <a
+            href="https://github.com/newtene/OpenLearn"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="OpenLearn on GitHub"
+            title="OpenLearn on GitHub"
+            className="hidden sm:inline-flex items-center justify-center min-h-[44px] min-w-[44px] rounded-lg text-[var(--muted)] hover:text-[var(--text-strong)] hover:bg-[var(--hover)] transition-colors"
+          >
+            <GitHubIcon className="w-4 h-4" />
+          </a>
+        </div>
+      </div>
+    </header>
+  )
+}

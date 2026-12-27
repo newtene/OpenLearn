@@ -1,0 +1,158 @@
+[
+  {
+    "id": "mei-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "An inductor of self-inductance $L = 2\\text{ H}$ carries a steady current of $I = 4\\text{ A}$. What is the magnetic energy stored in the inductor?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$8\\text{ J}$"
+      },
+      {
+        "id": "B",
+        "text": "$16\\text{ J}$"
+      },
+      {
+        "id": "C",
+        "text": "$32\\text{ J}$"
+      },
+      {
+        "id": "D",
+        "text": "$4\\text{ J}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The magnetic energy stored in an inductor is given by $$U = \\frac{1}{2} L I^2$$ Substituting $L = 2\\text{ H}$ and $I = 4\\text{ A}$ gives $U = \\frac{1}{2}(2)(4)^2 = 16\\text{ J}$."
+  },
+  {
+    "id": "mei-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "After the current in an ideal inductor reaches a constant steady-state value $I = 5\\text{ A}$, what is the rate at which energy is being input to the inductor?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0\\text{ W}$"
+      },
+      {
+        "id": "B",
+        "text": "$5\\text{ W}$"
+      },
+      {
+        "id": "C",
+        "text": "$12.5\\text{ W}$"
+      },
+      {
+        "id": "D",
+        "text": "$25\\text{ W}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The rate of energy storage is $\\frac{dU}{dt} = L i \\frac{di}{dt}$. Once the current reaches a steady-state value, $\\frac{di}{dt} = 0$, so no more energy is input to the inductor ($\\frac{dU}{dt} = 0\\text{ W}$)."
+  },
+  {
+    "id": "mei-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "At a certain instant, the current through a $0.4\\text{ H}$ inductor is $3\\text{ A}$ and is increasing at a rate of $5\\text{ A/s}$. At what rate is magnetic energy being stored in the inductor at this instant?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.8\\text{ W}$"
+      },
+      {
+        "id": "B",
+        "text": "$2.0\\text{ W}$"
+      },
+      {
+        "id": "C",
+        "text": "$6.0\\text{ W}$"
+      },
+      {
+        "id": "D",
+        "text": "$12.0\\text{ W}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using the rate of energy storage formula $$\\frac{dU}{dt} = L i \\frac{di}{dt}$$ Substituting $L = 0.4\\text{ H}$, $i = 3\\text{ A}$, and $\\frac{di}{dt} = 5\\text{ A/s}$ gives $\\frac{dU}{dt} = (0.4)(3)(5) = 6.0\\text{ W}$."
+  },
+  {
+    "id": "mei-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If the magnetic field $B$ inside a region of space is tripled, by what factor does the magnetic energy density $u_B$ change?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3$"
+      },
+      {
+        "id": "B",
+        "text": "$6$"
+      },
+      {
+        "id": "C",
+        "text": "$9$"
+      },
+      {
+        "id": "D",
+        "text": "$27$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Magnetic energy density is given by $$u_B = \\frac{B^2}{2\\mu_0}$$ Since $u_B \\propto B^2$, tripling $B$ increases $u_B$ by a factor of $3^2 = 9$."
+  },
+  {
+    "id": "mei-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The current in a $2\\text{ H}$ inductor increases from $2\\text{ A}$ to $6\\text{ A}$. How much energy is supplied by the external source to build up this additional magnetic energy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$16\\text{ J}$"
+      },
+      {
+        "id": "B",
+        "text": "$32\\text{ J}$"
+      },
+      {
+        "id": "C",
+        "text": "$36\\text{ J}$"
+      },
+      {
+        "id": "D",
+        "text": "$40\\text{ J}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Integrating $dU = L i \\, di$ from $I_i = 2\\text{ A}$ to $I_f = 6\\text{ A}$ gives $$\\Delta U = L \\int_{2}^{6} i \\, di = \\frac{1}{2} L (I_f^2 - I_i^2)$$ Substituting $L = 2\\text{ H}$ yields $\\Delta U = \\frac{1}{2}(2)(6^2 - 2^2) = 36 - 4 = 32\\text{ J}$."
+  },
+  {
+    "id": "mei-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A long air-core solenoid has an interior volume $V = 5 \\times 10^{-4}\\text{ m}^3$ and a uniform magnetic field $B = 0.2\\text{ T}$. Taking $\\mu_0 = 4\\pi \\times 10^{-7}\\text{ T m/A}$, what is the total magnetic energy stored inside the solenoid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{5}{\\pi}\\text{ J}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{10}{\\pi}\\text{ J}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{25}{\\pi}\\text{ J}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{50}{\\pi}\\text{ J}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The total magnetic energy is the product of the magnetic energy density and the volume: $$U = u_B V = \\frac{B^2}{2\\mu_0} V$$ Substituting $B = 0.2\\text{ T}$, $\\mu_0 = 4\\pi \\times 10^{-7}\\text{ T m/A}$, and $V = 5 \\times 10^{-4}\\text{ m}^3$ gives $U = \\frac{(0.2)^2}{2(4\\pi \\times 10^{-7})} (5 \\times 10^{-4}) = \\frac{2 \\times 10^{-5}}{8\\pi \\times 10^{-7}} = \\frac{25}{\\pi}\\text{ J}$."
+  }
+]

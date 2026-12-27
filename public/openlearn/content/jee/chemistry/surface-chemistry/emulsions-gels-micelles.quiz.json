@@ -1,0 +1,158 @@
+[
+  {
+    "id": "emu-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is an example of a water-in-oil ($\\text{w/o}$) emulsion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Milk"
+      },
+      {
+        "id": "B",
+        "text": "Vanishing cream"
+      },
+      {
+        "id": "C",
+        "text": "Butter"
+      },
+      {
+        "id": "D",
+        "text": "Rubber latex"
+      }
+    ],
+    "answer": "C",
+    "solution": "Butter and cold cream are water-in-oil ($\\text{w/o}$) emulsions where water is the dispersed phase and oil is the dispersion medium. Milk, vanishing cream, and rubber latex have water as the dispersion medium."
+  },
+  {
+    "id": "emu-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a gel, the dispersed phase and dispersion medium are respectively:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Solid and liquid"
+      },
+      {
+        "id": "B",
+        "text": "Liquid and solid"
+      },
+      {
+        "id": "C",
+        "text": "Liquid and liquid"
+      },
+      {
+        "id": "D",
+        "text": "Gas and solid"
+      }
+    ],
+    "answer": "B",
+    "solution": "A gel is a colloidal system in which a liquid is the dispersed phase and a solid acts as the dispersion medium (for example, jelly, boot polish, processed cheese, and silicic acid)."
+  },
+  {
+    "id": "emu-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement correctly describes the role of soaps as emulsifiers for olive oil and water?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Neutral soaps are more soluble in oil and form $\\text{w/o}$ emulsions"
+      },
+      {
+        "id": "B",
+        "text": "Acidic soaps are more soluble in water and form $\\text{o/w}$ emulsions"
+      },
+      {
+        "id": "C",
+        "text": "Neutral soaps are more soluble in water and form $\\text{o/w}$ emulsions, while acidic soaps are more soluble in oil and form $\\text{w/o}$ emulsions"
+      },
+      {
+        "id": "D",
+        "text": "Both neutral and acidic soaps are insoluble in both phases and act only by unequal wetting"
+      }
+    ],
+    "answer": "C",
+    "solution": "An emulsifier forms a protective film around the droplets of the liquid in which it is less soluble. Neutral soaps are more soluble in water than in olive oil and give $\\text{o/w}$ emulsions, whereas acidic soaps are more soluble in oils than in water and give $\\text{w/o}$ emulsions."
+  },
+  {
+    "id": "emu-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following is a cationic surfactant?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sodium stearate ($\\text{C}_{17}\\text{H}_{35}\\text{COONa}$)"
+      },
+      {
+        "id": "B",
+        "text": "Sodium palmitate ($\\text{C}_{15}\\text{H}_{31}\\text{COONa}$)"
+      },
+      {
+        "id": "C",
+        "text": "Cetyl trimethyl ammonium chloride"
+      },
+      {
+        "id": "D",
+        "text": "Condensation product of a high molar mass alcohol with ethylene oxide"
+      }
+    ],
+    "answer": "C",
+    "solution": "Cetyl trimethyl ammonium chloride (along with octadecyl ammonium chloride and cetyl pyridinium chloride) dissociates in water to yield positively charged surfactant ions, making it a cationic surfactant. Sodium stearate and palmitate are anionic, and the ethylene oxide adduct is non-ionogenic."
+  },
+  {
+    "id": "emu-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An aqueous solution of sodium stearate shows the Tyndall effect only when:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Concentration is below the CMC and temperature is below $T_k$"
+      },
+      {
+        "id": "B",
+        "text": "Concentration is above the CMC ($10^{-4}$ to $10^{-3}\\text{ mol L}^{-1}$) and temperature is above $T_k$"
+      },
+      {
+        "id": "C",
+        "text": "Concentration is below $10^{-5}\\text{ mol L}^{-1}$ at any temperature"
+      },
+      {
+        "id": "D",
+        "text": "It is diluted with pure water so that micelles revert to individual ions"
+      }
+    ],
+    "answer": "B",
+    "solution": "Micelle formation occurs only above both the Kraft temperature ($T_k$) and the Critical Micelle Concentration (CMC, $10^{-4}$ to $10^{-3}\\text{ mol L}^{-1}$ for soaps). Below these thresholds, soap exists as simple ions that do not scatter light; above them, colloidal-sized micelles form and exhibit the Tyndall effect."
+  },
+  {
+    "id": "emu-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Match the phenomena with their correct descriptions:\n1. Syneresis\n2. Thixotropy\n3. Langlois optical method (1954)\n4. Summer's condensation method",
+    "options": [
+      {
+        "id": "A",
+        "text": "1: Reversible sol–gel transformation on shaking; 2: Weeping of liquid from gel; 3: Concentrated $\\text{o/w}$ emulsion preparation; 4: Interfacial area measurement"
+      },
+      {
+        "id": "B",
+        "text": "1: Weeping of trapped liquid from a standing gel; 2: Reversible sol–gel transformation on shaking and standing; 3: Determining interfacial areas in emulsions; 4: Preparing concentrated $\\text{o/w}$ emulsions"
+      },
+      {
+        "id": "C",
+        "text": "1: Imbibition in elastic gels; 2: Coagulation of sols; 3: Electrical conductivity test; 4: Counter-rotary agitation"
+      },
+      {
+        "id": "D",
+        "text": "1: Weeping of trapped liquid from a standing gel; 2: Irreversible dehydration of non-elastic gels; 3: Viscosity measurement; 4: Preparing $\\text{w/o}$ emulsions"
+      }
+    ],
+    "answer": "B",
+    "solution": "Syneresis is the weeping of trapped liquid when a gel stands for a long time; thixotropy is the reversible sol–gel transformation (e.g., in silica, gelatin, and $\\text{Fe(OH)}_3$); Langlois and others (1954) determined interfacial areas in emulsions via optical measurements; and Summer's condensation method is used to prepare concentrated $\\text{o/w}$ emulsions."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "rec-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If a $50\\text{ Hz}$ AC input (with $100\\text{ s}^{-1}$ input pulses) is applied to a half-wave rectifier, what are the output ripple frequency and output pulse rate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$50\\text{ Hz}$ and $50\\text{ s}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$50\\text{ Hz}$ and $100\\text{ s}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$100\\text{ Hz}$ and $100\\text{ s}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$100\\text{ Hz}$ and $50\\text{ s}^{-1}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "A half-wave rectifier passes only one half-cycle (the positive half-cycle) per input AC cycle. Therefore, for a $50\\text{ Hz}$ input, the output ripple frequency is $50\\text{ Hz}$ and the number of output pulses is $50\\text{ s}^{-1}$."
+  },
+  {
+    "id": "rec-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which filter circuit provides the best smoothing to obtain approximately pure DC from a rectifier output?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Capacitor filter"
+      },
+      {
+        "id": "B",
+        "text": "L-C filter"
+      },
+      {
+        "id": "C",
+        "text": "$\\pi$-filter"
+      },
+      {
+        "id": "D",
+        "text": "Half-wave diode filter"
+      }
+    ],
+    "answer": "C",
+    "solution": "The $\\pi$-filter (consisting of an input parallel capacitor $C_1$, a series inductor $L$, and a second parallel capacitor $C_2$ across the load $R_L$) is the best filter and delivers approximately pure DC."
+  },
+  {
+    "id": "rec-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a full-wave bridge rectifier using four identical diodes each of forward resistance $r_d$, what are the effective forward resistance $R_f$ and the Peak Inverse Voltage (PIV) for a peak output voltage $V_m$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$R_f = r_d$ and $\\text{PIV} = V_m$"
+      },
+      {
+        "id": "B",
+        "text": "$R_f = 2r_d$ and $\\text{PIV} = V_m$"
+      },
+      {
+        "id": "C",
+        "text": "$R_f = 2r_d$ and $\\text{PIV} = 2V_m$"
+      },
+      {
+        "id": "D",
+        "text": "$R_f = 4r_d$ and $\\text{PIV} = 2V_m$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In a bridge rectifier, two diodes conduct in series during each half-cycle, so the effective forward resistance is $R_f = 2r_d$. Each reverse-biased diode experiences a Peak Inverse Voltage of $\\text{PIV} = V_s = V_m$."
+  },
+  {
+    "id": "rec-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For a full-wave rectifier, if the effective forward diode resistance $R_f$ equals the load resistance $R_L$, what is the rectification efficiency $\\eta$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$20.3\\%$"
+      },
+      {
+        "id": "B",
+        "text": "$40.6\\%$"
+      },
+      {
+        "id": "C",
+        "text": "$48.2\\%$"
+      },
+      {
+        "id": "D",
+        "text": "$81.2\\%$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For a full-wave or bridge rectifier, $\\eta = \\frac{0.812}{1 + R_f / R_L}$. Setting $R_f = R_L$ gives $\\eta = \\frac{0.812}{1 + 1} = 0.406 = 40.6\\%$."
+  },
+  {
+    "id": "rec-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A rectifier produces a DC output current $I_{\\text{dc}} = 1.0\\text{ A}$ with a form factor $F = \\frac{\\pi}{2}$. What is the RMS value of the AC ripple component $I_{\\text{ac}}$ present in the output?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.482\\text{ A}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.812\\text{ A}$"
+      },
+      {
+        "id": "C",
+        "text": "$1.21\\text{ A}$"
+      },
+      {
+        "id": "D",
+        "text": "$1.57\\text{ A}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The ripple factor is $r = \\sqrt{F^2 - 1} = \\sqrt{(\\pi / 2)^2 - 1} \\approx 1.21$. Since $r = \\frac{I_{\\text{ac}}}{I_{\\text{dc}}}$, we get $I_{\\text{ac}} = r I_{\\text{dc}} = 1.21 \\times 1.0\\text{ A} = 1.21\\text{ A}$."
+  },
+  {
+    "id": "rec-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A centre-tap rectifier and a bridge rectifier both deliver the same peak output voltage $V_m = 50\\text{ V}$ from an AC source of peak voltage $V_{\\text{in}} = 50\\text{ V}$, using diodes of forward resistance $r_d$ and load resistance $R_L$. Which statement is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The centre-tap rectifier has $\\text{PIV} = 100\\text{ V}$ and $I_m = \\frac{V_{\\text{in}}}{r_d + R_L}$, while the bridge rectifier has $\\text{PIV} = 50\\text{ V}$ and $I_m = \\frac{V_{\\text{in}}}{2r_d + R_L}$."
+      },
+      {
+        "id": "B",
+        "text": "Both rectifiers have $\\text{PIV} = 100\\text{ V}$ and $I_m = \\frac{V_{\\text{in}}}{r_d + R_L}$."
+      },
+      {
+        "id": "C",
+        "text": "The centre-tap rectifier has $\\text{PIV} = 50\\text{ V}$ and $I_m = \\frac{V_{\\text{in}}}{2r_d + R_L}$, while the bridge rectifier has $\\text{PIV} = 100\\text{ V}$ and $I_m = \\frac{V_{\\text{in}}}{r_d + R_L}$."
+      },
+      {
+        "id": "D",
+        "text": "The centre-tap rectifier has a ripple factor of $1.21$, while the bridge rectifier has a ripple factor of $0.482$."
+      }
+    ],
+    "answer": "A",
+    "solution": "For the same peak output voltage $V_m = 50\\text{ V}$, a centre-tap rectifier has $\\text{PIV} = 2V_m = 100\\text{ V}$ and only one diode conducts per half-cycle ($I_m = \\frac{V_{\\text{in}}}{r_d + R_L}$). A bridge rectifier has $\\text{PIV} = V_m = 50\\text{ V}$ and two diodes conduct in series ($I_m = \\frac{V_{\\text{in}}}{2r_d + R_L}$)."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "itm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For $x > 1$, $2\\tan^{-1} x$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sin^{-1}\\left(\\frac{2x}{1+x^2}\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\pi - \\sin^{-1}\\left(\\frac{2x}{1+x^2}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\pi - \\sin^{-1}\\left(\\frac{2x}{1+x^2}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\tan^{-1}\\left(\\frac{2x}{1-x^2}\\right)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Let $\\theta = \\tan^{-1} x$. For $x > 1$, $\\theta \\in \\left(\\frac{\\pi}{4}, \\frac{\\pi}{2}\\right)$, so $2\\theta \\in \\left(\\frac{\\pi}{2}, \\pi\\right)$. In this interval, $\\sin^{-1}(\\sin 2\\theta) = \\pi - 2\\theta$, which gives $2\\tan^{-1} x = \\pi - \\sin^{-1}\\left(\\frac{2x}{1+x^2}\\right)$."
+  },
+  {
+    "id": "itm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For all $x \\in [-1, 1]$, the expression $\\sin^{-1}\\sqrt{\\frac{1-x}{2}}$ is identically equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2}\\sin^{-1} x$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\cos^{-1} x$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{2}\\cos^{-1} x$"
+      },
+      {
+        "id": "D",
+        "text": "$\\pi - \\frac{1}{2}\\cos^{-1} x$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Let $\\theta = \\cos^{-1} x \\in [0, \\pi]$, so $\\frac{\\theta}{2} \\in \\left[0, \\frac{\\pi}{2}\\right]$ and $\\sin\\frac{\\theta}{2} \\ge 0$. Then $\\sin^{-1}\\sqrt{\\frac{1-\\cos\\theta}{2}} = \\sin^{-1}\\left(\\sin\\frac{\\theta}{2}\\right) = \\frac{\\theta}{2} = \\frac{1}{2}\\cos^{-1} x$."
+  },
+  {
+    "id": "itm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The value of $\\tan\\left(2\\tan^{-1}\\frac{1}{5} - \\frac{\\pi}{4}\\right)$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{7}{17}$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\frac{7}{17}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{17}{7}$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{17}{7}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $\\left|\\frac{1}{5}\\right| < 1$, $2\\tan^{-1}\\frac{1}{5} = \\tan^{-1}\\left(\\frac{2/5}{1 - 1/25}\\right) = \\tan^{-1}\\frac{5}{12}$. Then $\\tan\\left(\\tan^{-1}\\frac{5}{12} - \\frac{\\pi}{4}\\right) = \\frac{\\frac{5}{12} - 1}{1 + \\frac{5}{12}} = -\\frac{7}{17}$."
+  },
+  {
+    "id": "itm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $x < 0$, then $2\\tan^{-1} x$ expressed in terms of $\\cos^{-1}$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\cos^{-1}\\left(\\frac{1-x^2}{1+x^2}\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\cos^{-1}\\left(\\frac{1-x^2}{1+x^2}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\pi - \\cos^{-1}\\left(\\frac{1-x^2}{1+x^2}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\pi - \\cos^{-1}\\left(\\frac{1-x^2}{1+x^2}\\right)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $x < 0$, $\\theta = \\tan^{-1} x \\in \\left(-\\frac{\\pi}{2}, 0\\right)$, so $2\\theta \\in (-\\pi, 0)$. Since $\\cos^{-1}(\\cos 2\\theta) = -2\\theta$ on $(-\\pi, 0)$, we get $2\\tan^{-1} x = -\\cos^{-1}\\left(\\frac{1-x^2}{1+x^2}\\right)$."
+  },
+  {
+    "id": "itm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $x_1 < x_2 < x_3$ be the real solutions of $\\tan^{-1}\\left(\\frac{2x+1}{x+1}\\right) + \\tan^{-1}\\left(\\frac{2x-1}{x-1}\\right) = 2\\tan^{-1}(x+1)$. Then $2x_1 + x_2 + x_3^2$ equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$2$"
+      },
+      {
+        "id": "D",
+        "text": "$3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Taking $\\tan$ on both sides yields $x = 0$ or $(x^2 - 2)(2x + 1) = 0$, giving candidates $x = -\\sqrt{2}, -\\frac{1}{2}, 0, \\sqrt{2}$. Checking in the original equation rejects $x = -\\sqrt{2}$ (LHS $> 0$ while RHS $< 0$), leaving $x_1 = -\\frac{1}{2}$, $x_2 = 0$, $x_3 = \\sqrt{2}$. Thus $2x_1 + x_2 + x_3^2 = -1 + 0 + 2 = 1$."
+  },
+  {
+    "id": "itm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For $-\\frac{1}{2} \\le x < \\frac{1}{2}$, $3\\cos^{-1} x$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\cos^{-1}(4x^3 - 3x)$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\pi - \\cos^{-1}(4x^3 - 3x)$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\pi + \\cos^{-1}(4x^3 - 3x)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\pi - \\cos^{-1}(4x^3 - 3x)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Let $\\theta = \\cos^{-1} x$. For $-\\frac{1}{2} \\le x < \\frac{1}{2}$, $\\theta \\in \\left(\\frac{\\pi}{3}, \\frac{2\\pi}{3}\\right]$, so $3\\theta \\in (\\pi, 2\\pi]$. In this interval, $\\cos^{-1}(\\cos 3\\theta) = 2\\pi - 3\\theta$, which gives $3\\cos^{-1} x = 2\\pi - \\cos^{-1}(4x^3 - 3x)$."
+  }
+]

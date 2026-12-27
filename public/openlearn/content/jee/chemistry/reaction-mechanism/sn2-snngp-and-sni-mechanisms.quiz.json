@@ -1,0 +1,158 @@
+[
+  {
+    "id": "sn2-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement correctly describes the $S_N2$ mechanism for an alkyl halide $R-X$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is a two-step process that forms a carbocation intermediate."
+      },
+      {
+        "id": "B",
+        "text": "It is a one-step concerted process without any intermediate."
+      },
+      {
+        "id": "C",
+        "text": "Its rate is independent of the concentration of the nucleophile."
+      },
+      {
+        "id": "D",
+        "text": "The nucleophile attacks from the same side as the leaving group."
+      }
+    ],
+    "answer": "B",
+    "solution": "An $S_N2$ reaction is a bimolecular, one-step concerted process in which the incoming nucleophile replaces the leaving group from the opposite side without forming any intermediate."
+  },
+  {
+    "id": "sn2-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the $S_Ni$ reaction of an alcohol $ROH$ with thionyl chloride ($SOCl_2$), what is the stereochemical outcome?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Retention of configuration"
+      },
+      {
+        "id": "B",
+        "text": "Complete inversion of configuration"
+      },
+      {
+        "id": "C",
+        "text": "Formation of a planar carbocation intermediate"
+      },
+      {
+        "id": "D",
+        "text": "No reaction without $ZnCl_2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In the $S_Ni$ mechanism ($ROH + SOCl_2 \\rightarrow RCl + SO_2 + HCl$), an internal nucleophile attacks from the same side as the leaving group, resulting in retention of configuration."
+  },
+  {
+    "id": "sn2-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the transition state of an $S_N2$ reaction, what are the hybridisation state and valency of the carbon atom undergoing substitution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$sp^3$-hybridised and tetravalent"
+      },
+      {
+        "id": "B",
+        "text": "$sp^2$-hybridised and trivalent"
+      },
+      {
+        "id": "C",
+        "text": "$sp^2$-hybridised and pentavalent"
+      },
+      {
+        "id": "D",
+        "text": "$sp$-hybridised and pentavalent"
+      }
+    ],
+    "answer": "C",
+    "solution": "During an $S_N2$ reaction, the carbon atom's hybridisation changes from $sp^3$ in the reactant to $sp^2$ in the transition state, where it is pentavalent with relatively long, weak partial bonds to $Nu^{\\delta-}$ and $LG^{\\delta-}$."
+  },
+  {
+    "id": "sn2-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which set of conditions is required for a compound to undergo the intramolecular $S_N2$ step in $S_N\\text{NGP}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lone pair at the 2nd or 4th atom relative to the leaving group, oriented syn to the leaving group"
+      },
+      {
+        "id": "B",
+        "text": "Lone pair at the 3rd, 5th, or 6th atom relative to the leaving group, oriented anti to the leaving group"
+      },
+      {
+        "id": "C",
+        "text": "Presence of $ZnCl_2$ and absence of any lone pair on the substrate"
+      },
+      {
+        "id": "D",
+        "text": "A one-step concerted attack by an external nucleophile from the same side as the leaving group"
+      }
+    ],
+    "answer": "B",
+    "solution": "To show the NGP step (intramolecular $S_N2$), the compound must have a lone pair at the 3rd, 5th, or 6th atom with respect to the leaving group, and the internal nucleophile must be anti to the leaving group."
+  },
+  {
+    "id": "sn2-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Consider a substrate undergoing $S_N\\text{NGP}$ (such as an amine-containing alkyl chloride in DMSO). Which statement correctly describes its mechanism and relative rate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Step I is an intermolecular $S_N2$ and Step II is an intramolecular $S_N2$; overall rate is slower than $S_N1$."
+      },
+      {
+        "id": "B",
+        "text": "Step I is carbocation formation and Step II is internal attack; overall rate lies between $S_N1$ and $S_N2$."
+      },
+      {
+        "id": "C",
+        "text": "Step I is an intramolecular $S_N2$ (NGP step) and Step II is an intermolecular $S_N2$; overall rate is faster than both $S_N1$ and $S_N2$."
+      },
+      {
+        "id": "D",
+        "text": "It is a single-step concerted reaction that is faster than $S_N1$ but slower than $S_N2$."
+      }
+    ],
+    "answer": "C",
+    "solution": "$S_N\\text{NGP}$ is a two-step reaction in which Step I is an intramolecular $S_N2$ (the NGP step) and Step II is an intermolecular $S_N2$. Because of neighbouring group participation, $S_N\\text{NGP}$ is faster than both $S_N1$ and $S_N2$."
+  },
+  {
+    "id": "sn2-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why is thionyl chloride ($SOCl_2$) in the presence of pyridine and heat often considered the best reagent for converting an alcohol ($R-OH$) to an alkyl chloride ($R-Cl$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The by-products ($SO_2$ and $HCl$) are gases that leave the reaction mixture, ensuring there can be no reverse reaction."
+      },
+      {
+        "id": "B",
+        "text": "It generates a stable carbocation intermediate that prevents any side products."
+      },
+      {
+        "id": "C",
+        "text": "It reacts with $AgF$ to form $R-F$ first before converting to $R-Cl$."
+      },
+      {
+        "id": "D",
+        "text": "The reaction is zero-order in both $R-OH$ and $SOCl_2$."
+      }
+    ],
+    "answer": "A",
+    "solution": "When $R-OH$ reacts with $SOCl_2$ in the presence of pyridine and heat ($R-OH + SOCl_2 \\rightarrow R-Cl + SO_2 + HCl$), the gaseous by-products $SO_2$ and $HCl$ escape from the reaction mixture, ensuring that no reverse reaction can occur."
+  }
+]

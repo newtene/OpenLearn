@@ -1,0 +1,158 @@
+[
+  {
+    "id": "tfi-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When a light wave traveling in a rarer medium reflects off the boundary of a denser medium, what sudden phase change (and equivalent path difference) does it experience?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phase change of $0$, equivalent to $0$ path difference"
+      },
+      {
+        "id": "B",
+        "text": "Phase change of $\\pi$, equivalent to $\\lambda/2$ path difference"
+      },
+      {
+        "id": "C",
+        "text": "Phase change of $\\pi/2$, equivalent to $\\lambda/4$ path difference"
+      },
+      {
+        "id": "D",
+        "text": "Phase change of $2\\pi$, equivalent to $\\lambda$ path difference"
+      }
+    ],
+    "answer": "B",
+    "solution": "Reflection from an optically denser medium introduces a sudden phase change of $\\pi$ radians, which is equivalent to an extra path difference of $\\frac{\\lambda}{2}$."
+  },
+  {
+    "id": "tfi-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why is thin-film interference generally viewed in reflected light rather than transmitted light?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No interference occurs in transmitted light"
+      },
+      {
+        "id": "B",
+        "text": "Transmitted light only interferes for ultraviolet wavelengths"
+      },
+      {
+        "id": "C",
+        "text": "The amplitudes of the interfering transmitted waves differ substantially, giving poor fringe contrast"
+      },
+      {
+        "id": "D",
+        "text": "Refraction destroys coherence in transmitted light"
+      }
+    ],
+    "answer": "C",
+    "solution": "In transmitted light, the directly transmitted wave has a much larger amplitude than the wave transmitted after internal reflections, resulting in poor fringe contrast."
+  },
+  {
+    "id": "tfi-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A thin film of refractive index $\\mu$ and thickness $d$ is surrounded by a rarer medium on both sides. What is the condition for constructive interference in **transmitted** light at normal incidence (where $\\lambda$ is the free-space wavelength)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\mu d = n\\lambda$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\mu d = \\left(n + \\frac{1}{2}\\right)\\lambda$"
+      },
+      {
+        "id": "C",
+        "text": "$\\mu d = n\\lambda$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\mu d = \\left(n + \\frac{1}{4}\\right)\\lambda$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Neither internal reflection in transmitted light suffers a $\\pi$ phase change when the film is surrounded by a rarer medium on both sides, so constructive interference occurs when the optical path difference $2\\mu d = n\\lambda$."
+  },
+  {
+    "id": "tfi-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A glass lens ($n_3 = 1.50$) is coated with a thin film of $\\text{MgF}_2$ ($n_2 = 1.38$) in air ($n_1 = 1.00$). What is the least thickness of the coating required to suppress reflection of light of wavelength $\\lambda$ at normal incidence?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\lambda}{2n_2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\lambda}{4n_2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\lambda}{2n_3}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\lambda}{4n_3}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Because $n_1 < n_2 < n_3$, both reflections introduce a $\\pi$ phase shift, giving zero net reflection phase shift. Destructive interference requires $2n_2 L = \\left(m + \\frac{1}{2}\\right)\\lambda$. Setting $m = 0$ gives $L_{\\min} = \\frac{\\lambda}{4n_2}$."
+  },
+  {
+    "id": "tfi-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Light from a source reaches a point $P$ via two paths: directly, and after reflection from a plane mirror. Each path individually produces intensity $I$ at $P$. If the geometrical path difference between the two paths is $\\frac{3\\lambda}{2}$, what is the resultant intensity at $P$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$I$"
+      },
+      {
+        "id": "C",
+        "text": "$2I$"
+      },
+      {
+        "id": "D",
+        "text": "$4I$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Reflection from the plane mirror introduces an additional path difference of $\\frac{\\lambda}{2}$. Thus the total path difference is $\\frac{3\\lambda}{2} + \\frac{\\lambda}{2} = 2\\lambda$, which satisfies the condition for constructive interference, giving $I_{\\text{res}} = (\\sqrt{I} + \\sqrt{I})^2 = 4I$."
+  },
+  {
+    "id": "tfi-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A ray of light of intensity $I$ is incident on a parallel glass slab, where $25\\%$ of the incident energy is reflected at each reflection and $75\\%$ is transmitted. If the first reflected ray and the second reflected ray (after one internal reflection at the bottom surface) interfere, what is the ratio $I_{\\max} / I_{\\min}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4 : 1$"
+      },
+      {
+        "id": "B",
+        "text": "$7 : 1$"
+      },
+      {
+        "id": "C",
+        "text": "$8 : 1$"
+      },
+      {
+        "id": "D",
+        "text": "$49 : 1$"
+      }
+    ],
+    "answer": "D",
+    "solution": "The first reflected ray has intensity $I_1 = \\frac{1}{4}I$. The second ray is transmitted into the slab ($\\frac{3}{4}I$), reflected at the bottom ($\\frac{1}{4} \\times \\frac{3}{4}I = \\frac{3}{16}I$), and transmitted out ($I_2 = \\frac{3}{4} \\times \\frac{3}{16}I = \\frac{9}{64}I$). Thus $\\frac{I_2}{I_1} = \\frac{9}{16}$, and $\\frac{I_{\\max}}{I_{\\min}} = \\left(\\frac{\\sqrt{9/16} + 1}{\\sqrt{9/16} - 1}\\right)^2 = \\left(\\frac{7/4}{-1/4}\\right)^2 = 49 : 1$."
+  }
+]

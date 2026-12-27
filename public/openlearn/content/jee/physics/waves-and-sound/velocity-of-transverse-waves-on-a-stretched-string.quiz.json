@@ -1,0 +1,158 @@
+[
+  {
+    "id": "vts-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If the tension $T$ in a stretched string is doubled and its linear mass density $\\mu$ is halved, the speed of a transverse wave on the string becomes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$v$"
+      },
+      {
+        "id": "B",
+        "text": "$2v$"
+      },
+      {
+        "id": "C",
+        "text": "$4v$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sqrt{2}v$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The wave speed is given by $v = \\sqrt{\\frac{T}{\\mu}}$. Replacing $T$ with $2T$ and $\\mu$ with $\\frac{\\mu}{2}$ gives $v' = \\sqrt{\\frac{2T}{\\mu/2}} = \\sqrt{\\frac{4T}{\\mu}} = 2v$."
+  },
+  {
+    "id": "vts-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the derivation of $v = \\sqrt{\\frac{T}{\\mu}}$ using a small circular arc segment of length $\\Delta l$ and radius $R$ in the pulse frame, what provides the required centripetal force?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gravitational force on the segment"
+      },
+      {
+        "id": "B",
+        "text": "Horizontal components of tension at both ends"
+      },
+      {
+        "id": "C",
+        "text": "Inward radial components of tension at both ends"
+      },
+      {
+        "id": "D",
+        "text": "Air resistance acting normal to the string"
+      }
+    ],
+    "answer": "C",
+    "solution": "In the pulse frame, the horizontal components $T\\cos(\\Delta\\theta)$ cancel, while the two inward radial components $T\\sin(\\Delta\\theta)$ add to give the net restoring force $F = 2T\\sin(\\Delta\\theta) \\approx \\frac{T\\Delta l}{R}$, which provides the centripetal force $\\mu\\Delta l\\frac{v^2}{R}$."
+  },
+  {
+    "id": "vts-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A wire stretched between two supports $1\\text{ m}$ apart carries a hanging mass of $9\\text{ kg}$ and vibrates in its fundamental mode at $750\\text{ Hz}$. If the mass is submerged in a liquid of density $\\frac{5}{9}$ that of the mass, what is the new wave speed in the wire?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$500\\text{ m/s}$"
+      },
+      {
+        "id": "B",
+        "text": "$750\\text{ m/s}$"
+      },
+      {
+        "id": "C",
+        "text": "$1000\\text{ m/s}$"
+      },
+      {
+        "id": "D",
+        "text": "$1200\\text{ m/s}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Initially, $\\lambda = 2L = 2\\text{ m}$, so $v_A = f_A\\lambda = 750 \\times 2 = 1500\\text{ m/s}$. Submerging the weight reduces effective gravity to $g' = g\\left(1 - \\frac{5}{9}\\right) = \\frac{4}{9}g$, so $v_B = 1500\\sqrt{\\frac{4}{9}} = 1000\\text{ m/s}$."
+  },
+  {
+    "id": "vts-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A uniform rope of length $L$ hangs vertically from a ceiling. What is the speed of a transverse wave at a distance $x$ from the lower free end?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sqrt{gx}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sqrt{g(L - x)}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{\\frac{gx}{2}}$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\sqrt{gx}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "At a distance $x$ above the lower free end, the tension is the weight of the rope below it: $T = \\left(\\frac{M}{L}x\\right)g$. Dividing by $\\mu = \\frac{M}{L}$ gives $v = \\sqrt{\\frac{T}{\\mu}} = \\sqrt{gx}$."
+  },
+  {
+    "id": "vts-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A wire of linear mass density $9.8 \\times 10^{-3}\\text{ kg/m}$ passes over a frictionless pulley at the top of a $30^\\circ$ frictionless incline. Mass $M_1$ rests on the incline and mass $M_2$ hangs vertically in equilibrium. If a transverse wave travels along the wire at $100\\text{ m/s}$, what are $M_1$ and $M_2$? ($g = 9.8\\text{ m/s}^2$)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$M_1 = 10\\text{ kg},\\ M_2 = 20\\text{ kg}$"
+      },
+      {
+        "id": "B",
+        "text": "$M_1 = 20\\text{ kg},\\ M_2 = 10\\text{ kg}$"
+      },
+      {
+        "id": "C",
+        "text": "$M_1 = 15\\text{ kg},\\ M_2 = 10\\text{ kg}$"
+      },
+      {
+        "id": "D",
+        "text": "$M_1 = 20\\text{ kg},\\ M_2 = 20\\text{ kg}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Tension is $T = v^2\\mu = (100)^2 \\times 9.8 \\times 10^{-3} = 98\\text{ N}$. For vertical equilibrium of $M_2$, $M_2 = \\frac{T}{g} = \\frac{98}{9.8} = 10\\text{ kg}$. For $M_1$ on the $30^\\circ$ incline, $M_1 g \\sin 30^\\circ = T \\implies M_1 = \\frac{98}{9.8 \\times 0.5} = 20\\text{ kg}$."
+  },
+  {
+    "id": "vts-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A uniform rope of mass $0.1\\text{ kg}$ and length $2.45\\text{ m}$ hangs vertically from a ceiling. How much time does a transverse pulse take to travel the full length of the rope? ($g = 9.8\\text{ m/s}^2$)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.5\\text{ s}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.71\\text{ s}$"
+      },
+      {
+        "id": "C",
+        "text": "$1.0\\text{ s}$"
+      },
+      {
+        "id": "D",
+        "text": "$2.0\\text{ s}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since $v(x) = \\frac{dx}{dt} = \\sqrt{gx}$, integrating $dt = \\frac{dx}{\\sqrt{gx}}$ from $x = 0$ to $x = L$ yields $t = 2\\sqrt{\\frac{L}{g}}$. With $L = 2.45\\text{ m}$ and $g = 9.8\\text{ m/s}^2$, $t = 2\\sqrt{\\frac{2.45}{9.8}} = 2\\sqrt{0.25} = 1.0\\text{ s}$."
+  }
+]

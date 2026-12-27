@@ -1,0 +1,158 @@
+[
+  {
+    "id": "thrm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is an example of a thermoneutral reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Slaking of lime"
+      },
+      {
+        "id": "B",
+        "text": "Combustion of ethanol"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{AgClO}_2(s) \\longrightarrow \\text{Ag}(s) + \\frac{1}{2}\\,\\text{Cl}_2(g) + \\text{O}_2(g)$ with $\\Delta H^\\circ = 0$"
+      },
+      {
+        "id": "D",
+        "text": "Dissolution of $\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}(s)$ in water with $\\Delta_{\\text{sol}} H = 11.71\\text{ kJ}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "A thermoneutral reaction is one in which heat is neither absorbed nor released ($\\Delta H^\\circ = 0$). The decomposition of $\\text{AgClO}_2(s)$ with $\\Delta H^\\circ = 0$ is thermoneutral, whereas slaking of lime and combustion of ethanol are exothermic, and dissolution of $\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}(s)$ is endothermic."
+  },
+  {
+    "id": "thrm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which condition is true for an exothermic reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sum H_{\\text{Reactant}} < \\sum H_{\\text{Product}}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sum U_{\\text{Reactant}} > \\sum U_{\\text{Product}}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sum (\\text{BE})_{\\text{Reactant}} < \\sum (\\text{BE})_{\\text{Product}}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\Delta_r H = 0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For an exothermic reaction, the reactants have greater internal energy, enthalpy, and bond energy than the products: $\\sum U_{\\text{Reactant}} > \\sum U_{\\text{Product}}$, $\\sum H_{\\text{Reactant}} > \\sum H_{\\text{Product}}$, and $\\sum (\\text{BE})_{\\text{Reactant}} > \\sum (\\text{BE})_{\\text{Product}}$."
+  },
+  {
+    "id": "thrm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the old convention, a reaction is written as $\\text{Reactants} \\longrightarrow \\text{Products} + Q$. What does this represent in the modern convention?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Endothermic reaction with $\\Delta H = +Q$"
+      },
+      {
+        "id": "B",
+        "text": "Exothermic reaction with $\\Delta H = -Q$"
+      },
+      {
+        "id": "C",
+        "text": "Thermoneutral reaction with $\\Delta H = 0$"
+      },
+      {
+        "id": "D",
+        "text": "Endothermic reaction with $\\Delta H = -Q$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the old convention, $Q$ represents heat lost, so $+Q$ on the product side indicates an exothermic reaction. In the modern convention, $Q$ represents heat gained by the system, so an exothermic reaction is written as $\\Delta H = -Q$."
+  },
+  {
+    "id": "thrm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For the thermochemical equation $\\text{H}_2(g) + \\text{Cl}_2(g) \\longrightarrow 2\\text{HCl}(g)$ with $\\Delta_r H = -183.92\\text{ kJ}$, how much heat is evolved when $0.5\\text{ mol}$ of $\\text{HCl}(g)$ is formed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$45.98\\text{ kJ}$"
+      },
+      {
+        "id": "B",
+        "text": "$91.96\\text{ kJ}$"
+      },
+      {
+        "id": "C",
+        "text": "$183.92\\text{ kJ}$"
+      },
+      {
+        "id": "D",
+        "text": "$367.84\\text{ kJ}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The balanced equation shows that $183.92\\text{ kJ}$ of heat is evolved when $2\\text{ mol}$ of $\\text{HCl}(g)$ is formed. For $0.5\\text{ mol}$ of $\\text{HCl}(g)$, the heat evolved is $\\frac{0.5}{2} \\times 183.92\\text{ kJ} = 45.98\\text{ kJ}$."
+  },
+  {
+    "id": "thrm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For $\\text{C}_2\\text{H}_5\\text{OH}(l) + 3\\text{O}_2(g) \\longrightarrow 2\\text{CO}_2(g) + 3\\text{H}_2\\text{O}(l)$, $\\Delta_r H^\\circ = -1367\\text{ kJ/mol}$. What does \"per mole\" in $\\text{kJ/mol}$ refer to?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Per $1\\text{ mol}$ of any reactant or product chosen"
+      },
+      {
+        "id": "B",
+        "text": "Per $1\\text{ mol}$ of $\\text{O}_2(g)$ consumed"
+      },
+      {
+        "id": "C",
+        "text": "Per mole of reaction as written ($1\\text{ mol}$ $\\text{C}_2\\text{H}_5\\text{OH}(l)$, $3\\text{ mol}$ $\\text{O}_2(g)$, $2\\text{ mol}$ $\\text{CO}_2(g)$, $3\\text{ mol}$ $\\text{H}_2\\text{O}(l)$)"
+      },
+      {
+        "id": "D",
+        "text": "Per $1\\text{ molecule}$ of $\\text{C}_2\\text{H}_5\\text{OH}(l)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Stoichiometric coefficients in a thermochemical equation always refer to moles (never molecules), and \"per mole\" in $\\Delta_r H^\\circ$ means per mole of reaction as written: per $1\\text{ mol}$ of $\\text{C}_2\\text{H}_5\\text{OH}(l)$, per $3\\text{ mol}$ of $\\text{O}_2(g)$, per $2\\text{ mol}$ of $\\text{CO}_2(g)$, and per $3\\text{ mol}$ of $\\text{H}_2\\text{O}(l)$."
+  },
+  {
+    "id": "thrm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Given $\\text{C}(\\text{diamond}) + \\text{O}_2(g) \\longrightarrow \\text{CO}_2(g)$ ($\\Delta H = -395.41\\text{ kJ}$) and $\\text{C}(\\text{graphite}) + \\text{O}_2(g) \\longrightarrow \\text{CO}_2(g)$ ($\\Delta H = -393.51\\text{ kJ}$), what is $\\Delta H$ for $\\text{C}(\\text{graphite}) \\longrightarrow \\text{C}(\\text{diamond})$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-1.90\\text{ kJ}$"
+      },
+      {
+        "id": "B",
+        "text": "$+1.90\\text{ kJ}$"
+      },
+      {
+        "id": "C",
+        "text": "$-788.92\\text{ kJ}$"
+      },
+      {
+        "id": "D",
+        "text": "$+788.92\\text{ kJ}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Reversing the diamond combustion equation gives $\\text{CO}_2(g) \\longrightarrow \\text{C}(\\text{diamond}) + \\text{O}_2(g)$ with $\\Delta H = +395.41\\text{ kJ}$. Adding this to the graphite combustion equation gives $\\text{C}(\\text{graphite}) \\longrightarrow \\text{C}(\\text{diamond})$ with $\\Delta H = -393.51 + 395.41 = +1.90\\text{ kJ}$."
+  }
+]

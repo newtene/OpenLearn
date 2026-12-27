@@ -1,0 +1,158 @@
+[
+  {
+    "id": "hydc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to IUPAC rules, what is the word root for a continuous parent chain containing 7 carbon atoms?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hex"
+      },
+      {
+        "id": "B",
+        "text": "Hept"
+      },
+      {
+        "id": "C",
+        "text": "Oct"
+      },
+      {
+        "id": "D",
+        "text": "Non"
+      }
+    ],
+    "answer": "B",
+    "solution": "The IUPAC word roots for carbon chains of length 6, 7, 8, and 9 are Hex, Hept, Oct, and Non, respectively. Therefore, a 7-carbon parent chain uses the word root Hept."
+  },
+  {
+    "id": "hydc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When writing the IUPAC name of an organic compound, how are two locant numbers separated from each other, and how is a locant number separated from a word?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hyphens between numbers; commas between numbers and words"
+      },
+      {
+        "id": "B",
+        "text": "Spaces between numbers; hyphens between numbers and words"
+      },
+      {
+        "id": "C",
+        "text": "Commas between numbers; hyphens between numbers and words"
+      },
+      {
+        "id": "D",
+        "text": "Full stops between numbers; spaces between numbers and words"
+      }
+    ],
+    "answer": "C",
+    "solution": "By IUPAC convention, numbers are separated from each other by commas (for example, 2,3), numbers are separated from words by hyphens (for example, 3-ethyl), and the entire name is written as a single word with no spaces."
+  },
+  {
+    "id": "hydc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If two different continuous carbon chains in an alkane both have the same maximum length of 7 carbons, how do you break the tie?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Select the chain drawn horizontally across the page"
+      },
+      {
+        "id": "B",
+        "text": "Select the chain with the fewer substituents"
+      },
+      {
+        "id": "C",
+        "text": "Select the chain with the greater number of substituents"
+      },
+      {
+        "id": "D",
+        "text": "Select the chain containing the heaviest substituent"
+      }
+    ],
+    "answer": "C",
+    "solution": "When chains of equal maximum length compete for selection, IUPAC rules specify choosing the chain that has the greater number of substituents (for example, a 7-carbon chain with 3 side chains is chosen over a 7-carbon chain with 2 side chains)."
+  },
+  {
+    "id": "hydc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following correctly applies the alphabetical order rule to a heptane chain bearing methyl groups at C2 and C3, an ethyl group at C3, and a propyl group at C4?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2,3-dimethyl-3-ethyl-4-propylheptane"
+      },
+      {
+        "id": "B",
+        "text": "3-ethyl-2,3-dimethyl-4-propylheptane"
+      },
+      {
+        "id": "C",
+        "text": "4-propyl-3-ethyl-2,3-dimethylheptane"
+      },
+      {
+        "id": "D",
+        "text": "3-ethyl-4-propyl-2,3-dimethylheptane"
+      }
+    ],
+    "answer": "B",
+    "solution": "Multiplicative prefixes such as di, tri, and tetra are ignored when alphabetizing substituents. Comparing ethyl, methyl, and propyl alphabetically puts ethyl first, methyl second, and propyl third, giving 3-ethyl-2,3-dimethyl-4-propylheptane."
+  },
+  {
+    "id": "hydc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which prefix replaces 'di' when a molecule has two identical complex substituents, such as two 1,1-dimethylethyl groups at C4 and C6 of decane?",
+    "options": [
+      {
+        "id": "A",
+        "text": "bis, giving 4,6-bis-(1,1-dimethylethyl)decane"
+      },
+      {
+        "id": "B",
+        "text": "tris, giving 4,6-tris-(1,1-dimethylethyl)decane"
+      },
+      {
+        "id": "C",
+        "text": "di, giving 4,6-di-(1,1-dimethylethyl)decane"
+      },
+      {
+        "id": "D",
+        "text": "tetrakis, giving 4,6-tetrakis-(1,1-dimethylethyl)decane"
+      }
+    ],
+    "answer": "A",
+    "solution": "When an organic molecule contains more than one identical complex substituent, numerical prefixes di, tri, and tetra are replaced by bis, tris, and tetrakis, respectively. Two 1,1-dimethylethyl groups at C4 and C6 of decane are named 4,6-bis-(1,1-dimethylethyl)decane."
+  },
+  {
+    "id": "hydc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the correct IUPAC name of $\\text{HC}\\equiv\\text{C}-\\text{CH}_2-\\text{CH}=\\text{CH}_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "pent-4-en-1-yne"
+      },
+      {
+        "id": "B",
+        "text": "pent-1-yn-4-ene"
+      },
+      {
+        "id": "C",
+        "text": "pent-1-en-4-yne"
+      },
+      {
+        "id": "D",
+        "text": "pent-2-en-5-yne"
+      }
+    ],
+    "answer": "C",
+    "solution": "Numbering from either end places the multiple bonds at locants 1 and 4. When locants tie from both ends, the double bond is given preference over the triple bond, so the double bond receives locant 1 and the compound is named pent-1-en-4-yne (an alkenyne)."
+  }
+]

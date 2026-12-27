@@ -1,0 +1,158 @@
+[
+  {
+    "id": "dip-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following correctly expresses $1\\text{ D}$ (Debye) in both CGS and SI units?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10^{-18}\\text{ esu cm} = 3.33 \\times 10^{-30}\\text{ C m}$"
+      },
+      {
+        "id": "B",
+        "text": "$10^{-10}\\text{ esu cm} = 3.33 \\times 10^{-22}\\text{ C m}$"
+      },
+      {
+        "id": "C",
+        "text": "$10^{-18}\\text{ esu cm} = 1.60 \\times 10^{-19}\\text{ C m}$"
+      },
+      {
+        "id": "D",
+        "text": "$10^{-8}\\text{ esu cm} = 3.33 \\times 10^{-30}\\text{ C m}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In CGS units, $1\\text{ D} = 10^{-18}\\text{ esu cm}$. Converting $1\\text{ esu} = 3.33 \\times 10^{-10}\\text{ C}$ and $1\\text{ cm} = 10^{-2}\\text{ m}$ gives $1\\text{ D} = 3.33 \\times 10^{-30}\\text{ C m}$."
+  },
+  {
+    "id": "dip-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following sets contains ONLY molecules with zero net dipole moment ($\\mu = 0$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CO}_2$, $\\text{SO}_2$, $\\text{BF}_3$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CS}_2$, $\\text{HgCl}_2$, $\\text{CCl}_4$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{BeF}_2$, $\\text{H}_2\\text{O}$, $\\text{CH}_4$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{BF}_3$, $\\text{NH}_3$, $\\text{CCl}_4$"
+      }
+    ],
+    "answer": "B",
+    "solution": "$\\text{CS}_2$ and $\\text{HgCl}_2$ are symmetrical linear molecules, and $\\text{CCl}_4$ is a symmetrical tetrahedral molecule; all three have $\\mu = 0$. $\\text{SO}_2$, $\\text{H}_2\\text{O}$, and $\\text{NH}_3$ have non-zero dipole moments."
+  },
+  {
+    "id": "dip-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is the dipole moment of $\\text{NH}_3$ ($1.47\\text{ D}$) significantly greater than that of $\\text{NF}_3$ ($0.24\\text{ D}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{NF}_3$ is trigonal planar while $\\text{NH}_3$ is trigonal pyramidal"
+      },
+      {
+        "id": "B",
+        "text": "In $\\text{NH}_3$, the $\\text{N–H}$ bond dipoles reinforce the lone-pair dipole, whereas in $\\text{NF}_3$, the $\\text{N–F}$ bond dipoles oppose the lone-pair dipole"
+      },
+      {
+        "id": "C",
+        "text": "Nitrogen has two lone pairs in $\\text{NF}_3$ and one lone pair in $\\text{NH}_3$"
+      },
+      {
+        "id": "D",
+        "text": "Hydrogen is more electronegative than fluorine"
+      }
+    ],
+    "answer": "B",
+    "solution": "Both molecules are trigonal pyramidal with one lone pair on nitrogen. In $\\text{NH}_3$, $\\text{N}$ is more electronegative than $\\text{H}$, so bond dipoles point toward $\\text{N}$ and add to the lone-pair dipole. In $\\text{NF}_3$, $\\text{F}$ is more electronegative than $\\text{N}$, so bond dipoles point toward $\\text{F}$ and oppose the lone-pair dipole."
+  },
+  {
+    "id": "dip-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following dipole moment orders is CORRECT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CH}_3\\text{F} > \\text{CH}_3\\text{Cl} > \\text{CH}_3\\text{Br} > \\text{CH}_3\\text{I}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{NO}_2^+ > \\text{NO}_2 > \\text{NO}_2^-$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CH}_3\\text{Cl} > \\text{CH}_2\\text{Cl}_2 > \\text{CHCl}_3 > \\text{CCl}_4$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{H}_2\\text{S} > \\text{H}_2\\text{O}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For chloromethanes, the correct order is $\\text{CH}_3\\text{Cl} > \\text{CH}_2\\text{Cl}_2 > \\text{CHCl}_3 > \\text{CCl}_4$ (with $\\text{CCl}_4$ having $\\mu = 0$). The other options reverse the true orders ($\\text{CH}_3\\text{Cl} > \\text{CH}_3\\text{F}$, $\\text{NO}_2^- > \\text{NO}_2 > \\text{NO}_2^+$, and $\\text{H}_2\\text{O} > \\text{H}_2\\text{S}$)."
+  },
+  {
+    "id": "dip-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A diatomic molecule has an experimental dipole moment of $1.5\\text{ D}$ and a theoretical dipole moment (for $100\\%$ ionic character) of $7.5\\text{ D}$. What is its percentage ionic character?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$15\\%$"
+      },
+      {
+        "id": "B",
+        "text": "$20\\%$"
+      },
+      {
+        "id": "C",
+        "text": "$25\\%$"
+      },
+      {
+        "id": "D",
+        "text": "$50\\%$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $\\text{\\% Ionic character} = \\frac{\\text{Experimental }\\mu}{\\text{Theoretical }\\mu} \\times 100 = \\frac{1.5}{7.5} \\times 100 = 20\\%$."
+  },
+  {
+    "id": "dip-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In disubstituted benzene $\\text{C}_6\\text{H}_4\\text{XY}$, how do the substituent effects in nitrophenols differ from those in aminophenols?",
+    "options": [
+      {
+        "id": "A",
+        "text": "In nitrophenols, both $-\\text{OH}$ and $-\\text{NO}_2$ are electron-pushing; in aminophenols, both are electron-withdrawing"
+      },
+      {
+        "id": "B",
+        "text": "In nitrophenols, $-\\text{OH}$ is electron-pushing and $-\\text{NO}_2$ is electron-withdrawing; in aminophenols, both $-\\text{OH}$ and $-\\text{NH}_2$ are electron-pushing"
+      },
+      {
+        "id": "C",
+        "text": "All *para*-disubstituted benzenes have $\\mu = 0$ regardless of whether $\\text{X} = \\text{Y}$ or $\\text{X} \\neq \\text{Y}$"
+      },
+      {
+        "id": "D",
+        "text": "The dipole moment of *ortho*, *meta*, and *para* isomers is identical because the benzene ring is planar"
+      }
+    ],
+    "answer": "B",
+    "solution": "In nitrophenols, $-\\text{OH}$ is electron-pushing while $-\\text{NO}_2$ is electron-withdrawing, whereas in aminophenols both $-\\text{OH}$ and $-\\text{NH}_2$ are electron-pushing. Only when $\\text{X} = \\text{Y}$ does the *para* isomer become symmetrical with $\\mu = 0$."
+  }
+]

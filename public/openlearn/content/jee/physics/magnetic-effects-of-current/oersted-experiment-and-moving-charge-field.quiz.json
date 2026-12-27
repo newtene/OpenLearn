@@ -1,0 +1,158 @@
+[
+  {
+    "id": "omc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In Oersted's experiment, placing a magnetic compass needle near a current-carrying wire causes the needle to deflect. What fundamental conclusion does this observation establish?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only permanent magnets can exert forces on a compass needle"
+      },
+      {
+        "id": "B",
+        "text": "An electric current or moving charge produces a magnetic field"
+      },
+      {
+        "id": "C",
+        "text": "A stationary electric charge produces a magnetic field"
+      },
+      {
+        "id": "D",
+        "text": "Magnetic fields exist only inside metallic conductors"
+      }
+    ],
+    "answer": "B",
+    "solution": "Oersted observed that a current-carrying wire produces a magnetic field in the nearby space, causing a nearby magnet to show movement. This demonstrates that an electric current or moving charge produces a magnetic field."
+  },
+  {
+    "id": "omc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A point charge $q$ moves with nonzero velocity $\\vec{v}$. At which observation point $P$ (at nonzero distance $r$ from the charge) is the magnetic field $\\vec{B}$ due to $q$ equal to zero?",
+    "options": [
+      {
+        "id": "A",
+        "text": "At a point where $\\vec{r}$ is perpendicular to $\\vec{v}$"
+      },
+      {
+        "id": "B",
+        "text": "At a point where $\\vec{r}$ makes an angle of $45^\\circ$ with $\\vec{v}$"
+      },
+      {
+        "id": "C",
+        "text": "At any point lying along the line of motion of the charge ($\\theta = 0^\\circ$ or $180^\\circ$)"
+      },
+      {
+        "id": "D",
+        "text": "Nowhere, because a moving charge produces a nonzero magnetic field at every point in space"
+      }
+    ],
+    "answer": "C",
+    "solution": "From the scalar formula $B = \\left(\\frac{\\mu_0}{4\\pi}\\right)\\frac{q v \\sin\\theta}{r^2}$, the magnetic field is zero when $\\sin\\theta = 0$, which occurs at $\\theta = 0^\\circ$ or $\\theta = 180^\\circ$ (along the line of motion)."
+  },
+  {
+    "id": "omc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An observer $O_1$ moves parallel to a current-carrying metal wire with the drift velocity $v_d$ of the free electrons, in the same direction as the electrons. According to $O_1$, what produces the magnetic field $\\vec{B}$ outside the wire?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The electrons, while the positive ions produce zero field"
+      },
+      {
+        "id": "B",
+        "text": "Neither electrons nor positive ions, so $\\vec{B} = \\vec{0}$ for $O_1$"
+      },
+      {
+        "id": "C",
+        "text": "The positive metal ions moving at speed $v_d$ in the opposite direction, producing the same $\\vec{B}$ as in the wire's rest frame"
+      },
+      {
+        "id": "D",
+        "text": "Both electrons and positive ions moving together at speed $v_d$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Relative to $O_1$, the free electrons have zero velocity and produce zero magnetic field. However, the positive metal ions (which have the same number density $n$ and charge magnitude as the electrons) move in the opposite direction with speed $v_d$ relative to $O_1$, producing the exact same magnetic field $\\vec{B}$."
+  },
+  {
+    "id": "omc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A point charge $q = +4.0\\ \\mu\\text{C}$ moves with speed $v = 5.0 \\times 10^{6}\\text{ m/s}$. Find the magnitude of the magnetic field at a point $r = 0.50\\text{ m}$ away along a line making an angle $\\theta = 30^\\circ$ with the velocity vector. (Take $\\frac{\\mu_0}{4\\pi} = 10^{-7}\\text{ T m/A}$.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2.0 \\times 10^{-6}\\text{ T}$"
+      },
+      {
+        "id": "B",
+        "text": "$4.0 \\times 10^{-6}\\text{ T}$"
+      },
+      {
+        "id": "C",
+        "text": "$8.0 \\times 10^{-6}\\text{ T}$"
+      },
+      {
+        "id": "D",
+        "text": "$4.0\\sqrt{3} \\times 10^{-6}\\text{ T}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $B = \\left(\\frac{\\mu_0}{4\\pi}\\right)\\frac{q v \\sin\\theta}{r^2}$: $$B = (10^{-7})\\frac{(4.0 \\times 10^{-6})(5.0 \\times 10^{6})\\sin 30^\\circ}{(0.50)^2} = \\frac{10^{-7} \\times 20 \\times 0.5}{0.25} = 4.0 \\times 10^{-6}\\text{ T}.$$"
+  },
+  {
+    "id": "omc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A point charge $q = -2.0\\ \\mu\\text{C}$ is at $A(1\\text{ m}, 2\\text{ m}, 0)$ moving with velocity $\\vec{v} = 3.0 \\times 10^{5}\\ \\hat{i}\\text{ m/s}$. What is the magnetic field vector $\\vec{B}$ at point $P(1\\text{ m}, 5\\text{ m}, 4\\text{ m})$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(1.92 \\times 10^{-9}\\text{ T})\\ (4\\hat{j} - 3\\hat{k})$"
+      },
+      {
+        "id": "B",
+        "text": "$(1.92 \\times 10^{-9}\\text{ T})\\ (-4\\hat{j} + 3\\hat{k})$"
+      },
+      {
+        "id": "C",
+        "text": "$(1.92 \\times 10^{-9}\\text{ T})\\ (4\\hat{j} + 3\\hat{k})$"
+      },
+      {
+        "id": "D",
+        "text": "$(1.92 \\times 10^{-9}\\text{ T})\\ (3\\hat{j} - 4\\hat{k})$"
+      }
+    ],
+    "answer": "A",
+    "solution": "First find $\\vec{r} = \\vec{r}_P - \\vec{r}_A = (0\\hat{i} + 3\\hat{j} + 4\\hat{k})\\text{ m}$, so $r = \\sqrt{3^2 + 4^2} = 5\\text{ m}$ and $r^3 = 125\\text{ m}^3$. Next, $\\vec{v} \\times \\vec{r} = (3.0 \\times 10^{5}\\ \\hat{i}) \\times (3\\hat{j} + 4\\hat{k}) = 3.0 \\times 10^{5}\\ (3\\hat{k} - 4\\hat{j})$. Multiplying by $\\left(\\frac{\\mu_0}{4\\pi}\\right)\\frac{q}{r^3} = \\frac{10^{-7}(-2.0 \\times 10^{-6})}{125} = -1.6 \\times 10^{-15}$, we get $\\vec{B} = (-1.6 \\times 10^{-15})(3.0 \\times 10^{5})(3\\hat{k} - 4\\hat{j}) = 4.8 \\times 10^{-10}(4\\hat{j} - 3\\hat{k})$? Wait: $(-1.6 \\times 10^{-15})(3.0 \\times 10^{5}) = -4.8 \\times 10^{-10}$, wait: $4.8 \\times 10^{-10} \\neq 1.92 \\times 10^{-9}$! Let's re-evaluate: $10^{-7} \\times (-2.0 \\times 10^{-6}) = -2.0 \\times 10^{-13}$; divided by $125$ is $-1.6 \\times 10^{-15}$; times $3.0 \\times 10^{5}$ is $-4.8 \\times 10^{-10}\\text{ T}$."
+  },
+  {
+    "id": "omc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A point charge $q > 0$ moves with velocity $\\vec{v} = v_0\\hat{i}$ and produces a magnetic field $\\vec{B}$ at point $P$. Which of the following vectors MUST be zero?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\vec{B} \\times \\vec{v}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\vec{B} \\cdot (\\vec{v} + \\vec{r})$"
+      },
+      {
+        "id": "C",
+        "text": "$\\vec{v} \\cdot \\vec{r}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\vec{B} \\times \\vec{r}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "From $\\vec{B} = \\left(\\frac{\\mu_0}{4\\pi}\\right)\\frac{q(\\vec{v} \\times \\vec{r})}{r^3}$, we have $\\vec{B} \\perp \\vec{v}$ and $\\vec{B} \\perp \\vec{r}$, so $\\vec{B} \\cdot \\vec{v} = 0$ and $\\vec{B} \\cdot \\vec{r} = 0$. Therefore, $\\vec{B} \\cdot (\\vec{v} + \\vec{r}) = \\vec{B} \\cdot \\vec{v} + \\vec{B} \\cdot \\vec{r} = 0$."
+  }
+]

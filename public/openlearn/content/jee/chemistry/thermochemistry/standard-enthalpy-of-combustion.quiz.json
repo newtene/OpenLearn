@@ -1,0 +1,158 @@
+[
+  {
+    "id": "comb-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement accurately defines the standard enthalpy of combustion ($\\Delta_c H^\\circ$) of a substance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Enthalpy change per mole of a substance undergoing complete combustion in excess oxygen, with all reactants and products in their standard states at the specified temperature."
+      },
+      {
+        "id": "B",
+        "text": "Enthalpy change when one mole of a compound is formed from its constituent elements in their most stable reference states."
+      },
+      {
+        "id": "C",
+        "text": "Enthalpy change when any amount of fuel reacts with a limited supply of oxygen to form carbon monoxide."
+      },
+      {
+        "id": "D",
+        "text": "Enthalpy change when one mole of covalent bonds in a gaseous molecule is broken into gaseous atoms."
+      }
+    ],
+    "answer": "A",
+    "solution": "Standard enthalpy of combustion ($\\Delta_c H^\\circ$) is defined as the enthalpy change per mole of a substance undergoing complete combustion in the presence of excess oxygen, with all reactants and products in their standard states at the specified temperature."
+  },
+  {
+    "id": "comb-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For methane at $298.15\\text{ K}$ and $1\\text{ bar}$, $\\Delta_c H^\\circ(\\text{CH}_4, g, 298.15\\text{ K}) = -890.36\\text{ kJ mol}^{-1}$. Which thermochemical equation represents this value?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CH}_4(g) + 2\\text{O}_2(g) \\rightarrow \\text{CO}_2(g) + 2\\text{H}_2\\text{O}(g)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CH}_4(g) + 2\\text{O}_2(g) \\rightarrow \\text{CO}_2(g) + 2\\text{H}_2\\text{O}(l)$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\text{CH}_4(g) + 4\\text{O}_2(g) \\rightarrow 2\\text{CO}_2(g) + 4\\text{H}_2\\text{O}(l)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{CH}_4(g) + \\frac{3}{2}\\text{O}_2(g) \\rightarrow \\text{CO}(g) + 2\\text{H}_2\\text{O}(l)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The equation must represent complete combustion of $1\\text{ mol}$ of $\\text{CH}_4(g)$ to $\\text{CO}_2(g)$ and $\\text{H}_2\\text{O}(l)$, since liquid water is the standard state of water at $298.15\\text{ K}$ and $1\\text{ bar}$."
+  },
+  {
+    "id": "comb-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Using a Hess's law combustion cycle for the decomposition $\\text{C}_6\\text{H}_{14}(g) \\rightarrow \\text{C}_4\\text{H}_8(g) + \\text{C}_2\\text{H}_6(g)$, which expression gives $\\Delta_r H^\\circ$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\Delta_c H^\\circ(\\text{C}_4\\text{H}_8) + \\Delta_c H^\\circ(\\text{C}_2\\text{H}_6) - \\Delta_c H^\\circ(\\text{C}_6\\text{H}_{14})$"
+      },
+      {
+        "id": "B",
+        "text": "$\\Delta_c H^\\circ(\\text{C}_6\\text{H}_{14}) + \\Delta_c H^\\circ(\\text{C}_4\\text{H}_8) + \\Delta_c H^\\circ(\\text{C}_2\\text{H}_6)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\Delta_c H^\\circ(\\text{C}_6\\text{H}_{14}) - \\Delta_c H^\\circ(\\text{C}_4\\text{H}_8) - \\Delta_c H^\\circ(\\text{C}_2\\text{H}_6)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\Delta_c H^\\circ(\\text{C}_4\\text{H}_8) - \\Delta_c H^\\circ(\\text{C}_2\\text{H}_6) - \\Delta_c H^\\circ(\\text{C}_6\\text{H}_{14})$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Because both sides burn completely to $6\\text{CO}_2(g) + 7\\text{H}_2\\text{O}(l)$, Hess's law gives $\\Delta_r H^\\circ = \\sum \\Delta_c H^\\circ(\\text{Reactants}) - \\sum \\Delta_c H^\\circ(\\text{Products}) = \\Delta_c H^\\circ(\\text{C}_6\\text{H}_{14}) - \\Delta_c H^\\circ(\\text{C}_4\\text{H}_8) - \\Delta_c H^\\circ(\\text{C}_2\\text{H}_6)$."
+  },
+  {
+    "id": "comb-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Given $\\Delta_c H^\\circ(\\text{C}, s) = -393.3\\text{ kJ mol}^{-1}$, $\\Delta_c H^\\circ(\\text{S}, s) = -293.72\\text{ kJ mol}^{-1}$, and $\\Delta_c H^\\circ(\\text{CS}_2, l) = -1108.76\\text{ kJ mol}^{-1}$, what is $\\Delta_f H^\\circ(\\text{CS}_2, l)$ for $\\text{C}(s) + 2\\text{S}(s) \\rightarrow \\text{CS}_2(l)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$+128.02\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$-2089.50\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$+421.74\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$-421.74\\text{ kJ mol}^{-1}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $\\Delta_r H^\\circ = \\sum \\Delta_c H^\\circ(\\text{Reactants}) - \\sum \\Delta_c H^\\circ(\\text{Products})$: $\\Delta_f H^\\circ(\\text{CS}_2, l) = [(-393.3) + 2(-293.72)] - (-1108.76) = -980.74 + 1108.76 = +128.02\\text{ kJ mol}^{-1}$."
+  },
+  {
+    "id": "comb-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For $\\text{C}_2\\text{H}_2(g) + \\text{H}_2(g) \\rightarrow \\text{C}_2\\text{H}_4(g)$ at $298\\text{ K}$, given $\\Delta_c H^\\circ(\\text{C}_2\\text{H}_2, g) = -1299.6\\text{ kJ mol}^{-1}$, $\\Delta_c H^\\circ(\\text{H}_2, g) = -285.8\\text{ kJ mol}^{-1}$, and $\\Delta_c H^\\circ(\\text{C}_2\\text{H}_4, g) = -1410.8\\text{ kJ mol}^{-1}$, what is the heat of reaction at constant volume ($\\Delta_r U$)? (Use $R = 8.314 \\times 10^{-3}\\text{ kJ mol}^{-1}\\text{ K}^{-1}$.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-174.60\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$-177.08\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$-172.12\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$+172.12\\text{ kJ mol}^{-1}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "First find $\\Delta_r H = (-1299.6) + (-285.8) - (-1410.8) = -174.6\\text{ kJ mol}^{-1}$. Here $\\Delta n_g = 1 - 2 = -1$. Then $\\Delta_r U = \\Delta_r H - \\Delta n_g R T = -174.6 - (-1)(8.314 \\times 10^{-3})(298) = -174.6 + 2.48 = -172.12\\text{ kJ mol}^{-1}$."
+  },
+  {
+    "id": "comb-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why does $\\text{C}(\\text{diamond}) + \\text{O}_2(g) \\rightarrow \\text{CO}_2(g)$ have $\\Delta H = -395.41\\text{ kJ}$ whereas $\\text{C}(\\text{graphite}) + \\text{O}_2(g) \\rightarrow \\text{CO}_2(g)$ has $\\Delta H = -393.51\\text{ kJ}$, and what is $\\Delta_{\\text{trs}} H$ for $\\text{C}(\\text{graphite}) \\rightarrow \\text{C}(\\text{diamond})$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Enthalpy depends on allotropic form; $\\Delta_{\\text{trs}} H = -1.90\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "Enthalpy depends on allotropic form; $\\Delta_{\\text{trs}} H = +1.90\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "Enthalpy is independent of allotropic form; $\\Delta_{\\text{trs}} H = 0\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "Enthalpy depends only on the product $\\text{CO}_2(g)$; $\\Delta_{\\text{trs}} H = +788.92\\text{ kJ mol}^{-1}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Different allotropic forms have different enthalpies. Using $\\Delta_{\\text{trs}} H = \\Delta_c H(\\text{graphite}) - \\Delta_c H(\\text{diamond}) = (-393.51) - (-395.41) = +1.90\\text{ kJ mol}^{-1}$."
+  }
+]

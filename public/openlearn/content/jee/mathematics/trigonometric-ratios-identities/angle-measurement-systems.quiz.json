@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ang-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the radian measure corresponding to $135^\\circ$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{2\\pi}{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{3\\pi}{4}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{5\\pi}{6}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{3\\pi}{2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $\\pi^c = 180^\\circ$, we have $135^\\circ = 135 \\times \\frac{\\pi}{180} = \\frac{3\\pi}{4}$ radians."
+  },
+  {
+    "id": "ang-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In which quadrant does the angle $-120^\\circ$ lie when measured from the positive $x$-axis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ist quadrant"
+      },
+      {
+        "id": "B",
+        "text": "IInd quadrant"
+      },
+      {
+        "id": "C",
+        "text": "IIIrd quadrant"
+      },
+      {
+        "id": "D",
+        "text": "IVth quadrant"
+      }
+    ],
+    "answer": "C",
+    "solution": "Adding $360^\\circ$ to $-120^\\circ$ gives $-120^\\circ + 360^\\circ = 240^\\circ$. Since $180^\\circ < 240^\\circ < 270^\\circ$, the angle lies in the IIIrd quadrant."
+  },
+  {
+    "id": "ang-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An angle measures $150^g$ in the Centesimal (Grade) system. What is its measure in radians?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\pi}{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2\\pi}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3\\pi}{4}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{5\\pi}{4}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "From $\\frac{G}{100} = \\frac{R}{\\pi / 2}$, substituting $G = 150$ gives $\\frac{150}{100} = \\frac{2R}{\\pi} \\implies \\frac{3}{2} = \\frac{2R}{\\pi} \\implies R = \\frac{3\\pi}{4}$ radians."
+  },
+  {
+    "id": "ang-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Find the degree measure of the angle subtended at the center of a circle of radius $100\\text{ cm}$ by an arc of length $22\\text{ cm}$ (use $\\pi = \\frac{22}{7}$).",
+    "options": [
+      {
+        "id": "A",
+        "text": "$12^\\circ 36'$"
+      },
+      {
+        "id": "B",
+        "text": "$12^\\circ 60'$"
+      },
+      {
+        "id": "C",
+        "text": "$14^\\circ 24'$"
+      },
+      {
+        "id": "D",
+        "text": "$15^\\circ 12'$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $\\theta = \\frac{\\ell}{r} = \\frac{22}{100} = \\frac{11}{50}$ rad. Converting to degrees: $\\frac{11}{50} \\times \\frac{180}{\\pi} = \\frac{11}{50} \\times \\frac{180 \\times 7}{22} = \\frac{126}{10}^\\circ = 12^\\circ + \\frac{6}{10} \\times 60' = 12^\\circ 36'$."
+  },
+  {
+    "id": "ang-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If the arcs of the same length in two circles subtend angles of $65^\\circ$ and $110^\\circ$ at their centers, what is the ratio of their radii $r_1 : r_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$13 : 22$"
+      },
+      {
+        "id": "B",
+        "text": "$22 : 13$"
+      },
+      {
+        "id": "C",
+        "text": "$11 : 13$"
+      },
+      {
+        "id": "D",
+        "text": "$13 : 11$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Let the common arc length be $s$. Converting angles to radians, $\\theta_1 = 65 \\times \\frac{\\pi}{180}$ and $\\theta_2 = 110 \\times \\frac{\\pi}{180}$. Since $s = r_1\\theta_1 = r_2\\theta_2$, we get $\\frac{r_1}{r_2} = \\frac{\\theta_2}{\\theta_1} = \\frac{110}{65} = \\frac{22}{13}$, so $r_1 : r_2 = 22 : 13$."
+  },
+  {
+    "id": "ang-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $D$ and $G$ denote the measures of the same angle in degrees and grades respectively, what is $G - D$ in terms of $D$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{D}{10}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{D}{9}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{9D}{10}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{10D}{9}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "From the conversion relation $\\frac{D}{90} = \\frac{G}{100}$, we have $G = \\frac{10}{9}D$. Therefore, $G - D = \\frac{10}{9}D - D = \\frac{D}{9}$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "lch-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In chemical separation by leaching, how is the desired ore separated from the gangue?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The powdered ore is heated in the absence of air to expel volatile impurities"
+      },
+      {
+        "id": "B",
+        "text": "The ore is treated with a suitable reagent so the ore dissolves while impurities remain insoluble"
+      },
+      {
+        "id": "C",
+        "text": "The ore is separated using an electromagnet on a moving belt"
+      },
+      {
+        "id": "D",
+        "text": "The ore particles are wetted by pine oil and carried into a froth"
+      }
+    ],
+    "answer": "B",
+    "solution": "Leaching involves treating the powdered ore with a suitable reagent (such as an acid, base, or other chemical reagent) so that the ore becomes soluble while the impurities remain insoluble, allowing the ore to be recovered from the solution."
+  },
+  {
+    "id": "lch-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In Bayer's process, powdered red bauxite is digested with concentrated $\\mathrm{NaOH}$ at which temperature and pressure range?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$273\\text{--}300\\text{ K}$ and $1\\text{ bar}$"
+      },
+      {
+        "id": "B",
+        "text": "$473\\text{--}523\\text{ K}$ and $35\\text{--}36\\text{ bar}$"
+      },
+      {
+        "id": "C",
+        "text": "$1470\\text{ K}$ and $1\\text{ bar}$"
+      },
+      {
+        "id": "D",
+        "text": "$873\\text{--}973\\text{ K}$ and $10\\text{--}12\\text{ bar}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In Bayer's process, concentration is carried out by digesting powdered bauxite with a concentrated solution of $\\mathrm{NaOH}$ at $473\\text{--}523\\text{ K}$ and $35\\text{--}36\\text{ bar}$ pressure."
+  },
+  {
+    "id": "lch-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "During Bayer's process on red bauxite containing $\\mathrm{SiO_2}$, iron oxides, and $\\mathrm{TiO_2}$, what happens to $\\mathrm{SiO_2}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It remains insoluble during digestion and is filtered out with iron oxides"
+      },
+      {
+        "id": "B",
+        "text": "It dissolves as sodium silicate during digestion and remains in solution when hydrated $\\mathrm{Al_2O_3}$ precipitates"
+      },
+      {
+        "id": "C",
+        "text": "It precipitates along with $\\mathrm{Al_2O_3.xH_2O}$ when $\\mathrm{CO_2}$ is passed"
+      },
+      {
+        "id": "D",
+        "text": "It escapes as $\\mathrm{SiO_2}$ gas during heating at $1470\\text{ K}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "During digestion with concentrated $\\mathrm{NaOH}$, $\\mathrm{SiO_2}$ dissolves to form sodium silicate (while iron oxides and $\\mathrm{TiO_2}$ remain insoluble). When $\\mathrm{CO_2}$ gas is passed to precipitate $\\mathrm{Al_2O_3.xH_2O(s)}$, sodium silicate remains in the solution."
+  },
+  {
+    "id": "lch-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the cyanide process for leaching silver or gold ($\\mathrm{M = Ag}$ or $\\mathrm{Au}$), which complex ion is formed during leaching with dilute $\\mathrm{NaCN}$ or $\\mathrm{KCN}$ in the presence of air?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[\\mathrm{M(CN)_4}]^{2-}$"
+      },
+      {
+        "id": "B",
+        "text": "$[\\mathrm{M(OH)_4}]^-$"
+      },
+      {
+        "id": "C",
+        "text": "$[\\mathrm{M(CN)_2}]^-$"
+      },
+      {
+        "id": "D",
+        "text": "$[\\mathrm{M(CN)_6}]^{3-}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Leaching silver or gold with dilute $\\mathrm{NaCN}$ or $\\mathrm{KCN}$ in the presence of air ($\\mathrm{O_2}$) follows the reaction $$4\\mathrm{M(s) + 8CN^-(aq) + 2H_2O(l) + O_2(g) \\rightarrow 4[M(CN)_2]^-(aq) + 4OH^-(aq)}$$ forming the dicyano complex $[\\mathrm{M(CN)_2}]^-$."
+  },
+  {
+    "id": "lch-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "How many moles of $\\mathrm{O_2(g)}$ and $\\mathrm{Zn(s)}$ are required, respectively, to leach and completely recover $2\\text{ mol}$ of gold ($\\mathrm{Au}$) via the cyanide process?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.5\\text{ mol}$ of $\\mathrm{O_2}$ and $1\\text{ mol}$ of $\\mathrm{Zn}$"
+      },
+      {
+        "id": "B",
+        "text": "$1\\text{ mol}$ of $\\mathrm{O_2}$ and $1\\text{ mol}$ of $\\mathrm{Zn}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.5\\text{ mol}$ of $\\mathrm{O_2}$ and $2\\text{ mol}$ of $\\mathrm{Zn}$"
+      },
+      {
+        "id": "D",
+        "text": "$1\\text{ mol}$ of $\\mathrm{O_2}$ and $2\\text{ mol}$ of $\\mathrm{Zn}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "From $4\\mathrm{Au + 8CN^- + 2H_2O + O_2 \\rightarrow 4[Au(CN)_2]^- + 4OH^-}$, $4\\text{ mol}$ of $\\mathrm{Au}$ require $1\\text{ mol}$ of $\\mathrm{O_2}$, so $2\\text{ mol}$ of $\\mathrm{Au}$ require $0.5\\text{ mol}$ of $\\mathrm{O_2}$ and form $2\\text{ mol}$ of $[\\mathrm{Au(CN)_2}]^-$. From $2[\\mathrm{Au(CN)_2}]^- + \\mathrm{Zn} \\rightarrow [\\mathrm{Zn(CN)_4}]^{2-} + 2\\mathrm{Au}$, $2\\text{ mol}$ of $[\\mathrm{Au(CN)_2}]^-$ require $1\\text{ mol}$ of $\\mathrm{Zn}$."
+  },
+  {
+    "id": "lch-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In Bayer's process, if $1\\text{ mol}$ of $\\mathrm{Al_2O_3(s)}$ is converted completely into $\\mathrm{Na[Al(OH)_4](aq)}$ and then neutralised with $\\mathrm{CO_2(g)}$ to form $\\mathrm{Al_2O_3.xH_2O(s)}$, how many moles of $\\mathrm{NaHCO_3(aq)}$ are produced?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1\\text{ mol}$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\text{ mol}$"
+      },
+      {
+        "id": "C",
+        "text": "$3\\text{ mol}$"
+      },
+      {
+        "id": "D",
+        "text": "$4\\text{ mol}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In digestion, $1\\text{ mol}$ of $\\mathrm{Al_2O_3(s)}$ produces $2\\text{ mol}$ of $\\mathrm{Na[Al(OH)_4](aq)}$. In neutralisation, $2\\mathrm{Na[Al(OH)_4](aq) + 2CO_2(g) \\rightarrow Al_2O_3.xH_2O(s) + 2NaHCO_3(aq)}$, so $2\\text{ mol}$ of $\\mathrm{NaHCO_3(aq)}$ are produced."
+  }
+]

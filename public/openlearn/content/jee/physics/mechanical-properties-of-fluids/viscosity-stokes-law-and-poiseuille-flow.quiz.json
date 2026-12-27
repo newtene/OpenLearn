@@ -1,0 +1,158 @@
+[
+  {
+    "id": "vsp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following correctly gives the dimensional formula of the coefficient of viscosity $\\eta$ and its SI-to-CGS unit conversion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[M^1 L^{-1} T^{-1}]$ and $1\\text{ decapoise} = 10\\text{ poise}$"
+      },
+      {
+        "id": "B",
+        "text": "$[M^1 L^{1} T^{-2}]$ and $1\\text{ decapoise} = 10\\text{ poise}$"
+      },
+      {
+        "id": "C",
+        "text": "$[M^1 L^{-1} T^{-1}]$ and $1\\text{ poise} = 10\\text{ decapoise}$"
+      },
+      {
+        "id": "D",
+        "text": "$[M^1 L^{-2} T^{-1}]$ and $1\\text{ decapoise} = 100\\text{ poise}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "From $\\eta = \\frac{F/A}{du/dy}$, the dimensions are $\\frac{[M L T^{-2}]/[L^2]}{[T^{-1}]} = [M^1 L^{-1} T^{-1}]$. The SI unit is $\\text{N}\\cdot\\text{s}/\\text{m}^2$ (decapoise) and $1\\text{ decapoise} = 10\\text{ poise}$."
+  },
+  {
+    "id": "vsp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to the standard Reynolds number ($Re$) classification for fluid flow, when is flow strictly classified as laminar?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$Re > 2000$"
+      },
+      {
+        "id": "B",
+        "text": "$Re < 1000$"
+      },
+      {
+        "id": "C",
+        "text": "$1000 \\le Re \\le 2000$"
+      },
+      {
+        "id": "D",
+        "text": "$Re = 2000$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Flow is classified as laminar for $Re < 1000$, often turbulent for $Re > 2000$, and transitional (may be laminar or turbulent) between $1000$ and $2000$."
+  },
+  {
+    "id": "vsp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A flat plate of area $4\\text{ m}^2$ is pulled at a constant speed of $3\\text{ m/s}$ over a $0.5\\text{ m}$ deep layer of liquid whose bottom layer is stationary. If the coefficient of viscosity of the liquid is $0.05\\text{ poise}$, what tangential force is required?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.2\\text{ N}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.12\\text{ N}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.012\\text{ N}$"
+      },
+      {
+        "id": "D",
+        "text": "$12\\text{ N}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Convert viscosity to SI: $\\eta = 0.05\\text{ poise} = 0.05 \\times 10^{-1}\\text{ N}\\cdot\\text{s}/\\text{m}^2 = 5 \\times 10^{-3}\\text{ N}\\cdot\\text{s}/\\text{m}^2$. The velocity gradient is $\\frac{3 - 0}{0.5} = 6\\text{ s}^{-1}$. Thus, $F = \\eta A \\frac{du}{dy} = (5 \\times 10^{-3})(4)(6) = 0.12\\text{ N}$."
+  },
+  {
+    "id": "vsp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A small sphere of mass $m$, radius $r$, and density $\\rho_b$ is released from rest in a stationary viscous fluid of density $\\rho_f$ ($\\rho_b > \\rho_f$) and viscosity $\\eta$. Which expression gives its velocity $v(t)$ as a function of time $t$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$v(t) = V_T e^{-Ct}$"
+      },
+      {
+        "id": "B",
+        "text": "$v(t) = V_T (1 - e^{-Ct})$"
+      },
+      {
+        "id": "C",
+        "text": "$v(t) = V_T (1 + e^{-Ct})$"
+      },
+      {
+        "id": "D",
+        "text": "$v(t) = V_T \\ln(1 + Ct)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Integrating $\\frac{dV}{dt} = K - CV$ with $V(0) = 0$ (where $K = \\frac{mg - F_b}{m}$ and $C = \\frac{6\\pi\\eta r}{m}$) yields $v(t) = \\frac{K}{C}(1 - e^{-Ct}) = V_T(1 - e^{-Ct})$."
+  },
+  {
+    "id": "vsp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two solid spheres of the same material have radii $r$ and $3r$. They are dropped into a long column of viscous oil and reach their respective terminal velocities. What is the ratio of the rate of heat loss of the smaller sphere to that of the larger sphere?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1 : 9$"
+      },
+      {
+        "id": "B",
+        "text": "$1 : 27$"
+      },
+      {
+        "id": "C",
+        "text": "$1 : 81$"
+      },
+      {
+        "id": "D",
+        "text": "$1 : 243$"
+      }
+    ],
+    "answer": "D",
+    "solution": "At terminal velocity, the rate of heat loss is $P = F_{\\text{vis}} V_T = 6\\pi\\eta r V_T^2$. Since $V_T \\propto r^2$, we have $P \\propto r \\cdot (r^2)^2 = r^5$. Thus, the ratio is $\\left(\\frac{r}{3r}\\right)^5 = \\frac{1}{243}$."
+  },
+  {
+    "id": "vsp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two capillary tubes of equal length $l$ and radii $r$ and $2r$ are connected in series across a pressure difference $P$ for a liquid of viscosity $\\eta$. What is the volume flow rate $V$ through the combination?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{16}{17} \\frac{\\pi P r^4}{8\\eta l}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{17}{16} \\frac{\\pi P r^4}{8\\eta l}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{15}{16} \\frac{\\pi P r^4}{8\\eta l}$"
+      },
+      {
+        "id": "D",
+        "text": "$17 \\frac{\\pi P r^4}{8\\eta l}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Let $R_1 = \\frac{8\\eta l}{\\pi r^4}$. For radius $2r$, $R_2 = \\frac{8\\eta l}{\\pi (2r)^4} = \\frac{R_1}{16}$. In series, $R_{\\text{eff}} = R_1 + R_2 = R_1 + \\frac{R_1}{16} = \\frac{17}{16} R_1$. Therefore, $V = \\frac{P}{R_{\\text{eff}}} = \\frac{16}{17} \\frac{P}{R_1} = \\frac{16}{17} \\frac{\\pi P r^4}{8\\eta l}$."
+  }
+]

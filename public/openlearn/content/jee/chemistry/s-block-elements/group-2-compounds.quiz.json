@@ -1,0 +1,158 @@
+[
+  {
+    "id": "g2x-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which alkaline earth metal monoxide is essentially covalent and amphoteric, rather than having an ionic rock-salt structure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$BeO$"
+      },
+      {
+        "id": "B",
+        "text": "$MgO$"
+      },
+      {
+        "id": "C",
+        "text": "$CaO$"
+      },
+      {
+        "id": "D",
+        "text": "$BaO$"
+      }
+    ],
+    "answer": "A",
+    "solution": "All alkaline earth metal monoxides ($MO$) have the rock-salt structure and are ionic and basic except $BeO$, which is essentially covalent and amphoteric."
+  },
+  {
+    "id": "g2x-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following gives the correct order of increasing basic character and thermal stability of Group 2 hydroxides?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$Ba(OH)_2 < Sr(OH)_2 < Ca(OH)_2 < Mg(OH)_2$"
+      },
+      {
+        "id": "B",
+        "text": "$Mg(OH)_2 < Ca(OH)_2 < Sr(OH)_2 < Ba(OH)_2$"
+      },
+      {
+        "id": "C",
+        "text": "$Ca(OH)_2 < Mg(OH)_2 < Sr(OH)_2 < Ba(OH)_2$"
+      },
+      {
+        "id": "D",
+        "text": "$Mg(OH)_2 < Sr(OH)_2 < Ca(OH)_2 < Ba(OH)_2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The solubility, thermal stability, and basic character of alkaline earth metal hydroxides all increase with increasing atomic number from $Mg(OH)_2$ to $Ba(OH)_2$."
+  },
+  {
+    "id": "g2x-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When $Be(OH)_2$ reacts with excess aqueous $OH^-$, what species is formed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$BeO_2^{2-}$"
+      },
+      {
+        "id": "B",
+        "text": "$[Be(OH)_4]^{2-}$"
+      },
+      {
+        "id": "C",
+        "text": "$BeH_2$"
+      },
+      {
+        "id": "D",
+        "text": "$[Be(H_2O)_6]^{2+}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Beryllium hydroxide is amphoteric and dissolves in excess alkali to form the beryllate ion: $Be(OH)_2 + 2OH^- \\rightarrow [Be(OH)_4]^{2-}$."
+  },
+  {
+    "id": "g2x-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is $BeCO_3$ unstable at room temperature and kept only in an atmosphere of $CO_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$Be^{2+}$ has the largest ionic radius in Group 2, making its lattice weak."
+      },
+      {
+        "id": "B",
+        "text": "$BeCO_3$ is strongly basic and absorbs moisture instead of $CO_2$."
+      },
+      {
+        "id": "C",
+        "text": "The very small $Be^{2+}$ cation strongly polarises the large $CO_3^{2-}$ anion, favouring decomposition to $BeO$ and $CO_2$."
+      },
+      {
+        "id": "D",
+        "text": "Beryllium has a $+1$ oxidation state in carbonates."
+      }
+    ],
+    "answer": "C",
+    "solution": "Thermal stability of Group 2 carbonates increases with increasing cationic size. Because $Be^{2+}$ is very small ($31\\text{ pm}$), it strongly polarises $CO_3^{2-}$, making $BeCO_3$ unstable unless kept under a $CO_2$ atmosphere."
+  },
+  {
+    "id": "g2x-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why does the aqueous solubility of alkaline earth metal hydroxides $M(OH)_2$ increase down the group from $Mg(OH)_2$ to $Ba(OH)_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hydration enthalpy increases down the group while lattice enthalpy stays constant."
+      },
+      {
+        "id": "B",
+        "text": "With a common $OH^-$ anion, lattice enthalpy decreases much more than hydration enthalpy as cationic radius increases."
+      },
+      {
+        "id": "C",
+        "text": "Both lattice enthalpy and hydration enthalpy increase down the group, with hydration enthalpy increasing faster."
+      },
+      {
+        "id": "D",
+        "text": "Covalent character increases down the group from $Mg(OH)_2$ to $Ba(OH)_2$."
+      }
+    ],
+    "answer": "B",
+    "solution": "Among Group 2 hydroxides, the $OH^-$ anion is common and small, so cationic radius strongly affects lattice enthalpy. As ionic size increases down the group, lattice enthalpy decreases much more than hydration enthalpy, increasing solubility."
+  },
+  {
+    "id": "g2x-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly explains why both $MCO_3$ and $MSO_4$ become less soluble down Group 2?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The large $CO_3^{2-}$ and $SO_4^{2-}$ anions keep lattice enthalpy almost constant down the group, while hydration enthalpy decreases down the group."
+      },
+      {
+        "id": "B",
+        "text": "Lattice enthalpy increases rapidly down the group because $Ba^{2+}$ forms stronger covalent bonds with oxo-anions."
+      },
+      {
+        "id": "C",
+        "text": "Hydration enthalpy of $Ba^{2+}$ is greater in magnitude than that of $Be^{2+}$."
+      },
+      {
+        "id": "D",
+        "text": "Carbonates and sulphates hydrolyse completely in water as cationic size increases."
+      }
+    ],
+    "answer": "A",
+    "solution": "Because $CO_3^{2-}$ and $SO_4^{2-}$ are much larger than the cations, lattice enthalpy remains almost constant within Group 2. Since hydration enthalpy decreases in magnitude down the group ($Be^{2+} > Mg^{2+} > Ca^{2+} > Sr^{2+} > Ba^{2+}$), solubility decreases down the group."
+  }
+]

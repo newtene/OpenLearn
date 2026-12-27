@@ -1,0 +1,158 @@
+[
+  {
+    "id": "mlt-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the total number of terms in the expansion of $(x + y + z)^{10}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$55$"
+      },
+      {
+        "id": "B",
+        "text": "$66$"
+      },
+      {
+        "id": "C",
+        "text": "$120$"
+      },
+      {
+        "id": "D",
+        "text": "$11$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For a trinomial ($k = 3$) raised to power $n = 10$, the number of terms is $\\binom{n + k - 1}{k - 1} = \\binom{10 + 3 - 1}{3 - 1} = \\binom{12}{2} = \\frac{12 \\times 11}{2} = 66$."
+  },
+  {
+    "id": "mlt-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For which values of $x$ is the infinite expansion $(1 + 3x)^{-2} = 1 - 6x + 27x^2 - \\dots$ valid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$|x| < 3$"
+      },
+      {
+        "id": "B",
+        "text": "$|x| < 1$"
+      },
+      {
+        "id": "C",
+        "text": "$|x| < \\frac{1}{3}$"
+      },
+      {
+        "id": "D",
+        "text": "All $x \\in \\mathbb{R}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The expansion of $(1 + u)^n$ for a negative index $n$ is valid only when $|u| < 1$. Here $u = 3x$, so $|3x| < 1 \\implies |x| < \\frac{1}{3}$."
+  },
+  {
+    "id": "mlt-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the number of dissimilar terms in the expansion of $(1 - 3x + 3x^2 - x^3)^{15}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$46$"
+      },
+      {
+        "id": "B",
+        "text": "$16$"
+      },
+      {
+        "id": "C",
+        "text": "$816$"
+      },
+      {
+        "id": "D",
+        "text": "$136$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Notice that $1 - 3x + 3x^2 - x^3 = (1 - x)^3$. Therefore, $(1 - 3x + 3x^2 - x^3)^{15} = [(1 - x)^3]^{15} = (1 - x)^{45}$, which has $45 + 1 = 46$ dissimilar terms."
+  },
+  {
+    "id": "mlt-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the coefficient of $x^2 y^2 z^3$ in the expansion of $(x - 2y + z)^7$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$840$"
+      },
+      {
+        "id": "B",
+        "text": "$-840$"
+      },
+      {
+        "id": "C",
+        "text": "$420$"
+      },
+      {
+        "id": "D",
+        "text": "$210$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The general term is $\\frac{7!}{r! s! t!} x^r (-2y)^s z^t$. Setting $r = 2, s = 2, t = 3$ (with $2 + 2 + 3 = 7$), the coefficient is $\\frac{7!}{2! 2! 3!} (1)^2 (-2)^2 (1)^3 = 210 \\times 4 = 840$."
+  },
+  {
+    "id": "mlt-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the coefficient of $x^4$ in the expansion of $(3x^2 - x + 2)^6$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2160$"
+      },
+      {
+        "id": "B",
+        "text": "$3600$"
+      },
+      {
+        "id": "C",
+        "text": "$3660$"
+      },
+      {
+        "id": "D",
+        "text": "$1440$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The general term is $\\frac{6!}{p! q! r!} (3x^2)^p (-x)^q (2)^r$ with $p + q + r = 6$ and $2p + q = 4$. The valid $(p, q, r)$ tuples are $(2, 0, 4)$, $(1, 2, 3)$, and $(0, 4, 2)$, giving $\\frac{6!}{2!0!4!}(9)(1)(16) + \\frac{6!}{1!2!3!}(3)(1)(8) + \\frac{6!}{0!4!2!}(1)(1)(4) = 2160 + 1440 + 60 = 3660$."
+  },
+  {
+    "id": "mlt-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For $|x| < 1$, what is the coefficient of $x^{10}$ in the expansion of $(x^4 - 1)^5 (x - 1)^{-5}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$101$"
+      },
+      {
+        "id": "B",
+        "text": "$99$"
+      },
+      {
+        "id": "C",
+        "text": "$100$"
+      },
+      {
+        "id": "D",
+        "text": "$110$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Rewrite $(x^4 - 1)^5 (x - 1)^{-5} = (1 - x^4)^5 (1 - x)^{-5}$. Expanding $(1 - x^4)^5 = {}^5C_0 - {}^5C_1 x^4 + {}^5C_2 x^8 - \\dots$ and using the coefficient of $x^r$ in $(1 - x)^{-5}$ as $\\binom{r+4}{4}$, the coefficient of $x^{10}$ is $1 \\cdot \\binom{14}{4} - 5 \\cdot \\binom{10}{4} + 10 \\cdot \\binom{6}{4} = 1001 - 1050 + 150 = 101$."
+  }
+]

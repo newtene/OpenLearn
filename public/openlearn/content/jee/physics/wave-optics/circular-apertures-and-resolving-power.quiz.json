@@ -1,0 +1,158 @@
+[
+  {
+    "id": "res-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What does the diffraction pattern formed by monochromatic light passing through a small circular aperture consist of?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A single uniform bright circle with a sharp edge and no surrounding rings"
+      },
+      {
+        "id": "B",
+        "text": "A central bright spot (Airy disk) surrounded by alternating dark and bright rings"
+      },
+      {
+        "id": "C",
+        "text": "Equally spaced parallel straight bright and dark bands"
+      },
+      {
+        "id": "D",
+        "text": "A central dark spot surrounded by a single bright ring"
+      }
+    ],
+    "answer": "B",
+    "solution": "Diffraction by a circular aperture produces a central bright spot (the Airy disk) surrounded by concentric, alternating dark and bright rings."
+  },
+  {
+    "id": "res-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to the Rayleigh criterion, two nearby point-source images formed by a lens are just resolved when:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The centres of both bright discs coincide at the exact same point"
+      },
+      {
+        "id": "B",
+        "text": "The two bright discs do not touch each other at all"
+      },
+      {
+        "id": "C",
+        "text": "The centre of one bright disc falls on the periphery of the second bright disc"
+      },
+      {
+        "id": "D",
+        "text": "The resultant intensity has a maximum halfway between the two centres"
+      }
+    ],
+    "answer": "C",
+    "solution": "In the Rayleigh criterion, two images are just resolved when the centre of one bright disc falls on the periphery (first dark ring) of the second, producing a resultant intensity minimum between their centres."
+  },
+  {
+    "id": "res-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why are the objective lenses of powerful microscopes and telescopes kept large in size?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To increase the angular radius of the diffraction disc so images appear magnified"
+      },
+      {
+        "id": "B",
+        "text": "To decrease the angular radius $\\theta$ of the diffraction disc and improve resolution"
+      },
+      {
+        "id": "C",
+        "text": "To eliminate diffraction completely so point sources form exact point images"
+      },
+      {
+        "id": "D",
+        "text": "To increase the wavelength of the incoming light inside the lens"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since the angular radius of the diffraction disc is given by $\\sin\\theta = \\frac{1.22\\lambda}{b}$ (where $b$ is the lens radius), increasing the size of the objective lens decreases $\\theta$ and improves resolution."
+  },
+  {
+    "id": "res-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Light of wavelength $\\lambda = 500\\text{ nm}$ is incident on a circular aperture of diameter $D = 0.50\\text{ mm}$. What is the angular radius $\\theta_1$ of the first dark ring (using the small-angle approximation)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.0 \\times 10^{-3}\\text{ rad}$"
+      },
+      {
+        "id": "B",
+        "text": "$1.22 \\times 10^{-3}\\text{ rad}$"
+      },
+      {
+        "id": "C",
+        "text": "$2.44 \\times 10^{-3}\\text{ rad}$"
+      },
+      {
+        "id": "D",
+        "text": "$6.1 \\times 10^{-4}\\text{ rad}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $\\sin\\theta_1 = \\frac{1.22\\lambda}{D}$ with $\\lambda = 5.0 \\times 10^{-7}\\text{ m}$ and $D = 5.0 \\times 10^{-4}\\text{ m}$, we get $\\theta_1 \\approx \\frac{1.22 \\times 5.0 \\times 10^{-7}}{5.0 \\times 10^{-4}} = 1.22 \\times 10^{-3}\\text{ rad}$."
+  },
+  {
+    "id": "res-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A converging lens of diameter $D$ forms a bright central image disc of radius $R$ on an image plane at distance $d$ using light of wavelength $\\lambda$. If both $\\lambda$ and $d$ are doubled while the diameter $D$ is halved, the new radius of the image disc becomes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2R$"
+      },
+      {
+        "id": "B",
+        "text": "$4R$"
+      },
+      {
+        "id": "C",
+        "text": "$8R$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{R}{2}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The radius of the image disc is $R = \\frac{1.22\\lambda d}{D}$. Replacing $\\lambda \\to 2\\lambda$, $d \\to 2d$, and $D \\to D/2$ gives $$R' = \\frac{1.22(2\\lambda)(2d)}{D/2} = 8 \\left(\\frac{1.22\\lambda d}{D}\\right) = 8R.$$"
+  },
+  {
+    "id": "res-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Using the converging-lens resolution relation $\\sin\\theta = \\frac{1.22\\lambda}{b}$, what is the angular limit of resolution (in radians) for a lens of radius $b = 2.44\\text{ mm}$ when viewing light of wavelength $\\lambda = 600\\text{ nm}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.5 \\times 10^{-4}\\text{ rad}$"
+      },
+      {
+        "id": "B",
+        "text": "$3.0 \\times 10^{-4}\\text{ rad}$"
+      },
+      {
+        "id": "C",
+        "text": "$6.0 \\times 10^{-4}\\text{ rad}$"
+      },
+      {
+        "id": "D",
+        "text": "$1.2 \\times 10^{-3}\\text{ rad}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Converting to SI units, $\\lambda = 6.0 \\times 10^{-7}\\text{ m}$ and $b = 2.44 \\times 10^{-3}\\text{ m}$. Then $$\\theta \\approx \\sin\\theta = \\frac{1.22 \\times 6.0 \\times 10^{-7}}{2.44 \\times 10^{-3}} = \\frac{6.0 \\times 10^{-7}}{2.0 \\times 10^{-3}} = 3.0 \\times 10^{-4}\\text{ rad}.$$"
+  }
+]

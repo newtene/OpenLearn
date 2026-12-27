@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ite-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the real solution of $\\sin^{-1}(x^2 - 3x + 2) + \\cos^{-1}(x^2 - 2x) = \\frac{\\pi}{2}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x = 1$"
+      },
+      {
+        "id": "B",
+        "text": "$x = 2$"
+      },
+      {
+        "id": "C",
+        "text": "$x = 0$"
+      },
+      {
+        "id": "D",
+        "text": "No real solution"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $\\sin^{-1}(f(x)) + \\cos^{-1}(g(x)) = \\frac{\\pi}{2} \\iff f(x) = g(x)$ with $-1 \\le f(x), g(x) \\le 1$, we set $x^2 - 3x + 2 = x^2 - 2x \\implies x = 2$. At $x = 2$, both arguments equal $0 \\in [-1, 1]$, so $x = 2$ is valid."
+  },
+  {
+    "id": "ite-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "How many real values of $x$ satisfy $\\tan^{-1}(\\tan 2) = \\cot^2 x$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$2$"
+      },
+      {
+        "id": "D",
+        "text": "Infinite"
+      }
+    ],
+    "answer": "A",
+    "solution": "Since $2 \\in \\left(\\frac{\\pi}{2}, \\frac{3\\pi}{2}\\right)$, we have $\\tan^{-1}(\\tan 2) = 2 - \\pi < 0$. Because $\\cot^2 x \\ge 0$ for all real $x$ where $\\cot x$ is defined, $\\cot^2 x = 2 - \\pi$ has $0$ real solutions."
+  },
+  {
+    "id": "ite-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $ax + \\sin^{-1}\\{-1 - (x - 3)^2\\} + \\cos^{-1}\\{-1 - (x - 3)^2\\} = 0$ has a real solution, then $a$ equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-\\frac{\\pi}{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\pi}{6}$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\frac{\\pi}{6}$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{\\pi}{4}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For the inverse functions to be defined, $-1 \\le -1 - (x - 3)^2 \\le 1$, which forces $(x - 3)^2 \\le 0$, so $x = 3$. Substituting $x = 3$ gives $3a + \\sin^{-1}(-1) + \\cos^{-1}(-1) = 3a + \\frac{\\pi}{2} = 0 \\implies a = -\\frac{\\pi}{6}$."
+  },
+  {
+    "id": "ite-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The value of $\\sin\\left(2\\sin^{-1}\\frac{3}{5} + \\cos^{-1}\\frac{3}{5}\\right)$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{3}{5}$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\frac{4}{5}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{4}{5}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{7}{25}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using $\\sin^{-1}\\frac{3}{5} + \\cos^{-1}\\frac{3}{5} = \\frac{\\pi}{2}$, the expression becomes $\\sin\\left(\\frac{\\pi}{2} + \\sin^{-1}\\frac{3}{5}\\right) = \\cos\\left(\\sin^{-1}\\frac{3}{5}\\right) = \\sqrt{1 - \\left(\\frac{3}{5}\\right)^2} = \\frac{4}{5}$."
+  },
+  {
+    "id": "ite-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The solution set of $\\tan^{-1}(2x) + \\tan^{-1}(3x) = \\frac{\\pi}{4}$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\left\\{-1, \\frac{1}{6}\\right\\}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\left\\{\\frac{1}{6}\\right\\}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\{-1\\}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\emptyset$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Taking $\\tan$ on both sides gives $\\frac{5x}{1 - 6x^2} = 1 \\implies 6x^2 + 5x - 1 = 0 \\implies x = \\frac{1}{6}$ or $x = -1$. At $x = -1$, $\\tan^{-1}(-2) + \\tan^{-1}(-3) < 0 \\neq \\frac{\\pi}{4}$, so $x = -1$ is extraneous. Only $x = \\frac{1}{6}$ satisfies the equation."
+  },
+  {
+    "id": "ite-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "How many real solutions does the equation $\\sin^{-1}(x^2 - 4x + 5) + \\cos^{-1}(x^2 - 4x + 5) = \\frac{\\pi}{2}$ have?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$2$"
+      },
+      {
+        "id": "D",
+        "text": "Infinite"
+      }
+    ],
+    "answer": "B",
+    "solution": "The domain requires $-1 \\le x^2 - 4x + 5 \\le 1$. Since $x^2 - 4x + 5 = (x - 2)^2 + 1 \\ge 1$, the only possible value is $x = 2$, where $\\sin^{-1}(1) + \\cos^{-1}(1) = \\frac{\\pi}{2}$ holds. Hence there is $1$ real solution."
+  }
+]

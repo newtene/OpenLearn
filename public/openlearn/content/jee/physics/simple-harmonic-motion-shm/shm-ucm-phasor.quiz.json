@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ucm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A particle moves in uniform circular motion counterclockwise on a circle of radius $A$. As the particle moves along the third quadrant (from $R$ to $S$), how does its vertical projection move?",
+    "options": [
+      {
+        "id": "A",
+        "text": "From mean position to positive extreme"
+      },
+      {
+        "id": "B",
+        "text": "From positive extreme to mean position"
+      },
+      {
+        "id": "C",
+        "text": "From mean position to negative extreme"
+      },
+      {
+        "id": "D",
+        "text": "From negative extreme to mean position"
+      }
+    ],
+    "answer": "C",
+    "solution": "In the UCM-to-SHM mapping, $P$ ($0$) is the mean position, $Q$ ($\\pi/2$) is the positive extreme, $R$ ($\\pi$) is the mean position, and $S$ ($3\\pi/2$) is the negative extreme. Moving from $R$ to $S$ maps to moving from the mean position to the negative extreme."
+  },
+  {
+    "id": "ucm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Two particles execute SHM along the same straight line with the same angular frequency $\\omega$ and amplitude $A$. Which statement about their phase difference $\\Delta\\phi$ is always true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It increases linearly with time"
+      },
+      {
+        "id": "B",
+        "text": "It remains constant at all times"
+      },
+      {
+        "id": "C",
+        "text": "It is zero whenever they cross each other"
+      },
+      {
+        "id": "D",
+        "text": "It equals $\\pi$ whenever they are at the mean position"
+      }
+    ],
+    "answer": "B",
+    "solution": "Because both particles have the same angular frequency $\\omega$, their phases are $\\omega t + \\phi_1$ and $\\omega t + \\phi_2$. Their difference is $\\Delta\\phi = (\\omega t + \\phi_2) - (\\omega t + \\phi_1) = \\phi_2 - \\phi_1$, which is constant."
+  },
+  {
+    "id": "ucm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "At $t = 0$, a particle executing SHM of amplitude $A$ and angular frequency $\\omega$ is at $x = +\\frac{A}{2}$ and is moving from the mean position toward the positive extreme. What is its equation of motion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x = A \\sin\\left(\\omega t + \\frac{\\pi}{6}\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$x = A \\sin\\left(\\omega t + \\frac{\\pi}{3}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$x = A \\sin\\left(\\omega t + \\frac{5\\pi}{6}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$x = A \\cos\\left(\\omega t + \\frac{\\pi}{6}\\right)$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Since the particle is moving from the mean position toward the positive extreme, its phasor is in the first quadrant. At $t = 0$, $x = A \\sin\\phi = \\frac{A}{2} \\implies \\phi = \\frac{\\pi}{6}$, giving $x = A \\sin\\left(\\omega t + \\frac{\\pi}{6}\\right)$."
+  },
+  {
+    "id": "ucm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two particles execute SHM on the same straight line with amplitudes $A$ and $2A$ and the same angular frequency $\\omega$. When the first particle is at $+\\frac{A}{\\sqrt{2}}$ and moving toward the mean position, the second particle is at its negative extreme ($-2A$). What is the phase difference between them?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$45^\\circ$"
+      },
+      {
+        "id": "B",
+        "text": "$90^\\circ$"
+      },
+      {
+        "id": "C",
+        "text": "$135^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "$180^\\circ$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The first particle is at $+\\frac{A}{\\sqrt{2}}$ moving toward the mean position, placing its phasor $45^\\circ$ above the horizontal axis. The second particle is at $-2A$, placing its phasor $90^\\circ$ below the horizontal axis. The angle between them is $\\Delta\\phi = 45^\\circ + 90^\\circ = 135^\\circ$."
+  },
+  {
+    "id": "ucm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two particles perform SHM along the same straight line with equal amplitude $A$ and equal time period $T$. At $t = 0$, one particle is at $y_1 = +A$ and the other is at $y_2 = -\\frac{A}{2}$, and they are approaching each other. After what time do they cross each other?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{T}{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{T}{4}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{5T}{6}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{T}{6}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "At $t = 0$, particle 1 is at the top ($90^\\circ$) and particle 2 is in the fourth quadrant ($-30^\\circ$) moving upward, so their phase difference is $120^\\circ$. They cross when their phasors lie on the same horizontal line, symmetrically at $60^\\circ$ on either side of the vertical axis. Thus each phasor rotates by $\\Delta\\theta = 60^\\circ = \\frac{\\pi}{3}$, taking time $\\Delta t = \\frac{\\pi/3}{2\\pi/T} = \\frac{T}{6}$."
+  },
+  {
+    "id": "ucm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two particles execute SHM on the same path with equal amplitude $A$, equal angular frequency $\\omega$, and a constant phase difference $\\Delta\\phi$. At what displacement from the mean position do they cross each other?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$A \\sin\\left(\\frac{\\Delta\\phi}{2}\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$A \\cos\\left(\\frac{\\Delta\\phi}{2}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$A \\cos(\\Delta\\phi)$"
+      },
+      {
+        "id": "D",
+        "text": "$2A \\sin\\left(\\frac{\\Delta\\phi}{2}\\right)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "On the reference circle, the two phasors cross when they lie on the same horizontal line. By symmetry about the vertical axis, each phasor makes an angle $\\frac{\\Delta\\phi}{2}$ with the vertical axis, so their vertical displacement from the mean position is $A \\cos\\left(\\frac{\\Delta\\phi}{2}\\right)$."
+  }
+]

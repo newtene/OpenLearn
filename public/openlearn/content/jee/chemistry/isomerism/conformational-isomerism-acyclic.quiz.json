@@ -1,0 +1,158 @@
+[
+  {
+    "id": "con-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the rotational energy barrier between the staggered and eclipsed conformations of ethane?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$12.5\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$25.0\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$4.0\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$60.0\\text{ kJ mol}^{-1}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The potential energy diagram for rotation around the $\\text{C}-\\text{C}$ bond in ethane shows an energy difference of $12.5\\text{ kJ mol}^{-1}$ between the staggered (minimum) and eclipsed (maximum) conformations."
+  },
+  {
+    "id": "con-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement correctly compares torsional strain and steric strain in conformational isomerism?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Steric strain always dominates over torsional strain."
+      },
+      {
+        "id": "B",
+        "text": "Torsional strain generally dominates over steric strain in most circumstances."
+      },
+      {
+        "id": "C",
+        "text": "Torsional strain only occurs in staggered conformations."
+      },
+      {
+        "id": "D",
+        "text": "Steric strain is the repulsion between bonded electrons of front and back carbons."
+      }
+    ],
+    "answer": "B",
+    "solution": "Torsional strain is the repulsion between the bonded electrons of the front and back carbon atoms, whereas steric strain is the repulsion between atoms or groups of atoms. In most circumstances, torsional strain dominates over steric strain."
+  },
+  {
+    "id": "con-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following represents the correct order of stability for the conformations of $n$-butane around the $\\text{C}_2-\\text{C}_3$ bond?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gauche $>$ Anti $>$ Partially eclipsed $>$ Fully eclipsed"
+      },
+      {
+        "id": "B",
+        "text": "Anti $>$ Partially eclipsed $>$ Gauche $>$ Fully eclipsed"
+      },
+      {
+        "id": "C",
+        "text": "Anti $>$ Gauche $>$ Partially eclipsed $>$ Fully eclipsed"
+      },
+      {
+        "id": "D",
+        "text": "Fully eclipsed $>$ Partially eclipsed $>$ Gauche $>$ Anti"
+      }
+    ],
+    "answer": "C",
+    "solution": "In butane, the anti conformation ($180^\\circ$) has the lowest potential energy and highest stability, followed by gauche ($60^\\circ/300^\\circ$), then partially eclipsed ($120^\\circ/240^\\circ$), and finally fully eclipsed ($0^\\circ/360^\\circ$)."
+  },
+  {
+    "id": "con-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In which of the following compounds is the **anti** conformation more stable than the **gauche** conformation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{HO}-\\text{CH}_2-\\text{CH}_2-\\text{OH}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{HO}-\\text{CH}_2-\\text{CH}_2-\\text{F}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{HOOC}-\\text{CH}_2-\\text{CH}_2-\\text{COOH}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{NaOOC}-\\text{CH}_2-\\text{CH}_2-\\text{COONa}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Ethylene glycol, 2-fluoroethanol, and succinic acid all form stabilizing intramolecular hydrogen bonds in the gauche form, making gauche more stable than anti. In disodium succinate ($\\text{NaOOC}-\\text{CH}_2-\\text{CH}_2-\\text{COONa}$), the two negatively charged $-\\text{COO}^-$ groups repel each other, making the anti conformation more stable."
+  },
+  {
+    "id": "con-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A 1,2-disubstituted ethane exists as a mixture of anti and gauche conformers with $\\mu_a = 0\\text{ D}$ and $\\mu_g = 4.0\\text{ D}$. If the observed net dipole moment is $\\mu_{\\text{net}} = 1.0\\text{ D}$, what is the mole fraction of the **anti** conformer ($x_a$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.25$"
+      },
+      {
+        "id": "B",
+        "text": "$0.50$"
+      },
+      {
+        "id": "C",
+        "text": "$0.75$"
+      },
+      {
+        "id": "D",
+        "text": "$0.80$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using $\\mu_{\\text{net}} = \\mu_a x_a + \\mu_g x_g$ with $\\mu_a = 0$, we get $1.0 = 0 + 4.0 x_g$, so $x_g = \\frac{1.0}{4.0} = 0.25$. Since $x_a + x_g = 1$, $x_a = 1 - 0.25 = 0.75$."
+  },
+  {
+    "id": "con-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why is the gauche conformation more stable than the anti conformation in $\\text{R}_3\\text{N}^+-\\text{CH}_2-\\text{CH}_2-\\text{COO}^-$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Torsional strain is zero only in the gauche form."
+      },
+      {
+        "id": "B",
+        "text": "Electrostatic attraction between the oppositely charged $-\\text{NR}_3^+$ and $-\\text{COO}^-$ groups stabilizes the gauche form."
+      },
+      {
+        "id": "C",
+        "text": "Steric strain is higher in the anti form than in the gauche form."
+      },
+      {
+        "id": "D",
+        "text": "The anti form has a higher dipole moment than the gauche form."
+      }
+    ],
+    "answer": "B",
+    "solution": "In $\\text{R}_3\\text{N}^+-\\text{CH}_2-\\text{CH}_2-\\text{COO}^-$, the positively charged $-\\text{NR}_3^+$ group and negatively charged $-\\text{COO}^-$ group experience an attractive electrostatic interaction when they are close ($60^\\circ$ apart) in the gauche conformation, making gauche more stable than anti."
+  }
+]

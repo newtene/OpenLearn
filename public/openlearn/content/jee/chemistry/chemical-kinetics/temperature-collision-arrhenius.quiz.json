@@ -1,0 +1,158 @@
+[
+  {
+    "id": "arr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For most chemical reactions, the temperature coefficient ($k_{T+10}/k_T$) lies in the range of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.1$ to $0.5$"
+      },
+      {
+        "id": "B",
+        "text": "$1$ to $1.5$"
+      },
+      {
+        "id": "C",
+        "text": "$2$ to $3$"
+      },
+      {
+        "id": "D",
+        "text": "$5$ to $10$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The temperature coefficient $\\text{T.C.} = \\frac{k_{T+10}}{k_T}$ is typically between $2$ and $3$ for most chemical reactions, meaning a $10^\\circ\\text{C}$ rise in temperature doubles or triples the rate."
+  },
+  {
+    "id": "arr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to the Arrhenius equation $k = A e^{-E_a/RT}$, what does the rate constant $k$ approach as temperature $T \\to \\infty$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$A$"
+      },
+      {
+        "id": "C",
+        "text": "$E_a / R$"
+      },
+      {
+        "id": "D",
+        "text": "$\\infty$"
+      }
+    ],
+    "answer": "B",
+    "solution": "As $T \\to \\infty$, the exponent $-\\frac{E_a}{RT} \\to 0$, so $e^{-E_a/RT} \\to 1$ and $k \\to A$, the pre-exponential (frequency) factor."
+  },
+  {
+    "id": "arr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the minimum possible activation energy ($E_a$) for an endothermic reaction with enthalpy change $\\Delta H$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\Delta H / 2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\Delta H$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\Delta H$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In an endothermic reaction, the products lie higher in energy than the reactants by $\\Delta H$. Therefore, the energy barrier from reactants to the activated complex must be at least $\\Delta H$, giving a minimum activation energy equal to $\\Delta H$."
+  },
+  {
+    "id": "arr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For a first-order gaseous reaction, a plot of $\\log_{10} k$ against $1/T$ gives a straight line with a slope of $-8000\\text{ K}$. Using $R = 2\\text{ cal mol}^{-1}\\text{K}^{-1}$, what is the activation energy $E_a$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$16000\\text{ cal}$"
+      },
+      {
+        "id": "B",
+        "text": "$36848\\text{ cal}$"
+      },
+      {
+        "id": "C",
+        "text": "$18424\\text{ cal}$"
+      },
+      {
+        "id": "D",
+        "text": "$4000\\text{ cal}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "From $\\log k = \\log A - \\frac{E_a}{2.303 R}\\left(\\frac{1}{T}\\right)$, the slope is $-\\frac{E_a}{2.303 R} = -8000$. Thus, $E_a = 8000 \\times 2.303 \\times 2 = 36848\\text{ cal}$."
+  },
+  {
+    "id": "arr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For a reversible reaction, $K_{\\text{eq}} = \\frac{k_f}{k_b}$. Which statement is true about a plot of $\\ln K_{\\text{eq}}$ versus $1/T$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The slope is $-E_{af}/R$ for both exothermic and endothermic reactions"
+      },
+      {
+        "id": "B",
+        "text": "The slope is positive for an endothermic reaction ($\\Delta H > 0$)"
+      },
+      {
+        "id": "C",
+        "text": "The slope is $-\\Delta H/R$, which is negative for an endothermic reaction and positive for an exothermic reaction"
+      },
+      {
+        "id": "D",
+        "text": "The y-intercept is always equal to $0$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since $\\ln K_{\\text{eq}} = -\\frac{\\Delta H}{RT} + \\ln\\left(\\frac{A_f}{A_b}\\right)$, the slope of $\\ln K_{\\text{eq}}$ vs $1/T$ is $-\\frac{\\Delta H}{R}$. When $\\Delta H > 0$ (endothermic), the slope is negative; when $\\Delta H < 0$ (exothermic), the slope is positive."
+  },
+  {
+    "id": "arr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which combination of conditions is required for a collision between $A_2$ and $B_2$ molecules to be effective and form $2AB$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kinetic energy $\\ge E_a$ and an oblique collision"
+      },
+      {
+        "id": "B",
+        "text": "Kinetic energy $< E_a$ and a head-on collision"
+      },
+      {
+        "id": "C",
+        "text": "Total energy $\\ge$ threshold energy and a head-on (properly oriented) collision"
+      },
+      {
+        "id": "D",
+        "text": "Passive molecules colliding at high frequency $Z$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Collision theory requires clearing both the energy barrier (total energy $\\ge$ threshold energy, i.e., active molecules with extra energy $\\ge E_a$) and the orientation barrier (proper head-on alignment for $A_2 + B_2 \\to 2AB$, whereas oblique collisions yield no products)."
+  }
+]

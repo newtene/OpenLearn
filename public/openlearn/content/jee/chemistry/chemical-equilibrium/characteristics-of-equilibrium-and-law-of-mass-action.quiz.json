@@ -1,0 +1,158 @@
+[
+  {
+    "id": "lma-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement accurately describes a chemical reaction at equilibrium?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both forward and backward reactions stop completely."
+      },
+      {
+        "id": "B",
+        "text": "The concentrations of reactants and products are always equal."
+      },
+      {
+        "id": "C",
+        "text": "The rate of the forward reaction equals the rate of the backward reaction ($r_f = r_b$)."
+      },
+      {
+        "id": "D",
+        "text": "Equilibrium can be attained in an open vessel even when gases are formed."
+      }
+    ],
+    "answer": "C",
+    "solution": "At chemical equilibrium, the forward and backward reactions continue to occur at equal rates ($r_f = r_b$), keeping macroscopic properties and concentrations constant (not necessarily equal). Equilibrium is dynamic and requires a closed system if gases are involved."
+  },
+  {
+    "id": "lma-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following represents a homogeneous chemical equilibrium?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CaCO}_3(s) \\rightleftharpoons \\text{CaO}(s) + \\text{CO}_2(g)$"
+      },
+      {
+        "id": "B",
+        "text": "$3\\text{Fe}(s) + 4\\text{H}_2\\text{O}(g) \\rightleftharpoons \\text{Fe}_3\\text{O}_4(s) + 4\\text{H}_2(g)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{C}_2\\text{H}_5\\text{OH}(l) + \\text{CH}_3\\text{COOH}(l) \\rightleftharpoons \\text{CH}_3\\text{COOC}_2\\text{H}_5(l) + \\text{H}_2\\text{O}(l)$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\text{Na}_2\\text{O}_2(s) + 2\\text{H}_2\\text{O}(l) \\rightleftharpoons 4\\text{NaOH}(aq) + \\text{O}_2(g)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In a homogeneous equilibrium, all reactants and products are in the same phase. In option C, all four species are in the liquid phase $(l)$, whereas options A, B, and D contain multiple phases."
+  },
+  {
+    "id": "lma-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "On a Rate vs. Time graph for a reversible reaction starting with reactants only, how does the addition of a catalyst change the graph?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It increases $r_f$ more than $r_b$, increasing $K_{eq}$."
+      },
+      {
+        "id": "B",
+        "text": "It decreases $t_{\\text{eq}}$ so equilibrium is reached faster, while $K_{eq}$ remains unchanged."
+      },
+      {
+        "id": "C",
+        "text": "It lowers both $r_f$ and $r_b$ equally and delays equilibrium."
+      },
+      {
+        "id": "D",
+        "text": "It shifts the concentration curves so that $[\\text{Product}] > [\\text{Reactant}]$."
+      }
+    ],
+    "answer": "B",
+    "solution": "A catalyst increases both $k_f$ and $k_b$ by the same relative factor $x$. Therefore, $K_{eq} = \\frac{k_f \\times x}{k_b \\times x} = \\frac{k_f}{k_b}$ is unchanged, and the forward and backward rates meet earlier ($t'_{\\text{eq}} < t^0_{\\text{eq}}$)."
+  },
+  {
+    "id": "lma-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is the active mass of a pure solid or pure liquid treated as constant in the Law of Mass Action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pure solids and liquids do not participate in chemical reactions."
+      },
+      {
+        "id": "B",
+        "text": "Their molar concentration equals $\\frac{d}{M_w}$, which is constant because density and molar mass are constant."
+      },
+      {
+        "id": "C",
+        "text": "Their partial pressure is always equal to $1\\text{ atm}$."
+      },
+      {
+        "id": "D",
+        "text": "Their volume changes proportionally with temperature only."
+      }
+    ],
+    "answer": "B",
+    "solution": "For a pure solid or pure liquid, molar concentration is $\\frac{w}{M_w \\times V} = \\frac{d}{M_w}$. Since density $d$ and molar mass $M_w$ are constant at a given temperature, the active mass remains constant regardless of the total amount present."
+  },
+  {
+    "id": "lma-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For the reaction $m_1 A + m_2 B \\rightleftharpoons n_1 C + n_2 D$, the forward rate constant is $k_f = 6.0 \\times 10^{-3}$ and the backward rate constant is $k_b = 2.0 \\times 10^{-4}$ at $298\\text{ K}$. If a catalyst increases the forward rate by a factor of $5$, what is the new backward rate constant $k'_b$ and the equilibrium constant $K_{eq}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$k'_b = 2.0 \\times 10^{-4}$, $K_{eq} = 150$"
+      },
+      {
+        "id": "B",
+        "text": "$k'_b = 1.0 \\times 10^{-3}$, $K_{eq} = 30$"
+      },
+      {
+        "id": "C",
+        "text": "$k'_b = 4.0 \\times 10^{-5}$, $K_{eq} = 30$"
+      },
+      {
+        "id": "D",
+        "text": "$k'_b = 1.0 \\times 10^{-3}$, $K_{eq} = 150$"
+      }
+    ],
+    "answer": "B",
+    "solution": "A catalyst increases both forward and backward rates by the same factor ($5$), so $k'_b = 5 \\times 2.0 \\times 10^{-4} = 1.0 \\times 10^{-3}$. The equilibrium constant is unaffected by the catalyst: $K_{eq} = \\frac{k_f}{k_b} = \\frac{6.0 \\times 10^{-3}}{2.0 \\times 10^{-4}} = 30$."
+  },
+  {
+    "id": "lma-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two identical closed flasks at the same temperature are filled separately: Flask 1 with $2\\text{ moles}$ of $\\text{HI}(g)$, and Flask 2 with $1\\text{ mole}$ of $\\text{H}_2(g)$ and $1\\text{ mole}$ of $\\text{I}_2(g)$. Once both reach equilibrium via $2\\text{HI}(g) \\rightleftharpoons \\text{H}_2(g) + \\text{I}_2(g)$, which statement is true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Flask 1 will have a higher equilibrium concentration of $\\text{HI}(g)$ than Flask 2."
+      },
+      {
+        "id": "B",
+        "text": "Flask 2 will reach equilibrium with $[\\text{H}_2] = [\\text{I}_2] = [\\text{HI}]$ necessarily."
+      },
+      {
+        "id": "C",
+        "text": "Both flasks will attain the same fixed equilibrium composition with $r_f = r_b$."
+      },
+      {
+        "id": "D",
+        "text": "The equilibrium constant for Flask 1 is the reciprocal of that for Flask 2."
+      }
+    ],
+    "answer": "C",
+    "solution": "Chemical equilibrium can be approached from either side starting with reactants or starting with products. Because both flasks contain the exact same total elemental amounts ($2\\text{ mol H}$ and $2\\text{ mol I}$) in identical volumes at the same temperature, both reach the same fixed equilibrium composition where $r_f = r_b$."
+  }
+]

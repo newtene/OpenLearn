@@ -1,0 +1,158 @@
+[
+  {
+    "id": "rlv-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Colligative properties of a solution depend on:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The chemical nature of the solute particles only"
+      },
+      {
+        "id": "B",
+        "text": "The number of solute particles irrespective of their nature, relative to the total number of particles in solution"
+      },
+      {
+        "id": "C",
+        "text": "The molar mass of the solvent only"
+      },
+      {
+        "id": "D",
+        "text": "The colour and density of the solute"
+      }
+    ],
+    "answer": "B",
+    "solution": "By definition, colligative properties depend strictly on the number of solute particles relative to the total number of particles present in the solution, irrespective of the chemical nature of the solute."
+  },
+  {
+    "id": "rlv-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is NOT one of the four colligative properties of a solution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Relative lowering of vapour pressure"
+      },
+      {
+        "id": "B",
+        "text": "Elevation in boiling point"
+      },
+      {
+        "id": "C",
+        "text": "Vapour pressure of the pure solvent"
+      },
+      {
+        "id": "D",
+        "text": "Osmotic pressure"
+      }
+    ],
+    "answer": "C",
+    "solution": "The four colligative properties are relative lowering of vapour pressure, elevation in boiling point, depression in freezing point, and osmotic pressure. The vapour pressure of the pure solvent ($P^0$) is an intrinsic property of the pure liquid, not a colligative property."
+  },
+  {
+    "id": "rlv-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When a non-volatile solute $A$ is dissolved in a pure volatile solvent $B$ (with pure vapour pressure $P^0$), which statement is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The vapour pressure of the solution is $P_S = \\chi_A P^0$"
+      },
+      {
+        "id": "B",
+        "text": "The escaping tendency of solvent molecules increases"
+      },
+      {
+        "id": "C",
+        "text": "The relative lowering of vapour pressure $\\frac{P^0 - P_S}{P^0}$ equals $\\chi_A$"
+      },
+      {
+        "id": "D",
+        "text": "The vapour pressure of the solution is greater than $P^0$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Adding a non-volatile solute decreases the escaping tendency of solvent molecules, so $P_S < P^0$. By Raoult's law, $P_S = \\chi_B P^0 = (1 - \\chi_A) P^0$, which rearranges to $\\frac{P^0 - P_S}{P^0} = \\chi_A$."
+  },
+  {
+    "id": "rlv-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the vapour pressure lowering caused by adding $50\\text{ g}$ of sucrose (molar mass $= 342\\text{ g/mol}$) to $500\\text{ g}$ of water (molar mass $= 18\\text{ g/mol}$) at $25^\\circ\\text{C}$, given that the vapour pressure of pure water at $25^\\circ\\text{C}$ is $23.8\\text{ mm Hg}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.124\\text{ mm Hg}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.248\\text{ mm Hg}$"
+      },
+      {
+        "id": "C",
+        "text": "$1.24\\text{ mm Hg}$"
+      },
+      {
+        "id": "D",
+        "text": "$23.68\\text{ mm Hg}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Moles of sucrose $n_A = \\frac{50}{342} \\approx 0.146\\text{ mol}$ and moles of water $n_B = \\frac{500}{18} \\approx 27.78\\text{ mol}$. Using $\\Delta P = \\frac{n_A}{n_A + n_B} P^0 = \\frac{0.146}{0.146 + 27.78} \\times 23.8 \\approx 0.124\\text{ mm Hg}$."
+  },
+  {
+    "id": "rlv-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "At $90^\\circ\\text{C}$, the vapour pressure of pure benzene (molar mass $= 78\\text{ g/mol}$) is $1020\\text{ torr}$. A solution of $5\\text{ g}$ of a non-volatile solute in $58.5\\text{ g}$ of benzene has a vapour pressure of $990\\text{ torr}$. Using the exact Raoult's law relation, what is the molar mass of the solute?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$110\\text{ g/mol}$"
+      },
+      {
+        "id": "B",
+        "text": "$127.5\\text{ g/mol}$"
+      },
+      {
+        "id": "C",
+        "text": "$220\\text{ g/mol}$"
+      },
+      {
+        "id": "D",
+        "text": "$342\\text{ g/mol}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Moles of benzene $n_B = \\frac{58.5}{78} = 0.75\\text{ mol}$. Using the exact relation $\\frac{P^0 - P_S}{P_S} = \\frac{n_A}{n_B}$: $\\frac{1020 - 990}{990} = \\frac{n_A}{0.75} \\implies \\frac{1}{33} = \\frac{n_A}{0.75} \\implies n_A = \\frac{1}{44}\\text{ mol}$. Thus $m_A = \\frac{5}{1/44} = 220\\text{ g/mol}$."
+  },
+  {
+    "id": "rlv-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For an ideal solution of a non-volatile solute $A$ in a volatile solvent $B$, if the vapour pressure of the solution is $80\\%$ of the vapour pressure of the pure solvent ($P_S = 0.80 P^0$), what is the exact ratio $\\frac{n_A}{n_B}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.20$"
+      },
+      {
+        "id": "B",
+        "text": "$0.25$"
+      },
+      {
+        "id": "C",
+        "text": "$0.80$"
+      },
+      {
+        "id": "D",
+        "text": "$4.00$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using the exact formula $\\frac{P^0 - P_S}{P_S} = \\frac{n_A}{n_B}$ with $P_S = 0.80 P^0$, we get $\\frac{n_A}{n_B} = \\frac{P^0 - 0.80 P^0}{0.80 P^0} = \\frac{0.20}{0.80} = 0.25$. (Using $P^0$ in the denominator is only a dilute-solution approximation and gives $0.20$.)"
+  }
+]

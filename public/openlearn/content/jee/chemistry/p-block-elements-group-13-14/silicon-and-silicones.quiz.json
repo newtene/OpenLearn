@@ -1,0 +1,158 @@
+[
+  {
+    "id": "sisi-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the percentage abundance of silicon in the Earth's crust, and which element is more abundant than it?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$27.2\\%$, after oxygen ($45.5\\%$)"
+      },
+      {
+        "id": "B",
+        "text": "$45.5\\%$, after oxygen ($27.2\\%$)"
+      },
+      {
+        "id": "C",
+        "text": "$27.2\\%$, after aluminium ($45.5\\%$)"
+      },
+      {
+        "id": "D",
+        "text": "$14.0\\%$, after carbon ($45.5\\%$)"
+      }
+    ],
+    "answer": "A",
+    "solution": "Silicon is the second most abundant element in the Earth's crust at $27.2\\%$ by mass, after oxygen at $45.5\\%$."
+  },
+  {
+    "id": "sisi-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which halogen reacts spontaneously with elemental silicon at room temperature?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Cl}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Br}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{F}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{I}_2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Silicon is particularly unreactive at room temperature toward most elements except fluorine, burning spontaneously in $\\text{F}_2(g)$ at room temperature to form $\\text{SiF}_4(l)$."
+  },
+  {
+    "id": "sisi-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which sequence correctly represents the preparation of high-purity semiconductor-grade silicon?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reduction of $\\text{SiO}_2$ with coke in an electric furnace, followed by treatment with dil. $\\text{H}_2\\text{SO}_4$"
+      },
+      {
+        "id": "B",
+        "text": "Reduction of purified $\\text{SiCl}_4$ or $\\text{SiHCl}_3$ with $\\text{H}_2$, followed by zone refining"
+      },
+      {
+        "id": "C",
+        "text": "Heating $\\text{Mg}_2\\text{Si}$ with steam at redness, followed by fractional distillation"
+      },
+      {
+        "id": "D",
+        "text": "Reaction of $\\text{SiO}_2$ with $\\text{C}$ at $2500^\\circ\\text{C}$ to form $\\text{SiC}$, followed by hydrolysis"
+      }
+    ],
+    "answer": "B",
+    "solution": "Semiconductor-grade silicon of very high purity is obtained by reducing highly purified $\\text{SiCl}_4$ or $\\text{SiHCl}_3$ with dihydrogen ($\\text{H}_2$), followed by purification via zone refining."
+  },
+  {
+    "id": "sisi-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When $\\text{R}_2\\text{SiCl}_2$ and $\\text{R}_2\\text{CCl}_2$ undergo hydrolysis separately, what are their respective final products?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A silicon-ketone ($\\text{R}_2\\text{Si}=\\text{O}$) and a linear carbon polymer"
+      },
+      {
+        "id": "B",
+        "text": "A linear silicone polymer and a ketone ($\\text{R}-\\text{C}(=\\text{O})-\\text{R}$)"
+      },
+      {
+        "id": "C",
+        "text": "A cross-linked 3D silicone and an alcohol ($\\text{R}_3\\text{COH}$)"
+      },
+      {
+        "id": "D",
+        "text": "Silane ($\\text{SiH}_4$) and methane ($\\text{CH}_4$)"
+      }
+    ],
+    "answer": "B",
+    "solution": "$\\text{R}_2\\text{SiCl}_2$ hydrolyzes to $\\text{R}_2\\text{Si(OH)}_2$, which condenses intermolecularly to form a linear silicone. In contrast, $\\text{R}_2\\text{CCl}_2$ hydrolyzes to $\\text{R}_2\\text{C(OH)}_2$, which loses $\\text{H}_2\\text{O}$ readily to form a ketone ($\\text{R}-\\text{C}(=\\text{O})-\\text{R}$)."
+  },
+  {
+    "id": "sisi-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the synthesis of silicone polymers from $\\text{R}_2\\text{SiCl}_2$, which statement accurately describes the effect of adding $\\text{R}_3\\text{SiCl}$ versus $\\text{RSiCl}_3$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{R}_3\\text{SiCl}$ increases cross-linking and hardness, whereas $\\text{RSiCl}_3$ acts as a chain-stopping unit"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{R}_3\\text{SiCl}$ acts as a chain-stopping unit to control chain length, whereas $\\text{RSiCl}_3$ provides 3D cross-linking to control hardness"
+      },
+      {
+        "id": "C",
+        "text": "Both $\\text{R}_3\\text{SiCl}$ and $\\text{RSiCl}_3$ form planar cyclic silicones with 3 to 6 silicon atoms"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{R}_3\\text{SiCl}$ prevents hydrolysis, whereas $\\text{RSiCl}_3$ converts silicones into carborundum"
+      }
+    ],
+    "answer": "B",
+    "solution": "$\\text{R}_3\\text{SiCl}$ hydrolyzes to $\\text{R}_3\\text{SiOH}$, which caps polymer ends and acts as a chain-stopping unit to control chain length. $\\text{RSiCl}_3$ hydrolyzes to $\\text{R}-\\text{Si(OH)}_3$, forming a 3D cross-linked network whose proportion controls the hardness of the polymer."
+  },
+  {
+    "id": "sisi-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following statements about cyclic silicones and silanes is INCORRECT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cyclic silicones can contain 3, 4, 5, or 6 silicon atoms in the ring"
+      },
+      {
+        "id": "B",
+        "text": "Silicon atoms in cyclic silicones are $sp^3$ hybridized, making the rings non-planar"
+      },
+      {
+        "id": "C",
+        "text": "Silanes ($\\text{Si}_n\\text{H}_{2n+2}$) are limited to $\\text{SiH}_4$ and $\\text{Si}_2\\text{H}_6$ due to weak catenation of silicon"
+      },
+      {
+        "id": "D",
+        "text": "Cyclic silicones are planar molecules with $sp^2$ hybridized silicon atoms"
+      }
+    ],
+    "answer": "D",
+    "solution": "Cyclic silicones have $sp^3$ hybridized silicon atoms and are non-planar (not planar $sp^2$ rings). Statements A, B, and C are all correct."
+  }
+]

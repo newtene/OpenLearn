@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cns-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is classified as a trihydric alcohol?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ethanol"
+      },
+      {
+        "id": "B",
+        "text": "Glycol"
+      },
+      {
+        "id": "C",
+        "text": "Glycerol"
+      },
+      {
+        "id": "D",
+        "text": "Sorbitol"
+      }
+    ],
+    "answer": "C",
+    "solution": "Glycerol ($\\mathrm{HO-CH_2-CH(OH)-CH_2-OH}$) contains three $-\\mathrm{OH}$ groups and is therefore a trihydric alcohol. Ethanol is monohydric, glycol is dihydric, and sorbitol is polyhydric."
+  },
+  {
+    "id": "cns-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the common name of benzene-1,3-diol?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Catechol"
+      },
+      {
+        "id": "B",
+        "text": "Resorcinol"
+      },
+      {
+        "id": "C",
+        "text": "Hydroquinol"
+      },
+      {
+        "id": "D",
+        "text": "Pyrogallol"
+      }
+    ],
+    "answer": "B",
+    "solution": "Resorcinol is the common name for benzene-1,3-diol. Catechol is benzene-1,2-diol, hydroquinol is benzene-1,4-diol, and pyrogallol is benzene-1,2,3-triol."
+  },
+  {
+    "id": "cns-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the classification of $\\mathrm{CH_3-C(CH_3)_2-CH_2-OH}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Primary ($1^\\circ$) alcohol"
+      },
+      {
+        "id": "B",
+        "text": "Secondary ($2^\\circ$) alcohol"
+      },
+      {
+        "id": "C",
+        "text": "Tertiary ($3^\\circ$) alcohol"
+      },
+      {
+        "id": "D",
+        "text": "Phenolic compound"
+      }
+    ],
+    "answer": "A",
+    "solution": "The $-\\mathrm{OH}$ group is bonded to the $-\\mathrm{CH_2}-$ carbon, which is directly attached to only one other carbon atom. Hence, it is a primary ($1^\\circ$) alcohol."
+  },
+  {
+    "id": "cns-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which set correctly gives the $\\mathrm{C-O-H}$ bond angle in methanol and the $\\mathrm{C-O-C}$ bond angle in an ether?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$105^\\circ$ and $108.5^\\circ$"
+      },
+      {
+        "id": "B",
+        "text": "$108.5^\\circ$ and $110^\\circ$"
+      },
+      {
+        "id": "C",
+        "text": "$109^\\circ$ and $105^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "$110^\\circ$ and $108.5^\\circ$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In methanol, lone pair repulsion on the $sp^3$ oxygen compresses the $\\mathrm{C-O-H}$ bond angle to $108.5^\\circ$. In ethers, repulsion between bulky alkyl groups widens the $\\mathrm{C-O-C}$ bond angle to $110^\\circ$."
+  },
+  {
+    "id": "cns-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why is the $\\mathrm{C-O}$ bond length in phenol ($136\\text{ pm}$) shorter than that in methanol?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The oxygen atom in phenol is $sp^2$ hybridized with no lone pairs."
+      },
+      {
+        "id": "B",
+        "text": "The $\\mathrm{C-O-H}$ bond angle in phenol ($109^\\circ$) compresses the $\\mathrm{C-O}$ bond."
+      },
+      {
+        "id": "C",
+        "text": "Conjugation of the unshared electron pair on oxygen with the aromatic ring gives the $\\mathrm{C-O}$ bond partial double bond character."
+      },
+      {
+        "id": "D",
+        "text": "Phenol has a lower dipole moment than methanol."
+      }
+    ],
+    "answer": "C",
+    "solution": "In phenol, the unshared electron pair of oxygen conjugates with the aromatic ring, giving the $\\mathrm{C-O}$ bond partial double bond character and shortening its length to $136\\text{ pm}$."
+  },
+  {
+    "id": "cns-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement about $\\mathrm{CH_3-O-CH_2CH_3}$ is INCORRECT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its IUPAC name is methoxy ethane and its replacement name is 2-oxa butane."
+      },
+      {
+        "id": "B",
+        "text": "It is a mixed (unsymmetrical) ether with general formula $\\mathrm{C_nH_{2n+2}O}$."
+      },
+      {
+        "id": "C",
+        "text": "Its oxygen atom is $sp^3$ hybridized and the molecule has a net dipole moment."
+      },
+      {
+        "id": "D",
+        "text": "It has a linear $\\mathrm{C-O-C}$ geometry because the two alkyl groups cancel each other's repulsion."
+      }
+    ],
+    "answer": "D",
+    "solution": "Ethers have a bent structure (bond angle $110^\\circ$) due to lone pair–bond pair repulsion on the $sp^3$ hybridized oxygen atom, which gives them a net dipole moment and makes them polar."
+  }
+]

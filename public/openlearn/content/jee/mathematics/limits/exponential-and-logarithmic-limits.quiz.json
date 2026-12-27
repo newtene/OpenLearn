@@ -1,0 +1,158 @@
+[
+  {
+    "id": "exp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Evaluate $\\lim_{x \\to 0} \\frac{5^x - 2^x}{x}$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\ln\\left(\\frac{5}{2}\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\ln 3$"
+      },
+      {
+        "id": "C",
+        "text": "$3$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Rewrite the numerator by subtracting and adding $1$: $\\lim_{x \\to 0} \\frac{(5^x - 1) - (2^x - 1)}{x} = \\lim_{x \\to 0} \\frac{5^x - 1}{x} - \\lim_{x \\to 0} \\frac{2^x - 1}{x} = \\ln 5 - \\ln 2 = \\ln\\left(\\frac{5}{2}\\right)$."
+  },
+  {
+    "id": "exp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the value of $\\lim_{x \\to 0} (1 + 3x)^{2/x}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$e^2$"
+      },
+      {
+        "id": "B",
+        "text": "$e^3$"
+      },
+      {
+        "id": "C",
+        "text": "$e^6$"
+      },
+      {
+        "id": "D",
+        "text": "$e^{3/2}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "This is a $1^\\infty$ form. Using $\\lim_{x \\to 0} [f(x)]^{\\phi(x)} = e^k$ with $k = \\lim_{x \\to 0} \\frac{2}{x}(1 + 3x - 1) = \\lim_{x \\to 0} 6 = 6$, the limit is $e^6$."
+  },
+  {
+    "id": "exp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Evaluate $\\lim_{x \\to 0} \\frac{e^{\\sin x} - 1}{\\tan x}$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$e$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{e}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Multiply and divide by $\\sin x$ and $x$: $\\lim_{x \\to 0} \\left(\\frac{e^{\\sin x} - 1}{\\sin x} \\cdot \\frac{\\sin x}{x} \\cdot \\frac{x}{\\tan x}\\right) = 1 \\cdot 1 \\cdot 1 = 1$."
+  },
+  {
+    "id": "exp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Evaluate $\\lim_{x \\to \\infty} \\left(\\frac{3x^2 + 5}{3x^2 - 1}\\right)^{x^2}$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$e^6$"
+      },
+      {
+        "id": "B",
+        "text": "$e^3$"
+      },
+      {
+        "id": "C",
+        "text": "$e^2$"
+      },
+      {
+        "id": "D",
+        "text": "$1$"
+      }
+    ],
+    "answer": "C",
+    "solution": "As $x \\to \\infty$, the base approaches $1$ and the exponent approaches $\\infty$ ($1^\\infty$ form). Compute $k = \\lim_{x \\to \\infty} x^2 \\left(\\frac{3x^2 + 5}{3x^2 - 1} - 1\\right) = \\lim_{x \\to \\infty} \\frac{6x^2}{3x^2 - 1} = 2$. Thus the limit is $e^2$."
+  },
+  {
+    "id": "exp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Evaluate $\\lim_{x \\to \\infty} \\left(\\frac{4x^2 + 1}{2x^2 - 3}\\right)^{\\frac{x^3}{1 - x^2}}$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$e^{-2}$"
+      },
+      {
+        "id": "C",
+        "text": "$1$"
+      },
+      {
+        "id": "D",
+        "text": "$\\infty$"
+      }
+    ],
+    "answer": "A",
+    "solution": "As $x \\to \\infty$, the base approaches $\\frac{4}{2} = 2 \\neq 1$, so this is NOT a $1^\\infty$ form. The exponent $\\frac{x^3}{1 - x^2} = \\frac{x}{\\frac{1}{x^2} - 1} \\to -\\infty$. Since $2 > 1$, the limit is $2^{-\\infty} = 0$."
+  },
+  {
+    "id": "exp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $h(x) = \\lim_{n \\to \\infty} \\frac{x^{2n}(3x + 1) + (x^2 - 4)}{x^{2n} + 1}$. What is the value of $h(3) + h(0) - 2h(1)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3$"
+      },
+      {
+        "id": "B",
+        "text": "$5$"
+      },
+      {
+        "id": "C",
+        "text": "$6$"
+      },
+      {
+        "id": "D",
+        "text": "$7$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $|x| > 1$, $h(x) = 3x + 1$, so $h(3) = 10$. For $|x| < 1$, $x^{2n} \\to 0$ so $h(x) = x^2 - 4$, giving $h(0) = -4$. For $|x| = 1$, $h(1) = \\frac{(3(1) + 1) + (1^2 - 4)}{2} = \\frac{4 - 3}{2} = \\frac{1}{2}$. Therefore, $h(3) + h(0) - 2h(1) = 10 + (-4) - 2\\left(\\frac{1}{2}\\right) = 5$."
+  }
+]

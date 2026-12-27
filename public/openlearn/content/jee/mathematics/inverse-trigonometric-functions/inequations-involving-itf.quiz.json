@@ -1,0 +1,158 @@
+[
+  {
+    "id": "iti-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $|x| < 1$ and $|y| < 1$ with $x > y$, which of the following statements is always true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sin^{-1} x < \\sin^{-1} y$"
+      },
+      {
+        "id": "B",
+        "text": "$\\cos^{-1} x < \\cos^{-1} y$"
+      },
+      {
+        "id": "C",
+        "text": "$\\cos^{-1} x > \\cos^{-1} y$"
+      },
+      {
+        "id": "D",
+        "text": "$\\tan^{-1} x < \\tan^{-1} y$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $|x| < 1$ and $|y| < 1$, $\\sin^{-1} x$ and $\\tan^{-1} x$ are strictly increasing, whereas $\\cos^{-1} x$ is strictly decreasing. Thus $x > y \\iff \\sin^{-1} x > \\sin^{-1} y \\iff \\cos^{-1} x < \\cos^{-1} y$."
+  },
+  {
+    "id": "iti-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "The complete solution set of $\\sin^{-1} x > \\frac{\\pi}{6}$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\left(\\frac{1}{2}, \\infty\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\left[\\frac{1}{2}, 1\\right]$"
+      },
+      {
+        "id": "C",
+        "text": "$\\left(\\frac{1}{2}, 1\\right]$"
+      },
+      {
+        "id": "D",
+        "text": "$\\left[-1, \\frac{1}{2}\\right)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The domain of $\\sin^{-1} x$ is $[-1, 1]$. Since $\\sin^{-1} x$ is strictly increasing, $\\sin^{-1} x > \\frac{\\pi}{6} \\implies x > \\sin\\left(\\frac{\\pi}{6}\\right) = \\frac{1}{2}$. Intersecting with $[-1, 1]$ gives $x \\in \\left(\\frac{1}{2}, 1\\right]$."
+  },
+  {
+    "id": "iti-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $\\cot^{-1}\\left(\\frac{n}{\\pi}\\right) > \\frac{\\pi}{6}$ for $n \\in \\mathbb{N}$, then the maximum value of $n$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$5$"
+      },
+      {
+        "id": "C",
+        "text": "$9$"
+      },
+      {
+        "id": "D",
+        "text": "$6$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $\\cot^{-1}$ is strictly decreasing on $\\mathbb{R}$, applying $\\cot$ reverses the inequality: $\\frac{n}{\\pi} < \\cot\\left(\\frac{\\pi}{6}\\right) = \\sqrt{3} \\implies n < \\pi\\sqrt{3} \\approx 5.44$. Since $n \\in \\mathbb{N}$, the maximum value is $n = 5$."
+  },
+  {
+    "id": "iti-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The solution set of the inequality $\\pi - \\sin^{-1}\\left(\\sin\\left(\\frac{2x^2 + 3}{x^2 + 1}\\right)\\right) \\le 3$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[1, 2]$"
+      },
+      {
+        "id": "B",
+        "text": "$(2, 3]$"
+      },
+      {
+        "id": "C",
+        "text": "$\\mathbb{R}^+$"
+      },
+      {
+        "id": "D",
+        "text": "$\\mathbb{R}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "We have $\\frac{2x^2 + 3}{x^2 + 1} = 2 + \\frac{1}{x^2 + 1} \\in (2, 3] \\subset \\left(\\frac{\\pi}{2}, \\pi\\right)$. Therefore $\\sin^{-1}\\left(\\sin\\left(\\frac{2x^2 + 3}{x^2 + 1}\\right)\\right) = \\pi - \\frac{2x^2 + 3}{x^2 + 1}$. Substituting this in gives $\\frac{2x^2 + 3}{x^2 + 1} \\le 3 \\implies 2x^2 + 3 \\le 3x^2 + 3 \\implies x^2 \\ge 0$, which holds for all $x \\in \\mathbb{R}$."
+  },
+  {
+    "id": "iti-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The complete solution set of $\\sin^{-1}(\\sin 5) > x^2 - 4x$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(2 - \\sqrt{9 - 2\\pi},\\, 2 + \\sqrt{9 - 2\\pi})$"
+      },
+      {
+        "id": "B",
+        "text": "$(-\\infty, 2 - \\sqrt{9 - 2\\pi}) \\cup (2 + \\sqrt{9 - 2\\pi}, \\infty)$"
+      },
+      {
+        "id": "C",
+        "text": "$(2 - \\sqrt{2\\pi - 5},\\, 2 + \\sqrt{2\\pi - 5})$"
+      },
+      {
+        "id": "D",
+        "text": "$\\phi$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Since $5 - 2\\pi \\in \\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$, we have $\\sin^{-1}(\\sin 5) = \\sin^{-1}(\\sin(5 - 2\\pi)) = 5 - 2\\pi$. The inequality becomes $x^2 - 4x + (2\\pi - 5) < 0$. Its roots are $x = 2 \\pm \\sqrt{4 - (2\\pi - 5)} = 2 \\pm \\sqrt{9 - 2\\pi}$, so $x \\in (2 - \\sqrt{9 - 2\\pi},\\, 2 + \\sqrt{9 - 2\\pi})$."
+  },
+  {
+    "id": "iti-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The complete solution set of $[\\cot^{-1} x]^2 - 6[\\cot^{-1} x] + 9 \\le 0$ (where $[\\cdot]$ denotes the greatest integer function) is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[\\cot 3, \\infty)$"
+      },
+      {
+        "id": "B",
+        "text": "$(-\\infty, \\cot 3]$"
+      },
+      {
+        "id": "C",
+        "text": "$(\\cot 4, \\cot 3]$"
+      },
+      {
+        "id": "D",
+        "text": "$(-\\infty, \\cot 3)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Factoring gives $([\\cot^{-1} x] - 3)^2 \\le 0$, so $[\\cot^{-1} x] = 3$, meaning $3 \\le \\cot^{-1} x < 4$. Because the principal range of $\\cot^{-1} x$ is $(0, \\pi)$ and $\\pi < 4$, this reduces to $3 \\le \\cot^{-1} x < \\pi$. Since $\\cot^{-1} x$ is strictly decreasing on $\\mathbb{R}$, we get $x \\in (-\\infty, \\cot 3]$."
+  }
+]

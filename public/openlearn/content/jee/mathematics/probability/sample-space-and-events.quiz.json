@@ -1,0 +1,158 @@
+[
+  {
+    "id": "sse-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is NOT a condition for an action to be called a random experiment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It has more than one possible outcome."
+      },
+      {
+        "id": "B",
+        "text": "It is not possible to predict the outcome in advance."
+      },
+      {
+        "id": "C",
+        "text": "All possible outcomes must be numbers."
+      },
+      {
+        "id": "D",
+        "text": "The outcomes are well-defined."
+      }
+    ],
+    "answer": "C",
+    "solution": "A random experiment is an action resulting in two or more well-defined outcomes where the outcome cannot be predicted in advance. Outcomes do not have to be numbers (for example, $H$ and $T$ in a coin toss, or cards in a deck)."
+  },
+  {
+    "id": "sse-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a standard pack of $52$ playing cards, how many black face cards are there?",
+    "options": [
+      {
+        "id": "A",
+        "text": "3"
+      },
+      {
+        "id": "B",
+        "text": "6"
+      },
+      {
+        "id": "C",
+        "text": "8"
+      },
+      {
+        "id": "D",
+        "text": "12"
+      }
+    ],
+    "answer": "B",
+    "solution": "The black suits are Spades ($\\spadesuit$) and Clubs ($\\clubsuit$). Each suit has $3$ face cards ($J, Q, K$). Therefore, the total number of black face cards is $3 + 3 = 6$."
+  },
+  {
+    "id": "sse-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A coin is tossed twice. If a head appears on the second throw, a die is thrown. How many sample points are in the sample space $S$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "8"
+      },
+      {
+        "id": "B",
+        "text": "10"
+      },
+      {
+        "id": "C",
+        "text": "12"
+      },
+      {
+        "id": "D",
+        "text": "14"
+      }
+    ],
+    "answer": "D",
+    "solution": "The outcomes of two coin tosses are $TT, HT, TH, HH$. Only $TH$ and $HH$ have a head on the second throw, so each branches into $6$ die outcomes ($1$ to $6$). Thus, $S = \\{TT, HT\\} \\cup \\{TH1, \\dots, TH6\\} \\cup \\{HH1, \\dots, HH6\\}$, giving $2 + 6 + 6 = 14$ sample points."
+  },
+  {
+    "id": "sse-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A number is chosen at random from $S = \\{3, 4, 5, 6, 7, 8, 9, 10, 11, 12\\}$. Let $A$ be the event of choosing a prime number, $B$ an odd number, and $C$ an even number. Which statement is true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$A$ and $B$ are mutually exclusive."
+      },
+      {
+        "id": "B",
+        "text": "$A$ and $C$ are mutually exclusive."
+      },
+      {
+        "id": "C",
+        "text": "$B$ and $C$ are not exhaustive."
+      },
+      {
+        "id": "D",
+        "text": "$A$ and $C$ are exhaustive."
+      }
+    ],
+    "answer": "B",
+    "solution": "Here $A = \\{3, 5, 7, 11\\}$, $B = \\{3, 5, 7, 9, 11\\}$, and $C = \\{4, 6, 8, 10, 12\\}$. Since $A \\cap C = \\phi$ (as $2 \\notin S$), $A$ and $C$ are mutually exclusive. Note that $B \\cup C = S$, so $B$ and $C$ are exhaustive, while $A \\cap B = \\{3, 5, 7, 11\\} \\neq \\phi$."
+  },
+  {
+    "id": "sse-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A ball is drawn from an urn containing $2$ White, $3$ Red, and $4$ Green balls. Let $E_1, E_2, E_3$ be the events of getting a White, Red, and Green ball respectively. Which classification is correct for $E_1, E_2, E_3$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Equally likely, mutually exclusive, and exhaustive"
+      },
+      {
+        "id": "B",
+        "text": "Not equally likely, mutually exclusive, and exhaustive"
+      },
+      {
+        "id": "C",
+        "text": "Not equally likely, not mutually exclusive, and exhaustive"
+      },
+      {
+        "id": "D",
+        "text": "Equally likely, mutually exclusive, and not exhaustive"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since a single ball cannot be two colors at once, $E_1, E_2, E_3$ are mutually exclusive. Since every ball in the urn is White, Red, or Green, $E_1 \\cup E_2 \\cup E_3 = S$, so they are exhaustive. However, because the counts $2, 3, 4$ are unequal, the three events are not equally likely."
+  },
+  {
+    "id": "sse-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A coin is tossed three times. Let $A$ be the event 'no head appears', $B$ be 'exactly one head appears', and $C$ be 'at least two heads appear'. Which of the following is true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$A, B, C$ are mutually exclusive but not exhaustive."
+      },
+      {
+        "id": "B",
+        "text": "$A, B, C$ are exhaustive but not mutually exclusive."
+      },
+      {
+        "id": "C",
+        "text": "$A, B, C$ are both mutually exclusive and exhaustive."
+      },
+      {
+        "id": "D",
+        "text": "$A, B, C$ are equally likely and mutually exclusive."
+      }
+    ],
+    "answer": "C",
+    "solution": "Here $A = \\{TTT\\}$ ($1$ outcome), $B = \\{HTT, THT, TTH\\}$ ($3$ outcomes), and $C = \\{HHT, HTH, THH, HHH\\}$ ($4$ outcomes). Their pairwise intersections are all $\\phi$ (mutually exclusive), and $A \\cup B \\cup C = S$ (exhaustive). They are not equally likely because $|A| = 1$, $|B| = 3$, and $|C| = 4$."
+  }
+]

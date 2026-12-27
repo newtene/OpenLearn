@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pce-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which reaction conditions convert ethanol ($C_2H_5OH$) into ethoxyethane ($C_2H_5OC_2H_5$) as the main product?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Conc. $H_2SO_4$ at $413\\text{ K}$"
+      },
+      {
+        "id": "B",
+        "text": "Conc. $H_2SO_4$ at $443\\text{ K}$"
+      },
+      {
+        "id": "C",
+        "text": "Vinyl chloride and $NaOH$"
+      },
+      {
+        "id": "D",
+        "text": "Conc. $HI$ at high temperature"
+      }
+    ],
+    "answer": "A",
+    "solution": "Ethanol undergoes intermolecular dehydration to ethoxyethane ($C_2H_5OC_2H_5$) with conc. $H_2SO_4$ at $413\\text{ K}$ (or with $Al_2O_3$ at $260^\\circ\\text{C}$). At $443\\text{ K}$ with $H_2SO_4$, ethene is formed instead."
+  },
+  {
+    "id": "pce-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What happens when vinyl chloride ($CH_2=CH-Cl$) is treated with sodium ethoxide ($CH_3CH_2ONa$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$CH_2=CH-O-CH_2CH_3$ is formed via $\\mathrm{S_N2}$"
+      },
+      {
+        "id": "B",
+        "text": "$CH_2=CH-O-CH_2CH_3$ is formed via $\\mathrm{S_N1}$"
+      },
+      {
+        "id": "C",
+        "text": "No reaction occurs"
+      },
+      {
+        "id": "D",
+        "text": "Diethyl ether is formed"
+      }
+    ],
+    "answer": "C",
+    "solution": "Vinyl chloride ($CH_2=CH-Cl$) has chlorine attached to an $sp^2$-hybridized carbon and does not undergo $\\mathrm{S_N2}$ substitution with alkoxides, so no reaction occurs."
+  },
+  {
+    "id": "pce-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which pair of reactants should be used to synthesize *tert*-butyl ethyl ether, $(CH_3)_3C-O-CH_2CH_3$, by Williamson synthesis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(CH_3)_3C-Cl + CH_3CH_2ONa$"
+      },
+      {
+        "id": "B",
+        "text": "$(CH_3)_3C-ONa + CH_3CH_2Cl$"
+      },
+      {
+        "id": "C",
+        "text": "$(CH_3)_3C-OH + CH_3CH_2OH$ with conc. $H_2SO_4$"
+      },
+      {
+        "id": "D",
+        "text": "$CH_2=CH-Cl + (CH_3)_3C-ONa$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Williamson synthesis proceeds via $\\mathrm{S_N2}$, so the alkyl halide must be $1^\\circ$ ($CH_3CH_2Cl$) and the bulky $3^\\circ$ group must be the alkoxide ($(CH_3)_3C-ONa$). Using a $3^\\circ$ halide like $(CH_3)_3C-Cl$ with an alkoxide leads to elimination (alkene formation)."
+  },
+  {
+    "id": "pce-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When anisole ($Ph-O-CH_3$) reacts with concentrated $HI$, what are the products?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$PhI + CH_3OH$"
+      },
+      {
+        "id": "B",
+        "text": "$PhOH + CH_3I$"
+      },
+      {
+        "id": "C",
+        "text": "$PhI + CH_3I + H_2O$"
+      },
+      {
+        "id": "D",
+        "text": "No reaction"
+      }
+    ],
+    "answer": "B",
+    "solution": "In protonated anisole, the $CH_3-O$ bond is weaker than the $Ph-O$ bond because the phenyl carbon is $sp^2$-hybridized and the $Ph-O$ bond has partial double bond character due to resonance. Thus $I^-$ attacks the methyl group to form $CH_3I + PhOH$. Phenol does not react further with $HI$ unless activated by an EWG such as $-NO_2$."
+  },
+  {
+    "id": "pce-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "How do the cleavage products of *tert*-butyl methyl ether differ when treated with (i) aqueous/conc. $HI$ versus (ii) anhydrous $HI$ in ether?",
+    "options": [
+      {
+        "id": "A",
+        "text": "(i) gives $(CH_3)_3C-I + CH_3OH$ via $\\mathrm{S_N1}$; (ii) gives $(CH_3)_3C-OH + CH_3I$ via $\\mathrm{S_N2}$"
+      },
+      {
+        "id": "B",
+        "text": "(i) gives $(CH_3)_3C-OH + CH_3I$ via $\\mathrm{S_N2}$; (ii) gives $(CH_3)_3C-I + CH_3OH$ via $\\mathrm{S_N1}$"
+      },
+      {
+        "id": "C",
+        "text": "Both (i) and (ii) give $(CH_3)_3C-I + CH_3OH$ via $\\mathrm{S_N1}$"
+      },
+      {
+        "id": "D",
+        "text": "Both (i) and (ii) give $(CH_3)_3C-OH + CH_3I$ via $\\mathrm{S_N2}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "With aqueous or conc. $HI$, *tert*-butyl methyl ether cleaves via an $\\mathrm{S_N1}$ mechanism (forming the stable $3^\\circ$ carbocation) to give $(CH_3)_3C-I + CH_3OH$. With anhydrous $HI$/ether, cleavage proceeds via an $\\mathrm{S_N2}$ mechanism at the less hindered methyl carbon to give $(CH_3)_3C-OH + CH_3I$."
+  },
+  {
+    "id": "pce-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When benzyl methyl ether ($PhCH_2-O-CH_3$) is heated with **excess** $HI$ at high temperature, what are the final products?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$PhCH_2OH + CH_3I$"
+      },
+      {
+        "id": "B",
+        "text": "$PhCH_2I + CH_3OH$"
+      },
+      {
+        "id": "C",
+        "text": "$PhCH_2I + CH_3I + H_2O$"
+      },
+      {
+        "id": "D",
+        "text": "$PhCH_2-O-CH_2Ph + H_2O$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Cleavage of benzyl methyl ether with $HI$ first proceeds via an $\\mathrm{S_N1}$ mechanism through the resonance-stabilized benzyl carbocation ($Ph\\overset{+}{C}H_2$) to give $PhCH_2I + CH_3OH$. In excess $HI$ at high temperature, $CH_3OH$ is further converted into $CH_3I + H_2O$."
+  }
+]

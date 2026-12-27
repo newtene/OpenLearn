@@ -1,0 +1,158 @@
+[
+  {
+    "id": "fpc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "There are $23$ IITs in India and each IIT has $10$ branches. In how many ways can an IIT-JEE topper select an IIT and a branch?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$33$"
+      },
+      {
+        "id": "B",
+        "text": "$230$"
+      },
+      {
+        "id": "C",
+        "text": "$130$"
+      },
+      {
+        "id": "D",
+        "text": "$23^{10}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Selecting an IIT ($23$ ways) and selecting a branch ($10$ ways) are two sequential events that both occur. By the Multiplication Principle, the total number of ways is $23 \\times 10 = 230$."
+  },
+  {
+    "id": "fpc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A college offers $6$ courses in the morning and $4$ in the evening. Find the number of ways a student can select exactly one course, either in the morning or in the evening.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6$"
+      },
+      {
+        "id": "B",
+        "text": "$4$"
+      },
+      {
+        "id": "C",
+        "text": "$10$"
+      },
+      {
+        "id": "D",
+        "text": "$24$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The student must pick either one morning course ($6$ ways) or one evening course ($4$ ways), not both. Since these choices are mutually exclusive, by the Addition Principle the total number of ways is $6 + 4 = 10$."
+  },
+  {
+    "id": "fpc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In an examination consisting of $10$ True/False questions, how many different sequences of answers are possible?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$20$"
+      },
+      {
+        "id": "B",
+        "text": "$100$"
+      },
+      {
+        "id": "C",
+        "text": "$512$"
+      },
+      {
+        "id": "D",
+        "text": "$1024$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Each of the $10$ questions can be answered independently in $2$ ways (True or False). By the Multiplication Principle, the total number of sequences is $2 \\times 2 \\times \\dots \\times 2$ ($10$ times) $= 2^{10} = 1024$."
+  },
+  {
+    "id": "fpc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "There are $7$ flags of different colours. How many different signals can be transmitted using $2$ flags placed one above the other?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$13$"
+      },
+      {
+        "id": "B",
+        "text": "$42$"
+      },
+      {
+        "id": "C",
+        "text": "$49$"
+      },
+      {
+        "id": "D",
+        "text": "$21$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The top position can be filled by any of the $7$ flags ($7$ ways), and the bottom position can be filled by any of the remaining $6$ flags ($6$ ways). By the Multiplication Principle, the total number of signals is $7 \\times 6 = 42$."
+  },
+  {
+    "id": "fpc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A cinema hall has $5$ doors $D_1, D_2, D_3, D_4, D_5$. In how many ways can a person enter through an odd-numbered door and leave through a different door?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6$"
+      },
+      {
+        "id": "B",
+        "text": "$12$"
+      },
+      {
+        "id": "C",
+        "text": "$15$"
+      },
+      {
+        "id": "D",
+        "text": "$20$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The odd-numbered doors are $D_1, D_3, D_5$, giving $3$ ways to enter. Once the person enters through one door, there are $5 - 1 = 4$ remaining doors to leave from. By the Multiplication Principle, the total number of ways is $3 \\times 4 = 12$."
+  },
+  {
+    "id": "fpc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Shubham has $2$ school bags, $3$ tiffin boxes, and $2$ water bottles. In how many ways can she carry one of each, or alternatively carry only one tiffin box and one water bottle (no school bag)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$12$"
+      },
+      {
+        "id": "B",
+        "text": "$18$"
+      },
+      {
+        "id": "C",
+        "text": "$6$"
+      },
+      {
+        "id": "D",
+        "text": "$72$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Case 1 (one of each): $2 \\times 3 \\times 2 = 12$ ways. Case 2 (one tiffin box and one water bottle, no bag): $3 \\times 2 = 6$ ways. Since Case 1 and Case 2 are mutually exclusive, by the Addition Principle the total number of ways is $12 + 6 = 18$."
+  }
+]

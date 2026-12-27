@@ -1,0 +1,158 @@
+[
+  {
+    "id": "hyp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is the necessary condition for hyperconjugation to occur in an alkene, carbocation, or free radical?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Presence of at least one $\\alpha$-hydrogen on a saturated carbon attached to the $sp^2$ carbon"
+      },
+      {
+        "id": "B",
+        "text": "Presence of two alternate $\\pi$-bonds in a planar ring"
+      },
+      {
+        "id": "C",
+        "text": "Presence of a hydrogen atom directly bonded to an $sp$ carbon"
+      },
+      {
+        "id": "D",
+        "text": "Complete transfer of $\\sigma$-electrons only in the presence of an attacking reagent"
+      }
+    ],
+    "answer": "A",
+    "solution": "Hyperconjugation ($\\sigma$-$\\pi$ conjugation or no-bond resonance) requires at least one $\\alpha$-hydrogen on a saturated ($sp^3$) $\\alpha$-carbon directly attached to the $sp^2$ carbon of the alkene, carbocation, free radical, or alkylbenzene."
+  },
+  {
+    "id": "hyp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the correct decreasing order of stability for the following carbon free radicals?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CH}_3^{\\bullet} > \\text{CH}_3\\text{–CH}_2^{\\bullet} > (\\text{CH}_3)_2\\text{CH}^{\\bullet} > (\\text{CH}_3)_3\\text{C}^{\\bullet}$"
+      },
+      {
+        "id": "B",
+        "text": "$(\\text{CH}_3)_3\\text{C}^{\\bullet} > (\\text{CH}_3)_2\\text{CH}^{\\bullet} > \\text{CH}_3\\text{–CH}_2^{\\bullet} > \\text{CH}_3^{\\bullet}$"
+      },
+      {
+        "id": "C",
+        "text": "$(\\text{CH}_3)_2\\text{CH}^{\\bullet} > (\\text{CH}_3)_3\\text{C}^{\\bullet} > \\text{CH}_3\\text{–CH}_2^{\\bullet} > \\text{CH}_3^{\\bullet}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{CH}_3\\text{–CH}_2^{\\bullet} > (\\text{CH}_3)_2\\text{CH}^{\\bullet} > (\\text{CH}_3)_3\\text{C}^{\\bullet} > \\text{CH}_3^{\\bullet}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Greater number of $\\alpha$-hydrogens leads to greater stability of carbon free radicals ($3^\\circ > 2^\\circ > 1^\\circ > \\text{CH}_3^{\\bullet}$). Here, $(\\text{CH}_3)_3\\text{C}^{\\bullet}$ has $9\\ \\alpha\\text{-H}$, $(\\text{CH}_3)_2\\text{CH}^{\\bullet}$ has $6\\ \\alpha\\text{-H}$, $\\text{CH}_3\\text{–CH}_2^{\\bullet}$ has $3\\ \\alpha\\text{-H}$, and $\\text{CH}_3^{\\bullet}$ has $0\\ \\alpha\\text{-H}$."
+  },
+  {
+    "id": "hyp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In propene ($\\text{C}_{\\text{III}}\\text{H}_3\\text{–C}_{\\text{II}}\\text{H=C}_{\\text{I}}\\text{H}_2$), how does hyperconjugation affect the $\\text{C}_{\\text{II}}\\text{–C}_{\\text{III}}$ and $\\text{C}_{\\text{II}}\\text{=C}_{\\text{I}}$ bond lengths compared to normal single and double bonds?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{C}_{\\text{II}}\\text{–C}_{\\text{III}}$ becomes longer and $\\text{C}_{\\text{II}}\\text{=C}_{\\text{I}}$ becomes shorter"
+      },
+      {
+        "id": "B",
+        "text": "Both $\\text{C}_{\\text{II}}\\text{–C}_{\\text{III}}$ and $\\text{C}_{\\text{II}}\\text{=C}_{\\text{I}}$ become longer"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{C}_{\\text{II}}\\text{–C}_{\\text{III}}$ becomes shorter and $\\text{C}_{\\text{II}}\\text{=C}_{\\text{I}}$ becomes longer"
+      },
+      {
+        "id": "D",
+        "text": "Both bond lengths remain completely unchanged"
+      }
+    ],
+    "answer": "C",
+    "solution": "Due to no-bond resonance ($\\text{H}^+\\ \\text{CH}_2\\text{=CH–CH}_2^-$), the $\\text{C}_{\\text{II}}\\text{–C}_{\\text{III}}$ single bond acquires partial double-bond character (shorter than a normal $\\text{C–C}$ bond), and the $\\text{C}_{\\text{II}}\\text{=C}_{\\text{I}}$ double bond acquires partial single-bond character (longer than a normal $\\text{C=C}$ bond)."
+  },
+  {
+    "id": "hyp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following gives the correct decreasing order of Heat of Hydrogenation (HOH) for the alkenes shown?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CH}_3\\text{–CH=CH–CH}_3 > \\text{CH}_3\\text{–CH=CH}_2 > \\text{CH}_2\\text{=CH}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CH}_2\\text{=CH}_2 > \\text{CH}_3\\text{–CH=CH}_2 > \\text{CH}_3\\text{–CH=CH–CH}_3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CH}_3\\text{–CH=CH}_2 > \\text{CH}_2\\text{=CH}_2 > \\text{CH}_3\\text{–CH=CH–CH}_3$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{CH}_2\\text{=CH}_2 > \\text{CH}_3\\text{–CH=CH–CH}_3 > \\text{CH}_3\\text{–CH=CH}_2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Greater number of $\\alpha$-hydrogens increases alkene stability, which lowers the Heat of Hydrogenation. Since $\\alpha$-H counts are $0$, $3$, and $6$ respectively, stability increases as $\\text{CH}_2\\text{=CH}_2 < \\text{CH}_3\\text{–CH=CH}_2 < \\text{CH}_3\\text{–CH=CH–CH}_3$, so HOH decreases in the reverse order: $\\text{CH}_2\\text{=CH}_2 > \\text{CH}_3\\text{–CH=CH}_2 > \\text{CH}_3\\text{–CH=CH–CH}_3$."
+  },
+  {
+    "id": "hyp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following carbocations has $0\\ \\alpha$-hydrogens and is therefore the least stable among the four primary carbocations below?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CH}_3\\text{–CH}_2^+$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CH}_2^+$"
+      },
+      {
+        "id": "C",
+        "text": "$(\\text{CH}_3)_2\\text{CH–CH}_2^+$"
+      },
+      {
+        "id": "D",
+        "text": "$(\\text{CH}_3)_3\\text{C–CH}_2^+$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Counting $\\alpha$-hydrogens on the carbon directly attached to $-\\text{CH}_2^+$: $\\text{CH}_3\\text{–CH}_2^+$ has $3\\ \\alpha\\text{-H}$, $\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CH}_2^+$ has $2\\ \\alpha\\text{-H}$, $(\\text{CH}_3)_2\\text{CH–CH}_2^+$ has $1\\ \\alpha\\text{-H}$, and $(\\text{CH}_3)_3\\text{C–CH}_2^+$ has $0\\ \\alpha\\text{-H}$ because the $\\alpha$-carbon is bonded to three methyl groups and no hydrogens."
+  },
+  {
+    "id": "hyp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why does experimental Heat of Combustion (HOC) data show that cyclohexane is more stable than cyclopentane, contradicting Baeyer strain theory?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cyclohexane has more carbon atoms, which directly increases its stability"
+      },
+      {
+        "id": "B",
+        "text": "Cyclohexane undergoes ring flipping between chair and boat conformations, relieving ring strain"
+      },
+      {
+        "id": "C",
+        "text": "Cyclohexane has more $\\alpha$-hydrogens participating in hyperconjugation"
+      },
+      {
+        "id": "D",
+        "text": "Cyclopentane has a higher dipole moment than cyclohexane"
+      }
+    ],
+    "answer": "B",
+    "solution": "Baeyer strain theory assumed rings are planar, predicting cyclopentane to be more stable than cyclohexane. In reality, cyclohexane undergoes ring flipping between chair and boat conformations ($\\text{Chair} \\rightleftharpoons \\text{Boat}$), relieving strain and making cyclohexane more stable than cyclopentane (overall stability: $\\text{Cyclopropane} < \\text{Cyclobutane} < \\text{Cyclopentane} < \\text{Cyclohexane}$)."
+  }
+]

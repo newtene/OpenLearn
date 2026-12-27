@@ -1,0 +1,158 @@
+[
+  {
+    "id": "sn1-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why does the carbon atom in an alkyl halide ($C\\text{--}X$) bear a partial positive charge ($\\delta+$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Halogen atoms are more electronegative than carbon, polarising the $C\\text{--}X$ bond toward the halogen"
+      },
+      {
+        "id": "B",
+        "text": "Carbon is more electronegative than the halogen atom"
+      },
+      {
+        "id": "C",
+        "text": "The $C\\text{--}X$ bond is purely ionic in nature"
+      },
+      {
+        "id": "D",
+        "text": "Carbon has a lone pair of electrons that repels the halogen"
+      }
+    ],
+    "answer": "A",
+    "solution": "Because halogen atoms are more electronegative than carbon, the $C\\text{--}X$ bond is polarised such that carbon bears a partial positive charge ($\\delta+$) and the halogen bears a partial negative charge ($\\delta-$)."
+  },
+  {
+    "id": "sn1-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the hybridisation of the carbon atom in the $C\\text{--}X$ bond of an allylic halide?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$sp^2$"
+      },
+      {
+        "id": "B",
+        "text": "$sp$"
+      },
+      {
+        "id": "C",
+        "text": "$sp^3$"
+      },
+      {
+        "id": "D",
+        "text": "$dsp^2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In an allylic halide ($C=C\\text{--}C(H)(R)\\text{--}X$), the halogen is bonded to a saturated carbon atom forming four $\\sigma$ bonds, so its hybridisation is $sp^3$."
+  },
+  {
+    "id": "sn1-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the $S_N1$ reaction of a $3^\\circ$ alkyl halide, which step is the rate-determining step and what assists it?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fast nucleophilic attack on the carbocation, assisted by the leaving group"
+      },
+      {
+        "id": "B",
+        "text": "Slow ionisation to form a carbocation, assisted by solvation of $R^+$ and $L^-$"
+      },
+      {
+        "id": "C",
+        "text": "Concerted backside attack by the nucleophile, assisted by steric hindrance"
+      },
+      {
+        "id": "D",
+        "text": "Intramolecular attack by a neighbouring group, assisted by heat"
+      }
+    ],
+    "answer": "B",
+    "solution": "Step 1 of the $S_N1$ mechanism is the slow, rate-determining ionisation $R\\text{--}L \\rightarrow R^+ + L^-$. The energy needed to break the bond is largely recovered by solvation of $R^+$ and $L^-$."
+  },
+  {
+    "id": "sn1-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which kinetic plot correctly represents an $S_N1$ reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rate vs. $[\\text{Nucleophile}]$ is a straight line with a positive slope"
+      },
+      {
+        "id": "B",
+        "text": "Rate vs. $[\\text{Alkyl halide}]$ is a horizontal line with zero slope"
+      },
+      {
+        "id": "C",
+        "text": "Rate vs. $[\\text{Nucleophile}]$ is a horizontal line with zero slope"
+      },
+      {
+        "id": "D",
+        "text": "Rate vs. $[\\text{Alkyl halide}]$ decreases exponentially"
+      }
+    ],
+    "answer": "C",
+    "solution": "For an $S_N1$ reaction, $\\text{Rate} = k[\\text{Alkyl halide}]^1$. The rate is independent of both the concentration and reactivity of the nucleophile, so a plot of Rate vs. $[\\text{Nucleophile}]$ is a horizontal line."
+  },
+  {
+    "id": "sn1-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following compounds is the MOST reactive toward an $S_N1$ reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{PhCH}_2\\text{Cl}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Ph--Cl}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CH}_3\\text{CHCl(CH}_3)$"
+      },
+      {
+        "id": "D",
+        "text": "$p\\text{--NO}_2\\text{--Ph--CH}_2\\text{--Cl}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "$S_N1$ reactivity depends on the stability of the intermediate carbocation. $\\text{PhCH}_2\\text{Cl}$ forms the benzylic carbocation $\\text{C}_6\\text{H}_5\\text{--CH}_2^+$, which is maximally stabilised by resonance without any destabilising electron-withdrawing group."
+  },
+  {
+    "id": "sn1-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement is TRUE for an $S_N1$ reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is a one-step concerted process with no intermediate"
+      },
+      {
+        "id": "B",
+        "text": "Carbocation rearrangement is possible because a carbocation intermediate is formed"
+      },
+      {
+        "id": "C",
+        "text": "The overall order of the reaction is two"
+      },
+      {
+        "id": "D",
+        "text": "Increasing the nucleophile reactivity increases the rate of the slow step"
+      }
+    ],
+    "answer": "B",
+    "solution": "An $S_N1$ reaction is a unimolecular, two-step process (first-order overall) that forms a carbocation intermediate in Step 1, allowing carbocation rearrangement to occur. Its rate is independent of nucleophile concentration and reactivity."
+  }
+]

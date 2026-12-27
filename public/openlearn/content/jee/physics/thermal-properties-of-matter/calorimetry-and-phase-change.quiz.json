@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cal-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a calorimeter, why is the inner metallic vessel placed inside a wooden jacket filled with glass wool?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To increase the thermal conductivity of the inner vessel"
+      },
+      {
+        "id": "B",
+        "text": "To act as a heat shield and reduce heat loss from the inner vessel"
+      },
+      {
+        "id": "C",
+        "text": "To lower the melting point of the liquid inside"
+      },
+      {
+        "id": "D",
+        "text": "To make the specific heat of the vessel infinite"
+      }
+    ],
+    "answer": "B",
+    "solution": "The wooden jacket containing heat-insulating materials like glass wool acts as a heat shield, minimizing heat exchange between the inner metallic vessel and the surroundings."
+  },
+  {
+    "id": "cal-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "During a phase change (such as melting or boiling at constant temperature), what is the effective specific heat capacity of the substance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Zero"
+      },
+      {
+        "id": "B",
+        "text": "Equal to $1\\text{ cal/(g }^\\circ\\text{C)}$"
+      },
+      {
+        "id": "C",
+        "text": "Infinite"
+      },
+      {
+        "id": "D",
+        "text": "Negative"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since $s = \\frac{Q}{m \\Delta T}$ and $\\Delta T = 0$ during an isothermal phase change while $Q > 0$, the specific heat is $s = \\frac{Q}{0} = \\infty$."
+  },
+  {
+    "id": "cal-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "On a Temperature vs. Time heating curve obtained at constant power $P$, if the length of the boiling plateau $CD$ is longer than the melting plateau $AB$ for the same mass $m$, what does this imply?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The latent heat of vaporization $L_v$ is greater than the latent heat of fusion $L_f$"
+      },
+      {
+        "id": "B",
+        "text": "The specific heat of the gas is greater than that of the solid"
+      },
+      {
+        "id": "C",
+        "text": "The boiling point is lower than the melting point"
+      },
+      {
+        "id": "D",
+        "text": "The power $P$ increased during boiling"
+      }
+    ],
+    "answer": "A",
+    "solution": "At constant power $P$, the heat supplied during a plateau of duration $\\Delta t$ is $Q = P \\Delta t = m L$, so $L \\propto \\Delta t$ (the length of the horizontal segment). A longer plateau $CD$ means $L_v > L_f$."
+  },
+  {
+    "id": "cal-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Three liquids of equal masses $m$ and specific heats $s_1, s_2, s_3$ are at temperatures $10^\\circ\\text{C}$, $15^\\circ\\text{C}$, and $20^\\circ\\text{C}$ respectively. When mixed all together without phase change, what is the equilibrium temperature?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{10 s_1 + 15 s_2 + 20 s_3}{s_1 + s_2 + s_3}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{10 + 15 + 20}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{s_1 + s_2 + s_3}{10 s_1 + 15 s_2 + 20 s_3}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{10 s_1 + 15 s_2 + 20 s_3}{3}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "From the three-liquid equilibrium formula $T = \\frac{m_1 s_1 T_1 + m_2 s_2 T_2 + m_3 s_3 T_3}{m_1 s_1 + m_2 s_2 + m_3 s_3}$, canceling the equal mass $m$ from numerator and denominator gives $T = \\frac{10 s_1 + 15 s_2 + 20 s_3}{s_1 + s_2 + s_3}$."
+  },
+  {
+    "id": "cal-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Heat is supplied at a constant rate to ice at $0^\\circ\\text{C}$. Its temperature remains constant for $4\\text{ min}$ while it melts completely, and then the temperature of the water rises at $2.5^\\circ\\text{C/min}$. What is the ratio $\\frac{L_{\\text{fusion}}}{s_{\\text{water}}}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.6^\\circ\\text{C}$"
+      },
+      {
+        "id": "B",
+        "text": "$6.5^\\circ\\text{C}$"
+      },
+      {
+        "id": "C",
+        "text": "$10^\\circ\\text{C}$"
+      },
+      {
+        "id": "D",
+        "text": "$80^\\circ\\text{C}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Let the constant power be $P$. During melting, $P \\times 4 = m L_{\\text{fusion}}$. During water heating, $P = m s_{\\text{water}} \\times 2.5$. Substituting $P$ into the first equation gives $(2.5 m s_{\\text{water}}) \\times 4 = m L_{\\text{fusion}}$, so $\\frac{L_{\\text{fusion}}}{s_{\\text{water}}} = 10^\\circ\\text{C}$."
+  },
+  {
+    "id": "cal-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When $50\\text{ g}$ of ice at $0^\\circ\\text{C}$ is mixed with $100\\text{ g}$ of water at $20^\\circ\\text{C}$ ($L_f = 80\\text{ cal/g}$, $s_W = 1\\text{ cal/(g }^\\circ\\text{C)}$), what is the final composition of the mixture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0\\text{ g}$ ice and $150\\text{ g}$ water at $0^\\circ\\text{C}$"
+      },
+      {
+        "id": "B",
+        "text": "$25\\text{ g}$ ice and $125\\text{ g}$ water at $0^\\circ\\text{C}$"
+      },
+      {
+        "id": "C",
+        "text": "$25\\text{ g}$ ice and $125\\text{ g}$ water at $5^\\circ\\text{C}$"
+      },
+      {
+        "id": "D",
+        "text": "$15\\text{ g}$ ice and $135\\text{ g}$ water at $0^\\circ\\text{C}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Melting all $50\\text{ g}$ of ice requires $50 \\times 80 = 4000\\text{ cal}$, whereas $100\\text{ g}$ of water cooling from $20^\\circ\\text{C}$ to $0^\\circ\\text{C}$ releases at most $100 \\times 1 \\times 20 = 2000\\text{ cal}$. Thus only $x = \\frac{2000}{80} = 25\\text{ g}$ of ice melts, leaving $25\\text{ g}$ ice and $125\\text{ g}$ water at $0^\\circ\\text{C}$."
+  }
+]

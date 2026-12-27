@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cpr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $A = \\{1, 2, 3\\}$ and $B = \\{p, q\\}$, how many ordered pairs are in $A \\times B$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5$"
+      },
+      {
+        "id": "B",
+        "text": "$6$"
+      },
+      {
+        "id": "C",
+        "text": "$8$"
+      },
+      {
+        "id": "D",
+        "text": "$64$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Here $n(A) = 3$ and $n(B) = 2$. By the cardinality formula, $n(A \\times B) = n(A) \\cdot n(B) = 3 \\times 2 = 6$."
+  },
+  {
+    "id": "cpr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $A = \\{2, 4, 6\\}$ and $B = \\phi$, what is $A \\times B$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\{2, 4, 6\\}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\{(2, 0), (4, 0), (6, 0)\\}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\phi$"
+      },
+      {
+        "id": "D",
+        "text": "$\\{\\phi\\}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "If either $A$ or $B$ is the null set $\\phi$, then $A \\times B$ is also the empty set, i.e., $A \\times B = \\phi$."
+  },
+  {
+    "id": "cpr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $A \\times B = \\{(p, x), (p, y), (q, x), (q, y)\\}$, then $A$ and $B$ are respectively:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$A = \\{x, y\\}$ and $B = \\{p, q\\}$"
+      },
+      {
+        "id": "B",
+        "text": "$A = \\{p, q\\}$ and $B = \\{x, y\\}$"
+      },
+      {
+        "id": "C",
+        "text": "$A = \\{p, x\\}$ and $B = \\{q, y\\}$"
+      },
+      {
+        "id": "D",
+        "text": "$A = \\{p, q, x, y\\}$ and $B = \\phi$"
+      }
+    ],
+    "answer": "B",
+    "solution": "$A$ is the set of all first entries in the ordered pairs of $A \\times B$, so $A = \\{p, q\\}$. $B$ is the set of all second entries, so $B = \\{x, y\\}$."
+  },
+  {
+    "id": "cpr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Let $A = \\{1, 2, 3\\}$ and $B = \\{a, b, c\\}$, and let $R = \\{(1, b), (2, c), (1, a), (3, a)\\}$ be a relation from $A$ to $B$. Which statement is true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$b$ is the preimage of $1$ under $R$"
+      },
+      {
+        "id": "B",
+        "text": "$2$ is the image of $c$ under $R$"
+      },
+      {
+        "id": "C",
+        "text": "$c$ is the image of $2$ under $R$"
+      },
+      {
+        "id": "D",
+        "text": "$(2, b) \\in R$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since $(2, c) \\in R$, we write $2 R c$, which means $c$ is the image of $2$ under $R$ and $2$ is the preimage of $c$ under $R$."
+  },
+  {
+    "id": "cpr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Sets $A$ and $B$ are such that $A \\times B$ has $6$ elements. If three elements of $A \\times B$ are $(2, 5)$, $(3, 7)$, and $(4, 7)$, which of the following is also an element of $A \\times B$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(5, 2)$"
+      },
+      {
+        "id": "B",
+        "text": "$(2, 7)$"
+      },
+      {
+        "id": "C",
+        "text": "$(7, 3)$"
+      },
+      {
+        "id": "D",
+        "text": "$(3, 4)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "From the first entries, $2, 3, 4 \\in A$, and from the second entries, $5, 7 \\in B$. Since $n(A \\times B) = 6 = 3 \\times 2$, we have $A = \\{2, 3, 4\\}$ and $B = \\{5, 7\\}$. Thus $A \\times B = \\{(2, 5), (2, 7), (3, 5), (3, 7), (4, 5), (4, 7)\\}$, which contains $(2, 7)$."
+  },
+  {
+    "id": "cpr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $n(A) = m$ and $n(B) = n$, what is the total number of non-empty relations that can be defined from set $A$ to set $B$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$mn$"
+      },
+      {
+        "id": "B",
+        "text": "$2^{mn}$"
+      },
+      {
+        "id": "C",
+        "text": "$2^{mn} - 1$"
+      },
+      {
+        "id": "D",
+        "text": "$2^{m+n} - 1$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since $n(A \\times B) = mn$, the total number of subsets of $A \\times B$ (i.e., total relations from $A$ to $B$) is $2^{mn}$. Excluding the empty relation $\\phi$, there are $2^{mn} - 1$ non-empty relations."
+  }
+]

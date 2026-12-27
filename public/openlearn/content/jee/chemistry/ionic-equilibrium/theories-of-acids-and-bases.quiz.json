@@ -1,0 +1,158 @@
+[
+  {
+    "id": "tab-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is classified as a diprotic (dibasic) Arrhenius acid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{HCl}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{H}_3\\text{PO}_3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{H}_3\\text{PO}_4$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{HNO}_3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "$\\text{H}_3\\text{PO}_3$ (along with $\\text{H}_2\\text{SO}_4$) gives two $\\text{H}^+$ ions per molecule in water, making it a diprotic (dibasic) acid. $\\text{HCl}$ and $\\text{HNO}_3$ are monoprotic, while $\\text{H}_3\\text{PO}_4$ is triprotic."
+  },
+  {
+    "id": "tab-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is a Lewis base because it is a molecule with a lone pair of electrons?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{BF}_3$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{AlCl}_3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{PH}_3$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{SF}_4$"
+      }
+    ],
+    "answer": "C",
+    "solution": "$\\text{PH}_3$ (like $\\text{NH}_3$, $\\text{H}_2\\text{O}$, and $\\text{CH}_3\\text{OH}$) is a molecule with a lone pair that can be donated, so it is a Lewis base. $\\text{BF}_3$ and $\\text{AlCl}_3$ are electron-deficient Lewis acids, and $\\text{SF}_4$ is a Lewis acid with vacant orbitals."
+  },
+  {
+    "id": "tab-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two equimolar weak acids have dissociation constants $K_{a1} = 9 \\times 10^{-5}$ and $K_{a2} = 1 \\times 10^{-7}$. What is the ratio of the strength of Acid I to Acid II?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$30$"
+      },
+      {
+        "id": "B",
+        "text": "$900$"
+      },
+      {
+        "id": "C",
+        "text": "$3$"
+      },
+      {
+        "id": "D",
+        "text": "$90$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For two weak acids at equimolar concentrations, the relative strength is given by $$\\frac{\\text{Strength of acid (I)}}{\\text{Strength of acid (II)}} = \\sqrt{\\frac{K_{a1}}{K_{a2}}} = \\sqrt{\\frac{9 \\times 10^{-5}}{1 \\times 10^{-7}}} = \\sqrt{900} = 30.$$"
+  },
+  {
+    "id": "tab-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the Brønsted–Lowry equilibrium $[\\text{Fe(H}_2\\text{O)}_6]^{3+} + \\text{H}_2\\text{O} \\rightleftharpoons \\text{H}_3\\text{O}^+ + [\\text{Fe(H}_2\\text{O)}_5\\text{(OH)}]^{2+}$, which pair represents a cationic Brønsted–Lowry acid and its conjugate cationic Brønsted–Lowry base?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{H}_2\\text{O}$ and $\\text{H}_3\\text{O}^+$"
+      },
+      {
+        "id": "B",
+        "text": "$[\\text{Fe(H}_2\\text{O)}_6]^{3+}$ and $[\\text{Fe(H}_2\\text{O)}_5\\text{(OH)}]^{2+}$"
+      },
+      {
+        "id": "C",
+        "text": "$[\\text{Fe(H}_2\\text{O)}_6]^{3+}$ and $\\text{H}_3\\text{O}^+$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{H}_3\\text{O}^+$ and $[\\text{Fe(H}_2\\text{O)}_5\\text{(OH)}]^{2+}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "$[\\text{Fe(H}_2\\text{O)}_6]^{3+}$ donates one proton to form $[\\text{Fe(H}_2\\text{O)}_5\\text{(OH)}]^{2+}$. Since they differ by a single proton ($\\text{H}^+$), they form a conjugate acid–base pair, with $[\\text{Fe(H}_2\\text{O)}_6]^{3+}$ as the cationic acid and $[\\text{Fe(H}_2\\text{O)}_5\\text{(OH)}]^{2+}$ as the cationic conjugate base."
+  },
+  {
+    "id": "tab-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Three weak monoprotic acids have $\\text{p}K_a$ values of $3.2$, $4.8$, and $6.5$. Which statement about the acids and their conjugate bases is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The acid with $\\text{p}K_a = 6.5$ is the strongest acid and has the weakest conjugate base."
+      },
+      {
+        "id": "B",
+        "text": "The acid with $\\text{p}K_a = 3.2$ is the strongest acid and has the weakest conjugate base."
+      },
+      {
+        "id": "C",
+        "text": "The acid with $\\text{p}K_a = 3.2$ is the weakest acid and has the strongest conjugate base."
+      },
+      {
+        "id": "D",
+        "text": "All three acids have conjugate bases of equal strength."
+      }
+    ],
+    "answer": "B",
+    "solution": "Because $\\text{p}K_a = -\\log K_a$, a lower $\\text{p}K_a$ corresponds to a larger $K_a$ and therefore a stronger acid. Thus, the acid with $\\text{p}K_a = 3.2$ is the strongest acid. By the inverse strength relationship of Brønsted–Lowry conjugate pairs, a stronger acid has a weaker conjugate base."
+  },
+  {
+    "id": "tab-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which set consists ONLY of species that can act as Lewis acids?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{BF}_3$, $\\text{PF}_3$, $\\text{NH}_3$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{AlCl}_3$, $\\text{SF}_4$, $\\text{Fe}^{2+}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{H}^+$, $\\text{Na}^+$, $\\text{H}^-$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{SF}_4$, $\\text{CH}_3\\text{OH}$, $\\text{NH}_2^-$"
+      }
+    ],
+    "answer": "B",
+    "solution": "$\\text{AlCl}_3$ is an electron-deficient molecule, $\\text{SF}_4$ is a molecule with vacant orbitals, and $\\text{Fe}^{2+}$ is a cation; all three are Lewis acids. In the other sets, $\\text{NH}_3$, $\\text{H}^-$, $\\text{CH}_3\\text{OH}$, and $\\text{NH}_2^-$ are Lewis bases."
+  }
+]

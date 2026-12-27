@@ -1,0 +1,158 @@
+[
+  {
+    "id": "par-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A tank containing water accelerates horizontally with a constant acceleration $a = 5\\text{ m/s}^2$. Taking $g = 10\\text{ m/s}^2$, what is $\\tan\\theta$, where $\\theta$ is the angle of inclination of the free surface with the horizontal?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.25$"
+      },
+      {
+        "id": "B",
+        "text": "$0.50$"
+      },
+      {
+        "id": "C",
+        "text": "$1.00$"
+      },
+      {
+        "id": "D",
+        "text": "$2.00$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For a fluid under constant horizontal acceleration $a$, the free-surface inclination $\\theta$ satisfies $\\tan\\theta = \\frac{a}{g}$. Substituting $a = 5\\text{ m/s}^2$ and $g = 10\\text{ m/s}^2$ gives $\\tan\\theta = \\frac{5}{10} = 0.50$."
+  },
+  {
+    "id": "par-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A vessel containing a liquid of density $\\rho = 1000\\text{ kg/m}^3$ accelerates vertically upward at $a = 2\\text{ m/s}^2$. What is the pressure difference $P_A - P_B$ between two points $A$ and $B$ separated vertically by $h = 0.5\\text{ m}$ (with $A$ below $B$)? (Take $g = 10\\text{ m/s}^2$.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4000\\text{ Pa}$"
+      },
+      {
+        "id": "B",
+        "text": "$5000\\text{ Pa}$"
+      },
+      {
+        "id": "C",
+        "text": "$6000\\text{ Pa}$"
+      },
+      {
+        "id": "D",
+        "text": "$12000\\text{ Pa}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For upward vertical acceleration $a$, the pressure difference is $P_A - P_B = \\rho(g + a)h$. Substituting $\\rho = 1000\\text{ kg/m}^3$, $g = 10\\text{ m/s}^2$, $a = 2\\text{ m/s}^2$, and $h = 0.5\\text{ m}$ gives $P_A - P_B = 1000(10 + 2)(0.5) = 6000\\text{ Pa}$."
+  },
+  {
+    "id": "par-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two points $A$ and $B$ at the same horizontal level inside a liquid of density $\\rho = 800\\text{ kg/m}^3$ are separated by $l = 2\\text{ m}$ along the direction of horizontal acceleration $a = 4\\text{ m/s}^2$ (with $A$ behind $B$). What is the pressure difference $P_A - P_B$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1600\\text{ Pa}$"
+      },
+      {
+        "id": "B",
+        "text": "$3200\\text{ Pa}$"
+      },
+      {
+        "id": "C",
+        "text": "$6400\\text{ Pa}$"
+      },
+      {
+        "id": "D",
+        "text": "$8000\\text{ Pa}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The horizontal pressure difference between two points at the same level separated by $l$ along the acceleration $a$ is $P_A - P_B = l\\rho a$. Substituting $l = 2\\text{ m}$, $\\rho = 800\\text{ kg/m}^3$, and $a = 4\\text{ m/s}^2$ gives $P_A - P_B = 2 \\times 800 \\times 4 = 6400\\text{ Pa}$."
+  },
+  {
+    "id": "par-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A cylindrical vessel of radius $R$ is partially filled with liquid to a height $h_0$ and rotated about its vertical axis at angular velocity $\\omega$ such that no liquid spills. By how much does the liquid level fall at the central axis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\omega^2 R^2}{2g}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\omega^2 R^2}{4g}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\omega^2 R^2}{8g}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\omega^2 R^2}{g}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By volume conservation, $h_0 = h_{\\max} - \\frac{\\omega^2 R^2}{4g}$, and since $h_{\\max} - h_{\\min} = \\frac{\\omega^2 R^2}{2g}$, we obtain $h_{\\min} = h_0 - \\frac{\\omega^2 R^2}{4g}$. Thus, the fall at the central axis is $h_0 - h_{\\min} = \\frac{\\omega^2 R^2}{4g}$."
+  },
+  {
+    "id": "par-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A trolley containing a liquid of density $\\rho$ slides freely down a smooth inclined plane of angle $\\alpha = 30^\\circ$ with the horizontal. What angle $\\theta$ does the free surface of the liquid make with the horizontal?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0^\\circ$"
+      },
+      {
+        "id": "B",
+        "text": "$15^\\circ$"
+      },
+      {
+        "id": "C",
+        "text": "$30^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "$60^\\circ$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The trolley accelerates down the smooth incline with $a = g\\sin\\alpha$, giving $a_x = g\\sin\\alpha\\cos\\alpha$ and downward $a_y = g\\sin^2\\alpha$. Therefore, $\\tan\\theta = \\frac{a_x}{g - a_y} = \\frac{g\\sin\\alpha\\cos\\alpha}{g(1 - \\sin^2\\alpha)} = \\tan\\alpha$, so $\\theta = \\alpha = 30^\\circ$."
+  },
+  {
+    "id": "par-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A cylindrical vessel of height $H = 4\\text{ m}$ and radius $R = 1\\text{ m}$ is initially filled with water to a height $h = 3\\text{ m}$. At what angular velocity $\\omega$ about its vertical axis does water just start spilling over the brim? (Take $g = 10\\text{ m/s}^2$.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sqrt{20}\\text{ rad/s}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sqrt{40}\\text{ rad/s}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{60}\\text{ rad/s}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sqrt{80}\\text{ rad/s}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Water just starts spilling when $h_{\\max} = H = 4\\text{ m}$. Using $h_{\\max} - h = \\frac{\\omega^2 R^2}{4g}$, we get $\\omega = \\sqrt{\\frac{4g(H - h)}{R^2}} = \\sqrt{\\frac{4(10)(4 - 3)}{1^2}} = \\sqrt{40}\\text{ rad/s}$."
+  }
+]

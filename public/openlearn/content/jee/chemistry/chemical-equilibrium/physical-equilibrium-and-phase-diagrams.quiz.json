@@ -1,0 +1,158 @@
+[
+  {
+    "id": "phye-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following statements is true for every physical equilibrium?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is always a homogeneous equilibrium."
+      },
+      {
+        "id": "B",
+        "text": "It involves a change in physical state without any chemical change."
+      },
+      {
+        "id": "C",
+        "text": "It can be established in an open vessel for liquid–vapour systems."
+      },
+      {
+        "id": "D",
+        "text": "New chemical compounds are formed at equilibrium."
+      }
+    ],
+    "answer": "B",
+    "solution": "In physical equilibrium, only the physical state (phase) changes while the chemical identity remains the same. Because two or more phases coexist, all physical equilibria are heterogeneous, and liquid–vapour equilibrium requires a closed vessel."
+  },
+  {
+    "id": "phye-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When solid iodine is placed in a closed vessel, violet vapour forms and its colour intensity eventually becomes constant. Which equilibrium is established?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Liquid–Vapour equilibrium"
+      },
+      {
+        "id": "B",
+        "text": "Solid–Liquid equilibrium"
+      },
+      {
+        "id": "C",
+        "text": "Solid–Vapour equilibrium"
+      },
+      {
+        "id": "D",
+        "text": "Gas–Solvent saturated solution equilibrium"
+      }
+    ],
+    "answer": "C",
+    "solution": "Solid iodine sublimes directly into violet iodine vapour, and when the rate of sublimation equals the rate of condensation back to solid, a solid–vapour equilibrium $\\text{I}_2(s) \\rightleftharpoons \\text{I}_2(g)$ is attained."
+  },
+  {
+    "id": "phye-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a saturated aqueous solution of $\\text{NaI}$ at constant temperature, $\\text{NaI}(s) \\rightleftharpoons \\text{Na}^+(aq) + \\text{I}^-(aq)$, equilibrium is established when:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dissolution stops completely at the microscopic level."
+      },
+      {
+        "id": "B",
+        "text": "The rate of dissolution equals the rate of crystallization."
+      },
+      {
+        "id": "C",
+        "text": "All of the solid $\\text{NaI}$ has completely dissolved."
+      },
+      {
+        "id": "D",
+        "text": "The temperature is continuously increased."
+      }
+    ],
+    "answer": "B",
+    "solution": "Saturated solution equilibrium is dynamic: at constant temperature, the rate of dissolution of the solid in the liquid equals the rate of crystallization of the solid from the solution."
+  },
+  {
+    "id": "phye-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following correctly describes the vapour pressure of a solid and a liquid on a $P$ vs. $T$ phase diagram?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Solid vapour pressure is maximum at $0\\text{ K}$; liquid vapour pressure is minimum at $T_C$."
+      },
+      {
+        "id": "B",
+        "text": "Solid vapour pressure is $0$ at $0\\text{ K}$ and maximum at the triple point; liquid vapour pressure is minimum at the triple point and maximum at $T_C$."
+      },
+      {
+        "id": "C",
+        "text": "Both solid and liquid vapour pressures are maximum at the triple point."
+      },
+      {
+        "id": "D",
+        "text": "Liquid vapour pressure is $0$ at the triple point and maximum at $T_C$."
+      }
+    ],
+    "answer": "B",
+    "solution": "On a $P$ vs. $T$ phase diagram, the vapour pressure of a solid is $0$ at absolute zero and reaches its maximum at the triple point, whereas the vapour pressure of a liquid is minimum at the triple point and maximum at the critical temperature $T_C$."
+  },
+  {
+    "id": "phye-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A pure substance is heated at a constant external pressure $P_{\\text{ext}}$ that is lower than its triple point pressure $P_{\\text{TP}}$. What phase transition will occur?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The solid will melt into a liquid and then boil into a gas."
+      },
+      {
+        "id": "B",
+        "text": "The solid will sublime directly into the gaseous state."
+      },
+      {
+        "id": "C",
+        "text": "All three phases will coexist throughout heating."
+      },
+      {
+        "id": "D",
+        "text": "No phase transition can occur below $P_{\\text{TP}}$."
+      }
+    ],
+    "answer": "B",
+    "solution": "Adjusting the external pressure below the triple point pressure ($P_{\\text{ext}} < P_{\\text{TP}}$) places the constant-pressure heating path below the triple point, crossing only the solid–gas curve so the solid sublimes directly into gas."
+  },
+  {
+    "id": "phye-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "How does increasing external pressure affect the melting point of ice ($\\text{Ice} \\rightleftharpoons \\text{Water}$) compared to a normal solid where $V_{\\text{liquid}} > V_{\\text{solid}}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It lowers the melting point of ice and lowers the melting point of the normal solid."
+      },
+      {
+        "id": "B",
+        "text": "It raises the melting point of ice and lowers the melting point of the normal solid."
+      },
+      {
+        "id": "C",
+        "text": "It lowers the melting point of ice and raises the melting point of the normal solid."
+      },
+      {
+        "id": "D",
+        "text": "Pressure has no effect on melting points."
+      }
+    ],
+    "answer": "C",
+    "solution": "Because $V_{\\text{ice}} > V_{\\text{water}}$ ($\\Delta V < 0$), increasing pressure favours liquid water and lowers the melting point of ice. For a normal solid with $V_{\\text{liquid}} > V_{\\text{solid}}$ ($\\Delta V > 0$), increasing pressure favours the solid and raises the melting point."
+  }
+]

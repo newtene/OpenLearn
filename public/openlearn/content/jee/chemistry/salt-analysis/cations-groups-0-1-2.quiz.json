@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cg1-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the correct composition of aqua regia used as the final solvent in the sequential preparation of the Original Solution (O.S.)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "3 parts conc. $\\text{HCl}$ and 1 part conc. $\\text{HNO}_3$"
+      },
+      {
+        "id": "B",
+        "text": "1 part conc. $\\text{HCl}$ and 3 parts conc. $\\text{HNO}_3$"
+      },
+      {
+        "id": "C",
+        "text": "3 parts dil. $\\text{HCl}$ and 1 part dil. $\\text{H}_2\\text{SO}_4$"
+      },
+      {
+        "id": "D",
+        "text": "1 part conc. $\\text{H}_2\\text{SO}_4$ and 3 parts conc. $\\text{HNO}_3$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Aqua regia is prepared by mixing $\\text{conc. HCl}$ and $\\text{conc. HNO}_3$ in the ratio $3 : 1$. A salt that does not dissolve even in aqua regia is considered an insoluble salt."
+  },
+  {
+    "id": "cg1-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which group reagent is used to precipitate Group II cations ($\\text{Pb}^{2+}$, $\\text{Cu}^{2+}$, $\\text{As}^{3+}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{H}_2\\text{S}$ gas in presence of $\\text{NH}_4\\text{OH}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{H}_2\\text{S}$ gas in presence of dil. $\\text{HCl}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{NH}_4\\text{OH}$ in presence of $\\text{NH}_4\\text{Cl}$"
+      },
+      {
+        "id": "D",
+        "text": "$(\\text{NH}_4)_2\\text{CO}_3$ in presence of $\\text{NH}_4\\text{OH}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "According to Table 11, Group II cations ($\\text{Pb}^{2+}$, $\\text{Cu}^{2+}$, $\\text{As}^{3+}$) are precipitated as sulphides by passing $\\text{H}_2\\text{S}$ gas in the presence of dil. $\\text{HCl}$."
+  },
+  {
+    "id": "cg1-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When $\\text{NH}_3$ gas liberated in the Group Zero test is passed through Nessler's reagent, a brown precipitate is formed. What is the chemical formula of this brown precipitate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{NH}_4\\text{Cl}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{K}_2[\\text{HgI}_4]$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{HgO.Hg(NH}_2\\text{)I}$"
+      },
+      {
+        "id": "D",
+        "text": "$[\\text{Cu(NH}_3)_4]\\text{SO}_4$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Ammonia reacts with Nessler's reagent according to $2\\text{K}_2[\\text{HgI}_4] + \\text{NH}_3 + 3\\text{KOH} \\longrightarrow \\text{HgO.Hg(NH}_2\\text{)I} + 7\\text{KI} + 2\\text{H}_2\\text{O}$, forming a brown precipitate of basic mercury(II) amido-iodide, $\\text{HgO.Hg(NH}_2\\text{)I}$."
+  },
+  {
+    "id": "cg1-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the confirmatory tests for Group I ($\\text{Pb}^{2+}$), which statement correctly describes the behaviour of the yellow $\\text{PbCrO}_4$ precipitate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is soluble in ammonium acetate and insoluble in $\\text{NaOH}$."
+      },
+      {
+        "id": "B",
+        "text": "It is soluble in hot $\\text{NaOH}$ and insoluble in ammonium acetate."
+      },
+      {
+        "id": "C",
+        "text": "It dissolves in boiling water and reappears as shining crystals on cooling."
+      },
+      {
+        "id": "D",
+        "text": "It dissolves in excess $\\text{NH}_4\\text{OH}$ to give a deep blue solution."
+      }
+    ],
+    "answer": "B",
+    "solution": "From Table 12 and its chemistry, $\\text{PbCrO}_4$ is a yellow precipitate that is soluble in hot $\\text{NaOH}$ (forming $\\text{Na}_2[\\text{Pb(OH)}_4]$) and insoluble in ammonium acetate solution. (Dissolving in boiling water and forming shining crystals on cooling is the property of $\\text{PbI}_2$.)"
+  },
+  {
+    "id": "cg1-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In Group II-A analysis, a white precipitate of $\\text{PbSO}_4$ dissolves in ammonium acetate solution on boiling. What complex compound is formed in this dissolution step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Na}_2[\\text{Pb(OH)}_4]$"
+      },
+      {
+        "id": "B",
+        "text": "$(\\text{NH}_4)_2[\\text{Pb(CH}_3\\text{COO)}_4]$"
+      },
+      {
+        "id": "C",
+        "text": "$(\\text{NH}_4)_3\\text{AsS}_4$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Cu}_2[\\text{Fe(CN)}_6]$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Lead sulphate dissolves in ammonium acetate solution according to $\\text{PbSO}_4 + 4\\text{CH}_3\\text{COONH}_4 \\longrightarrow (\\text{NH}_4)_2[\\text{Pb(CH}_3\\text{COO)}_4] + (\\text{NH}_4)_2\\text{SO}_4$, forming soluble ammonium tetraacetatoplumbate(II)."
+  },
+  {
+    "id": "cg1-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "During the confirmatory test for $\\text{As}^{3+}$ (Group II-B), the yellow precipitate obtained after acidifying the yellow ammonium sulphide extract with dil. $\\text{HCl}$ is heated with conc. $\\text{HNO}_3$ and then treated with ammonium molybdate. Which formula represents the final canary yellow precipitate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{As}_2\\text{S}_5$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{H}_3\\text{AsO}_4$"
+      },
+      {
+        "id": "C",
+        "text": "$(\\text{NH}_4)_3\\text{AsS}_4$"
+      },
+      {
+        "id": "D",
+        "text": "$(\\text{NH}_4)_3[\\text{As(Mo}_3\\text{O}_{10})_4]$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Acidifying $(\\text{NH}_4)_3\\text{AsS}_4$ with dil. $\\text{HCl}$ precipitates $\\text{As}_2\\text{S}_5$, which is oxidised by conc. $\\text{HNO}_3$ to $\\text{H}_3\\text{AsO}_4$. Heating $\\text{H}_3\\text{AsO}_4$ with ammonium molybdate gives the canary yellow precipitate of ammonium arsenomolybdate, $(\\text{NH}_4)_3[\\text{As(Mo}_3\\text{O}_{10})_4]$."
+  }
+]

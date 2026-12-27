@@ -1,0 +1,158 @@
+[
+  {
+    "id": "edp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In physics, what is the direction of the electric dipole moment vector $\\vec{p}$ and its approximate SI equivalent of $1\\ \\text{Debye}$ ($\\text{D}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "From $+q$ to $-q$; $3.3 \\times 10^{-30}\\ \\text{C}\\cdot\\text{m}$"
+      },
+      {
+        "id": "B",
+        "text": "From $-q$ to $+q$; $3.3 \\times 10^{-30}\\ \\text{C}\\cdot\\text{m}$"
+      },
+      {
+        "id": "C",
+        "text": "From $-q$ to $+q$; $3.3 \\times 10^{-18}\\ \\text{C}\\cdot\\text{m}$"
+      },
+      {
+        "id": "D",
+        "text": "From $+q$ to $-q$; $10^{-18}\\ \\text{C}\\cdot\\text{m}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In physics, $\\vec{p}$ points from $-q$ to $+q$. One Debye is $10^{-18}\\ \\text{Fr}\\cdot\\text{cm} = 10^{-18} \\times \\frac{1}{3 \\times 10^9}\\ \\text{C} \\times 10^{-2}\\ \\text{m} \\approx 3.3 \\times 10^{-30}\\ \\text{C}\\cdot\\text{m}$."
+  },
+  {
+    "id": "edp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For a short electric dipole of moment $\\vec{p}$, how does the electric field at an equatorial point at distance $r$ compare with the field at an axial point at the same distance $r$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Same magnitude and same direction"
+      },
+      {
+        "id": "B",
+        "text": "Double the magnitude and opposite direction"
+      },
+      {
+        "id": "C",
+        "text": "Half the magnitude and opposite direction"
+      },
+      {
+        "id": "D",
+        "text": "Half the magnitude and same direction"
+      }
+    ],
+    "answer": "C",
+    "solution": "For a short dipole, $\\vec{E}_{\\text{axial}} = \\frac{2K\\vec{p}}{r^3}$ and $\\vec{E}_{\\text{eqt}} = -\\frac{K\\vec{p}}{r^3}$. Thus, the equatorial field has half the magnitude of the axial field and points opposite to $\\vec{p}$."
+  },
+  {
+    "id": "edp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "At a general point $(r, \\theta)$ far from a short electric dipole, the net electric field makes an angle $\\phi$ with the radial line $\\vec{r}$. What is $\\tan\\phi$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\tan\\theta$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\tan\\theta$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{2}\\tan\\theta$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{2}\\cot\\theta$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The radial and tangential components are $E_r = \\frac{2Kp\\cos\\theta}{r^3}$ and $E_t = \\frac{Kp\\sin\\theta}{r^3}$. Therefore, $\\tan\\phi = \\frac{E_t}{E_r} = \\frac{\\sin\\theta}{2\\cos\\theta} = \\frac{\\tan\\theta}{2}$."
+  },
+  {
+    "id": "edp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two charges of $+5\\ \\mu\\text{C}$ and $-5\\ \\mu\\text{C}$ are placed $4\\ \\text{cm}$ apart. What is the electric field intensity at a point on the axial line at a distance of $4\\ \\text{cm}$ from the midpoint (on the $+q$ side)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10^8\\ \\text{N/C}$"
+      },
+      {
+        "id": "B",
+        "text": "$5.6 \\times 10^7\\ \\text{N/C}$"
+      },
+      {
+        "id": "C",
+        "text": "$2.8 \\times 10^7\\ \\text{N/C}$"
+      },
+      {
+        "id": "D",
+        "text": "$1.8 \\times 10^8\\ \\text{N/C}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Since $r = a = 4\\ \\text{cm}$, the short-dipole approximation cannot be used. The distances from $+q$ and $-q$ are $2\\ \\text{cm}$ and $6\\ \\text{cm}$, respectively. Thus $E = K(5 \\times 10^{-6})\\left(\\frac{1}{(0.02)^2} - \\frac{1}{(0.06)^2}\\right) = 4.5 \\times 10^4 \\times \\frac{8}{36 \\times 10^{-4}} = 10^8\\ \\text{N/C}$."
+  },
+  {
+    "id": "edp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two point masses, each of mass $m$ and charges $+q$ and $-q$, are attached to the ends of a uniform non-conducting rod of mass $m$ and length $\\ell$. What is the time period of small-angle oscillations of this system in a uniform electric field $E$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\pi\\sqrt{\\frac{m\\ell}{12qE}}$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\pi\\sqrt{\\frac{m\\ell}{2qE}}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\pi\\sqrt{\\frac{7m\\ell}{3qE}}$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\pi\\sqrt{\\frac{7m\\ell}{6qE}}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The moment of inertia about the midpoint is $I = \\frac{m\\ell^2}{12} + 2m\\left(\\frac{\\ell}{2}\\right)^2 = \\frac{7m\\ell^2}{12}$, and $p = q\\ell$. Using $T = 2\\pi\\sqrt{\\frac{I}{pE}}$, we get $T = 2\\pi\\sqrt{\\frac{7m\\ell^2 / 12}{q\\ell E}} = \\pi\\sqrt{\\frac{7m\\ell}{3qE}}$."
+  },
+  {
+    "id": "edp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A short dipole of moment $p$ is placed on the axis of a uniformly charged ring of radius $R$ and charge $-Q$ at a distance $x = \\frac{R}{\\sqrt{2}}$ from the centre, with $\\vec{p}$ along the axis. What is the net force on the dipole due to the ring?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{2KpQ}{3\\sqrt{3}R^3}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{KpQ}{R^3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3KpQ}{2R^3}$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "D",
+    "solution": "The force on a short dipole along the axis is $F = p\\frac{dE}{dx}$. Since the axial electric field of a uniformly charged ring $E(x) = \\frac{KQx}{(R^2+x^2)^{3/2}}$ has its maximum at $x = \\frac{R}{\\sqrt{2}}$, $\\frac{dE}{dx} = 0$ there, so $F = 0$."
+  }
+]

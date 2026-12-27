@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cts-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is a non-crystalline (amorphous) solid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CsCl}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{NaCl}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CaF}_2$"
+      },
+      {
+        "id": "D",
+        "text": "Glass"
+      }
+    ],
+    "answer": "D",
+    "solution": "$\\text{CsCl}$, $\\text{NaCl}$, and $\\text{CaF}_2$ are ionic crystalline solids with long-range order. Glass has only short-range order and is an amorphous (non-crystalline) solid."
+  },
+  {
+    "id": "cts-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following properties is characteristic of an amorphous solid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sharp melting point"
+      },
+      {
+        "id": "B",
+        "text": "Clean cleavage along smooth planes"
+      },
+      {
+        "id": "C",
+        "text": "Isotropy in physical properties"
+      },
+      {
+        "id": "D",
+        "text": "Definite heat of fusion"
+      }
+    ],
+    "answer": "C",
+    "solution": "Amorphous solids have disordered particle arrangements on a long scale, so physical properties such as refractive index and thermal conductivity are the same in all directions (isotropic). They soften over a range of temperature, show conchoidal fracture, and lack a definite heat of fusion."
+  },
+  {
+    "id": "cts-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "On the cooling curve of a crystalline solid, the horizontal plateau between breaks $a$ and $b$ occurs because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the solid absorbs heat from the surroundings to melt"
+      },
+      {
+        "id": "B",
+        "text": "energy liberated during crystallisation compensates for heat loss"
+      },
+      {
+        "id": "C",
+        "text": "the substance enters a supercooled liquid state with zero heat capacity"
+      },
+      {
+        "id": "D",
+        "text": "the crystal undergoes polymorphic transition without any energy change"
+      }
+    ],
+    "answer": "B",
+    "solution": "Breaks $a$ and $b$ mark the beginning and end of crystallisation. During this interval, energy is liberated as particles settle into the crystal lattice, compensating for heat lost to the surroundings and keeping the temperature constant."
+  },
+  {
+    "id": "cts-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following correctly classifies $\\text{K}_2\\text{SO}_4$, $\\text{SiC}$, $\\text{H}_2\\text{O}$ (ice), and Bronze?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ionic, Covalent network, Hydrogen-bonded molecular, Metallic"
+      },
+      {
+        "id": "B",
+        "text": "Covalent network, Ionic, Polar molecular, Metallic"
+      },
+      {
+        "id": "C",
+        "text": "Ionic, Metallic, Hydrogen-bonded molecular, Covalent network"
+      },
+      {
+        "id": "D",
+        "text": "Molecular, Covalent network, Ionic, Metallic"
+      }
+    ],
+    "answer": "A",
+    "solution": "$\\text{K}_2\\text{SO}_4$ is an ionic solid ($\\text{K}^+$ and $\\text{SO}_4^{2-}$ ions), $\\text{SiC}$ is a covalent network solid, $\\text{H}_2\\text{O}$ (ice) is a hydrogen-bonded molecular solid, and Bronze is a metallic alloy held by metallic bonding."
+  },
+  {
+    "id": "cts-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A two-dimensional crystal composed of two types of atoms shows different refractive indices along directions $AB$ and $CD$. Which statement best explains this observation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The crystal is isotropic and undergoes conchoidal fracture"
+      },
+      {
+        "id": "B",
+        "text": "Particles are closely packed with only short-range order"
+      },
+      {
+        "id": "C",
+        "text": "Along $AB$ each row contains one type of atom, whereas along $CD$ each row contains two types of atoms"
+      },
+      {
+        "id": "D",
+        "text": "Interfacial angles vary randomly depending on the direction of light"
+      }
+    ],
+    "answer": "C",
+    "solution": "Crystalline solids are anisotropic because their orderly arrangement creates different atomic compositions along different directions along direction $AB$ each row consists of one type of atom, whereas along $CD$ each row consists of two alternating types of atoms. This causes physical properties such as the velocity of light (double refraction) to differ by direction."
+  },
+  {
+    "id": "cts-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement about polymorphism, allotropy, and isomorphism is INCORRECT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Occurrence of a substance in more than one crystalline form with different physical properties is polymorphism"
+      },
+      {
+        "id": "B",
+        "text": "Polymorphism occurring in elements is known as allotropy"
+      },
+      {
+        "id": "C",
+        "text": "Potash alum and chrome alum are isomorphous and can grow in each other's saturated solutions"
+      },
+      {
+        "id": "D",
+        "text": "Mitscherlich's law that isomorphous substances have similar chemical formulae has no exceptions"
+      }
+    ],
+    "answer": "D",
+    "solution": "Mitscherlich deduced that isomorphous substances have similar chemical formulae (such as phosphates and arsenates, or potash alum and chrome alum), but the law is explicitly not without exceptions."
+  }
+]

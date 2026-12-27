@@ -1,0 +1,158 @@
+[
+  {
+    "id": "nor-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For what values of $k$ does the quadratic equation $2x^2 - kx + 8 = 0$ have real and equal roots?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$k = \\pm 4$"
+      },
+      {
+        "id": "B",
+        "text": "$k = \\pm 8$"
+      },
+      {
+        "id": "C",
+        "text": "$k = 8$ only"
+      },
+      {
+        "id": "D",
+        "text": "$k = \\pm 16$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For real and equal roots, the discriminant $D = b^2 - 4ac = 0$. Here, $D = (-k)^2 - 4(2)(8) = k^2 - 64 = 0$, which gives $k = \\pm 8$."
+  },
+  {
+    "id": "nor-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $3 - 4i$ is one root of a monic quadratic equation with real coefficients, what is the equation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x^2 - 6x + 25 = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$x^2 + 6x + 25 = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$x^2 - 6x - 7 = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$x^2 - 8x + 25 = 0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Since the coefficients are real, imaginary roots occur in complex conjugate pairs, so the other root is $3 + 4i$. The sum of roots is $(3 - 4i) + (3 + 4i) = 6$, and the product is $(3 - 4i)(3 + 4i) = 9 + 16 = 25$. Hence the equation is $x^2 - 6x + 25 = 0$."
+  },
+  {
+    "id": "nor-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A monic quadratic equation with rational coefficients has one root equal to $\\frac{1}{2 + \\sqrt{3}}$. What is the equation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x^2 + 4x + 1 = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$x^2 - 4x - 1 = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$x^2 - 4x + 1 = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$x^2 - 2x + 1 = 0$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Rationalizing the denominator, $\\frac{1}{2 + \\sqrt{3}} = 2 - \\sqrt{3}$. Because the coefficients are rational, the other root is its irrational conjugate $2 + \\sqrt{3}$. The sum of roots is $4$ and the product is $(2 - \\sqrt{3})(2 + \\sqrt{3}) = 4 - 3 = 1$, giving $x^2 - 4x + 1 = 0$."
+  },
+  {
+    "id": "nor-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How many integral values of $a$ exist such that the equation $(x - a)(x - 6) + 1 = 0$ has integral roots?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$3$"
+      },
+      {
+        "id": "D",
+        "text": "$4$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Expanding gives $x^2 - (a + 6)x + 6a + 1 = 0$, with discriminant $D = (a + 6)^2 - 4(6a + 1) = a^2 - 12a + 32 = (a - 6)^2 - 4$. For integral roots, $D$ must be a perfect square, so $(a - 6)^2 - D = 4$. The only two integer squares differing by $4$ are $4$ and $0$, giving $(a - 6)^2 = 4 \\implies a = 4, 8$. Both give integral roots ($x = 5$ and $x = 7$), so there are $2$ integral values."
+  },
+  {
+    "id": "nor-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $p, q, r, s \\in \\mathbb{R}$ satisfy $2(q + s) = pr$. Consider the two equations $x^2 + px + q = 0$ and $x^2 + rx + s = 0$. Which of the following is always true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "At least one of the equations has real roots."
+      },
+      {
+        "id": "B",
+        "text": "Either both equations have imaginary roots or both have real roots."
+      },
+      {
+        "id": "C",
+        "text": "Exactly one equation has real roots and the other has imaginary roots."
+      },
+      {
+        "id": "D",
+        "text": "At least one of the equations has imaginary roots."
+      }
+    ],
+    "answer": "A",
+    "solution": "The discriminants are $D_1 = p^2 - 4q$ and $D_2 = r^2 - 4s$. Adding them gives $D_1 + D_2 = p^2 + r^2 - 4(q + s) = p^2 + r^2 - 2pr = (p - r)^2 \\ge 0$. Since the sum $D_1 + D_2$ is non-negative, $D_1$ and $D_2$ cannot both be negative, so at least one of the equations has real roots."
+  },
+  {
+    "id": "nor-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Find the set of all real values of $\\lambda$ such that the roots of $x^2 + 2(a + b + c)x + 3\\lambda(ab + bc + ca) = 0$ are always real for any scalene triangle with sides $a, b, c$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\left(-\\infty, \\frac{4}{3}\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\left(\\frac{4}{3}, \\infty\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\left(1, \\frac{5}{3}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\left(\\frac{4}{3}, \\frac{5}{3}\\right)$"
+      }
+    ],
+    "answer": "A",
+    "solution": "By the triangle inequality, $|c - a| < b$, $|a - b| < c$, and $|b - c| < a$. Squaring and adding all three yields $2(a^2 + b^2 + c^2) - 2(ab + bc + ca) < a^2 + b^2 + c^2$, which simplifies to $(a + b + c)^2 < 4(ab + bc + ca)$, or $\\frac{(a + b + c)^2}{ab + bc + ca} < 4$. For real roots, $D \\ge 0$ requires $3\\lambda \\le \\frac{(a + b + c)^2}{ab + bc + ca} < 4$, so $\\lambda \\in \\left(-\\infty, \\frac{4}{3}\\right)$."
+  }
+]

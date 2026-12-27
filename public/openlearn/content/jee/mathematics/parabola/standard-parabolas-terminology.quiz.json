@@ -1,0 +1,158 @@
+[
+  {
+    "id": "spt-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the focus and length of the latus rectum of the parabola $y^2 = 16x$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Focus $(4, 0)$ and length of latus rectum $16$"
+      },
+      {
+        "id": "B",
+        "text": "Focus $(16, 0)$ and length of latus rectum $4$"
+      },
+      {
+        "id": "C",
+        "text": "Focus $(0, 4)$ and length of latus rectum $16$"
+      },
+      {
+        "id": "D",
+        "text": "Focus $(4, 0)$ and length of latus rectum $8$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Comparing $y^2 = 16x$ with $y^2 = 4ax$ ($a > 0$), we get $4a = 16 \\implies a = 4$. Therefore, the focus is $(a, 0) = (4, 0)$ and the length of the latus rectum is $4a = 16$."
+  },
+  {
+    "id": "spt-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For the parabola $x^2 = -12y$, what is the perpendicular distance between its focus and its directrix?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3$"
+      },
+      {
+        "id": "B",
+        "text": "$6$"
+      },
+      {
+        "id": "C",
+        "text": "$12$"
+      },
+      {
+        "id": "D",
+        "text": "$24$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Comparing $x^2 = -12y$ with $x^2 = -4ay$ ($a > 0$), we have $4a = 12 \\implies a = 3$. The perpendicular distance from the focus $(0, -3)$ to the directrix $y = 3$ is $2a = 6$ (half of the latus rectum)."
+  },
+  {
+    "id": "spt-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What are the endpoints of the latus rectum of the parabola $y^2 = -x$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(-1, \\frac{1}{2})$ and $(-1, -\\frac{1}{2})$"
+      },
+      {
+        "id": "B",
+        "text": "$(-\\frac{1}{4}, 1)$ and $(-\\frac{1}{4}, -1)$"
+      },
+      {
+        "id": "C",
+        "text": "$(-\\frac{1}{4}, \\frac{1}{2})$ and $(-\\frac{1}{4}, -\\frac{1}{2})$"
+      },
+      {
+        "id": "D",
+        "text": "$(\\frac{1}{4}, \\frac{1}{2})$ and $(\\frac{1}{4}, -\\frac{1}{2})$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Rewriting $y^2 = -x$ as $y^2 = -4(\\frac{1}{4})x$, we get $a = \\frac{1}{4}$. For $y^2 = -4ax$, the ends of the latus rectum are $(-a, \\pm 2a) = (-\\frac{1}{4}, \\pm \\frac{1}{2})$."
+  },
+  {
+    "id": "spt-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which points on the parabola $y^2 = 12x$ have a focal distance equal to $5$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(2, \\pm 2\\sqrt{6})$"
+      },
+      {
+        "id": "B",
+        "text": "$(5, \\pm 2\\sqrt{15})$"
+      },
+      {
+        "id": "C",
+        "text": "$(3, \\pm 6)$"
+      },
+      {
+        "id": "D",
+        "text": "No such points exist"
+      }
+    ],
+    "answer": "A",
+    "solution": "Comparing $y^2 = 12x$ with $y^2 = 4ax$, we get $a = 3$. The focal distance of $P(h, k)$ on $y^2 = 12x$ is $|h| + a = h + 3$ (since $h \\ge 0$). Setting $h + 3 = 5$ gives $h = 2$. Substituting $x = 2$ into $y^2 = 12x$ gives $y^2 = 24 \\implies y = \\pm 2\\sqrt{6}$."
+  },
+  {
+    "id": "spt-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the length of the latus rectum of the parabola $169\\left[(x - 1)^2 + (y + 2)^2\\right] = (5x - 12y + 7)^2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{36}{13}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{72}{13}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{18}{13}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{5}{13}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Dividing by $169 = 5^2 + (-12)^2$ and taking the square root gives $\\sqrt{(x - 1)^2 + (y + 2)^2} = \\frac{|5x - 12y + 7|}{13}$. Thus the focus is $(1, -2)$ and the directrix is $5x - 12y + 7 = 0$. The perpendicular distance from focus to directrix is $\\frac{|5(1) - 12(-2) + 7|}{13} = \\frac{36}{13}$, so the latus rectum has length $2 \\times \\frac{36}{13} = \\frac{72}{13}$."
+  },
+  {
+    "id": "spt-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The endpoints of the latus rectum of a parabola are $(3, 6)$ and $(3, -2)$. What are the coordinates of the possible vertices of the parabola?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(1, 2)$ and $(5, 2)$"
+      },
+      {
+        "id": "B",
+        "text": "$(-1, 2)$ and $(7, 2)$"
+      },
+      {
+        "id": "C",
+        "text": "$(3, 0)$ and $(3, 4)$"
+      },
+      {
+        "id": "D",
+        "text": "$(1, 2)$ only"
+      }
+    ],
+    "answer": "A",
+    "solution": "The focus is the midpoint of the latus rectum, which is $(3, 2)$. The length of the latus rectum is $6 - (-2) = 8 = 4a$, so $a = 2$. Since the latus rectum is vertical ($x = 3$), the axis is horizontal ($y = 2$). Two parabolas are possible, with vertices at distance $a = 2$ on either side of $(3, 2)$ along $y = 2$, namely $(3 - 2, 2) = (1, 2)$ and $(3 + 2, 2) = (5, 2)$."
+  }
+]

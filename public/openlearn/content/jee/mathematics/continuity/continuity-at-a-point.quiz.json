@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cap-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which condition is both necessary and sufficient for a function $f(x)$ to be continuous at a domain point $x = a$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\lim_{x \\to a^-} f(x) = \\lim_{x \\to a^+} f(x)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\lim_{x \\to a^-} f(x) = \\lim_{x \\to a^+} f(x) = f(a) = \\text{finite quantity}$"
+      },
+      {
+        "id": "C",
+        "text": "$f(a)$ is finite"
+      },
+      {
+        "id": "D",
+        "text": "$\\lim_{x \\to a^+} f(x) = f(a)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Continuity at $x = a$ requires the left-hand limit, right-hand limit, and $f(a)$ all to exist finitely and be equal: $\\text{LHL}|_{x=a} = \\text{RHL}|_{x=a} = f(a) = \\text{finite quantity}$."
+  },
+  {
+    "id": "cap-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $x = a$ is an isolated point of the domain of $f(x)$, then at $x = a$ the function $f(x)$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Always continuous"
+      },
+      {
+        "id": "B",
+        "text": "Always discontinuous"
+      },
+      {
+        "id": "C",
+        "text": "Continuous only if $f(a) = 0$"
+      },
+      {
+        "id": "D",
+        "text": "Discontinuous with a removable discontinuity"
+      }
+    ],
+    "answer": "A",
+    "solution": "By Note 2, if $x = a$ is an isolated point of the domain, $f(x)$ is always considered to be continuous at $x = a$."
+  },
+  {
+    "id": "cap-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A function $f(x)$ has $\\lim_{x \\to a^-} f(x) = 2$, $\\lim_{x \\to a^+} f(x) = 5$, and $f(a) = 3$. What type of discontinuity does $f(x)$ have at $x = a$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Removable discontinuity"
+      },
+      {
+        "id": "B",
+        "text": "Infinite discontinuity"
+      },
+      {
+        "id": "C",
+        "text": "Jump discontinuity with $f(a)$ between LHL and RHL"
+      },
+      {
+        "id": "D",
+        "text": "No discontinuity; $f$ is continuous at $x = a$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Here $\\text{LHL} = 2 \\neq \\text{RHL} = 5$, and $f(a) = 3$ lies strictly between $2$ and $5$, matching Figure (4) for a jump discontinuity."
+  },
+  {
+    "id": "cap-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For $f(x) = \\begin{cases} |x + 1|, & x < -2 \\\\ 2x + 3, & -2 \\le x < 0 \\end{cases}$, what are the values of $\\text{LHL}$ and $\\text{RHL}$ at $x = -2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{LHL} = -1$, $\\text{RHL} = -1$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{LHL} = 1$, $\\text{RHL} = -1$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{LHL} = 1$, $\\text{RHL} = 1$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{LHL} = -3$, $\\text{RHL} = -1$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $x < -2$, $|x + 1| = -x - 1$, so $\\text{LHL} = \\lim_{x \\to -2^-} (-x - 1) = 2 - 1 = 1$. For $x > -2$, $\\text{RHL} = \\lim_{x \\to -2^+} (2x + 3) = 2(-2) + 3 = -1$."
+  },
+  {
+    "id": "cap-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $f(x) = \\begin{cases} \\dfrac{a(1 - x \\sin x) + b \\cos x + 5}{x^2}, & x < 0 \\\\ 3, & x = 0 \\\\ \\left(1 + \\dfrac{cx + dx^3}{x^2}\\right)^{1/x}, & x > 0 \\end{cases}$ be continuous at $x = 0$. What is the value of $a + b + c + e^d$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-2$"
+      },
+      {
+        "id": "B",
+        "text": "$0$"
+      },
+      {
+        "id": "C",
+        "text": "$2$"
+      },
+      {
+        "id": "D",
+        "text": "$-5 + \\ln 3$"
+      }
+    ],
+    "answer": "A",
+    "solution": "From continuity at $x = 0$: $a + b + 5 = 0$ and $-a - \\frac{b}{2} = 3$, which give $a = -1$ and $b = -4$. From the right-hand limit, $c = 0$ and $e^d = 3$. Therefore $a + b + c + e^d = -1 + (-4) + 0 + 3 = -2$."
+  },
+  {
+    "id": "cap-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $f(x) = \\begin{cases} x, & x \\in \\mathbb{Q} \\\\ -x, & x \\notin \\mathbb{Q} \\end{cases}$. At how many real numbers $x \\in \\mathbb{R}$ is $f(x)$ continuous?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$2$"
+      },
+      {
+        "id": "D",
+        "text": "Infinitely many"
+      }
+    ],
+    "answer": "B",
+    "solution": "At any $x = a$, approaching through rationals gives $a$ and approaching through irrationals gives $-a$. Setting $a = -a$ yields $a = 0$. Thus $f(x)$ is continuous at exactly $1$ point ($x = 0$)."
+  }
+]

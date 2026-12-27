@@ -1,0 +1,158 @@
+[
+  {
+    "id": "mld-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the major organic product when a primary alcohol ($\\text{RCH}_2\\text{OH}$) is treated with Pyridinium chlorochromate (PCC)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "An aldehyde ($\\text{R}-\\text{CHO}$)"
+      },
+      {
+        "id": "B",
+        "text": "A carboxylic acid ($\\text{RCOOH}$)"
+      },
+      {
+        "id": "C",
+        "text": "A ketone ($\\text{R}_1-\\text{CO}-\\text{R}_2$)"
+      },
+      {
+        "id": "D",
+        "text": "No reaction occurs"
+      }
+    ],
+    "answer": "A",
+    "solution": "PCC is a milder oxidizing agent that efficiently converts primary ($1^\\circ$) alcohols ($\\text{RCH}_2\\text{OH}$) into aldehydes ($\\text{R}-\\text{CHO}$) without over-oxidizing them to carboxylic acids."
+  },
+  {
+    "id": "mld-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which reagents are used in the Oppenauer oxidation of a secondary alcohol ($\\text{R}-\\text{CH}(\\text{OH})-\\text{R}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{KMnO}_4$ in acidic medium"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CrO}_3 + \\text{H}_2\\text{SO}_4$ (Jones reagent)"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CH}_3-\\text{CO}-\\text{CH}_3$ and $\\text{Al(OCMe)}_3$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{HIO}_4$ (periodic acid)"
+      }
+    ],
+    "answer": "C",
+    "solution": "Oppenauer oxidation converts secondary alcohols ($\\text{R}-\\text{CH}(\\text{OH})-\\text{R}$) to the corresponding ketone ($\\text{R}-\\text{CO}-\\text{R}$) using a ketone ($\\text{CH}_3-\\text{CO}-\\text{CH}_3$) and aluminium tert-butoxide ($\\text{Al(OCMe)}_3$)."
+  },
+  {
+    "id": "mld-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why can ethers ($\\text{R}-\\text{O}-\\text{R}$) NOT be oxidized to carbonyl products in the same fashion as primary or secondary alcohols?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The carbon atom bonded to oxygen lacks a hydrogen atom"
+      },
+      {
+        "id": "B",
+        "text": "The oxygen atom is not bonded to a hydrogen atom, so a chromate ester intermediate cannot form"
+      },
+      {
+        "id": "C",
+        "text": "Ethers are stronger oxidizing agents than PCC"
+      },
+      {
+        "id": "D",
+        "text": "Ethers immediately react to form carboxylic acids"
+      }
+    ],
+    "answer": "B",
+    "solution": "One of the two structural requirements for oxidation to carbonyl products is that the oxygen atom must be bonded to a hydrogen atom so that a chromate ester intermediate (or other suitable leaving group) may be formed. Ethers ($\\text{R}-\\text{O}-\\text{R}$) lack an $\\text{O}-\\text{H}$ bond."
+  },
+  {
+    "id": "mld-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When a secondary alcohol $\\text{R}-\\text{CH}(\\text{OH})-\\text{R}$ undergoes Oppenauer oxidation with $\\text{CH}_3-\\text{CO}-\\text{CH}_3$ and $\\text{Al(OCMe)}_3$, what are the two organic products formed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{R}-\\text{CHO}$ and $\\text{CH}_3-\\text{COOH}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{R}-\\text{CO}-\\text{R}$ and $\\text{CH}_3-\\text{CH}(\\text{OH})-\\text{CH}_3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{R}-\\text{COOH}$ and $\\text{CH}_3-\\text{CH}_2-\\text{CH}_3$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{R}-\\text{O}-\\text{R}$ and $\\text{H}_2\\text{O}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In Oppenauer oxidation, the secondary alcohol $\\text{R}-\\text{CH}(\\text{OH})-\\text{R}$ is oxidized to its ketone $\\text{R}-\\text{CO}-\\text{R}$, while acetone ($\\text{CH}_3-\\text{CO}-\\text{CH}_3$) is reduced to $\\text{CH}_3-\\text{CH}(\\text{OH})-\\text{CH}_3$."
+  },
+  {
+    "id": "mld-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following compounds will undergo oxidation with PCC to yield a carbonyl compound?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(\\text{CH}_3)_3\\text{C}-\\text{OH}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CH}_3\\text{CH}_2-\\text{O}-\\text{CH}_2\\text{CH}_3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CH}_3-\\text{CH}(\\text{OH})-\\text{CH}_2\\text{CH}_3$"
+      },
+      {
+        "id": "D",
+        "text": "$(\\text{CH}_3)_3\\text{C}-\\text{O}-\\text{CH}_3$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Only $\\text{CH}_3-\\text{CH}(\\text{OH})-\\text{CH}_2\\text{CH}_3$ (a secondary alcohol) satisfies both structural requirements: its oxygen bears a hydrogen atom, and the carbon bonded to oxygen also bears a hydrogen atom. $(\\text{CH}_3)_3\\text{C}-\\text{OH}$ is a $3^\\circ$ alcohol (no H on the carbon bonded to O), and the other two are ethers (no H on O)."
+  },
+  {
+    "id": "mld-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A chemist wants to convert $\\text{RCH}_2\\text{OH}$ selectively into $\\text{R}-\\text{CHO}$ rather than $\\text{RCOOH}$. Which statement correctly explains the reagent choice?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Use $\\text{KMnO}_4$, because it stops at the aldehyde stage in neutral medium"
+      },
+      {
+        "id": "B",
+        "text": "Use Jones reagent ($\\text{CrO}_3 + \\text{H}_2\\text{SO}_4$), because it cannot oxidize aldehydes"
+      },
+      {
+        "id": "C",
+        "text": "Use PCC, because it is a milder oxidizing agent that stops at the aldehyde stage"
+      },
+      {
+        "id": "D",
+        "text": "Use $\\text{KMnO}_4$ or PCC interchangeably, as both give only $\\text{R}-\\text{CHO}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Both $\\text{KMnO}_4$ and Jones reagent ($\\text{CrO}_3 + \\text{H}_2\\text{SO}_4$) are strong oxidizing agents that oxidize primary alcohols ($\\text{RCH}_2\\text{OH}$) all the way to carboxylic acids ($\\text{RCOOH}$). PCC is a milder oxidizing agent that stops at the aldehyde ($\\text{R}-\\text{CHO}$)."
+  }
+]

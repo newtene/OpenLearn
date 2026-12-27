@@ -1,0 +1,158 @@
+[
+  {
+    "id": "matm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $A$ is a matrix of order $m \\times n$ and $B$ is a matrix of order $n \\times m$, then the order of $B^T (A^T)^T$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$m \\times n$"
+      },
+      {
+        "id": "B",
+        "text": "$m \\times m$"
+      },
+      {
+        "id": "C",
+        "text": "$n \\times n$"
+      },
+      {
+        "id": "D",
+        "text": "Not defined"
+      }
+    ],
+    "answer": "D",
+    "solution": "The order of $B$ is $n \\times m$, so the order of $B^T$ is $m \\times n$. Since $(A^T)^T = A$, its order is also $m \\times n$. For the product $B^T (A^T)^T$ to be defined, the number of columns in the pre-factor $B^T$ ($n$) must equal the number of rows in the post-factor $A$ ($m$). Since $n \\neq m$ in general, the product is not defined."
+  },
+  {
+    "id": "matm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $A = \\begin{bmatrix} 2 & 0 & 0 \\\\ 0 & 2 & 0 \\\\ 0 & 0 & 2 \\end{bmatrix}$, then $A^5$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5A$"
+      },
+      {
+        "id": "B",
+        "text": "$10A$"
+      },
+      {
+        "id": "C",
+        "text": "$16A$"
+      },
+      {
+        "id": "D",
+        "text": "$32A$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since $A = 2I_3$, we have $A^5 = (2I_3)^5 = 2^5 I_3^5 = 32I_3 = 16(2I_3) = 16A$."
+  },
+  {
+    "id": "matm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $\\begin{bmatrix} 1 & x & 2 \\end{bmatrix} \\begin{bmatrix} 2 & 3 & 1 \\\\ 0 & 4 & 2 \\\\ 0 & 3 & 2 \\end{bmatrix} \\begin{bmatrix} x \\\\ 1 \\\\ -1 \\end{bmatrix} = O$, then the value of $x$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-1$"
+      },
+      {
+        "id": "B",
+        "text": "$0$"
+      },
+      {
+        "id": "C",
+        "text": "$1$"
+      },
+      {
+        "id": "D",
+        "text": "$2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Multiplying the first two matrices gives $\\begin{bmatrix} 2 & 4x+9 & 2x+5 \\end{bmatrix}$. Multiplying this by $\\begin{bmatrix} x \\\\ 1 \\\\ -1 \\end{bmatrix}$ gives $[2x + (4x + 9) - (2x + 5)] = [4x + 4]$. Equating $[4x + 4] = $ yields $4x + 4 = 0 \\implies x = -1$."
+  },
+  {
+    "id": "matm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $A^2 = A$ and $I$ is the identity matrix of the same order as $A$, then $(A + I)^5$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$I + 60A$"
+      },
+      {
+        "id": "B",
+        "text": "$I + 16A$"
+      },
+      {
+        "id": "C",
+        "text": "$I + 31A$"
+      },
+      {
+        "id": "D",
+        "text": "$5I + 31A$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since $AI = IA$, the binomial theorem applies: $(A + I)^5 = I + 5A + 10A^2 + 10A^3 + 5A^4 + A^5$. Because $A^2 = A$, we have $A^3 = A^4 = A^5 = A$. Thus $(A + I)^5 = I + (5 + 10 + 10 + 5 + 1)A = I + 31A$."
+  },
+  {
+    "id": "matm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A square matrix $P$ satisfies $P^2 = I - P$, where $I$ is the identity matrix. If $P^n = 5I - 8P$ for $n \\in \\mathbb{N}$, then the minimum value of $n$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4$"
+      },
+      {
+        "id": "B",
+        "text": "$5$"
+      },
+      {
+        "id": "C",
+        "text": "$6$"
+      },
+      {
+        "id": "D",
+        "text": "$7$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using $P^2 = I - P$ repeatedly: $P^3 = P(I - P) = P - P^2 = 2P - I$; $P^4 = 2P^2 - P = 2(I - P) - P = 2I - 3P$; $P^5 = 2P - 3P^2 = 5P - 3I$; and $P^6 = 5P^2 - 3P = 5(I - P) - 3P = 5I - 8P$. Hence the minimum $n$ is $6$."
+  },
+  {
+    "id": "matm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $A = \\begin{bmatrix} 3 & -4 \\\\ 1 & -1 \\end{bmatrix}$. For any positive integer $k$, the $(1, 1)$ and $(1, 2)$ entries of $A^k$ are respectively:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1 + 2k$ and $-4k$"
+      },
+      {
+        "id": "B",
+        "text": "$1 - 2k$ and $-4k$"
+      },
+      {
+        "id": "C",
+        "text": "$3^k$ and $(-4)^k$"
+      },
+      {
+        "id": "D",
+        "text": "$1 + 2k$ and $4k$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Computing $A^2 = \\begin{bmatrix} 5 & -8 \\\\ 2 & -3 \\end{bmatrix}$ and $A^3 = \\begin{bmatrix} 7 & -12 \\\\ 3 & -5 \\end{bmatrix}$, we observe $A^k = \\begin{bmatrix} 1 + 2k & -4k \\\\ k & 1 - 2k \\end{bmatrix}$, which is proven for all $k \\in \\mathbb{N}$ by mathematical induction. Thus the $(1, 1)$ and $(1, 2)$ entries are $1 + 2k$ and $-4k$."
+  }
+]

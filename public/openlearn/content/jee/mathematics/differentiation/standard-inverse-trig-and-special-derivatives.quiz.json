@@ -1,0 +1,158 @@
+[
+  {
+    "id": "stdf-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the derivative of $y = e^{\\pi} + x^{e} + \\log_a x$ with respect to $x$ (where $x > 0$, $a > 0$, $a \\ne 1$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\pi e^{\\pi - 1} + e x^{e - 1} + \\frac{1}{x}$"
+      },
+      {
+        "id": "B",
+        "text": "$e x^{e - 1} + \\frac{1}{x}\\log_a e$"
+      },
+      {
+        "id": "C",
+        "text": "$e^{\\pi} + e x^{e - 1} + \\frac{1}{x}\\log_a e$"
+      },
+      {
+        "id": "D",
+        "text": "$e x^{e - 1} + \\frac{\\ln a}{x}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $e^{\\pi}$ is a constant, $\\frac{d}{dx}(e^{\\pi}) = 0$. By the power rule, $\\frac{d}{dx}(x^e) = e x^{e - 1}$. From the standard derivative table, $\\frac{d}{dx}(\\log_a x) = \\frac{1}{x}\\log_a e$. Summing the terms gives $e x^{e - 1} + \\frac{1}{x}\\log_a e$."
+  },
+  {
+    "id": "stdf-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is the correct derivative of $f(x) = \\sec^{-1} x$ for $|x| > 1$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{x\\sqrt{x^2 - 1}}$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\frac{1}{|x|\\sqrt{x^2 - 1}}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{|x|\\sqrt{x^2 - 1}}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{\\sqrt{1 - x^2}}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For $|x| > 1$, $\\frac{d}{dx}(\\sec^{-1} x) = \\frac{1}{|x|\\sqrt{x^2 - 1}}$. The absolute value $|x|$ ensures the derivative remains positive for both $x > 1$ and $x < -1$."
+  },
+  {
+    "id": "stdf-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $y = \\frac{\\sin^{-1} x - \\cos^{-1} x}{\\tan^{-1} x + \\cot^{-1} x}$ for $-1 < x < 1$, then $\\frac{dy}{dx}$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{2}{\\pi\\sqrt{1 - x^2}}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{4}{\\pi\\sqrt{1 - x^2}}$"
+      },
+      {
+        "id": "C",
+        "text": "$0$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{4}{\\pi\\sqrt{1 - x^2}}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $\\tan^{-1} x + \\cot^{-1} x = \\frac{\\pi}{2}$, we rewrite $y = \\frac{2}{\\pi}(\\sin^{-1} x - \\cos^{-1} x)$. Differentiating gives $\\frac{dy}{dx} = \\frac{2}{\\pi}\\left(\\frac{1}{\\sqrt{1 - x^2}} - \\left(-\\frac{1}{\\sqrt{1 - x^2}}\\right)\\right) = \\frac{4}{\\pi\\sqrt{1 - x^2}}$."
+  },
+  {
+    "id": "stdf-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For $x \\notin \\mathbb{I}$ and $x > 0$, what is the derivative of $f(x) = |x| + 2[x] - 3\\{x\\} + \\operatorname{sgn}(x)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-2$"
+      },
+      {
+        "id": "B",
+        "text": "$0$"
+      },
+      {
+        "id": "C",
+        "text": "$2$"
+      },
+      {
+        "id": "D",
+        "text": "$4$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For $x > 0$ and $x \\notin \\mathbb{I}$: $\\frac{d}{dx}(|x|) = 1$, $\\frac{d}{dx}([x]) = 0$, $\\frac{d}{dx}(\\{x\\}) = 1$, and $\\frac{d}{dx}(\\operatorname{sgn} x) = 0$. Therefore, $f'(x) = 1 + 2(0) - 3(1) + 0 = -2$."
+  },
+  {
+    "id": "stdf-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $f(x) = \\sin^{-1}\\left(\\frac{2x}{1 + x^2}\\right)$. What is the value of $f'(2) + f'\\left(\\frac{1}{2}\\right)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{6}{5}$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{10}{5}$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Substituting $x = \\tan\\theta$ with $\\theta \\in (-\\frac{\\pi}{2}, \\frac{\\pi}{2})$ gives $f(x) = \\pi - 2\\tan^{-1} x$ for $x > 1$ and $f(x) = 2\\tan^{-1} x$ for $-1 \\le x \\le 1$. Thus $f'(2) = -\\frac{2}{1 + 2^2} = -\\frac{2}{5}$ and $f'\\left(\\frac{1}{2}\\right) = \\frac{2}{1 + (1/2)^2} = \\frac{8}{5}$. Their sum is $-\\frac{2}{5} + \\frac{8}{5} = \\frac{6}{5}$."
+  },
+  {
+    "id": "stdf-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $g(x) = \\left(\\frac{x^a}{x^b}\\right)^{a+b}\\left(\\frac{x^b}{x^c}\\right)^{b+c}\\left(\\frac{x^c}{x^a}\\right)^{c+a} + \\ln|x|$ for $x < 0$. What is $g'(-2)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\frac{1}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$0$"
+      },
+      {
+        "id": "D",
+        "text": "Undefined"
+      }
+    ],
+    "answer": "B",
+    "solution": "The first term simplifies to $x^{(a^2-b^2)+(b^2-c^2)+(c^2-a^2)} = x^0 = 1$, whose derivative is $0$. For $x < 0$, $\\ln|x| = \\ln(-x)$, whose derivative is $\\frac{1}{-x}(-1) = \\frac{1}{x}$. Thus $g'(x) = \\frac{1}{x}$, so $g'(-2) = -\\frac{1}{2}$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cufe-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following copper ores is a basic carbonate ore?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cuprite ($\\text{Cu}_2\\text{O}$)"
+      },
+      {
+        "id": "B",
+        "text": "Malachite ($\\text{Cu(OH)}_2.\\text{CuCO}_3$)"
+      },
+      {
+        "id": "C",
+        "text": "Copper glance ($\\text{Cu}_2\\text{S}$)"
+      },
+      {
+        "id": "D",
+        "text": "Copper pyrites ($\\text{CuFeS}_2$)"
+      }
+    ],
+    "answer": "B",
+    "solution": "Malachite ($\\text{Cu(OH)}_2.\\text{CuCO}_3$) is a basic copper carbonate ore. Cuprite is an oxide ore, while copper glance and copper pyrites are sulphide ores."
+  },
+  {
+    "id": "cufe-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the blast furnace extraction of iron, what is the ratio of calcined ore : coke : limestone in the charge?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4 : 8 : 1$"
+      },
+      {
+        "id": "B",
+        "text": "$8 : 1 : 4$"
+      },
+      {
+        "id": "C",
+        "text": "$8 : 4 : 1$"
+      },
+      {
+        "id": "D",
+        "text": "$1 : 4 : 8$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In the blast furnace, $8$ parts calcined ore, $4$ parts coke (reducing agent), and $1$ part limestone (flux) are mixed and fed from the top."
+  },
+  {
+    "id": "cufe-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "During the Bessemerisation of copper matte, metallic copper is formed by which reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Cu}_2\\text{O} + \\text{C} \\rightarrow 2\\text{Cu} + \\text{CO}$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\text{Cu}_2\\text{O} + \\text{Cu}_2\\text{S} \\rightarrow 6\\text{Cu} + \\text{SO}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Cu}_2\\text{S} + \\text{FeO} \\rightarrow 2\\text{Cu} + \\text{FeS} + \\text{O}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Cu}_2\\text{O} + \\text{FeS} \\rightarrow \\text{Cu}_2\\text{S} + \\text{FeO}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the Bessemer converter, copper undergoes self-reduction: part of $\\text{Cu}_2\\text{S}$ oxidises to $\\text{Cu}_2\\text{O}$, which is then reduced by the remaining $\\text{Cu}_2\\text{S}$ according to $2\\text{Cu}_2\\text{O} + \\text{Cu}_2\\text{S} \\rightarrow 6\\text{Cu} + \\text{SO}_2 \\uparrow$."
+  },
+  {
+    "id": "cufe-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which metals are typically found in the anode mud during the electrolytic refining of blister copper?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Fe}, \\text{Zn}, \\text{Ni}, \\text{Co}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Au}, \\text{Ag}, \\text{Sb}, \\text{Te}, \\text{Se}, \\text{Pt}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Na}, \\text{K}, \\text{Ca}, \\text{Mg}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Al}, \\text{Si}, \\text{P}, \\text{Mn}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "During electrolytic refining of blister copper using an acidified $\\text{CuSO}_4$ electrolyte, less reactive and noble impurities deposit below the anode as anode mud containing $\\text{Au}, \\text{Ag}, \\text{Sb}, \\text{Te}, \\text{Se},$ and $\\text{Pt}$."
+  },
+  {
+    "id": "cufe-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the blast furnace, which process occurs in the zone of heat absorption ($800\\text{--}1000^\\circ\\text{C}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Exothermic combustion of coke ($2\\text{C} + \\text{O}_2 \\rightarrow 2\\text{CO}$) raising the temperature"
+      },
+      {
+        "id": "B",
+        "text": "Reduction of $\\text{Fe}_2\\text{O}_3$ by $\\text{CO}$ to form solid spongy iron"
+      },
+      {
+        "id": "C",
+        "text": "Endothermic reduction of $\\text{CO}_2$ by coke ($\\text{CO}_2 + \\text{C} \\rightarrow 2\\text{CO}$) and formation of $\\text{CaSiO}_3$ slag"
+      },
+      {
+        "id": "D",
+        "text": "Melting of spongy iron and trickling into the hearth"
+      }
+    ],
+    "answer": "C",
+    "solution": "In the zone of heat absorption or slag formation ($800\\text{--}1000^\\circ\\text{C}$), rising $\\text{CO}_2$ is endothermically reduced by coke ($\\text{CO}_2 + \\text{C} \\rightarrow 2\\text{CO}$), lowering the temperature, while $\\text{CaCO}_3$ decomposes to $\\text{CaO}$ which combines with $\\text{SiO}_2$ to form $\\text{CaSiO}_3$ slag."
+  },
+  {
+    "id": "cufe-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the Basic Bessemer process for steel manufacture, which lining is used and what is the formula of Thomas slag formed from phosphorus impurities?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Silica ($\\text{SiO}_2$) lining; $\\text{MnSiO}_3$"
+      },
+      {
+        "id": "B",
+        "text": "Lime ($\\text{CaO}$) or magnesia lining; $\\text{Ca}_3(\\text{PO}_4)_2$"
+      },
+      {
+        "id": "C",
+        "text": "Haematite ($\\text{Fe}_2\\text{O}_3$) lining; $\\text{FeSiO}_3$"
+      },
+      {
+        "id": "D",
+        "text": "Lime ($\\text{CaO}$) lining; $\\text{CaSiO}_3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "When acidic impurities like $\\text{P}_4\\text{O}_{10}$ are present, a basic lining of lime ($\\text{CaO}$) or magnesia ($\\text{MgO}$) is used. $\\text{P}_4\\text{O}_{10}$ reacts with $\\text{CaO}$ according to $\\text{P}_4\\text{O}_{10} + 6\\text{CaO} \\rightarrow 2\\text{Ca}_3(\\text{PO}_4)_2$, which is called Thomas slag."
+  }
+]

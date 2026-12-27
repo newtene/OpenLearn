@@ -1,0 +1,158 @@
+[
+  {
+    "id": "efp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A capacitor of capacitance $6\\ \\mu\\text{F}$ is connected to a $200\\ \\text{V}$ battery and fully charged. What is the electrostatic energy stored in the capacitor?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.12\\ \\text{J}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.24\\ \\text{J}$"
+      },
+      {
+        "id": "C",
+        "text": "$6 \\times 10^{-4}\\ \\text{J}$"
+      },
+      {
+        "id": "D",
+        "text": "$1.2\\ \\text{J}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $U = \\frac{1}{2}CV^2$ with $C = 6 \\times 10^{-6}\\ \\text{F}$ and $V = 200\\ \\text{V}$:\n\n$$U = \\frac{1}{2}(6 \\times 10^{-6})(200)^2 = 3 \\times 10^{-6} \\times 40000 = 0.12\\ \\text{J}$$"
+  },
+  {
+    "id": "efp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $E$ is the magnitude of the uniform electric field between the plates of an air-filled parallel-plate capacitor, what is the electrostatic pressure (force per unit area) on each plate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\varepsilon_0 E^2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{2}\\varepsilon_0 E^2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\varepsilon_0 E^2}{2A}$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\varepsilon_0 E^2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The attractive force between the plates is $F = \\frac{1}{2}\\varepsilon_0 A E^2$. Dividing by the plate area $A$ gives the electrostatic pressure $p = \\frac{F}{A} = \\frac{1}{2}\\varepsilon_0 E^2$, which equals the energy density $u$."
+  },
+  {
+    "id": "efp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The work done against electric forces in increasing the potential difference of a capacitor from $10\\ \\text{V}$ to $30\\ \\text{V}$ is $W$. What is the work done in increasing its potential difference from $30\\ \\text{V}$ to $50\\ \\text{V}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$W$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{3}{4}W$"
+      },
+      {
+        "id": "C",
+        "text": "$2W$"
+      },
+      {
+        "id": "D",
+        "text": "$4W$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For the first interval, $W = \\frac{1}{2}C(30^2 - 10^2) = \\frac{1}{2}C(800) = 400C$. For the second interval, $W_1 = \\frac{1}{2}C(50^2 - 30^2) = \\frac{1}{2}C(1600) = 800C$. Therefore, $W_1 = 2W$."
+  },
+  {
+    "id": "efp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A parallel-plate air capacitor of plate area $A$ and separation $d$ is charged to a potential difference $V$ and then disconnected from the battery. What is the work done by an external agent in increasing the plate separation from $d$ to $2d$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\varepsilon_0 A V^2}{4d}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\varepsilon_0 A V^2}{2d}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\varepsilon_0 A V^2}{d}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2\\varepsilon_0 A V^2}{d}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since the battery is disconnected, $Q = \\frac{\\varepsilon_0 A V}{d}$ stays constant. With $C_0 = \\frac{\\varepsilon_0 A}{d}$ and $C' = \\frac{\\varepsilon_0 A}{2d}$, the work done is:\n\n$$W = \\frac{Q^2}{2}\\left(\\frac{1}{C'} - \\frac{1}{C_0}\\right) = \\frac{1}{2}\\left(\\frac{\\varepsilon_0 A V}{d}\\right)^2\\left(\\frac{2d - d}{\\varepsilon_0 A}\\right) = \\frac{\\varepsilon_0 A V^2}{2d}$$"
+  },
+  {
+    "id": "efp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Plate $A$ of a parallel-plate air-filled capacitor (plate area $A$) is connected to a non-conducting spring of force constant $k$, while plate $B$ is fixed. If plate $A$ is given charge $+q$ and plate $B$ is given charge $-q$, what is the extension of the spring in equilibrium?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{q^2}{k\\varepsilon_0 A}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{q^2}{2k\\varepsilon_0 A}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{q^2}{4k\\varepsilon_0 A}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2q^2}{k\\varepsilon_0 A}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At equilibrium, the spring restoring force balances the electrostatic attraction between the plates:\n\n$$kx = \\frac{q^2}{2\\varepsilon_0 A} \\implies x = \\frac{q^2}{2k\\varepsilon_0 A}$$"
+  },
+  {
+    "id": "efp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "One plate of an air-filled parallel-plate capacitor (plate area $A$) is fixed, and the other is connected to a spring of force constant $K$. When uncharged, the spring is unstretched and the plate separation is $d$. When connected to a battery of emf $E$, the equilibrium separation becomes $0.8d$. What is the approximate value of $K$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{0.8\\varepsilon_0 A E^2}{d^3}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1.95\\varepsilon_0 A E^2}{d^3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3.9\\varepsilon_0 A E^2}{d^3}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{7.8\\varepsilon_0 A E^2}{d^3}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "At equilibrium separation $0.8d$, the charge on the plates is $Q = C'E = \\frac{\\varepsilon_0 A E}{0.8d}$ and the spring compression is $0.2d$. Equating forces:\n\n$$\\frac{Q^2}{2\\varepsilon_0 A} = K(0.2d) \\implies \\frac{\\varepsilon_0 A E^2}{2(0.8)^2 d^2} = 0.2 K d \\implies K = \\frac{\\varepsilon_0 A E^2}{0.256 d^3} \\approx \\frac{3.9\\varepsilon_0 A E^2}{d^3}$$"
+  }
+]

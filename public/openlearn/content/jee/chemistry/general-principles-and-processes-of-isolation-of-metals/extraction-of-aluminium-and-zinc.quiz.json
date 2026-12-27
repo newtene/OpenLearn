@@ -1,0 +1,158 @@
+[
+  {
+    "id": "alzn-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which process is specifically used for concentrating white bauxite containing $\\mathrm{SiO_2}$ as the main impurity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Baeyer's process"
+      },
+      {
+        "id": "B",
+        "text": "Hall's process"
+      },
+      {
+        "id": "C",
+        "text": "Serpeck's process"
+      },
+      {
+        "id": "D",
+        "text": "Hoop's process"
+      }
+    ],
+    "answer": "C",
+    "solution": "Serpeck's process is used for white bauxite (main impurity $\\mathrm{SiO_2}$), where heating with coke and $\\mathrm{N_2}$ at $1800^\\circ\\text{C}$ forms $\\mathrm{AlN}$, while $\\mathrm{C + SiO_2 \\rightarrow CO_2 + Si}$. Baeyer's and Hall's processes are used for red bauxite ($\\mathrm{Fe_2O_3}$ impurity), and Hoop's process is for electrolytic refining of aluminium."
+  },
+  {
+    "id": "alzn-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is the carbonate ore of zinc?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Zinc blende ($\\mathrm{ZnS}$)"
+      },
+      {
+        "id": "B",
+        "text": "Zincite ($\\mathrm{ZnO}$)"
+      },
+      {
+        "id": "C",
+        "text": "Calamine ($\\mathrm{ZnCO_3}$)"
+      },
+      {
+        "id": "D",
+        "text": "Sphalerite ($\\mathrm{ZnS}$)"
+      }
+    ],
+    "answer": "C",
+    "solution": "Calamine has the formula $\\mathrm{ZnCO_3}$ and is a carbonate ore of zinc. Zinc blende (sphalerite) is $\\mathrm{ZnS}$ (sulphide ore) and zincite is $\\mathrm{ZnO}$ (oxide ore)."
+  },
+  {
+    "id": "alzn-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the Hall-Héroult process for extracting aluminium, why is fluorspar ($\\mathrm{CaF_2}$) added along with cryolite ($\\mathrm{Na_3AlF_6}$) to $\\mathrm{Al_2O_3}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To oxidise $\\mathrm{Fe_2O_3}$ impurities into slag"
+      },
+      {
+        "id": "B",
+        "text": "To lower the melting point, decrease viscosity, and increase conductivity of the electrolyte"
+      },
+      {
+        "id": "C",
+        "text": "To precipitate hydrated alumina by seeding"
+      },
+      {
+        "id": "D",
+        "text": "To prevent the graphite anode from reacting with oxygen"
+      }
+    ],
+    "answer": "B",
+    "solution": "Cryolite ($\\mathrm{Na_3AlF_6}$) and fluorspar ($\\mathrm{CaF_2}$) are added to $\\mathrm{Al_2O_3}$ to decrease the melting point of the mixture (allowing electrolysis at $950^\\circ\\text{C}$) and increase its electrical conductivity; $\\mathrm{CaF_2}$ specifically decreases the viscosity of the molten electrolyte."
+  },
+  {
+    "id": "alzn-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the electrolytic refining of zinc, which combination of cathode, electrolyte, and final purity is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pure $\\mathrm{Zn}$ sheet cathode, molten fluorides, $99.98\\%$ pure $\\mathrm{Zn}$"
+      },
+      {
+        "id": "B",
+        "text": "Thin $\\mathrm{Al}$-rod cathode, $\\mathrm{ZnSO_4 + \\text{dil. } H_2SO_4}$, $99.95\\%$ pure $\\mathrm{Zn}$"
+      },
+      {
+        "id": "C",
+        "text": "Graphite rod cathode, $\\mathrm{ZnCl_2}$ melt, $99.8\\%$ pure $\\mathrm{Zn}$"
+      },
+      {
+        "id": "D",
+        "text": "Carbon-lined steel cathode, $\\mathrm{Na_3AlF_6 + CaF_2}$, $99.95\\%$ pure $\\mathrm{Zn}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Zinc is electro-refined using an impure $\\mathrm{Zn}$ anode, a thin $\\mathrm{Al}$-rod cathode, and an aqueous electrolyte of $\\mathrm{ZnSO_4 + \\text{dil. } H_2SO_4}$. Deposited zinc is scraped off and melted to give $99.95\\%$ pure zinc."
+  },
+  {
+    "id": "alzn-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "During the Hall-Héroult process, approximately $0.5\\text{ kg}$ of carbon anode is burnt away per $\\text{kg}$ of aluminium produced. Which pair of anode reactions explains this consumption?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\mathrm{C + O^{2-} \\rightarrow CO + 2e^-}$ and $\\mathrm{C + 2O^{2-} \\rightarrow CO_2 + 4e^-}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\mathrm{Al^{3+} + 3e^- \\rightarrow Al}$ and $\\mathrm{2O^{2-} \\rightarrow O_2 + 4e^-}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\mathrm{C + SiO_2 \\rightarrow CO_2 + Si}$ and $\\mathrm{Al_2O_3 + 3C \\rightarrow 2Al + 3CO}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\mathrm{2F^- \\rightarrow F_2 + 2e^-}$ and $\\mathrm{C + 2F_2 \\rightarrow CF_4}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "At the graphite anode, oxide ions from the melt react with carbon via $\\mathrm{C(s) + O^{2-}(melt) \\rightarrow CO(g) + 2e^-}$ and $\\mathrm{C(s) + 2O^{2-}(melt) \\rightarrow CO_2(g) + 4e^-}$. This consumes about $0.5\\text{ kg}$ of carbon anode per $\\text{kg}$ of $\\mathrm{Al}$ produced."
+  },
+  {
+    "id": "alzn-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly compares Hoop's process for aluminium refining and the vertical retort process for zinc extraction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hoop's process uses three molten layers without solid electrodes to yield $99.98\\%$ pure $\\mathrm{Al}$, whereas the vertical retort process reduces $\\mathrm{ZnO}$ with coke and clay briquettes at $1673\\text{ K}$ followed by rapid chilling to form zinc spelter."
+      },
+      {
+        "id": "B",
+        "text": "Hoop's process operates at $1673\\text{ K}$ using coke briquettes, whereas the vertical retort process uses molten fluorides at $950^\\circ\\text{C}$."
+      },
+      {
+        "id": "C",
+        "text": "Both processes rely on froth floatation followed by roasting at $700^\\circ\\text{C}$."
+      },
+      {
+        "id": "D",
+        "text": "Hoop's process yields $99.8\\%$ pure $\\mathrm{Al}$, whereas the vertical retort process yields $99.98\\%$ pure $\\mathrm{Zn}$."
+      }
+    ],
+    "answer": "A",
+    "solution": "Hoop's process refines $99.8\\%$ $\\mathrm{Al}$ to $99.98\\%$ pure $\\mathrm{Al}$ using three molten density layers (bottom impure $\\mathrm{Al}$ anode, middle molten fluorides, top pure $\\mathrm{Al}$ cathode). The vertical retort process reduces $\\mathrm{ZnO}$ with coke and clay briquettes at $1673\\text{ K}$ ($\\mathrm{ZnO + C \\rightarrow Zn + CO}$), followed by rapid chilling to collect zinc spelter."
+  }
+]

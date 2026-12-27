@@ -1,0 +1,158 @@
+[
+  {
+    "id": "spr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A block of mass $200\\text{ g}$ executes SHM attached to a horizontal spring of force constant $80\\text{ N/m}$ on a smooth surface. What is its time period?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.1\\pi\\text{ s}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.2\\pi\\text{ s}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.5\\pi\\text{ s}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\pi\\text{ s}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $T = 2\\pi\\sqrt{\\frac{m}{k}}$ with $m = 0.2\\text{ kg}$ and $k = 80\\text{ N/m}$:\n\n$$T = 2\\pi\\sqrt{\\frac{0.2}{80}} = 2\\pi\\sqrt{\\frac{1}{400}} = 2\\pi \\times 0.05 = 0.1\\pi\\text{ s}$$"
+  },
+  {
+    "id": "spr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A spring of force constant $k$ is cut into $4$ equal parts. What is the force constant of each part?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{k}{4}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{k}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$2k$"
+      },
+      {
+        "id": "D",
+        "text": "$4k$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Since the spring constant is inversely proportional to natural length ($k \\propto \\frac{1}{l}$), cutting a spring into $n$ equal pieces gives each piece a force constant of $nk$. For $n = 4$, each piece has force constant $4k$."
+  },
+  {
+    "id": "spr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A block of mass $m$ is suspended from the ceiling of a stationary elevator by a spring of force constant $k$. Suddenly, the cable breaks and the elevator falls freely. In the elevator's frame, the block executes SHM with amplitude:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{mg}{2k}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{mg}{k}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2mg}{k}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "When stationary, the spring is stretched by $\\frac{mg}{k}$. During free fall, an upward pseudo-force $mg$ balances the block's weight, making the unstretched length the new equilibrium position. Since the block starts from rest at distance $\\frac{mg}{k}$ from this new equilibrium, the amplitude is $\\frac{mg}{k}$."
+  },
+  {
+    "id": "spr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two springs of force constants $k_1$ and $k_2$ are connected in series to a block of mass $m$. What is the time period of oscillation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\pi\\sqrt{\\frac{m}{k_1 + k_2}}$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\pi\\sqrt{\\frac{m(k_1 + k_2)}{k_1 k_2}}$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\pi\\sqrt{\\frac{m k_1 k_2}{k_1 + k_2}}$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\pi\\sqrt{\\frac{2m}{k_1 + k_2}}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For springs in series, $\\frac{1}{k_{\\text{eq}}} = \\frac{1}{k_1} + \\frac{1}{k_2} = \\frac{k_1 + k_2}{k_1 k_2}$, so $k_{\\text{eq}} = \\frac{k_1 k_2}{k_1 + k_2}$. Substituting into $T = 2\\pi\\sqrt{\\frac{m}{k_{\\text{eq}}}}$ yields $T = 2\\pi\\sqrt{\\frac{m(k_1 + k_2)}{k_1 k_2}}$."
+  },
+  {
+    "id": "spr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A block of mass $m$ rests on top of a block of mass $M$ attached to a horizontal spring of constant $k$ on a smooth surface. If the coefficient of static friction between the two blocks is $\\mu$, what is the maximum amplitude of SHM for which the upper block does not slip?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\mu mg}{k}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\mu Mg}{k}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\mu(M + m)g}{k}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\mu m g}{(M + m)k}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The maximum acceleration of the combined system occurs at the extreme position: $a_{\\max} = \\omega^2 A = \\frac{kA}{M + m}$. The friction force required on the upper block is $m a_{\\max} = \\frac{mkA}{M + m}$. Setting this equal to the maximum static friction $\\mu mg$ gives $A_{\\max} = \\frac{\\mu(M + m)g}{k}$."
+  },
+  {
+    "id": "spr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Infinite springs with force constants $k, 2k, 4k, 8k, \\dots$ are connected in series to a block of mass $m$. What is the effective force constant of this infinite combination?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{k}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$k$"
+      },
+      {
+        "id": "C",
+        "text": "$2k$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{k}{4}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using the series combination rule:\n\n$$\\frac{1}{k_{\\text{eff}}} = \\frac{1}{k} + \\frac{1}{2k} + \\frac{1}{4k} + \\dots = \\frac{1}{k}\\left(1 + \\frac{1}{2} + \\frac{1}{4} + \\dots\\right) = \\frac{1}{k}\\left(\\frac{1}{1 - 1/2}\\right) = \\frac{2}{k}$$\n\nInverting gives $k_{\\text{eff}} = \\frac{k}{2}$."
+  }
+]

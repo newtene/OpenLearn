@@ -1,0 +1,158 @@
+[
+  {
+    "id": "oxs-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which $3d$-series element exhibits the greatest number of oxidation states, ranging from $+2$ to $+7$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chromium ($\\text{Cr}$)"
+      },
+      {
+        "id": "B",
+        "text": "Manganese ($\\text{Mn}$)"
+      },
+      {
+        "id": "C",
+        "text": "Iron ($\\text{Fe}$)"
+      },
+      {
+        "id": "D",
+        "text": "Vanadium ($\\text{V}$)"
+      }
+    ],
+    "answer": "B",
+    "solution": "The elements with the greatest number of oxidation states occur in or near the middle of the $3d$ series. Manganese ($3d^5 4s^2$) exhibits all oxidation states from $+2$ to $+7$."
+  },
+  {
+    "id": "oxs-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the oxidation state of nickel in $\\text{Ni(CO)}_4$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$+2$"
+      },
+      {
+        "id": "C",
+        "text": "$+4$"
+      },
+      {
+        "id": "D",
+        "text": "$-2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Low or zero oxidation states occur when a complex has ligands capable of $\\pi$-acceptor character in addition to $\\sigma$-bonding. In $\\text{Ni(CO)}_4$ (and $\\text{Fe(CO)}_5$), the metal has an oxidation state of $0$."
+  },
+  {
+    "id": "oxs-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement correctly compares the Group 6 oxides/oxoanions in the $+6$ oxidation state?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Cr(VI)}$ is more stable than $\\text{Mo(VI)}$ and $\\text{W(VI)}$, so $\\text{MoO}_3$ is a stronger oxidising agent."
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Mo(VI)}$ and $\\text{W(VI)}$ are more stable than $\\text{Cr(VI)}$, making acidic dichromate a strong oxidising agent unlike $\\text{MoO}_3$ and $\\text{WO}_3$."
+      },
+      {
+        "id": "C",
+        "text": "All three ($\\text{Cr}_2\\text{O}_7^{2-}$, $\\text{MoO}_3$, and $\\text{WO}_3$) are equally strong oxidising agents in acid."
+      },
+      {
+        "id": "D",
+        "text": "$\\text{WO}_3$ is the strongest oxidising agent because tungsten is the heaviest element in Group 6."
+      }
+    ],
+    "answer": "B",
+    "solution": "In Group 6, $\\text{Mo(VI)}$ and $\\text{W(VI)}$ are more stable than $\\text{Cr(VI)}$. Consequently, $\\text{Cr(VI)}$ as dichromate ($\\text{Cr}_2\\text{O}_7^{2-}$) in acidic medium is a strong oxidising agent ($E^\\circ = +1.33\\text{ V}$), whereas $\\text{MoO}_3$ and $\\text{WO}_3$ are not."
+  },
+  {
+    "id": "oxs-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which oxide is a covalent green oil that reacts with water to give $\\text{HMnO}_4$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CrO}_3$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{V}_2\\text{O}_5$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Mn}_2\\text{O}_7$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{MnO}_2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "As oxidation number increases, ionic character decreases and covalent/acidic character increases. $\\text{Mn}_2\\text{O}_7$ ($\\text{Mn}$ in $+7$) is a covalent green oil that gives $\\text{HMnO}_4$."
+  },
+  {
+    "id": "oxs-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why is $E^\\circ(\\text{Cu}^{2+}/\\text{Cu}) = +0.34\\text{ V}$ positive, and why is $\\text{Cu}^{2+}(\\text{aq})$ more stable than $\\text{Cu}^+(\\text{aq})$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Copper has a very low atomisation enthalpy; $\\text{Cu}^+$ is unstable because its first ionisation enthalpy is unusually high."
+      },
+      {
+        "id": "B",
+        "text": "Copper's high atomisation enthalpy and $(\\text{IE}_1 + \\text{IE}_2)$ are not compensated by hydration enthalpy; $\\text{Cu}^{2+}(\\text{aq})$ is stabilised over $\\text{Cu}^+(\\text{aq})$ by its much more negative $\\Delta_{\\text{hyd}}H^\\circ$."
+      },
+      {
+        "id": "C",
+        "text": "Copper has a positive hydration enthalpy; $\\text{Cu}^+$ is unstable because it cannot form $d$-orbital bonds."
+      },
+      {
+        "id": "D",
+        "text": "Copper's $3d^{10}$ core prevents $\\text{Cu}^{2+}$ formation in water."
+      }
+    ],
+    "answer": "B",
+    "solution": "For $\\text{Cu}^{2+}/\\text{Cu}$, the high enthalpy of atomisation and $(\\text{IE}_1 + \\text{IE}_2)$ are not compensated by the hydration enthalpy, giving $E^\\circ = +0.34\\text{ V}$. In aqueous solution, $\\text{Cu}^+$ disproportionates ($2\\text{Cu}^+ \\rightarrow \\text{Cu}^{2+} + \\text{Cu}$) because the much more negative $\\Delta_{\\text{hyd}}H^\\circ$ of $\\text{Cu}^{2+}(\\text{aq})$ more than compensates for the second ionisation enthalpy of $\\text{Cu}$."
+  },
+  {
+    "id": "oxs-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Across the $3d$ series, $E^\\circ(\\text{M}^{2+}/\\text{M})$ shows no regular trend (e.g., $\\text{Cr}$ is $-0.90\\text{ V}$, $\\text{Mn}$ is $-1.18\\text{ V}$, $\\text{Cu}$ is $+0.34\\text{ V}$, $\\text{Zn}$ is $-0.76\\text{ V}$). Which set of factors explains this irregular variation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Irregular variation of $(\\text{IE}_1 + \\text{IE}_2)$, hydration energies, and sublimation energies"
+      },
+      {
+        "id": "B",
+        "text": "Irregular variation of atomic mass and density only"
+      },
+      {
+        "id": "C",
+        "text": "Increasing $\\text{IE}_3$ alone from $\\text{Sc}$ to $\\text{Zn}$"
+      },
+      {
+        "id": "D",
+        "text": "Lanthanide contraction across the $3d$ period"
+      }
+    ],
+    "answer": "A",
+    "solution": "The irregular variation in $E^\\circ(\\text{M}^{2+}/\\text{M})$ values across the $3d$ period is attributed to the irregular variation of ionisation enthalpies ($\\text{IE}_1 + \\text{IE}_2$), hydration energies, and sublimation (atomisation) energies."
+  }
+]

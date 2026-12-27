@@ -1,0 +1,158 @@
+[
+  {
+    "id": "std-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the eccentricity of the ellipse $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{3}{5}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{4}{5}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{16}{25}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{3}{4}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Here $a^2 = 25$ and $b^2 = 9$ ($a > b$). Using $b^2 = a^2(1 - e^2)$, we get $9 = 25(1 - e^2) \\implies e^2 = 1 - \\frac{9}{25} = \\frac{16}{25} \\implies e = \\frac{4}{5}$."
+  },
+  {
+    "id": "std-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "The length of the latus rectum of the ellipse $9x^2 + 16y^2 = 144$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{9}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{32}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{9}{4}$"
+      },
+      {
+        "id": "D",
+        "text": "$6$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Dividing by $144$ gives $\\frac{x^2}{16} + \\frac{y^2}{9} = 1$, so $a = 4$ and $b = 3$ ($a > b$). The length of the latus rectum is $\\frac{2b^2}{a} = \\frac{2 \\times 9}{4} = \\frac{9}{2}$."
+  },
+  {
+    "id": "std-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What are the equations of the directrices of the ellipse $\\frac{x^2}{9} + \\frac{y^2}{25} = 1$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x = \\pm \\frac{25}{4}$"
+      },
+      {
+        "id": "B",
+        "text": "$y = \\pm \\frac{25}{4}$"
+      },
+      {
+        "id": "C",
+        "text": "$y = \\pm \\frac{15}{4}$"
+      },
+      {
+        "id": "D",
+        "text": "$x = \\pm \\frac{9}{4}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Here $a^2 = 9$ and $b^2 = 25$, so $a < b$ (vertical ellipse). Using $a^2 = b^2(1 - e^2)$, we get $9 = 25(1 - e^2) \\implies e = \\frac{4}{5}$. The directrices of a vertical ellipse are $y = \\pm \\frac{b}{e} = \\pm \\frac{5}{4/5} = \\pm \\frac{25}{4}$."
+  },
+  {
+    "id": "std-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The coordinates of the foci of the shifted ellipse $\\frac{(x - 3)^2}{16} + \\frac{(y + 2)^2}{25} = 1$ are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(6, -2)$ and $(0, -2)$"
+      },
+      {
+        "id": "B",
+        "text": "$(3, 1)$ and $(3, -5)$"
+      },
+      {
+        "id": "C",
+        "text": "$(3, 2)$ and $(3, -6)$"
+      },
+      {
+        "id": "D",
+        "text": "$(7, -2)$ and $(-1, -2)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Here centre $(h, k) = (3, -2)$, $a = 4$, and $b = 5$ ($a < b$). Thus $e = \\sqrt{1 - \\frac{16}{25}} = \\frac{3}{5}$, so $be = 3$. For a shifted vertical ellipse, the foci are $(h, k \\pm be) = (3, -2 \\pm 3)$, which gives $(3, 1)$ and $(3, -5)$."
+  },
+  {
+    "id": "std-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If the length of the latus rectum of a standard ellipse ($a > b$) is equal to half the length of its major axis, then its eccentricity is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{\\sqrt{2}}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\sqrt{3}}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{\\sqrt{3}}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The length of the latus rectum is $\\frac{2b^2}{a}$ and half of the major axis is $a$. Thus $\\frac{2b^2}{a} = a \\implies 2b^2 = a^2$. Substituting $b^2 = a^2(1 - e^2)$ gives $2a^2(1 - e^2) = a^2 \\implies 1 - e^2 = \\frac{1}{2} \\implies e = \\frac{1}{\\sqrt{2}}$."
+  },
+  {
+    "id": "std-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For the ellipse $9x^2 + 4y^2 - 18x + 16y - 11 = 0$, the centre and the length of the latus rectum are respectively:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(1, -2)$ and $\\frac{8}{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$(-1, 2)$ and $\\frac{8}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$(1, -2)$ and $9$"
+      },
+      {
+        "id": "D",
+        "text": "$(1, 2)$ and $\\frac{4}{3}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Completing the square: $9(x^2 - 2x + 1) + 4(y^2 + 4y + 4) = 11 + 9 + 16 = 36 \\implies \\frac{(x - 1)^2}{4} + \\frac{(y + 2)^2}{9} = 1$. The centre is $(1, -2)$, $a = 2$, and $b = 3$ ($a < b$). Hence the length of the latus rectum is $\\frac{2a^2}{b} = \\frac{2(4)}{3} = \\frac{8}{3}$."
+  }
+]

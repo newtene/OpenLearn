@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ncp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the equation of the normal to the parabola $y^2 = 16x$ having slope $-\\frac{1}{4}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x + 4y + 1 = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$4x + 16y = 33$"
+      },
+      {
+        "id": "C",
+        "text": "$4x - 16y = 33$"
+      },
+      {
+        "id": "D",
+        "text": "$x - 4y = 33$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Comparing $y^2 = 16x$ with $y^2 = 4ax$ gives $a = 4$. Using the slope form $y = mx - 2am - am^3$ with $m = -\\frac{1}{4}$: $$y = -\\frac{1}{4}x - 2(4)\\left(-\\frac{1}{4}\\right) - 4\\left(-\\frac{1}{4}\\right)^3 = -\\frac{1}{4}x + 2 + \\frac{1}{16} = -\\frac{1}{4}x + \\frac{33}{16}$$ Multiplying by $16$ gives $4x + 16y = 33$."
+  },
+  {
+    "id": "ncp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If the normal to $y^2 = 4ax$ drawn at $(4a, -4a)$ meets the parabola again at $(at^2, 2at)$, then $t$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$3$"
+      },
+      {
+        "id": "D",
+        "text": "$-3$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For $(4a, -4a)$, $2at' = -4a \\implies t' = -2$. By the normal chord condition, $$t = -t' - \\frac{2}{t'} = -(-2) - \\frac{2}{-2} = 2 + 1 = 3.$$"
+  },
+  {
+    "id": "ncp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If two normals to the parabola $y^2 = 4ax$ intersect at right angles, the chord joining their feet always passes through:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(-2a, 0)$"
+      },
+      {
+        "id": "B",
+        "text": "$(a, 0)$"
+      },
+      {
+        "id": "C",
+        "text": "$(2a, 0)$"
+      },
+      {
+        "id": "D",
+        "text": "$(-a, 0)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Let the feet be $P(t_1)$ and $Q(t_2)$. The slopes of the normals are $-t_1$ and $-t_2$. Since they are perpendicular, $(-t_1)(-t_2) = -1 \\implies t_1 t_2 = -1$. The chord $PQ$ is $2x - y(t_1 + t_2) + 2at_1 t_2 = 0$, which becomes $(2x - 2a) - (t_1 + t_2)y = 0$, always passing through $(a, 0)$."
+  },
+  {
+    "id": "ncp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following is NOT a normal to the parabola $y^2 = 4x$ passing through $(9, 6)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$y - x + 3 = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$y + 3x - 33 = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$y + x - 15 = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$y - 2x + 12 = 0$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For $y^2 = 4x$, $a = 1$. Substituting $(9, 6)$ into $y = mx - 2m - m^3$ gives $6 = 9m - 2m - m^3 \\implies m^3 - 7m + 6 = 0 \\implies (m - 1)(m - 2)(m + 3) = 0$. The slopes are $m = 1, 2, -3$, giving $y - x + 3 = 0$, $y - 2x + 12 = 0$, and $y + 3x - 33 = 0$. Thus $y + x - 15 = 0$ is not a normal."
+  },
+  {
+    "id": "ncp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If the normals at two distinct points $P(t_1)$ and $Q(t_2)$ on $y^2 = 4ax$ intersect again on the parabola at $R(t_3)$, then the chord $PQ$ always passes through which fixed point?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(a, 0)$"
+      },
+      {
+        "id": "B",
+        "text": "$(-a, 0)$"
+      },
+      {
+        "id": "C",
+        "text": "$(-2a, 0)$"
+      },
+      {
+        "id": "D",
+        "text": "$(4a, 0)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since both normals meet at $t_3$, we have $t_3 = -t_1 - \\frac{2}{t_1} = -t_2 - \\frac{2}{t_2}$. For $t_1 \\neq t_2$, this gives $t_1 t_2 = 2$. Substituting $t_1 t_2 = 2$ into the chord equation $2x - y(t_1 + t_2) + 2at_1 t_2 = 0$ yields $(2x + 4a) - y(t_1 + t_2) = 0$, which always passes through $(-2a, 0)$."
+  },
+  {
+    "id": "ncp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The area of the circle touching the parabola $y = x^2$ at $(1, 1)$ and having the directrix of $y = x^2$ as its normal is $125A\\pi$. What is the value of $A$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{64}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{16}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{8}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{4}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The slope of the tangent to $y = x^2$ at $(1, 1)$ is $2(1) = 2$, so the normal at $(1, 1)$ is $y - 1 = -\\frac{1}{2}(x - 1) \\implies x + 2y = 3$. For $x^2 = y$, $4a = 1 \\implies a = \\frac{1}{4}$, so the directrix is $y = -\\frac{1}{4}$. Intersecting $x + 2y = 3$ and $y = -\\frac{1}{4}$ gives the centre $\\left(\\frac{7}{2}, -\\frac{1}{4}\\right)$. The radius is $r = \\sqrt{\\left(\\frac{7}{2}-1\\right)^2 + \\left(-\\frac{1}{4}-1\\right)^2} = \\frac{5\\sqrt{5}}{4}$, so the area is $\\pi r^2 = \\frac{125\\pi}{16}$, giving $A = \\frac{1}{16}$."
+  }
+]

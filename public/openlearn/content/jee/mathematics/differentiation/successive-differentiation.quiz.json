@@ -1,0 +1,158 @@
+[
+  {
+    "id": "succ-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $f(x) = 3e^{2x} - 2e^{3x}$, what is the value of $f''(0)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-6$"
+      },
+      {
+        "id": "B",
+        "text": "$0$"
+      },
+      {
+        "id": "C",
+        "text": "$6$"
+      },
+      {
+        "id": "D",
+        "text": "$30$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Differentiating once, $f'(x) = 6e^{2x} - 6e^{3x}$. Differentiating again, $f''(x) = 12e^{2x} - 18e^{3x}$. Substituting $x = 0$ gives $f''(0) = 12(1) - 18(1) = -6$."
+  },
+  {
+    "id": "succ-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For $y = \\log |x|$ ($x \\neq 0$), what is $\\frac{d^2y}{dx^2}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{x^2}$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\frac{1}{x^2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{|x|^2}$ for $x > 0$ and $\\frac{1}{x^2}$ for $x < 0$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{1}{x}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Splitting into $x > 0$ ($y = \\log x$) and $x < 0$ ($y = \\log(-x)$), we get $\\frac{dy}{dx} = \\frac{1}{x}$ for all $x \\neq 0$. Differentiating again gives $\\frac{d^2y}{dx^2} = -\\frac{1}{x^2}$ for all $x \\neq 0$."
+  },
+  {
+    "id": "succ-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $y = f(x) = x + \\sin x$, what is the slope of the tangent to the curve $y = f'(x)$ at $x = \\frac{\\pi}{6}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\frac{1}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$1 + \\frac{\\sqrt{3}}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{\\sqrt{3}}{2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "We have $f'(x) = 1 + \\cos x$. The slope of the tangent to the curve $y = f'(x)$ is its derivative, $f''(x) = -\\sin x$. At $x = \\frac{\\pi}{6}$, the slope is $-\\sin\\frac{\\pi}{6} = -\\frac{1}{2}$."
+  },
+  {
+    "id": "succ-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $y = \\sin^{-1} x$ for $-1 < x < 1$, then $(1 - x^2)y_2 - x y_1$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$-1$"
+      },
+      {
+        "id": "C",
+        "text": "$0$"
+      },
+      {
+        "id": "D",
+        "text": "$2x$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since $y_1 = \\frac{1}{\\sqrt{1 - x^2}}$, we have $\\sqrt{1 - x^2}y_1 = 1$. Differentiating with respect to $x$ gives $\\sqrt{1 - x^2}y_2 - \\frac{x}{\\sqrt{1 - x^2}}y_1 = 0$. Multiplying by $\\sqrt{1 - x^2}$ yields $(1 - x^2)y_2 - x y_1 = 0$."
+  },
+  {
+    "id": "succ-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $g(x) = f(e^x)$, where $f$ is a twice-differentiable function. What is $g''(x)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$f''(e^x) e^{2x}$"
+      },
+      {
+        "id": "B",
+        "text": "$f''(e^x) e^x + f'(e^x)$"
+      },
+      {
+        "id": "C",
+        "text": "$f''(e^x) e^{2x} + f'(e^x) e^{2x}$"
+      },
+      {
+        "id": "D",
+        "text": "$f''(e^x) e^{2x} + f'(e^x) e^x$"
+      }
+    ],
+    "answer": "D",
+    "solution": "By the Chain Rule, $g'(x) = f'(e^x) e^x$. Applying the Product Rule and Chain Rule to differentiate $g'(x)$ gives $g''(x) = \\left(f''(e^x)e^x\\right)e^x + f'(e^x)e^x = f''(e^x)e^{2x} + f'(e^x)e^x$."
+  },
+  {
+    "id": "succ-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Suppose $f'(x) = g(x)$ and $g'(x) = -f(x)$ for all real $x$. If $f(3) = 4$ and $f'(3) = -3$, then what is $f^2(7) + g^2(7)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$7$"
+      },
+      {
+        "id": "B",
+        "text": "$12$"
+      },
+      {
+        "id": "C",
+        "text": "$25$"
+      },
+      {
+        "id": "D",
+        "text": "$49$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Differentiating $f^2(x) + g^2(x)$ gives $2f(x)f'(x) + 2g(x)g'(x) = 2f(x)g(x) - 2g(x)f(x) = 0$. Thus, $f^2(x) + g^2(x)$ is constant for all $x$. At $x = 3$, $f(3) = 4$ and $g(3) = f'(3) = -3$, so $f^2(3) + g^2(3) = 4^2 + (-3)^2 = 25$. Hence $f^2(7) + g^2(7) = 25$."
+  }
+]

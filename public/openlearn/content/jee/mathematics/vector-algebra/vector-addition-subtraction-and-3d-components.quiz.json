@@ -1,0 +1,158 @@
+[
+  {
+    "id": "vad-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $O$ is the origin and the position vectors of points $A$ and $B$ are $\\vec{a} = 2\\hat{i} - 3\\hat{j} + 4\\hat{k}$ and $\\vec{b} = 5\\hat{i} + \\hat{j} - 2\\hat{k}$ respectively, what is the vector $\\vec{AB}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3\\hat{i} + 4\\hat{j} - 6\\hat{k}$"
+      },
+      {
+        "id": "B",
+        "text": "$-3\\hat{i} - 4\\hat{j} + 6\\hat{k}$"
+      },
+      {
+        "id": "C",
+        "text": "$7\\hat{i} - 2\\hat{j} + 2\\hat{k}$"
+      },
+      {
+        "id": "D",
+        "text": "$3\\hat{i} - 2\\hat{j} - 6\\hat{k}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using the position vector formula $\\vec{AB} = \\vec{b} - \\vec{a}$:\n$$\\vec{AB} = (5\\hat{i} + \\hat{j} - 2\\hat{k}) - (2\\hat{i} - 3\\hat{j} + 4\\hat{k}) = (5 - 2)\\hat{i} + (1 - (-3))\\hat{j} + (-2 - 4)\\hat{k} = 3\\hat{i} + 4\\hat{j} - 6\\hat{k}.$$"
+  },
+  {
+    "id": "vad-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the unit vector in the direction of $\\vec{v} = 2\\hat{i} - 3\\hat{j} + 6\\hat{k}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{2\\hat{i} - 3\\hat{j} + 6\\hat{k}}{49}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2\\hat{i} - 3\\hat{j} + 6\\hat{k}}{7}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2\\hat{i} - 3\\hat{j} + 6\\hat{k}}{\\sqrt{11}}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2\\hat{i} + 3\\hat{j} + 6\\hat{k}}{7}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "First compute the magnitude of $\\vec{v}$:\n$$|\\vec{v}| = \\sqrt{2^2 + (-3)^2 + 6^2} = \\sqrt{4 + 9 + 36} = \\sqrt{49} = 7.$$\nDividing $\\vec{v}$ by $|\\vec{v}|$ gives $\\hat{v} = \\frac{2\\hat{i} - 3\\hat{j} + 6\\hat{k}}{7}$."
+  },
+  {
+    "id": "vad-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For two non-zero vectors $\\vec{a}$ and $\\vec{b}$, if $|\\vec{a} + \\vec{b}| = |\\vec{a} - \\vec{b}|$, then which of the following must be true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\vec{a}$ and $\\vec{b}$ are like parallel vectors"
+      },
+      {
+        "id": "B",
+        "text": "$|\\vec{a}| = |\\vec{b}|$"
+      },
+      {
+        "id": "C",
+        "text": "$\\vec{a}$ is perpendicular to $\\vec{b}$"
+      },
+      {
+        "id": "D",
+        "text": "The angle between $\\vec{a}$ and $\\vec{b}$ is $60^\\circ$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In a parallelogram with adjacent sides $\\vec{a}$ and $\\vec{b}$, the two diagonals are $\\vec{a} + \\vec{b}$ and $\\vec{a} - \\vec{b}$. The condition $|\\vec{a} + \\vec{b}| = |\\vec{a} - \\vec{b}|$ means the diagonals are equal, so the parallelogram is a rectangle. Hence $\\vec{a} \\perp \\vec{b}$."
+  },
+  {
+    "id": "vad-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If the points $A(2\\hat{i} + 3\\hat{j})$, $B(p\\hat{i} + 9\\hat{j})$, and $C(\\hat{i} - \\hat{j})$ are collinear, what is the value of $p$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{3}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{5}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{7}{2}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "We have $\\vec{AB} = (p - 2)\\hat{i} + 6\\hat{j}$ and $\\vec{AC} = -\\hat{i} - 4\\hat{j}$. Since $A, B, C$ are collinear, $\\vec{AB} \\parallel \\vec{AC}$, so:\n$$\\frac{p - 2}{-1} = \\frac{6}{-4} \\implies p - 2 = \\frac{3}{2} \\implies p = \\frac{7}{2}.$$"
+  },
+  {
+    "id": "vad-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $\\vec{a}$ and $\\vec{b}$ are two unit vectors inclined at $120^\\circ$, then the angle between $\\vec{b}$ and $\\vec{b} - \\vec{a}$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\pi}{4}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\pi}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\pi}{6}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{5\\pi}{6}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Let $\\vec{OA} = \\vec{a}$ and $\\vec{OB} = \\vec{b}$ with $\\angle AOB = 120^\\circ$. Then $\\vec{AB} = \\vec{b} - \\vec{a}$. Since $|\\vec{a}| = |\\vec{b}| = 1$, $\\triangle OAB$ is isosceles with $OA = OB$, giving $\\angle OBA = \\frac{180^\\circ - 120^\\circ}{2} = 30^\\circ = \\frac{\\pi}{6}$. Because $\\vec{OB}$ and $\\vec{AB}$ meet head-to-head at $B$, the angle between $\\vec{b}$ and $\\vec{b} - \\vec{a}$ is $\\frac{\\pi}{6}$."
+  },
+  {
+    "id": "vad-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $\\vec{a}$ and $\\vec{b}$ are non-collinear vectors, for what value of $x$ are the vectors $(x - 2)\\vec{a} + \\vec{b}$ and $(3 + 2x)\\vec{a} - 2\\vec{b}$ collinear?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{4}$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\frac{1}{4}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{1}{2}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For collinearity, there exists a scalar $\\lambda$ such that $(x - 2)\\vec{a} + \\vec{b} = \\lambda((3 + 2x)\\vec{a} - 2\\vec{b})$, which rearranges to:\n$$(x - 2 - \\lambda(3 + 2x))\\vec{a} + (1 + 2\\lambda)\\vec{b} = \\vec{0}.$$\nSince $\\vec{a}$ and $\\vec{b}$ are non-collinear, $1 + 2\\lambda = 0 \\implies \\lambda = -\\frac{1}{2}$, and $x - 2 + \\frac{1}{2}(3 + 2x) = 0 \\implies 2x - \\frac{1}{2} = 0 \\implies x = \\frac{1}{4}$."
+  }
+]

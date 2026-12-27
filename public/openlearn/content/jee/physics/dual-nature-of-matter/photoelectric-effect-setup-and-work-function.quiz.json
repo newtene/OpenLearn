@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pee-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following photosensitive metals has the lowest work function, and what is its value?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cesium, $1.9\\text{ eV}$"
+      },
+      {
+        "id": "B",
+        "text": "Potassium, $2.2\\text{ eV}$"
+      },
+      {
+        "id": "C",
+        "text": "Sodium, $2.3\\text{ eV}$"
+      },
+      {
+        "id": "D",
+        "text": "Platinum, $5.6\\text{ eV}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The work function is the minimum energy required to free an electron from a metal surface. It is relatively low for alkali metals and has the minimum value for Cesium at $1.9\\text{ eV}$."
+  },
+  {
+    "id": "pee-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a photoelectric effect experiment, what condition defines the saturation current?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The anode is made sufficiently negative that no electrons reach it."
+      },
+      {
+        "id": "B",
+        "text": "All photoelectrons emitted by the cathode reach the anode, so the rate of emission equals the rate of flow."
+      },
+      {
+        "id": "C",
+        "text": "The kinetic energy of every photoelectron becomes equal to the work function."
+      },
+      {
+        "id": "D",
+        "text": "The voltmeter reading across the evacuated tube is zero."
+      }
+    ],
+    "answer": "B",
+    "solution": "Saturation current is the maximum value of photoelectric current for a given intensity, occurring when every photoelectron emitted by the cathode reaches the anode (rate of emission of photoelectrons equals rate of flow of photoelectrons)."
+  },
+  {
+    "id": "pee-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a photoelectric setup, the photoelectric current drops to zero when the anode is held at a potential of $-2.5\\text{ V}$ with respect to the cathode. What is the range of kinetic energies $KE_e$ of the emitted photoelectrons?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$KE_e = 2.5\\text{ eV}$ for all photoelectrons"
+      },
+      {
+        "id": "B",
+        "text": "$0 \\le KE_e \\le 2.5\\text{ eV}$"
+      },
+      {
+        "id": "C",
+        "text": "$KE_e \\ge 2.5\\text{ eV}$"
+      },
+      {
+        "id": "D",
+        "text": "$0 \\le KE_e \\le 1.25\\text{ eV}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The stopping potential is $V_s = 2.5\\text{ V}$, which gives the maximum kinetic energy $KE_{\\max} = eV_s = 2.5\\text{ eV}$. Because electrons lose varying amounts of energy before escaping the surface, their kinetic energies span $0 \\le KE_e \\le 2.5\\text{ eV}$."
+  },
+  {
+    "id": "pee-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Monochromatic light of fixed frequency illuminates the cathode of a photoelectric tube. If the intensity of the light is tripled while keeping the frequency constant, what happens to the saturation current and the stopping potential?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both saturation current and stopping potential triple."
+      },
+      {
+        "id": "B",
+        "text": "Saturation current remains unchanged, and stopping potential triples."
+      },
+      {
+        "id": "C",
+        "text": "Saturation current triples, and stopping potential remains unchanged."
+      },
+      {
+        "id": "D",
+        "text": "Both saturation current and stopping potential remain unchanged."
+      }
+    ],
+    "answer": "C",
+    "solution": "At a fixed frequency, tripling the intensity triples the number of incident photons per second, so the saturation current triples. However, the stopping potential $V_s$ is independent of intensity and remains unchanged."
+  },
+  {
+    "id": "pee-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Light of wavelength $4000\\text{ Å}$ is incident on a Potassium plate (work function $2.2\\text{ eV}$). Taking $hc = 12400\\text{ eV}\\cdot\\text{Å}$, what is the stopping potential $V_s$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.9\\text{ V}$"
+      },
+      {
+        "id": "B",
+        "text": "$1.9\\text{ V}$"
+      },
+      {
+        "id": "C",
+        "text": "$2.2\\text{ V}$"
+      },
+      {
+        "id": "D",
+        "text": "$3.1\\text{ V}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The energy of each incident photon is $E = \\frac{hc}{\\lambda} = \\frac{12400}{4000} = 3.1\\text{ eV}$. Using $KE_{\\max} = E - W = 3.1\\text{ eV} - 2.2\\text{ eV} = 0.9\\text{ eV}$. Since $KE_{\\max} = eV_s$, the stopping potential is $V_s = 0.9\\text{ V}$."
+  },
+  {
+    "id": "pee-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A beam of wavelength $4000\\text{ Å}$ ($hc = 12400\\text{ eV}\\cdot\\text{Å}$) is shone separately on a Sodium cathode ($W = 2.3\\text{ eV}$) and a Platinum cathode ($W = 5.6\\text{ eV}$). Which statement is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both metals emit photoelectrons with the same stopping potential."
+      },
+      {
+        "id": "B",
+        "text": "Sodium emits photoelectrons with stopping potential $0.8\\text{ V}$, whereas Platinum emits no photoelectrons."
+      },
+      {
+        "id": "C",
+        "text": "Platinum emits photoelectrons with stopping potential $2.5\\text{ V}$, whereas Sodium emits no photoelectrons."
+      },
+      {
+        "id": "D",
+        "text": "Neither metal emits photoelectrons because $4000\\text{ Å}$ is too short."
+      }
+    ],
+    "answer": "B",
+    "solution": "The incident photon energy is $E = \\frac{12400}{4000} = 3.1\\text{ eV}$. For Sodium ($W = 2.3\\text{ eV}$), $E > W$, so photoelectrons are emitted with $KE_{\\max} = 3.1 - 2.3 = 0.8\\text{ eV}$, giving $V_s = 0.8\\text{ V}$. For Platinum ($W = 5.6\\text{ eV}$), $E < W$, so no photoelectrons are emitted."
+  }
+]

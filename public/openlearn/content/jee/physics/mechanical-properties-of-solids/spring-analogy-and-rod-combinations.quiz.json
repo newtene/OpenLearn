@@ -1,0 +1,158 @@
+[
+  {
+    "id": "spr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When an elastic rod of cross-sectional area $A$, natural length $l$, and Young's modulus $Y$ is modeled as an ideal spring obeying $F = k \\Delta l$, what is its equivalent spring constant $k$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{AY}{l}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{Al}{Y}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{Yl}{A}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{Y}{Al}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "From Young's modulus $Y = \\frac{F/A}{\\Delta l / l}$, rearranging gives $F = \\left(\\frac{AY}{l}\\right)\\Delta l$. Comparing with Hooke's law $F = k \\Delta l$ yields $k = \\frac{AY}{l}$."
+  },
+  {
+    "id": "spr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A uniform rod has equivalent spring constant $k$. If a second rod of the same material has double the length ($2l$) and half the cross-sectional area ($A/2$), what is its equivalent spring constant?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$k$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{k}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{k}{4}$"
+      },
+      {
+        "id": "D",
+        "text": "$4k$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since $k = \\frac{AY}{l}$, replacing $A$ with $A/2$ and $l$ with $2l$ (with $Y$ unchanged) gives $k' = \\frac{(A/2)Y}{2l} = \\frac{1}{4}\\frac{AY}{l} = \\frac{k}{4}$."
+  },
+  {
+    "id": "spr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two rods of identical length $l$ and identical cross-sectional area $A$, but with Young's moduli $Y_1$ and $Y_2$, are joined in series. What is the equivalent spring constant $K_{\\text{eq}}$ of the system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{A(Y_1 + Y_2)}{l}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{A Y_1 Y_2}{l(Y_1 + Y_2)}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{l Y_1 Y_2}{A(Y_1 + Y_2)}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{A(Y_1 + Y_2)}{2l}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For two rods in series, $K_1 = \\frac{AY_1}{l}$ and $K_2 = \\frac{AY_2}{l}$. Using $K_{\\text{eq}} = \\frac{K_1 K_2}{K_1 + K_2}$ gives $K_{\\text{eq}} = \\frac{(AY_1/l)(AY_2/l)}{A(Y_1 + Y_2)/l} = \\frac{A Y_1 Y_2}{l(Y_1 + Y_2)}$."
+  },
+  {
+    "id": "spr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a mixed rod-spring network, rods with equivalent spring constants $K_1 = 2K$ and $K_2 = 2K$ are connected in series, and this combination is connected in parallel with a third rod of spring constant $K_3 = K$. What is the equivalent spring constant $K_{\\text{eq}}$ of the entire system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$K$"
+      },
+      {
+        "id": "B",
+        "text": "$2K$"
+      },
+      {
+        "id": "C",
+        "text": "$3K$"
+      },
+      {
+        "id": "D",
+        "text": "$5K$"
+      }
+    ],
+    "answer": "B",
+    "solution": "First combine $K_1$ and $K_2$ in series: $K_{12} = \\frac{K_1 K_2}{K_1 + K_2} = \\frac{(2K)(2K)}{2K + 2K} = K$. Then combine $K_{12}$ in parallel with $K_3$: $K_{\\text{eq}} = K_{12} + K_3 = K + K = 2K$."
+  },
+  {
+    "id": "spr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A ball of mass $m$ is released from rest just touching a massless hanger ($h = 0$) attached to two massless rods in series of equivalent spring constant $K_{\\text{eq}}$. Neglecting overturning, what is the maximum extension $x_{\\max}$ of the rod system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{mg}{2K_{\\text{eq}}}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{mg}{K_{\\text{eq}}}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2mg}{K_{\\text{eq}}}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sqrt{\\frac{2mg}{K_{\\text{eq}}}}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using energy conservation $mg(h + x) = \\frac{1}{2} K_{\\text{eq}} x^2$ with $h = 0$ gives $mgx = \\frac{1}{2} K_{\\text{eq}} x^2$. For $x > 0$, this yields $x_{\\max} = \\frac{2mg}{K_{\\text{eq}}}$ (which also matches setting $h = 0$ in $x_{\\max} = \\frac{mg}{K_{\\text{eq}}} + \\sqrt{\\left(\\frac{mg}{K_{\\text{eq}}}\\right)^2 + \\frac{2mgh}{K_{\\text{eq}}}}$)."
+  },
+  {
+    "id": "spr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A ball of mass $m$ drops from a height $h = \\frac{3mg}{2K_{\\text{eq}}}$ and sticks to a massless hanger attached to two massless rods in series with equivalent spring constant $K_{\\text{eq}}$. Neglecting overturning, what is the maximum extension $x_{\\max}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{2mg}{K_{\\text{eq}}}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{5mg}{2K_{\\text{eq}}}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3mg}{K_{\\text{eq}}}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{4mg}{K_{\\text{eq}}}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "From $x_{\\max} = \\frac{mg}{K_{\\text{eq}}} + \\sqrt{\\left(\\frac{mg}{K_{\\text{eq}}}\\right)^2 + \\frac{2mgh}{K_{\\text{eq}}}}$, substituting $h = \\frac{3mg}{2K_{\\text{eq}}}$ gives $x_{\\max} = \\frac{mg}{K_{\\text{eq}}} + \\sqrt{\\left(\\frac{mg}{K_{\\text{eq}}}\\right)^2 + 3\\left(\\frac{mg}{K_{\\text{eq}}}\\right)^2} = \\frac{mg}{K_{\\text{eq}}} + \\frac{2mg}{K_{\\text{eq}}} = \\frac{3mg}{K_{\\text{eq}}}$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "arom-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the correct locant numbers corresponding to the prefixes ortho ($o\\text{–}$), meta ($m\\text{–}$), and para ($p\\text{–}$) in a disubstituted benzene ring?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1,2$ for ortho, $1,3$ for meta, and $1,4$ for para"
+      },
+      {
+        "id": "B",
+        "text": "$1,3$ for ortho, $1,2$ for meta, and $1,4$ for para"
+      },
+      {
+        "id": "C",
+        "text": "$1,2$ for ortho, $1,4$ for meta, and $1,3$ for para"
+      },
+      {
+        "id": "D",
+        "text": "$1,4$ for ortho, $1,3$ for meta, and $1,2$ for para"
+      }
+    ],
+    "answer": "A",
+    "solution": "In disubstituted benzenes, adjacent positions ($1,2$) are designated **ortho** ($o\\text{–}$), positions separated by one carbon ($1,3$) are **meta** ($m\\text{–}$), and opposite positions ($1,4$) are **para** ($p\\text{–}$)."
+  },
+  {
+    "id": "arom-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is the correct IUPAC name for anisole ($\\text{C}_6\\text{H}_5\\text{–O–CH}_3$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phenoxymethane"
+      },
+      {
+        "id": "B",
+        "text": "Methoxybenzene"
+      },
+      {
+        "id": "C",
+        "text": "Methylbenzenol"
+      },
+      {
+        "id": "D",
+        "text": "Phenylmethanol"
+      }
+    ],
+    "answer": "B",
+    "solution": "In IUPAC nomenclature, ethers are named using the alkoxy prefix on the parent hydrocarbon. For $\\text{C}_6\\text{H}_5\\text{–O–CH}_3$, the $-\\text{OCH}_3$ (methoxy) group is attached to benzene, giving **methoxybenzene** (common name: anisole)."
+  },
+  {
+    "id": "arom-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which pair correctly matches a dihydric phenol with its IUPAC name?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Catechol: benzene-1,3-diol"
+      },
+      {
+        "id": "B",
+        "text": "Resorcinol: benzene-1,4-diol"
+      },
+      {
+        "id": "C",
+        "text": "Quinol: benzene-1,4-diol"
+      },
+      {
+        "id": "D",
+        "text": "Catechol: benzene-1,4-diol"
+      }
+    ],
+    "answer": "C",
+    "solution": "The three dihydric phenols are **catechol** (benzene-1,2-diol), **resorcinol** (benzene-1,3-diol), and **quinol** (benzene-1,4-diol)."
+  },
+  {
+    "id": "arom-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the systematic IUPAC name of $\\beta$-phenylpropionaldehyde ($\\text{C}_6\\text{H}_5\\text{CH}_2\\text{CH}_2\\text{CHO}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2-phenylpropanal"
+      },
+      {
+        "id": "B",
+        "text": "3-phenylpropanal"
+      },
+      {
+        "id": "C",
+        "text": "3-ethylbenzaldehyde"
+      },
+      {
+        "id": "D",
+        "text": "1-phenylpropanal"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since the $-\\text{CHO}$ group is on the 3-carbon side chain, this is a side-chain-substituted aromatic compound named as a phenyl derivative of the aliphatic aldehyde `propanal`. Numbering from the $-\\text{CHO}$ carbon (C1) places the phenyl ring at C3, giving **3-phenylpropanal**."
+  },
+  {
+    "id": "arom-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following pairs of common and IUPAC names is INCORRECT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Benzophenone: diphenylmethanone"
+      },
+      {
+        "id": "B",
+        "text": "$o$-toluic acid: 2-methylbenzoic acid"
+      },
+      {
+        "id": "C",
+        "text": "$\\beta$-phenylethylamine: 2-phenylethanamine"
+      },
+      {
+        "id": "D",
+        "text": "Phthalic acid: benzene-1,4-dicarboxylic acid"
+      }
+    ],
+    "answer": "D",
+    "solution": "**Phthalic acid** has two $-\\text{COOH}$ groups at adjacent ($1,2$) positions on the benzene ring, so its IUPAC name is **benzene-1,2-dicarboxylic acid**, not benzene-1,4-dicarboxylic acid."
+  },
+  {
+    "id": "arom-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the IUPAC name of the ester with the structure $4\\text{-CH}_3\\text{-C}_6\\text{H}_4\\text{–O–CO–CH}_3$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Methyl 4-methylbenzoate"
+      },
+      {
+        "id": "B",
+        "text": "4-methylphenyl ethanoate"
+      },
+      {
+        "id": "C",
+        "text": "4-methylbenzoate ethanoate"
+      },
+      {
+        "id": "D",
+        "text": "Ethyl 4-methylbenzoate"
+      }
+    ],
+    "answer": "B",
+    "solution": "In an ester, the group attached to the single-bonded oxygen is named first as a substituent (`4-methylphenyl`, numbered 1 at the oxygen-bearing carbon), and the 2-carbon acyl group ($\\text{CH}_3\\text{CO–}$) is named as **ethanoate**, giving **4-methylphenyl ethanoate**."
+  }
+]

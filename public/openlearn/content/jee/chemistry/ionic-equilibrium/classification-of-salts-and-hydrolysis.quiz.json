@@ -1,0 +1,158 @@
+[
+  {
+    "id": "shd-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is classified as a normal salt?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{NaHCO}_3$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Zn(OH)Cl}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Na}_2\\text{HPO}_3$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{NaH}_2\\text{PO}_4$"
+      }
+    ],
+    "answer": "C",
+    "solution": "$\\text{Na}_2\\text{HPO}_3$ is a normal salt because $\\text{H}_3\\text{PO}_3$ is dibasic and both replaceable $\\text{H}^+$ ions have been lost. $\\text{NaHCO}_3$ and $\\text{NaH}_2\\text{PO}_4$ are acid salts, while $\\text{Zn(OH)Cl}$ is a basic salt."
+  },
+  {
+    "id": "shd-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following ions undergoes no hydrolysis in aqueous solution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CN}^-$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{NH}_4^+$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{PH}_4^+$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Cl}^-$"
+      }
+    ],
+    "answer": "D",
+    "solution": "$\\text{Cl}^-$ is a weaker base than $\\text{OH}^-$ whose conjugate acid ($\\text{HCl}$) is stronger than both $\\text{H}_2\\text{O}$ and $\\text{H}_3\\text{O}^+$, so it does not hydrolyze at all. $\\text{CN}^-$ and $\\text{NH}_4^+$ show limited hydrolysis, while $\\text{PH}_4^+$ shows complete hydrolysis."
+  },
+  {
+    "id": "shd-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What are the hydrolysis constant $K_h$ and $\\text{pH}$ of a $10^{-2}\\text{ N}$ aqueous solution of $\\text{NH}_4\\text{Cl}$ at $25^\\circ\\text{C}$, given $K_b(\\text{NH}_4\\text{OH}) = 10^{-6}$ and $K_w = 10^{-14}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$K_h = 10^{-8}$, $\\text{pH} = 5$"
+      },
+      {
+        "id": "B",
+        "text": "$K_h = 10^{-6}$, $\\text{pH} = 4$"
+      },
+      {
+        "id": "C",
+        "text": "$K_h = 10^{-8}$, $\\text{pH} = 9$"
+      },
+      {
+        "id": "D",
+        "text": "$K_h = 10^{-10}$, $\\text{pH} = 6$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For the $\\text{SA–WB}$ salt $\\text{NH}_4\\text{Cl}$, $K_h = \\frac{K_w}{K_b} = \\frac{10^{-14}}{10^{-6}} = 10^{-8}$. Then $h = \\sqrt{\\frac{K_h}{C}} = \\sqrt{\\frac{10^{-8}}{10^{-2}}} = 10^{-3}$, so $[\\text{H}^+] = Ch = 10^{-2} \\times 10^{-3} = 10^{-5}\\text{ M}$ and $\\text{pH} = 5$."
+  },
+  {
+    "id": "shd-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the $[\\text{H}^+]$ ion concentration in a $0.1\\text{ M}$ $\\text{CH}_3\\text{COONa}$ solution at $25^\\circ\\text{C}$ if $K_a(\\text{CH}_3\\text{COOH}) = 10^{-5}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10^{-5}\\text{ M}$"
+      },
+      {
+        "id": "B",
+        "text": "$10^{-7}\\text{ M}$"
+      },
+      {
+        "id": "C",
+        "text": "$10^{-9}\\text{ M}$"
+      },
+      {
+        "id": "D",
+        "text": "$10^{-11}\\text{ M}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "$\\text{CH}_3\\text{COONa}$ is a $\\text{WA–SB}$ salt, so $[\\text{H}^+] = \\sqrt{\\frac{K_w K_a}{C}} = \\sqrt{\\frac{10^{-14} \\times 10^{-5}}{10^{-1}}} = \\sqrt{10^{-18}} = 10^{-9}\\text{ M}$."
+  },
+  {
+    "id": "shd-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following solutions has the lowest degree of hydrolysis $h$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.01\\text{ M}$ $\\text{CH}_3\\text{COONH}_4$"
+      },
+      {
+        "id": "B",
+        "text": "$0.1\\text{ M}$ $\\text{CH}_3\\text{COONH}_4$"
+      },
+      {
+        "id": "C",
+        "text": "$0.001\\text{ M}$ $\\text{CH}_3\\text{COONH}_4$"
+      },
+      {
+        "id": "D",
+        "text": "All three have the same degree of hydrolysis"
+      }
+    ],
+    "answer": "D",
+    "solution": "$\\text{CH}_3\\text{COONH}_4$ is a $\\text{WA–WB}$ salt. Its degree of hydrolysis is $h = \\sqrt{\\frac{K_w}{K_a K_b}}$, which is completely independent of the salt concentration $C$."
+  },
+  {
+    "id": "shd-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For an aqueous solution of $\\text{Na}_2\\text{HPO}_4$, where $\\text{H}_3\\text{PO}_4$ has dissociation constants $K_{a1}$, $K_{a2}$, and $K_{a3}$, what is the $\\text{pH}$ of the solution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\text{p}K_{a1} + \\text{p}K_{a2}}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\text{p}K_{a2} + \\text{p}K_{a3}}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$7 + \\frac{1}{2}\\text{p}K_{a3} + \\frac{1}{2}\\log C$"
+      },
+      {
+        "id": "D",
+        "text": "$7 - \\frac{1}{2}\\text{p}K_{a2} - \\frac{1}{2}\\log C$"
+      }
+    ],
+    "answer": "B",
+    "solution": "$\\text{HPO}_4^{2-}$ is an amphiprotic anion that sits between $\\text{H}_2\\text{PO}_4^-$ ($K_{a2}$) and $\\text{PO}_4^{3-}$ ($K_{a3}$), so its $\\text{pH}$ is $\\frac{\\text{p}K_{a2} + \\text{p}K_{a3}}{2}$."
+  }
+]

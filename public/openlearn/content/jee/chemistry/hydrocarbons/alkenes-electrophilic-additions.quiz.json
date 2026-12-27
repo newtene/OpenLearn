@@ -1,0 +1,158 @@
+[
+  {
+    "id": "alea-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why are alkenes more reactive than alkanes toward electrophilic reagents under ordinary conditions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alkenes have stronger $\\sigma$ bonds than alkanes"
+      },
+      {
+        "id": "B",
+        "text": "The $\\pi$ electrons of alkenes are farther from the carbon nuclei and the $\\pi$ bond is weaker than a $\\sigma$ bond"
+      },
+      {
+        "id": "C",
+        "text": "Alkanes have $sp^2$-hybridized carbons that repel electrophiles"
+      },
+      {
+        "id": "D",
+        "text": "Alkenes have shorter $C-C$ single bonds that break spontaneously"
+      }
+    ],
+    "answer": "B",
+    "solution": "In alkenes, the $\\pi$ electron cloud lies above and below the plane of the $\\sigma$-bonded skeleton, farther from the carbon nuclei and less firmly bound, and the $\\pi$ bond is weaker than a $\\sigma$ bond and more easily broken."
+  },
+  {
+    "id": "alea-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the correct order of reactivity of hydrogen halides ($\\text{HX}$) toward electrophilic addition to alkenes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{HF} > \\text{HCl} > \\text{HBr} > \\text{HI}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{HCl} > \\text{HBr} > \\text{HI} > \\text{HF}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{HI} > \\text{HBr} > \\text{HCl} > \\text{HF}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{HBr} > \\text{HI} > \\text{HCl} > \\text{HF}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The reactivity order of hydrogen halides in electrophilic addition to alkenes is $\\text{HI} > \\text{HBr} > \\text{HCl} > \\text{HF}$."
+  },
+  {
+    "id": "alea-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the four isomeric butenes has the lowest heat of hydrogenation ($27.2\\text{ kcal/mol}$) and lowest heat of combustion ($2703\\text{ kJ/mol}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1-Butene"
+      },
+      {
+        "id": "B",
+        "text": "cis-2-Butene"
+      },
+      {
+        "id": "C",
+        "text": "trans-2-Butene"
+      },
+      {
+        "id": "D",
+        "text": "Isobutene"
+      }
+    ],
+    "answer": "D",
+    "solution": "Comparing all four butenes, isobutene has the lowest heat of combustion ($2703\\text{ kJ/mol}$) and lowest heat of hydrogenation ($27.2\\text{ kcal/mol}$), making it the most stable and least reactive isomer."
+  },
+  {
+    "id": "alea-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why does $\\text{HI}$ fail to give an anti-Markovnikov product in the presence of organic peroxides ($\\text{R-O-O-R}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The $\\text{H-I}$ bond is too strong to be broken by alkoxy radicals"
+      },
+      {
+        "id": "B",
+        "text": "The addition of an iodine atom ($\\text{I}^{\\bullet}$) to an alkene is endothermic, so iodine atoms combine to form $\\text{I}_2$"
+      },
+      {
+        "id": "C",
+        "text": "Peroxides oxidize $\\text{HI}$ exclusively to $\\text{HIO}_3$"
+      },
+      {
+        "id": "D",
+        "text": "Iodine radicals react only via a cyclic iodonium intermediate"
+      }
+    ],
+    "answer": "B",
+    "solution": "Although the weak $\\text{H-I}$ bond is broken by alkoxy radicals ($ext{RO}^{\\bullet}$), the addition of $\\text{I}^{\\bullet}$ to an alkene is endothermic compared to $\\text{Br}^{\\bullet}$, so the iodine atoms combine with each other to yield $\\text{I}_2$ instead."
+  },
+  {
+    "id": "alea-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Propene is treated with $\\text{BH}_3/\\text{THF}$ to form tripropylborane, which is then split into two portions: Portion I is treated with $\\text{Cl-NH}_2/\\text{NaOH}$ and Portion II is treated with $\\text{H}_2\\text{O}/\\text{H}^+$. What are the organic products formed in Portions I and II, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Propan-2-amine and propene"
+      },
+      {
+        "id": "B",
+        "text": "Propan-1-ol and propane"
+      },
+      {
+        "id": "C",
+        "text": "Propanamine ($1^\\circ$ amine) and propane"
+      },
+      {
+        "id": "D",
+        "text": "Propan-2-amine and propane"
+      }
+    ],
+    "answer": "C",
+    "solution": "Tripropylborane, $(\\text{CH}_3\\text{-CH}_2\\text{-CH}_2)_3\\text{B}$, reacts with $\\text{Cl-NH}_2/\\text{NaOH}$ to give propanamine ($1^\\circ$ amine) and with $\\text{H}_2\\text{O}/\\text{H}^+$ to give propane."
+  },
+  {
+    "id": "alea-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly distinguishes oxymercuration-demercuration of an alkene from acid-catalyzed hydration?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oxymercuration-demercuration follows anti-Markovnikov regioselectivity, whereas acid-catalyzed hydration follows Markovnikov's rule"
+      },
+      {
+        "id": "B",
+        "text": "Oxymercuration-demercuration proceeds through a cyclic cation intermediate so no rearrangement occurs, whereas acid-catalyzed hydration forms a carbocation that can rearrange"
+      },
+      {
+        "id": "C",
+        "text": "Oxymercuration-demercuration uses $\\text{B}_2\\text{H}_6/\\text{THF}$ followed by $\\text{H}_2\\text{O}_2/\\text{OH}^-$"
+      },
+      {
+        "id": "D",
+        "text": "Both reactions proceed through free radical intermediates"
+      }
+    ],
+    "answer": "B",
+    "solution": "Oxymercuration-demercuration follows Markovnikov's rule and proceeds through a cyclic mercurinium cation intermediate, so no rearrangement takes place, unlike acid-catalyzed hydration which forms an open carbocation."
+  }
+]

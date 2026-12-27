@@ -1,0 +1,158 @@
+[
+  {
+    "id": "int-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "At absolute zero ($0\\text{ K}$), an intrinsic semiconductor behaves as a:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Superconductor"
+      },
+      {
+        "id": "B",
+        "text": "Good conductor"
+      },
+      {
+        "id": "C",
+        "text": "Perfect insulator"
+      },
+      {
+        "id": "D",
+        "text": "Poor conductor"
+      }
+    ],
+    "answer": "C",
+    "solution": "At $0\\text{ K}$, all covalent bonds are complete and there are no free electrons. The valence band is completely filled and the conduction band is completely empty, so the intrinsic semiconductor behaves as a perfect insulator."
+  },
+  {
+    "id": "int-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement correctly describes a hole in an intrinsic semiconductor?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is a free proton moving in the conduction band."
+      },
+      {
+        "id": "B",
+        "text": "It is a deficiency of an electron in the valence band acting as a virtual positive charge carrier."
+      },
+      {
+        "id": "C",
+        "text": "It has higher mobility and smaller effective mass than a free electron."
+      },
+      {
+        "id": "D",
+        "text": "It exists only at absolute zero ($0\\text{ K}$)."
+      }
+    ],
+    "answer": "B",
+    "solution": "A hole is an electron vacancy in the valence band that acts as a virtual positive charge carrier. Its movement occurs via breaking and making of covalent bonds, and it has a larger effective mass and lower mobility than a free electron."
+  },
+  {
+    "id": "int-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A Platinum rod and a pure Silicon rod are both heated from $300\\text{ K}$ to $350\\text{ K}$. What happens to their electrical resistances?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both resistances increase."
+      },
+      {
+        "id": "B",
+        "text": "Both resistances decrease."
+      },
+      {
+        "id": "C",
+        "text": "Platinum resistance increases, while Silicon resistance decreases."
+      },
+      {
+        "id": "D",
+        "text": "Platinum resistance decreases, while Silicon resistance increases."
+      }
+    ],
+    "answer": "C",
+    "solution": "Platinum is a metallic conductor with a positive temperature coefficient of resistance ($\\alpha > 0$), so its resistance increases when heated. Silicon is a semiconductor with $\\alpha < 0$; heating generates more electron-hole pairs exponentially, reducing its resistance."
+  },
+  {
+    "id": "int-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In an intrinsic semiconductor under an external electric field, if $n_e = n_h = n_i$, which of the following is true about the electron current $I_e$, hole current $I_h$, and total current $I$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$I = I_e - I_h = 0$ because electrons and holes move in opposite directions."
+      },
+      {
+        "id": "B",
+        "text": "$I = I_e + I_h$ and $I_e = I_h$ because $n_e = n_h$."
+      },
+      {
+        "id": "C",
+        "text": "$I = I_e + I_h$ and $I_e > I_h$ because $\\mu_e > \\mu_h$."
+      },
+      {
+        "id": "D",
+        "text": "$I = I_e + I_h$ and $I_h > I_e$ because holes have greater effective mass."
+      }
+    ],
+    "answer": "C",
+    "solution": "Because electrons carry negative charge opposite to the field and holes carry positive charge along the field, both currents add: $I = I_e + I_h$. Since $I_e = n_i e A \\mu_e E$, $I_h = n_i e A \\mu_h E$, and $\\mu_e > \\mu_h$, we have $I_e > I_h$."
+  },
+  {
+    "id": "int-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An intrinsic semiconductor has $n_i = 2 \\times 10^{16}\\text{ m}^{-3}$, $\\mu_e = 0.14\\text{ m}^2\\text{ V}^{-1}\\text{s}^{-1}$, and $\\mu_h = 0.06\\text{ m}^2\\text{ V}^{-1}\\text{s}^{-1}$. Taking $e = 1.6 \\times 10^{-19}\\text{ C}$, what is its electrical conductivity $\\sigma$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6.4 \\times 10^{-4}\\text{ }\\Omega^{-1}\\text{m}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$3.2 \\times 10^{-4}\\text{ }\\Omega^{-1}\\text{m}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$2.56 \\times 10^{-4}\\text{ }\\Omega^{-1}\\text{m}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$6.4 \\times 10^{-3}\\text{ }\\Omega^{-1}\\text{m}^{-1}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For an intrinsic semiconductor, $\\sigma = e n_i (\\mu_e + \\mu_h) = (1.6 \\times 10^{-19})(2 \\times 10^{16})(0.14 + 0.06) = (3.2 \\times 10^{-3})(0.20) = 6.4 \\times 10^{-4}\\text{ }\\Omega^{-1}\\text{m}^{-1}$."
+  },
+  {
+    "id": "int-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a pure semiconductor, the electron mobility is $4$ times the hole mobility ($\\mu_e = 4\\mu_h$). What fraction of the total current is carried by holes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.80$"
+      },
+      {
+        "id": "B",
+        "text": "$0.25$"
+      },
+      {
+        "id": "C",
+        "text": "$0.20$"
+      },
+      {
+        "id": "D",
+        "text": "$0.50$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In an intrinsic semiconductor, $n_e = n_h = n_i$, so $\\frac{I_h}{I} = \\frac{n_i e A \\mu_h E}{n_i e A (\\mu_e + \\mu_h) E} = \\frac{\\mu_h}{4\\mu_h + \\mu_h} = \\frac{1}{5} = 0.20$."
+  }
+]

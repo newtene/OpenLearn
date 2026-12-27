@@ -1,0 +1,158 @@
+[
+  {
+    "id": "lgeq-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the solution to $\\log_{1/2}(\\log_2(2x)) = 1$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x = \\frac{1}{\\sqrt{2}}$"
+      },
+      {
+        "id": "B",
+        "text": "$x = 1$"
+      },
+      {
+        "id": "C",
+        "text": "$x = \\sqrt{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$x = 2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Peeling the outer logarithm gives $\\log_2(2x) = \\left(\\frac{1}{2}\\right)^1 = \\frac{1}{2}$. Converting to exponential form gives $2x = 2^{1/2} = \\sqrt{2}$, so $x = \\frac{\\sqrt{2}}{2} = \\frac{1}{\\sqrt{2}}$. Both $2x = \\sqrt{2} > 0$ and $\\log_2(2x) = \\frac{1}{2} > 0$ hold."
+  },
+  {
+    "id": "lgeq-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $\\log(x^2) - \\log(2x) = 3\\log 3 - \\log 6$, what is the value of $x$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3$"
+      },
+      {
+        "id": "B",
+        "text": "$6$"
+      },
+      {
+        "id": "C",
+        "text": "$9$"
+      },
+      {
+        "id": "D",
+        "text": "$27$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Domain requires $2x > 0 \\implies x > 0$. Expanding gives $2\\log x - (\\log 2 + \\log x) = 3\\log 3 - (\\log 2 + \\log 3)$, which simplifies to $\\log x = 2\\log 3 = \\log 9$, so $x = 9$."
+  },
+  {
+    "id": "lgeq-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The number of real solutions of $2\\log_2(\\log_2 x) + \\log_{1/2}\\left(\\frac{3}{2} + \\log_2 x\\right) = 1$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$2$"
+      },
+      {
+        "id": "D",
+        "text": "$3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Let $t = \\log_2 x$. Domain requires $t > 0$. Rewriting $\\log_{1/2}$ as $-\\log_2$ gives $\\log_2\\left(\\frac{t^2}{3/2 + t}\\right) = 1 \\implies \\frac{2t^2}{3 + 2t} = 2 \\implies t^2 - 2t - 3 = 0$, so $t = 3$ or $t = -1$. Rejecting $t = -1$ leaves $t = 3$ ($x = 8$), giving $1$ real solution."
+  },
+  {
+    "id": "lgeq-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the solution to $4^{\\log_2(\\ln x)} = \\ln x - (\\ln x)^2 + 1$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x = e^{-1/2}$"
+      },
+      {
+        "id": "B",
+        "text": "$x = 1$"
+      },
+      {
+        "id": "C",
+        "text": "$x = e$"
+      },
+      {
+        "id": "D",
+        "text": "$x = e^{-1/2}$ and $x = e$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Domain requires $\\ln x > 0 \\implies x > 1$. Using $4^{\\log_2(\\ln x)} = 2^{\\log_2((\\ln x)^2)} = (\\ln x)^2$, the equation becomes $2(\\ln x)^2 - \\ln x - 1 = 0$, giving $\\ln x = 1$ or $\\ln x = -\\frac{1}{2}$. Since $\\ln x > 0$, only $\\ln x = 1 \\implies x = e$ is valid."
+  },
+  {
+    "id": "lgeq-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The sum of all real solutions of $(x - 1)^{\\log_2(x^2) - 2\\log_x 4} = (x - 1)^7$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$16$"
+      },
+      {
+        "id": "B",
+        "text": "$18$"
+      },
+      {
+        "id": "C",
+        "text": "$18 + \\frac{1}{\\sqrt{2}}$"
+      },
+      {
+        "id": "D",
+        "text": "$17$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Domain requires $x - 1 > 0 \\implies x > 1$. First, $x - 1 = 1 \\implies x = 2$ gives $1^{-2} = 1^7$, which is valid. For $x > 1, x \\neq 2$, equating exponents with $t = \\log_2 x > 0$ gives $2t - \\frac{4}{t} = 7 \\implies 2t^2 - 7t - 4 = 0 \\implies t = 4$ (rejecting $t = -\\frac{1}{2}$), so $x = 16$. The sum of solutions is $2 + 16 = 18$."
+  },
+  {
+    "id": "lgeq-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "How many real solutions does $\\log_{x+1}(x^2 + x - 6)^2 = 4$ have?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$2$"
+      },
+      {
+        "id": "D",
+        "text": "$3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Converting to exponential form gives $(x^2 + x - 6)^2 = (x + 1)^4 = (x^2 + 2x + 1)^2$. Factoring via $A^2 - B^2 = 0$ yields $-(x + 7)(x - 1)(2x + 5) = 0$, so $x = -7, -\\frac{5}{2}, 1$. Both $x = -7$ and $x = -\\frac{5}{2}$ make the base $x + 1$ negative and are rejected. Only $x = 1$ satisfies $x + 1 > 0$, $x + 1 \\neq 1$, and $(x^2 + x - 6)^2 > 0$, giving $1$ real solution."
+  }
+]

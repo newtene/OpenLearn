@@ -1,0 +1,158 @@
+[
+  {
+    "id": "lcc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Who proposed the Law of Conservation of Mass in 1774, and who provided its experimental verification?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Antoine Lavoisier proposed it; Landolt verified it"
+      },
+      {
+        "id": "B",
+        "text": "John Dalton proposed it; Joseph Proust verified it"
+      },
+      {
+        "id": "C",
+        "text": "Joseph Proust proposed it; Richter verified it"
+      },
+      {
+        "id": "D",
+        "text": "Gay-Lussac proposed it; Avogadro verified it"
+      }
+    ],
+    "answer": "A",
+    "solution": "The Law of Conservation of Mass (indestructibility of matter) was proposed by Antoine Lavoisier in 1774, and its experimental certification was given by Landolt."
+  },
+  {
+    "id": "lcc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to Avogadro's hypothesis, what is the molecular weight of a gas whose vapour density is $32$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$16$"
+      },
+      {
+        "id": "B",
+        "text": "$32$"
+      },
+      {
+        "id": "C",
+        "text": "$64$"
+      },
+      {
+        "id": "D",
+        "text": "$22.4$"
+      }
+    ],
+    "answer": "C",
+    "solution": "From Avogadro's hypothesis, $\\text{Molecular weight} = 2 \\times \\text{Vapour density}$. Therefore, $\\text{Molecular weight} = 2 \\times 32 = 64$."
+  },
+  {
+    "id": "lcc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following statements about the Law of Constant Proportion and the Law of Multiple Proportion is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both laws are applicable to isotopes of the same element"
+      },
+      {
+        "id": "B",
+        "text": "Neither law is applicable in the case of isotopes"
+      },
+      {
+        "id": "C",
+        "text": "Only the Law of Multiple Proportion applies to isotopes"
+      },
+      {
+        "id": "D",
+        "text": "Both laws apply only to gaseous compounds"
+      }
+    ],
+    "answer": "B",
+    "solution": "Both the Law of Constant Proportion (Proust, 1799) and the Law of Multiple Proportion (Dalton, 1804) are not applicable in the case of isotopes because isotopes of an element have different atomic masses."
+  },
+  {
+    "id": "lcc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For the gaseous reaction $\\text{N}_2(g) + 3\\text{H}_2(g) \\rightarrow 2\\text{NH}_3(g)$ at constant temperature and pressure, if $20\\text{ mL}$ of $\\text{N}_2(g)$ reacts completely with $\\text{H}_2(g)$, what volume of $\\text{H}_2(g)$ is required and what volume of $\\text{NH}_3(g)$ is produced?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$20\\text{ mL}$ of $\\text{H}_2$ and $40\\text{ mL}$ of $\\text{NH}_3$"
+      },
+      {
+        "id": "B",
+        "text": "$60\\text{ mL}$ of $\\text{H}_2$ and $40\\text{ mL}$ of $\\text{NH}_3$"
+      },
+      {
+        "id": "C",
+        "text": "$60\\text{ mL}$ of $\\text{H}_2$ and $20\\text{ mL}$ of $\\text{NH}_3$"
+      },
+      {
+        "id": "D",
+        "text": "$30\\text{ mL}$ of $\\text{H}_2$ and $40\\text{ mL}$ of $\\text{NH}_3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By Gay-Lussac's Law of Gaseous Volumes, $1\\text{ vol}$ of $\\text{N}_2$ reacts with $3\\text{ vol}$ of $\\text{H}_2$ to give $2\\text{ vol}$ of $\\text{NH}_3$. Thus, $20\\text{ mL}$ of $\\text{N}_2$ requires $3 \\times 20 = 60\\text{ mL}$ of $\\text{H}_2$ and produces $2 \\times 20 = 40\\text{ mL}$ of $\\text{NH}_3$."
+  },
+  {
+    "id": "lcc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Nitrogen and oxygen form five stable oxides: $\\text{N}_2\\text{O}$, $\\text{N}_2\\text{O}_2$, $\\text{N}_2\\text{O}_3$, $\\text{N}_2\\text{O}_4$, and $\\text{N}_2\\text{O}_5$. For $28\\text{ parts}$ by mass of nitrogen, what are the corresponding parts by mass of oxygen, and which law does this illustrate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$8, 16, 24, 32, 40$; Law of Reciprocal Proportion"
+      },
+      {
+        "id": "B",
+        "text": "$16, 32, 48, 64, 80$; Law of Multiple Proportion"
+      },
+      {
+        "id": "C",
+        "text": "$16, 32, 48, 64, 80$; Law of Constant Proportion"
+      },
+      {
+        "id": "D",
+        "text": "$14, 28, 42, 56, 70$; Law of Multiple Proportion"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $28\\text{ parts}$ of nitrogen, the masses of oxygen in $\\text{N}_2\\text{O}$, $\\text{N}_2\\text{O}_2$, $\\text{N}_2\\text{O}_3$, $\\text{N}_2\\text{O}_4$, and $\\text{N}_2\\text{O}_5$ are $16, 32, 48, 64, 80\\text{ parts}$, respectively, bearing a simple ratio of $1:2:3:4:5$. This illustrates Dalton's Law of Multiple Proportion."
+  },
+  {
+    "id": "lcc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In $\\text{CH}_4$, $12\\text{ parts}$ by weight of carbon combine with $4\\text{ parts}$ by weight of hydrogen. In $\\text{H}_2\\text{O}$, $2\\text{ parts}$ by weight of hydrogen combine with $16\\text{ parts}$ by weight of oxygen. According to the Law of Reciprocal Proportion, in what mass ratio should carbon and oxygen combine directly to form $\\text{CO}_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3 : 4$"
+      },
+      {
+        "id": "B",
+        "text": "$1 : 2$"
+      },
+      {
+        "id": "C",
+        "text": "$3 : 8$"
+      },
+      {
+        "id": "D",
+        "text": "$12 : 16$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Fixing hydrogen at $4\\text{ parts}$ by weight: in $\\text{CH}_4$, $12\\text{ parts}$ of $\\text{C}$ combine with $4\\text{ parts}$ of $\\text{H}$; in $\\text{H}_2\\text{O}$, $2\\text{ parts}$ of $\\text{H}$ combine with $16\\text{ parts}$ of $\\text{O}$, so $4\\text{ parts}$ of $\\text{H}$ combine with $32\\text{ parts}$ of $\\text{O}$. The ratio of $\\text{C}:\\text{O}$ is $12:32 = 3:8$, which is the exact mass ratio in $\\text{CO}_2$."
+  }
+]

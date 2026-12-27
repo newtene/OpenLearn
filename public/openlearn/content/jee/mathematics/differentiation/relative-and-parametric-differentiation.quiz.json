@@ -1,0 +1,158 @@
+[
+  {
+    "id": "para-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the derivative of $\\sin x$ with respect to $x^3$ (for $x \\neq 0$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\cos x}{3x^2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{-\\cos x}{3x^2}$"
+      },
+      {
+        "id": "C",
+        "text": "$3x^2 \\cos x$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\sin x}{3x^2}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Let $y = \\sin x$ and $z = x^3$. Then $\\frac{dy}{dx} = \\cos x$ and $\\frac{dz}{dx} = 3x^2$. Therefore, $\\frac{dy}{dz} = \\frac{dy/dx}{dz/dx} = \\frac{\\cos x}{3x^2}$."
+  },
+  {
+    "id": "para-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $x = at^2$ and $y = 2at$ ($a \\neq 0$, $t \\neq 0$), what is $\\frac{dy}{dx}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$t$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{t}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2a}{t}$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{1}{t^2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "We have $\\frac{dx}{dt} = 2at$ and $\\frac{dy}{dt} = 2a$. Thus, $\\frac{dy}{dx} = \\frac{dy/dt}{dx/dt} = \\frac{2a}{2at} = \\frac{1}{t}$."
+  },
+  {
+    "id": "para-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the derivative of $e^{\\sin^{-1} x}$ with respect to $e^{-\\cos^{-1} x}$ for $x \\in (-1, 1)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$e^{-\\pi/2}$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$e^{\\pi/2}$"
+      },
+      {
+        "id": "D",
+        "text": "$-e^{\\pi/2}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using $\\sin^{-1} x + \\cos^{-1} x = \\frac{\\pi}{2}$, we have $e^{\\sin^{-1} x} = e^{\\frac{\\pi}{2} - \\cos^{-1} x} = e^{\\pi/2} \\cdot e^{-\\cos^{-1} x}$. Differentiating with respect to $e^{-\\cos^{-1} x}$ gives $e^{\\pi/2}$."
+  },
+  {
+    "id": "para-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $x = \\frac{1 - t^2}{1 + t^2}$ and $y = \\frac{2at}{1 + t^2}$ ($t \\neq 0$), then $\\frac{dy}{dx}$ equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{a(1 - t^2)}{2t}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{a(t^2 - 1)}{2t}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2t}{a(t^2 - 1)}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{a(t^2 + 1)}{2t}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Differentiating with respect to $t$ gives $\\frac{dx}{dt} = \\frac{-4t}{(1 + t^2)^2}$ and $\\frac{dy}{dt} = \\frac{2a(1 - t^2)}{(1 + t^2)^2}$. Taking the ratio gives $\\frac{dy}{dx} = \\frac{2a(1 - t^2)}{-4t} = \\frac{a(t^2 - 1)}{2t}$."
+  },
+  {
+    "id": "para-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the derivative of $f(\\tan x)$ with respect to $g(\\sec x)$ at $x = \\frac{\\pi}{4}$, given $f'(1) = 3$ and $g'(\\sqrt{2}) = 4$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{3}{4}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{3\\sqrt{2}}{4}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3}{2\\sqrt{2}}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{3}{4\\sqrt{2}}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "By the Chain Rule, $\\frac{d(f(\\tan x))}{d(g(\\sec x))} = \\frac{f'(\\tan x)\\sec^2 x}{g'(\\sec x)\\sec x \\tan x}$. At $x = \\frac{\\pi}{4}$, $\\tan(\\pi/4) = 1$, $\\sec(\\pi/4) = \\sqrt{2}$, and $\\sec^2(\\pi/4) = 2$, yielding $\\frac{f'(1) \\cdot 2}{g'(\\sqrt{2}) \\cdot \\sqrt{2} \\cdot 1} = \\frac{3 \\cdot 2}{4\\sqrt{2}} = \\frac{3}{2\\sqrt{2}}$."
+  },
+  {
+    "id": "para-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $x = at^2$ and $y = 2at$ ($a \\neq 0$, $t \\neq 0$), what is $\\frac{d^2y}{dx^2}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-\\frac{1}{t^2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{2at^3}$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\frac{1}{2at^2}$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{1}{2at^3}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "First, $\\frac{dy}{dx} = \\frac{2a}{2at} = \\frac{1}{t}$. Differentiating $\\frac{dy}{dx}$ with respect to $t$ and multiplying by $\\frac{dt}{dx} = \\frac{1}{2at}$ gives $\\frac{d^2y}{dx^2} = \\left(-\\frac{1}{t^2}\\right)\\left(\\frac{1}{2at}\\right) = -\\frac{1}{2at^3}$."
+  }
+]

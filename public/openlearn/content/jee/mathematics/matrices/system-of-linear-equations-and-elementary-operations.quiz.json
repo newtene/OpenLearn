@@ -1,0 +1,158 @@
+[
+  {
+    "id": "msys-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For a system of linear equations $AX = B$, if $|A| = 0$ and $(\\operatorname{adj} A)B \\neq O$, then the system has:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A unique solution"
+      },
+      {
+        "id": "B",
+        "text": "Infinitely many solutions"
+      },
+      {
+        "id": "C",
+        "text": "No solution (inconsistent)"
+      },
+      {
+        "id": "D",
+        "text": "Either a unique solution or infinite solutions"
+      }
+    ],
+    "answer": "C",
+    "solution": "From $|A|X = (\\operatorname{adj} A)B$, when $|A| = 0$ the left-hand side becomes $O$, while the right-hand side is $(\\operatorname{adj} A)B \\neq O$. Since $O \\neq (\\operatorname{adj} A)B$, no $X$ can satisfy the equation, so the system is inconsistent and has no solution."
+  },
+  {
+    "id": "msys-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When finding $A^{-1}$ using elementary row operations, which initial equation and target form are correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Start with $A = AI$ and transform to $I = AB$"
+      },
+      {
+        "id": "B",
+        "text": "Start with $A = IA$ and transform to $I = BA$"
+      },
+      {
+        "id": "C",
+        "text": "Start with $A = IA$ and transform to $I = AB$"
+      },
+      {
+        "id": "D",
+        "text": "Start with $I = AA$ and transform to $A = BA$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Elementary row operations on $X = AB$ act on $X$ and the pre-factor $A$. Therefore, writing $A = IA$ and applying row operations until $I = BA$ yields $B = A^{-1}$."
+  },
+  {
+    "id": "msys-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The system of equations $x_1 - x_2 + x_3 = 2$, $3x_1 - x_2 + 2x_3 = -6$, and $3x_1 + x_2 + x_3 = -18$ has:",
+    "options": [
+      {
+        "id": "A",
+        "text": "No solution"
+      },
+      {
+        "id": "B",
+        "text": "Exactly one solution"
+      },
+      {
+        "id": "C",
+        "text": "Infinite solutions"
+      },
+      {
+        "id": "D",
+        "text": "Exactly two solutions"
+      }
+    ],
+    "answer": "C",
+    "solution": "Here $D = \\begin{vmatrix} 1 & -1 & 1 \\\\ 3 & -1 & 2 \\\\ 3 & 1 & 1 \\end{vmatrix} = 0$, and $D_1 = D_2 = D_3 = 0$. Checking consistency, subtracting the first equation from the second gives $2x_1 + x_3 = -8$, and adding the first and third gives $4x_1 + 2x_3 = -16$, which are consistent. Hence, the system has infinite solutions."
+  },
+  {
+    "id": "msys-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "While computing $A^{-1}$ via elementary row operations on $A = IA$, you obtain an entire row of zeros on the left-hand side. What does this indicate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "You should switch to column operations to finish"
+      },
+      {
+        "id": "B",
+        "text": "$A^{-1}$ does not exist"
+      },
+      {
+        "id": "C",
+        "text": "$A$ is an identity matrix"
+      },
+      {
+        "id": "D",
+        "text": "The matrix $A$ is orthogonal"
+      }
+    ],
+    "answer": "B",
+    "solution": "If one or more rows (or columns) on the LHS become all zeros during elementary operations on $A = IA$ (or $A = AI$), then $|A| = 0$ and $A^{-1}$ does not exist."
+  },
+  {
+    "id": "msys-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $A = \\begin{bmatrix} 0 & -1 & 2 \\\\ 2 & -2 & 0 \\end{bmatrix}$, $B = \\begin{bmatrix} 0 & 1 \\\\ 1 & 0 \\\\ 1 & 1 \\end{bmatrix}$, and $M = AB$, then $M^{-1}$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\begin{bmatrix} 2 & -2 \\\\ 2 & 1 \\end{bmatrix}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\begin{bmatrix} 1/3 & 1/3 \\\\ -1/3 & 1/6 \\end{bmatrix}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\begin{bmatrix} 1/3 & -1/3 \\\\ 1/3 & 1/6 \\end{bmatrix}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\begin{bmatrix} 1/3 & -1/3 \\\\ -1/3 & 1/6 \\end{bmatrix}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "First, $M = AB = \\begin{bmatrix} 1 & 2 \\\\ -2 & 2 \\end{bmatrix}$. Then $|M| = 2 - (-4) = 6$ and $\\operatorname{adj} M = \\begin{bmatrix} 2 & -2 \\\\ 2 & 1 \\end{bmatrix}$, so $M^{-1} = \\frac{1}{6}\\operatorname{adj} M = \\begin{bmatrix} 1/3 & -1/3 \\\\ 1/3 & 1/6 \\end{bmatrix}$."
+  },
+  {
+    "id": "msys-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For the matrix $A = \\begin{bmatrix} 0 & 1 & 2 \\\\ 1 & 2 & 3 \\\\ 3 & 1 & 1 \\end{bmatrix}$, what is the second row of $A^{-1}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\begin{bmatrix} 1/2 & -1/2 & 1/2 \\end{bmatrix}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\begin{bmatrix} -4 & 3 & -1 \\end{bmatrix}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\begin{bmatrix} 5/2 & -3/2 & 1/2 \\end{bmatrix}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\begin{bmatrix} -4 & -3 & 1 \\end{bmatrix}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using elementary row operations on $A = IA$ ($R_1 \\leftrightarrow R_2$, $R_3 \\to R_3 - 3R_1$, $R_1 \\to R_1 - 2R_2$, $R_3 \\to R_3 + 5R_2$, $R_3 \\to \\frac{1}{2}R_3$, $R_1 \\to R_1 + R_3$, $R_2 \\to R_2 - 2R_3$) gives $A^{-1} = \\begin{bmatrix} 1/2 & -1/2 & 1/2 \\\\ -4 & 3 & -1 \\\\ 5/2 & -3/2 & 1/2 \\end{bmatrix}$. Its second row is $\\begin{bmatrix} -4 & 3 & -1 \\end{bmatrix}$."
+  }
+]

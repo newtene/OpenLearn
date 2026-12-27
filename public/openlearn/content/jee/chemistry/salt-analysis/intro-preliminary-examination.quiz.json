@@ -1,0 +1,158 @@
+[
+  {
+    "id": "int-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the inorganic salt $\\text{CuSO}_4$, which ion is the basic radical and which is the acid radical?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Basic radical: $\\text{SO}_4^{2-}$; Acid radical: $\\text{Cu}^{2+}$"
+      },
+      {
+        "id": "B",
+        "text": "Basic radical: $\\text{Cu}^{2+}$; Acid radical: $\\text{SO}_4^{2-}$"
+      },
+      {
+        "id": "C",
+        "text": "Basic radical: $\\text{Cu}^+$; Acid radical: $\\text{SO}_3^{2-}$"
+      },
+      {
+        "id": "D",
+        "text": "Basic radical: $\\text{OH}^-$; Acid radical: $\\text{H}^+$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In salt formation by acid-base neutralisation, the cation contributed by the base is called the basic radical ($\\text{Cu}^{2+}$ from $\\text{Cu(OH)}_2$) and the anion contributed by the acid is called the acid radical ($\\text{SO}_4^{2-}$ from $\\text{H}_2\\text{SO}_4$)."
+  },
+  {
+    "id": "int-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "How much solid substance and solution volume are typically used in semi-micro qualitative analysis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.1\\text{ to }0.5\\text{ g}$ of substance and $20\\text{ mL}$ of solution"
+      },
+      {
+        "id": "B",
+        "text": "$1.0\\text{ g}$ of substance and $50\\text{ mL}$ of solution"
+      },
+      {
+        "id": "C",
+        "text": "$0.05\\text{ g}$ of substance and $1\\text{ mL}$ of solution"
+      },
+      {
+        "id": "D",
+        "text": "$5.0\\text{ g}$ of substance and $100\\text{ mL}$ of solution"
+      }
+    ],
+    "answer": "C",
+    "solution": "Macro analysis uses $0.1\\text{ to }0.5\\text{ g}$ of substance and about $20\\text{ mL}$ of solution, whereas semi-micro analysis requires $0.05\\text{ g}$ of substance and $1\\text{ mL}$ of solution."
+  },
+  {
+    "id": "int-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An aqueous solution of an unknown salt is found to be acidic ($\\text{pH} < 7$). What does this indicate, and what should be done before testing for anions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is a carbonate or sulphide; acidify with dil. $\\text{HCl}$ first."
+      },
+      {
+        "id": "B",
+        "text": "It is an acid salt or salt of a weak base and strong acid; neutralise with $\\text{Na}_2\\text{CO}_3$ before testing for anions."
+      },
+      {
+        "id": "C",
+        "text": "It is an insoluble salt; perform a borax bead test instead of wet tests."
+      },
+      {
+        "id": "D",
+        "text": "It is a neutral salt; no precaution is needed."
+      }
+    ],
+    "answer": "B",
+    "solution": "An acidic aqueous solution indicates hydrolysis of an acid salt or a salt of a weak base and strong acid. In this case, it is best to neutralise the solution with sodium carbonate ($\\text{Na}_2\\text{CO}_3$) before testing it for anions."
+  },
+  {
+    "id": "int-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement about the NCERT kerosene heating lamp is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The container is filled completely to the brim with kerosene."
+      },
+      {
+        "id": "B",
+        "text": "The wicks are lit while the outer sleeve is in place."
+      },
+      {
+        "id": "C",
+        "text": "The flames of four wicks combine inside the outer sleeve to form a big soot-free blue flame."
+      },
+      {
+        "id": "D",
+        "text": "It is extinguished by blowing air across the top of the outer sleeve."
+      }
+    ],
+    "answer": "C",
+    "solution": "More than half of the container is filled with kerosene, the outer sleeve is removed to light the four wicks, and when placed back, the flames combine into a big soot-free blue flame. It can be put off only by covering the top of the outer sleeve with a metal or asbestos sheet."
+  },
+  {
+    "id": "int-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the systematic analysis of cations, why does $\\text{H}_2\\text{S}$ passed in the presence of dilute $\\text{HCl}$ precipitate Group II cations ($\\text{Cu}^{2+}$, $\\text{Pb}^{2+}$, $\\text{As}^{3+}$) as sulphides but not Group IV cations ($\\text{Zn}^{2+}$, $\\text{Mn}^{2+}$, $\\text{Ni}^{2+}$, $\\text{Co}^{2+}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dilute $\\text{HCl}$ oxidises Group IV cations so they cannot react with $\\text{H}_2\\text{S}$."
+      },
+      {
+        "id": "B",
+        "text": "$\\text{H}^+$ from $\\text{HCl}$ suppresses $\\text{H}_2\\text{S}$ ionisation via the common ion effect, keeping $[\\text{S}^{2-}]$ low enough that $IP > K_{sp}$ only for Group II sulphides."
+      },
+      {
+        "id": "C",
+        "text": "Group IV sulphides have much lower $K_{sp}$ values than Group II sulphides."
+      },
+      {
+        "id": "D",
+        "text": "Dilute $\\text{HCl}$ increases the solubility product $K_{sp}$ of Group II sulphides."
+      }
+    ],
+    "answer": "B",
+    "solution": "The common ion $\\text{H}^+$ from $\\text{HCl}$ shifts $\\text{H}_2\\text{S} \\rightleftharpoons 2\\text{H}^+ + \\text{S}^{2-}$ to the left, lowering $[\\text{S}^{2-}]$. Only Group II sulphides have sufficiently small $K_{sp}$ values for their ionic product $IP$ to exceed $K_{sp}$ under these acidic conditions."
+  },
+  {
+    "id": "int-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A dry salt is white when cold, turns yellow when hot on dry heating, and in the charcoal cavity test with anhydrous $\\text{Na}_2\\text{CO}_3$ leaves a residue that is yellow when hot and white when cold. Which target cation from Experiment 1.1 is indicated, and why was the borax bead test skipped?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Pb}^{2+}$; borax bead test is only for Group V cations."
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Cu}^{2+}$; borax bead test is only for insoluble salts."
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Zn}^{2+}$; borax bead test is employed only for coloured salts."
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Al}^{3+}$; borax bead test cannot be used on salts containing $\\text{SO}_4^{2-}$."
+      }
+    ],
+    "answer": "C",
+    "solution": "A residue that is yellow when hot and white when cold in both dry heating and the charcoal cavity test indicates $\\text{Zn}^{2+}$ (due to $\\text{ZnO}$). Because the salt is white, the borax bead test is not performed, as it is employed only for coloured salts."
+  }
+]

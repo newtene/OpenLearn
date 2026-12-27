@@ -1,0 +1,158 @@
+[
+  {
+    "id": "adg-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If the Earth were a uniform sphere of radius $R_e$ and mean density $\\rho$, how does the acceleration due to gravity $g$ at the surface depend on $R_e$ and $\\rho$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$g = \\frac{4}{3} \\pi G R_e \\rho$"
+      },
+      {
+        "id": "B",
+        "text": "$g = \\frac{4}{3} \\pi G R_e^2 \\rho$"
+      },
+      {
+        "id": "C",
+        "text": "$g = \\frac{3}{4} \\pi G R_e \\rho$"
+      },
+      {
+        "id": "D",
+        "text": "$g = \\frac{4}{3} \\pi G \\frac{\\rho}{R_e}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "On the Earth's surface, $g = \\frac{GM_e}{R_e^2}$. Substituting $M_e = \\frac{4}{3}\\pi R_e^3 \\rho$ gives $g = \\frac{G (\\frac{4}{3}\\pi R_e^3 \\rho)}{R_e^2} = \\frac{4}{3}\\pi G R_e \\rho$."
+  },
+  {
+    "id": "adg-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement correctly compares the acceleration due to gravity at the poles ($g_{\\text{pole}}$) and at the equator ($g_{\\text{equator}}$) due to the Earth's shape and rotation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$g_{\\text{equator}} > g_{\\text{pole}}$"
+      },
+      {
+        "id": "B",
+        "text": "$g_{\\text{pole}} > g_{\\text{equator}}$"
+      },
+      {
+        "id": "C",
+        "text": "$g_{\\text{pole}} = g_{\\text{equator}}$"
+      },
+      {
+        "id": "D",
+        "text": "$g_{\\text{pole}} = 0$ while $g_{\\text{equator}} = g$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Both factors act in the same direction: the equatorial radius is about $21\\text{ km}$ longer than the polar radius (reducing $g$ at the equator), and Earth's rotation reduces $g_{\\text{equator}} = g - R_e\\omega^2$ while leaving $g_{\\text{pole}} = g$. Thus, $g_{\\text{pole}} > g_{\\text{equator}}$."
+  },
+  {
+    "id": "adg-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two planets of uniform mass density have radii $R_1$ and $R_2$. If they have the same mass, what is the ratio of their surface gravitational fields $g_1 / g_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{R_1}{R_2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{R_2}{R_1}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{R_1^2}{R_2^2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{R_2^2}{R_1^2}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Surface gravitational field is $g = \\frac{GM}{R^2}$. When both planets have the same mass $M$, $g \\propto \\frac{1}{R^2}$, so $\\frac{g_1}{g_2} = \\frac{R_2^2}{R_1^2}$."
+  },
+  {
+    "id": "adg-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "At a small height $h \\ll R_e$ above the Earth's surface, the percentage decrease in $g$ is $2\\%$. What is the percentage decrease in $g$ at a depth $d = h$ below the Earth's surface?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.5\\%$"
+      },
+      {
+        "id": "B",
+        "text": "$1\\%$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\%$"
+      },
+      {
+        "id": "D",
+        "text": "$4\\%$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For small height $h \\ll R_e$, the percentage decrease is $\\frac{2h}{R_e} \\times 100\\% = 2\\%$, so $\\frac{h}{R_e} \\times 100\\% = 1\\%$. At depth $d = h$, the percentage decrease is $\\frac{d}{R_e} \\times 100\\% = 1\\%$."
+  },
+  {
+    "id": "adg-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "On a spherical planet of radius $R$ and surface gravity $g$ (ignoring rotation), the apparent acceleration due to gravity at the equator is one-fourth of its value at the poles. What is the angular velocity $\\omega$ of the planet's rotation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sqrt{\\frac{g}{4R}}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sqrt{\\frac{g}{2R}}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{\\frac{3g}{4R}}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sqrt{\\frac{3g}{2R}}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "At the poles, $g_p = g$. At the equator, $g_e = g - R\\omega^2$. Setting $g_e = \\frac{1}{4}g_p$ gives $g - R\\omega^2 = \\frac{g}{4}$, so $R\\omega^2 = \\frac{3g}{4}$ and $\\omega = \\sqrt{\\frac{3g}{4R}}$."
+  },
+  {
+    "id": "adg-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A person of mass $m$ stands on a weighing machine inside a satellite orbiting the Earth in a circular orbit at height $h$ above the surface. What are the person's true weight and the reading of the weighing machine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "True weight $= 0$, reading $= 0$"
+      },
+      {
+        "id": "B",
+        "text": "True weight $= \\frac{mg}{(1 + h/R_e)^2}$, reading $= 0$"
+      },
+      {
+        "id": "C",
+        "text": "True weight $= mg$, reading $= \\frac{mg}{(1 + h/R_e)^2}$"
+      },
+      {
+        "id": "D",
+        "text": "True weight $= \\frac{mg}{(1 + h/R_e)^2}$, reading $= \\frac{mg}{(1 + h/R_e)^2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At height $h$, the true gravitational weight is $mg_h = \\frac{mg}{(1 + h/R_e)^2}$. However, the satellite is in free fall with centripetal acceleration $a = \\frac{v_0^2}{r} = g_h$, so the apparent weight (normal reaction / weighing machine reading) is $m(g_h - a) = m(g_h - g_h) = 0$."
+  }
+]

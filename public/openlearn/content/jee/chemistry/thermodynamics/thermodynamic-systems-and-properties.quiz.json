@@ -1,0 +1,158 @@
+[
+  {
+    "id": "sys-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A reaction carried out in a closed stainless-steel flask that allows heat to flow in or out is an example of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "An open system"
+      },
+      {
+        "id": "B",
+        "text": "A closed system"
+      },
+      {
+        "id": "C",
+        "text": "An isolated system"
+      },
+      {
+        "id": "D",
+        "text": "An adiabatic system"
+      }
+    ],
+    "answer": "B",
+    "solution": "A **closed system** can exchange energy (such as heat) with the surroundings, but it cannot exchange matter because the flask is sealed."
+  },
+  {
+    "id": "sys-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is an **extensive** property?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Density"
+      },
+      {
+        "id": "B",
+        "text": "Refractive index"
+      },
+      {
+        "id": "C",
+        "text": "Enthalpy ($H$)"
+      },
+      {
+        "id": "D",
+        "text": "Boiling point"
+      }
+    ],
+    "answer": "C",
+    "solution": "Enthalpy ($H$) depends on the size/mass of the system and is additive, making it an extensive property. Density, refractive index, and boiling point are all intensive properties."
+  },
+  {
+    "id": "sys-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which pair consists strictly of **intensive** properties?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Heat capacity and specific heat"
+      },
+      {
+        "id": "B",
+        "text": "Molar volume and surface tension"
+      },
+      {
+        "id": "C",
+        "text": "Entropy ($S$) and viscosity"
+      },
+      {
+        "id": "D",
+        "text": "Internal energy ($U$) and $\\text{pH}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Molar volume (ratio of volume to moles, two extensive properties) and surface tension are both independent of system size, so both are intensive. Heat capacity, entropy, and internal energy are extensive."
+  },
+  {
+    "id": "sys-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $\\varphi$ is a state function, which mathematical relation must hold for a process taking a system from state $A$ to state $B$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\int_{A}^{B} d\\varphi = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\int_{A}^{B} d\\varphi = \\varphi_A + \\varphi_B$"
+      },
+      {
+        "id": "C",
+        "text": "$\\int_{A}^{B} d\\varphi = \\varphi_B - \\varphi_A$"
+      },
+      {
+        "id": "D",
+        "text": "$\\oint d\\varphi = \\varphi_B - \\varphi_A$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For a state function $\\varphi$, the integral between two states $A$ and $B$ depends only on the endpoint values: $\\int_{A}^{B} d\\varphi = \\varphi_B - \\varphi_A$. Over a closed cycle, $\\oint d\\varphi = 0$."
+  },
+  {
+    "id": "sys-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Consider the list: **free energy ($G$), free energy per mole, heat capacity, specific heat, EMF of a dry cell, gas constant ($R$)**. How many of these are **intensive** properties?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2"
+      },
+      {
+        "id": "B",
+        "text": "3"
+      },
+      {
+        "id": "C",
+        "text": "4"
+      },
+      {
+        "id": "D",
+        "text": "5"
+      }
+    ],
+    "answer": "C",
+    "solution": "Four of the six are intensive: **free energy per mole**, **specific heat**, **EMF of a dry cell**, and **gas constant ($R$)**. Free energy ($G$) and heat capacity are extensive."
+  },
+  {
+    "id": "sys-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A gas undergoes a cyclic process $A \\to B \\to C \\to A$. Which statement is ALWAYS true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$q_{\\text{net}} = 0$ and $w_{\\text{net}} = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\Delta E = 0$, $\\Delta H = 0$, and $\\Delta S = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$\\Delta P = 0$, but $\\Delta G \\neq 0$"
+      },
+      {
+        "id": "D",
+        "text": "Work ($w$) and heat ($q$) are state functions during a cycle"
+      }
+    ],
+    "answer": "B",
+    "solution": "In any cyclic process, the initial and final states are identical, so the change in **all state functions** ($E, H, S, G, P, V, T$) is zero ($\\oint d\\varphi = 0$). However, $q_{\\text{net}}$ and $w_{\\text{net}}$ are path functions and may or may not be zero."
+  }
+]

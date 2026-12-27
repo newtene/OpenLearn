@@ -1,0 +1,158 @@
+[
+  {
+    "id": "far-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "How much electric charge is present on $1\\text{ mole}$ of $\\text{Cu}^{2+}$ ions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1\\text{ F}$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\text{ F}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.5\\text{ F}$"
+      },
+      {
+        "id": "D",
+        "text": "$4\\text{ F}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "One mole of elementary charges ($1\\text{ mol } e^-$ or $1\\text{ mol}$ protons) carries $1\\text{ F}$ ($96500\\text{ C}$). Since each $\\text{Cu}^{2+}$ ion carries $+2$ units of charge, $1\\text{ mole}$ of $\\text{Cu}^{2+}$ ions carries $2\\text{ F}$."
+  },
+  {
+    "id": "far-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "The electrochemical equivalent ($Z$) of a substance is related to its equivalent mass ($E$) by which expression?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$Z = E \\times 96500\\text{ g C}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$Z = \\frac{96500}{E}\\text{ g C}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$Z = \\frac{E}{96500}\\text{ g C}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$Z = \\frac{E}{i \\times t}\\text{ g C}^{-1}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since $1\\text{ F}$ ($96500\\text{ C}$) deposits $1\\text{ gram-equivalent}$ (mass $E\\text{ g}$), $1\\text{ C}$ deposits $Z = \\frac{E}{96500}\\text{ g C}^{-1}$."
+  },
+  {
+    "id": "far-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Solutions of $\\text{AgNO}_3$ and a cupric salt ($\\text{Cu}^{2+}$) are connected in series and electrolyzed with the same current. If $1.08\\text{ g}$ of $\\text{Ag}$ ($E = 108$) is deposited, what mass of $\\text{Cu}$ ($E = 31.75$) is deposited?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.635\\text{ g}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.3175\\text{ g}$"
+      },
+      {
+        "id": "C",
+        "text": "$1.08\\text{ g}$"
+      },
+      {
+        "id": "D",
+        "text": "$3.175\\text{ g}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By Faraday's second law for cells in series, $\\frac{W_1}{W_2} = \\frac{E_1}{E_2}$. Substituting gives $\\frac{1.08}{W_{\\text{Cu}}} = \\frac{108}{31.75}$, so $W_{\\text{Cu}} = 0.3175\\text{ g}$."
+  },
+  {
+    "id": "far-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How much charge (in faradays) must flow through an aqueous $\\text{Na}_2\\text{SO}_4$ solution at $0^\\circ\\text{C}$ and $1\\text{ atm}$ to produce $33.6\\text{ L}$ of product gases ($\\text{H}_2 + \\text{O}_2$) at $50\\%$ current efficiency?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1\\text{ F}$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\text{ F}$"
+      },
+      {
+        "id": "C",
+        "text": "$3\\text{ F}$"
+      },
+      {
+        "id": "D",
+        "text": "$4\\text{ F}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "In $\\text{H}_2\\text{O} \\rightarrow \\text{H}_2 + \\frac{1}{2}\\text{O}_2$, total gas volume is $V + \\frac{V}{2} = \\frac{3}{2}V = 33.6\\text{ L}$, giving $V = 22.4\\text{ L}$ ($1\\text{ mol } \\text{H}_2$, requiring $2\\text{ F}$ of effective charge). At $50\\%$ efficiency, $Q \\times 0.50 = 2\\text{ F} \\implies Q = 4\\text{ F}$."
+  },
+  {
+    "id": "far-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For an element $X$, oxidation occurs as $\\text{X}_2\\text{O}_4^{2-} \\rightarrow \\text{product}$. If $965\\text{ A}$ of current is passed for $100\\text{ s}$ for $0.1\\text{ mol}$ of $\\text{X}_2\\text{O}_4^{2-}$, what is the oxidation state of $X$ in the new compound?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$+5$"
+      },
+      {
+        "id": "B",
+        "text": "$+6$"
+      },
+      {
+        "id": "C",
+        "text": "$+7$"
+      },
+      {
+        "id": "D",
+        "text": "$+8$"
+      }
+    ],
+    "answer": "D",
+    "solution": "In $\\text{X}_2\\text{O}_4^{2-}$, $X$ has oxidation state $+3$. For oxidation to $2\\text{X}^{n+}$, the $n$-factor is $2(n - 3)$. Equating equivalents to faradays passed: $0.1 \\times 2(n - 3) = \\frac{965 \\times 100}{96500} = 1 \\implies 0.2(n - 3) = 1 \\implies n = +8$."
+  },
+  {
+    "id": "far-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An aqueous $\\text{Na}_2\\text{SO}_4$ solution is electrolyzed for $10\\text{ min}$, producing $82\\text{ mL}$ of $\\text{O}_2$ at the anode collected over water at $27^\\circ\\text{C}$ and $580\\text{ torr}$ total pressure (vapour pressure of $\\text{H}_2\\text{O} = 10\\text{ torr}$, $R = 0.0821\\text{ atm L mol}^{-1}\\text{ K}^{-1}$). What current was used?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.4\\text{ A}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.8\\text{ A}$"
+      },
+      {
+        "id": "C",
+        "text": "$1.6\\text{ A}$"
+      },
+      {
+        "id": "D",
+        "text": "$3.2\\text{ A}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Partial pressure of dry $\\text{O}_2$ is $580 - 10 = 570\\text{ torr} = \\frac{570}{760}\\text{ atm}$. Using $PV = nRT$, $\\frac{570}{760} \\times \\frac{82}{1000} = n_{\\text{O}_2} \\times 0.0821 \\times 300 \\implies n_{\\text{O}_2} = \\frac{1}{400}\\text{ mol}$. Since $2\\text{H}_2\\text{O} \\rightarrow \\text{O}_2 + 4\\text{H}^+ + 4e^-$ ($n$-factor $= 4$), $\\frac{1}{400} \\times 4 = \\frac{i \\times 600}{96500} \\implies i = 1.6\\text{ A}$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "crn-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why must a heat engine operate in a cyclic process?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To ensure that $100\\%$ of the absorbed heat is converted into work"
+      },
+      {
+        "id": "B",
+        "text": "To allow the engine to work continuously by returning to its initial state"
+      },
+      {
+        "id": "C",
+        "text": "To make the net change in internal energy greater than zero"
+      },
+      {
+        "id": "D",
+        "text": "To eliminate the need for a cold reservoir (sink)"
+      }
+    ],
+    "answer": "B",
+    "solution": "A heat engine must work in cycles so that the working substance returns to its initial state repeatedly; otherwise, it cannot operate continuously."
+  },
+  {
+    "id": "crn-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A heat engine absorbs $1500\\text{ J}$ of heat from a hot source and rejects $900\\text{ J}$ of heat to a cold sink in each cycle. What is the efficiency of the engine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$40\\%$"
+      },
+      {
+        "id": "B",
+        "text": "$60\\%$"
+      },
+      {
+        "id": "C",
+        "text": "$66.7\\%$"
+      },
+      {
+        "id": "D",
+        "text": "$25\\%$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $\\eta = \\frac{Q_H - Q_C}{Q_H} = \\frac{1500 - 900}{1500} = \\frac{600}{1500} = 0.40$, which is $40\\%$."
+  },
+  {
+    "id": "crn-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A Carnot engine operates between $227^\\circ\\text{C}$ and $27^\\circ\\text{C}$. What is its maximum possible efficiency?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$88.1\\%$"
+      },
+      {
+        "id": "B",
+        "text": "$60\\%$"
+      },
+      {
+        "id": "C",
+        "text": "$40\\%$"
+      },
+      {
+        "id": "D",
+        "text": "$50\\%$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Convert temperatures to Kelvin: $T_H = 227 + 273 = 500\\text{ K}$ and $T_C = 27 + 273 = 300\\text{ K}$. Then $\\eta = \\frac{T_H - T_C}{T_H} = \\frac{500 - 300}{500} = 0.40 = 40\\%$."
+  },
+  {
+    "id": "crn-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which sequence correctly lists the four reversible steps of a Carnot engine cycle starting from $(P_1, V_1, T_H)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Isothermal expansion $\\to$ isobaric expansion $\\to$ isothermal compression $\\to$ isobaric compression"
+      },
+      {
+        "id": "B",
+        "text": "Adiabatic expansion $\\to$ isothermal expansion $\\to$ adiabatic compression $\\to$ isothermal compression"
+      },
+      {
+        "id": "C",
+        "text": "Isothermal expansion $\\to$ adiabatic expansion $\\to$ isothermal compression $\\to$ adiabatic compression"
+      },
+      {
+        "id": "D",
+        "text": "Isothermal compression $\\to$ adiabatic expansion $\\to$ isothermal expansion $\\to$ adiabatic compression"
+      }
+    ],
+    "answer": "C",
+    "solution": "The Carnot cycle consists of (1) reversible isothermal expansion at $T_H$, (2) reversible adiabatic expansion from $T_H$ to $T_C$, (3) reversible isothermal compression at $T_C$, and (4) reversible adiabatic compression from $T_C$ back to $T_H$."
+  },
+  {
+    "id": "crn-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In an ideal-gas Carnot cycle, the volume expands from $V_1 = 2\\text{ L}$ to $V_2 = 6\\text{ L}$ during the isothermal step at $T_H$. If the volume at the end of the adiabatic expansion (start of the isothermal compression at $T_C$) is $V_3 = 12\\text{ L}$, what is the volume $V_4$ at the end of the isothermal compression?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3\\text{ L}$"
+      },
+      {
+        "id": "B",
+        "text": "$4\\text{ L}$"
+      },
+      {
+        "id": "C",
+        "text": "$6\\text{ L}$"
+      },
+      {
+        "id": "D",
+        "text": "$8\\text{ L}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "From the two reversible adiabatic steps, $\\frac{V_2}{V_1} = \\frac{V_3}{V_4}$. Substituting the values gives $\\frac{6}{2} = \\frac{12}{V_4} \\implies 3 = \\frac{12}{V_4} \\implies V_4 = 4\\text{ L}$."
+  },
+  {
+    "id": "crn-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If the ideal gas in a Carnot engine is replaced by a real gas while keeping the source temperature $T_H$ and sink temperature $T_C$ unchanged, how does the Carnot efficiency change?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It decreases because real gases have intermolecular attractions"
+      },
+      {
+        "id": "B",
+        "text": "It increases if the real gas has a higher heat capacity ratio $\\gamma$"
+      },
+      {
+        "id": "C",
+        "text": "It depends on the number of moles of the real gas used"
+      },
+      {
+        "id": "D",
+        "text": "It remains completely unaffected"
+      }
+    ],
+    "answer": "D",
+    "solution": "The efficiency of a Carnot engine, $\\eta = \\frac{T_H - T_C}{T_H}$, depends only on the temperatures of the hot source and cold sink. Changing the working substance (for example, replacing an ideal gas with a real gas) leaves the efficiency unaffected."
+  }
+]

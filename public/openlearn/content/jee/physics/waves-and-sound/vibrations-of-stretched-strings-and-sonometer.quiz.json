@@ -1,0 +1,158 @@
+[
+  {
+    "id": "vss-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A stretched string of length $L$ is fixed at both ends and vibrates in its second overtone. How many total nodes (including the ends) and antinodes are formed on the string?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3$ nodes and $2$ antinodes"
+      },
+      {
+        "id": "B",
+        "text": "$4$ nodes and $3$ antinodes"
+      },
+      {
+        "id": "C",
+        "text": "$3$ nodes and $3$ antinodes"
+      },
+      {
+        "id": "D",
+        "text": "$5$ nodes and $4$ antinodes"
+      }
+    ],
+    "answer": "B",
+    "solution": "For a string fixed at both ends, the second overtone is the third harmonic ($n = 3$). In the $n$th harmonic, there are $n = 3$ loops (antinodes) and $n + 1 = 4$ total nodes (including the two fixed ends)."
+  },
+  {
+    "id": "vss-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If a string of length $L$, tension $T$, and linear mass density $\\mu$ is replaced by a wire of the same material and length but twice the radius under the same tension, how does its fundamental frequency change?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It becomes half"
+      },
+      {
+        "id": "B",
+        "text": "It becomes one-fourth"
+      },
+      {
+        "id": "C",
+        "text": "It doubles"
+      },
+      {
+        "id": "D",
+        "text": "It remains unchanged"
+      }
+    ],
+    "answer": "A",
+    "solution": "The fundamental frequency in terms of radius $r$ and density $\\rho$ is $f = \\frac{1}{2Lr}\\sqrt{\\frac{T}{\\pi \\rho}}$. Keeping $L$, $T$, and $\\rho$ constant, $f \\propto \\frac{1}{r}$. Doubling $r$ halves the fundamental frequency."
+  },
+  {
+    "id": "vss-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The fundamental frequency of a sonometer wire increases by $6\\text{ Hz}$ when its tension is increased by $44\\%$ at constant length. If instead the length is increased by $20\\%$ at the original tension, what will be the new fundamental frequency?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$20\\text{ Hz}$"
+      },
+      {
+        "id": "B",
+        "text": "$25\\text{ Hz}$"
+      },
+      {
+        "id": "C",
+        "text": "$30\\text{ Hz}$"
+      },
+      {
+        "id": "D",
+        "text": "$36\\text{ Hz}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At constant length, $\\frac{f'}{f} = \\sqrt{\\frac{T'}{T}} = \\sqrt{1.44} = 1.2$, so $\\frac{f + 6}{f} = 1.2 \\implies f = 30\\text{ Hz}$. At original tension, $\\frac{f''}{f} = \\frac{L}{L''} = \\frac{1}{1.20}$, giving $f'' = \\frac{30}{1.20} = 25\\text{ Hz}$."
+  },
+  {
+    "id": "vss-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two steel strings $A$ (length $L_1$) and $B$ (length $L_2$) are kept under the same tension, and the radius of $A$ is twice that of $B$. What must be the ratio $\\frac{L_2}{L_1}$ so that the first overtone of $A$ equals the third harmonic of $B$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{3}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$3$"
+      },
+      {
+        "id": "D",
+        "text": "$6$"
+      }
+    ],
+    "answer": "C",
+    "solution": "First overtone of $A$ is $2f_A = 2 \\cdot \\frac{1}{2L_1 r_A}\\sqrt{\\frac{T}{\\pi \\rho}}$. Third harmonic of $B$ is $3f_B = 3 \\cdot \\frac{1}{2L_2 r_B}\\sqrt{\\frac{T}{\\pi \\rho}}$. With $r_A = 2r_B$, equating $2f_A = 3f_B$ gives $\\frac{2}{L_1 (2r_B)} = \\frac{3}{L_2 r_B} \\implies \\frac{L_2}{L_1} = 3$."
+  },
+  {
+    "id": "vss-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two metallic wires $A$ ($L_A = 0.3\\text{ m}$, density $6.3 \\times 10^3\\text{ kg/m}^3$) and $B$ ($L_B = 0.75\\text{ m}$, density $2.8 \\times 10^3\\text{ kg/m}^3$) of equal cross-sectional area are joined in series under constant tension. For the lowest frequency standing wave with the joint as a node, what is the total number of antinodes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5$"
+      },
+      {
+        "id": "B",
+        "text": "$8$"
+      },
+      {
+        "id": "C",
+        "text": "$9$"
+      },
+      {
+        "id": "D",
+        "text": "$16$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Equating the frequencies $p f_A = q f_B$ gives $\\frac{p}{q} = \\frac{L_A}{L_B}\\sqrt{\\frac{\\rho_A}{\\rho_B}} = \\frac{0.3}{0.75}\\sqrt{\\frac{6.3}{2.8}} = \\frac{2}{5} \\times \\frac{3}{2} = \\frac{3}{5}$. For the lowest common frequency, $p = 3$ and $q = 5$, so the total number of antinodes is $p + q = 3 + 5 = 8$."
+  },
+  {
+    "id": "vss-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A string of length $120\\text{ cm}$ fixed at both ends sustains a standing wave in which consecutive points with displacement amplitude $2\\text{ mm}$ are separated by $15.0\\text{ cm}$. What are the maximum displacement amplitude and the harmonic number?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\text{ mm}$, $4$th harmonic"
+      },
+      {
+        "id": "B",
+        "text": "$2\\sqrt{2}\\text{ mm}$, $4$th harmonic"
+      },
+      {
+        "id": "C",
+        "text": "$4\\text{ mm}$, $2$nd harmonic"
+      },
+      {
+        "id": "D",
+        "text": "$2\\sqrt{2}\\text{ mm}$, $8$th harmonic"
+      }
+    ],
+    "answer": "B",
+    "solution": "Four intervals between consecutive equal-amplitude points span one wavelength, so $\\lambda = 4 \\times 15.0\\text{ cm} = 60\\text{ cm}$. Then $n = \\frac{2L}{\\lambda} = \\frac{2 \\times 120}{60} = 4$ (4th harmonic). The nearest node is at $x = \\frac{15.0}{2} = 7.5\\text{ cm}$, so $2 = A\\sin\\left(\\frac{2\\pi}{60} \\times 7.5\\right) = A\\sin\\left(\\frac{\\pi}{4}\\right) \\implies A = 2\\sqrt{2}\\text{ mm}$."
+  }
+]

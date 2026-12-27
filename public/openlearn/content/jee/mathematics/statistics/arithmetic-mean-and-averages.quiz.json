@@ -1,0 +1,158 @@
+[
+  {
+    "id": "mean-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "The arithmetic mean of $10$ observations is $15$. If one observation of value $24$ is removed from the set, what is the arithmetic mean of the remaining $9$ observations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$14$"
+      },
+      {
+        "id": "B",
+        "text": "$13.5$"
+      },
+      {
+        "id": "C",
+        "text": "$15$"
+      },
+      {
+        "id": "D",
+        "text": "$14.5$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The sum of the original $10$ observations is $10 \\times 15 = 150$. After removing $24$, the new sum is $150 - 24 = 126$ and the new count is $9$. Therefore, the new mean is $\\frac{126}{9} = 14$."
+  },
+  {
+    "id": "mean-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If the arithmetic mean of $x_1, x_2, \\dots, x_n$ is $\\bar{x}$, then what is the arithmetic mean of $3x_1 - 5, 3x_2 - 5, \\dots, 3x_n - 5$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3\\bar{x}$"
+      },
+      {
+        "id": "B",
+        "text": "$3\\bar{x} - 5$"
+      },
+      {
+        "id": "C",
+        "text": "$\\bar{x} - 5$"
+      },
+      {
+        "id": "D",
+        "text": "$3(\\bar{x} - 5)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By the change of origin and scale property of arithmetic mean, the mean of $ax_i + b$ is $a\\bar{x} + b$. Setting $a = 3$ and $b = -5$ gives $3\\bar{x} - 5$."
+  },
+  {
+    "id": "mean-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a class of $60$ students, the mean score of $40$ boys is $72$ and the mean score of $20$ girls is $81$. What is the combined mean score of the entire class?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$74$"
+      },
+      {
+        "id": "B",
+        "text": "$75$"
+      },
+      {
+        "id": "C",
+        "text": "$76.5$"
+      },
+      {
+        "id": "D",
+        "text": "$78$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using the combined mean formula $\\bar{x} = \\frac{n_1\\bar{x}_1 + n_2\\bar{x}_2}{n_1 + n_2}$, we get $\\bar{x} = \\frac{40(72) + 20(81)}{40 + 20} = \\frac{2880 + 1620}{60} = \\frac{4500}{60} = 75$."
+  },
+  {
+    "id": "mean-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the weighted mean of the first $n$ natural numbers $1, 2, 3, \\dots, n$ when their weights are equal to their squares $1^2, 2^2, 3^2, \\dots, n^2$ respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{n(n+1)}{2(2n+1)}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{3n(n+1)}{2(2n+1)}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3(n+1)}{2n+1}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{n(2n+1)}{6}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The weighted mean is $\\frac{\\sum_{i=1}^n i \\cdot i^2}{\\sum_{i=1}^n i^2} = \\frac{\\sum_{i=1}^n i^3}{\\sum_{i=1}^n i^2} = \\frac{[n(n+1)/2]^2}{n(n+1)(2n+1)/6} = \\frac{3n(n+1)}{2(2n+1)}$."
+  },
+  {
+    "id": "mean-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For a set of $10$ observations $x_1, x_2, \\dots, x_{10}$, the expression $\\sum_{i=1}^{10} (x_i - k)^2$ attains its minimum value when $k = 12$. What is the value of $\\sum_{i=1}^{10} (x_i - 10)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$10$"
+      },
+      {
+        "id": "C",
+        "text": "$20$"
+      },
+      {
+        "id": "D",
+        "text": "$120$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The sum of squares of deviations $\\sum_{i=1}^{10} (x_i - k)^2$ is minimum when $k = \\bar{x}$, so $\\bar{x} = 12$. Thus $\\sum_{i=1}^{10} x_i = 10 \\times 12 = 120$. Therefore, $\\sum_{i=1}^{10} (x_i - 10) = \\sum_{i=1}^{10} x_i - 10(10) = 120 - 100 = 20$."
+  },
+  {
+    "id": "mean-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a frequency distribution with total frequency $N = 60$, the step deviations $u_i = \\frac{x_i - 50}{10}$ satisfy $\\sum f_i u_i = -15$. What is the arithmetic mean of the distribution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$47.5$"
+      },
+      {
+        "id": "B",
+        "text": "$48.5$"
+      },
+      {
+        "id": "C",
+        "text": "$52.5$"
+      },
+      {
+        "id": "D",
+        "text": "$35.0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Here $a = 50$, $h = 10$, $N = 60$, and $\\sum f_i u_i = -15$. Using $\\bar{x} = a + \\left(\\frac{\\sum f_i u_i}{N}\\right)h$, we get $\\bar{x} = 50 + \\left(\\frac{-15}{60}\\right) \\times 10 = 50 - 2.5 = 47.5$."
+  }
+]

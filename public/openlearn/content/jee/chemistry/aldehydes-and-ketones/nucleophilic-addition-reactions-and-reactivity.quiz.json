@@ -1,0 +1,158 @@
+[
+  {
+    "id": "nar-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why do carbonyl compounds undergo Nucleophilic Addition Reactions (NAR) rather than electrophilic addition?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nucleophilic attack at carbon gives a stable anion intermediate with a complete octet, whereas electrophilic attack at oxygen gives an unstable carbocation with an incomplete octet."
+      },
+      {
+        "id": "B",
+        "text": "The $\\text{C=O}$ bond is weaker than the $\\text{C=C}$ bond, so nucleophiles break it easily."
+      },
+      {
+        "id": "C",
+        "text": "Oxygen carries a partial positive charge, attracting nucleophiles directly."
+      },
+      {
+        "id": "D",
+        "text": "Carbonyl carbons are $sp^3$ hybridized and cannot accept electrophiles."
+      }
+    ],
+    "answer": "A",
+    "solution": "When a nucleophile ($\\text{Nu}^-$) attacks the $\\delta^+$ carbonyl carbon, the $\\pi$ electrons shift to oxygen, forming an alkoxide anion in which both C and O have complete octets. Electrophilic attack at oxygen would leave a carbocation with an incomplete octet, which is much less stable."
+  },
+  {
+    "id": "nar-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is formed when an aldehyde reacts with $\\text{NaHSO}_3$, and how is the aldehyde regenerated from it?",
+    "options": [
+      {
+        "id": "A",
+        "text": "An insoluble yellow solid; regenerated with $\\text{Ni}/\\text{H}_2$"
+      },
+      {
+        "id": "B",
+        "text": "A water-soluble crystalline white bisulphite adduct; regenerated with $\\text{H}_3\\text{O}^+$"
+      },
+      {
+        "id": "C",
+        "text": "A cyanohydrin; regenerated with $\\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "D",
+        "text": "A hemiacetal; regenerated with $\\text{NaCN}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Carbonyl compounds react with $\\text{NaHSO}_3$ to form a water-soluble crystalline white bisulphite adduct, $-\\text{C(OH)(SO}_3\\text{Na)}$, which can be treated with $\\text{H}_3\\text{O}^+$ to regenerate the carbonyl compound. This is used in POC to separate carbonyls from non-carbonyls."
+  },
+  {
+    "id": "nar-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which is the correct decreasing order of reactivity towards Nucleophilic Addition Reaction (NAR) for: (I) $\\text{ClCH}_2\\text{CHO}$, (II) $\\text{NO}_2\\text{CH}_2\\text{CHO}$, (III) $\\text{CH}_3\\text{CHO}$, (IV) $\\text{CH}_3\\text{CH}_2\\text{CHO}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{I} > \\text{II} > \\text{III} > \\text{IV}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{II} > \\text{I} > \\text{III} > \\text{IV}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{IV} > \\text{III} > \\text{I} > \\text{II}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{II} > \\text{I} > \\text{IV} > \\text{III}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Reactivity towards NAR is proportional to the $-I$ effect and inversely proportional to the $+I$ effect and steric hindrance. Since $-\\text{NO}_2$ has a stronger $-I$ effect than $-\\text{Cl}$, and $-\\text{CH}_3$ has a smaller $+I$ effect and less bulk than $-\\text{CH}_2\\text{CH}_3$, the order is $\\text{II} > \\text{I} > \\text{III} > \\text{IV}$."
+  },
+  {
+    "id": "nar-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When acetaldehyde cyanohydrin is treated with $\\text{H}_2\\text{O}$ (partial hydrolysis) and with $\\text{Ni}/\\text{H}_2$ (reduction), what are the respective products?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lactic acid and ethylamine"
+      },
+      {
+        "id": "B",
+        "text": "Lactamide and 1-amino-2-propanol"
+      },
+      {
+        "id": "C",
+        "text": "Acetic acid and 2-propanol"
+      },
+      {
+        "id": "D",
+        "text": "Acetamide and 1-aminopropane"
+      }
+    ],
+    "answer": "B",
+    "solution": "Partial hydrolysis ($\\text{H}_2\\text{O}$) of acetaldehyde cyanohydrin converts $-\\text{CN}$ to $-\\text{CONH}_2$, forming lactamide (2-hydroxypropanamide). Catalytic reduction ($\\text{Ni}/\\text{H}_2$) converts $-\\text{CN}$ to $-\\text{CH}_2\\text{NH}_2$, forming 1-amino-2-propanol."
+  },
+  {
+    "id": "nar-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Arrange the following ketones in decreasing order of reactivity towards NAR: (I) $\\text{CH}_3\\text{COCH}_3$, (II) $\\text{CH}_3\\text{CH}_2\\text{COCH}_3$, (III) $(\\text{CH}_3)_2\\text{CHCOCH}_3$, (IV) $\\text{CCl}_3\\text{COCH}_3$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{IV} > \\text{I} > \\text{II} > \\text{III}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{I} > \\text{II} > \\text{III} > \\text{IV}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{IV} > \\text{III} > \\text{II} > \\text{I}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{III} > \\text{II} > \\text{I} > \\text{IV}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In $\\text{CCl}_3\\text{COCH}_3$ (IV), the three $-I$ chlorine atoms strongly increase the partial positive charge on the carbonyl carbon, making it the most reactive. Among the alkyl methyl ketones, increasing $+I$ effect and steric hindrance reduce reactivity in the order $\\text{CH}_3\\text{COCH}_3 > \\text{CH}_3\\text{CH}_2\\text{COCH}_3 > (\\text{CH}_3)_2\\text{CHCOCH}_3$, giving $\\text{IV} > \\text{I} > \\text{II} > \\text{III}$."
+  },
+  {
+    "id": "nar-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly explains why chloral ($ext{Cl}_3\\text{C-CHO}$) forms a non-reversible hydrate with water, whereas formaldehyde forms a reversible hydrate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chloral hydrate is stabilized by intramolecular hydrogen bonding, preventing ready loss of water."
+      },
+      {
+        "id": "B",
+        "text": "Formaldehyde has a higher $+I$ effect than chloral."
+      },
+      {
+        "id": "C",
+        "text": "Chloral reacts with water via electrophilic addition rather than nucleophilic addition."
+      },
+      {
+        "id": "D",
+        "text": "Chloral hydrate cannot form any hydrogen bonds."
+      }
+    ],
+    "answer": "A",
+    "solution": "Chloral reacts with $\\text{H}_2\\text{O}$ to form chloral hydrate ($\\text{Cl}_3\\text{C-CH(OH)}_2$), which is unusually stable and non-reversible because of intramolecular hydrogen bonding between the $-\\text{OH}$ groups and the chlorine atoms."
+  }
+]

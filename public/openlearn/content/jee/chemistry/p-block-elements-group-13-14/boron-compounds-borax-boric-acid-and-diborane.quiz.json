@@ -1,0 +1,158 @@
+[
+  {
+    "id": "bcom-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the correct structural formula of borax ($\\text{Na}_2\\text{B}_4\\text{O}_7\\cdot 10\\text{H}_2\\text{O}$) based on its tetranuclear borate anion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Na}_2[\\text{B}_4\\text{O}_5(\\text{OH})_4]\\cdot 8\\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Na}_2[\\text{B}_4\\text{O}_4(\\text{OH})_6]\\cdot 7\\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Na}_2[\\text{B}_4\\text{O}_6(\\text{OH})_2]\\cdot 9\\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Na}_2[\\text{B}_4\\text{O}_7]\\cdot 10\\text{H}_2\\text{O}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Borax contains the tetranuclear anion $[\\text{B}_4\\text{O}_5(\\text{OH})_4]^{2-}$, which accounts for two of the ten water molecules as four $-\\text{OH}$ groups, leaving $8$ water molecules of crystallisation: $\\text{Na}_2[\\text{B}_4\\text{O}_5(\\text{OH})_4]\\cdot 8\\text{H}_2\\text{O}$."
+  },
+  {
+    "id": "bcom-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Orthoboric acid ($\\text{H}_3\\text{BO}_3$) behaves in aqueous solution as a:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Strong tribasic Brønsted acid"
+      },
+      {
+        "id": "B",
+        "text": "Weak monobasic Lewis acid"
+      },
+      {
+        "id": "C",
+        "text": "Strong monobasic Brønsted acid"
+      },
+      {
+        "id": "D",
+        "text": "Weak dibasic Brønsted acid"
+      }
+    ],
+    "answer": "B",
+    "solution": "Orthoboric acid does not donate protons directly; instead, it accepts one $\\text{OH}^-$ ion from water ($\\text{B}(\\text{OH})_3 + 2\\text{H}_2\\text{O} \\rightleftharpoons \\text{H}_3\\text{O}^+ + [\\text{B}(\\text{OH})_4]^-$), acting as a weak monobasic Lewis acid."
+  },
+  {
+    "id": "bcom-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "During the industrial preparation of borax from colemanite ($2\\text{CaO}\\cdot 3\\text{B}_2\\text{O}_3$), which gas is passed through the mother liquor containing $\\text{NaBO}_2$ to convert it into additional borax?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{SO}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Cl}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CO}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{NH}_3$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Passing $\\text{CO}_2$ through the filtrate containing $\\text{NaBO}_2$ converts it to borax and sodium carbonate via $4\\text{NaBO}_2 + \\text{CO}_2 \\rightarrow \\text{Na}_2\\text{B}_4\\text{O}_7 + \\text{Na}_2\\text{CO}_3$."
+  },
+  {
+    "id": "bcom-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the stepwise thermal decomposition of orthoboric acid ($\\text{H}_3\\text{BO}_3$), what is the intermediate compound formed at $140^\\circ\\text{C}$ before reaching glassy $\\text{B}_2\\text{O}_3$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Metaboric acid ($\\text{HBO}_2$)"
+      },
+      {
+        "id": "B",
+        "text": "Tetraboric acid ($\\text{H}_2\\text{B}_4\\text{O}_7$)"
+      },
+      {
+        "id": "C",
+        "text": "Sodium metaborate ($\\text{NaBO}_2$)"
+      },
+      {
+        "id": "D",
+        "text": "Borazine ($\\text{B}_3\\text{N}_3\\text{H}_6$)"
+      }
+    ],
+    "answer": "B",
+    "solution": "Heating $\\text{H}_3\\text{BO}_3$ gives metaboric acid ($\\text{HBO}_2$) at $100^\\circ\\text{C}$, which converts to tetraboric acid ($\\text{H}_2\\text{B}_4\\text{O}_7$) at $140^\\circ\\text{C}$, and finally to glassy $\\text{B}_2\\text{O}_3$ at red hot temperature."
+  },
+  {
+    "id": "bcom-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly compares the terminal ($\\text{B}-\\text{H}_t$) and bridging ($\\text{B}-\\text{H}_b-\\text{B}$) bonds in diborane ($\\text{B}_2\\text{H}_6$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The $4$ terminal bonds are $2c\\text{-}2e$ ($119\\text{ pm}$, $120^\\circ$), while the $2$ bridging bonds are $3c\\text{-}2e$ ($134\\text{ pm}$, $97^\\circ$) in a perpendicular plane."
+      },
+      {
+        "id": "B",
+        "text": "The $4$ terminal bonds are $3c\\text{-}2e$ ($134\\text{ pm}$, $97^\\circ$), while the $2$ bridging bonds are $2c\\text{-}2e$ ($119\\text{ pm}$, $120^\\circ$)."
+      },
+      {
+        "id": "C",
+        "text": "All six hydrogen atoms lie in the same plane and undergo substitution with $\\text{CH}_3\\text{Cl}$."
+      },
+      {
+        "id": "D",
+        "text": "Each boron atom is $sp^2$ hybridised with one empty $p$ orbital."
+      }
+    ],
+    "answer": "A",
+    "solution": "In $\\text{B}_2\\text{H}_6$, each boron is $sp^3$ hybridised with one empty orbital. The $4$ terminal $\\text{B}-\\text{H}_t$ bonds are $2c\\text{-}2e$ ($119\\text{ pm}$, $120^\\circ$) coplanar with the two B atoms, while the $2$ bridging $\\text{B}-\\text{H}_b-\\text{B}$ banana bonds are $3c\\text{-}2e$ ($134\\text{ pm}$, $97^\\circ$) above and below that plane."
+  },
+  {
+    "id": "bcom-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why does adding a cis-diol such as mannitol allow $\\text{B}(\\text{OH})_3$ to be titrated sharply against $\\text{NaOH}$ using phenolphthalein?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mannitol directly neutralises $\\text{NaOH}$ in a $1:1$ ratio."
+      },
+      {
+        "id": "B",
+        "text": "Mannitol protonates $\\text{B}(\\text{OH})_3$ to form $\\text{B}(\\text{OH})_2^+$."
+      },
+      {
+        "id": "C",
+        "text": "Mannitol forms a stable cyclic complex with $[\\text{B}(\\text{OH})_4]^-$, removing it from solution and driving the equilibrium forward by Le-Chatelier principle."
+      },
+      {
+        "id": "D",
+        "text": "Mannitol precipitates $\\text{Na}[\\text{B}(\\text{OH})_4]$ as an insoluble salt."
+      }
+    ],
+    "answer": "C",
+    "solution": "In $\\text{B}(\\text{OH})_3 + 2\\text{H}_2\\text{O} \\rightleftharpoons \\text{H}_3\\text{O}^+ + [\\text{B}(\\text{OH})_4]^-$, the cis-diol chelates $[\\text{B}(\\text{OH})_4]^-$ into a very stable cyclic complex (releasing $2\\text{H}_2\\text{O}$). Removing $[\\text{B}(\\text{OH})_4]^-$ shifts the equilibrium forward by Le-Chatelier principle, making $\\text{B}(\\text{OH})_3$ behave as a strong monobasic acid."
+  }
+]

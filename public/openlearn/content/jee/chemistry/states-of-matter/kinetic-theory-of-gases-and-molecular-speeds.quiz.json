@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ktg-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to the Kinetic Theory of Gases, which statement about ideal gas molecules is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Collisions between gas molecules are perfectly elastic with no loss of kinetic energy."
+      },
+      {
+        "id": "B",
+        "text": "Strong attractive forces act between molecules at all temperatures."
+      },
+      {
+        "id": "C",
+        "text": "All molecules in a gas sample move with the exact same speed."
+      },
+      {
+        "id": "D",
+        "text": "Average kinetic energy per mole depends on the molar mass of the gas."
+      }
+    ],
+    "answer": "A",
+    "solution": "The kinetic theory postulates that collisions among gas molecules are perfectly elastic (no loss in kinetic energy or momentum), there are no intermolecular forces, molecules move with different speeds, and average kinetic energy depends only on absolute temperature."
+  },
+  {
+    "id": "ktg-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the kinetic energy of $8\\text{ g}$ of methane ($\\text{CH}_4$, molar mass $16\\text{ g mol}^{-1}$) at $27^\\circ\\text{C}$? (Use $R = 8.314\\text{ J mol}^{-1}\\text{K}^{-1}$)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3741.3\\text{ J}$"
+      },
+      {
+        "id": "B",
+        "text": "$1870.65\\text{ J}$"
+      },
+      {
+        "id": "C",
+        "text": "$168.3\\text{ J}$"
+      },
+      {
+        "id": "D",
+        "text": "$935.33\\text{ J}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Number of moles $n = \\frac{8}{16} = \\frac{1}{2}\\text{ mol}$ and $T = 27 + 273 = 300\\text{ K}$. Total translational kinetic energy is $\\text{KE} = \\frac{3}{2}nRT = \\frac{1}{2} \\times \\frac{3}{2} \\times 8.314 \\times 300 = 1870.65\\text{ J}$."
+  },
+  {
+    "id": "ktg-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "At $27^\\circ\\text{C}$, what is the ratio of the root mean square speeds of ozone ($\\text{O}_3$) to oxygen ($\\text{O}_2$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sqrt{\\frac{3}{2}}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{\\frac{2}{3}}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{3}{2}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "At the same temperature, $u_{\\text{rms}} = \\sqrt{\\frac{3RT}{M}} \\propto \\frac{1}{\\sqrt{M}}$. Therefore, $\\frac{u_{\\text{rms}}(\\text{O}_3)}{u_{\\text{rms}}(\\text{O}_2)} = \\sqrt{\\frac{M_{\\text{O}_2}}{M_{\\text{O}_3}}} = \\sqrt{\\frac{32}{48}} = \\sqrt{\\frac{2}{3}}$."
+  },
+  {
+    "id": "ktg-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When the temperature of an ideal gas increases from $T_1$ to $T_2$ ($T_2 > T_1$), how does the Maxwell-Boltzmann speed distribution curve change?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The peak shifts to a higher speed, the peak height decreases, and the total area under the curve remains $1$."
+      },
+      {
+        "id": "B",
+        "text": "The peak shifts to a higher speed, the peak height increases, and the total area increases."
+      },
+      {
+        "id": "C",
+        "text": "The peak shifts to a lower speed and the curve becomes narrower."
+      },
+      {
+        "id": "D",
+        "text": "The peak position stays fixed while the peak height decreases."
+      }
+    ],
+    "answer": "A",
+    "solution": "As temperature increases, $u_{\\text{mp}} = \\sqrt{\\frac{2RT}{M}}$ increases, shifting the peak to the right. Because the total area under the fraction-of-molecules distribution curve must remain constant and equal to unity ($1$), the curve broadens and its peak height decreases."
+  },
+  {
+    "id": "ktg-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the root mean square speed of $\\text{H}_2$ molecules ($M = 2 \\times 10^{-3}\\text{ kg mol}^{-1}$) when $3\\text{ mol}$ of $\\text{H}_2$ are kept in a $5\\text{ L}$ container at $10^5\\text{ Pa}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1934.24\\text{ m s}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$500\\text{ m s}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$250\\text{ m s}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$17.32\\text{ m s}^{-1}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $u_{\\text{rms}} = \\sqrt{\\frac{3PV}{nM}}$ with $P = 10^5\\text{ Pa}$, $V = 5 \\times 10^{-3}\\text{ m}^3$, $n = 3\\text{ mol}$, and $M = 2 \\times 10^{-3}\\text{ kg mol}^{-1}$: $$u_{\\text{rms}} = \\sqrt{\\frac{3 \\times 10^5 \\times 5 \\times 10^{-3}}{3 \\times 2 \\times 10^{-3}}} = \\sqrt{2.5 \\times 10^5} = 500\\text{ m s}^{-1}$$."
+  },
+  {
+    "id": "ktg-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For an ideal gas at constant temperature, if the pressure $P$ is doubled while keeping the collision diameter $\\sigma$ unchanged, how do the mean free path ($\\lambda$) and collision number ($Z_1$) change?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\lambda$ doubles and $Z_1$ halves."
+      },
+      {
+        "id": "B",
+        "text": "$\\lambda$ halves and $Z_1$ remains unchanged."
+      },
+      {
+        "id": "C",
+        "text": "$\\lambda$ halves and $Z_1$ doubles."
+      },
+      {
+        "id": "D",
+        "text": "$\\lambda$ becomes one-fourth and $Z_1$ quadruples."
+      }
+    ],
+    "answer": "C",
+    "solution": "At constant $T$, $u_{\\text{av}}$ is constant and number density $N^* = \\frac{P}{kT}$ doubles when $P$ doubles. Since $\\lambda = \\frac{1}{\\sqrt{2}\\pi\\sigma^2 N^*}$, $\\lambda$ becomes half; since $Z_1 = \\sqrt{2}\\pi\\sigma^2 u_{\\text{av}} N^*$, $Z_1$ doubles."
+  }
+]

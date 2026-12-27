@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pot-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "At the balancing null point of a potentiometer, what is its effective resistance as seen by the cell being measured?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Zero"
+      },
+      {
+        "id": "B",
+        "text": "Equal to the resistance of the galvanometer"
+      },
+      {
+        "id": "C",
+        "text": "Infinity"
+      },
+      {
+        "id": "D",
+        "text": "Equal to the resistance of the potentiometer wire"
+      }
+    ],
+    "answer": "C",
+    "solution": "At the balancing null point, the galvanometer shows zero deflection, meaning no current is drawn from the cell under test. Therefore, the potentiometer behaves like an ideal voltmeter with infinite effective resistance."
+  },
+  {
+    "id": "pot-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why are constantan or manganin alloys used for the potentiometer wire?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Low resistivity and high temperature coefficient of resistance"
+      },
+      {
+        "id": "B",
+        "text": "High resistivity and low temperature coefficient of resistance"
+      },
+      {
+        "id": "C",
+        "text": "Zero resistivity at room temperature"
+      },
+      {
+        "id": "D",
+        "text": "High thermal conductivity to dissipate battery heat"
+      }
+    ],
+    "answer": "B",
+    "solution": "Constantan and manganin have high resistivity (to give a clear potential drop along the wire) and a low temperature coefficient of resistance (so their resistance does not change appreciably with temperature)."
+  },
+  {
+    "id": "pot-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In an experiment comparing the EMFs of a Daniel cell ($E_1$) and a Leclanche cell ($E_2$), their balancing lengths are $360\\ \\text{cm}$ and $480\\ \\text{cm}$ respectively. What is the ratio $E_1 / E_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4 / 3$"
+      },
+      {
+        "id": "B",
+        "text": "$3 / 4$"
+      },
+      {
+        "id": "C",
+        "text": "$1 / 2$"
+      },
+      {
+        "id": "D",
+        "text": "$9 / 16$"
+      }
+    ],
+    "answer": "B",
+    "solution": "With a steady potential gradient $x$, $E_1 = x l_1$ and $E_2 = x l_2$. Thus, $\\frac{E_1}{E_2} = \\frac{l_1}{l_2} = \\frac{360}{480} = \\frac{3}{4}$."
+  },
+  {
+    "id": "pot-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "While checking the potentiometer circuit before taking readings, a student presses the jockey at both ends of the wire and gets galvanometer deflections in the same direction. Which condition is most likely violated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The potentiometer wire is too long"
+      },
+      {
+        "id": "B",
+        "text": "The copper strips have zero resistance"
+      },
+      {
+        "id": "C",
+        "text": "The driving battery EMF $E$ is not greater than the test cell EMF $E_1$ (or polarity is reversed)"
+      },
+      {
+        "id": "D",
+        "text": "The rheostat resistance is set to zero"
+      }
+    ],
+    "answer": "C",
+    "solution": "Correct connections produce opposite deflections at the two ends of the wire. Same-direction deflections occur when $E$ is not greater than $E_1$ and $E_2$, or when the cell polarity/connections are incorrect."
+  },
+  {
+    "id": "pot-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "How does replacing a $5\\ \\text{m}$ potentiometer wire with a $10\\ \\text{m}$ wire (with the same potential difference $V$ maintained across the whole wire) affect the potential gradient and sensitivity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Potential gradient doubles; sensitivity doubles"
+      },
+      {
+        "id": "B",
+        "text": "Potential gradient halves; sensitivity doubles"
+      },
+      {
+        "id": "C",
+        "text": "Potential gradient halves; sensitivity halves"
+      },
+      {
+        "id": "D",
+        "text": "Both remain unchanged"
+      }
+    ],
+    "answer": "B",
+    "solution": "Potential gradient is $x = \\frac{V}{l}$. Doubling the total wire length halves $x$. Because sensitivity is proportional to $\\frac{1}{\\text{Potential gradient}}$, halving $x$ doubles the sensitivity."
+  },
+  {
+    "id": "pot-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which experimental habit introduces a systematic error by making the potentiometer wire's cross-section non-uniform along its length?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Opening the one-way key $K_1$ between observations"
+      },
+      {
+        "id": "B",
+        "text": "Rubbing the sliding jockey along the wire"
+      },
+      {
+        "id": "C",
+        "text": "Connecting the positive poles of $E$, $E_1$, and $E_2$ to terminal $A$"
+      },
+      {
+        "id": "D",
+        "text": "Obtaining the null point on the last turn of the wire"
+      }
+    ],
+    "answer": "B",
+    "solution": "Rubbing the jockey along the wire wears it down unevenly, creating a non-uniform cross-section and invalidating the uniform potential gradient assumption."
+  }
+]

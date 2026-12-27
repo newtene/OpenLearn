@@ -1,0 +1,158 @@
+[
+  {
+    "id": "fac-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "How many solutions does the equation $(2\\sin x - \\cos x)(1 + \\cos x) = \\sin^2 x$ have in the interval $[0, 2\\pi)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$3$"
+      },
+      {
+        "id": "D",
+        "text": "$4$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Rewrite $\\sin^2 x = 1 - \\cos^2 x = (1 - \\cos x)(1 + \\cos x)$ and bring to the LHS: $(1 + \\cos x)(2\\sin x - \\cos x - 1 + \\cos x) = 0 \\implies (1 + \\cos x)(2\\sin x - 1) = 0$. From $\\cos x = -1$, we get $x = \\pi$ in $[0, 2\\pi)$. From $\\sin x = \\frac{1}{2}$, we get $x = \\frac{\\pi}{6}, \\frac{5\\pi}{6}$ in $[0, 2\\pi)$. Thus there are $3$ solutions."
+  },
+  {
+    "id": "fac-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the general solution of $6 - 10\\cos x = 3\\sin^2 x$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x = 2n\\pi \\pm \\cos^{-1}\\left(\\frac{1}{3}\\right),\\; n \\in I$"
+      },
+      {
+        "id": "B",
+        "text": "$x = n\\pi \\pm \\cos^{-1}\\left(\\frac{1}{3}\\right),\\; n \\in I$"
+      },
+      {
+        "id": "C",
+        "text": "$x = 2n\\pi \\pm \\cos^{-1}\\left(\\frac{1}{3}\\right)$ or $x = 2n\\pi \\pm \\cos^{-1}(3),\\; n \\in I$"
+      },
+      {
+        "id": "D",
+        "text": "$x = n\\pi + (-1)^n \\sin^{-1}\\left(\\frac{1}{3}\\right),\\; n \\in I$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Substituting $\\sin^2 x = 1 - \\cos^2 x$ gives $6 - 10\\cos x = 3 - 3\\cos^2 x \\implies 3\\cos^2 x - 10\\cos x + 3 = 0 \\implies (3\\cos x - 1)(\\cos x - 3) = 0$. Since $-1 \\le \\cos x \\le 1$, $\\cos x = 3$ is rejected. Hence $\\cos x = \\frac{1}{3} \\implies x = 2n\\pi \\pm \\cos^{-1}\\left(\\frac{1}{3}\\right),\\; n \\in I$."
+  },
+  {
+    "id": "fac-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following are the values of $\\theta$ in $[0, 2\\pi]$ satisfying $\\sin^2 \\theta - \\cos \\theta = \\frac{1}{4}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\pi}{6},\\; \\frac{5\\pi}{6}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\pi}{3},\\; \\frac{5\\pi}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\pi}{3},\\; \\frac{2\\pi}{3}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2\\pi}{3},\\; \\frac{4\\pi}{3}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $\\sin^2 \\theta = 1 - \\cos^2 \\theta$, we get $1 - \\cos^2 \\theta - \\cos \\theta = \\frac{1}{4} \\implies 4\\cos^2 \\theta + 4\\cos \\theta - 3 = 0 \\implies (2\\cos \\theta - 1)(2\\cos \\theta + 3) = 0$. Since $\\cos \\theta = -\\frac{3}{2}$ is impossible, $\\cos \\theta = \\frac{1}{2} \\implies \\theta = 2n\\pi \\pm \\frac{\\pi}{3}$. In $[0, 2\\pi]$, this gives $\\theta = \\frac{\\pi}{3}, \\frac{5\\pi}{3}$."
+  },
+  {
+    "id": "fac-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $\\sin\\theta$, $\\cos\\theta$, and $\\frac{1}{6}\\tan\\theta$ are in G.P., then the general solution for $\\theta$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2n\\pi \\pm \\frac{\\pi}{3},\\; n \\in I$"
+      },
+      {
+        "id": "B",
+        "text": "$2n\\pi \\pm \\frac{\\pi}{6},\\; n \\in I$"
+      },
+      {
+        "id": "C",
+        "text": "$n\\pi \\pm \\frac{\\pi}{3},\\; n \\in I$"
+      },
+      {
+        "id": "D",
+        "text": "$n\\pi + (-1)^n \\frac{\\pi}{3},\\; n \\in I$"
+      }
+    ],
+    "answer": "A",
+    "solution": "From the G.P. condition, $\\cos^2 \\theta = \\frac{1}{6}\\sin\\theta\\tan\\theta = \\frac{\\sin^2\\theta}{6\\cos\\theta} \\implies 6\\cos^3\\theta = 1 - \\cos^2\\theta \\implies 6\\cos^3\\theta + \\cos^2\\theta - 1 = 0$. Factorising gives $(2\\cos\\theta - 1)(3\\cos^2\\theta + 2\\cos\\theta + 1) = 0$. Since $3\\cos^2\\theta + 2\\cos\\theta + 1 = 0$ has discriminant $\\Delta = 4 - 12 = -8 < 0$, only $\\cos\\theta = \\frac{1}{2}$ is real, giving $\\theta = 2n\\pi \\pm \\frac{\\pi}{3},\\; n \\in I$."
+  },
+  {
+    "id": "fac-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the number of solutions of $\\tan x + \\sec x = 2\\cos x$ in $[0, 2\\pi]$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$3$"
+      },
+      {
+        "id": "D",
+        "text": "$4$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $\\cos x \\neq 0$, multiplying by $\\cos x$ gives $\\sin x + 1 = 2\\cos^2 x = 2(1 - \\sin^2 x) \\implies 2\\sin^2 x + \\sin x - 1 = 0 \\implies (2\\sin x - 1)(\\sin x + 1) = 0$. Thus $\\sin x = \\frac{1}{2}$ or $\\sin x = -1$. In $[0, 2\\pi]$, $\\sin x = -1$ gives $x = \\frac{3\\pi}{2}$, where $\\tan x$ and $\\sec x$ are undefined, so it is rejected. Only $\\sin x = \\frac{1}{2} \\implies x = \\frac{\\pi}{6}, \\frac{5\\pi}{6}$ are valid, giving $2$ solutions."
+  },
+  {
+    "id": "fac-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the general solution of $5\\sin^2 x - 7\\sin x\\cos x + 16\\cos^2 x = 4$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x = n\\pi + \\tan^{-1} 3$ or $x = n\\pi + \\tan^{-1} 4,\\; n \\in I$"
+      },
+      {
+        "id": "B",
+        "text": "$x = 2n\\pi \\pm \\tan^{-1} 3$ or $x = 2n\\pi \\pm \\tan^{-1} 4,\\; n \\in I$"
+      },
+      {
+        "id": "C",
+        "text": "$x = n\\pi - \\tan^{-1} 3$ or $x = n\\pi - \\tan^{-1} 4,\\; n \\in I$"
+      },
+      {
+        "id": "D",
+        "text": "$x = n\\pi + \\tan^{-1} 3$ or $x = (2n + 1)\\frac{\\pi}{2},\\; n \\in I$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Rewrite $4 = 4(\\sin^2 x + \\cos^2 x)$: $5\\sin^2 x - 7\\sin x\\cos x + 16\\cos^2 x = 4\\sin^2 x + 4\\cos^2 x \\implies \\sin^2 x - 7\\sin x\\cos x + 12\\cos^2 x = 0$. Checking $\\cos x = 0$ gives $1 \\neq 0$. Dividing by $\\cos^2 x$ gives $\\tan^2 x - 7\\tan x + 12 = 0 \\implies (\\tan x - 3)(\\tan x - 4) = 0$. Thus $x = n\\pi + \\tan^{-1} 3$ or $x = n\\pi + \\tan^{-1} 4,\\; n \\in I$."
+  }
+]

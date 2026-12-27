@@ -1,0 +1,158 @@
+[
+  {
+    "id": "rdri-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $A = \\{1, 2, 3\\}$ and $B = \\{a, b, c\\}$, and $R = \\{(1, b), (2, c), (1, a), (3, a)\\}$ is a relation from $A$ to $B$, which of the following statements is FALSE?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1Rb$"
+      },
+      {
+        "id": "B",
+        "text": "$3Ra$"
+      },
+      {
+        "id": "C",
+        "text": "$2 \\not R b$"
+      },
+      {
+        "id": "D",
+        "text": "$2Ra$"
+      }
+    ],
+    "answer": "D",
+    "solution": "The notation $xRy$ means $(x, y) \\in R$, while $x \\not R y$ means $(x, y) \\notin R$. Looking at $R = \\{(1, b), (2, c), (1, a), (3, a)\\}$, we see $(1, b) \\in R$, $(3, a) \\in R$, and $(2, b) \\notin R$. However, $(2, a) \\notin R$, so $2Ra$ is false."
+  },
+  {
+    "id": "rdri-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $n(A) = 3$ and $n(B) = 2$, what is the total number of relations that can be defined from set $A$ to set $B$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6$"
+      },
+      {
+        "id": "B",
+        "text": "$32$"
+      },
+      {
+        "id": "C",
+        "text": "$64$"
+      },
+      {
+        "id": "D",
+        "text": "$512$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For $n(A) = m = 3$ and $n(B) = n = 2$, the Cartesian product $A \\times B$ has $mn = 3 \\times 2 = 6$ ordered pairs. Since every subset of $A \\times B$ is a relation from $A$ to $B$, the total number of relations is $2^{mn} = 2^6 = 64$."
+  },
+  {
+    "id": "rdri-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Let $A = \\{1, 3, 5, 7\\}$ and $B = \\{2, 4, 6, 8\\}$. Define a relation $R$ from $A$ to $B$ by $(x, y) \\in R \\iff x > y$. What are $\\text{Dom}(R)$ and $\\text{Range}(R)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Dom}(R) = \\{1, 3, 5, 7\\}$, $\\text{Range}(R) = \\{2, 4, 6, 8\\}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Dom}(R) = \\{3, 5, 7\\}$, $\\text{Range}(R) = \\{2, 4, 6\\}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Dom}(R) = \\{2, 4, 6\\}$, $\\text{Range}(R) = \\{3, 5, 7\\}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Dom}(R) = \\{5, 7\\}$, $\\text{Range}(R) = \\{2, 4\\}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Listing all pairs $(x, y) \\in A \\times B$ with $x > y$ gives $R = \\{(3, 2), (5, 2), (5, 4), (7, 2), (7, 4), (7, 6)\\}$. The set of first components is $\\text{Dom}(R) = \\{3, 5, 7\\}$ and the set of second components is $\\text{Range}(R) = \\{2, 4, 6\\}$."
+  },
+  {
+    "id": "rdri-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $A \\times B$ consists of $6$ elements and three of its elements are $(2, 5)$, $(3, 7)$, and $(4, 7)$, what is the set $B \\times A$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\{(2, 5), (2, 7), (3, 5), (3, 7), (4, 5), (4, 7)\\}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\{(5, 2), (5, 3), (5, 4), (7, 2), (7, 3), (7, 4)\\}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\{(5, 2), (7, 3), (7, 4)\\}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\{(2, 3), (3, 4), (5, 7)\\}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "From the given pairs in $A \\times B$, $A = \\{2, 3, 4\\}$ and $B = \\{5, 7\\}$ (since $3 \\times 2 = 6$). Therefore, $B \\times A$ pairs each element of $B$ first with each element of $A$ second: $\\{(5, 2), (5, 3), (5, 4), (7, 2), (7, 3), (7, 4)\\}$."
+  },
+  {
+    "id": "rdri-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $A = \\{1, 2, 3, \\dots, 10\\}$ and let $R$ be the relation on $A$ defined by $(x, y) \\in R \\iff x + 2y = 10$. What is $\\text{Dom}(R^{-1})$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\{2, 4, 6, 8\\}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\{1, 2, 3, 4\\}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\{0, 1, 2, 3, 4\\}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\{2, 4, 6, 8, 10\\}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Solving $x + 2y = 10$ gives $y = \\frac{10 - x}{2}$. For $x, y \\in \\{1, 2, \\dots, 10\\}$, only $x \\in \\{2, 4, 6, 8\\}$ yield integer values of $y$ in $A$: $R = \\{(2, 4), (4, 3), (6, 2), (8, 1)\\}$. Thus $R^{-1} = \\{(4, 2), (3, 4), (2, 6), (1, 8)\\}$, so $\\text{Dom}(R^{-1}) = \\text{Range}(R) = \\{1, 2, 3, 4\\}$."
+  },
+  {
+    "id": "rdri-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Suppose $A$ and $B$ are finite sets with $n(A) = m$ and $n(B) = n$. If the total number of non-empty relations from $A$ to $B$ is $63$, what is the number of ordered pairs in $A \\times B$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5$"
+      },
+      {
+        "id": "B",
+        "text": "$6$"
+      },
+      {
+        "id": "C",
+        "text": "$7$"
+      },
+      {
+        "id": "D",
+        "text": "$64$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The total number of relations from $A$ to $B$ is $2^{mn}$, which includes the empty relation $\\phi$. Thus the number of non-empty relations is $2^{mn} - 1 = 63 \\implies 2^{mn} = 64 = 2^6$, so $n(A \\times B) = mn = 6$."
+  }
+]

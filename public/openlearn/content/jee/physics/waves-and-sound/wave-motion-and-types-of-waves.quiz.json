@@ -1,0 +1,158 @@
+[
+  {
+    "id": "wmt-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "During the propagation of a mechanical wave through a medium, what is actually transported from one place to another?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Energy and momentum, without the transport of matter"
+      },
+      {
+        "id": "B",
+        "text": "The particles of the medium along with their mass"
+      },
+      {
+        "id": "C",
+        "text": "Matter only, without any transfer of energy"
+      },
+      {
+        "id": "D",
+        "text": "A fixed portion of the medium that moves at the wave velocity"
+      }
+    ],
+    "answer": "A",
+    "solution": "A wave is a disturbance that propagates energy and momentum from one place to another without transporting matter. Particles of the medium only vibrate about their mean positions."
+  },
+  {
+    "id": "wmt-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is an example of a two-dimensional (2D) wave?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Waves moving along a stretched string"
+      },
+      {
+        "id": "B",
+        "text": "Surface ripples on water"
+      },
+      {
+        "id": "C",
+        "text": "Sound waves travelling radially from a point source in air"
+      },
+      {
+        "id": "D",
+        "text": "Light waves radiating outward in all directions from a bulb"
+      }
+    ],
+    "answer": "B",
+    "solution": "Surface waves or ripples on water spread energy across a two-dimensional surface (2D). Waves on strings are 1D, while sound or light from a point source are 3D."
+  },
+  {
+    "id": "wmt-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why can transverse mechanical waves NOT propagate through liquids and gases?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Liquids and gases have zero density"
+      },
+      {
+        "id": "B",
+        "text": "Liquids and gases cannot sustain shearing stress to provide a restoring force"
+      },
+      {
+        "id": "C",
+        "text": "Transverse waves are always non-mechanical"
+      },
+      {
+        "id": "D",
+        "text": "Particles in fluids cannot vibrate at all"
+      }
+    ],
+    "answer": "B",
+    "solution": "Transverse mechanical waves require a medium that provides a restoring force under shearing stress. Liquids and gases flow when subjected to shearing stress and cannot sustain it, so they only support longitudinal mechanical waves."
+  },
+  {
+    "id": "wmt-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement about waves in different media is TRUE?",
+    "options": [
+      {
+        "id": "A",
+        "text": "All non-mechanical waves are longitudinal"
+      },
+      {
+        "id": "B",
+        "text": "In solids, transverse and longitudinal waves always travel at the exact same speed"
+      },
+      {
+        "id": "C",
+        "text": "In gases and liquids, mechanical waves are always longitudinal"
+      },
+      {
+        "id": "D",
+        "text": "Waves on a string can be longitudinal if the string is under tension"
+      }
+    ],
+    "answer": "C",
+    "solution": "In gases and liquids, mechanical waves are always longitudinal. All non-mechanical (EM) waves are transverse, solids support both types at different speeds, and waves on a string are always transverse."
+  },
+  {
+    "id": "wmt-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A wave with a time period of $T = 0.005\\text{ s}$ travels at $300\\text{ m/s}$ in Medium 1 and enters Medium 2 where its speed becomes $450\\text{ m/s}$. What is the wavelength of the wave in Medium 2?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.5\\text{ m}$"
+      },
+      {
+        "id": "B",
+        "text": "$2.25\\text{ m}$"
+      },
+      {
+        "id": "C",
+        "text": "$1.0\\text{ m}$"
+      },
+      {
+        "id": "D",
+        "text": "$3.0\\text{ m}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The frequency of the wave is set by the source and does not change across media: $f = \\frac{1}{T} = \\frac{1}{0.005} = 200\\text{ Hz}$. In Medium 2, $\\lambda_2 = \\frac{v_2}{f} = \\frac{450}{200} = 2.25\\text{ m}$."
+  },
+  {
+    "id": "wmt-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A taut string is initially under tension $T > 0$, supporting transverse waves. If the tension in the string is reduced to zero, what happens to transverse mechanical waves on the string?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They convert into longitudinal waves"
+      },
+      {
+        "id": "B",
+        "text": "Their frequency doubles while wavelength halves"
+      },
+      {
+        "id": "C",
+        "text": "They cannot propagate because the wave speed becomes zero"
+      },
+      {
+        "id": "D",
+        "text": "They propagate at the speed of sound in air"
+      }
+    ],
+    "answer": "C",
+    "solution": "The speed of a transverse wave on a string is $v = \\sqrt{\\frac{T}{\\mu}}$. If tension $T = 0$, then $v = 0$, so transverse mechanical waves cannot propagate along the string."
+  }
+]

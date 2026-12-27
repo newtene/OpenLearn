@@ -1,0 +1,158 @@
+[
+  {
+    "id": "tan-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For what values of $c$ does the line $y = 2x + c$ touch the ellipse $\\frac{x^2}{4} + \\frac{y^2}{9} = 1$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\pm 5$"
+      },
+      {
+        "id": "B",
+        "text": "$\\pm \\sqrt{13}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\pm 4$"
+      },
+      {
+        "id": "D",
+        "text": "$\\pm 3$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Here $a^2 = 4$, $b^2 = 9$, and $m = 2$. Using the tangency condition $c^2 = a^2 m^2 + b^2$, we get $c^2 = 4(2)^2 + 9 = 16 + 9 = 25$, so $c = \\pm 5$."
+  },
+  {
+    "id": "tan-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the radius of the director circle of the ellipse $9x^2 + 25y^2 = 225$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sqrt{34}$"
+      },
+      {
+        "id": "C",
+        "text": "$8$"
+      },
+      {
+        "id": "D",
+        "text": "$34$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Dividing $9x^2 + 25y^2 = 225$ by $225$ gives $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$, so $a^2 = 25$ and $b^2 = 9$. The radius of the director circle is $\\sqrt{a^2 + b^2} = \\sqrt{25 + 9} = \\sqrt{34}$."
+  },
+  {
+    "id": "tan-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the slope of the tangent to the ellipse $\\frac{x^2}{16} + \\frac{y^2}{9} = 1$ at the point whose eccentric angle is $\\theta = \\frac{\\pi}{3}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-\\frac{\\sqrt{3}}{4}$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\frac{4}{3\\sqrt{3}}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\sqrt{3}}{4}$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{3}{4}\\sqrt{3}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Here $a = 4$ and $b = 3$. The slope of the parametric tangent at $\\theta$ is $-\\frac{b}{a}\\cot\\theta$. At $\\theta = \\frac{\\pi}{3}$, $\\cot\\frac{\\pi}{3} = \\frac{1}{\\sqrt{3}}$, so the slope is $-\\frac{3}{4} \\cdot \\frac{1}{\\sqrt{3}} = -\\frac{\\sqrt{3}}{4}$."
+  },
+  {
+    "id": "tan-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following are the equations of the tangents to the ellipse $3x^2 + 4y^2 = 12$ passing through the point $(2, 1)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x + 2y = 4$ and $x = 2$"
+      },
+      {
+        "id": "B",
+        "text": "$x - 2y = 0$ and $x = 2$"
+      },
+      {
+        "id": "C",
+        "text": "$x + 2y = 4$ and $y = 1$"
+      },
+      {
+        "id": "D",
+        "text": "$2x + y = 5$ and $y = 1$"
+      }
+    ],
+    "answer": "A",
+    "solution": "From $3x^2 + 4y^2 = 12$, we have $a^2 = 4, b^2 = 3$. Substituting $(2, 1)$ into $y = mx \\pm \\sqrt{4m^2 + 3}$ gives $(1 - 2m)^2 = 4m^2 + 3 \\implies -4m = 2 \\implies m = -\\frac{1}{2}$, yielding $y - 1 = -\\frac{1}{2}(x - 2) \\implies x + 2y = 4$. Because $x_1 = a = 2$, the $m^2$ term cancels and the second tangent is the vertical line $x = 2$."
+  },
+  {
+    "id": "tan-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If the tangents drawn from a point $P$ to the ellipse $2x^2 + 3y^2 = 6$ are perpendicular to each other, then $P$ lies on which circle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x^2 + y^2 = 5$"
+      },
+      {
+        "id": "B",
+        "text": "$x^2 + y^2 = 6$"
+      },
+      {
+        "id": "C",
+        "text": "$x^2 + y^2 = 13$"
+      },
+      {
+        "id": "D",
+        "text": "$x^2 + y^2 = 1$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Rewriting $2x^2 + 3y^2 = 6$ in standard form gives $\\frac{x^2}{3} + \\frac{y^2}{2} = 1$, so $a^2 = 3$ and $b^2 = 2$. The locus of points from which perpendicular tangents can be drawn is the director circle $x^2 + y^2 = a^2 + b^2 = 3 + 2 = 5$."
+  },
+  {
+    "id": "tan-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For the ellipse $16x^2 + 11y^2 = 256$ and the circle $x^2 + y^2 - 2x - 15 = 0$, a tangent to the ellipse at $P\\left(4\\cos\\theta, \\frac{16}{\\sqrt{11}}\\sin\\theta\\right)$ is also tangent to the circle. What is the value of $\\cos\\theta$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{4}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\sqrt{3}}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{\\sqrt{2}}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The tangent at $P$ to the ellipse is $4x\\cos\\theta + \\sqrt{11}y\\sin\\theta - 16 = 0$. The circle $(x - 1)^2 + y^2 = 16$ has centre $(1, 0)$ and radius $4$. Setting the perpendicular distance from $(1, 0)$ equal to $4$ gives $\\frac{|4\\cos\\theta - 16|}{\\sqrt{16\\cos^2\\theta + 11\\sin^2\\theta}} = 4 \\implies 4 - \\cos\\theta = \\sqrt{5\\cos^2\\theta + 11} \\implies 4\\cos^2\\theta + 8\\cos\\theta - 5 = 0$. Factoring gives $(2\\cos\\theta - 1)(2\\cos\\theta + 5) = 0$, so $\\cos\\theta = \\frac{1}{2}$."
+  }
+]

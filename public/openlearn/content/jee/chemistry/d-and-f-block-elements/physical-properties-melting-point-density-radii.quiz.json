@@ -1,0 +1,158 @@
+[
+  {
+    "id": "phy-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which transition metal has the highest melting point, and which d-block metal is liquid at room temperature?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chromium ($\\text{Cr}$) and Zinc ($\\text{Zn}$)"
+      },
+      {
+        "id": "B",
+        "text": "Tungsten ($\\text{W}$) and Mercury ($\\text{Hg}$)"
+      },
+      {
+        "id": "C",
+        "text": "Molybdenum ($\\text{Mo}$) and Cadmium ($\\text{Cd}$)"
+      },
+      {
+        "id": "D",
+        "text": "Osmium ($\\text{Os}$) and Copper ($\\text{Cu}$)"
+      }
+    ],
+    "answer": "B",
+    "solution": "Tungsten ($\\text{W}$) has the highest melting point among transition metals due to strong metallic bonding involving $(n-1)d$ and $ns$ electrons. Mercury ($\\text{Hg}$) has a $d^{10}$ configuration with no unpaired $d$ electrons for metallic bonding, giving it the lowest melting point and making it a liquid at room temperature."
+  },
+  {
+    "id": "phy-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which pair of elements has the highest densities in the periodic table?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Ni}$ ($8.9\\text{ g cm}^{-3}$) and $\\text{Cu}$ ($8.9\\text{ g cm}^{-3}$)"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Au}$ and $\\text{Pt}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Os}$ ($22.57\\text{ g cm}^{-3}$) and $\\text{Ir}$ ($22.61\\text{ g cm}^{-3}$)"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{W}$ and $\\text{Hf}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Osmium ($\\text{Os}$, $22.57\\text{ g cm}^{-3}$) and Iridium ($\\text{Ir}$, $22.61\\text{ g cm}^{-3}$) have the highest densities among all elements due to their very small atomic volumes (enhanced by lanthanide contraction) and large atomic masses in the 5d series."
+  },
+  {
+    "id": "phy-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following is the correct order of second ionisation enthalpy (IE II) for $\\text{Cr}$, $\\text{Mn}$, and $\\text{Fe}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Cr} < \\text{Mn} < \\text{Fe}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Mn} > \\text{Cr} > \\text{Fe}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Cr} > \\text{Fe} > \\text{Mn}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Fe} > \\text{Mn} > \\text{Cr}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For the second ionisation enthalpy (IE II), the order is $\\text{Cr} > \\text{Fe} > \\text{Mn}$ ($1592 > 1561 > 1509\\text{ kJ mol}^{-1}$). Removing a second electron from $\\text{Cr}^+$ ($3d^5$) breaks a stable half-filled $3d^5$ configuration, requiring more energy than removing a $4s$ electron from $\\text{Mn}^+$ ($3d^5 4s^1$)."
+  },
+  {
+    "id": "phy-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Across the 3d series from $\\text{Sc}$ to $\\text{Zn}$, how does the metallic radius vary?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It decreases continuously from $\\text{Sc}$ to $\\text{Zn}$."
+      },
+      {
+        "id": "B",
+        "text": "It decreases from $\\text{Sc}$ to $\\text{Mn}$, remains nearly constant at $\\text{Fe}, \\text{Co}, \\text{Ni}$, and increases again at $\\text{Cu}$ and $\\text{Zn}$."
+      },
+      {
+        "id": "C",
+        "text": "It increases from $\\text{Sc}$ to $\\text{Mn}$ and then decreases to $\\text{Zn}$."
+      },
+      {
+        "id": "D",
+        "text": "It remains constant across the entire 3d series."
+      }
+    ],
+    "answer": "B",
+    "solution": "In the 3d series, increasing nuclear charge initially dominates so radius decreases from $\\text{Sc}$ to $\\text{Mn}$; it remains nearly constant at $\\text{Fe}$, $\\text{Co}$, and $\\text{Ni}$ ($126, 125, 125\\text{ pm}$) as shielding balances nuclear charge; and it increases again at $\\text{Cu}$ ($128\\text{ pm}$) and $\\text{Zn}$ ($137\\text{ pm}$) due to electron-electron repulsion in the filled $3d^{10}$ subshell."
+  },
+  {
+    "id": "phy-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why does density nearly double on moving from the 4d series to the 5d series (for example, $\\text{Ti} < \\text{Zr} \\ll \\text{Hf}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "5d elements have twice as many unpaired $d$ electrons as 4d elements."
+      },
+      {
+        "id": "B",
+        "text": "Lanthanide contraction keeps the atomic size of 5d elements virtually equal to 4d elements while atomic mass increases significantly."
+      },
+      {
+        "id": "C",
+        "text": "5d elements have much larger atomic volumes than 4d elements."
+      },
+      {
+        "id": "D",
+        "text": "Poor shielding by $4s$ electrons causes the $6s$ shell to expand."
+      }
+    ],
+    "answer": "B",
+    "solution": "Due to poor shielding by the $4f$ electrons (lanthanide contraction), the post-lanthanide 5d elements have very small atomic radii virtually equal to their 4d congeners while their atomic masses are much larger. By $D = M/V$, packing much greater mass into nearly the same compact volume nearly doubles the density."
+  },
+  {
+    "id": "phy-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly pairs the 3d-series extremes for enthalpy of atomisation ($\\Delta_a H^\\circ$) and density?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Highest $\\Delta_a H^\\circ$: $\\text{V}$ ($515\\text{ kJ mol}^{-1}$); Lowest $\\Delta_a H^\\circ$: $\\text{Zn}$ ($126\\text{ kJ mol}^{-1}$); Highest density: $\\text{Cu}$ ($8.9\\text{ g cm}^{-3}$); Lowest density: $\\text{Sc}$ ($3.43\\text{ g cm}^{-3}$)."
+      },
+      {
+        "id": "B",
+        "text": "Highest $\\Delta_a H^\\circ$: $\\text{Cr}$ ($397\\text{ kJ mol}^{-1}$); Lowest $\\Delta_a H^\\circ$: $\\text{Mn}$ ($281\\text{ kJ mol}^{-1}$); Highest density: $\\text{Zn}$ ($7.1\\text{ g cm}^{-3}$); Lowest density: $\\text{Sc}$ ($3.43\\text{ g cm}^{-3}$)."
+      },
+      {
+        "id": "C",
+        "text": "Highest $\\Delta_a H^\\circ$: $\\text{V}$ ($515\\text{ kJ mol}^{-1}$); Lowest $\\Delta_a H^\\circ$: $\\text{Mn}$ ($281\\text{ kJ mol}^{-1}$); Highest density: $\\text{Fe}$ ($7.8\\text{ g cm}^{-3}$); Lowest density: $\\text{Ti}$ ($4.1\\text{ g cm}^{-3}$)."
+      },
+      {
+        "id": "D",
+        "text": "Highest $\\Delta_a H^\\circ$: $\\text{Ni}$ ($430\\text{ kJ mol}^{-1}$); Lowest $\\Delta_a H^\\circ$: $\\text{Zn}$ ($126\\text{ kJ mol}^{-1}$); Highest density: $\\text{Cu}$ ($8.9\\text{ g cm}^{-3}$); Lowest density: $\\text{Zn}$ ($7.1\\text{ g cm}^{-3}$)."
+      }
+    ],
+    "answer": "A",
+    "solution": "From the 3d-series data table, Vanadium ($\\text{V}$) has the highest $\\Delta_a H^\\circ$ ($515\\text{ kJ mol}^{-1}$) and Zinc ($\\text{Zn}$) has the lowest ($126\\text{ kJ mol}^{-1}$). For density in the 3d series, Copper ($\\text{Cu}$) is highest ($8.9\\text{ g cm}^{-3}$) and Scandium ($\\text{Sc}$) is lowest ($3.43\\text{ g cm}^{-3}$)."
+  }
+]

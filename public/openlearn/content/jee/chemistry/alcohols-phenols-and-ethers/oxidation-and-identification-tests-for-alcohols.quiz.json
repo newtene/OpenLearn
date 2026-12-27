@@ -1,0 +1,158 @@
+[
+  {
+    "id": "oia-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which reagent selectively oxidizes a primary alcohol ($\\text{RCH}_2\\text{OH}$) to an aldehyde ($\\text{RCHO}$) without further oxidation to a carboxylic acid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pyridinium chlorochromate (PCC)"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{KMnO}_4$"
+      },
+      {
+        "id": "C",
+        "text": "Jones reagent ($\\text{CrO}_3 + \\text{H}_2\\text{SO}_4$)"
+      },
+      {
+        "id": "D",
+        "text": "Acidified $\\text{K}_2\\text{Cr}_2\\text{O}_7$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Pyridinium chlorochromate (PCC) is a mild oxidizing agent that efficiently converts primary alcohols to aldehydes and secondary alcohols to ketones without over-oxidizing the aldehyde to a carboxylic acid. Strong agents like $\\text{KMnO}_4$, Jones reagent, and acidified $\\text{K}_2\\text{Cr}_2\\text{O}_7$ oxidize $1^\\circ$ alcohols all the way to $\\text{RCOOH}$."
+  },
+  {
+    "id": "oia-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the Lucas test (conc. $\\text{HCl}$ + anhydrous $\\text{ZnCl}_2$), which class of alcohol produces turbidity immediately (within 1 minute) at room temperature?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Primary ($1^\\circ$) alcohol"
+      },
+      {
+        "id": "B",
+        "text": "Secondary ($2^\\circ$) alcohol"
+      },
+      {
+        "id": "C",
+        "text": "Tertiary ($3^\\circ$) alcohol"
+      },
+      {
+        "id": "D",
+        "text": "Methanol ($\\text{CH}_3\\text{OH}$)"
+      }
+    ],
+    "answer": "C",
+    "solution": "Tertiary ($3^\\circ$) alcohols react fastest via an $\\text{S}_\\text{N}1$ carbocation intermediate and produce turbidity immediately (within 1 minute) at room temperature. Secondary ($2^\\circ$) alcohols take 5–10 minutes, while primary ($1^\\circ$) alcohols show no turbidity at room temperature and require heating."
+  },
+  {
+    "id": "oia-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the Victor Meyer test, an unknown alcohol is sequentially treated with $\\text{P}+\\text{I}_2$, $\\text{AgNO}_2$, $\\text{HNO}_2$, and $\\text{NaOH}$, producing a blue color. Which intermediate and alcohol class are responsible for this observation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nitrolic acid from a $1^\\circ$ alcohol"
+      },
+      {
+        "id": "B",
+        "text": "Pseudonitrol from a $2^\\circ$ alcohol"
+      },
+      {
+        "id": "C",
+        "text": "Nitroalkane from a $3^\\circ$ alcohol"
+      },
+      {
+        "id": "D",
+        "text": "Pseudonitrol from a $1^\\circ$ alcohol"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the Victor Meyer test, a $2^\\circ$ alcohol ($\\text{R}_2\\text{CHOH}$) is converted to $\\text{R}_2\\text{CHI}$, then $\\text{R}_2\\text{CHNO}_2$, and upon treatment with $\\text{HNO}_2$ forms pseudonitrol ($\\text{R}_2\\text{C(NO)NO}_2$), which is insoluble in $\\text{NaOH}$ and gives a blue color. Primary alcohols form nitrolic acid (red), and tertiary alcohols give no color."
+  },
+  {
+    "id": "oia-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the major organic product obtained when vapors of a tertiary alcohol ($\\text{R}_2\\text{C(OH)}-\\text{CH}_3$) are passed over heated copper ($\\text{Cu}$) at $300^\\circ\\text{C}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "An aldehyde"
+      },
+      {
+        "id": "B",
+        "text": "A ketone"
+      },
+      {
+        "id": "C",
+        "text": "An alkene"
+      },
+      {
+        "id": "D",
+        "text": "A carboxylic acid"
+      }
+    ],
+    "answer": "C",
+    "solution": "Over $\\text{Cu}$ at $300^\\circ\\text{C}$, $1^\\circ$ alcohols dehydrogenate to aldehydes and $2^\\circ$ alcohols dehydrogenate to ketones. Tertiary ($3^\\circ$) alcohols lack an $\\alpha$-hydrogen atom, so they undergo dehydration instead to give an alkene ($\\text{R}_2\\text{C}=\\text{CH}_2$)."
+  },
+  {
+    "id": "oia-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When $1\\text{ mol}$ of glycerol ($\\text{CH}_2(\\text{OH})-\\text{CH(OH)}-\\text{CH}_2(\\text{OH})$) is oxidized with excess periodic acid ($\\text{HIO}_4$), what products are formed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\text{ mol HCHO} + 1\\text{ mol HCOOH}$"
+      },
+      {
+        "id": "B",
+        "text": "$3\\text{ mol HCHO}$"
+      },
+      {
+        "id": "C",
+        "text": "$1\\text{ mol HCHO} + 2\\text{ mol HCOOH}$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\text{ mol HCOOH} + 1\\text{ mol CO}_2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Glycerol has two vicinal diol linkages ($\\text{C}_1-\\text{C}_2$ and $\\text{C}_2-\\text{C}_3$). Cleaving both bonds with $\\text{HIO}_4$ converts each terminal $-\\text{CH}_2\\text{OH}$ group into formaldehyde ($\\text{HCHO}$) and the central $-\\text{CH(OH)}-$ group into formic acid ($\\text{HCOOH}$), yielding $2\\,\\text{HCHO} + \\text{HCOOH}$."
+  },
+  {
+    "id": "oia-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the Oppenauer oxidation of a secondary alcohol ($\\text{R}-\\text{CH(OH)}-\\text{R}$) using $\\text{Al(OCMe)}_3$ and acetone ($\\text{CH}_3-\\text{CO}-\\text{CH}_3$), what happens to acetone?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is oxidized to acetic acid"
+      },
+      {
+        "id": "B",
+        "text": "It is reduced to isopropanol ($\\text{CH}_3-\\text{CH(OH)}-\\text{CH}_3$)"
+      },
+      {
+        "id": "C",
+        "text": "It acts purely as an inert solvent and remains unchanged"
+      },
+      {
+        "id": "D",
+        "text": "It undergoes cleavage to formaldehyde and ethanol"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the Oppenauer oxidation, the secondary alcohol is oxidized to its corresponding ketone ($\\text{R}-\\text{CO}-\\text{R}$), while acetone acts as the hydrogen acceptor and is reduced to isopropanol ($\\text{CH}_3-\\text{CH(OH)}-\\text{CH}_3$)."
+  }
+]

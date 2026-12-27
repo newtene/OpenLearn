@@ -1,0 +1,158 @@
+[
+  {
+    "id": "frm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "To form a differential equation from $f(x, y, c_1, c_2, \\dots, c_n) = 0$ containing $n$ independent arbitrary constants, how many equations in total are used to eliminate the constants, and what is the order of the resulting differential equation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$n$ equations; order $n - 1$"
+      },
+      {
+        "id": "B",
+        "text": "$n + 1$ equations; order $n$"
+      },
+      {
+        "id": "C",
+        "text": "$n + 1$ equations; order $n + 1$"
+      },
+      {
+        "id": "D",
+        "text": "$n$ equations; order $n$"
+      }
+    ],
+    "answer": "B",
+    "solution": "We differentiate the given equation $n$ times with respect to the independent variable. Together with the original equation, this gives $n + 1$ equations to eliminate the $n$ arbitrary constants, and the highest derivative appearing has order $n$."
+  },
+  {
+    "id": "frm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the general solution of the differential equation $\\frac{dy}{dx} = px + q$, where $p$ and $q$ are constants and $c$ is an arbitrary constant?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$y = px^2 + qx + c$"
+      },
+      {
+        "id": "B",
+        "text": "$y = \\frac{px^2}{2} + qx + c$"
+      },
+      {
+        "id": "C",
+        "text": "$y = p + c$"
+      },
+      {
+        "id": "D",
+        "text": "$y = \\frac{px^2}{2} + q + c$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Integrating both sides of $\\frac{dy}{dx} = px + q$ with respect to $x$ gives $y = \\int (px + q)\\,dx = \\frac{px^2}{2} + qx + c$, where $c$ is an arbitrary constant."
+  },
+  {
+    "id": "frm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The differential equation of all parabolas whose axis is parallel to the $x$-axis and having latus rectum $a$ (where $a$ is a fixed constant) is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$a\\frac{d^2y}{dx^2} + 2\\left(\\frac{dy}{dx}\\right)^3 = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$a\\frac{d^2y}{dx^2} + 2\\left(\\frac{dy}{dx}\\right)^2 = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{d^2y}{dx^2} + 2a\\left(\\frac{dy}{dx}\\right)^3 = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$a\\frac{d^2y}{dx^2} - 2\\left(\\frac{dy}{dx}\\right)^3 = 0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The family is $(y - \\beta)^2 = a(x - \\alpha)$ with $2$ arbitrary constants $\\alpha, \\beta$. Differentiating once gives $2(y - \\beta)\\frac{dy}{dx} = a$. Differentiating again gives $2(y - \\beta)\\frac{d^2y}{dx^2} + 2\\left(\\frac{dy}{dx}\\right)^2 = 0$. Substituting $2(y - \\beta) = \\frac{a}{dy/dx}$ and multiplying by $\\frac{dy}{dx}$ yields $a\\frac{d^2y}{dx^2} + 2\\left(\\frac{dy}{dx}\\right)^3 = 0$."
+  },
+  {
+    "id": "frm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The differential equation representing the family $y = a\\cos(\\theta x) + b\\sin(\\theta x)$, where $\\theta$ is a fixed constant and $a, b$ are arbitrary constants, is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{d^2y}{dx^2} = \\theta^2 y$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{d^2y}{dx^2} = -\\theta^2 y$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{d^2y}{dx^2} = -\\theta y$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{d^3y}{dx^3} + \\theta^2 \\frac{dy}{dx} = 0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Differentiating twice with respect to $x$ gives $\\frac{dy}{dx} = -\\theta a\\sin(\\theta x) + \\theta b\\cos(\\theta x)$ and $\\frac{d^2y}{dx^2} = -\\theta^2 a\\cos(\\theta x) - \\theta^2 b\\sin(\\theta x) = -\\theta^2 y$."
+  },
+  {
+    "id": "frm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which differential equation represents the family of curves $c(y + c)^2 = x^3$, where $c$ is an arbitrary constant?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\left(\\frac{2x}{3}\\frac{dy}{dx} - y\\right)\\left(\\frac{2x}{3}\\frac{dy}{dx}\\right)^2 = x^3$"
+      },
+      {
+        "id": "B",
+        "text": "$\\left(\\frac{3x}{2}\\frac{dy}{dx} - y\\right)\\left(\\frac{3x}{2}\\frac{dy}{dx}\\right)^2 = x^3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\left(\\frac{2x}{3}\\frac{dy}{dx} + y\\right)\\left(\\frac{2x}{3}\\frac{dy}{dx}\\right)^2 = x^3$"
+      },
+      {
+        "id": "D",
+        "text": "$\\left(\\frac{2y}{3}\\frac{dy}{dx} - x\\right)\\left(\\frac{2y}{3}\\frac{dy}{dx}\\right)^2 = x^3$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Differentiating $c(y + c)^2 = x^3$ gives $2c(y + c)\\frac{dy}{dx} = 3x^2$. Substituting $c = \\frac{x^3}{(y + c)^2}$ yields $\\frac{2x^3}{y + c}\\frac{dy}{dx} = 3x^2$, so $y + c = \\frac{2x}{3}\\frac{dy}{dx}$ and $c = \\frac{2x}{3}\\frac{dy}{dx} - y$. Substituting back into $c(y + c)^2 = x^3$ gives $\\left(\\frac{2x}{3}\\frac{dy}{dx} - y\\right)\\left(\\frac{2x}{3}\\frac{dy}{dx}\\right)^2 = x^3$."
+  },
+  {
+    "id": "frm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $\\log x - \\log(y + 2) = k$ (where $k$ is an arbitrary constant) is a general solution of $xy' = y + 2$, which of the following is an equivalent form of this general solution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$y + 2 = c_2 x$, where $c_2 = e^{k}$"
+      },
+      {
+        "id": "B",
+        "text": "$y + 2 = c_2 x$, where $c_2 = e^{-k}$"
+      },
+      {
+        "id": "C",
+        "text": "$y - 2 = c_2 x$, where $c_2 = e^{-k}$"
+      },
+      {
+        "id": "D",
+        "text": "$x + y + 2 = c_2$, where $c_2 = e^{k}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "From $\\log x - \\log(y + 2) = k$, we get $\\log\\left(\\frac{x}{y+2}\\right) = k$, so $\\frac{x}{y+2} = e^k = c_1$, or $x = c_1(y + 2)$. Taking $c_2 = \\frac{1}{c_1} = e^{-k}$ gives $y + 2 = c_2 x$."
+  }
+]

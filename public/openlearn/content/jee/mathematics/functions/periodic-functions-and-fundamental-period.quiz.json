@@ -1,0 +1,158 @@
+[
+  {
+    "id": "per-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following statements is true about a constant function $f(x) = c$ on $\\mathbb{R}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is non-periodic and invertible."
+      },
+      {
+        "id": "B",
+        "text": "It is periodic with fundamental period $0$."
+      },
+      {
+        "id": "C",
+        "text": "It is periodic, and its fundamental period is undefined."
+      },
+      {
+        "id": "D",
+        "text": "It is periodic with fundamental period $1$."
+      }
+    ],
+    "answer": "C",
+    "solution": "Every constant function satisfies $f(x + T) = c = f(x)$ for every $T > 0$, so it is periodic. Because there is no smallest positive real number $T$, its fundamental period is undefined."
+  },
+  {
+    "id": "per-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If the fundamental period of $f(x) = |\\sin(ax)| + |\\cos(ax)|$ ($a > 0$) is $\\frac{\\pi}{12}$, what is the value of $a$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3$"
+      },
+      {
+        "id": "B",
+        "text": "$6$"
+      },
+      {
+        "id": "C",
+        "text": "$12$"
+      },
+      {
+        "id": "D",
+        "text": "$24$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The fundamental period of $|\\sin x| + |\\cos x|$ is $\\frac{\\pi}{2}$. Using the scaling rule $T' = \\frac{T}{|a|}$, the period of $f(x)$ is $\\frac{\\pi}{2a}$. Setting $\\frac{\\pi}{2a} = \\frac{\\pi}{12}$ gives $a = 6$."
+  },
+  {
+    "id": "per-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the fundamental period of $f(x) = e^{\\ln(\\sin x)} + \\tan^3 x - \\csc(3x - 5)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{2\\pi}{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\pi$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\pi$"
+      },
+      {
+        "id": "D",
+        "text": "$6\\pi$"
+      }
+    ],
+    "answer": "C",
+    "solution": "On its domain ($\\sin x > 0$), $e^{\\ln(\\sin x)} = \\sin x$ has period $2\\pi$. The term $\\tan^3 x$ has period $\\pi$, and $\\csc(3x - 5)$ has period $\\frac{2\\pi}{3}$. Their LCM is $\\text{LCM}\\left(2\\pi, \\pi, \\frac{2\\pi}{3}\\right) = 2\\pi$."
+  },
+  {
+    "id": "per-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the fundamental period of $f(x) = \\tan\\left(\\frac{\\pi}{2}[x]\\right)$, where $[\\cdot]$ denotes the greatest integer function?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\pi$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\pi$"
+      }
+    ],
+    "answer": "B",
+    "solution": "From $\\tan\\left(\\frac{\\pi}{2}[x + T]\\right) = \\tan\\left(\\frac{\\pi}{2}[x]\\right)$, we get $\\frac{\\pi}{2}[x + T] = n\\pi + \\frac{\\pi}{2}[x]$, so $[x + T] = [x] + 2n$. The smallest positive $T$ occurs at $n = 1$, giving $T = 2$."
+  },
+  {
+    "id": "per-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the fundamental period of $f(x) = \\cos(\\sin x) + \\cos(\\cos x)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\pi}{4}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\pi}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\pi$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\pi$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Testing $f(x + \\frac{\\pi}{2})$ gives $\\cos(\\sin(x + \\frac{\\pi}{2})) + \\cos(\\cos(x + \\frac{\\pi}{2})) = \\cos(\\cos x) + \\cos(-\\sin x) = \\cos(\\sin x) + \\cos(\\cos x) = f(x)$. At $x = 0$, $\\cos(\\sin T) + \\cos(\\cos T) = 1 + \\cos 1$ has smallest positive solution $T = \\frac{\\pi}{2}$."
+  },
+  {
+    "id": "per-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $p$ be the fundamental period of $f_1(x) = e^{\\tan\\{x/4\\}} + \\cos\\left(\\pi \\frac{1 - 2[x]}{2}\\right) + \\sin\\left(\\frac{\\pi[x]}{2}\\right)$, where $\\{\\cdot\\}$ and $[\\cdot]$ denote fractional part and greatest integer functions. If the domain of $y = \\sqrt{2p + \\frac{p}{2}[x] - [x]^2}$ is $[q, r)$, then $r - q - 1$ equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6$"
+      },
+      {
+        "id": "B",
+        "text": "$7$"
+      },
+      {
+        "id": "C",
+        "text": "$8$"
+      },
+      {
+        "id": "D",
+        "text": "$9$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Here $\\cos\\left(\\pi\\frac{1-2[x]}{2}\\right) = \\sin(\\pi[x]) = 0$, while both $e^{\\tan\\{x/4\\}}$ and $\\sin\\left(\\frac{\\pi[x]}{2}\\right)$ have period $4$, so $p = 4$. Then $8 + 2[x] - [x]^2 \\ge 0 \\implies ([x]-4)([x]+2) \\le 0 \\implies -2 \\le [x] \\le 4 \\implies x \\in [-2, 5)$. Thus $q = -2$, $r = 5$, and $r - q - 1 = 5 + 2 - 1 = 6$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cln-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which general formula represents a monohalide derived from an alkane?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$C_nH_{2n+1}X$"
+      },
+      {
+        "id": "B",
+        "text": "$C_nH_{2n}X_2$"
+      },
+      {
+        "id": "C",
+        "text": "$C_nH_{2n-1}X_3$"
+      },
+      {
+        "id": "D",
+        "text": "$C_nH_{2n-2}X_4$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Replacing one hydrogen atom of an alkane ($C_nH_{2n+2}$) with one halogen atom ($X$) yields a monohalide with general formula $C_nH_{2n+1}X$."
+  },
+  {
+    "id": "cln-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Due to the higher electronegativity of the halogen atom compared to carbon, the $C-X$ bond in an alkyl halide is polarised such that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carbon bears a partial negative charge ($\\delta-$) and halogen bears a partial positive charge ($\\delta+$)"
+      },
+      {
+        "id": "B",
+        "text": "Carbon bears a partial positive charge ($\\delta+$) and halogen bears a partial negative charge ($\\delta-$)"
+      },
+      {
+        "id": "C",
+        "text": "Both carbon and halogen bear partial positive charges"
+      },
+      {
+        "id": "D",
+        "text": "The bond is completely non-polar"
+      }
+    ],
+    "answer": "B",
+    "solution": "Because halogens are more electronegative than carbon, they pull the shared electron pair closer to themselves, giving carbon a partial positive charge ($\\delta+$) and the halogen a partial negative charge ($\\delta-$)."
+  },
+  {
+    "id": "cln-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following is a geminal dihalide?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ethylene dihalide ($CH_2X-CH_2X$)"
+      },
+      {
+        "id": "B",
+        "text": "Propylene dihalide ($CH_3CHXCH_2X$)"
+      },
+      {
+        "id": "C",
+        "text": "Ethylidene dihalide ($CH_3CHX_2$)"
+      },
+      {
+        "id": "D",
+        "text": "Tetramethylene dichloride ($ClCH_2CH_2CH_2CH_2Cl$)"
+      }
+    ],
+    "answer": "C",
+    "solution": "In a geminal dihalide, both halogen atoms are attached to the same carbon atom. Ethylidene dihalide ($CH_3CHX_2$, or $1,1$-dihaloethane) has both halogens on C-$1$, making it a geminal dihalide."
+  },
+  {
+    "id": "cln-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the hybridisation of the carbon atom in the $C-X$ bond of an allylic halide?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$sp$"
+      },
+      {
+        "id": "B",
+        "text": "$sp^2$"
+      },
+      {
+        "id": "C",
+        "text": "$sp^3$"
+      },
+      {
+        "id": "D",
+        "text": "$dsp^2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In an allylic halide ($R'(H)C=C(R)-CH_2-X$), the carbon directly bonded to $X$ forms four single ($\\sigma$) bonds and is therefore $sp^3$ hybridised."
+  },
+  {
+    "id": "cln-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A cyclopentane ring has a chloro group, a methyl group, and an ethyl group on three consecutive carbons (with methyl between chloro and ethyl). What is its correct IUPAC name?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3$-chloro-$1$-ethyl-$2$-methylcyclopentane"
+      },
+      {
+        "id": "B",
+        "text": "$1$-chloro-$3$-ethyl-$2$-methylcyclopentane"
+      },
+      {
+        "id": "C",
+        "text": "$4$-chloro-$1$-ethyl-$5$-methylcyclopentane"
+      },
+      {
+        "id": "D",
+        "text": "$2$-methyl-$3$-ethyl-$1$-chlorocyclopentane"
+      }
+    ],
+    "answer": "B",
+    "solution": "Numbering from either chloro or ethyl through methyl gives the lowest locant set $(1,2,3)$. Since chloro comes before ethyl alphabetically, chloro gets position $1$, methyl gets $2$, and ethyl gets $3$, giving $1$-chloro-$3$-ethyl-$2$-methylcyclopentane."
+  },
+  {
+    "id": "cln-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly compares geminal dihalides and vicinal dihalides?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are functional isomers, and geminal dihalides are more reactive than vicinal dihalides."
+      },
+      {
+        "id": "B",
+        "text": "They are position isomers, and geminal dihalides are less reactive than vicinal dihalides."
+      },
+      {
+        "id": "C",
+        "text": "They have different general formulas: $C_nH_{2n}X_2$ for geminal and $C_nH_{2n+2}X_2$ for vicinal."
+      },
+      {
+        "id": "D",
+        "text": "Both have two halogens separated by at least three carbon atoms."
+      }
+    ],
+    "answer": "B",
+    "solution": "Geminal and vicinal dihalides share the general formula $C_nH_{2n}X_2$ and are position isomers. Geminal dihalides are less reactive than vicinal or monohalides because the strong $-I$ effect of one halogen makes the other halogen harder to replace."
+  }
+]

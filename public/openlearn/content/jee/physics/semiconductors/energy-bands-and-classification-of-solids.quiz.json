@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ebc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement correctly describes the valence band (VB) in a solid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is always completely empty at absolute zero ($0\\text{ K}$)."
+      },
+      {
+        "id": "B",
+        "text": "It is either partially or completely filled with electrons, and is never empty."
+      },
+      {
+        "id": "C",
+        "text": "It contains free conducting electrons that produce electric current."
+      },
+      {
+        "id": "D",
+        "text": "It lies above the conduction band on the energy scale."
+      }
+    ],
+    "answer": "B",
+    "solution": "The valence band contains bonded valence electrons, does not contribute directly to current flow, and is either partially or completely filled with electrons it is never empty."
+  },
+  {
+    "id": "ebc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the approximate forbidden energy gap ($E_g$) for silicon ($\\text{Si}$) and germanium ($\\text{Ge}$), respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0\\text{ eV}$ and $1.1\\text{ eV}$"
+      },
+      {
+        "id": "B",
+        "text": "$3.0\\text{ eV}$ and $1.1\\text{ eV}$"
+      },
+      {
+        "id": "C",
+        "text": "$1.1\\text{ eV}$ and $0.7\\text{ eV}$"
+      },
+      {
+        "id": "D",
+        "text": "$0.7\\text{ eV}$ and $1.1\\text{ eV}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In semiconductors ($E_g \\approx 1\\text{ eV}$), silicon ($\\text{Si}$) has a forbidden energy gap of $1.1\\text{ eV}$ and germanium ($\\text{Ge}$) has a forbidden energy gap of $0.7\\text{ eV}$."
+  },
+  {
+    "id": "ebc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a solid containing $N \\sim 10^{23}$ interacting atoms, what is the approximate energy spacing between adjacent split energy levels inside an energy band?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1\\text{ eV}$"
+      },
+      {
+        "id": "B",
+        "text": "$10^{-23}\\text{ eV}$"
+      },
+      {
+        "id": "C",
+        "text": "$10^{23}\\text{ eV}$"
+      },
+      {
+        "id": "D",
+        "text": "$3\\text{ eV}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In a macroscopic solid, the order of split energy levels in an energy band is $10^{23}$, and the energy difference between consecutive levels is approximately $10^{-23}\\text{ eV}$."
+  },
+  {
+    "id": "ebc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A solid has a resistivity in the range $10^{11} - 10^{19}\\ \\Omega\\text{m}$ and a forbidden energy gap $E_g \\ge 3\\text{ eV}$. Which of the following is an example of this class of solid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Cu}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{GaAs}$"
+      },
+      {
+        "id": "C",
+        "text": "Diamond"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Pt}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "A resistivity of $10^{11} - 10^{19}\\ \\Omega\\text{m}$ and $E_g \\ge 3\\text{ eV}$ characterize an insulator. Among the options, diamond is an insulator, whereas $\\text{Cu}$ and $\\text{Pt}$ are conductors and $\\text{GaAs}$ is a semiconductor."
+  },
+  {
+    "id": "ebc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A semiconductor strip is connected in series with an ideal battery, a fixed resistor, and an ammeter. If the temperature of the semiconductor strip is reduced, how do the strip's resistance and the ammeter reading change?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Strip resistance increases and ammeter reading decreases."
+      },
+      {
+        "id": "B",
+        "text": "Strip resistance decreases and ammeter reading increases."
+      },
+      {
+        "id": "C",
+        "text": "Strip resistance increases and ammeter reading increases."
+      },
+      {
+        "id": "D",
+        "text": "Both strip resistance and ammeter reading remain unchanged."
+      }
+    ],
+    "answer": "A",
+    "solution": "Semiconductors have a negative temperature coefficient of resistance ($\\alpha$). Reducing the temperature decreases the number of thermally generated electrons jumping to the conduction band, so the strip's resistance increases. Consequently, total circuit resistance increases and the current (ammeter reading) decreases."
+  },
+  {
+    "id": "ebc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement about the forbidden energy gap ($\\Delta E_g$) and temperature dependence in solids is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\Delta E_g = (\\text{VB})_{\\max} - (\\text{CB})_{\\min}$, and it increases sharply with temperature."
+      },
+      {
+        "id": "B",
+        "text": "$\\Delta E_g = (\\text{CB})_{\\min} - (\\text{VB})_{\\max}$, and it decreases very slightly as temperature increases."
+      },
+      {
+        "id": "C",
+        "text": "A larger $\\Delta E_g$ means valence electrons are weakly attached to the nucleus."
+      },
+      {
+        "id": "D",
+        "text": "At $0\\text{ K}$, a semiconductor has a partially filled conduction band."
+      }
+    ],
+    "answer": "B",
+    "solution": "The forbidden energy gap is defined as $\\Delta E_g = (\\text{CB})_{\\min} - (\\text{VB})_{\\max}$. Its width depends on the nature of the substance (wider gap means valence electrons are more strongly attached to the nucleus) and decreases very slightly as temperature increases. At $0\\text{ K}$, a semiconductor's conduction band is completely empty."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "gim-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "How do you convert a position-time ($x$-$t$) graph into a distance-time graph when the particle's position starts decreasing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Take the mirror image of the decreasing segment so that distance continues to increase"
+      },
+      {
+        "id": "B",
+        "text": "Shift the entire graph downward so it ends at the origin"
+      },
+      {
+        "id": "C",
+        "text": "Keep the decreasing segment as it is, because distance equals position"
+      },
+      {
+        "id": "D",
+        "text": "Set the slope equal to zero wherever position decreases"
+      }
+    ],
+    "answer": "A",
+    "solution": "Distance never decreases, and a distance-time graph always starts at the origin. Whenever position starts decreasing on an $x$-$t$ graph, taking the mirror image of that segment reflects the downward slope upward so the total distance keeps increasing."
+  },
+  {
+    "id": "gim-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When converting a velocity-time ($v$-$t$) graph into a speed-time graph, what should you do to any portion where the velocity is negative?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Delete the negative portion from the graph"
+      },
+      {
+        "id": "B",
+        "text": "Take the mirror image of the negative portion across the time axis"
+      },
+      {
+        "id": "C",
+        "text": "Replace the negative portion with a horizontal line at zero"
+      },
+      {
+        "id": "D",
+        "text": "Flip the graph horizontally across the vertical axis"
+      }
+    ],
+    "answer": "B",
+    "solution": "Speed can decrease, but it cannot be negative. Therefore, to convert a $v$-$t$ graph into a speed-time graph, you take the mirror image across the time axis wherever velocity becomes negative."
+  },
+  {
+    "id": "gim-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "On a velocity-position ($v$-$x$) graph, the slope $\\tan\\theta$ at a point where $v = 6\\text{ m/s}$ is $4\\text{ s}^{-1}$. What is the acceleration of the particle at that instant?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.5\\text{ m/s}^2$"
+      },
+      {
+        "id": "B",
+        "text": "$10\\text{ m/s}^2$"
+      },
+      {
+        "id": "C",
+        "text": "$24\\text{ m/s}^2$"
+      },
+      {
+        "id": "D",
+        "text": "$36\\text{ m/s}^2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using the chain rule relation for a $v$-$x$ graph, $$a = v \\frac{dv}{dx} = v \\tan\\theta = 6 \\times 4 = 24\\text{ m/s}^2.$$"
+  },
+  {
+    "id": "gim-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A particle covers $\\frac{3}{4}$ of its total distance at $v_1 = 30\\text{ m/s}$ and the remaining $\\frac{1}{4}$ at $v_2 = 10\\text{ m/s}$. What is its average speed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$15\\text{ m/s}$"
+      },
+      {
+        "id": "B",
+        "text": "$20\\text{ m/s}$"
+      },
+      {
+        "id": "C",
+        "text": "$22.5\\text{ m/s}$"
+      },
+      {
+        "id": "D",
+        "text": "$25\\text{ m/s}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $\\langle v \\rangle = \\frac{4v_1 v_2}{v_1 + 3v_2}$, we get $$\\langle v \\rangle = \\frac{4 \\times 30 \\times 10}{30 + 3(10)} = \\frac{1200}{60} = 20\\text{ m/s}.$$"
+  },
+  {
+    "id": "gim-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A particle's $v^2$-$t$ graph is a straight line with slope $\\tan\\theta = 12\\text{ m}^2/\\text{s}^3$. At $t = 2\\text{ s}$, the graph reads $v^2 = 9\\text{ m}^2/\\text{s}^2$. Assuming $v > 0$, what is the acceleration at $t = 2\\text{ s}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{2}{3}\\text{ m/s}^2$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\text{ m/s}^2$"
+      },
+      {
+        "id": "C",
+        "text": "$4\\text{ m/s}^2$"
+      },
+      {
+        "id": "D",
+        "text": "$6\\text{ m/s}^2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "From the $v^2$-$t$ graph, $\\frac{d(v^2)}{dt} = 2va = \\tan\\theta = 12$. At $t = 2\\text{ s}$, $v = \\sqrt{9} = 3\\text{ m/s}$. Thus, $$2(3)a = 12 \\implies a = 2\\text{ m/s}^2.$$"
+  },
+  {
+    "id": "gim-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A $120\\text{ m}$ long train accelerates uniformly from rest. If its front passes a pole $40\\text{ m}$ away from the starting point at $20\\text{ m/s}$, what is the speed of the back of the train as it passes the pole?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$30\\text{ m/s}$"
+      },
+      {
+        "id": "B",
+        "text": "$35\\text{ m/s}$"
+      },
+      {
+        "id": "C",
+        "text": "$40\\text{ m/s}$"
+      },
+      {
+        "id": "D",
+        "text": "$50\\text{ m/s}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "First find the uniform acceleration $a$ using the front of the train: $$20^2 = 0 + 2a(40) \\implies 400 = 80a \\implies a = 5\\text{ m/s}^2.$$ Now the back end travels an additional $120\\text{ m}$ to reach the pole: $$(v')^2 = 20^2 + 2(5)(120) = 400 + 1200 = 1600 \\implies v' = 40\\text{ m/s}.$$"
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "sym-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When applying mirror symmetry to find the equivalent resistance between terminals $A$ and $B$, along which line is the symmetry applied, and what is true about points on this line?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Along the line $AB$ itself; all points on it carry the same current."
+      },
+      {
+        "id": "B",
+        "text": "Along the perpendicular bisector of line $AB$; all points on it are equipotential points."
+      },
+      {
+        "id": "C",
+        "text": "Along the perpendicular bisector of line $AB$; all resistors on it double in value."
+      },
+      {
+        "id": "D",
+        "text": "Along any diagonal of the circuit; junctions on it must be shorted to terminal $A$."
+      }
+    ],
+    "answer": "B",
+    "solution": "Mirror symmetry is applied along the perpendicular bisector of line $AB$. All points on this line of symmetry are equipotential points, and resistances and junctions lying on the line of symmetry can be removed."
+  },
+  {
+    "id": "sym-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When folding symmetry is applied along line $AB$, two mirror-image resistors of resistance $R$ each overlap. What is their combined resistance after folding?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2R$"
+      },
+      {
+        "id": "B",
+        "text": "$R$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{R}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{R}{4}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "When a circuit is folded along line $AB$, overlapping mirror-image resistors have the same potential difference across them and are effectively in parallel. For two identical resistors of value $R$, the parallel combination is $$R_{\\text{fold}} = \\frac{R \\times R}{R + R} = \\frac{R}{2}$$"
+  },
+  {
+    "id": "sym-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In an unbalanced Wheatstone bridge with arms $AB = 100\\ \\Omega$, $BC = 10\\ \\Omega$, $CD = 5\\ \\Omega$, $DA = 60\\ \\Omega$, and galvanometer $G = 15\\ \\Omega$ across $BD$, a $10\\text{ V}$ potential difference is applied across $AC$. What is the current $I_g$ through the galvanometer?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0\\text{ mA}$"
+      },
+      {
+        "id": "B",
+        "text": "$4.87\\text{ mA}$"
+      },
+      {
+        "id": "C",
+        "text": "$15.3\\text{ mA}$"
+      },
+      {
+        "id": "D",
+        "text": "$31.5\\text{ mA}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Applying KVL to meshes $BADB$, $BCDB$, and $ADCEA$ gives $20I_1 + 3I_g - 12I_2 = 0$, $2I_1 - 6I_g - I_2 = 0$, and $13I_2 + I_g = 2$. Eliminating $I_1$ yields $I_2 = 31.5I_g$. Substituting into the third equation gives $$410.5I_g = 2 \\implies I_g = \\frac{2}{410.5}\\text{ A} \\approx 4.87\\text{ mA}$$"
+  },
+  {
+    "id": "sym-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An 8-resistor diamond network (with four outer edges, two horizontal center branches along $AB$, and two vertical center branches) has each resistor equal to $R = 9\\ \\Omega$. What is the equivalent resistance between $A$ and $B$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4.5\\ \\Omega$"
+      },
+      {
+        "id": "B",
+        "text": "$6\\ \\Omega$"
+      },
+      {
+        "id": "C",
+        "text": "$7.2\\ \\Omega$"
+      },
+      {
+        "id": "D",
+        "text": "$9\\ \\Omega$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Folding along $AB$ gives a balanced Wheatstone bridge with upper branch $R + R = 2R$, lower branch $\\frac{R}{2} + \\frac{R}{2} = R$, and a central $\\frac{R}{2}$ branch that carries zero current. Thus, $$R_{\\text{eq}} = \\frac{2R \\times R}{2R + R} = \\frac{2R}{3} = \\frac{2 \\times 9}{3} = 6\\ \\Omega$$"
+  },
+  {
+    "id": "sym-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the 12-resistor hexagonal network (each resistor of value $R$) between opposite vertices $P$ and $Q$, after applying folding symmetry along $PQ$ and mirror symmetry along the perpendicular bisector of $PQ$, what is the equivalent resistance of the lower path (excluding the central $2R$ axis)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{R}{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{5R}{6}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{4R}{3}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{4R}{5}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "After folding along $PQ$ and detaching the central junction by mirror symmetry, the middle section has $\\frac{R}{2}$ in parallel with $R$ ($= \\frac{R}{2} + \\frac{R}{2}$), giving $\\frac{R}{3}$. This sits in series with $\\frac{R}{2}$ on the left and $\\frac{R}{2}$ on the right: $$R_{\\text{lower}} = \\frac{R}{2} + \\frac{R}{3} + \\frac{R}{2} = \\frac{4R}{3}$$"
+  },
+  {
+    "id": "sym-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A 12-resistor hexagonal network has 6 outer edges and 6 inner spokes meeting at the center, with every resistor equal to $R = 15\\ \\Omega$. What is the equivalent resistance between two opposite vertices $P$ and $Q$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10\\ \\Omega$"
+      },
+      {
+        "id": "B",
+        "text": "$12\\ \\Omega$"
+      },
+      {
+        "id": "C",
+        "text": "$15\\ \\Omega$"
+      },
+      {
+        "id": "D",
+        "text": "$20\\ \\Omega$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using folding symmetry along $PQ$ and mirror symmetry along the perpendicular bisector of $PQ$, the network reduces to $2R$ in parallel with $\\frac{4R}{3}$: $$R_{\\text{eq}} = \\frac{2R \\times \\frac{4R}{3}}{2R + \\frac{4R}{3}} = \\frac{4R}{5}$$ Substituting $R = 15\\ \\Omega$ gives $R_{\\text{eq}} = \\frac{4 \\times 15}{5} = 12\\ \\Omega$."
+  }
+]

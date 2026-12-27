@@ -1,0 +1,158 @@
+[
+  {
+    "id": "der-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the number of derangements $D_4$ of $4$ distinct objects?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$8$"
+      },
+      {
+        "id": "B",
+        "text": "$9$"
+      },
+      {
+        "id": "C",
+        "text": "$12$"
+      },
+      {
+        "id": "D",
+        "text": "$15$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using the derangement formula for $n = 4$: $$D_4 = 4!\\left(1 - \\frac{1}{1!} + \\frac{1}{2!} - \\frac{1}{3!} + \\frac{1}{4!}\\right) = 24\\left(\\frac{12 - 4 + 1}{24}\\right) = 9.$$"
+  },
+  {
+    "id": "der-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In how many ways can $3$ letters be placed into $3$ addressed envelopes such that **exactly $2$** letters are in their correct envelopes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$2$"
+      },
+      {
+        "id": "D",
+        "text": "$3$"
+      }
+    ],
+    "answer": "A",
+    "solution": "By the partial derangement formula, the number of ways is ${}^3C_2 D_1 = 3 \\times 0 = 0$. Intuitively, if $2$ letters are in their correct envelopes, the $3$rd letter is forced into its own envelope as well."
+  },
+  {
+    "id": "der-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A person writes $5$ letters to $5$ friends and addresses $5$ corresponding envelopes. In how many ways can the letters be placed in the envelopes so that **exactly $1$** letter is in the correct envelope?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$9$"
+      },
+      {
+        "id": "B",
+        "text": "$20$"
+      },
+      {
+        "id": "C",
+        "text": "$44$"
+      },
+      {
+        "id": "D",
+        "text": "$45$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Here $n = 5$ and $r = 4$ letters are in the wrong envelopes while $n - r = 1$ letter is in its original envelope. Using ${}^nC_{n-r} D_r$: $${}^5C_1 D_4 = 5 \\times 9 = 45.$$"
+  },
+  {
+    "id": "der-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In how many ways can $5$ letters be placed in $5$ addressed envelopes such that **at least $3$** letters are in the wrong envelopes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$64$"
+      },
+      {
+        "id": "B",
+        "text": "$89$"
+      },
+      {
+        "id": "C",
+        "text": "$109$"
+      },
+      {
+        "id": "D",
+        "text": "$119$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Sum the partial derangements for $r = 3, 4, 5$ wrong envelopes: $${}^5C_2 D_3 + {}^5C_1 D_4 + {}^5C_0 D_5 = 10(2) + 5(9) + 1(44) = 20 + 45 + 44 = 109.$$"
+  },
+  {
+    "id": "der-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Seven persons $P_1, P_2, \\dots, P_7$ initially seated at chairs $C_1, C_2, \\dots, C_7$ respectively leave their chairs and return such that no one sits on his own seat, $P_1$ sits on $C_2$, and $P_2$ sits on $C_3$. What is the total number of such seating arrangements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$52$"
+      },
+      {
+        "id": "B",
+        "text": "$53$"
+      },
+      {
+        "id": "C",
+        "text": "$54$"
+      },
+      {
+        "id": "D",
+        "text": "$55$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Fix $P_1$ on $C_2$ and $P_2$ on $C_3$. The remaining $5$ persons $\\{P_3, P_4, P_5, P_6, P_7\\}$ occupy $\\{C_1, C_4, C_5, C_6, C_7\\}$. If $P_3$ sits on $C_1$, the remaining $4$ persons are deranged in $D_4 = 9$ ways. If $P_3$ does not sit on $C_1$, all $5$ remaining persons have one forbidden seat each, giving $D_5 = 44$ ways. Total ways $= 9 + 44 = 53$."
+  },
+  {
+    "id": "der-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following equals $4! - {}^4C_1 D_3 - {}^4C_2 D_2 - {}^4C_3 D_1 - {}^4C_4 D_0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$D_3$"
+      },
+      {
+        "id": "B",
+        "text": "$D_4$"
+      },
+      {
+        "id": "C",
+        "text": "$D_5 - D_4$"
+      },
+      {
+        "id": "D",
+        "text": "$4! - D_4$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By the recursive derangement relation $D_n = n! - \\sum_{r=1}^{n} {}^nC_r D_{n-r}$, setting $n = 4$ gives $D_4 = 4! - {}^4C_1 D_3 - {}^4C_2 D_2 - {}^4C_3 D_1 - {}^4C_4 D_0 = 9$."
+  }
+]

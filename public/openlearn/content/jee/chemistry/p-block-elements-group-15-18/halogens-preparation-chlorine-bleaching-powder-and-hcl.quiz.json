@@ -1,0 +1,158 @@
+[
+  {
+    "id": "chlo-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the Moissan process for preparing fluorine ($\\text{F}_2$), why is $\\text{KF}$ added to $\\text{HF}$ before electrolysis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To oxidise $\\text{F}^-$ ions chemically without electricity"
+      },
+      {
+        "id": "B",
+        "text": "To decrease the melting point of the mixture by forming $\\text{KHF}_2$"
+      },
+      {
+        "id": "C",
+        "text": "To prevent the evolution of $\\text{H}_2$ at the cathode"
+      },
+      {
+        "id": "D",
+        "text": "To convert $\\text{CaSO}_4$ back into $\\text{CaF}_2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the Moissan process, $\\text{HF}$ reacts with $\\text{KF}$ to form $\\text{KHF}_2$, which decreases the melting point of the mixture depending on its composition. Electrolysis of $\\text{KHF}_2$ then yields $\\text{H}_2$ at the cathode and $\\text{F}_2$ at the anode."
+  },
+  {
+    "id": "chlo-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which catalyst and temperature are used in Deacon's process for the industrial manufacture of chlorine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{MnO}_2$ at $420\\text{ K}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CoCl}_2$ at $313\\text{ K}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CuCl}_2$ at $723\\text{ K}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Fe}_2\\text{O}_3$ at $823\\text{ K}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In Deacon's process, hydrogen chloride gas is oxidised by atmospheric oxygen in the presence of a $\\text{CuCl}_2$ catalyst at $723\\text{ K}$: $$4\\text{HCl} + \\text{O}_2 \\xrightarrow{\\text{CuCl}_2,\\ 723\\text{ K}} 2\\text{Cl}_2 + 2\\text{H}_2\\text{O}$$"
+  },
+  {
+    "id": "chlo-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When chlorine reacts with excess ammonia, and separately with excess chlorine, the respective nitrogen-containing products are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{NCl}_3$ and $\\text{N}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{N}_2$ and $\\text{NCl}_3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{NH}_4\\text{Cl}$ and $\\text{N}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{N}_2\\text{O}$ and $\\text{NH}_4\\text{Cl}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "With excess ammonia, chlorine gives $\\text{N}_2$ and $\\text{NH}_4\\text{Cl}$ ($8\\text{NH}_3 + 3\\text{Cl}_2 \\rightarrow 6\\text{NH}_4\\text{Cl} + \\text{N}_2$). With excess chlorine, explosive $\\text{NCl}_3$ is formed ($\\text{NH}_3 + 3\\text{Cl}_2 \\rightarrow \\text{NCl}_3 + 3\\text{HCl}$)."
+  },
+  {
+    "id": "chlo-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What are the chlorine-containing products formed when $\\text{Cl}_2$ reacts with hot, concentrated $\\text{NaOH}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{NaCl}$ and $\\text{NaOCl}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{NaCl}$ and $\\text{NaClO}_3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{NaOCl}$ and $\\text{NaClO}_3$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{NaCl}$ and $\\text{NaClO}_4$"
+      }
+    ],
+    "answer": "B",
+    "solution": "With hot and concentrated $\\text{NaOH}$, chlorine disproportionates to sodium chloride and sodium chlorate: $$6\\text{NaOH} + 3\\text{Cl}_2 \\rightarrow 5\\text{NaCl} + \\text{NaClO}_3 + 3\\text{H}_2\\text{O}$$ Cold and dilute $\\text{NaOH}$ gives $\\text{NaCl}$ and $\\text{NaOCl}$."
+  },
+  {
+    "id": "chlo-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "On long standing, bleaching powder $\\text{Ca(OCl)Cl}$ undergoes auto-oxidation. Which balanced equation correctly represents this reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\text{Ca(OCl)Cl} \\rightarrow 2\\text{CaCl}_2 + \\text{O}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$3\\text{Ca(OCl)Cl} \\rightarrow \\text{Ca(ClO}_2)_2 + 2\\text{CaCl}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$6\\text{Ca(OCl)Cl} \\rightarrow \\text{Ca(ClO}_3)_2 + 5\\text{CaCl}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$4\\text{Ca(OCl)Cl} \\rightarrow \\text{Ca(ClO}_4)_2 + 3\\text{CaCl}_2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "On long standing, bleaching powder undergoes auto-oxidation to calcium chlorate and calcium chloride: $$6\\text{Ca(OCl)Cl} \\rightarrow \\text{Ca(ClO}_3)_2 + 5\\text{CaCl}_2$$ (Note that $\\text{O}_2$ release occurs in the presence of a $\\text{CoCl}_2$ catalyst.)"
+  },
+  {
+    "id": "chlo-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the laboratory preparation of $\\text{HCl}$ from $\\text{NaCl}$ and concentrated $\\text{H}_2\\text{SO}_4$, what temperatures are required for the first and second stages, and which complex ion is formed when gold dissolves in aqua regia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$420\\text{ K}$ and $823\\text{ K}$; $\\text{AuCl}_4^-$"
+      },
+      {
+        "id": "B",
+        "text": "$313\\text{ K}$ and $723\\text{ K}$; $\\text{AuCl}_4^-$"
+      },
+      {
+        "id": "C",
+        "text": "$420\\text{ K}$ and $823\\text{ K}$; $\\text{AuCl}_6^{2-}$"
+      },
+      {
+        "id": "D",
+        "text": "$239\\text{ K}$ and $420\\text{ K}$; $\\text{Au(NO}_3)_4^-$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The first stage ($\\text{NaCl} + \\text{H}_2\\text{SO}_4 \\rightarrow \\text{NaHSO}_4 + \\text{HCl}$) occurs at $420\\text{ K}$, and the second stage ($\\text{NaHSO}_4 + \\text{NaCl} \\rightarrow \\text{Na}_2\\text{SO}_4 + \\text{HCl}$) requires $823\\text{ K}$. In aqua regia ($3:1$ conc. $\\text{HCl} : \\text{conc. HNO}_3$), gold dissolves to form $\\text{AuCl}_4^-$."
+  }
+]

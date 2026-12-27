@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ita-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the value of $\\tan^{-1}\\left(\\frac{1}{2}\\right) + \\tan^{-1}\\left(\\frac{1}{3}\\right)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\pi}{4}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\pi}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3\\pi}{4}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\tan^{-1}\\left(\\frac{5}{6}\\right)$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Here $x = \\frac{1}{2} > 0$, $y = \\frac{1}{3} > 0$, and $xy = \\frac{1}{6} < 1$. Using the $xy < 1$ branch: $\\tan^{-1}\\left(\\frac{\\frac{1}{2} + \\frac{1}{3}}{1 - \\frac{1}{6}}\\right) = \\tan^{-1}\\left(\\frac{5/6}{5/6}\\right) = \\tan^{-1}(1) = \\frac{\\pi}{4}$."
+  },
+  {
+    "id": "ita-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the value of $\\tan^{-1}(1) + \\cos^{-1}\\left(-\\frac{1}{2}\\right) + \\sin^{-1}\\left(-\\frac{1}{2}\\right)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\pi}{4}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{5\\pi}{12}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3\\pi}{4}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{13\\pi}{12}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "First apply negative-argument identities: $\\cos^{-1}\\left(-\\frac{1}{2}\\right) = \\pi - \\frac{\\pi}{3} = \\frac{2\\pi}{3}$ and $\\sin^{-1}\\left(-\\frac{1}{2}\\right) = -\\frac{\\pi}{6}$. Thus $\\frac{\\pi}{4} + \\frac{2\\pi}{3} - \\frac{\\pi}{6} = \\frac{\\pi}{4} + \\frac{\\pi}{2} = \\frac{3\\pi}{4}$."
+  },
+  {
+    "id": "ita-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the value of $\\sin^{-1}\\left(\\frac{12}{13}\\right) + \\cot^{-1}\\left(\\frac{4}{3}\\right) + \\tan^{-1}\\left(\\frac{63}{16}\\right)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\pi}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\pi$"
+      },
+      {
+        "id": "C",
+        "text": "$0$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{3\\pi}{2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Convert to $\\tan^{-1}$: $\\sin^{-1}\\left(\\frac{12}{13}\\right) = \\tan^{-1}\\left(\\frac{12}{5}\\right)$ and $\\cot^{-1}\\left(\\frac{4}{3}\\right) = \\tan^{-1}\\left(\\frac{3}{4}\\right)$. Since $\\frac{12}{5} \\cdot \\frac{3}{4} = \\frac{9}{5} > 1$, $\\tan^{-1}\\left(\\frac{12}{5}\\right) + \\tan^{-1}\\left(\\frac{3}{4}\\right) = \\pi + \\tan^{-1}\\left(-\\frac{63}{16}\\right) = \\pi - \\tan^{-1}\\left(\\frac{63}{16}\\right)$. Adding $\\tan^{-1}\\left(\\frac{63}{16}\\right)$ gives $\\pi$."
+  },
+  {
+    "id": "ita-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For $x > 0$ and $y > 0$, which expression equals $\\cos^{-1} x - \\cos^{-1} y$ when $x > y$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\cos^{-1}\\left(xy + \\sqrt{1-x^2}\\sqrt{1-y^2}\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\cos^{-1}\\left(xy + \\sqrt{1-x^2}\\sqrt{1-y^2}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\cos^{-1}\\left(xy - \\sqrt{1-x^2}\\sqrt{1-y^2}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\pi - \\cos^{-1}\\left(xy + \\sqrt{1-x^2}\\sqrt{1-y^2}\\right)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Because $\\cos^{-1}$ is strictly decreasing, $x > y$ implies $\\cos^{-1} x < \\cos^{-1} y$, so $\\cos^{-1} x - \\cos^{-1} y < 0$. Hence $\\cos^{-1} x - \\cos^{-1} y = -\\cos^{-1}\\left(xy + \\sqrt{1-x^2}\\sqrt{1-y^2}\\right)$."
+  },
+  {
+    "id": "ita-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the value of $\\sum_{n=1}^{\\infty} \\tan^{-1}\\left(\\frac{1}{n^2 - n + 1}\\right)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\pi}{4}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\pi}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\pi$"
+      },
+      {
+        "id": "D",
+        "text": "$\\tan^{-1}(2)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Write $T_n = \\tan^{-1}\\left(\\frac{n - (n-1)}{1 + n(n-1)}\\right) = \\tan^{-1}(n) - \\tan^{-1}(n-1)$ for $n \\ge 1$. The partial sum telescopes to $S_n = \\tan^{-1}(n) - \\tan^{-1}(0) = \\tan^{-1}(n)$. As $n \\to \\infty$, $S_\\infty = \\frac{\\pi}{2}$."
+  },
+  {
+    "id": "ita-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the value of $\\sum_{r=1}^{\\infty} \\tan^{-1}\\left(\\frac{2}{(r+1)^2}\\right)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\pi}{4}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\pi}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\tan^{-1}(2)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\tan^{-1}(3)$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Since $(r+1)^2 = 1 + r(r+2)$, $T_r = \\tan^{-1}\\left(\\frac{(r+2)-r}{1+r(r+2)}\\right) = \\tan^{-1}(r+2) - \\tan^{-1}(r)$. Summing from $r=1$ to $n$ gives $S_n = \\tan^{-1}(n+1) + \\tan^{-1}(n+2) - \\tan^{-1}(1) - \\tan^{-1}(2)$. Taking $n \\to \\infty$ gives $\\frac{\\pi}{2} + \\frac{\\pi}{2} - \\left(\\pi + \\tan^{-1}\\left(\\frac{1+2}{1-2}\\right)\\right) = -\\tan^{-1}(-3) = \\tan^{-1}(3)$."
+  }
+]

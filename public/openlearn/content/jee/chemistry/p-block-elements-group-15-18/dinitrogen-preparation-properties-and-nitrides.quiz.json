@@ -1,0 +1,158 @@
+[
+  {
+    "id": "dini-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "During the commercial production of dinitrogen by fractional distillation of liquid air, which component distils out first and at what boiling point?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Liquid $\\text{N}_2$ at $77.2\\text{ K}$"
+      },
+      {
+        "id": "B",
+        "text": "Liquid $\\text{O}_2$ at $77.2\\text{ K}$"
+      },
+      {
+        "id": "C",
+        "text": "Liquid $\\text{N}_2$ at $90\\text{ K}$"
+      },
+      {
+        "id": "D",
+        "text": "Liquid $\\text{O}_2$ at $90\\text{ K}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Liquid dinitrogen has a lower boiling point ($77.2\\text{ K}$) than liquid dioxygen ($90\\text{ K}$), so liquid $\\text{N}_2$ distils out first, leaving liquid $\\text{O}_2$ behind."
+  },
+  {
+    "id": "dini-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which reaction produces ultra-pure dinitrogen gas?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Heating an aqueous mixture of $\\text{NH}_4\\text{Cl}$ and $\\text{NaNO}_2$"
+      },
+      {
+        "id": "B",
+        "text": "Thermal decomposition of $\\text{Ba}(\\text{N}_3)_2$ or $\\text{NaN}_3$"
+      },
+      {
+        "id": "C",
+        "text": "Passing $\\text{Cl}_2$ into dilute aqueous $\\text{NH}_3$"
+      },
+      {
+        "id": "D",
+        "text": "Thermal decomposition of $(\\text{NH}_4)_2\\text{Cr}_2\\text{O}_7$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Thermal decomposition of barium azide ($\\text{Ba}(\\text{N}_3)_2$) or sodium azide ($\\text{NaN}_3$ at $300\\,^\\circ\\text{C}$) yields very pure dinitrogen gas, leaving behind the solid/liquid metal."
+  },
+  {
+    "id": "dini-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When $\\text{Cl}_2$ is passed into liquid $\\text{NH}_3$ to prepare $\\text{N}_2$, why must the concentration of $\\text{NH}_3$ not be lowered below a particular limit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Liquid $\\text{NH}_3$ will freeze and block the apparatus"
+      },
+      {
+        "id": "B",
+        "text": "Excess $\\text{Cl}_2$ reacts with $\\text{NH}_3$ to form tremendously explosive $\\text{NCl}_3$"
+      },
+      {
+        "id": "C",
+        "text": "The reaction reverses to regenerate $\\text{Cl}_2$ and $\\text{NH}_4\\text{Cl}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{NO}$ and $\\text{HNO}_3$ impurities are formed"
+      }
+    ],
+    "answer": "B",
+    "solution": "With excess $\\text{NH}_3$, the reaction gives $\\text{N}_2 + 6\\text{NH}_4\\text{Cl}$. If the $\\text{NH}_3$ concentration becomes too low (excess $\\text{Cl}_2$), chlorine reacts via $3\\text{Cl}_2 + \\text{NH}_3 \\rightarrow \\text{NCl}_3 + 3\\text{HCl}$, forming tremendously explosive $\\text{NCl}_3$."
+  },
+  {
+    "id": "dini-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the laboratory preparation of $\\text{N}_2$ from $\\text{NH}_4\\text{Cl(aq)}$ and $\\text{NaNO}_2\\text{(aq)}$, trace impurities of $\\text{NO}$ and $\\text{HNO}_3$ are removed by passing the gas through:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Red-hot copper turnings"
+      },
+      {
+        "id": "B",
+        "text": "Concentrated $\\text{NaOH}$ solution"
+      },
+      {
+        "id": "C",
+        "text": "Aqueous $\\text{H}_2\\text{SO}_4$ containing $\\text{K}_2\\text{Cr}_2\\text{O}_7$"
+      },
+      {
+        "id": "D",
+        "text": "Cold distilled water"
+      }
+    ],
+    "answer": "C",
+    "solution": "Small amounts of $\\text{NO}$ and $\\text{HNO}_3$ formed during the $\\text{NH}_4\\text{Cl} + \\text{NaNO}_2$ reaction are removed by bubbling the gas through aqueous sulphuric acid containing potassium dichromate ($\\text{K}_2\\text{Cr}_2\\text{O}_7$)."
+  },
+  {
+    "id": "dini-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Nitrolim is produced by heating $\\text{CaC}_2$ with $\\text{N}_2$ at $1000\\text{--}1100\\,^\\circ\\text{C}$. What is the composition of nitrolim, and what intermediate is formed during its slow hydrolysis in soil?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CaNCN} + \\text{C}$; intermediate is urea ($\\text{NH}_2\\text{--CO--NH}_2$)"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Ca}_3\\text{N}_2 + \\text{C}$; intermediate is $\\text{NH}_4\\text{OH}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CaNCN}$ only; intermediate is $\\text{CaCO}_3$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Ca(CN)}_2 + \\text{C}$; intermediate is $\\text{HNO}_3$"
+      }
+    ],
+    "answer": "A",
+    "solution": "$\\text{CaC}_2 + \\text{N}_2 \\xrightarrow{1100\\,^\\circ\\text{C}} \\text{CaNCN} + \\text{C}$ (nitrolim). On slow decomposition with water, $(\\text{CaNCN} + \\text{C}) + 3\\text{H}_2\\text{O} \\rightarrow \\text{CaCO}_3 + 2\\text{NH}_3 + \\text{C}$, passing through urea ($\\text{NH}_2\\text{--CO--NH}_2$) as an intermediate."
+  },
+  {
+    "id": "dini-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which set correctly pairs an ionic, a covalent, and an interstitial nitride, respectively, and why does the interstitial nitride have the formula $\\text{MN}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Li}_3\\text{N}$, $\\text{AlN}$, $\\text{TiN}$; nitrogen atoms occupy all octahedral voids of the HCP/FCC metal lattice"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{BN}$, $\\text{Mg}_3\\text{N}_2$, $\\text{ZrN}$; nitrogen atoms occupy half of the tetrahedral voids of the HCP/FCC metal lattice"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Be}_3\\text{N}_2$, $\\text{TiN}$, $\\text{Si}_3\\text{N}_4$; metal atoms occupy all octahedral voids of a nitrogen lattice"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Na}_3\\text{N}$, $\\text{HfN}$, $\\text{Ge}_3\\text{N}_4$; nitrogen atoms occupy all tetrahedral voids of the HCP/FCC metal lattice"
+      }
+    ],
+    "answer": "A",
+    "solution": "$\\text{Li}_3\\text{N}$ is ionic (salt-like), $\\text{AlN}$ is covalent, and $\\text{TiN}$ is an interstitial nitride. In HCP or FCC metal lattices, the number of octahedral voids equals the number of metal atoms per unit cell, and all octahedral voids are occupied by nitrogen atoms, giving the $1:1$ formula $\\text{MN}$."
+  }
+]

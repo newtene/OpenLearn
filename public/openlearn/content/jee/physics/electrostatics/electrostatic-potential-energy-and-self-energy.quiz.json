@@ -1,0 +1,158 @@
+[
+  {
+    "id": "epe-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If the electrostatic potential energy of a system of two charges changes from $U_i$ to $U_f$, what is the work done by the internal electrostatic force?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$U_f - U_i$"
+      },
+      {
+        "id": "B",
+        "text": "$U_i - U_f$"
+      },
+      {
+        "id": "C",
+        "text": "$U_f + U_i$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The change in potential energy is defined as $\\Delta U = U_f - U_i = -W_{\\text{int, cons}}$. Therefore, the work done by the internal electrostatic force is $W_{\\text{elec}} = -\\Delta U = U_i - U_f$."
+  },
+  {
+    "id": "epe-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the electrostatic energy density at a point in a medium of relative permittivity $\\varepsilon_r$ where the electric field intensity is $E$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2}\\varepsilon_0 E^2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{2}\\frac{\\varepsilon_0}{\\varepsilon_r} E^2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{2}\\varepsilon_0 \\varepsilon_r E^2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\varepsilon_0 \\varepsilon_r E^2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The energy density in an electric field is $u = \\frac{1}{2}\\varepsilon E^2$, where $\\varepsilon = \\varepsilon_0 \\varepsilon_r$ is the absolute permittivity of the medium. Hence, $u = \\frac{1}{2}\\varepsilon_0 \\varepsilon_r E^2$."
+  },
+  {
+    "id": "epe-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two point charges, each of mass $m$ and charge $q$, are released from rest at a separation $r$. What is the speed of each particle when their separation becomes $2r$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sqrt{\\frac{kq^2}{rm}}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sqrt{\\frac{kq^2}{2rm}}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{\\frac{kq^2}{4rm}}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sqrt{\\frac{2kq^2}{rm}}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By momentum conservation, both particles move with equal speed $v$. By conservation of mechanical energy: $\\frac{kq^2}{r} = 2\\left(\\frac{1}{2}mv^2\\right) + \\frac{kq^2}{2r}$. Solving gives $mv^2 = \\frac{kq^2}{2r}$, so $v = \\sqrt{\\frac{kq^2}{2rm}}$."
+  },
+  {
+    "id": "epe-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A spherical shell of radius $R$ carrying a uniform charge $q$ is expanded to a radius $2R$. What is the work done by the external agent against electric forces?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{q^2}{16\\pi\\varepsilon_0 R}$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\frac{q^2}{16\\pi\\varepsilon_0 R}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{q^2}{8\\pi\\varepsilon_0 R}$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{q^2}{8\\pi\\varepsilon_0 R}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The work done by an external agent is $W_{\\text{ext}} = U_f - U_i = \\frac{q^2}{8\\pi\\varepsilon_0 (2R)} - \\frac{q^2}{8\\pi\\varepsilon_0 R} = \\frac{q^2}{16\\pi\\varepsilon_0 R} - \\frac{q^2}{8\\pi\\varepsilon_0 R} = -\\frac{q^2}{16\\pi\\varepsilon_0 R}$."
+  },
+  {
+    "id": "epe-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two concentric spherical shells of radii $R_1$ and $R_2$ ($R_2 > R_1$) carry uniformly distributed charges $Q_1$ and $Q_2$ respectively. What is the total electrostatic potential energy of the system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{Q_1^2}{8\\pi\\varepsilon_0 R_1} + \\frac{Q_2^2}{8\\pi\\varepsilon_0 R_2} + \\frac{Q_1 Q_2}{4\\pi\\varepsilon_0 R_1}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{Q_1^2}{8\\pi\\varepsilon_0 R_1} + \\frac{Q_2^2}{8\\pi\\varepsilon_0 R_2} + \\frac{Q_1 Q_2}{4\\pi\\varepsilon_0 R_2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{Q_1^2}{4\\pi\\varepsilon_0 R_1} + \\frac{Q_2^2}{4\\pi\\varepsilon_0 R_2} + \\frac{Q_1 Q_2}{4\\pi\\varepsilon_0 R_2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{Q_1^2}{8\\pi\\varepsilon_0 R_1} + \\frac{Q_2^2}{8\\pi\\varepsilon_0 R_2} + \\frac{Q_1 Q_2}{8\\pi\\varepsilon_0 R_2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The total energy is $U_{\\text{total}} = U_{\\text{self},1} + U_{\\text{self},2} + U_{\\text{interaction}}$. The self-energies are $\\frac{Q_1^2}{8\\pi\\varepsilon_0 R_1}$ and $\\frac{Q_2^2}{8\\pi\\varepsilon_0 R_2}$. Since shell 1 lies inside shell 2, every point on shell 1 is at potential $\\frac{Q_2}{4\\pi\\varepsilon_0 R_2}$ due to shell 2, giving $U_{\\text{interaction}} = \\frac{Q_1 Q_2}{4\\pi\\varepsilon_0 R_2}$."
+  },
+  {
+    "id": "epe-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A solid non-conducting sphere of radius $R$ has a total charge $Q$ uniformly distributed throughout its volume. What is the electrostatic energy stored inside the sphere ($r < R$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{3kQ^2}{5R}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{kQ^2}{2R}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{kQ^2}{10R}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{kQ^2}{5R}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Inside the sphere, $E = \\frac{kQx}{R^3}$. Integrating the energy density from $0$ to $R$ gives $U_{\\text{inside}} = \\int_0^R \\frac{1}{2}\\varepsilon_0 \\left(\\frac{kQx}{R^3}\\right)^2 (4\\pi x^2\\,dx) = \\frac{1}{2}\\varepsilon_0 \\frac{4\\pi k^2 Q^2}{R^6} \\frac{R^5}{5} = \\frac{Q^2}{40\\pi\\varepsilon_0 R} = \\frac{kQ^2}{10R}$."
+  }
+]

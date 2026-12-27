@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pws-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the molar concentration (molarity) of pure water at room temperature, given its density is $1\\text{ g/cc}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$18\\text{ M}$"
+      },
+      {
+        "id": "B",
+        "text": "$55.55\\text{ M}$"
+      },
+      {
+        "id": "C",
+        "text": "$10^{-7}\\text{ M}$"
+      },
+      {
+        "id": "D",
+        "text": "$1000\\text{ M}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "One litre of pure water has a mass of $1000\\text{ g}$. Dividing by the molar mass of $\\text{H}_2\\text{O}$ ($18\\text{ g/mol}$) gives $$\\text{Molarity} = \\frac{1000}{18} = 55.55\\text{ M}$$."
+  },
+  {
+    "id": "pws-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "At $25^\\circ\\text{C}$, an aqueous solution has $\\text{pH} = 5.2$. How is this solution classified?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Neutral"
+      },
+      {
+        "id": "B",
+        "text": "Basic"
+      },
+      {
+        "id": "C",
+        "text": "Acidic"
+      },
+      {
+        "id": "D",
+        "text": "Amphoteric"
+      }
+    ],
+    "answer": "C",
+    "solution": "At $25^\\circ\\text{C}$, solutions with $\\text{pH} < 7$ (or $\\text{pOH} > 7$) are acidic, $\\text{pH} = 7$ is neutral, and $\\text{pH} > 7$ is basic."
+  },
+  {
+    "id": "pws-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What are the values of the dissociation constant ($K_a = K_b$) and $pK_a = pK_b$ of pure water at $25^\\circ\\text{C}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$K_a = 10^{-14}$, $pK_a = 14$"
+      },
+      {
+        "id": "B",
+        "text": "$K_a = 1.8 \\times 10^{-16}$, $pK_a = 15.74$"
+      },
+      {
+        "id": "C",
+        "text": "$K_a = 1.8 \\times 10^{-9}$, $pK_a = 8.74$"
+      },
+      {
+        "id": "D",
+        "text": "$K_a = 5.55 \\times 10^{-15}$, $pK_a = 14.25$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $K_a = K_b = \\frac{[\\text{H}^+][\\text{OH}^-]}{[\\text{H}_2\\text{O}]} = \\frac{10^{-7} \\times 10^{-7}}{55.55} = 1.8 \\times 10^{-16}$, taking $-\\log$ gives $pK_a = pK_b = 16 - \\log(1.8) = 15.74$."
+  },
+  {
+    "id": "pws-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In an aqueous $\\text{H}_2\\text{CO}_3$ solution at $25^\\circ\\text{C}$, the hydronium ion concentration is $4 \\times 10^{-4}\\text{ M}$. What is $[\\text{OH}^-]$ in this solution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0\\text{ M}$"
+      },
+      {
+        "id": "B",
+        "text": "$2.5 \\times 10^{-10}\\text{ M}$"
+      },
+      {
+        "id": "C",
+        "text": "$2.5 \\times 10^{3}\\text{ M}$"
+      },
+      {
+        "id": "D",
+        "text": "$2.5 \\times 10^{-11}\\text{ M}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "At $25^\\circ\\text{C}$, $K_w = [\\text{H}^+][\\text{OH}^-] = 10^{-14}$. Thus, $$[\\text{OH}^-] = \\frac{10^{-14}}{4 \\times 10^{-4}} = 2.5 \\times 10^{-11}\\text{ M}$$."
+  },
+  {
+    "id": "pws-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement is correct regarding the temperature dependence of $pK_w$ for pure water?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$pK_w$ increases with increase of temperature"
+      },
+      {
+        "id": "B",
+        "text": "$pK_w$ decreases with increase of temperature"
+      },
+      {
+        "id": "C",
+        "text": "$pK_w = 14$ at all temperatures"
+      },
+      {
+        "id": "D",
+        "text": "$pK_w = \\text{pH}$ at all temperatures"
+      }
+    ],
+    "answer": "B",
+    "solution": "Because the dissociation of water is endothermic, $K_w$ increases as temperature increases. Since $pK_w = -\\log K_w$, $pK_w$ decreases with increasing temperature."
+  },
+  {
+    "id": "pws-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "At $35^\\circ\\text{C}$, the dissociation constant $K_d$ of heavy water ($\\text{D}_2\\text{O}$, molar mass $20\\text{ g/mol}$) is $4 \\times 10^{-15}$ and its density is $1.04\\text{ g/mL}$. What is the ionic product $K_w$ of $\\text{D}_2\\text{O}$ at $35^\\circ\\text{C}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2.08 \\times 10^{-13}$"
+      },
+      {
+        "id": "B",
+        "text": "$4.16 \\times 10^{-15}$"
+      },
+      {
+        "id": "C",
+        "text": "$2.08 \\times 10^{-14}$"
+      },
+      {
+        "id": "D",
+        "text": "$5.2 \\times 10^{-13}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The molarity of $\\text{D}_2\\text{O}$ is $\\frac{1040\\text{ g/L}}{20\\text{ g/mol}} = 52\\text{ M}$. Therefore, $$K_w = K_d[\\text{D}_2\\text{O}] = (4 \\times 10^{-15}) \\times 52 = 2.08 \\times 10^{-13}$$."
+  }
+]

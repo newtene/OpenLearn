@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cvar-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If the variance of observations $x_1, x_2, \\dots, x_n$ is $\\sigma^2$, what is the variance of $-2x_1 + 5, -2x_2 + 5, \\dots, -2x_n + 5$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-2\\sigma^2 + 5$"
+      },
+      {
+        "id": "B",
+        "text": "$4\\sigma^2$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\sigma^2$"
+      },
+      {
+        "id": "D",
+        "text": "$4\\sigma^2 + 25$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Variance is independent of change of origin ($+5$) and scales by $a^2$ under multiplication by $a$. Here $a = -2$, so $\\text{Var}(-2x_i + 5) = (-2)^2\\sigma^2 = 4\\sigma^2$."
+  },
+  {
+    "id": "cvar-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "The standard deviation of the $15$ numbers $41, 42, 43, \\dots, 55$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sqrt{\\frac{56}{3}}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{56}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{\\frac{225}{12}}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sqrt{\\frac{28}{3}}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Shifting the origin by subtracting $40$ gives $1, 2, \\dots, 15$. Variance is $\\frac{15^2 - 1}{12} = \\frac{224}{12} = \\frac{56}{3}$, so $\\text{S.D.} = \\sqrt{\\frac{56}{3}}$."
+  },
+  {
+    "id": "cvar-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $\\sum_{i=1}^{11}(x_i - 4) = 11$ and $\\sum_{i=1}^{11}(x_i - 4)^2 = 44$, then the variance of $x_1, x_2, \\dots, x_{11}$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4$"
+      },
+      {
+        "id": "B",
+        "text": "$3$"
+      },
+      {
+        "id": "C",
+        "text": "$7$"
+      },
+      {
+        "id": "D",
+        "text": "$11$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since variance is independent of change of origin, $\\text{Var}(x_i) = \\text{Var}(x_i - 4) = \\frac{44}{11} - \\left(\\frac{11}{11}\\right)^2 = 4 - 1 = 3$."
+  },
+  {
+    "id": "cvar-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The means of two samples of sizes $50$ and $40$ are $63$ and $54$, and their variances are $81$ and $36$ respectively. The variance of the combined sample of size $90$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$9$"
+      },
+      {
+        "id": "B",
+        "text": "$81$"
+      },
+      {
+        "id": "C",
+        "text": "$61$"
+      },
+      {
+        "id": "D",
+        "text": "$243$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $\\sigma^2 = \\frac{n_1\\sigma_1^2 + n_2\\sigma_2^2}{n_1 + n_2} + \\frac{n_1 n_2}{(n_1 + n_2)^2}(\\bar{x}_1 - \\bar{x}_2)^2 = \\frac{50(81) + 40(36)}{90} + \\frac{50 \\times 40}{90^2}(63 - 54)^2 = 61 + 20 = 81$."
+  },
+  {
+    "id": "cvar-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The mean and variance of $7$ observations are $7$ and $\\frac{100}{7}$ respectively. If $5$ of the observations are $2, 4, 7, 11, 10$, then the remaining $2$ observations are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3, 6$"
+      },
+      {
+        "id": "B",
+        "text": "$3, 12$"
+      },
+      {
+        "id": "C",
+        "text": "$4, 11$"
+      },
+      {
+        "id": "D",
+        "text": "$5, 10$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Let the remaining observations be $a$ and $b$. From the mean, $2+4+7+11+10+a+b = 49 \\implies a + b = 15$. From the variance, $(2-7)^2 + (4-7)^2 + (7-7)^2 + (11-7)^2 + (10-7)^2 + (7-a)^2 + (7-b)^2 = 100 \\implies (7-a)^2 + (7-b)^2 = 41$. Substituting $b = 15 - a$ yields $a^2 - 15a + 36 = 0$, giving $3$ and $12$."
+  },
+  {
+    "id": "cvar-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If the variance of a distribution is $144$ and its Coefficient of Variation is $40\\%$, then its Coefficient of S.D. and mean are respectively:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.4$ and $30$"
+      },
+      {
+        "id": "B",
+        "text": "$0.4$ and $360$"
+      },
+      {
+        "id": "C",
+        "text": "$4$ and $30$"
+      },
+      {
+        "id": "D",
+        "text": "$0.25$ and $48$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Standard deviation $\\sigma = \\sqrt{144} = 12$. Coefficient of S.D. $= \\frac{\\text{C.V.}}{100} = \\frac{40}{100} = 0.4$. Since $\\frac{\\sigma}{\\bar{x}} = 0.4$, the mean is $\\bar{x} = \\frac{12}{0.4} = 30$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "halp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is the correct order of most negative electron gain enthalpy among the halogens?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{F} > \\text{Cl} > \\text{Br} > \\text{I}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Cl} > \\text{F} > \\text{Br} > \\text{I}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Br} > \\text{Cl} > \\text{F} > \\text{I}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{I} > \\text{Br} > \\text{Cl} > \\text{F}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Chlorine has a more negative electron gain enthalpy ($-349\\text{ kJ mol}^{-1}$) than fluorine ($-333\\text{ kJ mol}^{-1}$) because fluorine's small $2p$ orbitals experience strong interelectronic repulsion, reducing attraction for the incoming electron."
+  },
+  {
+    "id": "halp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which hydrogen halide is a liquid at $293\\text{ K}$ due to strong intermolecular hydrogen bonding?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{HF}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{HCl}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{HBr}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{HI}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "$\\text{HF}$ has a boiling point of $293\\text{ K}$ and exists as a liquid at room temperature due to strong hydrogen bonding, whereas $\\text{HCl}$ ($189\\text{ K}$), $\\text{HBr}$ ($206\\text{ K}$), and $\\text{HI}$ ($238\\text{ K}$) are gases."
+  },
+  {
+    "id": "halp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the correct decreasing order of $\\text{X}-\\text{X}$ bond dissociation enthalpy for the halogens?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{F}_2 > \\text{Cl}_2 > \\text{Br}_2 > \\text{I}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Cl}_2 > \\text{F}_2 > \\text{Br}_2 > \\text{I}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Cl}_2 > \\text{Br}_2 > \\text{F}_2 > \\text{I}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Br}_2 > \\text{Cl}_2 > \\text{I}_2 > \\text{F}_2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The bond dissociation enthalpy order is $\\text{Cl}_2 > \\text{Br}_2 > \\text{F}_2 > \\text{I}_2$. $\\text{F}_2$ has a lower bond enthalpy ($158.8\\text{ kJ mol}^{-1}$) than $\\text{Cl}_2$ ($242.6\\text{ kJ mol}^{-1}$) and $\\text{Br}_2$ ($192.8\\text{ kJ mol}^{-1}$) due to relatively large electron-electron repulsion among lone pairs in the compact $\\text{F}_2$ molecule."
+  },
+  {
+    "id": "halp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement correctly describes the reaction of halogens with water?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{F}_2$ reacts with water to form $\\text{HF}$ and $\\text{HOF}$."
+      },
+      {
+        "id": "B",
+        "text": "$\\text{I}_2$ reacts spontaneously with water to liberate $\\text{O}_2$."
+      },
+      {
+        "id": "C",
+        "text": "$\\text{F}_2$ oxidises water to $\\text{O}_2$, while $\\text{Cl}_2$ and $\\text{Br}_2$ form $\\text{HX}$ and $\\text{HOX}$."
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Cl}_2$ oxidises water to $\\text{O}_2$ in the dark."
+      }
+    ],
+    "answer": "C",
+    "solution": "$\\text{F}_2$ oxidises water to oxygen ($2\\text{F}_2 + 2\\text{H}_2\\text{O} \\to 4\\text{H}^+ + 4\\text{F}^- + \\text{O}_2$), whereas $\\text{Cl}_2$ and $\\text{Br}_2$ form $\\text{HX}$ and $\\text{HOX}$. $\\text{I}_2$ does not react spontaneously with water; instead, $\\text{I}^-$ is oxidised by $\\text{O}_2$ in acidic medium."
+  },
+  {
+    "id": "halp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which pair of halogen oxides is correctly matched with its industrial or analytical application?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{ClO}_2$ for $\\text{CO}$ estimation; $\\text{I}_2\\text{O}_5$ for paper pulp bleaching"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{O}_2\\text{F}_2$ for removing $\\text{Pu}$ as $\\text{PuF}_6$ from spent nuclear fuel; $\\text{I}_2\\text{O}_5$ for $\\text{CO}$ estimation"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{OF}_2$ for removing $\\text{PuF}_6$; $\\text{BrO}_2$ for water treatment"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Cl}_2\\text{O}_7$ for $\\text{CO}$ estimation; $\\text{O}_2\\text{F}_2$ for textile bleaching"
+      }
+    ],
+    "answer": "B",
+    "solution": "$\\text{O}_2\\text{F}_2$ oxidises plutonium to $\\text{PuF}_6$ and is used to remove plutonium from spent nuclear fuel. $\\text{I}_2\\text{O}_5$ is a very good oxidising agent used in the estimation of carbon monoxide ($\\text{CO}$), while $\\text{ClO}_2$ is used for bleaching paper pulp and textiles and in water treatment."
+  },
+  {
+    "id": "halp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why is the standard reduction potential $E^\\ominus$ of $\\text{F}_2$ ($+2.87\\text{ V}$) much higher than that of $\\text{Cl}_2$ ($+1.36\\text{ V}$) despite chlorine having a more negative electron gain enthalpy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fluorine has a lower ionisation enthalpy than chlorine."
+      },
+      {
+        "id": "B",
+        "text": "Fluorine has a higher $\\text{F}-\\text{F}$ bond dissociation enthalpy and lower hydration enthalpy."
+      },
+      {
+        "id": "C",
+        "text": "Fluorine has a low $\\text{F}-\\text{F}$ bond dissociation enthalpy and a very high hydration enthalpy of $\\text{F}^-$. "
+      },
+      {
+        "id": "D",
+        "text": "Fluorine uses vacant $2d$ orbitals to stabilise the $\\text{F}^-$ ion in water."
+      }
+    ],
+    "answer": "C",
+    "solution": "In the thermodynamic cycle $\\frac{1}{2}\\text{X}_2(g) \\to \\text{X}(g) \\to \\text{X}^-(g) \\to \\text{X}^-(aq)$, fluorine's low bond dissociation enthalpy ($158.8\\text{ kJ mol}^{-1}$) and very high hydration enthalpy ($-515\\text{ kJ mol}^{-1}$) more than compensate for its slightly less negative electron gain enthalpy."
+  }
+]

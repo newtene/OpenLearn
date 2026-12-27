@@ -1,0 +1,158 @@
+[
+  {
+    "id": "vres-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A force vector of magnitude $10\\text{ N}$ makes an angle of $30^\\circ$ with the positive $X$-axis in the $X\\text{--}Y$ plane. What are its $x$ and $y$ components respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5\\sqrt{3}\\text{ N}$ and $5\\text{ N}$"
+      },
+      {
+        "id": "B",
+        "text": "$5\\text{ N}$ and $5\\sqrt{3}\\text{ N}$"
+      },
+      {
+        "id": "C",
+        "text": "$10\\text{ N}$ and $5\\text{ N}$"
+      },
+      {
+        "id": "D",
+        "text": "$5\\sqrt{2}\\text{ N}$ and $5\\sqrt{2}\\text{ N}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The $x$-component is $a_x = a \\cos \\alpha = 10 \\cos 30^\\circ = 10 \\times \\frac{\\sqrt{3}}{2} = 5\\sqrt{3}\\text{ N}$, and the $y$-component is $a_y = a \\sin \\alpha = 10 \\sin 30^\\circ = 10 \\times \\frac{1}{2} = 5\\text{ N}$."
+  },
+  {
+    "id": "vres-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the magnitude of the vector $\\vec{A} = 3\\hat{i} - 4\\hat{j} + 12\\hat{k}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$11$"
+      },
+      {
+        "id": "B",
+        "text": "$13$"
+      },
+      {
+        "id": "C",
+        "text": "$15$"
+      },
+      {
+        "id": "D",
+        "text": "$19$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using the 3D modulus formula, $|\\vec{A}| = \\sqrt{A_x^2 + A_y^2 + A_z^2} = \\sqrt{3^2 + (-4)^2 + 12^2} = \\sqrt{9 + 16 + 144} = \\sqrt{169} = 13$."
+  },
+  {
+    "id": "vres-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If a vector $\\vec{a}$ makes angles $\\alpha$, $\\beta$, and $\\gamma$ with the $X$, $Y$, and $Z$ axes respectively, what is the value of $\\sin^2\\alpha + \\sin^2\\beta + \\sin^2\\gamma$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$2$"
+      },
+      {
+        "id": "D",
+        "text": "$3$"
+      }
+    ],
+    "answer": "C",
+    "solution": "From the direction cosine identity, $\\cos^2\\alpha + \\cos^2\\beta + \\cos^2\\gamma = 1$. Substituting $\\cos^2\\theta = 1 - \\sin^2\\theta$ gives $(1 - \\sin^2\\alpha) + (1 - \\sin^2\\beta) + (1 - \\sin^2\\gamma) = 1$, which simplifies to $3 - (\\sin^2\\alpha + \\sin^2\\beta + \\sin^2\\gamma) = 1$, so $\\sin^2\\alpha + \\sin^2\\beta + \\sin^2\\gamma = 2$."
+  },
+  {
+    "id": "vres-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A particle moves from point $P(1, -2, 3)$ to point $Q(4, 2, -1)$. What is the magnitude of its displacement vector?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sqrt{29}$"
+      },
+      {
+        "id": "B",
+        "text": "$5$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{41}$"
+      },
+      {
+        "id": "D",
+        "text": "$7$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The displacement vector is $\\vec{s} = \\vec{r}_f - \\vec{r}_i = (4 - 1)\\hat{i} + (2 - (-2))\\hat{j} + (-1 - 3)\\hat{k} = 3\\hat{i} + 4\\hat{j} - 4\\hat{k}$. Its magnitude is $|\\vec{s}| = \\sqrt{3^2 + 4^2 + (-4)^2} = \\sqrt{9 + 16 + 16} = \\sqrt{41}$."
+  },
+  {
+    "id": "vres-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A force of $10\\text{ N}$ acts at $37^\\circ$ North of East, and another force of $4\\text{ N}$ acts along North. What is the magnitude of the minimum force that must be applied so that the resultant force is directed purely along East? (Use $\\cos 37^\\circ = \\frac{4}{5}$, $\\sin 37^\\circ = \\frac{3}{5}$.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4\\text{ N}$"
+      },
+      {
+        "id": "B",
+        "text": "$6\\text{ N}$"
+      },
+      {
+        "id": "C",
+        "text": "$8\\text{ N}$"
+      },
+      {
+        "id": "D",
+        "text": "$10\\text{ N}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Taking East as $+\\hat{i}$ and North as $+\\hat{j}$, the existing forces are $\\vec{F}_1 = 10\\cos 37^\\circ\\,\\hat{i} + 10\\sin 37^\\circ\\,\\hat{j} = 8\\hat{i} + 6\\hat{j}$ and $\\vec{F}_2 = 4\\hat{j}$. Their sum is $8\\hat{i} + 10\\hat{j}$. For the net resultant $8\\hat{i} + 10\\hat{j} + \\vec{F} = k\\hat{i}$ to point purely East, $\\vec{F} = (k - 8)\\hat{i} - 10\\hat{j}$. Its magnitude is minimized when $k = 8$, giving $F_{\\min} = 10\\text{ N}$."
+  },
+  {
+    "id": "vres-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A block of mass $4\\text{ kg}$ lies on a smooth plane inclined at $30^\\circ$ to the horizontal. Taking $g = 10\\text{ m/s}^2$, what is the ratio of the component of its weight perpendicular to the plane to the component along the plane?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sqrt{3} : 1$"
+      },
+      {
+        "id": "B",
+        "text": "$1 : \\sqrt{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$2 : 1$"
+      },
+      {
+        "id": "D",
+        "text": "$1 : 2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The weight is $W = mg = 4 \\times 10 = 40\\text{ N}$. The component perpendicular to the plane is $40\\cos 30^\\circ = 20\\sqrt{3}\\text{ N}$, and the component along the plane is $40\\sin 30^\\circ = 20\\text{ N}$. Their ratio is $\\frac{20\\sqrt{3}}{20} = \\sqrt{3} : 1$."
+  }
+]

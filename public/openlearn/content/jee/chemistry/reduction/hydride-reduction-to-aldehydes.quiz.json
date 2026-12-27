@@ -1,0 +1,158 @@
+[
+  {
+    "id": "hyd-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which reagent and condition converts an acyl chloride ($\\text{RCOCl}$) into an aldehyde ($\\text{RCHO}$) without over-reduction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "(i) $\\text{LiAlH}[\\text{OC}(\\text{CH}_3)_3]_3$ or $\\text{DIBAL-H}$ at $-78^\\circ\\text{C}$; (ii) $\\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{NH}_2-\\text{NH}_2$, $\\text{OH}^-/\\Delta$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CrO}_2\\text{Cl}_2$ in $\\text{CS}_2$, followed by $\\text{H}_3\\text{O}^+$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Cl}_2/h\\nu$ followed by $\\text{H}_3\\text{O}^+$ at $373\\text{ K}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Acyl chlorides are partially reduced to aldehydes by treating them with lithium tri-tert-butoxyaluminium hydride ($\\text{LiAlH}[\\text{OC}(\\text{CH}_3)_3]_3$) or $\\text{DIBAL-H}$ at $-78^\\circ\\text{C}$, followed by $\\text{H}_2\\text{O}$."
+  },
+  {
+    "id": "hyd-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What temperature is required for $\\text{DIBAL-H}$ reduction of esters and nitriles in hexane to stop cleanly at the aldehyde stage?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$300^\\circ\\text{C}$"
+      },
+      {
+        "id": "B",
+        "text": "$100^\\circ\\text{C}$"
+      },
+      {
+        "id": "C",
+        "text": "$25^\\circ\\text{C}$"
+      },
+      {
+        "id": "D",
+        "text": "$-78^\\circ\\text{C}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Both esters and nitriles are reduced to aldehydes using $\\text{DIBAL-H}$ in hexane at low temperature ($-78^\\circ\\text{C}$), followed by $\\text{H}_2\\text{O}$ hydrolysis of the intermediate."
+  },
+  {
+    "id": "hyd-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the major aldehyde formed when methyl propanoate ($\\text{CH}_3\\text{CH}_2\\text{COOCH}_3$) is treated with (i) $\\text{DIBAL-H}$ in hexane at $-78^\\circ\\text{C}$, followed by (ii) $\\text{H}_2\\text{O}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Methanal ($\\text{HCHO}$)"
+      },
+      {
+        "id": "B",
+        "text": "Ethanal ($\\text{CH}_3\\text{CHO}$)"
+      },
+      {
+        "id": "C",
+        "text": "Propanal ($\\text{CH}_3\\text{CH}_2\\text{CHO}$)"
+      },
+      {
+        "id": "D",
+        "text": "Butanal ($\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CHO}$)"
+      }
+    ],
+    "answer": "C",
+    "solution": "In an ester $\\text{RCOOR}'$, the acyl portion $\\text{R}-\\text{C}(=\\text{O})-$ is reduced to $\\text{RCHO}$. Here $\\text{R} = \\text{CH}_3\\text{CH}_2-$, so the aldehyde product is propanal ($\\text{CH}_3\\text{CH}_2\\text{CHO}$)."
+  },
+  {
+    "id": "hyd-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Treating propanenitrile ($\\text{CH}_3\\text{CH}_2\\text{C}\\equiv\\text{N}$) with (i) $\\text{DIBAL-H}$ in hexane at $-78^\\circ\\text{C}$ and then (ii) $\\text{H}_2\\text{O}$ yields:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ethanal ($\\text{CH}_3\\text{CHO}$)"
+      },
+      {
+        "id": "B",
+        "text": "Propanal ($\\text{CH}_3\\text{CH}_2\\text{CHO}$)"
+      },
+      {
+        "id": "C",
+        "text": "Propanone ($\\text{CH}_3\\text{COCH}_3$)"
+      },
+      {
+        "id": "D",
+        "text": "Propanoic acid ($\\text{CH}_3\\text{CH}_2\\text{COOH}$)"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the reduction of a nitrile $\\text{R}-\\text{C}\\equiv\\text{N}$ with $\\text{DIBAL-H}$ at $-78^\\circ\\text{C}$ followed by $\\text{H}_2\\text{O}$ hydrolysis, the $-\\text{C}\\equiv\\text{N}$ carbon becomes the $-\\text{CHO}$ carbon, yielding propanal ($\\text{CH}_3\\text{CH}_2\\text{CHO}$)."
+  },
+  {
+    "id": "hyd-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which two starting materials BOTH give benzaldehyde ($\\text{C}_6\\text{H}_5\\text{CHO}$) upon treatment with (i) $\\text{DIBAL-H}$ in hexane at $-78^\\circ\\text{C}$ followed by (ii) $\\text{H}_2\\text{O}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{C}_6\\text{H}_5\\text{CH}_2\\text{COOCH}_3$ and $\\text{C}_6\\text{H}_5\\text{CH}_2\\text{CN}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{C}_6\\text{H}_5\\text{COOCH}_3$ and $\\text{C}_6\\text{H}_5\\text{CN}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CH}_3\\text{COOC}_6\\text{H}_5$ and $\\text{C}_6\\text{H}_5\\text{CN}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{C}_6\\text{H}_5\\text{COCl}$ and $\\text{C}_6\\text{H}_5\\text{CH}_2\\text{CN}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Methyl benzoate ($\\text{C}_6\\text{H}_5\\text{COOCH}_3$) has $\\text{R} = \\text{C}_6\\text{H}_5-$, and benzonitrile ($\\text{C}_6\\text{H}_5\\text{CN}$) also has $\\text{R} = \\text{C}_6\\text{H}_5-$. Both undergo partial reduction with $\\text{DIBAL-H}$ at $-78^\\circ\\text{C}$ followed by $\\text{H}_2\\text{O}$ hydrolysis to give $\\text{C}_6\\text{H}_5\\text{CHO}$."
+  },
+  {
+    "id": "hyd-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the $\\text{DIBAL-H}$ reduction of an ester or nitrile at $-78^\\circ\\text{C}$, why is $\\text{H}_2\\text{O}$ added as a separate second step (ii)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To oxidize the alcohol back to an aldehyde"
+      },
+      {
+        "id": "B",
+        "text": "To provide a solvent for $\\text{DIBAL-H}$ during the hydride transfer"
+      },
+      {
+        "id": "C",
+        "text": "To hydrolyze the cold, stabilized intermediate and release the aldehyde"
+      },
+      {
+        "id": "D",
+        "text": "To convert the aldehyde into a carboxylic acid"
+      }
+    ],
+    "answer": "C",
+    "solution": "At $-78^\\circ\\text{C}$, $\\text{DIBAL-H}$ forms a stabilized intermediate that prevents further reduction. Adding $\\text{H}_2\\text{O}$ in step (ii) hydrolyzes this intermediate to liberate the aldehyde."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "bas-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following statements about the physical state and odour of amines is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CH}_3\\text{NH}_2$ is a gas, $\\text{C}_2\\text{H}_5\\text{NH}_2$ is a volatile liquid, and higher amines have a fishy smell."
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CH}_3\\text{NH}_2$ is a volatile liquid, $\\text{C}_2\\text{H}_5\\text{NH}_2$ is a gas, and higher amines are odourless."
+      },
+      {
+        "id": "C",
+        "text": "Both $\\text{CH}_3\\text{NH}_2$ and $\\text{C}_2\\text{H}_5\\text{NH}_2$ are solids at room temperature."
+      },
+      {
+        "id": "D",
+        "text": "Only tertiary amines have a fishy smell, while primary amines smell like bitter almonds."
+      }
+    ],
+    "answer": "A",
+    "solution": "Methylamine ($\\text{CH}_3\\text{NH}_2$) is a gas, ethylamine ($\\text{C}_2\\text{H}_5\\text{NH}_2$) is a volatile liquid, and higher amines have a characteristic fishy smell."
+  },
+  {
+    "id": "bas-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following correctly represents the order of volatility of isomeric $1^\\circ$, $2^\\circ$, and $3^\\circ$ amines?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1^\\circ \\text{ amine} > 2^\\circ \\text{ amine} > 3^\\circ \\text{ amine}$"
+      },
+      {
+        "id": "B",
+        "text": "$3^\\circ \\text{ amine} > 2^\\circ \\text{ amine} > 1^\\circ \\text{ amine}$"
+      },
+      {
+        "id": "C",
+        "text": "$2^\\circ \\text{ amine} > 1^\\circ \\text{ amine} > 3^\\circ \\text{ amine}$"
+      },
+      {
+        "id": "D",
+        "text": "$3^\\circ \\text{ amine} > 1^\\circ \\text{ amine} > 2^\\circ \\text{ amine}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Boiling point follows $1^\\circ > 2^\\circ > 3^\\circ$ due to decreasing intermolecular $\\text{H}$-bonding (absent in $3^\\circ$ amines). Volatility is the inverse of boiling point, so volatility follows $3^\\circ > 2^\\circ > 1^\\circ$."
+  },
+  {
+    "id": "bas-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following is the correct order of basicity in aqueous solution for methyl-substituted amines and ammonia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(\\text{CH}_3)_3\\text{N} > (\\text{CH}_3)_2\\text{NH} > \\text{CH}_3\\text{NH}_2 > \\text{NH}_3$"
+      },
+      {
+        "id": "B",
+        "text": "$(\\text{CH}_3)_2\\text{NH} > (\\text{CH}_3)_3\\text{N} > \\text{CH}_3\\text{NH}_2 > \\text{NH}_3$"
+      },
+      {
+        "id": "C",
+        "text": "$(\\text{CH}_3)_2\\text{NH} > \\text{CH}_3\\text{NH}_2 > (\\text{CH}_3)_3\\text{N} > \\text{NH}_3$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{CH}_3\\text{NH}_2 > (\\text{CH}_3)_2\\text{NH} > (\\text{CH}_3)_3\\text{N} > \\text{NH}_3$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In aqueous solution, the basicity order of methylamines is $(\\text{CH}_3)_2\\text{NH} > \\text{CH}_3\\text{NH}_2 > (\\text{CH}_3)_3\\text{N} > \\text{NH}_3$."
+  },
+  {
+    "id": "bas-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is the boiling point of a $3^\\circ$ amine near that of an alkane of comparable molecular weight, whereas $1^\\circ$ and $2^\\circ$ amines have higher boiling points than alkanes (though lower than alcohols)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3^\\circ$ amines have stronger $\\text{H}$-bonding than alcohols."
+      },
+      {
+        "id": "B",
+        "text": "$3^\\circ$ amines lack an $\\text{H}$-atom on nitrogen, so intermolecular $\\text{H}$-bonding is not possible."
+      },
+      {
+        "id": "C",
+        "text": "$1^\\circ$ and $2^\\circ$ amines have stronger $\\text{H}$-bonding than water."
+      },
+      {
+        "id": "D",
+        "text": "$3^\\circ$ amines have much lower molecular weight than isomeric $1^\\circ$ amines."
+      }
+    ],
+    "answer": "B",
+    "solution": "In $3^\\circ$ amines, no hydrogen atom is attached to nitrogen, so intermolecular $\\text{H}$-bonding is absent and their boiling points are near those of alkanes of comparable molecular weight. $1^\\circ$ and $2^\\circ$ amines form intermolecular $\\text{H}$-bonds, though weaker than those in water/alcohols."
+  },
+  {
+    "id": "bas-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In aqueous solution, why is a tertiary amine ($\\text{R}_3\\text{N}$) less basic than a secondary amine ($\\text{R}_2\\text{NH}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The lone pair on nitrogen in $\\text{R}_3\\text{N}$ is delocalized into an aromatic $\\pi$-orbital."
+      },
+      {
+        "id": "B",
+        "text": "$\\text{R}_3\\text{N}$ experiences steric hindrance from three bulky alkyl groups, and its protonated form $\\text{R}_3\\text{NH}^+$ forms $\\text{H}$-bonds with water at only 1 point versus 2 points for $\\text{R}_2\\text{NH}_2^+$."
+      },
+      {
+        "id": "C",
+        "text": "$\\text{R}_3\\text{NH}^+$ forms $\\text{H}$-bonds with water at 3 points, making it overly hydrated and unreactive."
+      },
+      {
+        "id": "D",
+        "text": "Alkyl groups are electron-withdrawing, which reduces the electron density on nitrogen in $\\text{R}_3\\text{N}$."
+      }
+    ],
+    "answer": "B",
+    "solution": "Tertiary amines are less basic than secondary amines in water because (1) the three bulkier alkyl groups exert steric hindrance, and (2) the protonated $3^\\circ$ amine ($\\text{R}_3\\text{NH}^+$) can form $\\text{H}$-bonds with water at only one point (less stable), whereas the protonated $2^\\circ$ amine ($\\text{R}_2\\text{NH}_2^+$) forms $\\text{H}$-bonds with water at two points (more stable)."
+  },
+  {
+    "id": "bas-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Compare the aqueous basicity of $(\\text{C}_2\\text{H}_5)_2\\text{NH}$, $(\\text{C}_2\\text{H}_5)_3\\text{N}$, $\\text{C}_2\\text{H}_5\\text{NH}_2$, and $\\text{C}_6\\text{H}_5\\text{NH}_2$ (aniline). Which sequence is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(\\text{C}_2\\text{H}_5)_2\\text{NH} > (\\text{C}_2\\text{H}_5)_3\\text{N} > \\text{C}_2\\text{H}_5\\text{NH}_2 > \\text{C}_6\\text{H}_5\\text{NH}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$(\\text{C}_2\\text{H}_5)_2\\text{NH} > \\text{C}_2\\text{H}_5\\text{NH}_2 > (\\text{C}_2\\text{H}_5)_3\\text{N} > \\text{C}_6\\text{H}_5\\text{NH}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$(\\text{C}_2\\text{H}_5)_3\\text{N} > (\\text{C}_2\\text{H}_5)_2\\text{NH} > \\text{C}_6\\text{H}_5\\text{NH}_2 > \\text{C}_2\\text{H}_5\\text{NH}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{C}_6\\text{H}_5\\text{NH}_2 > (\\text{C}_2\\text{H}_5)_2\\text{NH} > (\\text{C}_2\\text{H}_5)_3\\text{N} > \\text{C}_2\\text{H}_5\\text{NH}_2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For ethylamines in aqueous solution, the basicity order is $(\\text{C}_2\\text{H}_5)_2\\text{NH} > (\\text{C}_2\\text{H}_5)_3\\text{N} > \\text{C}_2\\text{H}_5\\text{NH}_2$. Aniline ($\\text{C}_6\\text{H}_5\\text{NH}_2$) is weaker than aliphatic amines because the nitrogen lone pair interacts with the delocalized $\\pi$-orbital of the benzene ring, making it less available for protonation."
+  }
+]

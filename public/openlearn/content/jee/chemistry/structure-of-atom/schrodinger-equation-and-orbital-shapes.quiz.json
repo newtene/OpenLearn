@@ -1,0 +1,158 @@
+[
+  {
+    "id": "sch-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In an atomic orbital diagram, what do the positive and negative signs on the lobes indicate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The sign of the electric charge in that region"
+      },
+      {
+        "id": "B",
+        "text": "The sign of the probability density $|\\psi|^2$"
+      },
+      {
+        "id": "C",
+        "text": "The sign of the wave function $\\psi$"
+      },
+      {
+        "id": "D",
+        "text": "The presence or absence of an electron"
+      }
+    ],
+    "answer": "C",
+    "solution": "The signs on orbital lobes represent the mathematical sign of the wave function $\\psi$. Probability density $|\\psi|^2$ is always positive."
+  },
+  {
+    "id": "sch-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following $d$-orbitals has a doughnut-shaped ring in the $xy$-plane and zero nodal planes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$d_{xy}$"
+      },
+      {
+        "id": "B",
+        "text": "$d_{yz}$"
+      },
+      {
+        "id": "C",
+        "text": "$d_{x^2-y^2}$"
+      },
+      {
+        "id": "D",
+        "text": "$d_{z^2}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "The $d_{z^2}$ orbital has two lobes along the $z$-axis surrounded by a doughnut-shaped torus in the $xy$-plane. Its two angular nodes are nodal cones rather than nodal planes, so it has zero nodal planes."
+  },
+  {
+    "id": "sch-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What are the numbers of angular nodes and spherical (radial) nodes in a $4p$ orbital, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$ and $2$"
+      },
+      {
+        "id": "B",
+        "text": "$2$ and $1$"
+      },
+      {
+        "id": "C",
+        "text": "$1$ and $3$"
+      },
+      {
+        "id": "D",
+        "text": "$0$ and $3$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For a $4p$ orbital, $n = 4$ and $l = 1$. Angular nodes $= l = 1$, and spherical (radial) nodes $= n - l - 1 = 4 - 1 - 1 = 2$."
+  },
+  {
+    "id": "sch-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For a hydrogen-like $2s$ orbital with radial factor $(2 - Zr)$ where $r$ is in atomic units ($\\text{au}$), what is the radius of the radial nodal surface for a $\\text{He}^+$ ion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.5\\text{ au}$"
+      },
+      {
+        "id": "B",
+        "text": "$1\\text{ au}$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\text{ au}$"
+      },
+      {
+        "id": "D",
+        "text": "$4\\text{ au}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At a radial node, $2 - Zr = 0$. For $\\text{He}^+$, $Z = 2$, so $2 - 2r = 0 \\implies r = 1\\text{ au}$."
+  },
+  {
+    "id": "sch-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If the radial wave function of an orbital decays as $\\psi \\propto e^{-r/a_0}$, what is the ratio of the probability density at $r = 0$ to the probability density at $r = a_0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$e$"
+      },
+      {
+        "id": "B",
+        "text": "$e^{-2}$"
+      },
+      {
+        "id": "C",
+        "text": "$e^2$"
+      },
+      {
+        "id": "D",
+        "text": "$1$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Probability density is $P = |\\psi|^2 \\propto (e^{-r/a_0})^2 = e^{-2r/a_0}$. Thus, $$\\frac{|\\psi|^2_{r=0}}{|\\psi|^2_{r=a_0}} = \\frac{e^0}{e^{-2}} = e^2$$."
+  },
+  {
+    "id": "sch-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a $\\text{Li}^{2+}$ ion ($Z = 3$), let $s_1$ be a spherically symmetrical state with one radial node. What is the energy of state $s_1$ in units of the hydrogen atom ground-state energy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.75$"
+      },
+      {
+        "id": "B",
+        "text": "$1.50$"
+      },
+      {
+        "id": "C",
+        "text": "$2.25$"
+      },
+      {
+        "id": "D",
+        "text": "$4.50$"
+      }
+    ],
+    "answer": "C",
+    "solution": "A spherically symmetrical state is an $s$-orbital ($l = 0$). One radial node gives $n - 0 - 1 = 1 \\implies n = 2$ (the $2s$ state). For $\\text{Li}^{2+}$ ($Z = 3$), the energy ratio is $$\\frac{E_{s_1}}{(E_{\\text{H}})_{n=1}} = \\frac{-13.6 \\times 3^2 / 2^2}{-13.6 \\times 1^2 / 1^2} = \\frac{9}{4} = 2.25$$."
+  }
+]

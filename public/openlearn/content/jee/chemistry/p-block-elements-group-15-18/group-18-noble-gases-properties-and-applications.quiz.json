@@ -1,0 +1,158 @@
+[
+  {
+    "id": "nobp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which noble gas is the major constituent of the approximately $1\\%$ noble gas volume in dry air?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Helium ($\\text{He}$)"
+      },
+      {
+        "id": "B",
+        "text": "Neon ($\\text{Ne}$)"
+      },
+      {
+        "id": "C",
+        "text": "Argon ($\\text{Ar}$)"
+      },
+      {
+        "id": "D",
+        "text": "Xenon ($\\text{Xe}$)"
+      }
+    ],
+    "answer": "C",
+    "solution": "Dry air contains about $1\\%$ noble gases by volume, of which argon ($\\text{Ar}$, $0.934\\%$ by volume) is the major constituent."
+  },
+  {
+    "id": "nobp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the main commercial source of helium ($\\text{He}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fractional distillation of liquid air"
+      },
+      {
+        "id": "B",
+        "text": "Natural gas"
+      },
+      {
+        "id": "C",
+        "text": "Electrolysis of brine"
+      },
+      {
+        "id": "D",
+        "text": "Thermal decomposition of limestone"
+      }
+    ],
+    "answer": "B",
+    "solution": "Although helium occurs in trace amounts in air and in radioactive minerals (pitchblende, monazite, cleveite), the main commercial source of helium is natural gas."
+  },
+  {
+    "id": "nobp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is helium preferred over dinitrogen ($\\text{N}_2$) as a diluent for oxygen in modern deep-sea diving apparatus?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Helium has a higher density than $\\text{N}_2$, stabilising the tank"
+      },
+      {
+        "id": "B",
+        "text": "Helium reacts with $\\text{O}_2$ at high pressure to supply extra energy"
+      },
+      {
+        "id": "C",
+        "text": "Helium has very low solubility in blood, reducing the risk of painful degassing bubbles (bends)"
+      },
+      {
+        "id": "D",
+        "text": "Helium has a higher boiling point than $\\text{N}_2$, keeping the diver warm"
+      }
+    ],
+    "answer": "C",
+    "solution": "$\\text{N}_2$ is quite soluble in blood under pressure, so a sudden pressure drop causes degassing and $\\text{N}_2$ bubbles in blood (bends). Helium is only slightly soluble in blood, reducing this risk."
+  },
+  {
+    "id": "nobp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following is the correct order of melting point, boiling point, and density for Group 18 elements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{He} > \\text{Ne} > \\text{Ar} > \\text{Kr} > \\text{Xe} > \\text{Rn}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{He} < \\text{Ne} < \\text{Ar} < \\text{Kr} < \\text{Xe} < \\text{Rn}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Ne} < \\text{He} < \\text{Ar} < \\text{Kr} < \\text{Xe} < \\text{Rn}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{He} < \\text{Ar} < \\text{Ne} < \\text{Kr} < \\text{Xe} < \\text{Rn}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Down Group 18, atomic size and molar mass increase, strengthening weak dispersion forces and increasing density, melting point, and boiling point in the order $\\text{He} < \\text{Ne} < \\text{Ar} < \\text{Kr} < \\text{Xe} < \\text{Rn}$."
+  },
+  {
+    "id": "nobp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When liquid helium transitions from $\\text{He-I}$ to $\\text{He-II}$ at the $\\lambda$-point, which set of changes occurs abruptly?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Specific heat drops to zero; thermal conductivity decreases by $10^6$; it freezes into a solid"
+      },
+      {
+        "id": "B",
+        "text": "Specific heat changes by a factor of $10$; thermal conductivity increases by $10^6$ ($800$ times faster than $\\text{Cu}$); it shows zero resistance and climbs vessel walls"
+      },
+      {
+        "id": "C",
+        "text": "Specific heat doubles; it becomes diatomic; it reacts with glass"
+      },
+      {
+        "id": "D",
+        "text": "Thermal conductivity matches copper; viscosity increases by $10^6$; boiling point rises to $27.1\\text{ K}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At the $\\lambda$-point transition from $\\text{He-I}$ to $\\text{He-II}$, specific heat changes by a factor of $10$, thermal conductivity increases by $10^6$ ($800$ times faster than $\\text{Cu}$), and $\\text{He-II}$ shows zero resistance and flows up the sides of the vessel."
+  },
+  {
+    "id": "nobp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the nuclear reactions producing radon and synthetic oganesson ($\\text{Og}$, $Z = 118$), which pair of equations is correctly balanced?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$^{226}_{88}\\text{Ra} \\longrightarrow {}^{222}_{86}\\text{Rn} + {}^{4}_{2}\\text{He}$ and $^{249}_{98}\\text{Cf} + {}^{48}_{20}\\text{Ca} \\longrightarrow {}^{294}_{118}\\text{Og} + 3n$"
+      },
+      {
+        "id": "B",
+        "text": "$^{226}_{88}\\text{Ra} \\longrightarrow {}^{224}_{86}\\text{Rn} + {}^{2}_{2}\\text{He}$ and $^{249}_{98}\\text{Cf} + {}^{48}_{20}\\text{Ca} \\longrightarrow {}^{296}_{118}\\text{Og} + n$"
+      },
+      {
+        "id": "C",
+        "text": "$^{226}_{88}\\text{Ra} \\longrightarrow {}^{222}_{86}\\text{Rn} + {}^{4}_{2}\\text{He}$ and $^{249}_{98}\\text{Cf} + {}^{48}_{20}\\text{Ca} \\longrightarrow {}^{295}_{118}\\text{Og} + 2n$"
+      },
+      {
+        "id": "D",
+        "text": "$^{226}_{88}\\text{Ra} \\longrightarrow {}^{222}_{84}\\text{Rn} + {}^{4}_{4}\\text{He}$ and $^{249}_{98}\\text{Cf} + {}^{48}_{20}\\text{Ca} \\longrightarrow {}^{294}_{118}\\text{Og} + 3p$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For radon: $226 = 222 + 4$ and $88 = 86 + 2$. For oganesson: $249 + 48 = 297 = 294 + 3(1)$ and $98 + 20 = 118 + 3(0)$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "srl-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the Cartesian sign convention for spherical refracting surfaces and thin lenses, which direction is taken as positive along the principal axis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Always from left to right regardless of where the object is placed"
+      },
+      {
+        "id": "B",
+        "text": "In the direction of the incident light rays"
+      },
+      {
+        "id": "C",
+        "text": "Opposite to the direction of the incident light rays"
+      },
+      {
+        "id": "D",
+        "text": "Toward the centre of curvature of the first surface"
+      }
+    ],
+    "answer": "B",
+    "solution": "According to the Cartesian sign convention, the origin is at the pole $P$ (or optical centre $O$), and distances measured in the direction of the incident rays are taken as positive."
+  },
+  {
+    "id": "srl-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A real object is placed between the first focus $F_1$ and the optical centre $O$ of a convex lens. What is the nature of the image formed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Real, inverted, and enlarged"
+      },
+      {
+        "id": "B",
+        "text": "Real, erect, and diminished"
+      },
+      {
+        "id": "C",
+        "text": "Virtual, erect, and enlarged"
+      },
+      {
+        "id": "D",
+        "text": "Virtual, inverted, and diminished"
+      }
+    ],
+    "answer": "C",
+    "solution": "When a real object lies between $F_1$ and the optical centre $O$ of a convex lens, the refracted rays diverge and appear to meet on the same side as the object, forming a virtual, erect, and enlarged image ($m > +1$)."
+  },
+  {
+    "id": "srl-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A small fish is inside a thin spherical water bowl ($\\mu = 4/3$) of radius $10\\text{ cm}$, at a distance of $4\\text{ cm}$ from the centre. When viewed from the closer side $E$, how far from $E$ does the fish appear to be?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4.5\\text{ cm}$"
+      },
+      {
+        "id": "B",
+        "text": "$5.3\\text{ cm}$"
+      },
+      {
+        "id": "C",
+        "text": "$6.0\\text{ cm}$"
+      },
+      {
+        "id": "D",
+        "text": "$16.15\\text{ cm}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $\\frac{\\mu_2}{v} - \\frac{\\mu_1}{u} = \\frac{\\mu_2 - \\mu_1}{R}$ with $\\mu_1 = 4/3$, $\\mu_2 = 1$, $u = -(10 - 4) = -6\\text{ cm}$, and $R = -10\\text{ cm}$: $$\\frac{1}{v} - \\frac{4/3}{-6} = \\frac{1 - 4/3}{-10} \\implies \\frac{1}{v} = \\frac{1}{30} - \\frac{2}{9} = -\\frac{17}{90}$$ Thus $v = -90/17 \\approx -5.3\\text{ cm}$, so the fish appears $5.3\\text{ cm}$ from $E$."
+  },
+  {
+    "id": "srl-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A thin lens has a focal length of $10\\text{ cm}$ in air. The medium on one side of the lens is replaced by a medium of refractive index $\\mu = 2$, and the lens surface in contact with this medium has a radius of curvature of $20\\text{ cm}$. What is the new focal length?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10\\text{ cm}$"
+      },
+      {
+        "id": "B",
+        "text": "$20\\text{ cm}$"
+      },
+      {
+        "id": "C",
+        "text": "$30\\text{ cm}$"
+      },
+      {
+        "id": "D",
+        "text": "$40\\text{ cm}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "For parallel rays ($u = -\\infty$) from air ($\\mu_1 = 1$) into medium $\\mu_3 = 2$, adding the two single-surface refraction equations gives: $$\\frac{2}{v} = (\\mu_L - 1)\\left(\\frac{1}{R_1} - \\frac{1}{-20}\\right) - \\frac{1}{20} = \\frac{1}{10} - \\frac{1}{20} = \\frac{1}{20}$$ Hence $v = 40\\text{ cm}$, so the new focal length is $40\\text{ cm}$."
+  },
+  {
+    "id": "srl-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An extended object is placed $30\\text{ cm}$ in front of a converging lens of focal length $20\\text{ cm}$. If the object is moved $1\\text{ mm}$ closer to the lens along the principal axis, what is the approximate change in lateral magnification $dm$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$+0.02$"
+      },
+      {
+        "id": "B",
+        "text": "$-0.02$"
+      },
+      {
+        "id": "C",
+        "text": "$-0.20$"
+      },
+      {
+        "id": "D",
+        "text": "$+0.20$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $m = \\frac{f}{f+u}$, differentiating gives $dm = -\\frac{f}{(f+u)^2}\\,du$. Here $f = +20\\text{ cm}$, $u = -30\\text{ cm}$, and moving $1\\text{ mm}$ closer means $du = +0.1\\text{ cm}$: $$dm = -\\frac{20}{(20 - 30)^2}(0.1) = -\\frac{20}{100}(0.1) = -0.02$$"
+  },
+  {
+    "id": "srl-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the $\\frac{1}{v}$ vs. $\\frac{1}{u}$ graph for real images formed by a convex lens, a line drawn at $45^\\circ$ from the origin intersects the plotted line at point $C$. What are the coordinates of $C$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\left(\\frac{1}{f}, \\frac{1}{f}\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\left(2f, 2f\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\left(\\frac{1}{2f}, \\frac{1}{2f}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\left(\\frac{1}{4f}, \\frac{1}{4f}\\right)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For real images, $\\frac{1}{v} = -\\frac{1}{u} + \\frac{1}{f}$ (with $u$ as magnitude). Along the $45^\\circ$ line from the origin, $\\frac{1}{v} = \\frac{1}{u}$, so $\\frac{2}{u} = \\frac{1}{f} \\implies \\frac{1}{u} = \\frac{1}{v} = \\frac{1}{2f}$. Thus $C$ has coordinates $\\left(\\frac{1}{2f}, \\frac{1}{2f}\\right)$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "rnp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Rain is falling vertically at $8\\text{ m/s}$ and a man walks horizontally at $6\\text{ m/s}$. What is the speed of the rain as observed by the man?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\text{ m/s}$"
+      },
+      {
+        "id": "B",
+        "text": "$10\\text{ m/s}$"
+      },
+      {
+        "id": "C",
+        "text": "$14\\text{ m/s}$"
+      },
+      {
+        "id": "D",
+        "text": "$4\\sqrt{7}\\text{ m/s}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Because the rain falls vertically ($v_R = 8\\text{ m/s}$) and the man moves horizontally ($v_m = 6\\text{ m/s}$), the vectors are perpendicular. Thus $v_{Rm} = \\sqrt{v_R^2 + v_m^2} = \\sqrt{8^2 + 6^2} = \\sqrt{64 + 36} = 10\\text{ m/s}$."
+  },
+  {
+    "id": "rnp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Three particles $A$, $B$, and $C$ are at the vertices of an equilateral triangle of side $a$ and move with constant speed $v$, with $A$ heading toward $B$, $B$ toward $C$, and $C$ toward $A$. What is the velocity of approach between $B$ and $C$ along line $BC$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{v}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$v$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3v}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$2v$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Particle $B$ moves along $BC$ with speed $v$, while particle $C$ moves along $CA$ at $60^\\circ$ to $CB$, contributing $v\\cos 60^\\circ = \\frac{v}{2}$ toward $B$. Hence $v_{\\text{app}} = v + \\frac{v}{2} = \\frac{3v}{2}$."
+  },
+  {
+    "id": "rnp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A man moving horizontally at $5\\text{ m/s}$ observes rain falling vertically at $10\\text{ m/s}$. What are the true speed and direction (angle with the vertical) of the rain with respect to the ground?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5\\sqrt{5}\\text{ m/s}$ at $\\tan^{-1}(1/2)$ with the vertical"
+      },
+      {
+        "id": "B",
+        "text": "$5\\sqrt{3}\\text{ m/s}$ at $\\tan^{-1}(1/2)$ with the vertical"
+      },
+      {
+        "id": "C",
+        "text": "$5\\sqrt{5}\\text{ m/s}$ at $\\tan^{-1}(2)$ with the vertical"
+      },
+      {
+        "id": "D",
+        "text": "$15\\text{ m/s}$ at $30^\\circ$ with the vertical"
+      }
+    ],
+    "answer": "A",
+    "solution": "Since $\\vec{v}_R = \\vec{v}_{Rm} + \\vec{v}_m$ and $\\vec{v}_{Rm} \\perp \\vec{v}_m$, we get $v_R = \\sqrt{10^2 + 5^2} = \\sqrt{125} = 5\\sqrt{5}\\text{ m/s}$. The angle with the vertical satisfies $\\tan\\theta = \\frac{5}{10} = \\frac{1}{2}$, so $\\theta = \\tan^{-1}(1/2)$."
+  },
+  {
+    "id": "rnp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "At $t = 0$, particle $A$ is at $(0, 3\\text{ m})$ moving along the $+y$-axis at $4\\text{ m/s}$, and particle $B$ is at $(4\\text{ m}, 0)$ moving along the $+x$-axis at $3\\text{ m/s}$. What is their velocity of separation at $t = 1\\text{ s}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4.8\\text{ m/s}$"
+      },
+      {
+        "id": "B",
+        "text": "$5\\text{ m/s}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{7}{\\sqrt{2}}\\text{ m/s}$"
+      },
+      {
+        "id": "D",
+        "text": "$7\\text{ m/s}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "At $t = 1\\text{ s}$, $A$ is at $(0, 7\\text{ m})$ and $B$ is at $(7\\text{ m}, 0)$, so line $AB$ makes an angle $\\theta = 45^\\circ$ with the $x$-axis. Resolving both velocities outward along $AB$ gives $v_{\\text{sep}} = 3\\cos 45^\\circ + 4\\sin 45^\\circ = \\frac{3}{\\sqrt{2}} + \\frac{4}{\\sqrt{2}} = \\frac{7}{\\sqrt{2}}\\text{ m/s}$."
+  },
+  {
+    "id": "rnp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A standing man observes rain falling at $20\\text{ m/s}$ at an angle of $30^\\circ$ with the vertical. When he walks at speed $v_1$ in the horizontal direction of the rain's horizontal component, rain appears vertical; when he increases his speed to $v_2$ in the same direction, rain again appears at $30^\\circ$ with the vertical. What is $v_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10\\text{ m/s}$"
+      },
+      {
+        "id": "B",
+        "text": "$10\\sqrt{3}\\text{ m/s}$"
+      },
+      {
+        "id": "C",
+        "text": "$20\\text{ m/s}$"
+      },
+      {
+        "id": "D",
+        "text": "$30\\text{ m/s}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The true rain velocity has horizontal component $20\\sin 30^\\circ = 10\\text{ m/s}$ and vertical component $20\\cos 30^\\circ = 10\\sqrt{3}\\text{ m/s}$. For vertical apparent fall, $v_1 = 10\\text{ m/s}$. When he moves at $v_2 > 10\\text{ m/s}$, the apparent horizontal component is $v_2 - 10$, so $\\tan 30^\\circ = \\frac{v_2 - 10}{10\\sqrt{3}}$, giving $v_2 - 10 = 10$, or $v_2 = 20\\text{ m/s}$."
+  },
+  {
+    "id": "rnp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Three particles at the corners of an equilateral triangle of side $a$ chase each other cyclically at constant speed $v$. Using the centroid symmetry method, what is the component of each particle's velocity along the line joining it to the centroid $O$, and what is the meeting time?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{v\\sqrt{3}}{2}$ and $\\frac{2a}{3v}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{v}{2}$ and $\\frac{2a}{\\sqrt{3}v}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{v\\sqrt{3}}{2}$ and $\\frac{a}{3v}$"
+      },
+      {
+        "id": "D",
+        "text": "$v$ and $\\frac{a}{\\sqrt{3}v}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "At every instant, each particle's velocity makes $30^\\circ$ with the line toward the centroid $O$, so its radial inward component is $v\\cos 30^\\circ = \\frac{v\\sqrt{3}}{2}$. Since the initial distance from each vertex to $O$ is $\\frac{a}{\\sqrt{3}}$, the meeting time is $t = \\frac{a/\\sqrt{3}}{v\\sqrt{3}/2} = \\frac{2a}{3v}$."
+  }
+]

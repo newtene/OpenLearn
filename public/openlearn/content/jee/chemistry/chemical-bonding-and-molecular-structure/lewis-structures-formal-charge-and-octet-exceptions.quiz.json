@@ -1,0 +1,158 @@
+[
+  {
+    "id": "lew-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to Lewis, which electrons of an atom participate in chemical combination and are represented as dots in Lewis symbols?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Protected inner-shell electrons only"
+      },
+      {
+        "id": "B",
+        "text": "Outermost shell (valence) electrons"
+      },
+      {
+        "id": "C",
+        "text": "All electrons in the atom"
+      },
+      {
+        "id": "D",
+        "text": "Only $d$-orbital electrons"
+      }
+    ],
+    "answer": "B",
+    "solution": "According to Lewis, only the outermost shell electrons called valence electrons take part in chemical combination, while inner-shell electrons remain well protected and generally uninvolved."
+  },
+  {
+    "id": "lew-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following sets contains ONLY hypovalent (incomplete octet) molecules?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{BeCl}_2$, $\\text{BCl}_3$, $\\text{Ga(CH}_3)_3$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{BF}_3$, $\\text{PCl}_5$, $\\text{SF}_6$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{HgCl}_2$, $\\text{IF}_7$, $\\text{AlCl}_3$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{CH}_4$, $\\text{NH}_3$, $\\text{H}_2\\text{O}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In $\\text{BeCl}_2$ ($4\\text{ e}^-$), $\\text{BCl}_3$ ($6\\text{ e}^-$), and $\\text{Ga(CH}_3)_3$ ($6\\text{ e}^-$), the central atom has fewer than $8$ valence electrons. $\\text{PCl}_5$, $\\text{SF}_6$, and $\\text{IF}_7$ are hypervalent."
+  },
+  {
+    "id": "lew-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the Lewis structure of carbon monoxide ($:\\text{C}\\equiv\\text{O}:$), what are the formal charges on carbon and oxygen, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$ and $0$"
+      },
+      {
+        "id": "B",
+        "text": "$+1$ and $-1$"
+      },
+      {
+        "id": "C",
+        "text": "$-1$ and $+1$"
+      },
+      {
+        "id": "D",
+        "text": "$-2$ and $+2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using $Q_F = N_A - N_{L.P.} - \\frac{1}{2} N_{B.P.}$: for carbon, $Q_F(\\text{C}) = 4 - 2 - \\frac{1}{2}(6) = -1$; for oxygen, $Q_F(\\text{O}) = 6 - 2 - \\frac{1}{2}(6) = +1$."
+  },
+  {
+    "id": "lew-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following cations has a pseudo inert gas configuration ($18$ electrons in its outermost orbit)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Na}^+$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Mg}^{2+}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Ga}^{3+}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Al}^{3+}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Neutral $\\text{Ga}$ has configuration $1s^2 2s^2 2p^6 3s^2 3p^6 3d^{10} 4s^2 4p^1$. Removing $3$ electrons gives $\\text{Ga}^{3+}$ with $3s^2 3p^6 3d^{10}$ ($18$ electrons in the outermost $n=3$ shell). $\\text{Na}^+$, $\\text{Mg}^{2+}$, and $\\text{Al}^{3+}$ have $8$ outer electrons."
+  },
+  {
+    "id": "lew-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly contrasts the odd-electron radicals $\\text{CH}_3^\\bullet$ and $\\text{CF}_3^\\bullet$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both are $sp^2$ hybridised and planar with a $120^\\circ$ bond angle."
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CH}_3^\\bullet$ is $sp^2$ planar ($120^\\circ$) with the free electron in a $p$-orbital, whereas $\\text{CF}_3^\\bullet$ is $sp^3$ pyramidal ($109^\\circ 28'$) with the free electron in an $sp^3$ orbital."
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CH}_3^\\bullet$ is $sp^3$ pyramidal, whereas $\\text{CF}_3^\\bullet$ is $sp^2$ planar."
+      },
+      {
+        "id": "D",
+        "text": "Neither radical can undergo dimerisation."
+      }
+    ],
+    "answer": "B",
+    "solution": "In $\\text{CH}_3^\\bullet$, carbon is $sp^2$ hybridised (planar, $120^\\circ$) with the unpaired electron in an unhybridised $p$-orbital, and it dimerises to $\\text{C}_2\\text{H}_6$. In $\\text{CF}_3^\\bullet$, highly electronegative fluorine increases the $p$-character in the $\\text{C}-\\text{F}$ orbitals, resulting in $sp^3$ hybridisation (pyramidal, $109^\\circ 28'$) with the free electron in an $sp^3$ hybrid orbital."
+  },
+  {
+    "id": "lew-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Consider the odd-electron oxides $\\text{NO}_2$, $\\text{ClO}_2$, and $\\text{ClO}_3$. Which of the following statements is INCORRECT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cooling paramagnetic brown $\\text{NO}_2$ gas to $-11^\\circ\\text{C}$ gives diamagnetic white solid $\\text{N}_2\\text{O}_4$."
+      },
+      {
+        "id": "B",
+        "text": "$\\text{ClO}_3$ has $sp^3$ hybridisation (pyramidal, $119^\\circ$) and readily dimerises to $\\text{Cl}_2\\text{O}_6$."
+      },
+      {
+        "id": "C",
+        "text": "$\\text{ClO}_2$ has a bond angle of $117^\\circ$ and readily dimerises to $\\text{Cl}_2\\text{O}_4$ at room temperature."
+      },
+      {
+        "id": "D",
+        "text": "In $\\text{ClO}_2$, the unpaired electron is delocalised, preventing dimerisation."
+      }
+    ],
+    "answer": "C",
+    "solution": "In $\\text{ClO}_2$ (approx. $sp^2$, bond angle $117^\\circ$), the unpaired electron is delocalised, so $\\text{ClO}_2$ does NOT form a dimer. All other statements are true."
+  }
+]

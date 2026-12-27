@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pob-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A Post Office Box operates on the principle of which electrical network?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Potentiometer"
+      },
+      {
+        "id": "B",
+        "text": "Wheatstone bridge"
+      },
+      {
+        "id": "C",
+        "text": "Half-deflection circuit"
+      },
+      {
+        "id": "D",
+        "text": "Half-wave rectifier"
+      }
+    ],
+    "answer": "B",
+    "solution": "A Post Office Box is a practical version of a Wheatstone bridge with ratio arms $P$ and $Q$, rheostat arm $R$, and unknown resistance $S$."
+  },
+  {
+    "id": "pob-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a Post Office Box, the ratio arms are set to $P = 100\\ \\Omega$ and $Q = 1000\\ \\Omega$. If null deflection is obtained at $R = 85\\ \\Omega$, what is the unknown resistance $S$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$850\\ \\Omega$"
+      },
+      {
+        "id": "B",
+        "text": "$85\\ \\Omega$"
+      },
+      {
+        "id": "C",
+        "text": "$8.5\\ \\Omega$"
+      },
+      {
+        "id": "D",
+        "text": "$0.85\\ \\Omega$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using the balance formula $S = \\left(\\frac{P}{Q}\\right) R$, we get:\n\n$$S = \\left(\\frac{100}{1000}\\right) \\times 85\\ \\Omega = 0.1 \\times 85\\ \\Omega = 8.5\\ \\Omega$$"
+  },
+  {
+    "id": "pob-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "With $P = 100\\ \\Omega$ and $Q = 100\\ \\Omega$ in a Post Office Box, the galvanometer deflects in one direction for $R = 23\\ \\Omega$ and in the opposite direction for $R = 24\\ \\Omega$. What does this imply?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The unknown resistance $S$ is exactly $23.5\\ \\Omega$."
+      },
+      {
+        "id": "B",
+        "text": "The unknown resistance $S$ lies between $23\\ \\Omega$ and $24\\ \\Omega$."
+      },
+      {
+        "id": "C",
+        "text": "The galvanometer is faulty and needs recalibration."
+      },
+      {
+        "id": "D",
+        "text": "The ratio $P/Q$ must be increased to $10:1$ to measure $S$."
+      }
+    ],
+    "answer": "B",
+    "solution": "When $P = Q = 100\\ \\Omega$, $S = R$ at balance. Opposite galvanometer deflections at $R = R_0$ and $R = R_0 + 1$ imply that the unknown resistance $S$ lies strictly between $R_0$ and $R_0 + 1$, so $23\\ \\Omega < S < 24\\ \\Omega$."
+  },
+  {
+    "id": "pob-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following is NOT a major source of error in the Post Office Box experiment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Resistance of connecting wires"
+      },
+      {
+        "id": "B",
+        "text": "Unclean resistance plugs"
+      },
+      {
+        "id": "C",
+        "text": "Change in resistance due to Joule heating"
+      },
+      {
+        "id": "D",
+        "text": "Non-uniformity of a 1-meter constantan wire"
+      }
+    ],
+    "answer": "D",
+    "solution": "Non-uniformity of a 1-meter constantan wire is a source of error in the Meter Bridge experiment, not the Post Office Box. The Post Office Box's major errors come from connecting wires, unclean resistance plugs, Joule heating, and insensitivity of the Wheatstone bridge."
+  },
+  {
+    "id": "pob-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a Post Office Box experiment, opposite galvanometer deflections are first found between $R = 3\\ \\Omega$ and $R = 4\\ \\Omega$ when $P = 100\\ \\Omega, Q = 100\\ \\Omega$. Next, $P/Q$ is changed to $1:10$ and then $1:100$. At $P/Q = 1:100$, opposite deflections occur at $R = 327\\ \\Omega$ and $R = 328\\ \\Omega$. Which range correctly bounds $S$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3.27\\ \\Omega < S < 3.28\\ \\Omega$"
+      },
+      {
+        "id": "B",
+        "text": "$32.7\\ \\Omega < S < 32.8\\ \\Omega$"
+      },
+      {
+        "id": "C",
+        "text": "$0.327\\ \\Omega < S < 0.328\\ \\Omega$"
+      },
+      {
+        "id": "D",
+        "text": "$327\\ \\Omega < S < 328\\ \\Omega$"
+      }
+    ],
+    "answer": "A",
+    "solution": "At the ratio $\\frac{P}{Q} = \\frac{1}{100}$, the balance formula is $S = 0.01 R$. Since opposite deflections occur at $R = 327\\ \\Omega$ and $R = 328\\ \\Omega$, we get:\n\n$$0.01 \\times 327\\ \\Omega < S < 0.01 \\times 328\\ \\Omega \\implies 3.27\\ \\Omega < S < 3.28\\ \\Omega$$"
+  },
+  {
+    "id": "pob-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For maximum sensitivity of the Wheatstone bridge in a Post Office Box experiment, how should the resistance in arm $P$ be chosen relative to the unknown resistance $S$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The resistance in arm $P$ should be at least $100$ times larger than $S$."
+      },
+      {
+        "id": "B",
+        "text": "The resistance in arm $P$ should be close to the value of $S$."
+      },
+      {
+        "id": "C",
+        "text": "The resistance in arm $P$ should be as close to $0\\ \\Omega$ as possible."
+      },
+      {
+        "id": "D",
+        "text": "Sensitivity depends only on $Q$ and is independent of $P$."
+      }
+    ],
+    "answer": "B",
+    "solution": "To achieve maximum sensitivity in the Post Office Box (Wheatstone bridge), the resistance in arm $P$ should be close to the value of the unknown resistance $S$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ega-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following elements has the highest electron affinity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fluorine ($\\text{F}$)"
+      },
+      {
+        "id": "B",
+        "text": "Chlorine ($\\text{Cl}$)"
+      },
+      {
+        "id": "C",
+        "text": "Sulphur ($\\text{S}$)"
+      },
+      {
+        "id": "D",
+        "text": "Oxygen ($\\text{O}$)"
+      }
+    ],
+    "answer": "B",
+    "solution": "Chlorine ($\\text{Cl}$) has the highest electron affinity ($+3.617\\text{ eV/atom}$). Although $\\text{F}$ is smaller, its high electron density in the compact $2p$ shell causes stronger inter-electronic repulsion against the incoming electron than in $\\text{Cl}$'s larger $3p$ shell."
+  },
+  {
+    "id": "ega-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following elements has the lowest electron affinity among $\\text{C}$, $\\text{O}$, $\\text{F}$, and $\\text{Ne}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carbon ($\\text{C}$)"
+      },
+      {
+        "id": "B",
+        "text": "Oxygen ($\\text{O}$)"
+      },
+      {
+        "id": "C",
+        "text": "Fluorine ($\\text{F}$)"
+      },
+      {
+        "id": "D",
+        "text": "Neon ($\\text{Ne}$)"
+      }
+    ],
+    "answer": "D",
+    "solution": "Neon ($\\text{Ne}$) is a noble gas with completely filled $2s^2 2p^6$ orbitals, so its electron affinity is zero/endothermic ($-1.2\\text{ eV/atom}$), making it the lowest in the group."
+  },
+  {
+    "id": "ega-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For the process $X^-(g) + e^- \\rightarrow X^{2-}(g)$, the second electron gain enthalpy $\\Delta_{\\text{eg2}} H$ is always positive because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The anion $X^-$ has a half-filled valence shell"
+      },
+      {
+        "id": "B",
+        "text": "The effective nuclear charge of $X^-$ is greater than that of $X$"
+      },
+      {
+        "id": "C",
+        "text": "The incoming electron experiences electrostatic repulsion from the negative charge on $X^-$"
+      },
+      {
+        "id": "D",
+        "text": "The anion $X^-$ has a smaller radius than the neutral atom $X$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Adding a second electron to an already negatively charged anion $X^-$ requires energy to overcome the electrostatic repulsion between the negative charge on $X^-$ and the incoming electron, making $\\Delta_{\\text{eg2}} H$ positive (endothermic)."
+  },
+  {
+    "id": "ega-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following correctly relates the magnitude of the first electron gain enthalpy of a neutral atom $A$ to the ionisation enthalpy of its anion $A^-$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$|\\Delta_{\\text{eg}} H(A)| = |\\Delta_{\\text{IE}} H(A^-)|$"
+      },
+      {
+        "id": "B",
+        "text": "$|\\Delta_{\\text{eg}} H(A)| = 2|\\Delta_{\\text{IE}} H(A^-)|$"
+      },
+      {
+        "id": "C",
+        "text": "$|\\Delta_{\\text{eg}} H(A)| = |\\Delta_{\\text{IE}} H(A)|$"
+      },
+      {
+        "id": "D",
+        "text": "$|\\Delta_{\\text{eg}} H(A)| = \\frac{1}{2}|\\Delta_{\\text{IE}} H(A^-)|$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Adding an electron to $A(g)$ to form $A^-(g)$ is the exact reverse of removing an electron from $A^-(g)$ to form $A(g)$, so $|\\Delta_{\\text{eg}} H(A)| = |\\Delta_{\\text{IE}} H(A^-)|$."
+  },
+  {
+    "id": "ega-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following represents the correct increasing order of electron affinity for the 2nd-period elements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Ne} < \\text{Be} < \\text{B} < \\text{N} < \\text{Li} < \\text{C} < \\text{O} < \\text{F}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Ne} < \\text{Be} < \\text{N} < \\text{B} < \\text{Li} < \\text{C} < \\text{O} < \\text{F}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Be} < \\text{Ne} < \\text{N} < \\text{B} < \\text{Li} < \\text{C} < \\text{O} < \\text{F}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Ne} < \\text{N} < \\text{Be} < \\text{B} < \\text{Li} < \\text{C} < \\text{O} < \\text{F}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the 2nd period, $\\text{Ne}$ has zero/negative $EA$ (fully filled $p^6$), $\\text{Be}$ has nearly zero $EA$ (fully filled $2s^2$), and $\\text{N}$ drops below $\\text{B}$, $\\text{Li}$, and $\\text{C}$ due to its stable half-filled $2p^3$ configuration, giving $\\text{Ne} < \\text{Be} < \\text{N} < \\text{B} < \\text{Li} < \\text{C} < \\text{O} < \\text{F}$."
+  },
+  {
+    "id": "ega-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly compares fluorine ($\\text{F}$) and chlorine ($\\text{Cl}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$EA$ of $\\text{F} > \\text{Cl}$, $EN$ of $\\text{F} > \\text{Cl}$, oxidising power of $\\text{F} > \\text{Cl}$"
+      },
+      {
+        "id": "B",
+        "text": "$EA$ of $\\text{Cl} > \\text{F}$, $EN$ of $\\text{Cl} > \\text{F}$, oxidising power of $\\text{Cl} > \\text{F}$"
+      },
+      {
+        "id": "C",
+        "text": "$EA$ of $\\text{Cl} > \\text{F}$, $EN$ of $\\text{F} > \\text{Cl}$, oxidising power of $\\text{F} > \\text{Cl}$"
+      },
+      {
+        "id": "D",
+        "text": "$EA$ of $\\text{Cl} > \\text{F}$, $EN$ of $\\text{F} > \\text{Cl}$, oxidising power of $\\text{Cl} > \\text{F}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Chlorine has a higher electron affinity than fluorine ($\\text{Cl} > \\text{F}$) due to lower inter-electronic repulsion in its $3p$ shell, whereas fluorine has higher electronegativity ($\\text{F} > \\text{Cl}$) and greater oxidising power ($\\text{F} > \\text{Cl}$) due to its higher standard reduction potential."
+  }
+]

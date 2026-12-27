@@ -1,0 +1,158 @@
+[
+  {
+    "id": "borc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why does boron form only covalent compounds instead of $\\text{B}^{3+}$ ions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The sum of its first three ionisation enthalpies is very high due to its small size"
+      },
+      {
+        "id": "B",
+        "text": "It has vacant $3d$ orbitals that stabilise covalent bonds"
+      },
+      {
+        "id": "C",
+        "text": "Its $+1$ oxidation state is more stable than $+3$"
+      },
+      {
+        "id": "D",
+        "text": "It has the lowest electronegativity in Group 13"
+      }
+    ],
+    "answer": "A",
+    "solution": "Due to boron's small atomic size, the sum of its first three ionisation enthalpies ($\\Delta_i H_1 + \\Delta_i H_2 + \\Delta_i H_3$) is very high, preventing the formation of $\\text{B}^{3+}$ ions and forcing it to form only covalent compounds."
+  },
+  {
+    "id": "borc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following correctly describes the acid-base nature of Group 13 oxides down the group?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{B}_2\\text{O}_3$ is basic; $\\text{Al}_2\\text{O}_3$ and $\\text{Ga}_2\\text{O}_3$ are acidic; $\\text{In}_2\\text{O}_3$ and $\\text{Tl}_2\\text{O}_3$ are amphoteric"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{B}_2\\text{O}_3$ is acidic; $\\text{Al}_2\\text{O}_3$ and $\\text{Ga}_2\\text{O}_3$ are amphoteric; $\\text{In}_2\\text{O}_3$ and $\\text{Tl}_2\\text{O}_3$ are basic"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{B}_2\\text{O}_3$ and $\\text{Al}_2\\text{O}_3$ are acidic; $\\text{Ga}_2\\text{O}_3$ is basic; $\\text{In}_2\\text{O}_3$ and $\\text{Tl}_2\\text{O}_3$ are neutral"
+      },
+      {
+        "id": "D",
+        "text": "All Group 13 oxides are amphoteric"
+      }
+    ],
+    "answer": "B",
+    "solution": "As metallic character increases down Group 13, oxide character shifts from acidic ($\\text{B}_2\\text{O}_3$, forming metal borates with basic oxides) to amphoteric ($\\text{Al}_2\\text{O}_3$ and $\\text{Ga}_2\\text{O}_3$) to basic ($\\text{In}_2\\text{O}_3$ and $\\text{Tl}_2\\text{O}_3$)."
+  },
+  {
+    "id": "borc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the $\\text{Al}_2\\text{Cl}_6$ dimer, what are the terminal $\\text{Al--Cl}$ bond length, bridging $\\text{Al--Cl}$ bond length, and $\\text{Cl}_{\\text{bridge}}\\text{--Al--Cl}_{\\text{bridge}}$ bond angle respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$221\\text{ pm}$, $206\\text{ pm}$, $118^\\circ$"
+      },
+      {
+        "id": "B",
+        "text": "$206\\text{ pm}$, $221\\text{ pm}$, $101^\\circ$"
+      },
+      {
+        "id": "C",
+        "text": "$206\\text{ pm}$, $221\\text{ pm}$, $79^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "$206\\text{ pm}$, $206\\text{ pm}$, $109.5^\\circ$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In $\\text{Al}_2\\text{Cl}_6$, the terminal $\\text{Al--Cl}$ bond length is $206\\text{ pm}$ and the bridging $\\text{Al--Cl}$ bond length is $221\\text{ pm}$. The internal ring angle $\\text{Cl}_{\\text{bridge}}\\text{--Al--Cl}_{\\text{bridge}}$ is $79^\\circ$ (while $\\text{Al--Cl}_{\\text{bridge}}\\text{--Al}$ is $101^\\circ$ and $\\text{Cl}_{\\text{term}}\\text{--Al--Cl}_{\\text{term}}$ is $118^\\circ$)."
+  },
+  {
+    "id": "borc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What happens when aluminium metal is placed in concentrated $\\text{HNO}_3$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It dissolves rapidly, liberating $\\text{H}_2$ gas"
+      },
+      {
+        "id": "B",
+        "text": "It is rendered passive by a protective oxide layer on the surface"
+      },
+      {
+        "id": "C",
+        "text": "It forms $\\text{Na}^+[\\text{Al(OH)}_4]^-$"
+      },
+      {
+        "id": "D",
+        "text": "It forms an explosive nitride"
+      }
+    ],
+    "answer": "B",
+    "solution": "Concentrated nitric acid renders aluminium passive by forming a thin, protective $\\text{Al}_2\\text{O}_3$ layer on the surface that prevents further attack."
+  },
+  {
+    "id": "borc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When $\\text{AlCl}_3$ is dissolved in acidified aqueous solution, it forms $[\\text{Al(H}_2\\text{O)}_6]^{3+}$. Which statement is correct regarding this species and its boron analogue?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Al}$ is $sp^3d^2$-hybridised (octahedral), and boron forms an analogous $[\\text{B(H}_2\\text{O)}_6]^{3+}$ ion"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Al}$ is $sp^3$-hybridised (tetrahedral), and boron forms $[\\text{B(OH)}_4]^-$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Al}$ is $sp^3d^2$-hybridised (octahedral), whereas boron cannot form $[\\text{B(H}_2\\text{O)}_6]^{3+}$ due to absence of $d$-orbitals"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Al}$ is $dsp^2$-hybridised (square planar), whereas boron is $sp^2$-hybridised"
+      }
+    ],
+    "answer": "C",
+    "solution": "In acidified aqueous solution, $\\text{AlCl}_3$ forms octahedral $[\\text{Al(H}_2\\text{O)}_6]^{3+}$ involving $3d$ orbitals ($sp^3d^2$ hybridisation). Boron lacks $d$-orbitals, restricting its maximum covalence to $4$, so $[\\text{B(H}_2\\text{O)}_6]^{3+}$ does not exist."
+  },
+  {
+    "id": "borc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement about Group 13 halogens and oxidation states is FALSE?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The relative stability of the $+1$ oxidation state follows $\\text{Al} < \\text{Ga} < \\text{In} < \\text{Tl}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Tl}^{3+}$ is strongly oxidising in character"
+      },
+      {
+        "id": "C",
+        "text": "All Group 13 elements react with halogens according to $2\\text{E} + 3\\text{X}_2 \\to 2\\text{EX}_3$, including $\\text{TlI}_3$"
+      },
+      {
+        "id": "D",
+        "text": "Compounds in the $+1$ oxidation state are more ionic than those in the $+3$ oxidation state"
+      }
+    ],
+    "answer": "C",
+    "solution": "Group 13 elements react with halogens to form trihalides ($2\\text{E} + 3\\text{X}_2 \\to 2\\text{EX}_3$), except $\\text{TlI}_3$, because $\\text{Tl}^{3+}$ is strongly oxidising and the $+1$ state is predominant in thallium."
+  }
+]

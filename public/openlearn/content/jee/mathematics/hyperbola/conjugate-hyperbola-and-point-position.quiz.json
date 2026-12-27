@@ -1,0 +1,158 @@
+[
+  {
+    "id": "chp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the eccentricity of the conjugate hyperbola to the hyperbola $x^2 - 3y^2 = 1$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2}{\\sqrt{3}}$"
+      },
+      {
+        "id": "C",
+        "text": "$4$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{4}{3}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The conjugate hyperbola to $x^2 - 3y^2 = 1$ is $-x^2 + 3y^2 = 1$, or $-\\frac{x^2}{1} + \\frac{y^2}{1/3} = 1$, so $a^2 = 1$ and $b^2 = \\frac{1}{3}$. Therefore, $e_2 = \\sqrt{1 + \\frac{a^2}{b^2}} = \\sqrt{1 + 3} = 2$."
+  },
+  {
+    "id": "chp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Where does the point $(2, 4)$ lie with respect to the hyperbola $3x^2 - 5y^2 = 15$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inside the hyperbola"
+      },
+      {
+        "id": "B",
+        "text": "On the hyperbola"
+      },
+      {
+        "id": "C",
+        "text": "Outside the hyperbola"
+      },
+      {
+        "id": "D",
+        "text": "At the focus of the hyperbola"
+      }
+    ],
+    "answer": "C",
+    "solution": "Writing the hyperbola as $S \\equiv 3x^2 - 5y^2 - 15 = 0$ and substituting $(2, 4)$ gives $S_1 = 3(2)^2 - 5(4)^2 - 15 = 12 - 80 - 15 = -83 < 0$. Since $S_1 < 0$, the point lies outside the hyperbola."
+  },
+  {
+    "id": "chp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If the eccentricity of a hyperbola is $e_1 = \\frac{5}{4}$, what is the eccentricity $e_2$ of its conjugate hyperbola?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{4}{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{5}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3}{5}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{5}{2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $\\frac{1}{e_1^2} + \\frac{1}{e_2^2} = 1$, we have $\\frac{16}{25} + \\frac{1}{e_2^2} = 1 \\implies \\frac{1}{e_2^2} = \\frac{9}{25} \\implies e_2 = \\frac{5}{3}$."
+  },
+  {
+    "id": "chp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the position of the point $(-1, 2)$ relative to the shifted hyperbola $(x - 1)^2 - 2(y + 1)^2 = 1$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inside the hyperbola"
+      },
+      {
+        "id": "B",
+        "text": "On the hyperbola"
+      },
+      {
+        "id": "C",
+        "text": "Outside the hyperbola"
+      },
+      {
+        "id": "D",
+        "text": "Cannot be determined without rotating axes"
+      }
+    ],
+    "answer": "C",
+    "solution": "Evaluate $S_1 = (x_1 - 1)^2 - 2(y_1 + 1)^2 - 1$ at $(-1, 2)$: $S_1 = (-1 - 1)^2 - 2(2 + 1)^2 - 1 = 4 - 18 - 1 = -15 < 0$. Hence the point lies outside the hyperbola."
+  },
+  {
+    "id": "chp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The foci of a hyperbola $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ and its conjugate hyperbola form a square of area $32$ square units. What is the radius of the circle passing through all four foci?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\sqrt{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$4$"
+      },
+      {
+        "id": "C",
+        "text": "$4\\sqrt{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$8$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The four foci $(\\pm ae_1, 0)$ and $(0, \\pm be_2)$ satisfy $ae_1 = be_2 = r$, so they lie on the circle $x^2 + y^2 = r^2$ of radius $r$. The diagonals of the square each have length $2r$, so the area is $\\frac{1}{2}(2r)(2r) = 2r^2 = 32 \\implies r^2 = 16 \\implies r = 4$."
+  },
+  {
+    "id": "chp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Find the set of all real values of $\\alpha$ for which the point $(\\alpha, 1)$ lies inside the hyperbola $\\frac{x^2}{4} - \\frac{y^2}{3} = 1$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$|\\alpha| < \\frac{4}{\\sqrt{3}}$"
+      },
+      {
+        "id": "B",
+        "text": "$|\\alpha| > \\frac{4}{\\sqrt{3}}$"
+      },
+      {
+        "id": "C",
+        "text": "$|\\alpha| > 2$"
+      },
+      {
+        "id": "D",
+        "text": "$|\\alpha| \\ge \\frac{4}{\\sqrt{3}}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $(\\alpha, 1)$ to lie inside the hyperbola, $S_1 > 0$: $\\frac{\\alpha^2}{4} - \\frac{1^2}{3} - 1 > 0 \\implies \\frac{\\alpha^2}{4} > \\frac{4}{3} \\implies \\alpha^2 > \\frac{16}{3} \\implies |\\alpha| > \\frac{4}{\\sqrt{3}}$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "fact-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why does the reaction $\\text{H}_2\\text{(g)} + \\frac{1}{2}\\text{O}_2\\text{(g)} \\rightarrow \\text{H}_2\\text{O(l)}$ have $\\Delta H = -285.83\\text{ kJ}$, whereas $\\text{H}_2\\text{(g)} + \\frac{1}{2}\\text{O}_2\\text{(g)} \\rightarrow \\text{H}_2\\text{O(g)}$ has $\\Delta H = -241.82\\text{ kJ}$ at the same temperature and pressure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Enthalpy of reaction depends on the physical state of the reactants and products."
+      },
+      {
+        "id": "B",
+        "text": "Gaseous water has a lower enthalpy than liquid water."
+      },
+      {
+        "id": "C",
+        "text": "The stoichiometric coefficients of $\\text{H}_2$ and $\\text{O}_2$ are different in the two reactions."
+      },
+      {
+        "id": "D",
+        "text": "Enthalpy of an ideal gas depends strongly on pressure."
+      }
+    ],
+    "answer": "A",
+    "solution": "The enthalpy change of a reaction depends on the physical states of reactants and products. Liquid water has a lower enthalpy than gaseous water by the enthalpy of vaporization ($44.01\\text{ kJ mol}^{-1}$), so forming $\\text{H}_2\\text{O(l)}$ releases more heat."
+  },
+  {
+    "id": "fact-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For a reaction involving only ideal gases, how does $\\Delta_r H$ change when the pressure is increased at constant temperature?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It increases linearly with pressure."
+      },
+      {
+        "id": "B",
+        "text": "It decreases inversely with pressure."
+      },
+      {
+        "id": "C",
+        "text": "It remains independent of pressure."
+      },
+      {
+        "id": "D",
+        "text": "It becomes equal to zero."
+      }
+    ],
+    "answer": "C",
+    "solution": "Because the enthalpy of an ideal gas is independent of pressure, $\\Delta_r H$ for reactions involving ideal gases is pressure-independent."
+  },
+  {
+    "id": "fact-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For which of the following reactions is $\\Delta_r H > \\Delta_r U$ at constant temperature?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{N}_2\\text{(g)} + 3\\text{H}_2\\text{(g)} \\rightarrow 2\\text{NH}_3\\text{(g)}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{H}_2\\text{(g)} + \\text{I}_2\\text{(g)} \\rightarrow 2\\text{HI(g)}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{PCl}_5\\text{(g)} \\rightarrow \\text{PCl}_3\\text{(g)} + \\text{Cl}_2\\text{(g)}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{C(graphite)} + \\text{O}_2\\text{(g)} \\rightarrow \\text{CO}_2\\text{(g)}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using $\\Delta_r H = \\Delta_r U + \\Delta n_g RT$, $\\Delta_r H > \\Delta_r U$ when $\\Delta n_g > 0$. For $\\text{PCl}_5\\text{(g)} \\rightarrow \\text{PCl}_3\\text{(g)} + \\text{Cl}_2\\text{(g)}$, $\\Delta n_g = (1 + 1) - 1 = +1 > 0$."
+  },
+  {
+    "id": "fact-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Given $\\text{C(diamond)} + \\text{O}_2\\text{(g)} \\rightarrow \\text{CO}_2\\text{(g)}$ ($\\Delta H = -395.41\\text{ kJ}$) and $\\text{C(graphite)} + \\text{O}_2\\text{(g)} \\rightarrow \\text{CO}_2\\text{(g)}$ ($\\Delta H = -393.51\\text{ kJ}$), what is $\\Delta H$ for converting $2\\text{ mol}$ of graphite into diamond?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$+1.90\\text{ kJ}$"
+      },
+      {
+        "id": "B",
+        "text": "$-1.90\\text{ kJ}$"
+      },
+      {
+        "id": "C",
+        "text": "$+3.80\\text{ kJ}$"
+      },
+      {
+        "id": "D",
+        "text": "$-3.80\\text{ kJ}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For $1\\text{ mol}$ of $\\text{C(graphite)} \\rightarrow \\text{C(diamond)}$, $\\Delta_{\\text{trs}}H = -393.51 - (-395.41) = +1.90\\text{ kJ mol}^{-1}$. Since enthalpy is an extensive property, converting $2\\text{ mol}$ requires $2 \\times 1.90 = +3.80\\text{ kJ}$."
+  },
+  {
+    "id": "fact-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A gas-phase reaction $\\text{A(g)} \\rightarrow 2\\text{B(g)}$ has $\\Delta_r U = +40.0\\text{ kJ mol}^{-1}$ at $300\\text{ K}$. Taking $R = 8.314\\text{ J mol}^{-1}\\text{ K}^{-1}$, what is $\\Delta_r H$ at $300\\text{ K}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$+37.51\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$+42.49\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$+44.99\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$+2534\\text{ kJ mol}^{-1}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Here $\\Delta n_g = 2 - 1 = +1$. Thus $\\Delta n_g RT = (1)(8.314)(300)\\text{ J mol}^{-1} = 2494.2\\text{ J mol}^{-1} \\approx +2.49\\text{ kJ mol}^{-1}$. Therefore, $\\Delta_r H = 40.0 + 2.49 = +42.49\\text{ kJ mol}^{-1}$."
+  },
+  {
+    "id": "fact-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For a reaction at constant volume, $\\Delta_r U_1 = -100.0\\text{ kJ}$ at $300\\text{ K}$. If $\\Delta_r(C_V) = -25.0\\text{ J K}^{-1}$ and is constant between $300\\text{ K}$ and $500\\text{ K}$, what is $\\Delta_r U_2$ at $500\\text{ K}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-105.0\\text{ kJ}$"
+      },
+      {
+        "id": "B",
+        "text": "$-95.0\\text{ kJ}$"
+      },
+      {
+        "id": "C",
+        "text": "$-125.0\\text{ kJ}$"
+      },
+      {
+        "id": "D",
+        "text": "$-5100\\text{ kJ}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "By Kirchhoff's equation at constant volume, $\\Delta_r U_2 - \\Delta_r U_1 = \\int_{T_1}^{T_2} \\Delta_r(C_V)\\,dT = (-25.0\\text{ J K}^{-1})(500 - 300)\\text{ K} = -5000\\text{ J} = -5.0\\text{ kJ}$. Hence, $\\Delta_r U_2 = -100.0 - 5.0 = -105.0\\text{ kJ}$."
+  }
+]

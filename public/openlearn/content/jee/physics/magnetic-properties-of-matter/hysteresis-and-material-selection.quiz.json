@@ -1,0 +1,158 @@
+[
+  {
+    "id": "hms-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What does the intercept on the positive vertical ($I$) axis at $H = 0$ represent on an $I$-$H$ hysteresis loop?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Coercivity"
+      },
+      {
+        "id": "B",
+        "text": "Retentivity (residual magnetism)"
+      },
+      {
+        "id": "C",
+        "text": "Magnetic saturation"
+      },
+      {
+        "id": "D",
+        "text": "Hysteresis loss"
+      }
+    ],
+    "answer": "B",
+    "solution": "When the magnetising field $H$ is reduced to zero after saturation, the remaining intensity of magnetisation $I$ at $H = 0$ (intercept $OB$) is called retentivity, residual magnetism, or remanence."
+  },
+  {
+    "id": "hms-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which combination of magnetic properties is essential for a material used to make a permanent magnet?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Low retentivity and low coercivity"
+      },
+      {
+        "id": "B",
+        "text": "High retentivity and low coercivity"
+      },
+      {
+        "id": "C",
+        "text": "High retentivity and high coercivity"
+      },
+      {
+        "id": "D",
+        "text": "Low hysteresis loss and low retentivity"
+      }
+    ],
+    "answer": "C",
+    "solution": "A permanent magnet needs high retentivity to be strong and high coercivity so its magnetisation is not wiped out by stray external fields, mechanical shocks, or temperature changes. Hysteresis loss is immaterial because it is not put through cyclic magnetisation."
+  },
+  {
+    "id": "hms-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is steel preferred over soft iron for making permanent magnets even though soft iron has a slightly higher retentivity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Steel has a smaller hysteresis loop area than soft iron"
+      },
+      {
+        "id": "B",
+        "text": "Soft iron has much lower coercivity, making it very easy to demagnetise"
+      },
+      {
+        "id": "C",
+        "text": "Steel has higher magnetic susceptibility at low magnetising fields"
+      },
+      {
+        "id": "D",
+        "text": "Soft iron cannot reach magnetic saturation"
+      }
+    ],
+    "answer": "B",
+    "solution": "Although soft iron's retentivity is slightly greater than steel's, soft iron has a much smaller coercivity, so its residual magnetism is easily destroyed by stray fields or mechanical shocks. Steel's much higher coercivity preserves its magnetism."
+  },
+  {
+    "id": "hms-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In addition to low hysteresis loss and high permeability, why should a transformer core have high specific resistance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To increase its retentivity"
+      },
+      {
+        "id": "B",
+        "text": "To increase its coercivity"
+      },
+      {
+        "id": "C",
+        "text": "To reduce eddy current losses"
+      },
+      {
+        "id": "D",
+        "text": "To prevent magnetic saturation at high fields"
+      }
+    ],
+    "answer": "C",
+    "solution": "A transformer core undergoes continuous cycles of magnetisation. High specific resistance (resistivity) reduces induced eddy currents and therefore limits eddy current energy losses and heating."
+  },
+  {
+    "id": "hms-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A magnetising field of $1600\\text{ A m}^{-1}$ produces a magnetic flux of $2.4 \\times 10^{-5}\\text{ Wb}$ in an iron bar of cross-sectional area $0.2\\text{ cm}^2$. What is the magnetic permeability $\\mu$ of the bar?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$7.5 \\times 10^{-4}\\text{ N A}^{-2}$"
+      },
+      {
+        "id": "B",
+        "text": "$1.2 \\times 10^{-3}\\text{ N A}^{-2}$"
+      },
+      {
+        "id": "C",
+        "text": "$3.0 \\times 10^{-4}\\text{ N A}^{-2}$"
+      },
+      {
+        "id": "D",
+        "text": "$5.96 \\times 10^{-4}\\text{ N A}^{-2}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "First compute $B = \\frac{\\Phi}{A} = \\frac{2.4 \\times 10^{-5}}{0.2 \\times 10^{-4}} = 1.2\\text{ Wb m}^{-2}$. Then $\\mu = \\frac{B}{H} = \\frac{1.2}{1600} = 7.5 \\times 10^{-4}\\text{ N A}^{-2}$."
+  },
+  {
+    "id": "hms-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A ferromagnetic specimen of volume $2 \\times 10^{-3}\\text{ m}^3$ has a $B$-$H$ hysteresis loop area of $150\\text{ J m}^{-3}$. How much energy is dissipated as heat if the specimen is taken through $200$ complete cycles of magnetisation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.3\\text{ J}$"
+      },
+      {
+        "id": "B",
+        "text": "$30\\text{ J}$"
+      },
+      {
+        "id": "C",
+        "text": "$60\\text{ J}$"
+      },
+      {
+        "id": "D",
+        "text": "$150\\text{ J}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The area of the $B$-$H$ loop is numerically equal to the energy absorbed per unit volume per cycle. Thus $E_{\\text{total}} = 150\\text{ J m}^{-3} \\times (2 \\times 10^{-3}\\text{ m}^3) \\times 200 = 60\\text{ J}$."
+  }
+]

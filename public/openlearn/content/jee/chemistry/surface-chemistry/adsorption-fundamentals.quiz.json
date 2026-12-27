@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ads-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In surface chemistry, what is the substance that accumulates at the surface of a solid or liquid called?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adsorbent"
+      },
+      {
+        "id": "B",
+        "text": "Adsorbate"
+      },
+      {
+        "id": "C",
+        "text": "Catalyst"
+      },
+      {
+        "id": "D",
+        "text": "Interface"
+      }
+    ],
+    "answer": "B",
+    "solution": "The molecular species or substance that concentrates or accumulates at the surface is called the adsorbate, whereas the material on whose surface adsorption occurs is called the adsorbent."
+  },
+  {
+    "id": "ads-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is an example of absorption rather than adsorption?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Water vapour taken up by silica gel"
+      },
+      {
+        "id": "B",
+        "text": "Ammonia gas taken up by charcoal"
+      },
+      {
+        "id": "C",
+        "text": "Water vapour taken up by anhydrous $\\text{CaCl}_2$"
+      },
+      {
+        "id": "D",
+        "text": "Litmus dye taken up by freshly precipitated $\\text{Al(OH)}_3$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Water vapour is absorbed uniformly throughout the bulk of anhydrous calcium chloride ($\\text{CaCl}_2$). Silica gel, charcoal (with $\\text{NH}_3$), and freshly precipitated $\\text{Al(OH)}_3$ (with litmus dye in the lake test) are all examples of adsorption."
+  },
+  {
+    "id": "ads-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why do particles on the surface of a solid adsorbent attract adsorbate molecules?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Surface particles experience balanced forces in all directions."
+      },
+      {
+        "id": "B",
+        "text": "Surface particles possess unbalanced or residual attractive forces because they are not surrounded on all sides."
+      },
+      {
+        "id": "C",
+        "text": "Adsorption increases the kinetic energy of gas molecules."
+      },
+      {
+        "id": "D",
+        "text": "Bulk particles migrate to the surface to increase entropy."
+      }
+    ],
+    "answer": "B",
+    "solution": "Inside the adsorbent, forces between particles are mutually balanced. On the surface, particles are not surrounded by atoms or molecules of their kind on all sides, leaving unbalanced (residual) attractive forces that pull adsorbate molecules onto the surface."
+  },
+  {
+    "id": "ads-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which set of thermodynamic signs correctly describes a spontaneous adsorption process?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\Delta G < 0$, $\\Delta S < 0$, $\\Delta H < 0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\Delta G < 0$, $\\Delta S > 0$, $\\Delta H > 0$"
+      },
+      {
+        "id": "C",
+        "text": "$\\Delta G > 0$, $\\Delta S < 0$, $\\Delta H < 0$"
+      },
+      {
+        "id": "D",
+        "text": "$\\Delta G < 0$, $\\Delta S < 0$, $\\Delta H > 0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Spontaneous adsorption requires $\\Delta G < 0$. Because gas molecules lose degrees of freedom upon adsorbing onto a surface, $\\Delta S < 0$. From $\\Delta G = \\Delta H - T\\Delta S$, since $-T\\Delta S > 0$, $\\Delta H$ must be negative ($\\Delta H < 0$), making adsorption exothermic."
+  },
+  {
+    "id": "ads-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An $8.21\\text{ L}$ vessel contains $\\text{O}_2$ gas ($M = 32\\text{ g mol}^{-1}$) at $2.0\\text{ atm}$ and $27^\\circ\\text{C}$. After adding $4\\text{ g}$ of an adsorbent, the pressure drops to $1.4\\text{ atm}$. What mass of $\\text{O}_2$ is adsorbed per gram of adsorbent? ($R = 0.0821\\text{ L atm mol}^{-1}\\text{ K}^{-1}$)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.8\\text{ g}$"
+      },
+      {
+        "id": "B",
+        "text": "$1.6\\text{ g}$"
+      },
+      {
+        "id": "C",
+        "text": "$3.2\\text{ g}$"
+      },
+      {
+        "id": "D",
+        "text": "$6.4\\text{ g}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The pressure drop is $\\Delta P = 2.0 - 1.4 = 0.6\\text{ atm}$ and $T = 27 + 273 = 300\\text{ K}$. Using $m = \\frac{\\Delta P V M}{R T} = \\frac{0.6 \\times 8.21 \\times 32}{0.0821 \\times 300} = \\frac{0.6 \\times 100 \\times 32}{300} = 6.4\\text{ g}$. Dividing by $4\\text{ g}$ of adsorbent gives $\\frac{6.4}{4} = 1.6\\text{ g}$ per gram of adsorbent."
+  },
+  {
+    "id": "ads-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "How does the rate of adsorption compare with the rate of absorption over time, and what happens to the composition of the sample?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rate of adsorption remains constant, and surface and bulk compositions are identical."
+      },
+      {
+        "id": "B",
+        "text": "Rate of adsorption decreases with time, and surface and bulk compositions differ largely."
+      },
+      {
+        "id": "C",
+        "text": "Rate of absorption decreases with time, and surface and bulk compositions differ largely."
+      },
+      {
+        "id": "D",
+        "text": "Both adsorption and absorption occur at a constant rate and are always exothermic."
+      }
+    ],
+    "answer": "B",
+    "solution": "In adsorption, the rate decreases with time as surface sites become occupied, and the concentration increases only at the surface so surface and bulk compositions differ largely. In absorption, the rate is nearly constant and the concentration is uniform throughout the bulk."
+  }
+]

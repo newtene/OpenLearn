@@ -1,0 +1,158 @@
+[
+  {
+    "id": "gfi-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the SI unit and dimensional formula of gravitational field intensity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{N kg}^{-1}$ and $[M^0 L T^{-2}]$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{J kg}^{-1}$ and $[M^0 L^2 T^{-2}]$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{N m}^2 \\text{kg}^{-2}$ and $[M^{-1} L^3 T^{-2}]$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{N kg}$ and $[M L T^{-2}]$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Gravitational field intensity is defined as $E = \\frac{F}{m}$, so its SI unit is $\\text{N kg}^{-1}$ and its dimensional formula is $\\frac{[M L T^{-2}]}{[M]} = [M^0 L T^{-2}]$."
+  },
+  {
+    "id": "gfi-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A uniform spherical shell has mass $M$ and radius $R$. What is the gravitational field intensity at a point located at distance $r = \\frac{R}{3}$ from its centre?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{GM}{3R^2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{9GM}{R^2}$"
+      },
+      {
+        "id": "C",
+        "text": "$0$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{GM}{R^2}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For a uniform spherical shell, the gravitational field intensity at any interior point ($r < R$) is $E = 0$."
+  },
+  {
+    "id": "gfi-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two planets $A$ and $B$ have equal mass, and their radii are in the ratio $R_A : R_B = 1 : 3$. What is the ratio of their surface gravitational field intensities $E_A : E_B$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1 : 3$"
+      },
+      {
+        "id": "B",
+        "text": "$3 : 1$"
+      },
+      {
+        "id": "C",
+        "text": "$1 : 9$"
+      },
+      {
+        "id": "D",
+        "text": "$9 : 1$"
+      }
+    ],
+    "answer": "D",
+    "solution": "For equal mass ($m_A = m_B$), $\\frac{E_A}{E_B} = \\frac{R_B^2}{R_A^2} = \\left(\\frac{3}{1}\\right)^2 = 9 : 1$."
+  },
+  {
+    "id": "gfi-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "At what distance $x$ from the centre of a uniform ring of mass $M$ and radius $R$ along its axis is the gravitational field intensity equal to $\\frac{GM}{2\\sqrt{2}R^2}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x = \\frac{R}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$x = R$"
+      },
+      {
+        "id": "C",
+        "text": "$x = \\sqrt{2}R$"
+      },
+      {
+        "id": "D",
+        "text": "$x = 2R$"
+      }
+    ],
+    "answer": "B",
+    "solution": "On the axis of a uniform ring, $E = \\frac{GMx}{(R^2 + x^2)^{3/2}}$. Setting $x = R$ gives $E = \\frac{GMR}{(2R^2)^{3/2}} = \\frac{GM}{2\\sqrt{2}R^2}$."
+  },
+  {
+    "id": "gfi-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A uniform solid sphere of mass $M$ and radius $R$ has gravitational field $g_1$ at distance $r_1 = \\frac{R}{2}$ from its centre and $g_2$ at distance $r_2 = 2R$ from its centre. What is the ratio $g_1 : g_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1 : 1$"
+      },
+      {
+        "id": "B",
+        "text": "$2 : 1$"
+      },
+      {
+        "id": "C",
+        "text": "$1 : 2$"
+      },
+      {
+        "id": "D",
+        "text": "$4 : 1$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Inside the solid sphere ($r_1 = R/2 < R$), $g_1 = \\frac{GMr_1}{R^3} = \\frac{GM(R/2)}{R^3} = \\frac{GM}{2R^2}$. Outside the solid sphere ($r_2 = 2R > R$), $g_2 = \\frac{GM}{r_2^2} = \\frac{GM}{(2R)^2} = \\frac{GM}{4R^2}$. Thus $\\frac{g_1}{g_2} = \\frac{1/2}{1/4} = 2 : 1$."
+  },
+  {
+    "id": "gfi-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A uniform circular disc of mass $M$ and radius $R$ produces a gravitational field $E$ at an axial distance $x = \\frac{3}{4}R$ from its centre. What is the magnitude of $E$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{2GM}{5R^2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{4GM}{5R^2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{6GM}{5R^2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{8GM}{5R^2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using the disc axis formula $E = \\frac{2GM}{R^2}\\left[1 - \\frac{x}{\\sqrt{x^2 + R^2}}\\right]$ with $x = \\frac{3}{4}R$, we get $\\sqrt{x^2 + R^2} = \\sqrt{\\frac{9}{16}R^2 + R^2} = \\frac{5}{4}R$. Thus $\\frac{x}{\\sqrt{x^2 + R^2}} = \\frac{3}{5}$, and $E = \\frac{2GM}{R^2}\\left(1 - \\frac{3}{5}\\right) = \\frac{4GM}{5R^2}$."
+  }
+]

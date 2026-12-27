@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cpr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the typical diameter range of particles in a colloidal dispersion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Less than $1\\text{ nm}$"
+      },
+      {
+        "id": "B",
+        "text": "$1\\text{ nm}$ to $1\\text{ }\\mu\\text{m}$"
+      },
+      {
+        "id": "C",
+        "text": "$1\\text{ }\\mu\\text{m}$ to $1\\text{ mm}$"
+      },
+      {
+        "id": "D",
+        "text": "Greater than $1\\text{ mm}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Colloidal dispersions have dispersed-phase particles ranging from $1\\text{ nm}$ to $1\\text{ }\\mu\\text{m}$ ($10^{-7}\\text{ cm}$ to $10^{-4}\\text{ cm}$). Particles smaller than $1\\text{ nm}$ form true solutions, while particles larger than $1\\text{ }\\mu\\text{m}$ form suspensions."
+  },
+  {
+    "id": "cpr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which optical phenomenon is responsible for the bright illuminated cone seen when a strong beam of light passes through a colloidal sol in the dark?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Brownian movement"
+      },
+      {
+        "id": "B",
+        "text": "Electro-osmosis"
+      },
+      {
+        "id": "C",
+        "text": "Tyndall effect"
+      },
+      {
+        "id": "D",
+        "text": "Dialysis"
+      }
+    ],
+    "answer": "C",
+    "solution": "The Tyndall effect is the scattering of light (mainly the blue part) by colloidal particles, which illuminates the path of the beam as a bright Tyndall cone."
+  },
+  {
+    "id": "cpr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When dilute $\\text{AgNO}_3$ solution is added to an excess of $\\text{KI}$ solution, what type of colloidal sol is formed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Positively charged $\\text{AgI}/\\text{Ag}^+$ sol"
+      },
+      {
+        "id": "B",
+        "text": "Negatively charged $\\text{AgI}/\\text{I}^-$ sol"
+      },
+      {
+        "id": "C",
+        "text": "Neutral $\\text{AgI}$ sol with no double layer"
+      },
+      {
+        "id": "D",
+        "text": "Positively charged $\\text{AgI}/\\text{K}^+$ sol"
+      }
+    ],
+    "answer": "B",
+    "solution": "Because $\\text{KI}$ is in excess, the precipitated $\\text{AgI}$ particles preferentially adsorb the common $\\text{I}^-$ ions from the dispersion medium to form the fixed layer ($\\text{AgI}/\\text{I}^-$), resulting in a negatively charged sol with $\\text{K}^+$ ions in the diffused layer."
+  },
+  {
+    "id": "cpr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement correctly explains why lyophilic sols show little or no Tyndall effect compared to lyophobic sols?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lyophilic particles are too large to scatter light"
+      },
+      {
+        "id": "B",
+        "text": "Lyophilic sols are homogeneous true solutions"
+      },
+      {
+        "id": "C",
+        "text": "There is very little difference in refractive index between the dispersed phase and dispersion medium in lyophilic sols"
+      },
+      {
+        "id": "D",
+        "text": "Lyophilic sols do not show Brownian movement"
+      }
+    ],
+    "answer": "C",
+    "solution": "A strong Tyndall effect requires a large difference in refractive index between the dispersed phase and the dispersion medium. Lyophobic sols satisfy this condition, whereas lyophilic sols have nearly the same refractive index as the medium."
+  },
+  {
+    "id": "cpr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In an electro-osmosis apparatus, an animal membrane separates the colloidal sol from the electrode compartments so that only the dispersion medium can pass through. If a negatively charged sol is placed in the central compartment and a potential difference is applied, which way does the dispersion medium move?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Toward the anode (positive electrode), in the same direction as the sol particles would move"
+      },
+      {
+        "id": "B",
+        "text": "Toward the cathode (negative electrode), opposite to the direction the sol particles would move"
+      },
+      {
+        "id": "C",
+        "text": "It remains completely stationary because the membrane blocks all flow"
+      },
+      {
+        "id": "D",
+        "text": "Equally into both electrode compartments"
+      }
+    ],
+    "answer": "B",
+    "solution": "In electro-osmosis, the dispersion medium moves in a direction opposite to the direction in which the colloidal particles would move. Since negatively charged sol particles would move toward the anode ($+$), the dispersion medium moves toward the cathode ($-$)."
+  },
+  {
+    "id": "cpr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "According to the Helmholtz electric double layer formula $Z = \\frac{4\\pi\\eta\\mu}{D}$, if a colloidal sol's particle velocity $\\mu$ doubles while the viscosity $\\eta$ and dielectric constant $D$ of the medium remain unchanged, how does the zeta potential $Z$ change?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It becomes half"
+      },
+      {
+        "id": "B",
+        "text": "It remains unchanged"
+      },
+      {
+        "id": "C",
+        "text": "It doubles"
+      },
+      {
+        "id": "D",
+        "text": "It becomes four times"
+      }
+    ],
+    "answer": "C",
+    "solution": "From $Z = \\frac{4\\pi\\eta\\mu}{D}$, the zeta potential $Z$ is directly proportional to the particle velocity $\\mu$ when $\\eta$ and $D$ are constant. Doubling $\\mu$ therefore doubles $Z$."
+  }
+]

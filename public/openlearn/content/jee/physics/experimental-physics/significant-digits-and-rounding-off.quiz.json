@@ -1,0 +1,158 @@
+[
+  {
+    "id": "sig-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are significant digits (or significant figures) in a reported measurement?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only the digits that are known with complete certainty"
+      },
+      {
+        "id": "B",
+        "text": "All reliably known digits plus the first uncertain digit"
+      },
+      {
+        "id": "C",
+        "text": "All digits to the right of the decimal point"
+      },
+      {
+        "id": "D",
+        "text": "All nonzero digits in the number, excluding all zeros"
+      }
+    ],
+    "answer": "B",
+    "solution": "By definition, the reported result of a measurement includes all digits that are known reliably plus the first digit that is uncertain. Together, these form the significant digits."
+  },
+  {
+    "id": "sig-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "How many significant digits are in $0.0040000$ and $120.00420$, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5$ and $8$"
+      },
+      {
+        "id": "B",
+        "text": "$8$ and $8$"
+      },
+      {
+        "id": "C",
+        "text": "$1$ and $4$"
+      },
+      {
+        "id": "D",
+        "text": "$5$ and $7$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In $0.0040000$, the three leading zeros have no nonzero digit to their left (not significant), while $4$ and the four trailing zeros to its right are significant, giving $5$ significant digits. In $120.00420$, all four nonzero digits and all four zeros (each having nonzero digits to its left) are significant, giving $8$ significant digits."
+  },
+  {
+    "id": "sig-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following correctly expresses the product $0.000170 \\times 100.40$ with the proper number of significant digits?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.017068$"
+      },
+      {
+        "id": "B",
+        "text": "$0.01707$"
+      },
+      {
+        "id": "C",
+        "text": "$0.0171$"
+      },
+      {
+        "id": "D",
+        "text": "$0.017$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The factor $0.000170$ has $3$ significant digits and $100.40$ has $5$ significant digits. For multiplication, the product is limited to the least number of significant digits ($3$). Rounding $0.017068$ to $3$ significant digits gives $0.0171$."
+  },
+  {
+    "id": "sig-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the result of $45.621 + 4.3 - 6.41$ reported to the proper precision?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$43.511$"
+      },
+      {
+        "id": "B",
+        "text": "$43.51$"
+      },
+      {
+        "id": "C",
+        "text": "$43.5$"
+      },
+      {
+        "id": "D",
+        "text": "$44$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For addition and subtraction, the result cannot have more positions to the right of the decimal than the least precise term. Here, $4.3$ has only $1$ position to the right of the decimal, so $43.511$ rounds to $43.5$."
+  },
+  {
+    "id": "sig-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When $3.0 \\times 800.0$ is evaluated, how must the answer be reported to obey significant-digit rules?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2400$"
+      },
+      {
+        "id": "B",
+        "text": "$2.4 \\times 10^3$"
+      },
+      {
+        "id": "C",
+        "text": "$2.40 \\times 10^3$"
+      },
+      {
+        "id": "D",
+        "text": "$2.400 \\times 10^3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The factor $3.0$ has $2$ significant digits and $800.0$ has $4$ significant digits, so the product can have only $2$ significant digits. Writing $2400$ without a decimal is ambiguous, so exponential notation $2.4 \\times 10^3$ is required."
+  },
+  {
+    "id": "sig-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Rounding $18.3682$ and $4.565$ each to $3$ significant digits gives, respectively:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$18.4$ and $4.57$"
+      },
+      {
+        "id": "B",
+        "text": "$18.3$ and $4.56$"
+      },
+      {
+        "id": "C",
+        "text": "$18.4$ and $4.56$"
+      },
+      {
+        "id": "D",
+        "text": "$18.37$ and $4.57$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For $18.3682$, the $3$rd significant digit is $3$ and the next digit is $6 > 5$, so it rounds up to $18.4$. For $4.565$, the $3$rd significant digit is $6$ (even) and the next digit is an exact $5$ followed by nothing, so $6$ stays unchanged, giving $4.56$."
+  }
+]

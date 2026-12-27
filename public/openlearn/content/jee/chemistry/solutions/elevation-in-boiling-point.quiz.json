@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ebu-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When a non-volatile solute is dissolved in a pure solvent, how do the vapour pressure and boiling point of the resulting solution compare to those of the pure solvent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vapour pressure decreases and boiling point increases"
+      },
+      {
+        "id": "B",
+        "text": "Vapour pressure increases and boiling point decreases"
+      },
+      {
+        "id": "C",
+        "text": "Both vapour pressure and boiling point increase"
+      },
+      {
+        "id": "D",
+        "text": "Both vapour pressure and boiling point decrease"
+      }
+    ],
+    "answer": "A",
+    "solution": "Adding a non-volatile solute decreases the escaping tendency of solvent molecules, lowering the vapour pressure ($P_s < P^0$). Consequently, the solution must be heated to a higher temperature $T_b > T_b^0$ for its vapour pressure to reach $1\\text{ atm}$."
+  },
+  {
+    "id": "ebu-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "The molal elevation constant ($K_b$) of a dilute solution depends on:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The nature of the solute only"
+      },
+      {
+        "id": "B",
+        "text": "The nature of the solvent only"
+      },
+      {
+        "id": "C",
+        "text": "Both the nature of the solute and the solvent"
+      },
+      {
+        "id": "D",
+        "text": "The molarity of the solution"
+      }
+    ],
+    "answer": "B",
+    "solution": "The ebullioscopic constant $K_b$ is a characteristic property of the solvent alone, given by $K_b = \\frac{R (T_b^0)^2 M}{1000 \\Delta H_{\\text{vap}}}$, and does not depend on the solute."
+  },
+  {
+    "id": "ebu-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A solution containing $1.8\\text{ g}$ of glucose (molar mass $= 180\\text{ g mol}^{-1}$) in $100\\text{ g}$ of a solvent shows a boiling point elevation of $0.1^{\\circ}\\text{C}$. What is the molal elevation constant ($K_b$) of the solvent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.52\\text{ K kg mol}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$1.0\\text{ K kg mol}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$1.8\\text{ K kg mol}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$2.0\\text{ K kg mol}^{-1}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $K_b = \\frac{\\Delta T_b \\times m_{\\text{solute}} \\times W}{1000 \\times w}$, we get $$K_b = \\frac{0.1 \\times 180 \\times 100}{1000 \\times 1.8} = 1.0\\text{ K kg mol}^{-1}.$$"
+  },
+  {
+    "id": "ebu-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "$0.15\\text{ g}$ of a non-volatile substance dissolved in $15\\text{ g}$ of a solvent ($K_b = 2.16\\text{ K kg mol}^{-1}$) elevates the boiling point by $0.216^{\\circ}\\text{C}$. What is the molecular weight of the substance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$50\\text{ g mol}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$100\\text{ g mol}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$150\\text{ g mol}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$216\\text{ g mol}^{-1}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "From $\\Delta T_b = \\frac{w \\times 1000 \\times K_b}{m_{\\text{solute}} \\times W}$, rearranging gives $$m_{\\text{solute}} = \\frac{0.15 \\times 1000 \\times 2.16}{0.216 \\times 15} = 100\\text{ g mol}^{-1}.$$"
+  },
+  {
+    "id": "ebu-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following aqueous solutions will exhibit the highest boiling point?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.01\\text{ M }\\text{Na}_2\\text{SO}_4$"
+      },
+      {
+        "id": "B",
+        "text": "$0.01\\text{ M }\\text{KNO}_3$"
+      },
+      {
+        "id": "C",
+        "text": "$0.015\\text{ M}$ urea"
+      },
+      {
+        "id": "D",
+        "text": "$0.015\\text{ M}$ glucose"
+      }
+    ],
+    "answer": "A",
+    "solution": "Boiling point elevation is given by $\\Delta T_b = i K_b m$. Comparing $i \\times m$: for $\\text{Na}_2\\text{SO}_4$ ($i=3$), $3 \\times 0.01 = 0.03$; for $\\text{KNO}_3$ ($i=2$), $2 \\times 0.01 = 0.02$; for urea and glucose ($i=1$), $1 \\times 0.015 = 0.015$. Since $0.03$ is highest, $0.01\\text{ M }\\text{Na}_2\\text{SO}_4$ has the highest boiling point."
+  },
+  {
+    "id": "ebu-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Three solvents $x$, $y$, and $z$ have the same molecular weight and boiling points $100$, $27$, and $253$, respectively. If their $K_b$ values are $0.53$, $0.68$, and $0.98$ (not necessarily in order), what is the correct matching of $K_b$ for $(x, y, z)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(0.53, 0.68, 0.98)$"
+      },
+      {
+        "id": "B",
+        "text": "$(0.68, 0.53, 0.98)$"
+      },
+      {
+        "id": "C",
+        "text": "$(0.98, 0.68, 0.53)$"
+      },
+      {
+        "id": "D",
+        "text": "$(0.68, 0.98, 0.53)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $K_b = \\frac{R (T_b^0)^2 M}{1000 \\Delta H_{\\text{vap}}}$ and all three solvents have the same molecular weight $M$, a higher boiling point corresponds to a higher $K_b$ value. Ordering boiling points $y(27) < x(100) < z(253)$ matches $K_b(y) = 0.53$, $K_b(x) = 0.68$, and $K_b(z) = 0.98$."
+  }
+]

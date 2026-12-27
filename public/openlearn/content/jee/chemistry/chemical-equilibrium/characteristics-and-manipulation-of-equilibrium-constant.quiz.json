@@ -1,0 +1,158 @@
+[
+  {
+    "id": "kprp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following statements about the equilibrium constant $K_{\\text{eq}}$ of a given balanced reaction is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It depends on the initial concentrations of the reactants."
+      },
+      {
+        "id": "B",
+        "text": "It increases when a positive catalyst is added."
+      },
+      {
+        "id": "C",
+        "text": "It depends only on temperature and is independent of initial concentrations, pressure, and volume."
+      },
+      {
+        "id": "D",
+        "text": "It can be calculated using concentrations measured at any time during the reaction."
+      }
+    ],
+    "answer": "C",
+    "solution": "The equilibrium constant for a particular balanced equation has a unique value at a given temperature. It is applicable only at equilibrium and is independent of initial concentrations, pressure, volume, and the presence of a catalyst."
+  },
+  {
+    "id": "kprp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For the reaction $2\\text{NO}_2(g) \\rightleftharpoons \\text{N}_2(g) + 2\\text{O}_2(g)$, the equilibrium constant is $K_c$. What is the equilibrium constant $K'_c$ for $\\text{NO}_2(g) \\rightleftharpoons \\frac{1}{2}\\text{N}_2(g) + \\text{O}_2(g)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{K_c}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sqrt{K_c}$"
+      },
+      {
+        "id": "C",
+        "text": "$K_c^2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{K_c}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Multiplying a balanced chemical equation by a factor $n$ raises its equilibrium constant to the power $n$. Here the equation is multiplied by $n = \\frac{1}{2}$, so $K'_c = K_c^{1/2} = \\sqrt{K_c}$."
+  },
+  {
+    "id": "kprp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When a catalyst is added to a reversible reaction, which of the following changes occurs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$k_f$ increases by factor $x$ while $k_b$ stays unchanged, so $K_{\\text{eq}}$ increases."
+      },
+      {
+        "id": "B",
+        "text": "Both $k_f$ and $k_b$ increase by the same factor $x$, so $K_{\\text{eq}}$ remains unchanged and equilibrium is reached earlier ($t'_{\\text{eq}} < t^0_{\\text{eq}}$)."
+      },
+      {
+        "id": "C",
+        "text": "Both $k_f$ and $k_b$ decrease, delaying equilibrium."
+      },
+      {
+        "id": "D",
+        "text": "Equilibrium composition shifts toward the products without changing $K_{\\text{eq}}$."
+      }
+    ],
+    "answer": "B",
+    "solution": "A catalyst increases the forward and backward rate constants by the same factor $x$, so $K_{\\text{eq(catalysed)}} = \\frac{k_f \\times x}{k_b \\times x} = \\frac{k_f}{k_b} = K_{\\text{eq(uncatalysed)}}$. Equilibrium is attained earlier ($t'_{\\text{eq}} < t^0_{\\text{eq}}$) with the same equilibrium composition."
+  },
+  {
+    "id": "kprp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Given $\\text{A}(g) \\rightleftharpoons \\text{B}(g)$ with $K_1 = 15$ and $\\text{C}(g) \\rightleftharpoons \\text{D}(g)$ with $K_2 = 5$ at the same temperature, what is the equilibrium constant for $\\text{A}(g) + \\text{D}(g) \\rightleftharpoons \\text{B}(g) + \\text{C}(g)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10$"
+      },
+      {
+        "id": "B",
+        "text": "$75$"
+      },
+      {
+        "id": "C",
+        "text": "$3$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{3}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Subtracting the second equation from the first yields $\\text{A}(g) + \\text{D}(g) \\rightleftharpoons \\text{B}(g) + \\text{C}(g)$. When one reaction is subtracted from another, the equilibrium constants are divided: $K = \\frac{K_1}{K_2} = \\frac{15}{5} = 3$."
+  },
+  {
+    "id": "kprp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For the gas-phase reaction $2\\text{NO}(g) \\rightleftharpoons \\text{N}_2(g) + \\text{O}_2(g)$, $\\Delta H = -43.5\\text{ kcal}$. Which statement is true for the reverse reaction $\\text{N}_2(g) + \\text{O}_2(g) \\rightleftharpoons 2\\text{NO}(g)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$K$ is independent of temperature $T$."
+      },
+      {
+        "id": "B",
+        "text": "$K$ decreases as $T$ decreases."
+      },
+      {
+        "id": "C",
+        "text": "$K$ increases as $T$ decreases."
+      },
+      {
+        "id": "D",
+        "text": "$K$ varies with the addition of $\\text{NO}$."
+      }
+    ],
+    "answer": "B",
+    "solution": "Reversing an exothermic reaction ($\\Delta H = -43.5\\text{ kcal}$) gives an endothermic reaction: $\\text{N}_2(g) + \\text{O}_2(g) \\rightleftharpoons 2\\text{NO}(g)$ with $\\Delta H = +43.5\\text{ kcal}$. For an endothermic reaction, $K$ increases as $T$ increases, and therefore $K$ decreases as $T$ decreases."
+  },
+  {
+    "id": "kprp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For a reaction $\\text{X}(g) \\rightleftharpoons \\text{Y}(g)$, $K_1 = 20$ at $300\\text{ K}$ and $K_2 = 20$ at $600\\text{ K}$. What can be concluded about $\\Delta H^\\circ$ for this reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\Delta H^\\circ > 0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\Delta H^\\circ < 0$"
+      },
+      {
+        "id": "C",
+        "text": "$\\Delta H^\\circ = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$\\Delta H^\\circ = RT$"
+      }
+    ],
+    "answer": "C",
+    "solution": "From the Van't Hoff equation, $\\ln\\left(\\frac{K_2}{K_1}\\right) = \\frac{\\Delta H^\\circ}{R}\\left(\\frac{1}{T_1} - \\frac{1}{T_2}\\right)$. Since $K_2 = K_1 = 20$, $\\ln(1) = 0$, while $\\frac{1}{300} - \\frac{1}{600} \\neq 0$. Thus $\\Delta H^\\circ = 0$."
+  }
+]

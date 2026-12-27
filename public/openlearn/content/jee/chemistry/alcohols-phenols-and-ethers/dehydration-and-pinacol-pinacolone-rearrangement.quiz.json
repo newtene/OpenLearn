@@ -1,0 +1,158 @@
+[
+  {
+    "id": "dpr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the major product when ethanol is heated with concentrated $\\text{H}_2\\text{SO}_4$ at $413\\text{ K}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ethene"
+      },
+      {
+        "id": "B",
+        "text": "Ethoxyethane"
+      },
+      {
+        "id": "C",
+        "text": "Ethanal"
+      },
+      {
+        "id": "D",
+        "text": "Methoxyethane"
+      }
+    ],
+    "answer": "B",
+    "solution": "With concentrated $\\text{H}_2\\text{SO}_4$ at $413\\text{ K}$, ethanol undergoes intermolecular $S_N2$ dehydration to give ethoxyethane ($\\text{C}_2\\text{H}_5\\text{OC}_2\\text{H}_5$) as the main product. At $443\\text{ K}$, ethene is formed."
+  },
+  {
+    "id": "dpr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the IUPAC name of pinacolone, the product of the pinacol–pinacolone rearrangement?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2,3-dimethyl-2-butanone"
+      },
+      {
+        "id": "B",
+        "text": "3,3-dimethyl-2-butanone"
+      },
+      {
+        "id": "C",
+        "text": "2,2-dimethyl-3-butanone"
+      },
+      {
+        "id": "D",
+        "text": "3-methyl-2-pentanone"
+      }
+    ],
+    "answer": "B",
+    "solution": "Pinacolone has the structure $\\text{H}_3\\text{C C(CH}_3)_2\\text{ C(=O) CH}_3$, whose IUPAC name is 3,3-dimethyl-2-butanone."
+  },
+  {
+    "id": "dpr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is acid-catalyzed dehydration of a mixture of methanol and ethanol NOT used to prepare methoxyethane?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Methanol does not react with $\\text{H}_2\\text{SO}_4$"
+      },
+      {
+        "id": "B",
+        "text": "Both alcohols exclusively form alkenes at $413\\text{ K}$"
+      },
+      {
+        "id": "C",
+        "text": "A mixture of different ethers is formed"
+      },
+      {
+        "id": "D",
+        "text": "The reaction proceeds via a radical mechanism"
+      }
+    ],
+    "answer": "C",
+    "solution": "Unsymmetrical ethers having different alkyl groups are not prepared by acid-catalyzed dehydration of mixed alcohols because a mixture of different ethers is formed."
+  },
+  {
+    "id": "dpr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the $S_N2$ mechanism of intermolecular ether formation from ethanol, what is the role of the acid catalyst in Step (i)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It deprotonates ethanol to form an alkoxide nucleophile"
+      },
+      {
+        "id": "B",
+        "text": "It protonates ethanol to convert $-\\text{OH}$ into a better leaving group"
+      },
+      {
+        "id": "C",
+        "text": "It oxidizes ethanol to ethanal"
+      },
+      {
+        "id": "D",
+        "text": "It abstracts a $\\beta$-hydrogen to form ethene directly"
+      }
+    ],
+    "answer": "B",
+    "solution": "In Step (i), $\\text{H}^+$ protonates the alcohol ($\\text{CH}_3\\text{CH}_2\\text{OH} + \\text{H}^+ \\rightarrow \\text{CH}_3\\text{CH}_2\\text{OH}_2^+$), turning $-\\text{OH}$ into a good leaving group ($\\text{H}_2\\text{O}$) for nucleophilic attack by a second ethanol molecule."
+  },
+  {
+    "id": "dpr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which group has the highest migratory aptitude among the following in a pinacol–pinacolone rearrangement?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Ph}$"
+      },
+      {
+        "id": "B",
+        "text": "$p\\text{-tolyl}$"
+      },
+      {
+        "id": "C",
+        "text": "$p\\text{-methoxyphenyl}$"
+      },
+      {
+        "id": "D",
+        "text": "$3^\\circ\\text{ R}^-$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The migratory aptitude order is $p\\text{-methoxyphenyl} > p\\text{-tolyl} > \\text{Ph} > \\text{H}^- > 3^\\circ\\text{ R}^- > 2^\\circ\\text{ R}^- > 1^\\circ\\text{ R}^-$. Thus, $p\\text{-methoxyphenyl}$ has the highest migratory aptitude."
+  },
+  {
+    "id": "dpr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When the vicinal diol $\\text{Ph C(CH}_3\\text{)(OH) C(CH}_3\\text{)(Ph) OH}$ is heated with $\\text{H}^+$, which group migrates in Step 3 and what is the major product?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CH}_3$ migrates to give 2,3-diphenyl-3-methylbutan-2-one"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Ph}$ migrates to give 3,3-diphenylbutan-2-one"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{OH}$ migrates to give 2,3-diphenylbutane-1,2-dione"
+      },
+      {
+        "id": "D",
+        "text": "No migration occurs; an alkene is the major product"
+      }
+    ],
+    "answer": "B",
+    "solution": "After protonation and loss of $\\text{H}_2\\text{O}$ to form the $3^\\circ$ carbocation, the adjacent carbon bears both $\\text{Ph}$ and $\\text{CH}_3$. Because $\\text{Ph} > 1^\\circ\\text{ R}^-$ in migratory aptitude, $\\text{Ph}$ undergoes a 1,2-shift, followed by deprotonation to yield 3,3-diphenylbutan-2-one."
+  }
+]

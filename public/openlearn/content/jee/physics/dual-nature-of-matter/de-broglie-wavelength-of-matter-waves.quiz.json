@@ -1,0 +1,158 @@
+[
+  {
+    "id": "dbw-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which expression correctly represents the equivalent mass $m$ of a photon of wavelength $\\lambda$ and frequency $\\nu$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$m = \\frac{h}{\\lambda c}$"
+      },
+      {
+        "id": "B",
+        "text": "$m = \\frac{h\\lambda}{c}$"
+      },
+      {
+        "id": "C",
+        "text": "$m = \\frac{hc}{\\lambda}$"
+      },
+      {
+        "id": "D",
+        "text": "$m = \\frac{h\\nu}{c}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "A photon has energy $E = h\\nu = \\frac{hc}{\\lambda}$. Using Einstein's energy-mass relation $E = mc^2$, the equivalent mass is $m = \\frac{E}{c^2} = \\frac{h\\nu}{c^2} = \\frac{h}{\\lambda c}$."
+  },
+  {
+    "id": "dbw-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "An electron is accelerated from rest through a potential difference of $600\\text{ V}$. What is its de Broglie wavelength?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.25\\text{ Å}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.50\\text{ Å}$"
+      },
+      {
+        "id": "C",
+        "text": "$2.0\\text{ Å}$"
+      },
+      {
+        "id": "D",
+        "text": "$4.0\\text{ Å}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using the simplified formula for an electron accelerated through potential $V$: $\\lambda = \\sqrt{\\frac{150}{V}}\\text{ Å} = \\sqrt{\\frac{150}{600}}\\text{ Å} = \\sqrt{\\frac{1}{4}}\\text{ Å} = 0.50\\text{ Å}$."
+  },
+  {
+    "id": "dbw-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A particle of mass $m$ and charge $q$ is accelerated from rest through a potential difference $V$. Its de Broglie wavelength $\\lambda$ is given by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{h}{\\sqrt{qVm}}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{h}{2qVm}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{h}{\\sqrt{2qVm}}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\sqrt{2qVm}}{h}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "When a charge $q$ is accelerated from rest through potential difference $V$, it gains kinetic energy $K = qV$. Substituting $K = qV$ into $\\lambda = \\frac{h}{\\sqrt{2Km}}$ gives $\\lambda = \\frac{h}{\\sqrt{2qVm}}$."
+  },
+  {
+    "id": "dbw-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A $0.01\\text{ kg}$ pellet moves with a speed of $10\\text{ m/s}$. Taking $h = 6.63 \\times 10^{-34}\\text{ J}\\cdot\\text{s}$, what is its de Broglie wavelength in Angstroms?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6.63 \\times 10^{-33}\\text{ Å}$"
+      },
+      {
+        "id": "B",
+        "text": "$6.63 \\times 10^{-23}\\text{ Å}$"
+      },
+      {
+        "id": "C",
+        "text": "$6.63 \\times 10^{-13}\\text{ Å}$"
+      },
+      {
+        "id": "D",
+        "text": "$6.63 \\times 10^{-43}\\text{ Å}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $\\lambda = \\frac{h}{mv} = \\frac{6.63 \\times 10^{-34}}{0.01 \\times 10} = 6.63 \\times 10^{-33}\\text{ m}$. Since $1\\text{ m} = 10^{10}\\text{ Å}$, $\\lambda = 6.63 \\times 10^{-33} \\times 10^{10}\\text{ Å} = 6.63 \\times 10^{-23}\\text{ Å}$."
+  },
+  {
+    "id": "dbw-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the ratio of the de Broglie wavelength of a hydrogen molecule ($\\text{H}_2$) at $27^\\circ\\text{C}$ to that of a helium atom ($\\text{He}$) at $127^\\circ\\text{C}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sqrt{\\frac{3}{8}}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sqrt{\\frac{8}{3}}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{\\frac{2}{3}}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{8}{3}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For a gas molecule, $\\lambda_{\\text{gas}} = \\frac{h}{\\sqrt{3mkT}}$. Converting to Kelvin: $T_{\\text{H}_2} = 27 + 273 = 300\\text{ K}$ and $T_{\\text{He}} = 127 + 273 = 400\\text{ K}$. With $m_{\\text{H}_2} = 2$ and $m_{\\text{He}} = 4$, the ratio is $\\frac{\\lambda_{\\text{H}_2}}{\\lambda_{\\text{He}}} = \\sqrt{\\frac{m_{\\text{He}} T_{\\text{He}}}{m_{\\text{H}_2} T_{\\text{H}_2}}} = \\sqrt{\\frac{4}{2} \\times \\frac{400}{300}} = \\sqrt{\\frac{8}{3}}$."
+  },
+  {
+    "id": "dbw-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A gas molecule of mass $m$ at absolute temperature $T$ has translational kinetic energy $K = \\frac{3}{2}kT$. If the temperature is tripled and the molecule is replaced by one of mass $3m$, its de Broglie wavelength becomes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\lambda}{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\lambda}{9}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\lambda}{\\sqrt{3}}$"
+      },
+      {
+        "id": "D",
+        "text": "$3\\lambda$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The de Broglie wavelength of a gas molecule is $\\lambda_{\\text{gas}} = \\frac{h}{\\sqrt{3mkT}}$. When $m \\to 3m$ and $T \\to 3T$, the product $mT$ increases by a factor of $3 \\times 3 = 9$, so $\\lambda' = \\frac{\\lambda}{\\sqrt{9}} = \\frac{\\lambda}{3}$."
+  }
+]

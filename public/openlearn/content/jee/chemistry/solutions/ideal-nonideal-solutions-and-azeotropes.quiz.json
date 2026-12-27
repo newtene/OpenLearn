@@ -1,0 +1,158 @@
+[
+  {
+    "id": "idn-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which set of conditions is true for an ideal binary solution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\Delta H_{\\text{mix}} = 0$ and $\\Delta V_{\\text{mix}} = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\Delta H_{\\text{mix}} > 0$ and $\\Delta V_{\\text{mix}} = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$\\Delta H_{\\text{mix}} < 0$ and $\\Delta V_{\\text{mix}} < 0$"
+      },
+      {
+        "id": "D",
+        "text": "$\\Delta H_{\\text{mix}} > 0$ and $\\Delta V_{\\text{mix}} > 0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In an ideal solution, $A\\text{ }A$, $A\\text{ }B$, and $B\\text{ }B$ intermolecular interactions are nearly equal, so neither heat is absorbed/evolved ($\\Delta H_{\\text{mix}} = 0$) nor does the volume change ($\\Delta V_{\\text{mix}} = 0$)."
+  },
+  {
+    "id": "idn-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following liquid pairs forms an ideal solution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Water + Ethanol"
+      },
+      {
+        "id": "B",
+        "text": "Acetone + Chloroform"
+      },
+      {
+        "id": "C",
+        "text": "Benzene + Toluene"
+      },
+      {
+        "id": "D",
+        "text": "Water + $\\text{HCl}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Benzene and toluene have similar shape, size, and intermolecular character, so they form an ideal solution. Water + ethanol shows positive deviation, while acetone + chloroform and water + $\\text{HCl}$ show negative deviation."
+  },
+  {
+    "id": "idn-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A mixture of acetone and chloroform shows negative deviation from Raoult's law. Which statement about this mixture is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$A\\text{ }B$ interactions are weaker than $A\\text{ }A$ and $B\\text{ }B$ interactions."
+      },
+      {
+        "id": "B",
+        "text": "Dissolution is endothermic ($\\Delta H_{\\text{mix}} > 0$)."
+      },
+      {
+        "id": "C",
+        "text": "The total vapour pressure is lower than $P_A^0 \\chi_A + P_B^0 \\chi_B$."
+      },
+      {
+        "id": "D",
+        "text": "The total volume increases on mixing ($\\Delta V_{\\text{mix}} > 0$)."
+      }
+    ],
+    "answer": "C",
+    "solution": "In negative deviation, $A\\text{ }B$ attractive forces are stronger than $A\\text{ }A$ and $B\\text{ }B$ forces, which lowers the escaping tendency of both components so that $P_T < P_A^0 \\chi_A + P_B^0 \\chi_B$, with $\\Delta H_{\\text{mix}} < 0$ and $\\Delta V_{\\text{mix}} < 0$."
+  },
+  {
+    "id": "idn-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following mixtures forms a minimum boiling point azeotrope at $1\\text{ atm}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nitric acid + Water ($68\\%$ Nitric acid)"
+      },
+      {
+        "id": "B",
+        "text": "Water + Ethanol ($96\\%$ Ethanol)"
+      },
+      {
+        "id": "C",
+        "text": "Chloroform + Acetone ($80\\%$ Chloroform)"
+      },
+      {
+        "id": "D",
+        "text": "Acetic acid + Pyridine ($65\\%$ Pyridine)"
+      }
+    ],
+    "answer": "B",
+    "solution": "Water + Ethanol ($96\\%$ Ethanol, boiling at $78.15\\,^\\circ\\text{C}$) exhibits large positive deviation from Raoult's law and forms a minimum boiling point azeotrope. The other three pairs form maximum boiling point azeotropes due to large negative deviation."
+  },
+  {
+    "id": "idn-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For a binary solution of $A$ and $B$ with $P_A^0 < P_B^0$, under what condition does the solution exhibit a **small** positive deviation without forming an azeotrope?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(V.P.)_{\\text{solution}} > P_B^0$ at some composition"
+      },
+      {
+        "id": "B",
+        "text": "$(V.P.)_{\\text{solution}} < P_A^0$ at some composition"
+      },
+      {
+        "id": "C",
+        "text": "$P_A^0 < (V.P.)_{\\text{solution}} < P_B^0$ and the curve lies above the ideal straight line"
+      },
+      {
+        "id": "D",
+        "text": "$P_A^0 < (V.P.)_{\\text{solution}} < P_B^0$ and the curve lies below the ideal straight line"
+      }
+    ],
+    "answer": "C",
+    "solution": "A small positive deviation has its vapour pressure curve above the ideal Raoult's law line, yet still bounded between $P_A^0$ and $P_B^0$ ($P_A^0 < (V.P.)_{\\text{solution}} < P_B^0$). Because there is no maximum above $P_B^0$, no azeotrope is formed."
+  },
+  {
+    "id": "idn-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "At $300\\text{ K}$, an ideal solution of $1\\text{ mol}$ of $A$ and $3\\text{ mol}$ of $B$ has a vapour pressure of $550\\text{ mm Hg}$. Adding $1\\text{ mol}$ more of $B$ raises the vapour pressure to $560\\text{ mm Hg}$. What are $P_A^0$ and $P_B^0$ in $\\text{mm Hg}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$P_A^0 = 400$, $P_B^0 = 600$"
+      },
+      {
+        "id": "B",
+        "text": "$P_A^0 = 600$, $P_B^0 = 400$"
+      },
+      {
+        "id": "C",
+        "text": "$P_A^0 = 350$, $P_B^0 = 650$"
+      },
+      {
+        "id": "D",
+        "text": "$P_A^0 = 500$, $P_B^0 = 567$"
+      }
+    ],
+    "answer": "A",
+    "solution": "From the first mixture: $\\frac{1}{4}P_A^0 + \\frac{3}{4}P_B^0 = 550 \\implies P_A^0 + 3P_B^0 = 2200$. From the second mixture: $\\frac{1}{5}P_A^0 + \\frac{4}{5}P_B^0 = 560 \\implies P_A^0 + 4P_B^0 = 2800$. Subtracting gives $P_B^0 = 600\\text{ mm Hg}$, and substituting back gives $P_A^0 = 400\\text{ mm Hg}$."
+  }
+]

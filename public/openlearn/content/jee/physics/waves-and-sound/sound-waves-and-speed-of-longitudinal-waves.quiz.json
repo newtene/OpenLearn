@@ -1,0 +1,158 @@
+[
+  {
+    "id": "sws-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a longitudinal sound wave traveling through a fluid, what is the phase difference between the particle displacement wave and the excess pressure wave?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\pi}{4}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\pi}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\pi$"
+      }
+    ],
+    "answer": "C",
+    "solution": "If the displacement wave is $y = y_0 \\sin[\\omega(t - x/v)]$, the excess pressure is $p = -B \\frac{\\partial y}{\\partial x} = p_0 \\cos[\\omega(t - x/v)] = p_0 \\sin[\\omega(t - x/v) + \\frac{\\pi}{2}]$. Therefore, the displacement and pressure waves are out of phase by $\\frac{\\pi}{2}$."
+  },
+  {
+    "id": "sws-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If the pressure of an ideal gas is doubled while its temperature is kept constant, the speed of sound in the gas:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Doubles"
+      },
+      {
+        "id": "B",
+        "text": "Increases by a factor of $\\sqrt{2}$"
+      },
+      {
+        "id": "C",
+        "text": "Decreases by a factor of $\\sqrt{2}$"
+      },
+      {
+        "id": "D",
+        "text": "Remains unchanged"
+      }
+    ],
+    "answer": "D",
+    "solution": "The speed of sound in an ideal gas is $v = \\sqrt{\\frac{\\gamma P}{\\rho}} = \\sqrt{\\frac{\\gamma R T}{M}}$. At constant temperature, $\\frac{P}{\\rho} = \\frac{RT}{M}$ is constant, so changing the pressure has no effect on the speed of sound."
+  },
+  {
+    "id": "sws-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A solid metal rod has Young's modulus $Y = 2 \\times 10^{11}\\text{ N/m}^2$ and density $\\rho = 8 \\times 10^3\\text{ kg/m}^3$. What is the speed of a longitudinal wave in the rod?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2500\\text{ m/s}$"
+      },
+      {
+        "id": "B",
+        "text": "$4000\\text{ m/s}$"
+      },
+      {
+        "id": "C",
+        "text": "$5000\\text{ m/s}$"
+      },
+      {
+        "id": "D",
+        "text": "$25000\\text{ m/s}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The speed of a longitudinal wave in a solid rod is $v = \\sqrt{\\frac{Y}{\\rho}} = \\sqrt{\\frac{2 \\times 10^{11}}{8 \\times 10^3}} = \\sqrt{25 \\times 10^6} = 5000\\text{ m/s}$."
+  },
+  {
+    "id": "sws-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When the relative humidity of air increases at constant temperature, the speed of sound increases primarily because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The average molar mass of the air decreases"
+      },
+      {
+        "id": "B",
+        "text": "The atmospheric pressure increases"
+      },
+      {
+        "id": "C",
+        "text": "The amplitude of the sound wave increases"
+      },
+      {
+        "id": "D",
+        "text": "The frequency of the sound wave increases"
+      }
+    ],
+    "answer": "A",
+    "solution": "Water molecules have a lower molar mass than dry air (mainly nitrogen and oxygen). Higher humidity increases the relative number of water molecules, reducing the average molar mass $M$. From $v = \\sqrt{\\frac{\\gamma R T}{M}}$, a smaller $M$ gives a higher speed of sound."
+  },
+  {
+    "id": "sws-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "At what temperature (in $^\\circ\\text{C}$) will the speed of sound in air be $1.5$ times its speed at $27^\\circ\\text{C}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$40.5^\\circ\\text{C}$"
+      },
+      {
+        "id": "B",
+        "text": "$375^\\circ\\text{C}$"
+      },
+      {
+        "id": "C",
+        "text": "$402^\\circ\\text{C}$"
+      },
+      {
+        "id": "D",
+        "text": "$675^\\circ\\text{C}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since $v \\propto \\sqrt{T}$ with $T$ in Kelvin, $T_1 = 273 + 27 = 300\\text{ K}$. We need $\\frac{v_2}{v_1} = \\sqrt{\\frac{T_2}{T_1}} = 1.5$, so $T_2 = (1.5)^2 \\times 300 = 2.25 \\times 300 = 675\\text{ K}$. Converting back to Celsius gives $t_2 = 675 - 273 = 402^\\circ\\text{C}$."
+  },
+  {
+    "id": "sws-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A longitudinal sound wave of frequency $f$ and displacement amplitude $y_0$ propagates through a fluid of equilibrium density $\\rho$ and bulk modulus $B$. Which expression correctly gives the pressure amplitude $p_0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\pi f y_0 \\sqrt{\\frac{B}{\\rho}}$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\pi f y_0 \\sqrt{B \\rho}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2\\pi f y_0}{\\sqrt{B \\rho}}$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\pi f y_0 \\sqrt{\\frac{\\rho}{B}}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The pressure amplitude is $p_0 = \\rho v y_0 \\omega$. Substituting $v = \\sqrt{\\frac{B}{\\rho}}$ and $\\omega = 2\\pi f$ gives $p_0 = \\rho \\sqrt{\\frac{B}{\\rho}} y_0 (2\\pi f) = 2\\pi f y_0 \\sqrt{B \\rho}$."
+  }
+]

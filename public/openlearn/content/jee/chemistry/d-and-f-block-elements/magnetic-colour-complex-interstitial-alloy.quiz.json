@@ -1,0 +1,158 @@
+[
+  {
+    "id": "mag-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following sets consists entirely of ferromagnetic elements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Sc}, \\text{Ti}, \\text{V}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Fe}, \\text{Co}, \\text{Ni}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Cu}, \\text{Zn}, \\text{Cd}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Cr}, \\text{Mn}, \\text{Fe}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Ferromagnetism is an extreme form of paramagnetism in which substances are attracted very strongly into a magnetic field. The ferromagnetic materials among the $3d$ transition metals are $\\text{Fe}$, $\\text{Co}$, and $\\text{Ni}$."
+  },
+  {
+    "id": "mag-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following aquated ions is colourless?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Ti}^{3+}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Cu}^{2+}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Ti}^{4+}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Fe}^{2+}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "$\\text{Ti}^{4+}$ has a $3d^0$ configuration (no unpaired $d$-electrons), so its aquated ion is colourless. In contrast, $\\text{Ti}^{3+}$ is purple, $\\text{Cu}^{2+}$ is blue, and $\\text{Fe}^{2+}$ is light green."
+  },
+  {
+    "id": "mag-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the spin-only magnetic moment ($\\mu$) of an aqueous $\\text{Fe}^{2+}$ ($Z = 26$) ion, and what is its colour in water?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sqrt{24}\\text{ BM}$ and light green"
+      },
+      {
+        "id": "B",
+        "text": "$\\sqrt{35}\\text{ BM}$ and yellow"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{15}\\text{ BM}$ and pink"
+      },
+      {
+        "id": "D",
+        "text": "$\\sqrt{8}\\text{ BM}$ and green"
+      }
+    ],
+    "answer": "A",
+    "solution": "Neutral $\\text{Fe}$ ($Z = 26$) has configuration $3d^6 4s^2$. Removing two $4s$ electrons gives $\\text{Fe}^{2+}$ ($3d^6$), which has $n = 4$ unpaired electrons. Thus, $\\mu = \\sqrt{4(4+2)} = \\sqrt{24}\\text{ BM}$, and aquated $\\text{Fe}^{2+}$ is light green."
+  },
+  {
+    "id": "mag-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which property is NOT characteristic of interstitial compounds formed by trapping small atoms ($\\text{H}$, $\\text{C}$, $\\text{N}$) in transition metal crystal lattices?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Melting points higher than those of pure metals"
+      },
+      {
+        "id": "B",
+        "text": "Extreme hardness, with some borides approaching diamond"
+      },
+      {
+        "id": "C",
+        "text": "Complete loss of metallic electrical conductivity"
+      },
+      {
+        "id": "D",
+        "text": "Chemical inertness"
+      }
+    ],
+    "answer": "C",
+    "solution": "Interstitial compounds retain metallic conductivity while exhibiting higher melting points than pure metals, extreme hardness (some borides approach diamond), and chemical inertness."
+  },
+  {
+    "id": "mag-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An aquated transition metal ion is violet in colour and has a spin-only magnetic moment of $\\sqrt{15}\\text{ BM}$. Which ion from the $3d$ series matches these properties?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Mn}^{3+}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{V}^{3+}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Cr}^{3+}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Co}^{2+}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Setting $\\mu = \\sqrt{n(n+2)} = \\sqrt{15}$ gives $n = 3$ unpaired electrons. Among the $3d$ ions with $n = 3$, $\\text{V}^{2+}$ ($3d^3$) and $\\text{Cr}^{3+}$ ($3d^3$) are violet, whereas $\\text{Co}^{2+}$ ($3d^7$) is pink. $\\text{Mn}^{3+}$ ($3d^4$, $n=4$) is violet with $\\mu = \\sqrt{24}\\text{ BM}$, and $\\text{V}^{3+}$ ($3d^2$, $n=2$) is green with $\\mu = \\sqrt{8}\\text{ BM}$."
+  },
+  {
+    "id": "mag-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why do transition metals readily form homogeneous solid-solution alloys with one another, and which pair correctly matches an alloy with its components?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Their metallic radii differ by more than $25\\%$; bronze is copper-zinc"
+      },
+      {
+        "id": "B",
+        "text": "Their metallic radii are within about $15\\%$ of each other; brass is copper-zinc"
+      },
+      {
+        "id": "C",
+        "text": "They trap $\\text{H}$, $\\text{C}$, or $\\text{N}$ atoms in lattice voids; brass is copper-tin"
+      },
+      {
+        "id": "D",
+        "text": "Their $d$-orbitals are completely filled; bronze is iron-chromium"
+      }
+    ],
+    "answer": "B",
+    "solution": "Homogeneous solid-solution alloys form when the metallic radii of the constituent atoms are within about $15\\%$ of each other. Brass is an alloy of copper and zinc, whereas bronze is an alloy of copper and tin."
+  }
+]

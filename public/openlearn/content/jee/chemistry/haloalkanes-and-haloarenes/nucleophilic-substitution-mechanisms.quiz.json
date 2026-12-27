@@ -1,0 +1,158 @@
+[
+  {
+    "id": "nsm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement correctly describes the rate law of an $S_N1$ reaction of an alkyl halide?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Rate} = k[\\text{Alkyl halide}][\\text{Nucleophile}]$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Rate} = k[\\text{Alkyl halide}]^1$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Rate} = k[\\text{Nucleophile}]^1$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Rate} = k[\\text{Alkyl halide}]^2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "An $S_N1$ reaction is a unimolecular, first-order process whose slow rate-determining step is the ionisation of the alkyl halide. Therefore, $\\text{Rate} = k[\\text{Alkyl halide}]^1$, and it is independent of the concentration and reactivity of the nucleophile."
+  },
+  {
+    "id": "nsm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the reaction of an alcohol ($R - OH$) with thionyl chloride ($SOCl_2$) via the $S_Ni$ mechanism, what is the stereochemical outcome?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Complete inversion of configuration"
+      },
+      {
+        "id": "B",
+        "text": "Racemisation"
+      },
+      {
+        "id": "C",
+        "text": "Retention of configuration"
+      },
+      {
+        "id": "D",
+        "text": "Elimination to an alkene"
+      }
+    ],
+    "answer": "C",
+    "solution": "In the $S_Ni$ (internal nucleophilic substitution) mechanism for $R - OH + SOCl_2 \\rightarrow R - Cl + SO_2 + HCl$, an internal nucleophile attacks from the same side as the leaving group, resulting in retention of configuration."
+  },
+  {
+    "id": "nsm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "During an $S_N2$ reaction at a saturated carbon atom, how does the hybridisation of the carbon change in the transition state?",
+    "options": [
+      {
+        "id": "A",
+        "text": "From $sp^3$ to $sp$"
+      },
+      {
+        "id": "B",
+        "text": "From $sp^3$ to $sp^2$"
+      },
+      {
+        "id": "C",
+        "text": "From $sp^2$ to $sp^3$"
+      },
+      {
+        "id": "D",
+        "text": "It remains $sp^3$ throughout"
+      }
+    ],
+    "answer": "B",
+    "solution": "In an $S_N2$ reaction, the nucleophile attacks from the opposite side to the leaving group in a single concerted step. The carbon at which substitution occurs changes its hybridisation from $sp^3$ to $sp^2$ in the pentavalent transition state, with long and weak bonds to the nucleophile and leaving group."
+  },
+  {
+    "id": "nsm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following compounds is the most reactive towards an $S_N1$ reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{PhCH}_2\\text{Cl}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Ph}-\\text{Cl}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CH}_3\\text{CHCl}(\\text{CH}_3)$"
+      },
+      {
+        "id": "D",
+        "text": "$p-\\text{NO}_2-\\text{Ph}-\\text{CH}_2-\\text{Cl}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In an $S_N1$ reaction, reactivity depends on the stability of the intermediate carbocation formed. $\\text{PhCH}_2\\text{Cl}$ ($ext{C}_6\\text{H}_5\\text{CH}_2\\text{Cl}$) forms the benzyl carbocation, which has maximum stability due to resonance, making it the most reactive among the given options."
+  },
+  {
+    "id": "nsm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which set of conditions is required for a compound to undergo $S_N\\text{NGP}$ (neighbouring group participation), and how do its two steps proceed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lone pair at the 2nd or 4th atom syn to the leaving group; Step I is $S_N1$ and Step II is $S_N2$"
+      },
+      {
+        "id": "B",
+        "text": "Lone pair at the 3rd, 5th, or 6th atom anti to the leaving group; Step I is intramolecular $S_N2$ and Step II is intermolecular $S_N2$"
+      },
+      {
+        "id": "C",
+        "text": "Lone pair at the 3rd, 5th, or 6th atom syn to the leaving group; Step I is intermolecular $S_N2$ and Step II is intramolecular $S_N2$"
+      },
+      {
+        "id": "D",
+        "text": "Carbocation rearrangement followed by internal nucleophilic attack from the same side"
+      }
+    ],
+    "answer": "B",
+    "solution": "A compound having an unshared electron pair at the 3rd, 5th, or 6th atom with respect to the leaving group, positioned anti to the leaving group, undergoes $S_N\\text{NGP}$ via Step I (intramolecular $S_N2$, the NGP step) followed by Step II (intermolecular $S_N2$). This pathway is faster than both $S_N1$ and $S_N2$."
+  },
+  {
+    "id": "nsm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In an $S_N1$ reaction, why is ionisation of $R - L$ to $R^+$ and $L^-$ feasible in the first step, and what happens to the rate if the nucleophile concentration is doubled?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ionisation is assisted by solvent solvation of $R^+$ and $L^-$; doubling $[Nu^-]$ doubles the rate"
+      },
+      {
+        "id": "B",
+        "text": "Ionisation is assisted by backside attack of $Nu^-$; doubling $[Nu^-]$ leaves the rate unchanged"
+      },
+      {
+        "id": "C",
+        "text": "Ionisation is assisted by solvent solvation of $R^+$ and $L^-$; doubling $[Nu^-]$ leaves the rate unchanged"
+      },
+      {
+        "id": "D",
+        "text": "Ionisation requires no energy; doubling $[Nu^-]$ quadruples the rate"
+      }
+    ],
+    "answer": "C",
+    "solution": "In the slow first step of an $S_N1$ reaction, ionisation is always assisted by the solvent because the energy needed to break the $R - L$ bond is largely recovered by solvation of $R^+$ and $L^-$. Since the nucleophile only attacks in the fast second step, the rate is independent of $[Nu^-]$ and remains unchanged when $[Nu^-]$ is doubled."
+  }
+]

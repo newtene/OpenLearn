@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ela-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which pair of materials represents the nearest approach to a perfectly rigid body?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mud and putty"
+      },
+      {
+        "id": "B",
+        "text": "Diamond and silicon carbide (carborundum)"
+      },
+      {
+        "id": "C",
+        "text": "Quartz and liquid water"
+      },
+      {
+        "id": "D",
+        "text": "Rubber and copper"
+      }
+    ],
+    "answer": "B",
+    "solution": "No real body is perfectly rigid, because every body deforms to some extent under suitable forces. The nearest approaches to a rigid body are diamond and silicon carbide (carborundum)."
+  },
+  {
+    "id": "ela-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A lump of wet mud is pressed by a finger and remains permanently dented after the finger is removed. Which property does this demonstrate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Elasticity"
+      },
+      {
+        "id": "B",
+        "text": "Rigidity"
+      },
+      {
+        "id": "C",
+        "text": "Plasticity"
+      },
+      {
+        "id": "D",
+        "text": "Volume elasticity"
+      }
+    ],
+    "answer": "C",
+    "solution": "Substances like mud and putty have no tendency to regain their previous shape after the deforming force is removed and get permanently deformed. This property is called plasticity."
+  },
+  {
+    "id": "ela-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement accurately describes the elastic behaviour of fluids (liquids and gases)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fluids possess both shape elasticity and volume elasticity."
+      },
+      {
+        "id": "B",
+        "text": "Fluids possess shape elasticity but no volume elasticity."
+      },
+      {
+        "id": "C",
+        "text": "Fluids possess neither shape elasticity nor volume elasticity."
+      },
+      {
+        "id": "D",
+        "text": "Fluids possess no shape elasticity, but they possess volume elasticity."
+      }
+    ],
+    "answer": "D",
+    "solution": "Fluids possess no definite shape and therefore cannot possess shape elasticity. However, their volume can be altered by suitable forces and is regained when the forces cease to act, so all matter including fluids possesses volume elasticity."
+  },
+  {
+    "id": "ela-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A vertical wire is held in static equilibrium while supporting a downward external load of $120\\text{ N}$. What is the internal restoring force developed in the wire?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$120\\text{ N}$ upward"
+      },
+      {
+        "id": "B",
+        "text": "$120\\text{ N}$ downward"
+      },
+      {
+        "id": "C",
+        "text": "$60\\text{ N}$ upward"
+      },
+      {
+        "id": "D",
+        "text": "$0\\text{ N}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "At equilibrium, the internal restoring force is equal in magnitude and opposite in direction to the applied external deforming force: $F_{\\text{restoring}} = F_{\\text{external}} = 120\\text{ N}$ directed upward."
+  },
+  {
+    "id": "ela-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the microscopic explanation of elasticity, what is true about the molecules of a solid when no deforming force is applied?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Each molecule is at its equilibrium position and the intermolecular forces are maximum."
+      },
+      {
+        "id": "B",
+        "text": "Each molecule is at its equilibrium position and the intermolecular forces are minimum."
+      },
+      {
+        "id": "C",
+        "text": "Molecules are displaced from equilibrium and restoring forces are maximum."
+      },
+      {
+        "id": "D",
+        "text": "Intermolecular forces vanish completely because atoms are rigidly locked."
+      }
+    ],
+    "answer": "B",
+    "solution": "When no deforming force is applied to a solid, each molecule sits in its equilibrium position and the intermolecular forces between the molecules are minimum. Displacing them from equilibrium changes these forces and produces restoring forces."
+  },
+  {
+    "id": "ela-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the spring-ball model of elastic solids, what do the balls and springs represent, and why does quartz behave as a nearly perfectly elastic body compared to putty?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Balls represent forces and springs represent atoms; quartz has weaker restoring forces than putty."
+      },
+      {
+        "id": "B",
+        "text": "Balls represent atoms and springs represent interatomic forces; quartz develops restoring forces that return atoms to their equilibrium positions upon force removal, whereas putty undergoes permanent deformation."
+      },
+      {
+        "id": "C",
+        "text": "Balls represent electrons and springs represent gravity; quartz is a rigid body with zero deformation."
+      },
+      {
+        "id": "D",
+        "text": "Balls represent molecules and springs represent external deforming forces; putty has higher volume elasticity than quartz."
+      }
+    ],
+    "answer": "B",
+    "solution": "In the spring-ball model, the balls represent atoms and the springs represent interatomic forces. Displacing any ball causes the spring system to restore it to its equilibrium position; quartz regains its original size and shape nearly completely, whereas plastic substances like putty remain permanently deformed."
+  }
+]

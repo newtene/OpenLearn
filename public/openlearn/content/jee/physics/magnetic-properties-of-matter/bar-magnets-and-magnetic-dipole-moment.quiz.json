@@ -1,0 +1,158 @@
+[
+  {
+    "id": "bm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When a bar magnet is suspended at its middle and allowed to rotate freely in a horizontal plane, it always comes to rest in a fixed direction. Which statement is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The North pole points approximately towards geographical north and the South pole towards geographical south."
+      },
+      {
+        "id": "B",
+        "text": "The North pole points approximately towards geographical east and the South pole towards geographical west."
+      },
+      {
+        "id": "C",
+        "text": "The magnet aligns randomly depending on its geometrical length."
+      },
+      {
+        "id": "D",
+        "text": "The magnet aligns vertically with its North pole pointing straight upward everywhere on Earth."
+      }
+    ],
+    "answer": "A",
+    "solution": "A freely suspended bar magnet rotates under Earth's magnetic field and settles in a fixed horizontal direction, with its North pole (`N`) pointing approximately towards geographical north and its South pole (`S`) pointing approximately towards geographical south. Navigators use this property to determine directions."
+  },
+  {
+    "id": "bm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is the SI unit of magnetic field strength (magnetic induction / magnetic flux density) $\\vec{B}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{A}\\cdot\\text{m}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{A}\\cdot\\text{m}^2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Tesla}$ ($\\text{T}$) or $\\text{Wb/m}^2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{N}\\cdot\\text{m}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The SI unit of magnetic field strength $B$ (also called magnetic induction or magnetic flux density) is the Tesla ($\\text{T}$), which is equivalent to Weber per square metre ($\\text{Wb/m}^2$). $\\text{A}\\cdot\\text{m}$ is the SI unit of pole strength $m$, and $\\text{A}\\cdot\\text{m}^2$ is the SI unit of magnetic dipole moment $M$."
+  },
+  {
+    "id": "bm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For a bar magnet of pole strength $m$, magnetic length $l_m$, and geometrical length $l_g$, which statement about its magnetic dipole moment $\\vec{M}$ is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\vec{M}$ is a scalar of magnitude $m l_g$ and has no fixed direction."
+      },
+      {
+        "id": "B",
+        "text": "$\\vec{M}$ is a vector directed from South (`S`) to North (`N`) with magnitude $m l_m$, where $l_m / l_g \\approx 0.84$."
+      },
+      {
+        "id": "C",
+        "text": "$\\vec{M}$ is a vector directed from North (`N`) to South (`S`) with magnitude $m l_m$, where $l_m / l_g \\approx 1.19$."
+      },
+      {
+        "id": "D",
+        "text": "Pole strength $m$ is a vector directed from South (`S`) to North (`N`)."
+      }
+    ],
+    "answer": "B",
+    "solution": "Pole strength $m$ is a scalar quantity, while magnetic dipole moment $\\vec{M}$ is a vector directed from the South pole ($-m$) to the North pole ($+m$) with magnitude $M = m l_m$. Because the poles lie slightly inside the ends of the bar magnet, $l_m$ is slightly less than $l_g$, with $l_m / l_g \\approx 0.84$."
+  },
+  {
+    "id": "bm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A test pole of pole strength $-m$ (a South pole) is placed at a point where the magnetic field is $\\vec{B}$. What is the magnetic force $\\vec{F}$ acting on this pole?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\vec{F} = m\\vec{B}$, directed along $\\vec{B}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\vec{F} = -m\\vec{B}$, directed opposite to $\\vec{B}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\vec{F} = \\vec{0}$, because only North poles experience magnetic force"
+      },
+      {
+        "id": "D",
+        "text": "$\\vec{F}$ is perpendicular to $\\vec{B}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "From the definition $\\vec{B} = \\frac{\\vec{F}}{m}$, the force on any pole of strength $m$ is $\\vec{F} = m\\vec{B}$. For a South pole ($-m$), $\\vec{F} = -m\\vec{B}$, so the force acts opposite to the direction of $\\vec{B}$."
+  },
+  {
+    "id": "bm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A uniform bar magnet of pole strength $m$ and magnetic dipole moment $M$ is cut perpendicular to its length into $3$ equal pieces. What is the pole strength and magnetic dipole moment of each piece?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pole strength $= m/3$, magnetic dipole moment $= M/3$"
+      },
+      {
+        "id": "B",
+        "text": "Pole strength $= m$, magnetic dipole moment $= M/3$"
+      },
+      {
+        "id": "C",
+        "text": "Pole strength $= m/3$, magnetic dipole moment $= M$"
+      },
+      {
+        "id": "D",
+        "text": "Pole strength $= m$, magnetic dipole moment $= M$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Cutting a bar magnet perpendicular to its length produces new opposite poles at each cut face, so each piece remains a complete dipole with both `N` and `S` poles. The pole strength $m$ of each piece remains unchanged, while its magnetic length becomes $l_m / 3$. Therefore, the new magnetic dipole moment is $M' = m(l_m / 3) = M/3$."
+  },
+  {
+    "id": "bm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A single South pole of pole strength $-m$ is placed at the origin. What is the magnetic field vector $\\vec{B}$ at the point $(a, a, 0)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\mu_0}{4\\pi} \\frac{m}{2\\sqrt{2}\\,a^2} (\\hat{i} + \\hat{j})$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\frac{\\mu_0}{4\\pi} \\frac{m}{2\\sqrt{2}\\,a^2} (\\hat{i} + \\hat{j})$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\frac{\\mu_0}{4\\pi} \\frac{m}{2\\,a^2} (\\hat{i} + \\hat{j})$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\mu_0}{4\\pi} \\frac{m}{4\\,a^2} (\\hat{i} + \\hat{j})$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The position vector from the origin to $(a, a, 0)$ is $\\vec{r} = a\\hat{i} + a\\hat{j}$, with magnitude $r = \\sqrt{a^2 + a^2} = \\sqrt{2}\\,a$, so $r^3 = 2\\sqrt{2}\\,a^3$. Using $\\vec{B} = \\left(\\frac{\\mu_0}{4\\pi}\\right)\\frac{m_{\\text{signed}}}{r^3}\\vec{r}$ with $m_{\\text{signed}} = -m$: $$\\vec{B} = \\frac{\\mu_0}{4\\pi} \\frac{-m}{2\\sqrt{2}\\,a^3} a(\\hat{i} + \\hat{j}) = -\\frac{\\mu_0}{4\\pi} \\frac{m}{2\\sqrt{2}\\,a^2} (\\hat{i} + \\hat{j}).$$"
+  }
+]

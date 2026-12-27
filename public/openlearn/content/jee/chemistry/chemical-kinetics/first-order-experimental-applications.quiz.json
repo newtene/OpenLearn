@@ -1,0 +1,158 @@
+[
+  {
+    "id": "app-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For the first-order gaseous reaction $A(g) \\rightarrow nB(g)$ starting with pure $A$ at initial pressure $P_0$, what is the final total pressure $P_f$ after infinite time?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$nP_0$"
+      },
+      {
+        "id": "B",
+        "text": "$(n - 1)P_0$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{P_0}{n}$"
+      },
+      {
+        "id": "D",
+        "text": "$(n + 1)P_0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "At $t = \\infty$, all $A(g)$ with initial pressure $P_0$ is completely converted into $n$ moles of $B(g)$ per mole of $A$. Since pressure is proportional to moles at constant volume and temperature, the final pressure is $P_f = nP_0$."
+  },
+  {
+    "id": "app-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the decomposition of aqueous $\\text{H}_2\\text{O}_2$ monitored by titrating fixed aliquots against standard $\\text{KMnO}_4$ solution, the volume $V_t$ of $\\text{KMnO}_4$ consumed at time $t$ is proportional to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The amount of $\\text{O}_2$ gas evolved"
+      },
+      {
+        "id": "B",
+        "text": "The concentration of undecomposed $\\text{H}_2\\text{O}_2$ remaining"
+      },
+      {
+        "id": "C",
+        "text": "The concentration of $\\text{H}_2\\text{O}_2$ already decomposed"
+      },
+      {
+        "id": "D",
+        "text": "The concentration of $\\text{H}_2\\text{O}$ formed"
+      }
+    ],
+    "answer": "B",
+    "solution": "$\\text{KMnO}_4$ reacts directly with the remaining undecomposed $\\text{H}_2\\text{O}_2$ in the sample. Therefore, $V_0 \\propto a$ and $V_t \\propto (a - x)$."
+  },
+  {
+    "id": "app-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the acid-catalyzed hydrolysis of methyl acetate ($ext{CH}_3\\text{COOCH}_3 + \\text{H}_2\\text{O} \\xrightarrow{\\text{HCl}} \\text{CH}_3\\text{COOH} + \\text{CH}_3\\text{OH}$) titrated against standard $\\text{NaOH}$ using phenolphthalein, which expression is proportional to the remaining ester concentration $(a - x)$ at time $t$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$V_t$"
+      },
+      {
+        "id": "B",
+        "text": "$V_t - V_0$"
+      },
+      {
+        "id": "C",
+        "text": "$V_\\infty - V_t$"
+      },
+      {
+        "id": "D",
+        "text": "$V_\\infty - V_0$"
+      }
+    ],
+    "answer": "C",
+    "solution": "$V_\\infty - V_0$ is proportional to the initial ester concentration $a$, and $V_t - V_0$ is proportional to the reacted amount $x$. Subtracting gives $(a - x) \\propto (V_\\infty - V_0) - (V_t - V_0) = V_\\infty - V_t$."
+  },
+  {
+    "id": "app-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A bacterial population follows first-order growth kinetics with a rate constant $k = 0.0693\\text{ min}^{-1}$. What is the generation time of the bacteria?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5\\text{ min}$"
+      },
+      {
+        "id": "B",
+        "text": "$10\\text{ min}$"
+      },
+      {
+        "id": "C",
+        "text": "$14.4\\text{ min}$"
+      },
+      {
+        "id": "D",
+        "text": "$20\\text{ min}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The generation time is the time required for the population to double ($x = a$), which is $t = \\frac{0.693}{k} = \\frac{0.693}{0.0693} = 10\\text{ min}$."
+  },
+  {
+    "id": "app-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For the first-order gaseous reaction $A(g) \\rightarrow 2B(g)$, the initial pressure is $P_0 = 120\\text{ mmHg}$. After $20\\text{ min}$, the total pressure is $P_t = 180\\text{ mmHg}$. What is the rate constant $k$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{2.303}{20}\\log(2)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2.303}{20}\\log\\left(\\frac{3}{2}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2.303}{20}\\log(3)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2.303}{20}\\log(4)$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For $n = 2$, $P_t = P_0 + x \\implies x = 180 - 120 = 60\\text{ mmHg}$. Thus $P_A = P_0 - x = 120 - 60 = 60\\text{ mmHg}$, and $k = \\frac{2.303}{20}\\log\\left(\\frac{P_0}{P_A}\\right) = \\frac{2.303}{20}\\log\\left(\\frac{120}{60}\\right) = \\frac{2.303}{20}\\log(2)$."
+  },
+  {
+    "id": "app-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a first-order reversible reaction $A \\underset{k_b}{\\overset{k_f}{\\rightleftharpoons}} B$ starting with pure $A$, the equilibrium concentration of $B$ is $x_{\\text{eq}} = 0.60\\text{ M}$. If $[B] = 0.45\\text{ M}$ at $t = 10\\text{ s}$, what is the value of $k_f + k_b$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{10}\\ln(2)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{10}\\ln(3)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{10}\\ln(4)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{10}\\ln\\left(\\frac{4}{3}\\right)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using $k_f + k_b = \\frac{1}{t}\\ln\\left(\\frac{x_{\\text{eq}}}{x_{\\text{eq}} - x}\\right)$, we substitute $x_{\\text{eq}} = 0.60$, $x = 0.45$, and $t = 10\\text{ s}$: $k_f + k_b = \\frac{1}{10}\\ln\\left(\\frac{0.60}{0.60 - 0.45}\\right) = \\frac{1}{10}\\ln\\left(\\frac{0.60}{0.15}\\right) = \\frac{1}{10}\\ln(4)$."
+  }
+]

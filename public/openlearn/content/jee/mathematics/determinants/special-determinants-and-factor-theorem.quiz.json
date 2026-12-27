@@ -1,0 +1,158 @@
+[
+  {
+    "id": "spc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the value of the determinant $\\begin{vmatrix} 0 & 5 & -7 \\\\ -5 & 0 & 3 \\\\ 7 & -3 & 0 \\end{vmatrix}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$105$"
+      },
+      {
+        "id": "C",
+        "text": "$-105$"
+      },
+      {
+        "id": "D",
+        "text": "$210$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The given determinant is a $3 \\times 3$ skew-symmetric determinant because all diagonal entries are $0$ and $a_{ij} = -a_{ji}$. Every skew-symmetric determinant of odd order equals $0$."
+  },
+  {
+    "id": "spc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Using the cyclic determinant identity, evaluate $\\begin{vmatrix} 1 & 2 & 3 \\\\ 2 & 3 & 1 \\\\ 3 & 1 & 2 \\end{vmatrix}$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$18$"
+      },
+      {
+        "id": "B",
+        "text": "$-18$"
+      },
+      {
+        "id": "C",
+        "text": "$36$"
+      },
+      {
+        "id": "D",
+        "text": "$-36$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $\\begin{vmatrix} a & b & c \\\\ b & c & a \\\\ c & a & b \\end{vmatrix} = -(a+b+c)(a^2+b^2+c^2-ab-bc-ac)$ with $a=1, b=2, c=3$: $-(1+2+3)(1+4+9-2-6-3) = -6(3) = -18$."
+  },
+  {
+    "id": "spc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $\\alpha, \\beta, \\gamma$ are the roots of $x^3 + 3x^2 - 4x + 5 = 0$, what is the value of $\\begin{vmatrix} \\alpha & \\beta & \\gamma \\\\ \\beta & \\gamma & \\alpha \\\\ \\gamma & \\alpha & \\beta \\end{vmatrix}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-63$"
+      },
+      {
+        "id": "B",
+        "text": "$9$"
+      },
+      {
+        "id": "C",
+        "text": "$63$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "C",
+    "solution": "By Vieta's formulas, $\\alpha + \\beta + \\gamma = -3$ and $\\alpha\\beta + \\beta\\gamma + \\gamma\\alpha = -4$. The cyclic determinant equals $-(\\alpha+\\beta+\\gamma)[(\\alpha+\\beta+\\gamma)^2 - 3(\\alpha\\beta+\\beta\\gamma+\\gamma\\alpha)] = -(-3)[(-3)^2 - 3(-4)] = 3(9 + 12) = 63$."
+  },
+  {
+    "id": "spc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Let $D(x) = \\begin{vmatrix} x & 1 & 1 \\\\ 1 & x & 1 \\\\ 1 & 1 & x \\end{vmatrix}$. By the factor theorem for determinants, what is the highest power of $(x - 1)$ that divides $D(x)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$3$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At $x = 1$, all $r = 3$ rows become identical: $(1, 1, 1)$. By the factor theorem, $(x - 1)^{r-1} = (x - 1)^2$ divides $D(x)$. Since $D(x) = (x - 1)^2(x + 2)$, the highest power of $(x - 1)$ is $2$."
+  },
+  {
+    "id": "spc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the value of $\\begin{vmatrix} 1 & 1 & 1 \\\\ 2 & 3 & 5 \\\\ 8 & 27 & 125 \\end{vmatrix}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6$"
+      },
+      {
+        "id": "B",
+        "text": "$30$"
+      },
+      {
+        "id": "C",
+        "text": "$60$"
+      },
+      {
+        "id": "D",
+        "text": "$-60$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since $8 = 2^3$, $27 = 3^3$, and $125 = 5^3$, apply $\\begin{vmatrix} 1 & 1 & 1 \\\\ a & b & c \\\\ a^3 & b^3 & c^3 \\end{vmatrix} = (a-b)(b-c)(c-a)(a+b+c)$ with $a=2, b=3, c=5$: $(2-3)(3-5)(5-2)(2+3+5) = (-1)(-2)(3)(10) = 60$."
+  },
+  {
+    "id": "spc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $a, b, c$ are distinct real numbers such that $\\begin{vmatrix} a & b & c \\\\ b & c & a \\\\ c & a & b \\end{vmatrix} = 0$, which of the following must be true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$a + b + c = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$ab + bc + ca = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$a^2 + b^2 + c^2 = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$abc = 0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The cyclic determinant equals $-\\frac{1}{2}(a+b+c)[(a-b)^2 + (b-c)^2 + (c-a)^2] = 0$. Since $a, b, c$ are distinct real numbers, $(a-b)^2 + (b-c)^2 + (c-a)^2 > 0$. Therefore, $a + b + c = 0$ must hold."
+  }
+]

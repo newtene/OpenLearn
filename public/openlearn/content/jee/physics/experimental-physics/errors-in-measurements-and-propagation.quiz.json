@@ -1,0 +1,158 @@
+[
+  {
+    "id": "err-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement correctly describes systematic errors?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They have no fixed sign or size and can be reduced by averaging."
+      },
+      {
+        "id": "B",
+        "text": "They have the same sign and size for all measurements and are removed before calculations."
+      },
+      {
+        "id": "C",
+        "text": "They are always equal to the least count of the measuring instrument."
+      },
+      {
+        "id": "D",
+        "text": "They only affect the precision of a measurement, not its accuracy."
+      }
+    ],
+    "answer": "B",
+    "solution": "Systematic errors arise from procedural flaws or miscalibration (such as zero error or bench error). They have the same size and sign for all measurements and should be determined and removed before beginning calculations."
+  },
+  {
+    "id": "err-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A measurement has a very small random error, but the instrument has a large, uncorrected zero error. How is this measurement classified?",
+    "options": [
+      {
+        "id": "A",
+        "text": "High precision and high accuracy"
+      },
+      {
+        "id": "B",
+        "text": "Low precision and high accuracy"
+      },
+      {
+        "id": "C",
+        "text": "High precision and low accuracy"
+      },
+      {
+        "id": "D",
+        "text": "Low precision and low accuracy"
+      }
+    ],
+    "answer": "C",
+    "solution": "High precision corresponds to a small random error. High accuracy requires both small random error and small systematic error. Because a large uncorrected zero error (systematic error) is present, the measurement has high precision but low accuracy."
+  },
+  {
+    "id": "err-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In an optical bench experiment, the object distance $u$ is found by subtracting the positions of the object needle and the lens. If the error in each position reading is $0.5\\text{ mm}$, what is the worst-case error in $u$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0\\text{ mm}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.25\\text{ mm}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.5\\text{ mm}$"
+      },
+      {
+        "id": "D",
+        "text": "$1.0\\text{ mm}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "For subtraction $R = A - B$, the worst-case absolute errors add: $r = a + b$. Here, $\\Delta u = 0.5\\text{ mm} + 0.5\\text{ mm} = 1.0\\text{ mm}$."
+  },
+  {
+    "id": "err-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $R = Q^{-3}$, what is the relative error $\\frac{r}{R}$ in terms of the relative error $\\frac{q}{Q}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{q}{3Q}$"
+      },
+      {
+        "id": "B",
+        "text": "$3\\frac{q}{Q}$"
+      },
+      {
+        "id": "C",
+        "text": "$-3\\frac{q}{Q}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\left(\\frac{q}{Q}\\right)^3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By the power rule, when a quantity $Q$ is raised to a power $P$, the relative error in the result is $P$ times the relative error in $Q$. This also holds for negative powers (using the magnitude so error limits add positively), giving $\\frac{r}{R} = 3\\frac{q}{Q}$."
+  },
+  {
+    "id": "err-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A quantity $R$ is given by $R = \\frac{XY}{X + Y}$. If $X = 10 \\pm 0.1\\text{ }\\Omega$ and $Y = 10 \\pm 0.1\\text{ }\\Omega$, what is the absolute error $r$ in $R$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.025\\text{ }\\Omega$"
+      },
+      {
+        "id": "B",
+        "text": "$0.05\\text{ }\\Omega$"
+      },
+      {
+        "id": "C",
+        "text": "$0.10\\text{ }\\Omega$"
+      },
+      {
+        "id": "D",
+        "text": "$0.15\\text{ }\\Omega$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Because the numerator and denominator depend on the same variables, rewrite as $\\frac{1}{R} = \\frac{1}{X} + \\frac{1}{Y}$, which gives $R = 5\\text{ }\\Omega$ and $\\frac{r}{R^2} = \\frac{x}{X^2} + \\frac{y}{Y^2}$. Substituting values: $\\frac{r}{25} = \\frac{0.1}{100} + \\frac{0.1}{100} = 0.002$, so $r = 25 \\times 0.002 = 0.05\\text{ }\\Omega$."
+  },
+  {
+    "id": "err-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The kinetic energy of a body is calculated using $K = \\frac{1}{2}mv^2$. If $m = 2.0 \\pm 0.04\\text{ kg}$ and $v = 5.0 \\pm 0.1\\text{ m/s}$, what is the estimated absolute error in $K$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.5\\text{ J}$"
+      },
+      {
+        "id": "B",
+        "text": "$1.0\\text{ J}$"
+      },
+      {
+        "id": "C",
+        "text": "$1.5\\text{ J}$"
+      },
+      {
+        "id": "D",
+        "text": "$2.0\\text{ J}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "First compute $K = \\frac{1}{2}(2.0)(5.0)^2 = 25\\text{ J}$. Using the product and power rules, $\\frac{\\Delta K}{K} = \\frac{\\Delta m}{m} + 2\\frac{\\Delta v}{v} = \\frac{0.04}{2.0} + 2\\left(\\frac{0.1}{5.0}\\right) = 0.02 + 0.04 = 0.06$. Thus, $\\Delta K = 0.06 \\times 25 = 1.5\\text{ J}$."
+  }
+]

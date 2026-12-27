@@ -1,0 +1,158 @@
+[
+  {
+    "id": "psm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A vertical piston of mass $m$ and cross-sectional area $A$ is attached to an initially relaxed ceiling spring of force constant $K$ and exposed to atmospheric pressure $P_0$. If the gas below pushes the piston upward slowly by a height $h$, what is the total work done by the gas?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$mgh + P_0 A h + \\frac{1}{2}Kh^2$"
+      },
+      {
+        "id": "B",
+        "text": "$mgh + P_0 A h - \\frac{1}{2}Kh^2$"
+      },
+      {
+        "id": "C",
+        "text": "$P_0 A h + Kh^2$"
+      },
+      {
+        "id": "D",
+        "text": "$mgh + \\frac{1}{2}Kh^2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Because the piston moves slowly, net force is zero at every instant: $PA = mg + P_0 A + Ky$. Integrating $PA\\,dy$ from $y = 0$ to $h$ gives $W = mgh + P_0 A h + \\frac{1}{2}Kh^2$."
+  },
+  {
+    "id": "psm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "An ideal gas at equilibrium pressure $P_0$ and volume $V_0$ is enclosed in an adiabatic cylinder by a piston of area $A$. If the piston is displaced slightly inward by a small distance $y$, what is the magnitude of the restoring force exerted by the gas?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{P_0 A^2}{V_0}y$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\gamma P_0 A^2}{V_0}y$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\gamma P_0 A}{V_0}y$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{P_0 V_0}{\\gamma A^2}y$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For an adiabatic process $PV^\\gamma = \\text{constant}$, $\\frac{dP}{dV} = -\\gamma\\frac{P_0}{V_0}$. With $dV = -A\\,dy$, we get $dP = \\gamma\\frac{P_0}{V_0}A\\,dy$, so the restoring force is $F = dP \\cdot A = \\frac{\\gamma P_0 A^2}{V_0}y$."
+  },
+  {
+    "id": "psm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An ideal monatomic gas is confined by a spring-loaded piston ($A = 8 \\times 10^{-3}\\text{ m}^2$, $K = 8000\\text{ N/m}$) initially at $P_0 = 10^5\\text{ N/m}^2$, $V_0 = 2.4 \\times 10^{-3}\\text{ m}^3$, and $T_0 = 300\\text{ K}$ with the spring relaxed. If the gas is heated slowly until the piston moves out by $0.1\\text{ m}$, what is the final temperature of the gas?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$400\\text{ K}$"
+      },
+      {
+        "id": "B",
+        "text": "$600\\text{ K}$"
+      },
+      {
+        "id": "C",
+        "text": "$800\\text{ K}$"
+      },
+      {
+        "id": "D",
+        "text": "$1200\\text{ K}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Final pressure is $P_F = P_0 + \\frac{Kx}{A} = 10^5 + \\frac{8000 \\times 0.1}{8 \\times 10^{-3}} = 2 \\times 10^5\\text{ N/m}^2$. Final volume is $V_F = 2.4 \\times 10^{-3} + (0.1)(8 \\times 10^{-3}) = 3.2 \\times 10^{-3}\\text{ m}^3$. Thus $T_F = \\frac{P_F}{P_I}\\frac{V_F}{V_I}T_I = 2 \\times \\frac{3.2}{2.4} \\times 300 = 800\\text{ K}$."
+  },
+  {
+    "id": "psm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "$2\\text{ mol}$ of an ideal monatomic gas is enclosed in a vertical adiabatic cylinder fitted with a freely moving adiabatic piston of mass $m$ and area $A$ under atmospheric pressure $P_0$. If a heater supplies heat at a constant rate $q\\text{ J/s}$ under isobaric conditions, what is the constant upward velocity $v$ of the piston?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{2q}{5(P_0 A + mg)}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2q}{3(P_0 A + mg)}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{q}{5(P_0 A + mg)}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{5q}{2(P_0 A + mg)}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Under isobaric heating of $2\\text{ mol}$ of monatomic gas ($C_P = \\frac{5R}{2}$), $q = nC_P\\frac{dT}{dt} = 5R\\frac{dT}{dt}$. From the First Law rate equation, $n(C_P - C_V)\\frac{dT}{dt} = PAv \\implies 2R\\frac{dT}{dt} = PAv \\implies \\frac{2q}{5} = PAv$. Since $PA = P_0 A + mg$, $v = \\frac{2q}{5(P_0 A + mg)}$."
+  },
+  {
+    "id": "psm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A thin piston freely divides a horizontal cylinder into two equal parts, each containing ideal gas at $(P_0, V_0, T_0)$. Compare the external work required to slowly move the piston to achieve a volume ratio $\\eta = \\frac{V_2}{V_1}$ when (i) the process is isothermal ($W_{\\text{iso}}$) versus (ii) the outer cylinder is thermally insulated and the piston is conducting ($W_{\\text{ins}}$). Which expression gives $W_{\\text{ins}}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$P_0 V_0 \\ln\\left[\\frac{(1+\\eta)^2}{4\\eta}\\right]$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2 P_0 V_0}{\\gamma - 1}\\left[\\frac{(1+\\eta)^{\\gamma - 1}}{(4\\eta)^{\\frac{\\gamma - 1}{2}}} - 1\\right]$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{P_0 V_0}{\\gamma - 1}\\left[\\frac{(1+\\eta)^2}{4\\eta} - 1\\right]$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2 P_0 V_0}{\\gamma - 1}\\left[1 - \\frac{(4\\eta)^{\\frac{\\gamma - 1}{2}}}{(1+\\eta)^{\\gamma - 1}}\\right]$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For the thermally insulated cylinder with a conducting piston, $dQ = 0$ and both chambers share temperature $T$, so $dW_{\\text{ext}} = 2nC_V\\,dT = -nRT\\left(\\frac{dV_1}{V_1} + \\frac{dV_2}{V_2}\\right)$. Integrating gives $T = T_0\\frac{(1+\\eta)^{\\gamma - 1}}{(4\\eta)^{(\\gamma - 1)/2}}$, and $W_{\\text{ext}} = 2nC_V(T - T_0) = \\frac{2P_0 V_0}{\\gamma - 1}\\left[\\frac{(1+\\eta)^{\\gamma - 1}}{(4\\eta)^{(\\gamma - 1)/2}} - 1\\right]$."
+  },
+  {
+    "id": "psm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An adiabatic piston of mass $m$ and area $A$ (equilibrium gas pressure $P_0$, volume $V_0$, adiabatic constant $\\gamma$) is attached to the axle of a massless movable pulley. A string around this pulley has one end attached to a ceiling spring $K_1$ and the other end passing over a fixed pulley to a grounded spring $K_2$. What is the time period $T$ of small vertical oscillations of the piston?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\pi\\sqrt{\\frac{m}{\\frac{\\gamma P_0 A^2}{V_0} + K_1 + K_2}}$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\pi\\sqrt{\\frac{m}{\\frac{\\gamma P_0 A^2}{V_0} + \\frac{K_1 K_2}{K_1 + K_2}}}$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\pi\\sqrt{\\frac{m}{\\frac{\\gamma P_0 A^2}{V_0} + \\frac{4K_1 K_2}{K_1 + K_2}}}$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\pi\\sqrt{\\frac{m}{\\frac{P_0 A^2}{V_0} + \\frac{4K_1 K_2}{K_1 + K_2}}}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For piston displacement $y$, $y_1 + y_2 = 2y$ and $K_1 y_1 = K_2 y_2$, giving $y_1 = \\frac{2K_2 y}{K_1 + K_2}$. The restoring tension on the piston is $\\Delta T = 2K_1 y_1 = \\frac{4K_1 K_2}{K_1 + K_2}y$. Adding the adiabatic gas restoring stiffness $\\frac{\\gamma P_0 A^2}{V_0}$ yields $T = 2\\pi\\sqrt{\\frac{m}{\\frac{\\gamma P_0 A^2}{V_0} + \\frac{4K_1 K_2}{K_1 + K_2}}}$."
+  }
+]

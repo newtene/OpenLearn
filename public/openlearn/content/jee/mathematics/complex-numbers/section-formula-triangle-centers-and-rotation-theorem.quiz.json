@@ -1,0 +1,158 @@
+[
+  {
+    "id": "str-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $C(z)$ divides the line segment joining $P(z_1)$ and $Q(z_2)$ externally in the ratio $3 : 2$, then $z$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{3z_2 + 2z_1}{5}$"
+      },
+      {
+        "id": "B",
+        "text": "$3z_2 - 2z_1$"
+      },
+      {
+        "id": "C",
+        "text": "$3z_1 - 2z_2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2z_2 - 3z_1}{5}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By the external section formula, $z = \\frac{m z_2 - n z_1}{m - n}$. Substituting $m = 3$ and $n = 2$ gives $z = \\frac{3z_2 - 2z_1}{3 - 2} = 3z_2 - 2z_1$."
+  },
+  {
+    "id": "str-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For a triangle with vertices $A(z_1), B(z_2), C(z_3)$ and side lengths $a = BC, b = CA, c = AB$, what is the affix of its incentre $I$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{z_1 + z_2 + z_3}{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{a z_1 + b z_2 + c z_3}{a + b + c}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{a z_1 + b z_2 + c z_3}{3}$"
+      },
+      {
+        "id": "D",
+        "text": "$z_1 + z_2 + z_3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The incentre $I$ of $\\triangle ABC$ is the weighted average of the vertices by the opposite side lengths: $z_I = \\frac{a z_1 + b z_2 + c z_3}{a + b + c}$."
+  },
+  {
+    "id": "str-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The vertices $A(z_1), B(z_2), C(z_3)$ of $\\triangle ABC$ are inscribed in the circle $|z| = 5$. If $G(z_G)$ is the centroid and $H(z_H)$ is the orthocentre of $\\triangle ABC$, then $z_H$ equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{z_1 + z_2 + z_3}{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{z_1 + z_2 + z_3}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$z_1 + z_2 + z_3$"
+      },
+      {
+        "id": "D",
+        "text": "$5(z_1 + z_2 + z_3)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since $A, B, C$ lie on $|z| = 5$, the circumcentre $O$ is at the origin ($z_O = 0$). Using $OG : GH = 1 : 2$, we have $z_G = \\frac{2(0) + 1(z_H)}{3}$, so $z_H = 3z_G = z_1 + z_2 + z_3$."
+  },
+  {
+    "id": "str-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The complex number $z = 1 + i$ is rotated through an angle $\\frac{3\\pi}{2}$ in the anticlockwise direction about the origin and stretched by an additional $\\sqrt{2}$ units. The new complex number is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-\\sqrt{2} - \\sqrt{2}i$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sqrt{2} - i\\sqrt{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$2 - \\sqrt{2}i$"
+      },
+      {
+        "id": "D",
+        "text": "$2 - 2i$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Here $|z| = \\sqrt{1^2 + 1^2} = \\sqrt{2}$, so the new modulus is $|z_1| = |z| + \\sqrt{2} = 2\\sqrt{2}$. By the Rotation Theorem, $\\frac{z_1}{z} = \\frac{|z_1|}{|z|} e^{i 3\\pi/2} = 2\\left(\\cos\\frac{3\\pi}{2} + i\\sin\\frac{3\\pi}{2}\\right) = -2i$. Thus $z_1 = (1 + i)(-2i) = 2 - 2i$."
+  },
+  {
+    "id": "str-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $z_1$ and $z_2$ are two non-zero complex numbers such that $\\frac{z_1}{z_2} + \\frac{z_2}{z_1} = 1$, then the origin, $z_1$, and $z_2$ form the vertices of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A right-angled triangle"
+      },
+      {
+        "id": "B",
+        "text": "An equilateral triangle"
+      },
+      {
+        "id": "C",
+        "text": "A scalene triangle"
+      },
+      {
+        "id": "D",
+        "text": "Three collinear points"
+      }
+    ],
+    "answer": "B",
+    "solution": "Let $w = \\frac{z_1}{z_2}$. Then $w + \\frac{1}{w} = 1 \\implies w^2 - w + 1 = 0 \\implies w = \\frac{1 \\pm i\\sqrt{3}}{2} = e^{\\pm i\\pi/3}$. Thus $|z_1| = |z_2|$ and the angle between $z_1$ and $z_2$ at the origin is $\\frac{\\pi}{3}$, so the origin, $z_1$, and $z_2$ form an equilateral triangle."
+  },
+  {
+    "id": "str-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $z_1$ and $z_2$ represent two consecutive vertices of a regular hexagon, then a complex number $z_3$ representing the vertex adjacent to $z_2$ (other than $z_1$) is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-\\frac{1}{2}(1 \\pm i\\sqrt{3})z_1 + \\frac{1}{2}(3 \\pm i\\sqrt{3})z_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{2}(1 \\pm i\\sqrt{3})z_1 + \\frac{1}{2}(1 \\mp i\\sqrt{3})z_2$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\frac{1}{2}(1 \\pm i\\sqrt{3})z_1 + \\frac{1}{2}(1 \\pm i\\sqrt{3})z_2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{2}(3 \\pm i\\sqrt{3})z_1 - \\frac{1}{2}(1 \\pm i\\sqrt{3})z_2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Since $|z_1 - z_2| = |z_3 - z_2|$ and $\\angle z_1 z_2 z_3 = \\frac{2\\pi}{3}$, the Rotation Theorem gives $\\frac{z_1 - z_2}{z_3 - z_2} = e^{\\pm i 2\\pi/3} = \\alpha$, where $\\alpha = \\frac{-1 \\pm i\\sqrt{3}}{2}$ satisfies $\\alpha^3 = 1$. Multiplying by $\\alpha^2$ gives $z_3 - z_2 = \\alpha^2(z_1 - z_2)$, so $z_3 = \\alpha^2 z_1 + (1 - \\alpha^2)z_2 = -\\frac{1}{2}(1 \\pm i\\sqrt{3})z_1 + \\frac{1}{2}(3 \\pm i\\sqrt{3})z_2$."
+  }
+]

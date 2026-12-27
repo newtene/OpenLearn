@@ -1,0 +1,158 @@
+[
+  {
+    "id": "inst-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a moving-coil galvanometer, the equilibrium angular deflection $\\phi$ of the pointer is related to the current $I$ in the coil by which relation, and how is current sensitivity ($CS$) defined?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$I \\propto \\phi$ and $CS = \\frac{\\phi}{I}$"
+      },
+      {
+        "id": "B",
+        "text": "$I \\propto \\frac{1}{\\phi}$ and $CS = I\\phi$"
+      },
+      {
+        "id": "C",
+        "text": "$I \\propto \\phi^2$ and $CS = \\frac{I}{\\phi}$"
+      },
+      {
+        "id": "D",
+        "text": "$I \\propto \\phi$ and $CS = \\frac{I}{\\phi}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In a moving-coil galvanometer, the magnetic torque proportional to $I$ is balanced by the spring restoring torque proportional to $\\phi$, giving $I \\propto \\phi$. Current sensitivity is defined as the deflection per unit current, $CS = \\frac{\\phi}{I}$."
+  },
+  {
+    "id": "inst-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "To convert a galvanometer into an ammeter and use it to measure current in a circuit, how should the shunt resistance and the resulting ammeter be connected?",
+    "options": [
+      {
+        "id": "A",
+        "text": "High resistance in series with the coil; ammeter connected in parallel"
+      },
+      {
+        "id": "B",
+        "text": "Low resistance in parallel with the coil; ammeter connected in series"
+      },
+      {
+        "id": "C",
+        "text": "Low resistance in series with the coil; ammeter connected in parallel"
+      },
+      {
+        "id": "D",
+        "text": "High resistance in parallel with the coil; ammeter connected in series"
+      }
+    ],
+    "answer": "B",
+    "solution": "A galvanometer is converted into an ammeter by connecting a low resistance (shunt) in parallel with its coil, and the ammeter is connected in series in the circuit to measure current."
+  },
+  {
+    "id": "inst-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following correctly describes a demerit of attaching a shunt resistance across a galvanometer?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It increases the risk of burning the galvanometer coil."
+      },
+      {
+        "id": "B",
+        "text": "It prevents the galvanometer from being converted into an ammeter."
+      },
+      {
+        "id": "C",
+        "text": "It decreases the sensitivity of the galvanometer."
+      },
+      {
+        "id": "D",
+        "text": "It makes the ammeter range fixed and impossible to change."
+      }
+    ],
+    "answer": "C",
+    "solution": "Protecting the coil from burning, converting the galvanometer into an ammeter, and changing the ammeter's range are merits of a shunt. Its demerit is that shunt resistance decreases the sensitivity of the galvanometer."
+  },
+  {
+    "id": "inst-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A galvanometer of coil resistance $R_G = 25\\ \\Omega$ gives full-scale deflection for a current $I_G = 2\\text{ mA}$. What resistance must be connected in series to convert it into a voltmeter of range $10\\text{ V}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5000\\ \\Omega$"
+      },
+      {
+        "id": "B",
+        "text": "$4975\\ \\Omega$"
+      },
+      {
+        "id": "C",
+        "text": "$5025\\ \\Omega$"
+      },
+      {
+        "id": "D",
+        "text": "$2475\\ \\Omega$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using the voltmeter conversion formula $R_S = \\frac{V}{I_G} - R_G$, with $V = 10\\text{ V}$, $I_G = 2 \\times 10^{-3}\\text{ A}$, and $R_G = 25\\ \\Omega$: $$R_S = \\frac{10}{2 \\times 10^{-3}} - 25 = 5000 - 25 = 4975\\ \\Omega.$$"
+  },
+  {
+    "id": "inst-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When a shunt of $4\\ \\Omega$ is attached to a galvanometer, the deflection reduces to $\\frac{1}{5}$ of the total current's deflection. If an additional shunt of $2\\ \\Omega$ is attached in parallel with the first shunt, what fraction of the total current will now pass through the galvanometer?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{10}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{12}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{13}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{15}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Initially, with a $4\\ \\Omega$ shunt, $\\frac{I}{5} \\times G = \\frac{4I}{5} \\times 4 \\implies G = 16\\ \\Omega$. When an additional $2\\ \\Omega$ shunt is connected in parallel, the combined shunt resistance is $S_{\\text{eq}} = \\frac{4 \\times 2}{4 + 2} = \\frac{4}{3}\\ \\Omega$. For the new current $I'$ through the galvanometer: $$I' \\times 16 = \\frac{4}{3}(I - I') \\implies 48 I' = 4I - 4I' \\implies 52 I' = 4I \\implies I' = \\frac{I}{13}.$$"
+  },
+  {
+    "id": "inst-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the Ohm's law verification circuit, a student mistakenly connects the ammeter in parallel with the test resistor $R$ (alongside the voltmeter). What will be observed on the meters?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ammeter reading $I$ will be very large and voltmeter reading $V$ will be very low."
+      },
+      {
+        "id": "B",
+        "text": "Ammeter reading $I$ will be very low and voltmeter reading $V$ will be very large."
+      },
+      {
+        "id": "C",
+        "text": "Both ammeter and voltmeter readings will be zero."
+      },
+      {
+        "id": "D",
+        "text": "The $I$–$V$ ratio will remain unchanged and equal to $R$."
+      }
+    ],
+    "answer": "A",
+    "solution": "Because an ammeter has very low resistance, connecting it in parallel with $R$ causes almost all of the current to bypass $R$ and flow through the ammeter, making $I$ very large. Since the voltmeter has very high resistance and sits across the near-short-circuited parallel branch, its reading $V$ will be very low."
+  }
+]

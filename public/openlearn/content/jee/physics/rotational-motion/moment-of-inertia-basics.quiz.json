@@ -1,0 +1,158 @@
+[
+  {
+    "id": "moi-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following does the moment of inertia of a rigid body NOT depend on?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Axis of rotation"
+      },
+      {
+        "id": "B",
+        "text": "Shape and size of the body"
+      },
+      {
+        "id": "C",
+        "text": "Density of the material"
+      },
+      {
+        "id": "D",
+        "text": "Angular velocity of the body"
+      }
+    ],
+    "answer": "D",
+    "solution": "Moment of inertia depends on the axis of rotation, shape of the body, size of the body, and density of the material. It does not depend on angular velocity $\\omega$."
+  },
+  {
+    "id": "moi-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A uniform hollow cylinder of mass $M$, radius $R$, and length $L$ rotates about its geometrical axis. What is its moment of inertia?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2}MR^2$"
+      },
+      {
+        "id": "B",
+        "text": "$MR^2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{12}ML^2$"
+      },
+      {
+        "id": "D",
+        "text": "$MR^2 + \\frac{1}{12}ML^2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Every mass element $dm$ of a thin hollow cylinder lies at the same perpendicular distance $R$ from the geometrical axis, so $I = \\int R^2 \\, dm = MR^2$, independent of length $L$."
+  },
+  {
+    "id": "moi-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two point masses $m_1 = 2\\text{ kg}$ and $m_2 = 4\\text{ kg}$ are separated by a distance of $3\\text{ m}$. What is the moment of inertia of the system about an axis passing through $m_1$ and perpendicular to the line joining them?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$18\\text{ kg m}^2$"
+      },
+      {
+        "id": "B",
+        "text": "$36\\text{ kg m}^2$"
+      },
+      {
+        "id": "C",
+        "text": "$54\\text{ kg m}^2$"
+      },
+      {
+        "id": "D",
+        "text": "$0\\text{ kg m}^2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since the axis passes through $m_1$, its perpendicular distance is $0$, contributing $0$. Mass $m_2$ is at perpendicular distance $3\\text{ m}$, so $$I = 0 + m_2(3)^2 = 4 \\times 9 = 36\\text{ kg m}^2$$."
+  },
+  {
+    "id": "moi-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Three particles, each of mass $m$, are placed at the vertices of an equilateral triangle of side $a$. What is the moment of inertia of the system about an axis coinciding with one of the sides of the triangle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{5}{4}ma^2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{3}{4}ma^2$"
+      },
+      {
+        "id": "C",
+        "text": "$ma^2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{2}ma^2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The two particles lying on the chosen side contribute $0$ because their perpendicular distance from the axis is zero. The third particle is at a perpendicular distance equal to the altitude $\\frac{\\sqrt{3}}{2}a$, giving $$I = m\\left(\\frac{\\sqrt{3}}{2}a\\right)^2 = \\frac{3}{4}ma^2$$."
+  },
+  {
+    "id": "moi-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Three point masses of $2\\text{ kg}$, $5\\text{ kg}$, and $1\\text{ kg}$ are located at $(0, 1, 0)$, $(0, 1, 1)$, and $(1, 1, 1)$ respectively (in meters). What is the moment of inertia of the system about the $y$-axis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$7\\text{ kg m}^2$"
+      },
+      {
+        "id": "B",
+        "text": "$9\\text{ kg m}^2$"
+      },
+      {
+        "id": "C",
+        "text": "$14\\text{ kg m}^2$"
+      },
+      {
+        "id": "D",
+        "text": "$11\\text{ kg m}^2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The perpendicular distance from the $y$-axis is $\\sqrt{x^2 + z^2}$. Thus, $r_1 = 0$, $r_2 = \\sqrt{0^2 + 1^2} = 1\\text{ m}$, and $r_3 = \\sqrt{1^2 + 1^2} = \\sqrt{2}\\text{ m}$. Hence, $$I_{yy'} = 2(0)^2 + 5(1)^2 + 1(\\sqrt{2})^2 = 0 + 5 + 2 = 7\\text{ kg m}^2$$."
+  },
+  {
+    "id": "moi-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the radius of gyration of a solid uniform sphere of radius $R$ about a tangent to its surface?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sqrt{\\frac{2}{5}}R$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sqrt{\\frac{2}{3}}R$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{\\frac{5}{3}}R$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sqrt{\\frac{7}{5}}R$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Using the parallel-axis theorem from the diameter ($I_{CM} = \\frac{2}{5}MR^2$) to a tangent at distance $d = R$, we get $$I_{\\text{tangent}} = \\frac{2}{5}MR^2 + MR^2 = \\frac{7}{5}MR^2$$. Setting $I_{\\text{tangent}} = MK^2$ yields $$K = \\sqrt{\\frac{7}{5}}R$$."
+  }
+]

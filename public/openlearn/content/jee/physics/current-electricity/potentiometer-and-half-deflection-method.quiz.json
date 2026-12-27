@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pot-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why is a potentiometer preferred over a standard voltmeter for measuring the EMF of a cell?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It draws zero current from the cell at the null point, acting like an ideal voltmeter."
+      },
+      {
+        "id": "B",
+        "text": "It has zero resistance, allowing maximum current to flow through the cell."
+      },
+      {
+        "id": "C",
+        "text": "It measures EMF based on the maximum deflection of a galvanometer."
+      },
+      {
+        "id": "D",
+        "text": "It does not require any primary power source to operate."
+      }
+    ],
+    "answer": "A",
+    "solution": "A practical voltmeter has finite resistance and draws some current from the circuit, which alters the potential difference being measured. A potentiometer works on the null deflection method and draws zero current from the test cell at the balance point, making it behave like an ideal voltmeter."
+  },
+  {
+    "id": "pot-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which properties make Manganin or Constantan suitable for a potentiometer wire?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Low resistivity and high thermal expansion coefficient"
+      },
+      {
+        "id": "B",
+        "text": "High resistivity and low thermal expansion coefficient"
+      },
+      {
+        "id": "C",
+        "text": "Zero resistivity and high melting point"
+      },
+      {
+        "id": "D",
+        "text": "High resistivity and high thermal expansion coefficient"
+      }
+    ],
+    "answer": "B",
+    "solution": "A potentiometer wire should have high resistivity (to provide sufficient resistance in a practical length) and a low thermal expansion coefficient (so its dimensions and resistance remain stable despite heating), such as Manganin or Constantan."
+  },
+  {
+    "id": "pot-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A potentiometer wire of length $10\\text{ m}$ and resistance $20\\ \\Omega$ is connected in series with a $5\\text{ V}$ battery (negligible internal resistance) and an external resistor of $30\\ \\Omega$. What is the potential gradient along the wire?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.1\\text{ V/m}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.2\\text{ V/m}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.5\\text{ V/m}$"
+      },
+      {
+        "id": "D",
+        "text": "$2.0\\text{ V/m}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The primary circuit current is $$I = \\frac{E}{R_p + R_{\\text{ext}}} = \\frac{5}{20 + 30} = 0.1\\text{ A}.$$ The potential gradient is $$x = I\\left(\\frac{R_p}{L}\\right) = 0.1 \\times \\left(\\frac{20}{10}\\right) = 0.2\\text{ V/m}.$$"
+  },
+  {
+    "id": "pot-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a potentiometer experiment, a cell gives a null point at $240\\text{ cm}$. When the cell is shunted by a $10\\ \\Omega$ resistor, the null point shifts to $200\\text{ cm}$. What is the internal resistance of the cell?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1\\ \\Omega$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\ \\Omega$"
+      },
+      {
+        "id": "C",
+        "text": "$4\\ \\Omega$"
+      },
+      {
+        "id": "D",
+        "text": "$5\\ \\Omega$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using the internal resistance formula $$r = R\\left(\\frac{\\ell_0}{\\ell} - 1\\right)$$ with $R = 10\\ \\Omega$, $\\ell_0 = 240\\text{ cm}$, and $\\ell = 200\\text{ cm}$: $$r = 10\\left(\\frac{240}{200} - 1\\right) = 10(1.2 - 1) = 2\\ \\Omega.$$"
+  },
+  {
+    "id": "pot-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a half-deflection experiment using a $4\\text{ V}$ cell (negligible internal resistance), a resistance $R = 3900\\ \\Omega$ produces a deflection of $20$ divisions with key $K_2$ open. When $K_2$ is closed and $S = 97.5\\ \\Omega$, the deflection drops to $10$ divisions. What are the galvanometer resistance $G$ and figure of merit $k$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$G = 100\\ \\Omega$, $k = 50\\ \\mu\\text{A/div}$"
+      },
+      {
+        "id": "B",
+        "text": "$G = 97.5\\ \\Omega$, $k = 50\\ \\mu\\text{A/div}$"
+      },
+      {
+        "id": "C",
+        "text": "$G = 100\\ \\Omega$, $k = 100\\ \\mu\\text{A/div}$"
+      },
+      {
+        "id": "D",
+        "text": "$G = 102.5\\ \\Omega$, $k = 25\\ \\mu\\text{A/div}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $$G = \\frac{RS}{R - S} = \\frac{3900 \\times 97.5}{3900 - 97.5} = \\frac{380250}{3802.5} = 100\\ \\Omega.$$ With $K_2$ open, the current is $$I_g = \\frac{E}{R + G} = \\frac{4}{3900 + 100} = 10^{-3}\\text{ A}.$$ Since $I_g = k\\theta$ for $\\theta = 20$ divisions, $$k = \\frac{10^{-3}}{20} = 50 \\times 10^{-6}\\text{ A/div} = 50\\ \\mu\\text{A/div}.$$"
+  },
+  {
+    "id": "pot-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a potentiometer experiment, the galvanometer deflects in the same direction when the jockey is touched to either end of the wire $AB$. Which of the following explains why no null point can be obtained?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The potential drop across wire $AB$ is less than the secondary cell's EMF, or the same polarities are not connected together."
+      },
+      {
+        "id": "B",
+        "text": "The potentiometer wire is too long, making its sensitivity too high."
+      },
+      {
+        "id": "C",
+        "text": "The primary driver cell has a much larger EMF than the secondary cell."
+      },
+      {
+        "id": "D",
+        "text": "The galvanometer is a Weston type moving-coil galvanometer."
+      }
+    ],
+    "answer": "A",
+    "solution": "A null point cannot be obtained if (1) the same polarities of the primary and secondary cells are not connected to the same end of the wire, or (2) the total potential drop across the potentiometer wire is less than the potential drop (EMF) of the secondary circuit."
+  }
+]

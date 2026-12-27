@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cpv-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following crystal packing arrangements has a coordination number of 8 and a packing efficiency of 68%?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Body-centred cubic (BCC)"
+      },
+      {
+        "id": "B",
+        "text": "Cubic close packing (CCP / FCC)"
+      },
+      {
+        "id": "C",
+        "text": "Hexagonal close packing (HCP)"
+      },
+      {
+        "id": "D",
+        "text": "Simple cubic (SCC)"
+      }
+    ],
+    "answer": "A",
+    "solution": "BCC has Z = 2, coordination number = 8, and packing efficiency = 68% (ABAB... packing, but not close packing). Both CCP/FCC and HCP have CN = 12 and 74% packing efficiency, while SCC has 52% packing efficiency."
+  },
+  {
+    "id": "cpv-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a face-centred cubic (FCC) unit cell, where are the octahedral voids located?",
+    "options": [
+      {
+        "id": "A",
+        "text": "On the body diagonals, nearer to the corners"
+      },
+      {
+        "id": "B",
+        "text": "At the mid-points of the 12 edges and at the body centre"
+      },
+      {
+        "id": "C",
+        "text": "At the 8 corners and 6 face centres"
+      },
+      {
+        "id": "D",
+        "text": "Only at the body centre of the cube"
+      }
+    ],
+    "answer": "B",
+    "solution": "In an FCC unit cell, octahedral voids are located at the mid-points of all 12 edges (each contributing 1/4) and at the body centre (contributing 1), giving (12 \\times 1/4) + 1 = 4 octahedral voids per unit cell."
+  },
+  {
+    "id": "cpv-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Atoms of element B form an HCP lattice and atoms of element A occupy 2/3 of the tetrahedral voids. What is the empirical formula of the compound?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A_2B_3"
+      },
+      {
+        "id": "B",
+        "text": "A_3B_4"
+      },
+      {
+        "id": "C",
+        "text": "A_4B_3"
+      },
+      {
+        "id": "D",
+        "text": "A_8B_3"
+      }
+    ],
+    "answer": "C",
+    "solution": "In an HCP unit cell, the number of B atoms is Z = 6, so the number of tetrahedral voids is 2 \\times 6 = 12. Element A occupies 2/3 of these, giving (2/3) \\times 12 = 8 atoms of A. Thus the formula is A_8B_6, which simplifies to A_4B_3."
+  },
+  {
+    "id": "cpv-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Magnesium (atomic mass = 24 g/mol) crystallizes in an HCP structure. What is the total number of tetrahedral and octahedral voids in 12 mg of Mg? (Take N_A = 6 \\times 10^{23})",
+    "options": [
+      {
+        "id": "A",
+        "text": "3 \\times 10^{20}"
+      },
+      {
+        "id": "B",
+        "text": "6 \\times 10^{20}"
+      },
+      {
+        "id": "C",
+        "text": "9 \\times 10^{20}"
+      },
+      {
+        "id": "D",
+        "text": "1.8 \\times 10^{21}"
+      }
+    ],
+    "answer": "C",
+    "solution": "Moles of Mg = (12 \\times 10^{-3}) / 24 = 0.5 \\times 10^{-3} mol. Number of Mg atoms = 0.5 \\times 10^{-3} \\times 6 \\times 10^{23} = 3 \\times 10^{20}. In HCP, there are 2 tetrahedral voids and 1 octahedral void per atom (3 voids per atom). Total voids = 3 \\times 3 \\times 10^{20} = 9 \\times 10^{20}."
+  },
+  {
+    "id": "cpv-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a CCP lattice formed by A ions, B ions occupy one set of alternate tetrahedral voids and C ions occupy the other set of alternate tetrahedral voids. If all ions along one body diagonal are removed, what is the formula of the remaining crystal?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A_{3.75}B_3C_3"
+      },
+      {
+        "id": "B",
+        "text": "A_4B_3C_3"
+      },
+      {
+        "id": "C",
+        "text": "A_{3.5}B_3C_3"
+      },
+      {
+        "id": "D",
+        "text": "A_{3.75}B_4C_3"
+      }
+    ],
+    "answer": "A",
+    "solution": "Initially in CCP, A = 4, B = 4 (alternate TV), and C = 4 (alternate TV). One body diagonal passes through 2 corner A ions (contributing 2 \\times 1/8 = 1/4) and 2 tetrahedral voids (1 B ion and 1 C ion, each contributing 1). Remaining ions: A = 4 - 1/4 = 3.75, B = 4 - 1 = 3, C = 4 - 1 = 3, giving A_{3.75}B_3C_3."
+  },
+  {
+    "id": "cpv-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Solid AB has an NaCl-type structure with B at corners and face centres, and A at all octahedral voids. If a plane passing through the body centre removes 4 corner B ions, 2 face-centre B ions, 2 edge-centre A ions, and the body-centre A ion, what is the formula of the remaining solid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A_3B_4"
+      },
+      {
+        "id": "B",
+        "text": "A_4B_3"
+      },
+      {
+        "id": "C",
+        "text": "AB"
+      },
+      {
+        "id": "D",
+        "text": "A_3B_2"
+      }
+    ],
+    "answer": "C",
+    "solution": "After removal, A has 10 edge-centre ions remaining (10 \\times 1/4 = 5/2). B has 4 corner ions (4 \\times 1/8 = 1/2) and 4 face-centre ions (4 \\times 1/2 = 2) remaining, giving 1/2 + 2 = 5/2. Thus the ratio is A_{5/2}B_{5/2}, which simplifies to AB."
+  }
+]

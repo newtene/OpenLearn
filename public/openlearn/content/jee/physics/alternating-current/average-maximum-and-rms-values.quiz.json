@@ -1,0 +1,158 @@
+[
+  {
+    "id": "rms-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the average value of a symmetric sinusoidal alternating current $I = I_0 \\sin(\\omega t)$ over one complete cycle ($0$ to $T$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2I_0}{\\pi}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{I_0}{\\sqrt{2}}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{I_0}{\\pi}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For any symmetric alternating current, the positive half cycle and negative half cycle are equal in magnitude and opposite in sign, so the net charge transferred over a full cycle is zero, giving an average value of $0$."
+  },
+  {
+    "id": "rms-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "The domestic AC supply in India is rated at $220\\text{ V}$, $50\\text{ Hz}$. What does $220\\text{ V}$ represent, and what is the peak voltage $V_0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Average voltage; $V_0 = 220\\pi\\text{ V}$"
+      },
+      {
+        "id": "B",
+        "text": "RMS voltage; $V_0 = 220\\sqrt{2}\\text{ V}$"
+      },
+      {
+        "id": "C",
+        "text": "Peak voltage; $V_0 = 220\\text{ V}$"
+      },
+      {
+        "id": "D",
+        "text": "RMS voltage; $V_0 = \\frac{220}{\\sqrt{2}}\\text{ V}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Appliance ratings and AC meter readings represent RMS values unless stated otherwise. For sinusoidal AC, $V_{\\text{rms}} = \\frac{V_0}{\\sqrt{2}}$, so $V_0 = 220\\sqrt{2}\\text{ V}$."
+  },
+  {
+    "id": "rms-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the RMS value of the alternating current $I = I_0 \\sin(\\omega t) \\cos(\\omega t)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{I_0}{\\sqrt{2}}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{I_0}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{I_0}{2\\sqrt{2}}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sqrt{2}\\,I_0$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using the identity $\\sin(\\omega t)\\cos(\\omega t) = \\frac{1}{2}\\sin(2\\omega t)$, the current can be written as $I = \\frac{I_0}{2}\\sin(2\\omega t)$. Its peak value is $\\frac{I_0}{2}$, so its RMS value is $\\frac{\\text{Peak}}{\\sqrt{2}} = \\frac{I_0}{2\\sqrt{2}}$."
+  },
+  {
+    "id": "rms-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An alternating current is given by $I = 6\\sin(\\omega t) + 8\\cos(\\omega t)\\text{ A}$. What are its maximum value and RMS value, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$14\\text{ A}$ and $7\\sqrt{2}\\text{ A}$"
+      },
+      {
+        "id": "B",
+        "text": "$10\\text{ A}$ and $5\\sqrt{2}\\text{ A}$"
+      },
+      {
+        "id": "C",
+        "text": "$10\\text{ A}$ and $10\\text{ A}$"
+      },
+      {
+        "id": "D",
+        "text": "$14\\text{ A}$ and $10\\text{ A}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $I = a\\sin(\\omega t) + b\\cos(\\omega t)$, the maximum value is $I_{\\max} = \\sqrt{a^2 + b^2} = \\sqrt{6^2 + 8^2} = 10\\text{ A}$. The RMS value is $I_{\\text{rms}} = \\frac{I_{\\max}}{\\sqrt{2}} = \\frac{10}{\\sqrt{2}} = 5\\sqrt{2}\\text{ A}$."
+  },
+  {
+    "id": "rms-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A direct current of $3\\text{ A}$ is superimposed on an alternating current $I_{\\text{AC}} = 4\\sin(\\omega t)\\text{ A}$ in a wire. What is the effective (RMS) value of the resulting current?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5\\text{ A}$"
+      },
+      {
+        "id": "B",
+        "text": "$3 + 2\\sqrt{2}\\text{ A}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{13}\\text{ A}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sqrt{17}\\text{ A}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "With $I = a + b\\sin(\\omega t)$ where $a = 3\\text{ A}$ and $b = 4\\text{ A}$, the effective current is $I_{\\text{eff}} = \\sqrt{a^2 + \\frac{b^2}{2}} = \\sqrt{3^2 + \\frac{4^2}{2}} = \\sqrt{9 + 8} = \\sqrt{17}\\text{ A}$."
+  },
+  {
+    "id": "rms-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A half-wave rectified sinusoidal current and a full-wave rectified sinusoidal current have the same peak value $I_0$. What is the ratio of the RMS value of the half-wave rectified current to that of the full-wave rectified current?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{\\sqrt{2}}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$1$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For a half-wave rectified sinusoidal current, $I_{\\text{rms, half}} = \\frac{I_0}{2}$. For a full-wave rectified sinusoidal current, $I_{\\text{rms, full}} = \\frac{I_0}{\\sqrt{2}}$. Their ratio is $\\frac{I_0 / 2}{I_0 / \\sqrt{2}} = \\frac{\\sqrt{2}}{2} = \\frac{1}{\\sqrt{2}}$."
+  }
+]

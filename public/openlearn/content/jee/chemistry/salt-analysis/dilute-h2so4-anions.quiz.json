@@ -1,0 +1,158 @@
+[
+  {
+    "id": "dha-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In Step-I preliminary testing, a salt reacts with dilute $\\text{H}_2\\text{SO}_4$ to evolve a colourless gas with the smell of rotten eggs that turns lead acetate paper black. Which anion is indicated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carbonate ($\\text{CO}_3^{2-}$)"
+      },
+      {
+        "id": "B",
+        "text": "Sulphide ($\\text{S}^{2-}$)"
+      },
+      {
+        "id": "C",
+        "text": "Sulphite ($\\text{SO}_3^{2-}$)"
+      },
+      {
+        "id": "D",
+        "text": "Acetate ($\\text{CH}_3\\text{COO}^-$)"
+      }
+    ],
+    "answer": "B",
+    "solution": "Sulphide ($\\text{S}^{2-}$) reacts with dilute $\\text{H}_2\\text{SO}_4$ to evolve $\\text{H}_2\\text{S}$ gas, which smells like rotten eggs and turns lead acetate paper black due to the formation of black $\\text{PbS}$: $$(\\text{CH}_3\\text{COO})_2\\text{Pb} + \\text{H}_2\\text{S} \\rightarrow \\text{PbS} \\downarrow + 2\\text{CH}_3\\text{COOH}$$"
+  },
+  {
+    "id": "dha-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which observation confirms the presence of acetate ion ($\\text{CH}_3\\text{COO}^-$) when a salt is heated with ethanol and concentrated $\\text{H}_2\\text{SO}_4$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reddish-brown fumes"
+      },
+      {
+        "id": "B",
+        "text": "Brisk effervescence of an odourless gas"
+      },
+      {
+        "id": "C",
+        "text": "Fruity odour due to ethyl acetate"
+      },
+      {
+        "id": "D",
+        "text": "Purple colouration"
+      }
+    ],
+    "answer": "C",
+    "solution": "Heating an acetate salt with ethanol and concentrated $\\text{H}_2\\text{SO}_4$ forms acetic acid, which esterifies with ethanol to give ethyl acetate ($\\text{CH}_3\\text{COOC}_2\\text{H}_5$), characterised by a fruity odour."
+  },
+  {
+    "id": "dha-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When $\\text{CO}_2$ gas is passed through lime water, it turns milky, and on passing excess $\\text{CO}_2$, the milkiness disappears. Which pair of compounds explains the milkiness and its disappearance, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CaCO}_3$ and $\\text{Ca(HCO}_3)_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Ca(OH)}_2$ and $\\text{CaCO}_3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Ca(HCO}_3)_2$ and $\\text{CaCO}_3$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{CaSO}_3$ and $\\text{Ca(HSO}_3)_2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Lime water ($\\text{Ca(OH)}_2$) reacts with $\\text{CO}_2$ to form insoluble white $\\text{CaCO}_3$ (milkiness). Excess $\\text{CO}_2$ converts $\\text{CaCO}_3$ into water-soluble calcium hydrogen carbonate, $\\text{Ca(HCO}_3)_2$, causing the milkiness to disappear."
+  },
+  {
+    "id": "dha-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is the sodium carbonate extract NOT used to confirm the presence of carbonate ion ($\\text{CO}_3^{2-}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sodium carbonate extract decomposes all $\\text{CO}_3^{2-}$ during boiling"
+      },
+      {
+        "id": "B",
+        "text": "Sodium carbonate extract already contains $\\text{CO}_3^{2-}$ ions"
+      },
+      {
+        "id": "C",
+        "text": "Carbonate salts are always soluble in water"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{CO}_2$ gas cannot evolve from an alkaline extract"
+      }
+    ],
+    "answer": "B",
+    "solution": "Sodium carbonate extract is prepared by boiling the salt with excess solid $\\text{Na}_2\\text{CO}_3$, so the filtrate inherently contains $\\text{CO}_3^{2-}$ ions. Therefore, $\\text{CO}_3^{2-}$ must be tested using the aqueous solution of the salt or the solid salt directly."
+  },
+  {
+    "id": "dha-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the Griess–Ilosvay test for nitrite ($\\text{NO}_2^-$) using sulphanilic acid and 1-naphthylamine in acetic acid, why must the test solution be very dilute?",
+    "options": [
+      {
+        "id": "A",
+        "text": "In concentrated solutions, $\\text{HNO}_2$ immediately oxidises to $\\text{HNO}_3$ before reacting"
+      },
+      {
+        "id": "B",
+        "text": "In concentrated solutions, the reaction does not proceed beyond diazotisation"
+      },
+      {
+        "id": "C",
+        "text": "Concentrated $\\text{NO}_2^-$ precipitates sulphanilic acid as an insoluble salt"
+      },
+      {
+        "id": "D",
+        "text": "1-naphthylamine only dissolves in concentrated acetic acid"
+      }
+    ],
+    "answer": "B",
+    "solution": "The Griess–Ilosvay test requires a very dilute solution because in concentrated solutions, the reaction does not proceed beyond the diazotisation of sulphanilic acid, preventing coupling with 1-naphthylamine to form the red azo-dye."
+  },
+  {
+    "id": "dha-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A white precipitate obtained by adding $\\text{BaCl}_2$ to a salt extract dissolves in dilute $\\text{HCl}$ with evolution of a pungent gas, and also decolourises acidified $\\text{KMnO}_4$. What are the formulas of the white precipitate and the complex formed when $\\text{S}^{2-}$ reacts with sodium nitroprusside, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{BaSO}_4$ and $\\text{Na}_2[\\text{Fe(CN)}_5\\text{NO}]$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{BaSO}_3$ and $\\text{Na}_4[\\text{Fe(CN)}_5\\text{NOS}]$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{BaCO}_3$ and $\\text{Na}_4[\\text{Fe(CN)}_5\\text{NOS}]$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{BaSO}_3$ and $\\text{Na}_3[\\text{Fe(CN)}_6]$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Sulphite ($\\text{SO}_3^{2-}$) gives a white precipitate of $\\text{BaSO}_3$ with $\\text{BaCl}_2$ that dissolves in dil. $\\text{HCl}$ (evolving $\\text{SO}_2$) and decolourises acidified $\\text{KMnO}_4$. Separately, $\\text{S}^{2-}$ reacts with sodium nitroprusside $\\text{Na}_2[\\text{Fe(CN)}_5\\text{NO}]$ in alkaline medium to form the purple/violet complex $\\text{Na}_4[\\text{Fe(CN)}_5\\text{NOS}]$."
+  }
+]

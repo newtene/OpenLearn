@@ -1,0 +1,158 @@
+[
+  {
+    "id": "psb-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the pH of a $0.01\\text{ M}$ aqueous $\\text{HCl}$ solution at $25^\\circ\\text{C}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$7$"
+      },
+      {
+        "id": "D",
+        "text": "$12$"
+      }
+    ],
+    "answer": "B",
+    "solution": "$\\text{HCl}$ is a monoprotic strong acid ($n = 1$), so $[\\text{H}^+] = 0.01\\text{ M} = 10^{-2}\\text{ M}$. Since $10^{-2}\\text{ M} > 10^{-6}\\text{ M}$, water's contribution is neglected, giving $$\\text{pH} = -\\log(10^{-2}) = 2.$$"
+  },
+  {
+    "id": "psb-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the pH of a $0.005\\text{ M}$ aqueous $\\text{Ba(OH)}_2$ solution at $25^\\circ\\text{C}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2$"
+      },
+      {
+        "id": "B",
+        "text": "$11.7$"
+      },
+      {
+        "id": "C",
+        "text": "$12$"
+      },
+      {
+        "id": "D",
+        "text": "$12.3$"
+      }
+    ],
+    "answer": "C",
+    "solution": "$\\text{Ba(OH)}_2$ is a diacidic strong base ($n = 2$), so $[\\text{OH}^-] = N = 0.005 \\times 2 = 0.01\\text{ M} = 10^{-2}\\text{ M}$. Thus $\\text{pOH} = -\\log(10^{-2}) = 2$, and $$\\text{pH} = 14 - 2 = 12.$$"
+  },
+  {
+    "id": "psb-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the approximate pH of a $10^{-8}\\text{ M}$ aqueous $\\text{HCl}$ solution at $25^\\circ\\text{C}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$8.00$"
+      },
+      {
+        "id": "B",
+        "text": "$7.02$"
+      },
+      {
+        "id": "C",
+        "text": "$6.98$"
+      },
+      {
+        "id": "D",
+        "text": "$6.00$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since $10^{-8}\\text{ M} < 10^{-6}\\text{ M}$, water's self-ionization ($x$) must be included: $$x(x + 10^{-8}) = 10^{-14} \\implies x = \\frac{(\\sqrt{401} - 1) \\times 10^{-8}}{2} \\approx 0.95 \\times 10^{-7}\\text{ M}.$$ Therefore $[\\text{H}^+] = 1.05 \\times 10^{-7}\\text{ M}$, and $$\\text{pH} = 7 - \\log(1.05) \\approx 6.98.$$"
+  },
+  {
+    "id": "psb-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A mixture is prepared by combining $400\\text{ mL}$ of $\\frac{1}{200}\\text{ M H}_2\\text{SO}_4$, $400\\text{ mL}$ of $\\frac{1}{100}\\text{ M HCl}$, and $200\\text{ mL}$ of water. What is the resulting $[\\text{H}^+]$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4 \\times 10^{-3}\\text{ M}$"
+      },
+      {
+        "id": "B",
+        "text": "$6 \\times 10^{-3}\\text{ M}$"
+      },
+      {
+        "id": "C",
+        "text": "$8 \\times 10^{-3}\\text{ M}$"
+      },
+      {
+        "id": "D",
+        "text": "$1 \\times 10^{-2}\\text{ M}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For $\\text{H}_2\\text{SO}_4$ ($n=2$): $N_1V_1 = \\frac{1}{200} \\times 2 \\times 0.4 = 4 \\times 10^{-3}\\text{ eq}$. For $\\text{HCl}$ ($n=1$): $N_2V_2 = \\frac{1}{100} \\times 1 \\times 0.4 = 4 \\times 10^{-3}\\text{ eq}$. The total volume is $0.4 + 0.4 + 0.2 = 1\\text{ L}$, so $$[\\text{H}^+] = \\frac{4 \\times 10^{-3} + 4 \\times 10^{-3}}{1} = 8 \\times 10^{-3}\\text{ M}.$$"
+  },
+  {
+    "id": "psb-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the pH of a $10^{-7}\\text{ M}$ aqueous $\\text{NaOH}$ solution at $25^\\circ\\text{C}$? (Given $\\sqrt{5} = 2.236$, $\\log 1.618 = 0.21$)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$7.00$"
+      },
+      {
+        "id": "B",
+        "text": "$7.21$"
+      },
+      {
+        "id": "C",
+        "text": "$6.79$"
+      },
+      {
+        "id": "D",
+        "text": "$7.50$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Including water's $\\text{OH}^-$ contribution $x$: $$x(x + 10^{-7}) = 10^{-14} \\implies x = \\frac{\\sqrt{5} - 1}{2} \\times 10^{-7} = 0.618 \\times 10^{-7}\\text{ M}.$$ Total $[\\text{OH}^-] = 1.618 \\times 10^{-7}\\text{ M}$, so $\\text{pOH} = 7 - \\log(1.618) = 6.79$, and $$\\text{pH} = 14 - 6.79 = 7.21.$$"
+  },
+  {
+    "id": "psb-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When $150\\text{ mL}$ of aqueous $\\text{HCl}$ at $\\text{pH} = 2.0$ is mixed with $350\\text{ mL}$ of aqueous $\\text{NaOH}$ at $\\text{pH} = 12.0$, what is the resultant pH of the mixture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$11.3010$"
+      },
+      {
+        "id": "B",
+        "text": "$11.6021$"
+      },
+      {
+        "id": "C",
+        "text": "$12.0000$"
+      },
+      {
+        "id": "D",
+        "text": "$2.3979$"
+      }
+    ],
+    "answer": "B",
+    "solution": "$[\\text{HCl}] = 10^{-2}\\text{ M}$ gives $150 \\times 10^{-2} = 1.5\\text{ meq}$ of $\\text{H}^+$. $[\\text{NaOH}] = 10^{-2}\\text{ M}$ gives $350 \\times 10^{-2} = 3.5\\text{ meq}$ of $\\text{OH}^-$. After neutralization, $2.0\\text{ meq}$ of $\\text{OH}^-$ remain in $500\\text{ mL}$, so $[\\text{OH}^-] = 4 \\times 10^{-3}\\text{ M}$. Thus $\\text{pOH} = -\\log(4 \\times 10^{-3}) = 2.3979$, and $$\\text{pH} = 14 - 2.3979 = 11.6021.$$"
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "prp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $D = \\begin{vmatrix} a_1 & b_1 & c_1 \\\\ a_2 & b_2 & c_2 \\\\ a_3 & b_3 & c_3 \\end{vmatrix}$, what is the value of $\\begin{vmatrix} 3a_1 & 3a_2 & 3a_3 \\\\ b_1 & b_2 & b_3 \\\\ c_1 & c_2 & c_3 \\end{vmatrix}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$D$"
+      },
+      {
+        "id": "B",
+        "text": "$-3D$"
+      },
+      {
+        "id": "C",
+        "text": "$3D$"
+      },
+      {
+        "id": "D",
+        "text": "$27D$"
+      }
+    ],
+    "answer": "C",
+    "solution": "First take the transpose of $D$, which leaves its value unaltered as $D$. Then multiplying the first row of the transpose by $3$ multiplies the determinant by $3$, giving $3D$."
+  },
+  {
+    "id": "prp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the value of the determinant $\\begin{vmatrix} 12 & 15 & 18 \\\\ 4 & 5 & 6 \\\\ 7 & 11 & 13 \\end{vmatrix}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$3$"
+      },
+      {
+        "id": "C",
+        "text": "$-3$"
+      },
+      {
+        "id": "D",
+        "text": "$18$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Row 1 is $3$ times Row 2 ($12 = 3 \\times 4$, $15 = 3 \\times 5$, $18 = 3 \\times 6$). Since two rows are proportional, the determinant vanishes and equals $0$."
+  },
+  {
+    "id": "prp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $D = \\begin{vmatrix} a & b & c \\\\ x & y & z \\\\ p & q & r \\end{vmatrix}$, then $\\begin{vmatrix} y & b & q \\\\ x & a & p \\\\ z & c & r \\end{vmatrix}$ equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-D$"
+      },
+      {
+        "id": "B",
+        "text": "$D$"
+      },
+      {
+        "id": "C",
+        "text": "$2D$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Transposing $D$ gives $\\begin{vmatrix} a & x & p \\\\ b & y & q \\\\ c & z & r \\end{vmatrix} = D$. Swapping $C_1 \\leftrightarrow C_2$ and then $R_1 \\leftrightarrow R_2$ introduces two sign changes, $(-1)^2 = +1$, so the determinant equals $D$."
+  },
+  {
+    "id": "prp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The value of $k$ for which $\\begin{vmatrix} 3^2+k & 4^2 & 3^2+3+k \\\\ 4^2+k & 5^2 & 4^2+4+k \\\\ 5^2+k & 6^2 & 5^2+5+k \\end{vmatrix} = 0$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2$"
+      },
+      {
+        "id": "B",
+        "text": "$-1$"
+      },
+      {
+        "id": "C",
+        "text": "$0$"
+      },
+      {
+        "id": "D",
+        "text": "$1$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Apply $C_3 \\rightarrow C_3 - C_1$ to get $C_3 = (3, 4, 5)^T$. Then apply $R_3 \\rightarrow R_3 - R_2$ and $R_2 \\rightarrow R_2 - R_1$ to obtain $\\begin{vmatrix} 9+k & 16 & 3 \\\\ 7 & 9 & 1 \\\\ 9 & 11 & 1 \\end{vmatrix} = 0$. Expanding along $C_3$ yields $-2k + 2 = 0$, so $k = 1$."
+  },
+  {
+    "id": "prp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $D_r = \\begin{vmatrix} r & r^3 & 2 \\\\ n & n^3 & 2n \\\\ \\frac{n(n+1)}{2} & \\left(\\frac{n(n+1)}{2}\\right)^2 & 2(n+1) \\end{vmatrix}$, then $\\sum_{r=0}^{n} D_r$ equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$n(n+1)$"
+      },
+      {
+        "id": "B",
+        "text": "$2n$"
+      },
+      {
+        "id": "C",
+        "text": "$0$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{n(n+1)}{2}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since only Row 1 depends on $r$, move $\\sum_{r=0}^{n}$ into Row 1. Using $\\sum_{r=0}^{n} r = \\frac{n(n+1)}{2}$, $\\sum_{r=0}^{n} r^3 = \\left(\\frac{n(n+1)}{2}\\right)^2$, and $\\sum_{r=0}^{n} 2 = 2(n+1)$, Row 1 becomes identical to Row 3, so the determinant is $0$."
+  },
+  {
+    "id": "prp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $a, b, c$ are in arithmetic progression (A.P.), what is the value of $\\begin{vmatrix} x+2 & x+3 & x+2a \\\\ x+3 & x+4 & x+2b \\\\ x+4 & x+5 & x+2c \\end{vmatrix}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$x$"
+      },
+      {
+        "id": "C",
+        "text": "$2(a-c)$"
+      },
+      {
+        "id": "D",
+        "text": "$1$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Apply $R_2 \\rightarrow 2R_2 - (R_1 + R_3)$ (which scales the determinant by $2$). In $C_1$: $2(x+3) - (2x+6) = 0$. In $C_2$: $2(x+4) - (2x+8) = 0$. In $C_3$: $2(x+2b) - (2x + 2a + 2c) = 2(2b - a - c) = 0$ since $a, b, c$ are in A.P. ($2b = a + c$). Because Row 2 becomes all zeros, the determinant is $0$."
+  }
+]

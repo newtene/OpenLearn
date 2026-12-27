@@ -1,0 +1,158 @@
+[
+  {
+    "id": "sgm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "How many words can be formed using all the letters of the word JODHPUR if the word starts with J or ends with R?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1440$"
+      },
+      {
+        "id": "B",
+        "text": "$1320$"
+      },
+      {
+        "id": "C",
+        "text": "$3720$"
+      },
+      {
+        "id": "D",
+        "text": "$120$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Let $A$ be the words starting with J ($6! = 720$) and $B$ be the words ending with R ($6! = 720$). The overlap $A \\cap B$ (starts with J and ends with R) has $5! = 120$ words. By Inclusion-Exclusion, $n(A \\cup B) = 6! + 6! - 5! = 720 + 720 - 120 = 1320$."
+  },
+  {
+    "id": "sgm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "How many arrangements of all the letters of the word JODHPUR have no two vowels together?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1440$"
+      },
+      {
+        "id": "B",
+        "text": "$2880$"
+      },
+      {
+        "id": "C",
+        "text": "$3600$"
+      },
+      {
+        "id": "D",
+        "text": "$720$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Arrange the $5$ consonants (J, D, H, P, R) in $5! = 120$ ways. This creates $6$ gaps. Choose $2$ gaps for the $2$ vowels (O, U) in ${}^6C_2 = 15$ ways and arrange them in $2! = 2$ ways. Total arrangements $= 5! \\times {}^6C_2 \\times 2! = 120 \\times 15 \\times 2 = 3600$."
+  },
+  {
+    "id": "sgm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In how many ways can the letters of the word AEROPLANE be arranged without altering the relative positions of vowels and consonants?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$620$"
+      },
+      {
+        "id": "B",
+        "text": "$720$"
+      },
+      {
+        "id": "C",
+        "text": "$820$"
+      },
+      {
+        "id": "D",
+        "text": "$920$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The $4$ consonants (R, P, L, N) are distinct and arrange in their $4$ positions in $4! = 24$ ways. The $5$ vowels (A, E, O, A, E) have $2$ A's and $2$ E's, so they arrange in their $5$ positions in $\\frac{5!}{2!2!} = 30$ ways. Total arrangements $= 24 \\times 30 = 720$."
+  },
+  {
+    "id": "sgm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How many words can be formed using all the letters of JODHPUR if the letters P, U, R occur together, but J never comes adjacent to PUR?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$432$"
+      },
+      {
+        "id": "B",
+        "text": "$720$"
+      },
+      {
+        "id": "C",
+        "text": "$144$"
+      },
+      {
+        "id": "D",
+        "text": "$288$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Tie (P, U, R) into $1$ block and arrange it with O, D, H ($4$ units) in $4! = 24$ ways, with $3! = 6$ internal arrangements of (P, U, R). Of the $5$ gaps around these $4$ units, the $2$ gaps adjacent to (P, U, R) are forbidden for J, leaving ${}^3C_1 = 3$ valid gaps. Total $= 4! \\times 3! \\times {}^3C_1 \\times 1! = 24 \\times 6 \\times 3 = 432$."
+  },
+  {
+    "id": "sgm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the number of ways in which $8$ people $A, B, C, D, E, F, G, H$ can be arranged in a line if $A$ and $B$ must be next to each other and $C$ must be somewhere behind $D$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10080$"
+      },
+      {
+        "id": "B",
+        "text": "$5040$"
+      },
+      {
+        "id": "C",
+        "text": "$5050$"
+      },
+      {
+        "id": "D",
+        "text": "$10100$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Tie $A$ and $B$ together to form $7$ units, which arrange in $7!$ ways with $2!$ internal arrangements of $A$ and $B$. Since $C$ must be somewhere behind $D$, divide by $2! = 2$ to keep only the valid relative order: $\\frac{7! \\times 2!}{2} = 7! = 5040$."
+  },
+  {
+    "id": "sgm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "There are $m$ apples and $n$ oranges ($n \\ge 2$) to be placed in a line such that the two extreme fruits are both oranges. If $P$ is the number of arrangements when fruits of the same species are different and $Q$ is the number when fruits of the same species are alike, then $\\frac{P}{Q}$ equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "${}^nP_2 \\times {}^mP_m \\times (n - 2)!$"
+      },
+      {
+        "id": "B",
+        "text": "${}^mP_2 \\times {}^nP_n \\times (n - 2)!$"
+      },
+      {
+        "id": "C",
+        "text": "${}^nP_2 \\times {}^nP_n \\times (m - 2)!$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{{}^nP_2 \\times m!}{(n - 2)!}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "When same species are different, $P = {}^nP_2 \\times (m + n - 2)!$. When same species are alike, $Q = \\frac{(m + n - 2)!}{m!(n - 2)!}$. Dividing gives $\\frac{P}{Q} = {}^nP_2 \\times m! \\times (n - 2)! = {}^nP_2 \\times {}^mP_m \\times (n - 2)!$."
+  }
+]

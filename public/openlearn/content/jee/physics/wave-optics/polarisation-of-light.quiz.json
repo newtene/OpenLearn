@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pol-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which property of light is directly demonstrated by the phenomenon of polarisation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Light travels in straight lines"
+      },
+      {
+        "id": "B",
+        "text": "Light waves are longitudinal in nature"
+      },
+      {
+        "id": "C",
+        "text": "Light waves are transverse in nature"
+      },
+      {
+        "id": "D",
+        "text": "Light consists of particles called corpuscles"
+      }
+    ],
+    "answer": "C",
+    "solution": "Polarisation restricts the electric field vibrations to a single direction perpendicular to the direction of propagation, which is only possible for transverse waves."
+  },
+  {
+    "id": "pol-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Unpolarised light of intensity $I_i$ is incident on an ideal polaroid. What is the intensity of the light transmitted through the polaroid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$I_i$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{I_i}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{I_i}{4}$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "When unpolarised light of intensity $I_i$ is converted into plane-polarised light by passing through a polaroid, its intensity becomes half, i.e., $I_0 = \\frac{I_i}{2}$."
+  },
+  {
+    "id": "pol-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When unpolarised light is incident on a transparent medium of refractive index $\\mu$ at the polarising angle $\\theta_p$, which statement is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both reflected and refracted rays are completely plane-polarised"
+      },
+      {
+        "id": "B",
+        "text": "The reflected ray is completely plane-polarised and perpendicular to the partially polarised refracted ray"
+      },
+      {
+        "id": "C",
+        "text": "The refracted ray is completely plane-polarised and $\\mu = \\sin\\theta_p$"
+      },
+      {
+        "id": "D",
+        "text": "Both reflected and refracted rays are unpolarised"
+      }
+    ],
+    "answer": "B",
+    "solution": "At Brewster's angle $\\theta_p$, $\\theta_p + \\theta_r = 90^\\circ$ and $\\mu = \\tan\\theta_p$. The reflected ray is completely plane-polarised, while the refracted ray is partially polarised."
+  },
+  {
+    "id": "pol-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a Nicol prism, how is the ordinary ray (O-ray) separated from the extraordinary ray (E-ray)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The E-ray undergoes total internal reflection at the Canada balsam layer"
+      },
+      {
+        "id": "B",
+        "text": "The O-ray is selectively absorbed by quinine iodosulphate crystals"
+      },
+      {
+        "id": "C",
+        "text": "The O-ray undergoes total internal reflection at the Canada balsam layer and is absorbed at the blackened surface"
+      },
+      {
+        "id": "D",
+        "text": "Both rays travel with equal speed along the optic axis and emerge together"
+      }
+    ],
+    "answer": "C",
+    "solution": "The refractive index of Canada balsam lies between $\\mu_o$ and $\\mu_e$ of calcite ($\\mu_o > \\mu_{\\text{balsam}} > \\mu_e$). Thus, the O-ray undergoes total internal reflection at the Canada balsam layer and is absorbed at the blackened surface, leaving the E-ray to emerge."
+  },
+  {
+    "id": "pol-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Unpolarised light of intensity $I_i$ passes through three polaroids $P_1$, $P_2$, and $P_3$ in sequence. $P_1$ and $P_3$ have perpendicular transmission axes, and $P_2$ is oriented at $30^\\circ$ to $P_1$. What is the intensity of light emerging from $P_3$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{3I_i}{16}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3I_i}{32}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{I_i}{8}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "After $P_1$, intensity is $I_1 = \\frac{I_i}{2}$. After $P_2$ (at $30^\\circ$ to $P_1$), $I_2 = \\frac{I_i}{2}\\cos^2 30^\\circ = \\frac{I_i}{2} \\times \\frac{3}{4} = \\frac{3I_i}{8}$. The angle between $P_2$ and $P_3$ is $90^\\circ - 30^\\circ = 60^\\circ$, so $I_3 = I_2\\cos^2 60^\\circ = \\frac{3I_i}{8} \\times \\frac{1}{4} = \\frac{3I_i}{32}$."
+  },
+  {
+    "id": "pol-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A sugar solution of concentration $0.2\\text{ g/cc}$ placed in a $15\\text{ cm}$ polarimeter tube rotates the plane of polarisation by $18^\\circ$. What is the specific rotation of the sugar solution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6^\\circ\\text{ dm}^{-1}\\text{ (g/cc)}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$60^\\circ\\text{ dm}^{-1}\\text{ (g/cc)}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$120^\\circ\\text{ dm}^{-1}\\text{ (g/cc)}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$54^\\circ\\text{ dm}^{-1}\\text{ (g/cc)}^{-1}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Convert length to decimetres: $L = 15\\text{ cm} = 1.5\\text{ dm}$. Using $[\\alpha]_\\lambda^t = \\frac{\\theta}{L \\times C}$, we get $[\\alpha]_\\lambda^t = \\frac{18^\\circ}{1.5 \\times 0.2} = \\frac{18^\\circ}{0.3} = 60^\\circ\\text{ dm}^{-1}\\text{ (g/cc)}^{-1}$."
+  }
+]

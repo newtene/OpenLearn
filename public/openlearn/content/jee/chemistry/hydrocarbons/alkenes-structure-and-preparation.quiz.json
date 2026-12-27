@@ -1,0 +1,158 @@
+[
+  {
+    "id": "alep-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the hybridization of the $C=C$ carbon atoms, the $C=C$ bond length, and the $C=C$ bond energy in ethene, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$sp^2$, $1.34\\text{ \\AA}$, and $146\\text{ kcal/mol}$"
+      },
+      {
+        "id": "B",
+        "text": "$sp$, $1.20\\text{ \\AA}$, and $192\\text{ kcal/mol}$"
+      },
+      {
+        "id": "C",
+        "text": "$sp^2$, $1.54\\text{ \\AA}$, and $146\\text{ kcal/mol}$"
+      },
+      {
+        "id": "D",
+        "text": "$sp^3$, $1.34\\text{ \\AA}$, and $192\\text{ kcal/mol}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In ethene, the alkenic carbons are $sp^2$ hybridized, the $C=C$ bond length is $1.34\\text{ \\AA}$, and the $C=C$ bond energy is $146\\text{ kcal/mol}$."
+  },
+  {
+    "id": "alep-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following compounds is a conjugated diene?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$CH_2=C=CH_2$ (propa-1,2-diene)"
+      },
+      {
+        "id": "B",
+        "text": "$CH_2=CH-CH_2-CH=CH_2$ (penta-1,4-diene)"
+      },
+      {
+        "id": "C",
+        "text": "$CH_2=CH-CH=CH_2$ (buta-1,3-diene)"
+      },
+      {
+        "id": "D",
+        "text": "$CH_2=C=CH-CH_3$ (buta-1,2-diene)"
+      }
+    ],
+    "answer": "C",
+    "solution": "In a conjugated diene, the two double bonds are in alternate positions separated by a single bond, as in buta-1,3-diene ($CH_2=CH-CH=CH_2$). Propa-1,2-diene and buta-1,2-diene are cumulated dienes, while penta-1,4-diene is an isolated diene."
+  },
+  {
+    "id": "alep-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When 3-hexyne is treated separately with (i) $H_2/Pd/CaCO_3$ (Lindlar's catalyst) and (ii) $Na$ in liquid $NH_3$, what are the major products?",
+    "options": [
+      {
+        "id": "A",
+        "text": "(i) trans-3-hexene, (ii) cis-3-hexene"
+      },
+      {
+        "id": "B",
+        "text": "(i) (Z)-3-hexene (cis-3-hexene), (ii) trans-3-hexene"
+      },
+      {
+        "id": "C",
+        "text": "(i) hexane, (ii) trans-3-hexene"
+      },
+      {
+        "id": "D",
+        "text": "(i) (Z)-3-hexene, (ii) sodium hexynide salt"
+      }
+    ],
+    "answer": "B",
+    "solution": "Lindlar's catalyst performs stereospecific syn addition to give (Z)-3-hexene (cis-3-hexene, 97%), whereas Birch reduction ($Na/\\text{liq. } NH_3$) performs stereospecific anti addition on internal alkynes to give trans-3-hexene (~100%)."
+  },
+  {
+    "id": "alep-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is dilute $H_2SO_4$ preferred over concentrated $H_2SO_4$ for the dehydration of secondary ($2^\\circ$) and tertiary ($3^\\circ$) alcohols?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Concentrated $H_2SO_4$ cannot protonate $2^\\circ$ and $3^\\circ$ alcohols"
+      },
+      {
+        "id": "B",
+        "text": "Dilute $H_2SO_4$ prevents 1,2-hydride shift rearrangements"
+      },
+      {
+        "id": "C",
+        "text": "Alkenes formed from $2^\\circ$ and $3^\\circ$ alcohols tend to polymerize in concentrated acid"
+      },
+      {
+        "id": "D",
+        "text": "Concentrated $H_2SO_4$ converts the alcohols into alkyl halides instead"
+      }
+    ],
+    "answer": "C",
+    "solution": "Dehydration of $2^\\circ$ and $3^\\circ$ alcohols is best carried out using dilute $H_2SO_4$ because the alkenes produced from them have a tendency to form polymers under the influence of concentrated acid."
+  },
+  {
+    "id": "alep-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Compare the major products obtained when 1-butanol is heated with $H_2SO_4$ versus when 1-bromobutane is heated with alcoholic $KOH$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both give 1-butene as the major product"
+      },
+      {
+        "id": "B",
+        "text": "Both give 2-butene as the major product"
+      },
+      {
+        "id": "C",
+        "text": "1-butanol gives 1-butene; 1-bromobutane gives 2-butene"
+      },
+      {
+        "id": "D",
+        "text": "1-butanol gives 2-butene (80%); 1-bromobutane gives 1-butene"
+      }
+    ],
+    "answer": "D",
+    "solution": "Acid-catalyzed dehydration of 1-butanol forms a $1^\\circ$ carbocation that undergoes a 1,2-hydride shift to a $2^\\circ$ carbocation, yielding 2-butene (80%) as the major product by Saytzeff's rule. Dehydrohalogenation of 1-bromobutane with alcoholic $KOH$ proceeds via a synchronous E2 mechanism without a carbocation intermediate, giving 1-butene."
+  },
+  {
+    "id": "alep-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly describes the dehalogenation of dihalides using $Zn$ dust or $NaI$ in acetone?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vicinal dihalides undergo stereospecific anti-elimination (E2), whereas geminal dihalides couple with $Zn$ to form a higher alkene"
+      },
+      {
+        "id": "B",
+        "text": "Geminal dihalides undergo syn-elimination with $NaI$ in acetone to give an alkene with the same carbon count"
+      },
+      {
+        "id": "C",
+        "text": "Vicinal dihalides undergo E1 elimination via a carbocation intermediate with $Zn$ dust"
+      },
+      {
+        "id": "D",
+        "text": "Both geminal and vicinal dihalides give identical products when treated with $Zn$ dust in acetic acid"
+      }
+    ],
+    "answer": "A",
+    "solution": "Dehalogenation of vicinal dihalides with $NaI$ in acetone or $Zn$ dust in $CH_3COOH/C_2H_5OH$ is a stereospecific anti-elimination (E2) that preserves the carbon skeleton, whereas geminal dihalides treated with $Zn$ couple to form a higher alkene (e.g., $CH_3CHX_2$ gives $CH_3CH=CHCH_3$)."
+  }
+]

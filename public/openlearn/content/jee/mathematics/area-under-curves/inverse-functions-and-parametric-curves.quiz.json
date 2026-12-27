@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ipc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $y = f(x)$ is a continuous, strictly increasing function with $f(0) = 0$ and $f(a) = b$, and $g(x) = f^{-1}(x)$, then $\\int_0^b g(x)\\,dx$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$ab - \\int_0^a f(x)\\,dx$"
+      },
+      {
+        "id": "B",
+        "text": "$ab + \\int_0^a f(x)\\,dx$"
+      },
+      {
+        "id": "C",
+        "text": "$ab - \\int_0^b f(x)\\,dx$"
+      },
+      {
+        "id": "D",
+        "text": "$\\int_0^a f(x)\\,dx - ab$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The region under $y = f(x)$ on $[0, a]$ and the region under $y = g(x)$ on $[0, b]$ together form a rectangle of dimensions $a \\times b$. Therefore, $\\int_0^b g(x)\\,dx = ab - \\int_0^a f(x)\\,dx$."
+  },
+  {
+    "id": "ipc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "The parametric equations $x = 2\\cos t$ and $y = 3\\sin t$ ($0 \\le t \\le 2\\pi$) enclose an area of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3\\pi$ sq. units"
+      },
+      {
+        "id": "B",
+        "text": "$6\\pi$ sq. units"
+      },
+      {
+        "id": "C",
+        "text": "$12\\pi$ sq. units"
+      },
+      {
+        "id": "D",
+        "text": "$9\\pi$ sq. units"
+      }
+    ],
+    "answer": "B",
+    "solution": "Eliminating $t$ via $\\cos^2 t + \\sin^2 t = 1$ gives the ellipse $\\frac{x^2}{4} + \\frac{y^2}{9} = 1$, which is symmetric across all four quadrants. Its first-quadrant area is $\\int_0^2 \\frac{3}{2}\\sqrt{4 - x^2}\\,dx = \\frac{3\\pi}{2}$, so the total area is $4 \\times \\frac{3\\pi}{2} = 6\\pi$ sq. units."
+  },
+  {
+    "id": "ipc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Let $f(x) = 6x^5 + 4x^3 + 2x$ and let $g(x)$ be the inverse of $f(x)$. The value of $\\int_0^{12} g(x)\\,dx$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3$ sq. units"
+      },
+      {
+        "id": "B",
+        "text": "$6$ sq. units"
+      },
+      {
+        "id": "C",
+        "text": "$9$ sq. units"
+      },
+      {
+        "id": "D",
+        "text": "$12$ sq. units"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since $f'(x) = 30x^4 + 12x^2 + 2 > 0$, $f$ is strictly increasing with $f(0) = 0$ and $f(1) = 6 + 4 + 2 = 12$. Thus $\\int_0^{12} g(x)\\,dx = 1 \\times 12 - \\int_0^1 (6x^5 + 4x^3 + 2x)\\,dx = 12 - [x^6 + x^4 + x^2]_0^1 = 12 - 3 = 9$ sq. units."
+  },
+  {
+    "id": "ipc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The area bounded by the parametric curve $x = t^2$, $y = 2t$ and the line $y = 3x$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{8}{27}$ sq. units"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{4}{81}$ sq. units"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{8}{81}$ sq. units"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{16}{81}$ sq. units"
+      }
+    ],
+    "answer": "C",
+    "solution": "Eliminating $t = \\frac{y}{2}$ gives $y^2 = 4x$, which intersects $y = 3x$ at $x = 0$ and $x = \\frac{4}{9}$. Integrating gives $\\int_0^{4/9} (2\\sqrt{x} - 3x)\\,dx = \\left[\\frac{4}{3}x^{3/2} - \\frac{3}{2}x^2\\right]_0^{4/9} = \\frac{32}{81} - \\frac{24}{81} = \\frac{8}{81}$ sq. units."
+  },
+  {
+    "id": "ipc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $f(x) = x^5 + 2x^3 + 3x$ and $g(x) = f^{-1}(x)$. What is the value of $\\int_0^6 g(x)\\,dx$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{13}{6}$ sq. units"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{23}{6}$ sq. units"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{25}{6}$ sq. units"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{19}{6}$ sq. units"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $f'(x) = 5x^4 + 6x^2 + 3 > 0$, $f$ is strictly increasing with $f(0) = 0$ and $f(1) = 1 + 2 + 3 = 6$. Therefore, $\\int_0^6 g(x)\\,dx = 1 \\times 6 - \\int_0^1 (x^5 + 2x^3 + 3x)\\,dx = 6 - \\left(\\frac{1}{6} + \\frac{1}{2} + \\frac{3}{2}\\right) = 6 - \\frac{13}{6} = \\frac{23}{6}$ sq. units."
+  },
+  {
+    "id": "ipc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A curve is defined parametrically by $x = 4\\cos t$ and $y = 5\\sin t$. The area bounded by this curve in the first quadrant only is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$20\\pi$ sq. units"
+      },
+      {
+        "id": "B",
+        "text": "$10\\pi$ sq. units"
+      },
+      {
+        "id": "C",
+        "text": "$5\\pi$ sq. units"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{5\\pi}{2}$ sq. units"
+      }
+    ],
+    "answer": "C",
+    "solution": "In the first quadrant, $x$ varies from $0$ to $4$, corresponding to $t$ varying from $\\frac{\\pi}{2}$ to $0$, with $\\frac{dx}{dt} = -4\\sin t$. The area is $\\left|\\int_{\\pi/2}^0 (5\\sin t)(-4\\sin t)\\,dt\\right| = 20\\int_0^{\\pi/2} \\sin^2 t\\,dt = 20 \\times \\frac{\\pi}{4} = 5\\pi$ sq. units."
+  }
+]

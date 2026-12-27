@@ -1,0 +1,158 @@
+[
+  {
+    "id": "str-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which combination of reagents constitutes Jones reagent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CrO}_3 + \\text{H}_2\\text{SO}_4$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{KMnO}_4 + \\text{HCl}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CrO}_3 + \\text{pyridine}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{HIO}_4 + \\text{H}_2\\text{O}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Jones reagent is defined as a mixture of chromium trioxide and sulfuric acid ($\\text{CrO}_3 + \\text{H}_2\\text{SO}_4$), which acts as a strong oxidising agent."
+  },
+  {
+    "id": "str-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is observed when a tertiary ($3^\\circ$) alcohol is treated with acidified potassium dichromate ($\\text{H}^+/\\text{K}_2\\text{Cr}_2\\text{O}_7$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A carboxylic acid is formed and the solution turns green"
+      },
+      {
+        "id": "B",
+        "text": "A ketone is formed and the solution turns green"
+      },
+      {
+        "id": "C",
+        "text": "No oxidation occurs and no green colour is observed"
+      },
+      {
+        "id": "D",
+        "text": "A red precipitate is formed"
+      }
+    ],
+    "answer": "C",
+    "solution": "Tertiary alcohols lack a hydrogen atom on the carbon bonded to the $-\\text{OH}$ group, so they do not undergo oxidation in the dichromate test and no green $\\text{Cr}^{+3}$ colour is formed."
+  },
+  {
+    "id": "str-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement about the oxidation of alcohols by $\\text{KMnO}_4$ is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It only works in strongly acidic medium"
+      },
+      {
+        "id": "B",
+        "text": "It never depends upon the type of medium used and oxidizes $1^\\circ$ alcohols to carboxylic acids"
+      },
+      {
+        "id": "C",
+        "text": "It stops at the aldehyde stage for $1^\\circ$ alcohols"
+      },
+      {
+        "id": "D",
+        "text": "It oxidizes $2^\\circ$ alcohols to carboxylic acids with the same number of carbon atoms"
+      }
+    ],
+    "answer": "B",
+    "solution": "$\\text{KMnO}_4$ is a very strong oxidising agent that never depends upon the type of medium used. It oxidizes $1^\\circ$ alcohols ($\\text{RCH}_2\\text{OH}$) to carboxylic acids ($\\text{RCOOH}$) and $2^\\circ$ alcohols to ketones."
+  },
+  {
+    "id": "str-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the dichromate test, an alcohol turns the orange $\\text{H}^+/\\text{K}_2\\text{Cr}_2\\text{O}_7$ solution green. What can be concluded about the alcohol?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It must be a $1^\\circ$ alcohol"
+      },
+      {
+        "id": "B",
+        "text": "It must be a $2^\\circ$ alcohol"
+      },
+      {
+        "id": "C",
+        "text": "It is either a $1^\\circ$ or a $2^\\circ$ alcohol"
+      },
+      {
+        "id": "D",
+        "text": "It must be a $3^\\circ$ alcohol"
+      }
+    ],
+    "answer": "C",
+    "solution": "Both $1^\\circ$ alcohols (forming an acid) and $2^\\circ$ alcohols (forming a ketone) reduce orange $\\text{Cr}^{+6}$ to green $\\text{Cr}^{+3}$. Thus, a green colour indicates either a $1^\\circ$ or $2^\\circ$ alcohol."
+  },
+  {
+    "id": "str-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why are ethers ($\\text{R}-\\text{O}-\\text{R}$) resistant to oxidation to carbonyl products by chromate reagents?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They lack a hydrogen atom on the carbon bonded to oxygen"
+      },
+      {
+        "id": "B",
+        "text": "Their oxygen atom is not bonded to a hydrogen atom, so a chromate ester intermediate cannot form"
+      },
+      {
+        "id": "C",
+        "text": "They are too volatile to react with sulfuric acid"
+      },
+      {
+        "id": "D",
+        "text": "They immediately reduce $\\text{Cr}^{+6}$ to $\\text{Cr}^{+2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "One of the two structural requirements for oxidation to carbonyl products is that the oxygen atom must be bonded to a hydrogen atom so that a chromate ester intermediate (or other suitable leaving group) can form. Ethers ($\\text{R}-\\text{O}-\\text{R}$) lack an $\\text{O}-\\text{H}$ bond."
+  },
+  {
+    "id": "str-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When oxidized with acidified permanganate or dichromate solution, how do the final products of $1^\\circ$, $2^\\circ$, and $3^\\circ$ alcohols (under drastic conditions for $3^\\circ$) compare in carbon count?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1^\\circ$ gives an acid with the same number of carbons; $2^\\circ$ and $3^\\circ$ give two acids with fewer carbons"
+      },
+      {
+        "id": "B",
+        "text": "$1^\\circ$ and $2^\\circ$ give acids with the same number of carbons; only $3^\\circ$ gives two acids with fewer carbons"
+      },
+      {
+        "id": "C",
+        "text": "All three classes give two acids with fewer carbon atoms"
+      },
+      {
+        "id": "D",
+        "text": "$1^\\circ$ gives an aldehyde with fewer carbons; $2^\\circ$ gives a ketone with the same number of carbons"
+      }
+    ],
+    "answer": "A",
+    "solution": "With acidified permanganate or dichromate, $1^\\circ$ alcohols follow $\\text{RCH}_2\\text{OH} \\rightarrow \\text{RCHO} \\rightarrow \\text{RCOOH}$ with the same number of carbon atoms in all three compounds. Both $2^\\circ$ alcohols and $3^\\circ$ alcohols (under drastic conditions) oxidize via ketones to two acids with fewer carbon atoms."
+  }
+]

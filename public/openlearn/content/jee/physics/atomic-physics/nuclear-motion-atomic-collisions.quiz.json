@@ -1,0 +1,158 @@
+[
+  {
+    "id": "col-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When the finite mass $M$ of the nucleus is taken into account, an electron of mass $m$ and the nucleus revolve around their centre of mass with:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The same linear speed $v$"
+      },
+      {
+        "id": "B",
+        "text": "The same angular velocity $\\omega$"
+      },
+      {
+        "id": "C",
+        "text": "The same orbital radius $r$"
+      },
+      {
+        "id": "D",
+        "text": "The same kinetic energy"
+      }
+    ],
+    "answer": "B",
+    "solution": "For the separation $r = r_1 + r_2$ between the nucleus and the electron to remain constant in a given energy level, both particles must revolve around their centre of mass with the same angular velocity $\\omega$, even though their orbital radii ($r_1, r_2$) and linear speeds ($r_1\\omega, r_2\\omega$) differ."
+  },
+  {
+    "id": "col-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a positronium atom (an electron and a positron, each of mass $m$, orbiting each other), how do the energy levels $E'_n$ compare with the energy levels $E_n$ of an ordinary hydrogen atom (with an infinitely heavy nucleus)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$E'_n = 2E_n$"
+      },
+      {
+        "id": "B",
+        "text": "$E'_n = E_n$"
+      },
+      {
+        "id": "C",
+        "text": "$E'_n = \\frac{E_n}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$E'_n = \\frac{E_n}{4}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The reduced mass of positronium is $\\mu = \\frac{m \\cdot m}{m + m} = \\frac{m}{2}$. Since $E_n \\propto \\mu$, we get $\\frac{E'_n}{E_n} = \\frac{\\mu}{m} = \\frac{1}{2}$, so the energy of each level is halved."
+  },
+  {
+    "id": "col-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A neutron with initial kinetic energy $K = 22\\text{ eV}$ collides head-on with a stationary hydrogen atom in its ground state. Which types of collision are possible?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only elastic"
+      },
+      {
+        "id": "B",
+        "text": "Elastic or perfectly inelastic"
+      },
+      {
+        "id": "C",
+        "text": "Elastic or partially inelastic"
+      },
+      {
+        "id": "D",
+        "text": "Only perfectly inelastic"
+      }
+    ],
+    "answer": "C",
+    "solution": "For equal masses, the classical range of energy loss is $\\Delta E \\in [0, K/2] = [0, 11\\text{ eV}]$. The quantum allowed energy losses for hydrogen from the ground state are $\\{0, 10.2\\text{ eV}, 12.09\\text{ eV}, \\dots\\}$. The common values are $0$ (elastic) and $10.2\\text{ eV}$ (partially inelastic, since $10.2\\text{ eV} < 11\\text{ eV}$)."
+  },
+  {
+    "id": "col-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A free-to-move hydrogen atom of mass $m$, initially at rest in its first excited state ($n = 2$), drops to the ground state ($n = 1$) by emitting a photon. What is the approximate recoil speed $v$ of the hydrogen atom?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{10.2\\text{ eV}}{mc}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sqrt{\\frac{2 \\times 10.2\\text{ eV}}{m}}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{13.6\\text{ eV}}{mc}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{20.4\\text{ eV}}{mc}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "By momentum conservation, $mv = \\frac{h}{\\lambda'}$. By energy conservation, $\\frac{1}{2}mv^2 + \\frac{hc}{\\lambda'} = 10.2\\text{ eV}$. Since $m$ is very large, $\\frac{1}{2}mv^2$ is negligible compared to the photon energy, so $\\frac{hc}{\\lambda'} \\approx 10.2\\text{ eV}$, giving $mv \\approx \\frac{10.2\\text{ eV}}{c}$ and $v \\approx \\frac{10.2\\text{ eV}}{mc}$."
+  },
+  {
+    "id": "col-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A neutron of mass $m$ with initial kinetic energy $K$ collides head-on with a stationary $\\text{He}^+$ ion of mass $4m$ in its ground state. What is the minimum value of $K$ required for an inelastic collision to occur?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$40.8\\text{ eV}$"
+      },
+      {
+        "id": "B",
+        "text": "$51.0\\text{ eV}$"
+      },
+      {
+        "id": "C",
+        "text": "$68.0\\text{ eV}$"
+      },
+      {
+        "id": "D",
+        "text": "$81.6\\text{ eV}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $\\text{He}^+$ ($Z = 2$), the first excitation energy is $\\Delta E = 13.6 \\times 2^2 \\left(1 - \\frac{1}{4}\\right) = 40.8\\text{ eV}$. In a perfectly inelastic collision between mass $m$ and mass $4m$, momentum conservation gives $mv_0 = 5mv_f \\implies v_f = v_0/5$, so $K_f = K/5$ and $\\Delta E_{\\max} = \\frac{4K}{5}$. Setting $\\frac{4K}{5} \\ge 40.8\\text{ eV}$ gives $K \\ge 51.0\\text{ eV}$."
+  },
+  {
+    "id": "col-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A moving hydrogen atom collides head-on with a stationary hydrogen atom, both initially in the ground state, and they stick together after the collision. If one of the atoms is excited to $n = 2$, what is the minimum kinetic energy of the moving hydrogen atom before the collision?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10.2\\text{ eV}$"
+      },
+      {
+        "id": "B",
+        "text": "$13.6\\text{ eV}$"
+      },
+      {
+        "id": "C",
+        "text": "$20.4\\text{ eV}$"
+      },
+      {
+        "id": "D",
+        "text": "$24.18\\text{ eV}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "By momentum conservation for the combined mass $2m$, $\\sqrt{2Km} = \\sqrt{2K'(2m)}$, which gives $K' = K/2$. By energy conservation, $K = K' + \\Delta E \\implies \\Delta E = K/2$. For excitation to $n = 2$, $\\Delta E \\ge 10.2\\text{ eV}$, so $K/2 \\ge 10.2\\text{ eV} \\implies K \\ge 20.4\\text{ eV}$."
+  }
+]

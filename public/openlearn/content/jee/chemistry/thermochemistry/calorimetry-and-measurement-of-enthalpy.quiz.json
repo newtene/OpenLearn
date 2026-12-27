@@ -1,0 +1,158 @@
+[
+  {
+    "id": "calo-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which thermodynamic quantity is measured directly by a bomb calorimeter?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Enthalpy change ($\\Delta H$)"
+      },
+      {
+        "id": "B",
+        "text": "Internal energy change ($\\Delta U$)"
+      },
+      {
+        "id": "C",
+        "text": "Entropy change ($\\Delta S$)"
+      },
+      {
+        "id": "D",
+        "text": "Gibbs free energy change ($\\Delta G$)"
+      }
+    ],
+    "answer": "B",
+    "solution": "A bomb calorimeter is a sealed steel vessel that operates at constant volume ($\\Delta V = 0$), so no work is done and the heat exchanged $q_V$ equals $\\Delta U$."
+  },
+  {
+    "id": "calo-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When a reaction is carried out in a foamed polystyrene cup calorimeter at constant atmospheric pressure and heat is evolved to the surroundings, what are the signs of $q_P$ and $\\Delta_r H$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$q_P < 0$ and $\\Delta_r H < 0$"
+      },
+      {
+        "id": "B",
+        "text": "$q_P > 0$ and $\\Delta_r H > 0$"
+      },
+      {
+        "id": "C",
+        "text": "$q_P < 0$ and $\\Delta_r H > 0$"
+      },
+      {
+        "id": "D",
+        "text": "$q_P > 0$ and $\\Delta_r H < 0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In an exothermic reaction, heat is evolved and the system loses heat to the surroundings. Therefore, at constant pressure, both $q_P$ and $\\Delta_r H$ are negative."
+  },
+  {
+    "id": "calo-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is no pressure-volume work done during a reaction inside a bomb calorimeter, even when gases are involved?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The oxygen inside the bomb is at atmospheric pressure."
+      },
+      {
+        "id": "B",
+        "text": "The water bath absorbs all the work done by the gases."
+      },
+      {
+        "id": "C",
+        "text": "The steel bomb is sealed, so the volume does not change ($\\Delta V = 0$)."
+      },
+      {
+        "id": "D",
+        "text": "Combustion reactions never involve a change in the number of moles of gas."
+      }
+    ],
+    "answer": "C",
+    "solution": "Because the bomb calorimeter is sealed, its volume remains constant ($\\Delta V = 0$). Even for reactions involving gases, no work is done when $\\Delta V = 0$."
+  },
+  {
+    "id": "calo-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For which of the following reactions is $\\Delta H = \\Delta U$ at constant temperature?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{PCl}_5(g) \\rightarrow \\text{PCl}_3(g) + \\text{Cl}_2(g)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{N}_2(g) + 3\\text{H}_2(g) \\rightarrow 2\\text{NH}_3(g)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{C (graphite)} + \\text{O}_2(g) \\rightarrow \\text{CO}_2(g)$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\text{CO}(g) + \\text{O}_2(g) \\rightarrow 2\\text{CO}_2(g)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using $\\Delta H = \\Delta U + \\Delta n_g RT$, $\\Delta H = \\Delta U$ when $\\Delta n_g = 0$. For $\\text{C (graphite)} + \\text{O}_2(g) \\rightarrow \\text{CO}_2(g)$, only gases are counted in $\\Delta n_g$, so $\\Delta n_g = 1 - 1 = 0$."
+  },
+  {
+    "id": "calo-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When $1\\text{ g}$ of graphite is burnt in excess $\\text{O}_2$ in a bomb calorimeter of heat capacity $C_V = 20.7\\text{ kJ K}^{-1}$, the temperature rises from $298\\text{ K}$ to $299\\text{ K}$. What is the molar enthalpy of combustion $\\Delta H$ of graphite at $298\\text{ K}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-20.7\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$-2.48 \\times 10^2\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$+2.48 \\times 10^2\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$-1.73\\text{ kJ mol}^{-1}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The heat released by $1\\text{ g}$ of graphite is $q = -C_V \\Delta T = -20.7\\text{ kJ K}^{-1} \\times (299 - 298)\\text{ K} = -20.7\\text{ kJ}$. For $1\\text{ mol}$ ($12.0\\text{ g}$), $\\Delta U = \\frac{12.0 \\times (-20.7\\text{ kJ})}{1} = -248.4\\text{ kJ mol}^{-1} \\approx -2.48 \\times 10^2\\text{ kJ mol}^{-1}$. Since $\\Delta n_g = 1 - 1 = 0$ for $\\text{C (graphite)} + \\text{O}_2(g) \\rightarrow \\text{CO}_2(g)$, $\\Delta H = \\Delta U = -2.48 \\times 10^2\\text{ kJ mol}^{-1}$."
+  },
+  {
+    "id": "calo-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For the reaction $\\text{N}_2(g) + 3\\text{H}_2(g) \\rightarrow 2\\text{NH}_3(g)$ carried out at constant temperature, how do $q_P$ and $q_V$ compare?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$q_P = q_V$"
+      },
+      {
+        "id": "B",
+        "text": "$q_P > q_V$"
+      },
+      {
+        "id": "C",
+        "text": "$q_P < q_V$"
+      },
+      {
+        "id": "D",
+        "text": "$q_P = q_V + 2RT$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For $\\text{N}_2(g) + 3\\text{H}_2(g) \\rightarrow 2\\text{NH}_3(g)$, $\\Delta n_g = 2 - (1 + 3) = -2 < 0$. Since $q_P = q_V + \\Delta n_g RT = q_V - 2RT$, it follows that $q_P < q_V$."
+  }
+]

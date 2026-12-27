@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ucm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following statements is true for a particle in Uniform Circular Motion (UCM)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its velocity vector is constant."
+      },
+      {
+        "id": "B",
+        "text": "Its speed is constant, and its acceleration is zero."
+      },
+      {
+        "id": "C",
+        "text": "Its speed is constant, and its acceleration is directed towards the centre."
+      },
+      {
+        "id": "D",
+        "text": "Its angular acceleration is non-zero and constant."
+      }
+    ],
+    "answer": "C",
+    "solution": "In Uniform Circular Motion, the particle moves with constant speed ($\\alpha = 0$), but the direction of its velocity changes continuously. This change in direction produces a non-zero centripetal acceleration directed towards the centre."
+  },
+  {
+    "id": "ucm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the correct vector relation between linear velocity $\\vec{v}$, angular velocity $\\vec{\\omega}$, and position vector $\\vec{r}$ (with respect to the centre of the circle)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\vec{v} = \\vec{r} \\times \\vec{\\omega}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\vec{v} = \\vec{\\omega} \\times \\vec{r}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\vec{\\omega} = \\vec{v} \\times \\vec{r}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\vec{v} = \\vec{\\omega} \\cdot \\vec{r}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The linear velocity of a particle in circular motion is given by $\\vec{v} = \\vec{\\omega} \\times \\vec{r}$. Because $\\vec{\\omega} \\perp \\vec{r}$, its magnitude is $v = \\omega r$."
+  },
+  {
+    "id": "ucm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "During Uniform Circular Motion, how do the magnitude and direction of the centripetal acceleration $\\vec{a}_c$ behave?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both magnitude and direction remain constant."
+      },
+      {
+        "id": "B",
+        "text": "Magnitude changes, while direction remains constant."
+      },
+      {
+        "id": "C",
+        "text": "Magnitude remains constant, while direction continuously changes."
+      },
+      {
+        "id": "D",
+        "text": "Both magnitude and direction continuously change."
+      }
+    ],
+    "answer": "C",
+    "solution": "In UCM, $a_c = \\frac{v^2}{r} = \\omega^2 r$ has a constant magnitude because $v$, $\\omega$, and $r$ are constant. However, its direction continuously changes so that it always points radially inward towards the centre, perpendicular to $\\vec{v}$."
+  },
+  {
+    "id": "ucm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A particle moves in a circle with constant speed $v = 10\\text{ m/s}$. What is the magnitude of the change in its velocity $|\\Delta\\vec{v}|$ when it sweeps through an angle $\\theta = 60^\\circ$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5\\text{ m/s}$"
+      },
+      {
+        "id": "B",
+        "text": "$10\\text{ m/s}$"
+      },
+      {
+        "id": "C",
+        "text": "$10\\sqrt{2}\\text{ m/s}$"
+      },
+      {
+        "id": "D",
+        "text": "$20\\text{ m/s}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For a particle moving at constant speed $v$ through an angle $\\theta$, the magnitude of change in velocity is $|\\Delta\\vec{v}| = 2v\\sin(\\theta/2)$. Substituting $v = 10\\text{ m/s}$ and $\\theta = 60^\\circ$ gives $|\\Delta\\vec{v}| = 2(10)\\sin(30^\\circ) = 20 \\times \\frac{1}{2} = 10\\text{ m/s}$."
+  },
+  {
+    "id": "ucm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two points $A$ and $B$ on a rigid disc rotating at a constant angular velocity $\\omega = 5\\text{ rad/s}$ are at distances $r_A = 1\\text{ m}$ and $r_B = 2\\text{ m}$ from the axis of rotation. What are their centripetal accelerations $(a_c)_A$ and $(a_c)_B$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(a_c)_A = 5\\text{ m/s}^2$ and $(a_c)_B = 10\\text{ m/s}^2$"
+      },
+      {
+        "id": "B",
+        "text": "$(a_c)_A = 25\\text{ m/s}^2$ and $(a_c)_B = 12.5\\text{ m/s}^2$"
+      },
+      {
+        "id": "C",
+        "text": "$(a_c)_A = 25\\text{ m/s}^2$ and $(a_c)_B = 50\\text{ m/s}^2$"
+      },
+      {
+        "id": "D",
+        "text": "$(a_c)_A = 50\\text{ m/s}^2$ and $(a_c)_B = 25\\text{ m/s}^2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Both points share the same angular velocity $\\omega = 5\\text{ rad/s}$. Using $a_c = \\omega^2 r$: $(a_c)_A = 5^2 \\times 1 = 25\\text{ m/s}^2$ and $(a_c)_B = 5^2 \\times 2 = 50\\text{ m/s}^2$."
+  },
+  {
+    "id": "ucm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two particles $A$ and $B$ move in the same sense on concentric circles of radii $r_A = 2\\text{ m}$ and $r_B = 4\\text{ m}$ with constant angular speeds $\\omega_A = 10\\text{ rad/s}$ and $\\omega_B = 5\\text{ rad/s}$. At $t = 0$, they start along the same radial line. What is the magnitude of the relative velocity of $B$ with respect to $A$ after $t = \\frac{\\pi}{10}\\text{ s}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0\\text{ m/s}$"
+      },
+      {
+        "id": "B",
+        "text": "$20\\text{ m/s}$"
+      },
+      {
+        "id": "C",
+        "text": "$20\\sqrt{2}\\text{ m/s}$"
+      },
+      {
+        "id": "D",
+        "text": "$40\\text{ m/s}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Their linear speeds are $v_A = r_A \\omega_A = 2 \\times 10 = 20\\text{ m/s}$ and $v_B = r_B \\omega_B = 4 \\times 5 = 20\\text{ m/s}$. After $t = \\frac{\\pi}{10}\\text{ s}$, $\\theta_A = 10 \\times \\frac{\\pi}{10} = \\pi\\text{ rad}$ and $\\theta_B = 5 \\times \\frac{\\pi}{10} = \\frac{\\pi}{2}\\text{ rad}$. The angle between $\\vec{v}_A$ and $\\vec{v}_B$ is $\\pi - \\frac{\\pi}{2} = \\frac{\\pi}{2}$, so they are perpendicular. Thus, $|\\vec{v}_{B/A}| = \\sqrt{v_A^2 + v_B^2} = \\sqrt{20^2 + 20^2} = 20\\sqrt{2}\\text{ m/s}$."
+  }
+]

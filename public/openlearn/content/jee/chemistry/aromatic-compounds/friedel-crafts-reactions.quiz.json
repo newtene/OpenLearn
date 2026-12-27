@@ -1,0 +1,158 @@
+[
+  {
+    "id": "fcr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In Friedel-Crafts alkylation of benzene with an alkyl halide ($\\text{R–X}$), what is the primary role of anhydrous $\\text{AlCl}_3$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It acts as a Lewis base to deprotonate the benzene ring before electrophilic attack."
+      },
+      {
+        "id": "B",
+        "text": "It acts as a Lewis acid catalyst to enhance the electrophilicity of the alkylating agent."
+      },
+      {
+        "id": "C",
+        "text": "It acts as a free-radical initiator to homolyze the $\\text{C–X}$ bond."
+      },
+      {
+        "id": "D",
+        "text": "It reduces the arenium ion intermediate back to benzene."
+      }
+    ],
+    "answer": "B",
+    "solution": "Alkyl halides by themselves are insufficiently electrophilic to react with benzene. Anhydrous $\\text{AlCl}_3$ serves as a Lewis acid catalyst by coordinating to the halogen atom of $\\text{R–X}$, generating a carbocation or a strongly polarized carbocation-like complex."
+  },
+  {
+    "id": "fcr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which electrophilic species directly attacks the benzene ring during Friedel-Crafts acylation using an acyl chloride ($\\text{RCOCl}$) and $\\text{AlCl}_3$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The free radical $\\text{R–}\\dot{\\text{C}}\\text{=O}$"
+      },
+      {
+        "id": "B",
+        "text": "The acylium ion $\\text{R–C}\\equiv\\text{O}^+$"
+      },
+      {
+        "id": "C",
+        "text": "The carbanion $\\text{R–CO}^-$"
+      },
+      {
+        "id": "D",
+        "text": "The neutral acyl chloride $\\text{RCOCl}$ without complexation"
+      }
+    ],
+    "answer": "B",
+    "solution": "In Steps I and II of Friedel-Crafts acylation, $\\text{AlCl}_3$ complexes with $\\text{RCOCl}$ and removes $\\text{AlCl}_4^-$ to generate the resonance-stabilized acylium ion ($\\text{R–C}^+\\text{=O} \\longleftrightarrow \\text{R–C}\\equiv\\text{O}^+$), which attacks the benzene ring in Step III."
+  },
+  {
+    "id": "fcr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Treating benzene with propene ($\\text{CH}_3\\text{–CH=CH}_2$) in the presence of $\\text{HF}$ at $0^\\circ\\text{C}$ yields which major product?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$n$-Propylbenzene"
+      },
+      {
+        "id": "B",
+        "text": "Isopropylbenzene"
+      },
+      {
+        "id": "C",
+        "text": "Propiophenone"
+      },
+      {
+        "id": "D",
+        "text": "Allylbenzene"
+      }
+    ],
+    "answer": "B",
+    "solution": "Alkenes in the presence of an acid serve as alternative carbocation sources for Friedel-Crafts alkylation. Protonation of propene by $\\text{HF}$ at $0^\\circ\\text{C}$ forms the secondary isopropyl carbocation, which reacts with benzene to give isopropylbenzene."
+  },
+  {
+    "id": "fcr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why does Friedel-Crafts acylation stop cleanly at monoacylation, whereas Friedel-Crafts alkylation often produces polyalkylated products?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The acyl group is electron-releasing, whereas the alkyl group is electron-withdrawing."
+      },
+      {
+        "id": "B",
+        "text": "The acylium ion is too unstable to react a second time, whereas carbocations are infinitely stable."
+      },
+      {
+        "id": "C",
+        "text": "The acyl group ($\\text{RCO–}$) and its $\\text{AlCl}_3$ complex are strongly electron-withdrawing and deactivate the ring, whereas alkyl groups are electron-releasing and activate the ring."
+      },
+      {
+        "id": "D",
+        "text": "Acylation destroys the $\\text{AlCl}_3$ catalyst before any substitution can occur."
+      }
+    ],
+    "answer": "C",
+    "solution": "Alkyl groups release electrons into the benzene ring, making the monoalkylated product more reactive than benzene toward further substitution (polyalkylation). Conversely, the acyl group ($\\text{RCO–}$) is electron-withdrawing and even more so when complexed with $\\text{AlCl}_3$ which strongly inhibits further substitution."
+  },
+  {
+    "id": "fcr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following combinations will **NOT** undergo a Friedel-Crafts reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Benzene + isopropyl alcohol + $\\text{BF}_3$ at $60^\\circ\\text{C}$"
+      },
+      {
+        "id": "B",
+        "text": "Benzene + $n$-butyl bromide + $\\text{AlCl}_3$"
+      },
+      {
+        "id": "C",
+        "text": "Aniline ($\\text{C}_6\\text{H}_5\\text{NH}_2$) + $\\text{CH}_3\\text{Cl}$ + $\\text{AlCl}_3$"
+      },
+      {
+        "id": "D",
+        "text": "Benzene + propanoyl chloride + $\\text{AlCl}_3$, followed by $\\text{H}_2\\text{O}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Aromatic rings bearing $-\\text{NH}_2$, $-\\text{NHR}$, or $-\\text{NR}_2$ groups fail to undergo Friedel-Crafts reactions because the basic nitrogen lone pair reacts with $\\text{AlCl}_3$ to form an anilinium-type complex ($\\text{–NH}_2^+\\text{–AlCl}_3^-$) that is strongly electron-withdrawing and meta-directing."
+  },
+  {
+    "id": "fcr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In Step V of Friedel-Crafts acylation, aqueous hydrolysis of the ketone–$\\text{AlCl}_3$ complex liberates the free ketone along with which inorganic byproducts?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Al(OH)}_3 + 3\\text{HCl}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Al}_2\\text{O}_3 + \\text{Cl}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{AlCl}_4^- + \\text{H}_3\\text{O}^+$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{AlH}_3 + 3\\text{HOCl}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In Step IV, $\\text{AlCl}_3$ (Lewis acid) forms a complex with the ketone (Lewis base). Treating this complex with water in Step V hydrolyzes the $\\text{AlCl}_3$ moiety to liberate the free ketone along with $\\text{Al(OH)}_3$ and $3\\text{HCl}$."
+  }
+]

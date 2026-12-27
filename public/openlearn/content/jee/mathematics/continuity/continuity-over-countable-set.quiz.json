@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cnt-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For a function $f(x)$ to be continuous at $x = a$, which condition must hold?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\lim_{x \\to a^-} f(x) = \\lim_{x \\to a^+} f(x) = f(a) = \\text{finite quantity}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\lim_{x \\to a^-} f(x) = \\lim_{x \\to a^+} f(x)$, regardless of $f(a)$"
+      },
+      {
+        "id": "C",
+        "text": "$f(a)$ is defined, even if the limit does not exist"
+      },
+      {
+        "id": "D",
+        "text": "$\\lim_{x \\to a^+} f(x) = f(a)$ only"
+      }
+    ],
+    "answer": "A",
+    "solution": "By definition, $f(x)$ is continuous at $x = a$ if $\\lim_{x \\to a^-} f(x) = \\lim_{x \\to a^+} f(x) = f(a)$ and this common value is a finite quantity."
+  },
+  {
+    "id": "cnt-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Consider $f(x) = \\begin{cases} x, & x \\in \\mathbb{Q} \\\\ -x, & x \\notin \\mathbb{Q} \\end{cases}$. At which point(s) is $f(x)$ continuous?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only at $x = 0$"
+      },
+      {
+        "id": "B",
+        "text": "At all rational numbers"
+      },
+      {
+        "id": "C",
+        "text": "At all irrational numbers"
+      },
+      {
+        "id": "D",
+        "text": "Nowhere on $\\mathbb{R}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "If $f(x)$ is continuous at $x = a$, equating the limits through rational and irrational sequences gives $a = -a \\implies 2a = 0 \\implies a = 0$. At $x = 0$, both limits equal $f(0) = 0$, so $f(x)$ is continuous only at $x = 0$."
+  },
+  {
+    "id": "cnt-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is $f(x) = \\begin{cases} x, & x \\in \\mathbb{Q} \\\\ -x, & x \\notin \\mathbb{Q} \\end{cases}$ discontinuous at $x = 3$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The limit through rational values is $3$, whereas the limit through irrational values is $-3$"
+      },
+      {
+        "id": "B",
+        "text": "$f(3)$ is not defined"
+      },
+      {
+        "id": "C",
+        "text": "The function is not defined for irrational numbers near $3$"
+      },
+      {
+        "id": "D",
+        "text": "Both branches tend to $\\infty$ as $x \\to 3$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Near $x = 3$, rational sequences give $\\lim_{x \\to 3} x = 3$ while irrational sequences give $\\lim_{x \\to 3} (-x) = -3$. Since $3 \\neq -3$, $\\lim_{x \\to 3} f(x)$ does not exist."
+  },
+  {
+    "id": "cnt-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $f(x) = \\begin{cases} x, & x \\in \\mathbb{Q} \\\\ 4 - x, & x \\notin \\mathbb{Q} \\end{cases}$, then $f(x)$ is continuous at:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x = 2$ only"
+      },
+      {
+        "id": "B",
+        "text": "$x = 0$ only"
+      },
+      {
+        "id": "C",
+        "text": "$x = 4$ only"
+      },
+      {
+        "id": "D",
+        "text": "All $x \\in \\mathbb{R}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Equating the limits through rational and irrational sequences as $x \\to a$ gives $a = 4 - a \\implies 2a = 4 \\implies a = 2$. At $x = 2$, both limits equal $f(2) = 2$."
+  },
+  {
+    "id": "cnt-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For $f(x) = \\begin{cases} x^2, & x \\in \\mathbb{Q} \\\\ x, & x \\notin \\mathbb{Q} \\end{cases}$, what is the set of all points where $f(x)$ is continuous?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\{0, 1\\}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\{0\\}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\{1\\}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\emptyset$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Equating the rational limit and irrational limit at $x = a$ gives $a^2 = a \\implies a(a - 1) = 0 \\implies a = 0$ or $a = 1$. At both points, the two branches agree with $f(a)$, so $f(x)$ is continuous on the countable set $\\{0, 1\\}$."
+  },
+  {
+    "id": "cnt-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement best describes the continuity of $f(x) = \\begin{cases} x^2 - 1, & x \\in \\mathbb{Q} \\\\ 1 - x^2, & x \\notin \\mathbb{Q} \\end{cases}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continuous only at $x = -1$ and $x = 1$"
+      },
+      {
+        "id": "B",
+        "text": "Continuous only at $x = 0$"
+      },
+      {
+        "id": "C",
+        "text": "Continuous at all $x \\in \\mathbb{Q}$"
+      },
+      {
+        "id": "D",
+        "text": "Discontinuous everywhere on $\\mathbb{R}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Equating the rational and irrational limits at $x = a$ gives $a^2 - 1 = 1 - a^2 \\implies 2a^2 = 2 \\implies a^2 = 1 \\implies a = \\pm 1$. At both $x = -1$ and $x = 1$, both branches evaluate to $0 = f(\\pm 1)$, so $f(x)$ is continuous only at $x = -1$ and $x = 1$."
+  }
+]

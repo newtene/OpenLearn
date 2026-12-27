@@ -1,0 +1,158 @@
+[
+  {
+    "id": "kng-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the value of $\\int_{-\\pi/2}^{\\pi/2} \\sin^5 x\\,dx$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{16}{15}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Let $f(x) = \\sin^5 x$. Since $f(-x) = \\sin^5(-x) = -\\sin^5 x = -f(x)$, $f(x)$ is an odd function. By Property P-4 over the symmetric interval $[-\\frac{\\pi}{2}, \\frac{\\pi}{2}]$, the integral is $0$."
+  },
+  {
+    "id": "kng-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Evaluate $\\int_{0}^{\\pi/2} \\frac{\\sin^4 x}{\\sin^4 x + \\cos^4 x}\\,dx$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\pi}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\pi}{4}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\pi}{8}$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Let $I = \\int_{0}^{\\pi/2} \\frac{\\sin^4 x}{\\sin^4 x + \\cos^4 x}\\,dx$. By the King Property ($x \\to \\frac{\\pi}{2} - x$), $I = \\int_{0}^{\\pi/2} \\frac{\\cos^4 x}{\\cos^4 x + \\sin^4 x}\\,dx$. Adding both gives $2I = \\int_{0}^{\\pi/2} 1\\,dx = \\frac{\\pi}{2}$, so $I = \\frac{\\pi}{4}$."
+  },
+  {
+    "id": "kng-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the value of $\\int_{-1}^{1} \\ln\\left(\\frac{3-x}{3+x}\\right) dx$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\ln 2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\ln 3$"
+      },
+      {
+        "id": "C",
+        "text": "$0$"
+      },
+      {
+        "id": "D",
+        "text": "$-2\\ln 2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "On $[-1, 1]$, both $3-x > 0$ and $3+x > 0$. For $f(x) = \\ln\\left(\\frac{3-x}{3+x}\\right)$, we have $f(-x) = \\ln\\left(\\frac{3+x}{3-x}\\right) = -\\ln\\left(\\frac{3-x}{3+x}\\right) = -f(x)$, so $f(x)$ is odd. By Property P-4, the integral is $0$."
+  },
+  {
+    "id": "kng-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Evaluate $\\int_{-1}^{1} \\frac{2^x + 2^{-x}}{1 + 2^x}\\,dx$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{3}{2\\ln 2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{3}{\\ln 2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{2\\ln 2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{5}{2\\ln 2}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using Property P-4, $I = \\int_{0}^{1} \\left(\\frac{2^x + 2^{-x}}{1 + 2^x} + \\frac{2^{-x} + 2^x}{1 + 2^{-x}}\\right) dx = \\int_{0}^{1} \\frac{(2^x + 2^{-x})(1 + 2^x)}{1 + 2^x}\\,dx = \\int_{0}^{1} (2^x + 2^{-x})\\,dx$. Integrating gives $\\left[\\frac{2^x - 2^{-x}}{\\ln 2}\\right]_{0}^{1} = \\frac{2 - 1/2}{\\ln 2} - 0 = \\frac{3}{2\\ln 2}$."
+  },
+  {
+    "id": "kng-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The integral $\\int_{0}^{\\pi/2} \\bigl(2\\ln(\\sin x) - \\ln(\\sin 2x)\\bigr)\\,dx$ equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\pi\\ln 2$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\pi\\ln 2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\pi}{2}\\ln 2$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{\\pi}{2}\\ln 2$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Expand $\\ln(\\sin 2x) = \\ln(2\\sin x\\cos x) = \\ln 2 + \\ln(\\sin x) + \\ln(\\cos x)$. The integrand becomes $\\ln(\\sin x) - \\ln(\\cos x) - \\ln 2$. Since $\\int_{0}^{\\pi/2} \\ln(\\sin x)\\,dx = \\int_{0}^{\\pi/2} \\ln(\\cos x)\\,dx$, those two integrals cancel, leaving $-\\int_{0}^{\\pi/2} \\ln 2\\,dx = -\\frac{\\pi}{2}\\ln 2$."
+  },
+  {
+    "id": "kng-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $f(x)$ is an odd, twice-differentiable function on $(-\\frac{\\pi}{2}, \\frac{\\pi}{2})$ with $f(0) = 0$, what is the value of $\\int_{-\\pi/2}^{\\pi/2} (x^2 + 1)\\bigl(f(x) + f''(x)\\bigr)\\,dx$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$0$"
+      },
+      {
+        "id": "D",
+        "text": "$-1$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since $f(x)$ is odd, $f'(x)$ is even, and $f''(x)$ is odd. Therefore, $f(x) + f''(x)$ is odd. Multiplying by the even function $x^2 + 1$ yields an odd integrand $\\phi(x) = (x^2 + 1)(f(x) + f''(x))$. By Property P-4 over $[-\\frac{\\pi}{2}, \\frac{\\pi}{2}]$, the integral is $0$."
+  }
+]

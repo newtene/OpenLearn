@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ghr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For the hyperbola $\\frac{x^2}{25} - \\frac{y^2}{16} = 1$, the feet of the perpendiculars drawn from the two foci onto any tangent lie on which curve?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x^2 + y^2 = 9$"
+      },
+      {
+        "id": "B",
+        "text": "$x^2 + y^2 = 16$"
+      },
+      {
+        "id": "C",
+        "text": "$x^2 + y^2 = 25$"
+      },
+      {
+        "id": "D",
+        "text": "$x^2 + y^2 = 41$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The feet of the perpendiculars from the foci upon any tangent to $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ lie on the auxiliary circle $x^2 + y^2 = a^2$. Since $a^2 = 25$, the locus is $x^2 + y^2 = 25$."
+  },
+  {
+    "id": "ghr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If the eccentricity of a hyperbola is $\\frac{2}{\\sqrt{3}}$, what is the acute angle between its asymptotes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\pi}{6}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\pi}{4}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\pi}{3}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2\\pi}{3}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "If the angle between the asymptotes is $2\\theta$, then $e = \\sec\\theta$. Thus $\\sec\\theta = \\frac{2}{\\sqrt{3}} \\implies \\theta = \\frac{\\pi}{6}$, so the acute angle between the asymptotes is $2\\theta = \\frac{\\pi}{3}$."
+  },
+  {
+    "id": "ghr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If the ellipse $\\frac{x^2}{25} + \\frac{y^2}{b^2} = 1$ and the hyperbola $\\frac{x^2}{7} - \\frac{y^2}{9} = 1$ intersect orthogonally, what is the value of $b^2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$7$"
+      },
+      {
+        "id": "B",
+        "text": "$9$"
+      },
+      {
+        "id": "C",
+        "text": "$16$"
+      },
+      {
+        "id": "D",
+        "text": "$18$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since the ellipse and hyperbola intersect orthogonally, they must be confocal. Equating $c^2$ for both curves gives $25 - b^2 = 7 + 9 = 16$, so $b^2 = 9$."
+  },
+  {
+    "id": "ghr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A tangent at $P\\left(\\frac{\\pi}{6}\\right)$ to $\\frac{x^2}{3} - \\frac{y^2}{27} = 1$ meets its asymptotes at $A$ and $B$. If $O$ is the centre of the hyperbola, what is the equation of the median of $\\triangle OAB$ through $O$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3x - 2y = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$2x - 3y = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$3x + 2y = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$x - y = 0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The tangent segment $AB$ between the asymptotes is bisected at the point of contact $P$. Here $a = \\sqrt{3}$ and $b = 3\\sqrt{3}$, so $P = (\\sqrt{3}\\sec\\frac{\\pi}{6}, 3\\sqrt{3}\\tan\\frac{\\pi}{6}) = (2, 3)$. The median through $O(0,0)$ is the line $OP$, which is $3x - 2y = 0$."
+  },
+  {
+    "id": "ghr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A hyperbola has foci at $(2, 1)$ and $(10, 1)$, and the line $x + y - 9 = 0$ is tangent to it. What is the equation of its director circle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(x - 6)^2 + (y - 1)^2 = 4$"
+      },
+      {
+        "id": "B",
+        "text": "$(x - 6)^2 + (y - 1)^2 = 6$"
+      },
+      {
+        "id": "C",
+        "text": "$(x - 6)^2 + (y - 1)^2 = 10$"
+      },
+      {
+        "id": "D",
+        "text": "$(x - 6)^2 + (y - 1)^2 = 16$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The centre is $(6, 1)$ and $2ae = 8 \\implies ae = 4$. The product of perpendicular distances from the foci onto $x + y - 9 = 0$ is $b^2 = \\frac{|2+1-9|}{\\sqrt{2}} \\cdot \\frac{|10+1-9|}{\\sqrt{2}} = 6$. Then $a^2 = a^2e^2 - b^2 = 16 - 6 = 10$. Thus the director circle is $(x - 6)^2 + (y - 1)^2 = a^2 - b^2 = 4$."
+  },
+  {
+    "id": "ghr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A ray emanating from $(5, 0)$ strikes the hyperbola $9x^2 - 16y^2 = 144$ at $P(8, 3\\sqrt{3})$. What is the equation of the reflected ray after the first reflection?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3\\sqrt{3}x - 13y + 15\\sqrt{3} = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$3\\sqrt{3}x + 13y - 15\\sqrt{3} = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$13x - 3\\sqrt{3}y + 65 = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sqrt{3}x - 3y + 5\\sqrt{3} = 0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The hyperbola is $\\frac{x^2}{16} - \\frac{y^2}{9} = 1$, with foci $(\\pm 5, 0)$. Since the ray starts at $(5, 0)$, by the reflection property the reflected ray lies on the line joining the other focus $(-5, 0)$ and $P(8, 3\\sqrt{3})$, which is $y = \\frac{3\\sqrt{3}}{13}(x + 5)$, or $3\\sqrt{3}x - 13y + 15\\sqrt{3} = 0$."
+  }
+]

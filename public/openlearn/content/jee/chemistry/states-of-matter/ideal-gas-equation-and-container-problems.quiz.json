@@ -1,0 +1,158 @@
+[
+  {
+    "id": "idg-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the dimensions and physical significance of the universal gas constant $R$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Force per mole per kelvin; represents pressure exerted by $1\\text{ mol}$ of gas at $1\\text{ K}$"
+      },
+      {
+        "id": "B",
+        "text": "Energy (or work) per mole per kelvin; represents work obtained from $1\\text{ mol}$ of gas when heated by $1\\text{ K}$ isobarically"
+      },
+      {
+        "id": "C",
+        "text": "Volume per mole per kelvin; represents expansion of $1\\text{ mol}$ of gas at constant volume"
+      },
+      {
+        "id": "D",
+        "text": "Dimensionless constant; represents the ratio of real to ideal gas pressure"
+      }
+    ],
+    "answer": "B",
+    "solution": "From $R = \\frac{PV}{nT}$, pressure $\\times$ volume has dimensions of $\\text{Force} \\times \\text{Length} = \\text{Work or energy}$. Thus $R$ has dimensions of energy per mole per kelvin and represents the work obtained from $1\\text{ mol}$ of a gas when its temperature is raised by $1\\text{ K}$ at constant pressure."
+  },
+  {
+    "id": "idg-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A gas has a density of $1.56\\text{ g dm}^{-3}$ at $0.98\\text{ bar}$ and $65^\\circ\\text{C}$. What is its molar mass? (Use $R = 0.083\\text{ dm}^3\\text{ bar K}^{-1}\\text{ mol}^{-1}$)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$28.02\\text{ g mol}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$32.14\\text{ g mol}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$44.66\\text{ g mol}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$64.08\\text{ g mol}^{-1}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Convert temperature to Kelvin: $T = 65 + 273 = 338\\text{ K}$. Using $M = \\frac{dRT}{P} = \\frac{1.56 \\times 0.083 \\times 338}{0.98} = 44.66\\text{ g mol}^{-1}$."
+  },
+  {
+    "id": "idg-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A balloon is inflated to $\\frac{7}{8}$ of its maximum volume at $27^\\circ\\text{C}$. Assuming constant external pressure, what is the minimum temperature above which the balloon will burst?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$30.9^\\circ\\text{C}$"
+      },
+      {
+        "id": "B",
+        "text": "$342.8\\text{ K}$"
+      },
+      {
+        "id": "C",
+        "text": "$400.0\\text{ K}$"
+      },
+      {
+        "id": "D",
+        "text": "$262.5\\text{ K}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "A balloon is a closed non-rigid container ($n$ and $P$ constant), so $\\frac{V_1}{T_1} = \\frac{V_2}{T_2}$. Setting $V_1 = \\frac{7}{8}V$, $T_1 = 300\\text{ K}$, and $V_2 = V$ gives $\\frac{7V}{8 \\times 300} = \\frac{V}{T_2} \\implies T_2 = \\frac{2400}{7} = 342.8\\text{ K}$."
+  },
+  {
+    "id": "idg-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A glass bulb of $2\\text{ L}$ capacity is filled with helium gas at $10\\text{ atm}$ pressure. Due to a leak, gas escapes at constant temperature until the pressure inside the bulb drops to $1\\text{ atm}$. What volume of gas leaked out, measured at $1\\text{ atm}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10\\text{ L}$"
+      },
+      {
+        "id": "B",
+        "text": "$18\\text{ L}$"
+      },
+      {
+        "id": "C",
+        "text": "$20\\text{ L}$"
+      },
+      {
+        "id": "D",
+        "text": "$22\\text{ L}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At constant temperature, $P_1 V_1 = P_2 V_{\\text{total}} \\implies 10 \\times 2 = 1 \\times V_{\\text{total}} \\implies V_{\\text{total}} = 20\\text{ L}$. Since $2\\text{ L}$ remains inside the bulb, the volume leaked out is $20 - 2 = 18\\text{ L}$."
+  },
+  {
+    "id": "idg-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An open flask contains air at $27^\\circ\\text{C}$. To what temperature should it be heated so that $\\frac{1}{3}\\text{rd}$ of the air measured in the container at the final temperature escapes out?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$127^\\circ\\text{C}$"
+      },
+      {
+        "id": "B",
+        "text": "$177^\\circ\\text{C}$"
+      },
+      {
+        "id": "C",
+        "text": "$227^\\circ\\text{C}$"
+      },
+      {
+        "id": "D",
+        "text": "$327^\\circ\\text{C}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In an open rigid flask ($P, V$ constant), $n_{\\text{initial}} - n_{\\text{final}} = n_{\\text{expelled}}$. Here $n_{\\text{expelled}} = \\frac{1}{3} n_{\\text{final}}$, so $\\frac{PV}{R \\times 300} - \\frac{PV}{RT} = \\frac{1}{3} \\frac{PV}{RT}$. Cancelling $PV/R$ gives $\\frac{1}{300} = \\frac{4}{3T} \\implies T = 400\\text{ K} = 127^\\circ\\text{C}$."
+  },
+  {
+    "id": "idg-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A $10\\text{ L}$ container with $1\\text{ mol}$ of gas at $300\\text{ K}$ is connected to an evacuated $40\\text{ L}$ container. After opening the connecting nozzle and allowing equilibrium, the $40\\text{ L}$ container is heated to $600\\text{ K}$ while the $10\\text{ L}$ container remains at $300\\text{ K}$. What is the final equilibrium pressure? (Use $R = 0.0821\\text{ L atm mol}^{-1}\\text{ K}^{-1}$)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.492\\text{ atm}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.615\\text{ atm}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.821\\text{ atm}$"
+      },
+      {
+        "id": "D",
+        "text": "$1.230\\text{ atm}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Let $x_1$ be the moles in the $40\\text{ L}$ container after heating, leaving $(1 - x_1)$ moles in the $10\\text{ L}$ container. At equilibrium, $P_{\\text{I}} = P_{\\text{II}}$, so $\\frac{(1 - x_1) R (300)}{10} = \\frac{x_1 R (600)}{40}$. This simplifies to $2(1 - x_1) = x_1 \\implies x_1 = \\frac{2}{3}\\text{ mol}$. Thus $P = \\frac{(2/3) \\times 0.0821 \\times 600}{40} = 0.821\\text{ atm}$."
+  }
+]

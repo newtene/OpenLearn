@@ -1,0 +1,158 @@
+[
+  {
+    "id": "bhr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to Bohr's model, an electron in a stationary state can only move in orbits where its angular momentum $m_e v r$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{nh}{2\\pi}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{nh}{\\pi}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2\\pi h}{n}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{h}{2\\pi n}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Bohr's fourth postulate states that the angular momentum of an electron in a given stationary state is quantized as $m_e v r = \\frac{nh}{2\\pi}$, where $n = 1, 2, 3, \\dots$"
+  },
+  {
+    "id": "bhr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "As an electron in a hydrogen atom moves to an orbit of larger radius $r$, how do its kinetic energy ($K.E.$) and potential energy ($P.E.$) change?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$K.E.$ increases and $P.E.$ decreases"
+      },
+      {
+        "id": "B",
+        "text": "$K.E.$ decreases and $P.E.$ increases"
+      },
+      {
+        "id": "C",
+        "text": "Both $K.E.$ and $P.E.$ decrease"
+      },
+      {
+        "id": "D",
+        "text": "Both $K.E.$ and $P.E.$ increase"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $K.E. = \\frac{KZe^2}{2r} \\propto \\frac{1}{r}$, increasing $r$ causes $K.E.$ to decrease. Since $P.E. = -\\frac{KZe^2}{r} \\propto -\\frac{1}{r}$, increasing $r$ makes $P.E.$ less negative, so $P.E.$ increases."
+  },
+  {
+    "id": "bhr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the ratio of the radius of the 2nd orbit of $\\text{Li}^{2+}$ to the radius of the 3rd orbit of $\\text{He}^+$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4 : 9$"
+      },
+      {
+        "id": "B",
+        "text": "$2 : 3$"
+      },
+      {
+        "id": "C",
+        "text": "$8 : 27$"
+      },
+      {
+        "id": "D",
+        "text": "$27 : 8$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using $r_n = 0.529\\frac{n^2}{Z}\\text{ \\AA}$, we have $r_{2,\\text{Li}^{2+}} \\propto \\frac{2^2}{3} = \\frac{4}{3}$ and $r_{3,\\text{He}^+} \\propto \\frac{3^2}{2} = \\frac{9}{2}$. Dividing gives $\\frac{4/3}{9/2} = \\frac{8}{27}$."
+  },
+  {
+    "id": "bhr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If the potential energy ($P.E.$) of an electron in a hydrogen atom is $-6.8\\text{ eV}$, which orbit ($n$) does the electron occupy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$n = 1$"
+      },
+      {
+        "id": "B",
+        "text": "$n = 2$"
+      },
+      {
+        "id": "C",
+        "text": "$n = 3$"
+      },
+      {
+        "id": "D",
+        "text": "$n = 4$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $P.E. = 2\\,T.E.$, we get $T.E. = \\frac{-6.8}{2} = -3.4\\text{ eV}$. For hydrogen ($Z = 1$), $E_n = -13.6\\frac{1^2}{n^2} = -3.4\\text{ eV}$, which gives $n^2 = 4$, so $n = 2$."
+  },
+  {
+    "id": "bhr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The ionization energy of a single-electron system is $14.4\\text{ eV}$. How much energy is released when the electron jumps from the 3rd orbit to the 2nd orbit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.6\\text{ eV}$"
+      },
+      {
+        "id": "B",
+        "text": "$2.0\\text{ eV}$"
+      },
+      {
+        "id": "C",
+        "text": "$3.6\\text{ eV}$"
+      },
+      {
+        "id": "D",
+        "text": "$10.8\\text{ eV}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For a single-electron system, $\\Delta E = (I.E.)\\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right)$. Substituting $I.E. = 14.4\\text{ eV}$, $n_1 = 2$, and $n_2 = 3$ gives $\\Delta E = 14.4\\left(\\frac{1}{4} - \\frac{1}{9}\\right) = 14.4 \\times \\frac{5}{36} = 2.0\\text{ eV}$."
+  },
+  {
+    "id": "bhr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the number of revolutions per second made by an electron in the 3rd orbit of a $\\text{Li}^{2+}$ ion? (Use $r_3 = 1.587\\text{ \\AA}$ and $v = 2.18 \\times 10^6\\text{ m/s}$.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2.187 \\times 10^{15}\\text{ rev/s}$"
+      },
+      {
+        "id": "B",
+        "text": "$6.56 \\times 10^{15}\\text{ rev/s}$"
+      },
+      {
+        "id": "C",
+        "text": "$7.29 \\times 10^{14}\\text{ rev/s}$"
+      },
+      {
+        "id": "D",
+        "text": "$1.09 \\times 10^{16}\\text{ rev/s}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Revolutions per second $= \\frac{v}{2\\pi r} = \\frac{2.18 \\times 10^6\\text{ m/s}}{2 \\times 3.14 \\times 1.587 \\times 10^{-10}\\text{ m}} = 2.187 \\times 10^{15}\\text{ rev/s}$."
+  }
+]

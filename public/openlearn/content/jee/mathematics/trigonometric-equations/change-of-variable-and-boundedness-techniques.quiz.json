@@ -1,0 +1,158 @@
+[
+  {
+    "id": "sub-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When solving an equation of the form $P(\\sin x + \\cos x, \\sin x \\cos x) = 0$ using the substitution $t = \\sin x + \\cos x$, what are the expression for $\\sin x \\cos x$ and the valid domain of $t$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sin x \\cos x = \\frac{t^2 - 1}{2}$ and $t \\in [-\\sqrt{2}, \\sqrt{2}]$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sin x \\cos x = \\frac{1 - t^2}{2}$ and $t \\in [-\\sqrt{2}, \\sqrt{2}]$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sin x \\cos x = \\frac{t^2 - 1}{2}$ and $t \\in [-2, 2]$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sin x \\cos x = t^2 - 1$ and $t \\in [-1, 1]$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Squaring $t = \\sin x + \\cos x$ gives $t^2 = \\sin^2 x + \\cos^2 x + 2\\sin x \\cos x = 1 + 2\\sin x \\cos x$, so $\\sin x \\cos x = \\frac{t^2 - 1}{2}$. By the auxiliary argument bound, $|\\sin x + \\cos x| \\le \\sqrt{1^2 + 1^2} = \\sqrt{2}$, so $t \\in [-\\sqrt{2}, \\sqrt{2}]$."
+  },
+  {
+    "id": "sub-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the general solution of $\\cos^{50} x - \\sin^{50} x = 1$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x = 2n\\pi, \\; n \\in I$"
+      },
+      {
+        "id": "B",
+        "text": "$x = n\\pi, \\; n \\in I$"
+      },
+      {
+        "id": "C",
+        "text": "$x = (2n + 1)\\frac{\\pi}{2}, \\; n \\in I$"
+      },
+      {
+        "id": "D",
+        "text": "No real solution"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $\\cos^{50} x \\le 1$ and $\\sin^{50} x \\ge 0$, we have $\\cos^{50} x - \\sin^{50} x \\le 1$. Equality holds if and only if $\\cos^{50} x = 1$ and $\\sin^{50} x = 0$, which means $\\cos x = \\pm 1$ and $\\sin x = 0$. Both hold simultaneously at $x = n\\pi, \\; n \\in I$."
+  },
+  {
+    "id": "sub-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Using the substitution $t = \\sin x + \\cos x$, the equation $5(\\sin x + \\cos x) = 5 + 2\\sin x \\cos x$ reduces to which valid value(s) of $t$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$t = 1$ and $t = 4$"
+      },
+      {
+        "id": "B",
+        "text": "$t = 4$ only"
+      },
+      {
+        "id": "C",
+        "text": "$t = 1$ only"
+      },
+      {
+        "id": "D",
+        "text": "$t = -1$ and $t = 1$"
+      }
+    ],
+    "answer": "C",
+    "solution": "With $t = \\sin x + \\cos x$, we have $2\\sin x \\cos x = t^2 - 1$. The equation becomes $5t = 5 + t^2 - 1 \\implies t^2 - 5t + 4 = 0 \\implies (t - 1)(t - 4) = 0$. Since $|t| \\le \\sqrt{2}$, $t = 4$ is rejected, leaving $t = 1$ only."
+  },
+  {
+    "id": "sub-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the general solution of $\\cos^5 x = 1 + \\sin^4 x$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x = n\\pi, \\; n \\in I$"
+      },
+      {
+        "id": "B",
+        "text": "$x = 2n\\pi, \\; n \\in I$"
+      },
+      {
+        "id": "C",
+        "text": "$x = (4n + 1)\\frac{\\pi}{2}, \\; n \\in I$"
+      },
+      {
+        "id": "D",
+        "text": "$x = (2n + 1)\\pi, \\; n \\in I$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For all real $x$, $\\cos^5 x \\le 1$ and $1 + \\sin^4 x \\ge 1$. Thus equality holds if and only if $\\cos^5 x = 1$ and $\\sin^4 x = 0$, i.e., $\\cos x = 1$ and $\\sin x = 0$, giving $x = 2n\\pi, \\; n \\in I$."
+  },
+  {
+    "id": "sub-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the general solution of $\\sin x\\left(\\cos\\frac{x}{4} - 2\\sin x\\right) + \\left(1 + \\sin\\frac{x}{4} - 2\\cos x\\right)\\cos x = 0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x = 2n\\pi, \\; n \\in I$"
+      },
+      {
+        "id": "B",
+        "text": "$x = 2(4n + 1)\\pi, \\; n \\in I$"
+      },
+      {
+        "id": "C",
+        "text": "$x = (4n + 1)\\frac{\\pi}{2}, \\; n \\in I$"
+      },
+      {
+        "id": "D",
+        "text": "$x = 8n\\pi, \\; n \\in I$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Expanding and using $\\sin^2 x + \\cos^2 x = 1$ gives $\\sin\\left(\\frac{5x}{4}\\right) + \\cos x = 2$. By boundedness, $\\sin\\left(\\frac{5x}{4}\\right) = 1$ and $\\cos x = 1$. The first gives an AP with common difference $\\frac{8\\pi}{5}$ containing $2\\pi$; the second gives $2k\\pi$ with common difference $2\\pi$. The first common term is $2\\pi$ and the common difference is $\\text{LCM}\\left(2\\pi, \\frac{8\\pi}{5}\\right) = 8\\pi$, yielding $x = 2\\pi + 8n\\pi = 2(4n + 1)\\pi, \\; n \\in I$."
+  },
+  {
+    "id": "sub-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $2^{\\frac{1}{\\cos^2 x}} \\sqrt{y^2 - y + \\frac{1}{2}} \\le 1$, then $(x, y)$ satisfies:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x = n\\pi, \\; y = \\frac{1}{2}$ ($n \\in I$)"
+      },
+      {
+        "id": "B",
+        "text": "$x = 2n\\pi, \\; y = -\\frac{1}{2}$ ($n \\in I$)"
+      },
+      {
+        "id": "C",
+        "text": "$x = (2n + 1)\\frac{\\pi}{2}, \\; y = \\frac{1}{2}$ ($n \\in I$)"
+      },
+      {
+        "id": "D",
+        "text": "$x = n\\pi, \\; y = 1$ ($n \\in I$)"
+      }
+    ],
+    "answer": "A",
+    "solution": "Since $0 < \\cos^2 x \\le 1$, we have $\\frac{1}{\\cos^2 x} \\ge 1 \\implies 2^{\\frac{1}{\\cos^2 x}} \\ge 2$. Also, $y^2 - y + \\frac{1}{2} = \\left(y - \\frac{1}{2}\\right)^2 + \\frac{1}{4} \\ge \\frac{1}{4}$, so its square root is at least $\\frac{1}{2}$. The product is therefore at least $2 \\times \\frac{1}{2} = 1$. Equality holds if and only if $\\cos^2 x = 1 \\implies x = n\\pi$ ($n \\in I$) and $y = \\frac{1}{2}$."
+  }
+]

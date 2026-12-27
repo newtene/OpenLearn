@@ -1,0 +1,158 @@
+[
+  {
+    "id": "epi-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For a plane progressive wave travelling through a given medium at a constant frequency, how does the wave intensity $I$ depend on the displacement amplitude $A$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$I \\propto A$"
+      },
+      {
+        "id": "B",
+        "text": "$I \\propto A^2$"
+      },
+      {
+        "id": "C",
+        "text": "$I \\propto \\frac{1}{A}$"
+      },
+      {
+        "id": "D",
+        "text": "$I \\propto \\frac{1}{A^2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The intensity of a progressive wave is given by $I = 2\\pi^2 f^2 A^2 \\rho v$. When the medium properties ($\\rho$, $v$) and frequency ($f$) are constant, $I \\propto A^2$."
+  },
+  {
+    "id": "epi-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following correctly lists the SI units of energy density $U$ and wave intensity $I$ respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{J/m}$ and $\\text{W/m}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{J/m}^2$ and $\\text{W/m}^3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{J/m}^3$ and $\\text{W/m}^2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{W/m}^2$ and $\\text{J/m}^3$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Energy density $U = \\frac{dE}{s\\,dx}$ is energy per unit volume, so its SI unit is $\\text{J/m}^3$. Wave intensity $I = \\frac{P}{s}$ is power per unit area, so its SI unit is $\\text{W/m}^2$."
+  },
+  {
+    "id": "epi-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A progressive wave travels through a uniform medium. If its frequency $f$ is doubled and its displacement amplitude $A$ is halved, what happens to the wave intensity $I$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It remains unchanged"
+      },
+      {
+        "id": "B",
+        "text": "It doubles"
+      },
+      {
+        "id": "C",
+        "text": "It becomes four times larger"
+      },
+      {
+        "id": "D",
+        "text": "It drops to one-fourth"
+      }
+    ],
+    "answer": "A",
+    "solution": "Since $I = 2\\pi^2 f^2 A^2 \\rho v$, we have $I \\propto f^2 A^2$ in a given medium (constant $\\rho$ and $v$). Doubling $f$ multiplies $I$ by $2^2 = 4$, while halving $A$ multiplies $I$ by $(\\frac{1}{2})^2 = \\frac{1}{4}$. Thus the new intensity is $4 \\times \\frac{1}{4} = 1$ times the original intensity."
+  },
+  {
+    "id": "epi-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An isotropic point source emits spherical sound waves. At a distance $r$ from the source, the intensity is $I$ and the displacement amplitude is $A$. What are the intensity and amplitude at a distance $3r$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{I}{3}$ and $\\frac{A}{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{I}{9}$ and $\\frac{A}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{I}{9}$ and $\\frac{A}{9}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{I}{3}$ and $\\frac{A}{9}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For spherical waves from an isotropic point source, $I = \\frac{P}{4\\pi r^2} \\propto \\frac{1}{r^2}$ and $A \\propto \\frac{1}{r}$. Increasing the distance by a factor of $3$ reduces the intensity by $3^2 = 9$ (to $\\frac{I}{9}$) and the amplitude by $3$ (to $\\frac{A}{3}$)."
+  },
+  {
+    "id": "epi-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A progressive wave of frequency $f = 25\\text{ Hz}$ and amplitude $A = 0.02\\text{ m}$ travels at $v = 10\\text{ m/s}$ along a taut string of linear mass density $\\mu = 0.04\\text{ kg/m}$. Taking $\\pi^2 = 10$, what is the average power transmitted along the string?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.2\\text{ W}$"
+      },
+      {
+        "id": "B",
+        "text": "$1.0\\text{ W}$"
+      },
+      {
+        "id": "C",
+        "text": "$2.0\\text{ W}$"
+      },
+      {
+        "id": "D",
+        "text": "$4.0\\text{ W}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For a taut string, the average power transmitted is $P = 2\\pi^2 f^2 A^2 \\mu v$. Substituting the values gives $$P = 2 \\times 10 \\times (25)^2 \\times (0.02)^2 \\times 0.04 \\times 10 = 20 \\times 625 \\times 4 \\times 10^{-4} \\times 0.4 = 5 \\times 0.4 = 2.0\\text{ W}.$$"
+  },
+  {
+    "id": "epi-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A progressive wave in air (density $\\rho = 1.2\\text{ kg/m}^3$) is represented by $y = 0.02 \\sin 2\\pi \\left(\\frac{50t - x}{2.5}\\right)$ in SI units. Taking $\\pi^2 = 10$, what is the intensity of the wave?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$96\\text{ W/m}^2$"
+      },
+      {
+        "id": "B",
+        "text": "$192\\text{ W/m}^2$"
+      },
+      {
+        "id": "C",
+        "text": "$384\\text{ W/m}^2$"
+      },
+      {
+        "id": "D",
+        "text": "$480\\text{ W/m}^2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Comparing with $y = A \\sin \\frac{2\\pi}{\\lambda}(vt - x)$, we get $A = 0.02\\text{ m}$, $v = 50\\text{ m/s}$, and $\\lambda = 2.5\\text{ m}$. Thus $f = \\frac{v}{\\lambda} = \\frac{50}{2.5} = 20\\text{ Hz}$. Using $I = 2\\pi^2 f^2 A^2 \\rho v$: $$I = 2 \\times 10 \\times (20)^2 \\times (0.02)^2 \\times 1.2 \\times 50 = 20 \\times 400 \\times 4 \\times 10^{-4} \\times 60 = 3.2 \\times 60 = 192\\text{ W/m}^2.$$"
+  }
+]

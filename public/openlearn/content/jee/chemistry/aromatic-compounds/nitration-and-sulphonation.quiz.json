@@ -1,0 +1,158 @@
+[
+  {
+    "id": "nit-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the nitration of benzene using concentrated $\\text{HNO}_3$ and concentrated $\\text{H}_2\\text{SO}_4$, what is the active electrophile and what role does $\\text{HNO}_3$ play during its generation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{NO}_2^+$; $\\text{HNO}_3$ acts as a base"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{NO}_2^+$; $\\text{HNO}_3$ acts as an acid"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{NO}_3^-$; $\\text{HNO}_3$ acts as a base"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{NO}^+$; $\\text{HNO}_3$ acts as an oxidizing agent"
+      }
+    ],
+    "answer": "A",
+    "solution": "In a mixture of concentrated $\\text{HNO}_3$ and concentrated $\\text{H}_2\\text{SO}_4$, $\\text{H}_2\\text{SO}_4$ is the stronger acid, so $\\text{HNO}_3$ acts as a base and accepts a proton. Subsequent loss of $\\text{H}_2\\text{O}$ generates the nitronium ion ($\\text{NO}_2^+$) as the active electrophile: $\\text{HNO}_3 + 2\\text{H}_2\\text{SO}_4 \\rightleftharpoons \\text{NO}_2^+ + \\text{H}_3\\text{O}^+ + 2\\text{HSO}_4^-$."
+  },
+  {
+    "id": "nit-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which reagent is specifically used to carry out the nitration of benzene under strictly anhydrous conditions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ethyl nitrate ($\\text{C}_2\\text{H}_5\\text{ONO}_2$) in alkaline medium"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{N}_2\\text{O}_5$ in $\\text{CCl}_4$ in the presence of $\\text{P}_2\\text{O}_5$"
+      },
+      {
+        "id": "C",
+        "text": "Concentrated $\\text{HNO}_3$ alone"
+      },
+      {
+        "id": "D",
+        "text": "Chlorosulphonic acid ($\\text{HSO}_3\\text{Cl}$)"
+      }
+    ],
+    "answer": "B",
+    "solution": "$\\text{N}_2\\text{O}_5$ in $\\text{CCl}_4$ in the presence of $\\text{P}_2\\text{O}_5$ is used when anhydrous conditions are required. $\\text{N}_2\\text{O}_5$ undergoes spontaneous dissociation ($\\text{N}_2\\text{O}_5 \\rightleftharpoons \\text{NO}_2^+ + \\text{NO}_3^-$) without generating water."
+  },
+  {
+    "id": "nit-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the generation of $\\text{SO}_3$ from concentrated $\\text{H}_2\\text{SO}_4$ via self-ionization, which balanced equilibrium is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{H}_2\\text{SO}_4 \\rightleftharpoons \\text{H}_2\\text{O} + \\text{SO}_3$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\text{H}_2\\text{SO}_4 \\rightleftharpoons \\text{HSO}_4^- + \\text{H}_3\\text{O}^+ + \\text{SO}_3$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\text{H}_2\\text{SO}_4 \\rightleftharpoons \\text{SO}_4^{2-} + 2\\text{H}_3\\text{O}^+ + \\text{SO}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$3\\text{H}_2\\text{SO}_4 \\rightleftharpoons 2\\text{HSO}_4^- + \\text{H}_3\\text{O}^+ + \\text{HSO}_3^+$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In concentrated sulphuric acid, the electrophile $\\text{SO}_3$ is generated according to the equilibrium $2\\text{H}_2\\text{SO}_4 \\rightleftharpoons \\text{HSO}_4^- + \\text{H}_3\\text{O}^+ + \\text{SO}_3$."
+  },
+  {
+    "id": "nit-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which set of nitrating agents is used for nitrating polycyclic hydrocarbons?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{N}_2\\text{O}_4$ and nitronium salts such as $\\text{NO}_2^+\\text{BF}_4^-$, $\\text{NO}_2^+\\text{PF}_6^-$, $\\text{NO}_2^+\\text{SO}_3\\text{F}^-$"
+      },
+      {
+        "id": "B",
+        "text": "Fuming $\\text{H}_2\\text{SO}_4$ and $\\text{HSO}_3\\text{Cl}$"
+      },
+      {
+        "id": "C",
+        "text": "Ethyl nitrate in concentrated $\\text{H}_2\\text{SO}_4$"
+      },
+      {
+        "id": "D",
+        "text": "Dilute $\\text{HNO}_3$ in $\\text{CCl}_4$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For polycyclic hydrocarbons, $\\text{N}_2\\text{O}_4$ and pre-formed nitronium salts such as $\\text{NO}_2^+\\text{BF}_4^-$, $\\text{NO}_2^+\\text{PF}_6^-$, and $\\text{NO}_2^+\\text{SO}_3\\text{F}^-$ are used."
+  },
+  {
+    "id": "nit-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why does sulphonation of hexadeuterobenzene ($\\text{C}_6\\text{D}_6$) exhibit a significant kinetic isotope effect ($k_H / k_D > 1$), whereas nitration of $\\text{C}_6\\text{D}_6$ does not?",
+    "options": [
+      {
+        "id": "A",
+        "text": "In sulphonation, the $\\text{C}-\\text{D}$ bond is cleaved in Step I, whereas in nitration it is cleaved in Step II."
+      },
+      {
+        "id": "B",
+        "text": "In sulphonation, the energy barriers on either side of the $\\sigma$-complex are comparable; raising the Step II barrier for $\\text{C}-\\text{D}$ cleavage causes greater reversion to reactants, making Step II the rate-determining step."
+      },
+      {
+        "id": "C",
+        "text": "In nitration, $\\text{NO}_2^+$ is a weaker electrophile than $\\text{SO}_3$, so Step II is always faster than Step I."
+      },
+      {
+        "id": "D",
+        "text": "In sulphonation, Step III (protonation of $\\text{ArSO}_3^-$) is the rate-determining step and depends on deuterium."
+      }
+    ],
+    "answer": "B",
+    "solution": "In sulphonation, the energy barriers on both sides of the $\\sigma$-complex intermediate are roughly of the same magnitude. For $\\text{C}_6\\text{D}_6$, the Step II barrier (requiring $\\text{C}-\\text{D}$ cleavage) becomes higher while the Step I barrier remains unchanged, so the intermediate reverts to reactants faster than it crosses over to product. Thus Step II is the rds and a kinetic isotope effect is observed. In nitration, $\\Delta G_1^\\neq \\gg \\Delta G_2^\\neq$ even for $\\text{C}_6\\text{D}_6$, so Step I remains the rds."
+  },
+  {
+    "id": "nit-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Consider the three-step mechanism of benzene sulphonation: Step I (benzene + $\\text{SO}_3 \\rightleftharpoons \\sigma$-complex), Step II (proton abstraction by $\\text{HSO}_4^-$), and Step III (protonation of $\\text{C}_6\\text{H}_5\\text{SO}_3^-$ by $\\text{H}_3\\text{O}^+$). Which statement is TRUE?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Step I is irreversible and Step III is the rate-determining step."
+      },
+      {
+        "id": "B",
+        "text": "Step II is fast and the equilibrium in Step III lies to the right."
+      },
+      {
+        "id": "C",
+        "text": "Step II is the slowest (rds) step and the equilibrium in Step III lies to the left because aryl sulphonic acids are strong acids."
+      },
+      {
+        "id": "D",
+        "text": "Step I has a much higher energy barrier than Step II, preventing any reversion to reactants."
+      }
+    ],
+    "answer": "C",
+    "solution": "In benzene sulphonation, Step I is reversible ($k_1 / k_{-1}$), Step II (proton abstraction by $\\text{HSO}_4^-$) is the slowest rate-determining step, and Step III is fast with its equilibrium lying to the left because aryl sulphonic acids are strong acids."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pnir-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following Group 15 hydrides is the strongest reducing agent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$NH_3$"
+      },
+      {
+        "id": "B",
+        "text": "$PH_3$"
+      },
+      {
+        "id": "C",
+        "text": "$SbH_3$"
+      },
+      {
+        "id": "D",
+        "text": "$BiH_3$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Down Group 15, the $E-H$ bond length increases and bond dissociation enthalpy decreases, making the $E-H$ bond easiest to break in $BiH_3$. Consequently, reducing character increases from $NH_3$ (mild reducing agent) to $BiH_3$ (strongest reducing agent)."
+  },
+  {
+    "id": "pnir-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Nitrogen does NOT form pentahalides ($NX_5$) because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nitrogen has a very low electronegativity"
+      },
+      {
+        "id": "B",
+        "text": "Nitrogen lacks $d$-orbitals in its valence shell"
+      },
+      {
+        "id": "C",
+        "text": "Nitrogen exists as a solid at room temperature"
+      },
+      {
+        "id": "D",
+        "text": "All nitrogen halides are ionic"
+      }
+    ],
+    "answer": "B",
+    "solution": "Nitrogen is in Period 2 and has only one $2s$ and three $2p$ orbitals in its valence shell. Due to the non-availability of $d$-orbitals, its maximum covalency is restricted to $4$, so it cannot form pentahalides."
+  },
+  {
+    "id": "pnir-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following sequences correctly represents the decreasing order of basicity of Group 15 hydrides?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$BiH_3 > SbH_3 > AsH_3 > PH_3 > NH_3$"
+      },
+      {
+        "id": "B",
+        "text": "$NH_3 > PH_3 > AsH_3 > SbH_3 \\ge BiH_3$"
+      },
+      {
+        "id": "C",
+        "text": "$PH_3 > NH_3 > AsH_3 > SbH_3 > BiH_3$"
+      },
+      {
+        "id": "D",
+        "text": "$NH_3 > AsH_3 > PH_3 > BiH_3 > SbH_3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Basicity of $EH_3$ hydrides decreases down the group because the central atom's size increases, making the lone pair more diffuse and less available for donation: $NH_3 > PH_3 > AsH_3 > SbH_3 \\ge BiH_3$."
+  },
+  {
+    "id": "pnir-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement about Group 15 oxides of the type $E_2O_3$ is INCORRECT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$N_2O_3$ and $P_4O_6$ are purely acidic"
+      },
+      {
+        "id": "B",
+        "text": "$As_2O_3$ and $Sb_2O_3$ are amphoteric"
+      },
+      {
+        "id": "C",
+        "text": "$Bi_2O_3$ is predominantly basic"
+      },
+      {
+        "id": "D",
+        "text": "Acidic character of $E_2O_3$ increases down the group from $N$ to $Bi$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Down Group 15, metallic character increases, so the acidic character of $E_2O_3$ oxides decreases down the group: $N$ and $P$ oxides are purely acidic, $As$ and $Sb$ oxides are amphoteric, and $Bi$ oxide is predominantly basic."
+  },
+  {
+    "id": "pnir-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Consider the following statements about Group 15 halides:\n(I) Pentahalides are more covalent than trihalides.\n(II) Among nitrogen trihalides, only $NF_3$ is known to be stable.\n(III) All Group 15 trihalides including $BiF_3$ are predominantly covalent.\nWhich of the above statements are correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "I and II only"
+      },
+      {
+        "id": "B",
+        "text": "II and III only"
+      },
+      {
+        "id": "C",
+        "text": "I and III only"
+      },
+      {
+        "id": "D",
+        "text": "I, II, and III"
+      }
+    ],
+    "answer": "A",
+    "solution": "Statements (I) and (II) are correct: pentahalides ($+5$ state) are more covalent than trihalides ($+3$ state), and only $NF_3$ is stable among nitrogen trihalides. Statement (III) is incorrect because all trihalides except $BiF_3$ are predominantly covalent; $BiF_3$ is ionic."
+  },
+  {
+    "id": "pnir-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the binary compounds $Ca_3N_2$, $Ca_3P_2$, $Na_3As$, $Zn_3Sb_2$, and $Mg_3Bi_2$, what is the common oxidation state of the Group 15 element, and why is the $H-E-H$ bond angle in $NH_3$ ($107.8^\\circ$) much larger than in $SbH_3$ ($91.3^\\circ$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$+3$; because $NH_3$ has vacant $d$-orbitals"
+      },
+      {
+        "id": "B",
+        "text": "$-3$; because nitrogen is small and electronegative, giving stronger bond-pair repulsion near $N$"
+      },
+      {
+        "id": "C",
+        "text": "$-3$; because $SbH_3$ has intermolecular hydrogen bonding"
+      },
+      {
+        "id": "D",
+        "text": "$+5$; because $Sb$ has a larger atomic radius than $N$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Group 15 elements react with metals to form binary compounds exhibiting the $-3$ oxidation state. In $NH_3$, the small size and high electronegativity of nitrogen pull the $N-H$ bond pairs closer together, increasing repulsion and keeping the $H-N-H$ angle at $107.8^\\circ$, whereas in $SbH_3$ the large central atom reduces bond-pair repulsion so the angle drops to $91.3^\\circ$."
+  }
+]

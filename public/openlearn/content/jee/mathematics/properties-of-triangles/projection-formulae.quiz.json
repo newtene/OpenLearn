@@ -1,0 +1,158 @@
+[
+  {
+    "id": "prj-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In $\\triangle ABC$, if $b = 14$, $c = 15$, $\\cos B = \\frac{33}{65}$, and $\\cos C = \\frac{5}{13}$, what is the value of $a$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$12$"
+      },
+      {
+        "id": "B",
+        "text": "$13$"
+      },
+      {
+        "id": "C",
+        "text": "$14$"
+      },
+      {
+        "id": "D",
+        "text": "$16$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By the projection formula, $a = b\\cos C + c\\cos B$. Substituting the given values gives $$a = 14\\left(\\frac{5}{13}\\right) + 15\\left(\\frac{33}{65}\\right) = \\frac{70}{13} + \\frac{99}{13} = \\frac{169}{13} = 13.$$"
+  },
+  {
+    "id": "prj-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In any $\\triangle ABC$, the expression $(b\\cos C + c\\cos B) + (c\\cos A + a\\cos C) + (a\\cos B + b\\cos A)$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$a + b + c$"
+      },
+      {
+        "id": "B",
+        "text": "$2(a + b + c)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{a + b + c}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$abc$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Applying the three projection formulae directly: $b\\cos C + c\\cos B = a$, $c\\cos A + a\\cos C = b$, and $a\\cos B + b\\cos A = c$. Adding all three gives $a + b + c$."
+  },
+  {
+    "id": "prj-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In $\\triangle ABC$, if $b\\cos C + c\\cos B = 6$, $c\\cos A + a\\cos C = 8$, and $a\\cos B + b\\cos A = 10$, what is the area of $\\triangle ABC$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$12$"
+      },
+      {
+        "id": "B",
+        "text": "$24$"
+      },
+      {
+        "id": "C",
+        "text": "$30$"
+      },
+      {
+        "id": "D",
+        "text": "$48$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By the projection formulae, the three given equations immediately yield $a = 6$, $b = 8$, and $c = 10$. Since $6^2 + 8^2 = 36 + 64 = 100 = 10^2$, $\\triangle ABC$ is right-angled at $C$. Its area is $\\frac{1}{2} \\times 6 \\times 8 = 24$."
+  },
+  {
+    "id": "prj-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In $\\triangle ABC$, if $b = 7$, $c = 5$, and $b\\cos C - c\\cos B = 4$, what is the value of $a$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4$"
+      },
+      {
+        "id": "B",
+        "text": "$5$"
+      },
+      {
+        "id": "C",
+        "text": "$6$"
+      },
+      {
+        "id": "D",
+        "text": "$8$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using the cosine formulae, $$b\\cos C - c\\cos B = b\\left(\\frac{a^2 + b^2 - c^2}{2ab}\\right) - c\\left(\\frac{c^2 + a^2 - b^2}{2ca}\\right) = \\frac{2b^2 - 2c^2}{2a} = \\frac{b^2 - c^2}{a}.$$ Substituting $b = 7$, $c = 5$, and $b\\cos C - c\\cos B = 4$ gives $4 = \\frac{49 - 25}{a} = \\frac{24}{a}$, so $a = 6$."
+  },
+  {
+    "id": "prj-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In $\\triangle ABC$, if $c\\cos^2\\frac{A}{2} + a\\cos^2\\frac{C}{2} = \\frac{3b}{2}$, then $a, b, c$ are in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arithmetic Progression (A.P.)"
+      },
+      {
+        "id": "B",
+        "text": "Geometric Progression (G.P.)"
+      },
+      {
+        "id": "C",
+        "text": "Harmonic Progression (H.P.)"
+      },
+      {
+        "id": "D",
+        "text": "None of these"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $\\cos^2\\frac{\\theta}{2} = \\frac{1 + \\cos\\theta}{2}$, we rewrite the given equation as $$\\frac{c}{2}(1 + \\cos A) + \\frac{a}{2}(1 + \\cos C) = \\frac{3b}{2} \\implies a + c + (c\\cos A + a\\cos C) = 3b.$$ By the projection formula, $c\\cos A + a\\cos C = b$, so $a + c + b = 3b \\implies a + c = 2b$. Hence $a, b, c$ are in A.P."
+  },
+  {
+    "id": "prj-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In $\\triangle ABC$, if $c\\sin^2\\frac{A}{2} + a\\sin^2\\frac{C}{2} = \\frac{b}{2}$ with $a = 4$ and $c = 8$, find $b$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5$"
+      },
+      {
+        "id": "B",
+        "text": "$6$"
+      },
+      {
+        "id": "C",
+        "text": "$7$"
+      },
+      {
+        "id": "D",
+        "text": "$12$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $\\sin^2\\frac{\\theta}{2} = \\frac{1 - \\cos\\theta}{2}$, we get $$\\frac{c}{2}(1 - \\cos A) + \\frac{a}{2}(1 - \\cos C) = \\frac{b}{2} \\implies c + a - (c\\cos A + a\\cos C) = b.$$ Applying the projection formula $c\\cos A + a\\cos C = b$ gives $c + a - b = b$, so $2b = a + c$. With $a = 4$ and $c = 8$, we obtain $b = \\frac{4 + 8}{2} = 6$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "def-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the focus-directrix definition $SP = e \\cdot PM$, which range of eccentricity $e$ defines an ellipse?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0 < e < 1$"
+      },
+      {
+        "id": "B",
+        "text": "$e = 1$"
+      },
+      {
+        "id": "C",
+        "text": "$e > 1$"
+      },
+      {
+        "id": "D",
+        "text": "$e = 0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "By definition, an ellipse is the locus of a point $P$ such that $SP = e \\cdot PM$ where $0 < e < 1$. The cases $e = 1$ and $e > 1$ give a parabola and a hyperbola, respectively."
+  },
+  {
+    "id": "def-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which set of conditions must the general second-degree equation $ax^2 + 2hxy + by^2 + 2gx + 2fy + c = 0$ satisfy to represent an ellipse?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\Delta \\neq 0$, $h^2 = ab$, and $a = b$ when $h = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\Delta \\neq 0$, $h^2 < ab$, and $a \\neq b$ when $h = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$\\Delta = 0$, $h^2 < ab$, and $a \\neq b$ when $h = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$\\Delta \\neq 0$, $h^2 > ab$, and $a \\neq b$ when $h = 0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "A non-degenerate conic requires $\\Delta \\neq 0$. An ellipse specifically requires $h^2 < ab$, and if $h = 0$, we must have $a \\neq b$ (otherwise $h = 0$ and $a = b$ gives a circle)."
+  },
+  {
+    "id": "def-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the equation of the ellipse with focus $(1, 2)$, eccentricity $\\frac{1}{2}$, and directrix $3x + 4y - 5 = 0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$91x^2 - 24xy + 84y^2 - 170x - 360y + 475 = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$91x^2 + 24xy + 84y^2 - 170x - 360y + 475 = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$84x^2 - 24xy + 91y^2 - 170x - 360y + 475 = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$91x^2 - 24xy + 84y^2 - 230x - 440y + 525 = 0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $(SP)^2 = e^2(PM)^2$, we get $(x - 1)^2 + (y - 2)^2 = \\frac{1}{4} \\cdot \\frac{(3x + 4y - 5)^2}{3^2 + 4^2} = \\frac{(3x + 4y - 5)^2}{100}$. Multiplying by $100$ gives $100(x^2 + y^2 - 2x - 4y + 5) = 9x^2 + 16y^2 + 25 + 24xy - 30x - 40y$, which simplifies to $91x^2 - 24xy + 84y^2 - 170x - 360y + 475 = 0$."
+  },
+  {
+    "id": "def-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For what values of $k$ does the equation $2x^2 + 2kxy + 8y^2 - 4x + 8y - 1 = 0$ satisfy the condition $h^2 < ab$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$k < -4$ or $k > 4$"
+      },
+      {
+        "id": "B",
+        "text": "$-4 < k < 4$"
+      },
+      {
+        "id": "C",
+        "text": "$-16 < k < 16$"
+      },
+      {
+        "id": "D",
+        "text": "$-2 < k < 2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Comparing with $ax^2 + 2hxy + by^2 + 2gx + 2fy + c = 0$, we have $a = 2$, $2h = 2k \\implies h = k$, and $b = 8$. Thus $h^2 < ab \\implies k^2 < 16 \\implies -4 < k < 4$."
+  },
+  {
+    "id": "def-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When the focus-directrix equation $(l^2 + m^2)\\{(x - \\alpha)^2 + (y - \\beta)^2\\} = e^2(lx + my + n)^2$ is written in the form $ax^2 + 2hxy + by^2 + 2gx + 2fy + c = 0$, what is the value of $ab - h^2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$e^2(l^2 + m^2)^2$"
+      },
+      {
+        "id": "B",
+        "text": "$(1 - e^2)(l^2 + m^2)$"
+      },
+      {
+        "id": "C",
+        "text": "$(1 - e^2)(l^2 + m^2)^2$"
+      },
+      {
+        "id": "D",
+        "text": "$(1 + e^2)(l^2 + m^2)^2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "From the expansion, $a = m^2 + l^2(1 - e^2)$, $b = l^2 + m^2(1 - e^2)$, and $h = -e^2 lm$. Therefore, $ab - h^2 = [m^2 + l^2(1 - e^2)][l^2 + m^2(1 - e^2)] - e^4 l^2 m^2 = (1 - e^2)(l^4 + 2l^2 m^2 + m^4) = (1 - e^2)(l^2 + m^2)^2$."
+  },
+  {
+    "id": "def-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For what value of $p$ does $px^2 + 6y^2 - 4x + 12y + 1 = 0$ satisfy $h^2 < ab$ and $\\Delta \\neq 0$, yet fail to represent an ellipse?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$p = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$p = 3$"
+      },
+      {
+        "id": "C",
+        "text": "$p = 6$"
+      },
+      {
+        "id": "D",
+        "text": "$p = -6$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Here $h = 0$ and $b = 6$. For $h^2 < ab$, we need $p > 0$. When $p = 6$, $a = b = 6$ and $h = 0$, so the equation becomes $6x^2 + 6y^2 - 4x + 12y + 1 = 0$, which represents a circle rather than an ellipse (and $\\Delta = 6(6)(1) - 6(6)^2 - 6(-2)^2 = 36 - 216 - 24 = -204 \\neq 0$)."
+  }
+]

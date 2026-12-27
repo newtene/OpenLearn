@@ -1,0 +1,158 @@
+[
+  {
+    "id": "hbd-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following molecules exhibits hydrogen bonding due to an $sp$-hybridized carbon atom?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CH}_4$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{HCN}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{C}_2\\text{H}_6$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{CH}_3\\text{OCH}_3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In $\\text{HCN}$ ($\\text{H}-\\text{C}\\equiv\\text{N}$), the carbon atom is $sp$-hybridized due to the triple bond, which increases the electronegativity of carbon and nitrogen and enables intermolecular hydrogen bonding."
+  },
+  {
+    "id": "hbd-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following liquids has the highest viscosity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CH}_3\\text{OH}$"
+      },
+      {
+        "id": "B",
+        "text": "Glycol"
+      },
+      {
+        "id": "C",
+        "text": "Glycerol"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{CH}_3\\text{OCH}_3$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Viscosity is proportional to the extent of hydrogen bonding and the number of $-\\text{OH}$ groups. Glycerol has three $-\\text{OH}$ groups, more than glycol (two), $\\text{CH}_3\\text{OH}$ (one), or $\\text{CH}_3\\text{OCH}_3$ (none)."
+  },
+  {
+    "id": "hbd-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is *o*-hydroxybenzaldehyde much less soluble in water and more volatile than *p*-hydroxybenzaldehyde?",
+    "options": [
+      {
+        "id": "A",
+        "text": "*o*-Hydroxybenzaldehyde forms an intramolecular H-bond (chelate), leaving hydrogen unavailable to bond with water"
+      },
+      {
+        "id": "B",
+        "text": "*p*-Hydroxybenzaldehyde forms an intramolecular H-bond that attracts water"
+      },
+      {
+        "id": "C",
+        "text": "*o*-Hydroxybenzaldehyde has a higher molecular mass than *p*-hydroxybenzaldehyde"
+      },
+      {
+        "id": "D",
+        "text": "*p*-Hydroxybenzaldehyde is completely non-polar"
+      }
+    ],
+    "answer": "A",
+    "solution": "In *o*-hydroxybenzaldehyde, the adjacent $-\\text{OH}$ and $-\\text{CHO}$ groups form an intramolecular hydrogen bond (chelation). Because the hydrogen is not free to form H-bonds with water, solubility decreases, and weak van der Waals forces between separate molecules increase volatility."
+  },
+  {
+    "id": "hbd-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the correct decreasing order of boiling points for Group 16 hydrides?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{H}_2\\text{Te} > \\text{H}_2\\text{Se} > \\text{H}_2\\text{S} > \\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{H}_2\\text{O} > \\text{H}_2\\text{S} > \\text{H}_2\\text{Se} > \\text{H}_2\\text{Te}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{H}_2\\text{O} > \\text{TeH}_2 > \\text{SeH}_2 > \\text{H}_2\\text{S}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{TeH}_2 > \\text{H}_2\\text{O} > \\text{SeH}_2 > \\text{H}_2\\text{S}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Water has the highest boiling point due to extensive intermolecular hydrogen bonding. Among the remaining hydrides, boiling point increases with molecular mass, giving $\\text{H}_2\\text{O} > \\text{TeH}_2 > \\text{SeH}_2 > \\text{H}_2\\text{S}$."
+  },
+  {
+    "id": "hbd-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Ice has a lower density than liquid water even though both have hydrogen bonding. What is the structural reason for this?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hydrogen bonds break completely when water freezes"
+      },
+      {
+        "id": "B",
+        "text": "Each $\\text{H}_2\\text{O}$ molecule forms four hydrogen bonds in a tetrahedral manner, creating an open cage-like structure with larger volume"
+      },
+      {
+        "id": "C",
+        "text": "Ice only contains van der Waals forces instead of hydrogen bonds"
+      },
+      {
+        "id": "D",
+        "text": "Each $\\text{H}_2\\text{O}$ molecule in ice forms only one hydrogen bond, forming linear chains"
+      }
+    ],
+    "answer": "B",
+    "solution": "In ice, each water molecule forms four hydrogen bonds in a tetrahedral arrangement, producing an open cage-like crystal structure. This increases the volume for the same mass, resulting in lower density than liquid water."
+  },
+  {
+    "id": "hbd-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which pair correctly matches the weak interaction with its energy-distance relationship?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ion-dipole: $E \\propto \\frac{1}{r^3}$"
+      },
+      {
+        "id": "B",
+        "text": "Dipole-dipole (stationary): $E \\propto \\frac{1}{r^2}$"
+      },
+      {
+        "id": "C",
+        "text": "Ion-induced dipole: $E \\propto \\frac{1}{r^4}$"
+      },
+      {
+        "id": "D",
+        "text": "London dispersion: $E \\propto \\frac{1}{r^4}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The energy-distance relationships are: ion-dipole $E \\propto \\frac{1}{r^2}$, stationary dipole-dipole $E \\propto \\frac{1}{r^3}$, ion-induced dipole $E \\propto \\frac{1}{r^4}$, and dipole-induced dipole / London dispersion $E \\propto \\frac{1}{r^6}$."
+  }
+]

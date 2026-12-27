@@ -1,0 +1,158 @@
+[
+  {
+    "id": "efl-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "At any point on an electric field line, what do the tangent to the line and the local line density represent, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Direction of $\\vec{E}$ and magnitude of $\\vec{E}$"
+      },
+      {
+        "id": "B",
+        "text": "Magnitude of $\\vec{E}$ and direction of $\\vec{E}$"
+      },
+      {
+        "id": "C",
+        "text": "Direction of velocity of a test charge and electric potential"
+      },
+      {
+        "id": "D",
+        "text": "Electric potential and total charge enclosed"
+      }
+    ],
+    "answer": "A",
+    "solution": "By definition, the tangent to an electric field line at any point gives the direction of the electric field $\\vec{E}$ at that point, and the number of field lines per unit cross-sectional area (line density) is proportional to the magnitude $|\\vec{E}|$."
+  },
+  {
+    "id": "efl-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why can two electrostatic field lines never intersect each other?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because electrostatic fields are always uniform"
+      },
+      {
+        "id": "B",
+        "text": "Because there cannot be two directions of $\\vec{E}$ at a single point"
+      },
+      {
+        "id": "C",
+        "text": "Because field lines repel each other only inside conductors"
+      },
+      {
+        "id": "D",
+        "text": "Because electric field lines must always form closed loops"
+      }
+    ],
+    "answer": "B",
+    "solution": "The tangent to a field line gives the direction of $\\vec{E}$. If two lines intersected at a point, there would be two tangents and therefore two different directions of $\\vec{E}$ at the same point, which is impossible."
+  },
+  {
+    "id": "efl-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Electric field lines produced by static charges never form closed loops because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Static charges cannot produce magnetic fields"
+      },
+      {
+        "id": "B",
+        "text": "The electrostatic field is conservative, so work done around a closed loop must be zero"
+      },
+      {
+        "id": "C",
+        "text": "Field lines always terminate inside conductors"
+      },
+      {
+        "id": "D",
+        "text": "The number of field lines is independent of the charge magnitude"
+      }
+    ],
+    "answer": "B",
+    "solution": "If an electrostatic field line formed a closed loop, moving a $+q$ charge around that loop would result in non-zero work done by the field, which contradicts the fact that the electrostatic field is conservative ($\\oint \\vec{E} \\cdot d\\vec{r} = 0$)."
+  },
+  {
+    "id": "efl-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $16$ electric field lines originate from a point charge of $+4\\,\\mu\\text{C}$, how many electric field lines terminate on a point charge of $-10\\,\\mu\\text{C}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$20$"
+      },
+      {
+        "id": "B",
+        "text": "$32$"
+      },
+      {
+        "id": "C",
+        "text": "$40$"
+      },
+      {
+        "id": "D",
+        "text": "$64$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The number of electric field lines originating from or terminating on a charge is proportional to $|q|$. Thus, $N_2 = 16 \\times \\frac{|-10\\,\\mu\\text{C}|}{|+4\\,\\mu\\text{C}|} = 16 \\times 2.5 = 40$."
+  },
+  {
+    "id": "efl-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A positive test charge $+q_0$ is released from rest in an electric field. Which statement is always true about its trajectory?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It follows the electric field line in both uniform and curved non-uniform fields"
+      },
+      {
+        "id": "B",
+        "text": "It follows the field line in a uniform field (parallel lines), but does not follow curved field lines in a non-uniform field"
+      },
+      {
+        "id": "C",
+        "text": "It never follows an electric field line, even in a uniform field"
+      },
+      {
+        "id": "D",
+        "text": "It follows curved field lines only if its mass is very large"
+      }
+    ],
+    "answer": "B",
+    "solution": "In a uniform electric field, the lines of force are parallel and $\\vec{F} = q_0\\vec{E}$ has a constant direction, so a charge released from rest moves in a straight line along the field lines. In a curved non-uniform field, the field direction changes continuously along the curve, so the particle's trajectory deviates from the curved field lines."
+  },
+  {
+    "id": "efl-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A point charge $+Q$ is fixed at a distance $d$ in front of an infinite uncharged metal plate. Which description of the electric field lines is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lines start on $+Q$, pass straight through the metal plate at an angle, and continue to infinity"
+      },
+      {
+        "id": "B",
+        "text": "Lines start on $+Q$, terminate perpendicularly on the near face, are absent inside the plate, and start perpendicularly from the far face"
+      },
+      {
+        "id": "C",
+        "text": "Lines start on $+Q$, terminate on the near face, and no lines appear on the far side of the plate"
+      },
+      {
+        "id": "D",
+        "text": "Lines start on the metal plate and terminate on $+Q$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Due to electrostatic induction, negative charge appears on the near face and positive charge on the far face of the infinite metal plate. Field lines start from $+Q$ and terminate perpendicularly on the near face, cannot enter the conductor ($E = 0$ inside), and then start perpendicularly from the induced positive charges on the far face."
+  }
+]

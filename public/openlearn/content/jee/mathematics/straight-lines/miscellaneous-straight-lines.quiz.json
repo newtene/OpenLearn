@@ -1,0 +1,158 @@
+[
+  {
+    "id": "msl-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For the family of lines $(2x + 3y - 6) + k(3x + 2y - 6) = 0$, which value of $k$ produces a line passing through the origin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$k = 1$"
+      },
+      {
+        "id": "B",
+        "text": "$k = -1$"
+      },
+      {
+        "id": "C",
+        "text": "$k = -\\frac{2}{3}$"
+      },
+      {
+        "id": "D",
+        "text": "$k = 0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Substituting $(0, 0)$ into $(2 + 3k)x + (3 + 2k)y - 6(k + 1) = 0$ gives $-6(k + 1) = 0$, so $k = -1$ (the line $x = y$)."
+  },
+  {
+    "id": "msl-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A triangle has vertices $A(0, 1)$, $B\\left(\\frac{7}{8}, \\frac{1}{8}\\right)$, and $C\\left(\\frac{7}{6}, \\frac{13}{6}\\right)$ with side lengths $a = BC$, $b = CA$, $c = AB$ satisfying $a : b : c = 5 : 4 : 3$. What is the $y$-coordinate of its incentre?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{7}{12}$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{11}{12}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{5}{6}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using the ratio $a : b : c = 5 : 4 : 3$, $$y_I = \\frac{5(1) + 4(1/8) + 3(13/6)}{5 + 4 + 3} = \\frac{5 + 1/2 + 13/2}{12} = \\frac{12}{12} = 1.$$"
+  },
+  {
+    "id": "msl-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A variable line through the intersection of $\\frac{x}{a} + \\frac{y}{b} = 1$ and $\\frac{x}{b} + \\frac{y}{a} = 1$ meets the coordinate axes at $A$ and $B$. What is the locus of the midpoint of $AB$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$xy(a + b) = ab(x + y)$"
+      },
+      {
+        "id": "B",
+        "text": "$2xy(a + b) = ab(x + y)$"
+      },
+      {
+        "id": "C",
+        "text": "$2xy(a - b) = ab(x - y)$"
+      },
+      {
+        "id": "D",
+        "text": "$xy(a + b) = 2ab(x + y)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For the midpoint $P(x_1, y_1)$, $x_1 = \\frac{ab(1+k)}{2(ak+b)}$ and $y_1 = \\frac{ab(1+k)}{2(bk+a)}$. Adding reciprocals gives $\\frac{1}{x_1} + \\frac{1}{y_1} = \\frac{2(a+b)}{ab}$, which simplifies to $2xy(a+b) = ab(x+y)$."
+  },
+  {
+    "id": "msl-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The line $x + y = 1$ meets the $x$-axis at $A$ and $y$-axis at $B$, with $P$ as the midpoint of $AB$. $P_1$ is the foot of the perpendicular from $P$ to $OA$, $M_1$ from $P_1$ to $OP$, $P_2$ from $M_1$ to $OA$, and so on. What is the length $OP_4$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{8}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{16}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{32}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{4}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "From the recurrence $OP_n = \\frac{1}{2}OP_{n-1}$ with $OP_1 = \\frac{1}{2}$, we have $OP_n = \\frac{1}{2^n}$. For $n = 4$, $OP_4 = \\frac{1}{2^4} = \\frac{1}{16}$."
+  },
+  {
+    "id": "msl-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The line $x + y = a$ meets the axes at $A$ and $B$. A right-angled triangle $AMN$ (right angle at $N$) is inscribed in $\\triangle OAB$ with $M$ on segment $OB$ and $N$ on segment $AB$. If $\\text{Area}(\\triangle AMN) = \\frac{3}{8}\\text{Area}(\\triangle OAB)$, why is $\\frac{AN}{BN} = \\frac{1}{3}$ rejected?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It makes $N$ lie outside segment $AB$"
+      },
+      {
+        "id": "B",
+        "text": "It makes $MN$ parallel to $AB$"
+      },
+      {
+        "id": "C",
+        "text": "It places $M$ outside segment $OB$"
+      },
+      {
+        "id": "D",
+        "text": "It gives a negative area for $\\triangle AMN$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The $y$-coordinate of $M$ is $\\frac{\\lambda - 1}{\\lambda + 1}a$. For $\\lambda = \\frac{1}{3}$, this becomes $-\\frac{1}{2}a$, which lies outside the segment $OB$."
+  },
+  {
+    "id": "msl-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The line $x\\cos\\theta + y\\sin\\theta = p$ meets the axes at $A$ and $B$. Parallels to the axes through $A$ and $B$ meet the perpendicular from the origin to the line at $P$ and $Q$. For $\\theta = \\frac{\\pi}{8}$, what is $|PQ|$ in terms of $p$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4p\\sqrt{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$2p\\sqrt{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$8p$"
+      },
+      {
+        "id": "D",
+        "text": "$4p$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $|PQ| = \\frac{4p|\\cos(2\\theta)|}{\\sin^2(2\\theta)}$ at $\\theta = \\frac{\\pi}{8}$ ($2\\theta = \\frac{\\pi}{4}$): $|PQ| = \\frac{4p(1/\\sqrt{2})}{(1/\\sqrt{2})^2} = \\frac{4p/\\sqrt{2}}{1/2} = 4p\\sqrt{2}$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ammo-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In nature, ammonia is formed in air and soil by the decay of nitrogenous organic matter such as urea. Which intermediate is formed when urea reacts with water?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(\\text{NH}_4)_2\\text{CO}_3$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{NH}_4\\text{Cl}$"
+      },
+      {
+        "id": "C",
+        "text": "$(\\text{NH}_4)_2\\text{SO}_4$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{NH}_4\\text{NO}_3$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Urea ($\\text{NH}_2\\text{CONH}_2$) reacts with water to form ammonium carbonate, $(\\text{NH}_4)_2\\text{CO}_3$, which then decomposes reversibly into $2\\text{NH}_3$, $\\text{H}_2\\text{O}$, and $\\text{CO}_2$."
+  },
+  {
+    "id": "ammo-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the molecular geometry of the ammonia ($\\text{NH}_3$) molecule?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Trigonal planar"
+      },
+      {
+        "id": "B",
+        "text": "Trigonal pyramidal"
+      },
+      {
+        "id": "C",
+        "text": "Tetrahedral"
+      },
+      {
+        "id": "D",
+        "text": "Bent"
+      }
+    ],
+    "answer": "B",
+    "solution": "The nitrogen atom in $\\text{NH}_3$ has 3 bond pairs and 1 lone pair of electrons, giving the molecule a trigonal pyramidal shape with nitrogen at the apex."
+  },
+  {
+    "id": "ammo-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the Haber process, $\\text{N}_2(g) + 3\\text{H}_2(g) \\rightleftharpoons 2\\text{NH}_3(g)$ ($\\Delta_f H^\\circ = -46.1\\text{ kJ mol}^{-1}$), which set of optimum conditions is used industrially?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$200 \\times 10^5\\text{ Pa}$, $\\sim 700\\text{ K}$, iron oxide catalyst with $\\text{K}_2\\text{O}$ and $\\text{Al}_2\\text{O}_3$"
+      },
+      {
+        "id": "B",
+        "text": "$1 \\times 10^5\\text{ Pa}$, $\\sim 300\\text{ K}$, platinum-rhodium gauze catalyst"
+      },
+      {
+        "id": "C",
+        "text": "$200 \\times 10^5\\text{ Pa}$, $\\sim 2000\\text{ K}$, $\\text{V}_2\\text{O}_5$ catalyst"
+      },
+      {
+        "id": "D",
+        "text": "$50 \\times 10^5\\text{ Pa}$, $\\sim 500\\text{ K}$, nickel catalyst"
+      }
+    ],
+    "answer": "A",
+    "solution": "The optimum industrial conditions for the Haber process are a pressure of $200 \\times 10^5\\text{ Pa}$ (about $200\\text{ atm}$), a temperature of $\\sim 700\\text{ K}$, and an iron oxide catalyst containing small amounts of $\\text{K}_2\\text{O}$ and $\\text{Al}_2\\text{O}_3$."
+  },
+  {
+    "id": "ammo-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When aqueous ammonia is added to $\\text{ZnSO}_4(aq)$ and $\\text{FeCl}_3(aq)$ in separate test tubes, what precipitates are observed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Brown $\\text{Zn(OH)}_2$ and white $\\text{Fe}_2\\text{O}_3\\cdot x\\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "B",
+        "text": "White $\\text{Zn(OH)}_2$ and brown $\\text{Fe}_2\\text{O}_3\\cdot x\\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "C",
+        "text": "Deep blue $[\\text{Zn(NH}_3)_4]^{2+}$ and white $\\text{Fe(OH)}_3$"
+      },
+      {
+        "id": "D",
+        "text": "White $\\text{ZnSO}_4$ and colourless $[\\text{Fe(NH}_3)_6]^{3+}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "As a weak base, aqueous ammonia precipitates white $\\text{Zn(OH)}_2(s)$ from $\\text{ZnSO}_4(aq)$ and brown hydrated iron(III) oxide, $\\text{Fe}_2\\text{O}_3\\cdot x\\text{H}_2\\text{O}(s)$, from $\\text{FeCl}_3(aq)$."
+  },
+  {
+    "id": "ammo-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which species are formed when nitrate ($\\text{NO}_3^-$) or nitrite ($\\text{NO}_2^-$) ions are reduced with aluminium ($\\text{Al}$) in $\\text{NaOH}$ solution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{N}_2$ and $\\text{AlCl}_3$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{NH}_3$ and $[\\text{Al(OH)}_4]^-$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{NO}$ and $\\text{Al}_2\\text{O}_3$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{NH}_4^+$ and $[\\text{Al(H}_2\\text{O)}_6]^{3+}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Reduction of $\\text{NO}_3^-$ or $\\text{NO}_2^-$ with $\\text{Al}$ (or $\\text{Zn}$) in $\\text{NaOH}$ produces ammonia gas ($\\text{NH}_3$) along with the tetrahydroxoaluminate(III) ion $[\\text{Al(OH)}_4]^-$ (or $[\\text{Zn(OH)}_4]^{2-}$ when $\\text{Zn}$ is used)."
+  },
+  {
+    "id": "ammo-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A colourless aqueous solution gives a white precipitate with $\\text{Cl}^-(aq)$ that dissolves completely upon adding aqueous $\\text{NH}_3$. Which complex is formed in the final colourless solution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[\\text{Cu(NH}_3)_4]^{2+}$"
+      },
+      {
+        "id": "B",
+        "text": "$[\\text{Ag(NH}_3)_2]\\text{Cl}$"
+      },
+      {
+        "id": "C",
+        "text": "$[\\text{Zn(NH}_3)_4]\\text{Cl}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{NH}_4\\text{Cl}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Silver ions ($\\text{Ag}^+$) react with $\\text{Cl}^-$ to give a white precipitate of $\\text{AgCl}(s)$. Adding aqueous $\\text{NH}_3$ causes $\\text{NH}_3$ to act as a Lewis base and dissolve $\\text{AgCl}(s)$ as the colourless complex $[\\text{Ag(NH}_3)_2]\\text{Cl}(aq)$."
+  }
+]

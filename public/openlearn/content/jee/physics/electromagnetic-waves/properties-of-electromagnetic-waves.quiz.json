@@ -1,0 +1,158 @@
+[
+  {
+    "id": "emw-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is a source of electromagnetic waves?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A stationary electric charge"
+      },
+      {
+        "id": "B",
+        "text": "A charge moving with constant velocity"
+      },
+      {
+        "id": "C",
+        "text": "An accelerated or oscillating charge"
+      },
+      {
+        "id": "D",
+        "text": "A steady direct current in a straight wire"
+      }
+    ],
+    "answer": "C",
+    "solution": "Electromagnetic waves are produced by an accelerated charge or an oscillating charge, which creates time-varying electric and magnetic fields that propagate outward."
+  },
+  {
+    "id": "emw-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In an electromagnetic wave propagating along the $X$-direction with the electric field vector $\\vec{E}$ vibrating along the $Y$-direction, how are $\\vec{E}$ and $\\vec{B}$ related?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\vec{B}$ vibrates along the $Z$-direction with the same frequency and same phase as $\\vec{E}$."
+      },
+      {
+        "id": "B",
+        "text": "$\\vec{B}$ vibrates along the $Y$-direction with a phase difference of $\\pi/2$ from $\\vec{E}$."
+      },
+      {
+        "id": "C",
+        "text": "$\\vec{B}$ vibrates along the $X$-direction with the same frequency as $\\vec{E}$."
+      },
+      {
+        "id": "D",
+        "text": "$\\vec{B}$ vibrates along the $Z$-direction with a phase difference of $\\pi$ from $\\vec{E}$."
+      }
+    ],
+    "answer": "A",
+    "solution": "Electromagnetic waves are transverse: $\\vec{E}$ (along $Y$), $\\vec{B}$ (along $Z$), and the direction of propagation (along $X$) are mutually perpendicular, and both $\\vec{E}$ and $\\vec{B}$ vary with the same frequency and same phase."
+  },
+  {
+    "id": "emw-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement correctly compares the speeds of red light and violet light in vacuum and in a transparent material medium?",
+    "options": [
+      {
+        "id": "A",
+        "text": "In vacuum, violet light is faster; in a medium, both have the same speed."
+      },
+      {
+        "id": "B",
+        "text": "In vacuum, both have the same speed; in a medium, red light is faster than violet light."
+      },
+      {
+        "id": "C",
+        "text": "In vacuum, both have the same speed; in a medium, violet light is faster than red light."
+      },
+      {
+        "id": "D",
+        "text": "Both have the same speed in vacuum as well as in any material medium."
+      }
+    ],
+    "answer": "B",
+    "solution": "The speed of electromagnetic waves of different frequencies in vacuum is the same ($c = 3 \\times 10^8\\text{ m s}^{-1}$), whereas in a material medium it depends on frequency being greater for red light and smaller for violet light."
+  },
+  {
+    "id": "emw-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An electromagnetic wave in free space has an electric field amplitude $E_0 = 90\\text{ V m}^{-1}$. What is the amplitude $B_0$ of its magnetic field vector? (Take $c = 3 \\times 10^8\\text{ m s}^{-1}$.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3 \\times 10^{-7}\\text{ T}$"
+      },
+      {
+        "id": "B",
+        "text": "$3 \\times 10^{-8}\\text{ T}$"
+      },
+      {
+        "id": "C",
+        "text": "$2.7 \\times 10^{10}\\text{ T}$"
+      },
+      {
+        "id": "D",
+        "text": "$9 \\times 10^{-7}\\text{ T}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using the amplitude ratio relation $c = \\frac{E_0}{B_0}$, we get $B_0 = \\frac{E_0}{c} = \\frac{90}{3 \\times 10^8} = 3 \\times 10^{-7}\\text{ T}$."
+  },
+  {
+    "id": "emw-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An electromagnetic wave travels through a medium of relative permeability $\\mu_r = 2$ and relative permittivity $\\varepsilon_r = 4.5$. If the speed of light in vacuum is $c = 3 \\times 10^8\\text{ m s}^{-1}$, what is the velocity of the wave in this medium?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.5 \\times 10^8\\text{ m s}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$1.0 \\times 10^8\\text{ m s}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$2.0 \\times 10^8\\text{ m s}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$9.0 \\times 10^8\\text{ m s}^{-1}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The velocity in a medium is $v = \\frac{1}{\\sqrt{\\mu_0 \\mu_r \\varepsilon_0 \\varepsilon_r}} = \\frac{c}{\\sqrt{\\mu_r \\varepsilon_r}}$. Substituting $\\mu_r = 2$ and $\\varepsilon_r = 4.5$ gives $\\sqrt{\\mu_r \\varepsilon_r} = \\sqrt{9} = 3$, so $v = \\frac{3 \\times 10^8}{3} = 1.0 \\times 10^8\\text{ m s}^{-1}$."
+  },
+  {
+    "id": "emw-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An electromagnetic wave in vacuum has a magnetic field amplitude $B_0 = 2 \\times 10^{-6}\\text{ T}$. Given $\\mu_0 = 4\\pi \\times 10^{-7}\\text{ T m A}^{-1}$, what is the average energy density $U_{\\text{av}}$ of the wave?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{5 \\times 10^{-6}}{\\pi}\\text{ J m}^{-3}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2.5 \\times 10^{-6}}{\\pi}\\text{ J m}^{-3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{10^{-5}}{\\pi}\\text{ J m}^{-3}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{5 \\times 10^{-7}}{\\pi}\\text{ J m}^{-3}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The average energy density of an electromagnetic wave is $U_{\\text{av}} = \\frac{B_0^2}{2\\mu_0}$. Substituting $B_0 = 2 \\times 10^{-6}\\text{ T}$ and $\\mu_0 = 4\\pi \\times 10^{-7}\\text{ T m A}^{-1}$ gives $U_{\\text{av}} = \\frac{(2 \\times 10^{-6})^2}{2 \\times 4\\pi \\times 10^{-7}} = \\frac{4 \\times 10^{-12}}{8\\pi \\times 10^{-7}} = \\frac{5 \\times 10^{-6}}{\\pi}\\text{ J m}^{-3}$."
+  }
+]

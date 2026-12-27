@@ -1,0 +1,158 @@
+[
+  {
+    "id": "nfe-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why do unstable light nuclei with mass number $A < 20$ release energy when they undergo nuclear fusion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Their binding energy per nucleon decreases after fusion."
+      },
+      {
+        "id": "B",
+        "text": "Their binding energy per nucleon increases as they form a more stable nucleus."
+      },
+      {
+        "id": "C",
+        "text": "The total number of nucleons decreases during fusion."
+      },
+      {
+        "id": "D",
+        "text": "Electrons are converted into protons inside the nucleus."
+      }
+    ],
+    "answer": "B",
+    "solution": "Light nuclei ($A < 20$) have relatively low binding energy per nucleon. When they fuse into a heavier nucleus, the binding energy per nucleon increases, meaning the products are more tightly bound and have less rest mass, so excess energy is released."
+  },
+  {
+    "id": "nfe-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement correctly relates the atomic mass defect $\\Delta m_{\\text{atom}}$ and the nuclear mass defect $\\Delta m_{\\text{nucleus}}$ in nuclear fission and fusion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\Delta m_{\\text{atom}} = \\Delta m_{\\text{nucleus}} + 2m_e$"
+      },
+      {
+        "id": "B",
+        "text": "$\\Delta m_{\\text{atom}} = \\Delta m_{\\text{nucleus}} - 2m_e$"
+      },
+      {
+        "id": "C",
+        "text": "$\\Delta m = \\Delta m_{\\text{atom}} = \\Delta m_{\\text{nucleus}}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\Delta m_{\\text{atom}} = 2\\Delta m_{\\text{nucleus}}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In both nuclear fission and nuclear fusion, the electron masses on the reactant and product sides cancel out completely, so $\\Delta m = \\Delta m_{\\text{atom}} = \\Delta m_{\\text{nucleus}}$."
+  },
+  {
+    "id": "nfe-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For the $D\\text{-}D$ fusion reaction ${}_1\\text{H}^2 + {}_1\\text{H}^2 \\rightarrow {}_1\\text{H}^3 + {}_1\\text{H}^1 + 4.0\\text{ MeV}$, what is the correct expression for the $Q$-value in terms of atomic masses $M_D$, $M_T$, and $M_H$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$Q = [2M_D - (M_T + M_H)]c^2$"
+      },
+      {
+        "id": "B",
+        "text": "$Q = [2M_D - (M_T + M_H) - 2m_e]c^2$"
+      },
+      {
+        "id": "C",
+        "text": "$Q = [(M_T + M_H) - 2M_D]c^2$"
+      },
+      {
+        "id": "D",
+        "text": "$Q = [2M_D - (M_{\\text{He3}} + m_n)]c^2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Writing the $Q$-value in terms of nuclear masses gives $Q = [2(M_D - m_e) - \\{(M_T - m_e) + (M_H - m_e)\\}]c^2$. The $-2m_e$ terms cancel out, leaving $Q = [2M_D - (M_T + M_H)]c^2$."
+  },
+  {
+    "id": "nfe-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the solar $p\\text{-}p$ cycle, how are the four reaction steps (i), (ii), (iii), and (iv) combined to give the net reaction $4\\,{}_1\\text{H}^1 + 2\\,{}_{-1}e^0 \\rightarrow {}_2\\text{He}^4 + 2\\nu + 6\\gamma + 26.7\\text{ MeV}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(\\text{i}) + (\\text{ii}) + (\\text{iii}) + (\\text{iv})$"
+      },
+      {
+        "id": "B",
+        "text": "$2[(\\text{i}) + (\\text{ii}) + (\\text{iii})] + (\\text{iv})$"
+      },
+      {
+        "id": "C",
+        "text": "$(\\text{i}) + 2(\\text{ii}) + (\\text{iii}) + 2(\\text{iv})$"
+      },
+      {
+        "id": "D",
+        "text": "$2[(\\text{i}) + (\\text{ii})] + (\\text{iii}) + (\\text{iv})$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Step (iv) consumes two ${}_2\\text{He}^3$ nuclei, so steps (i), (ii), and (iii) must each run twice before step (iv) runs once: $2[(\\text{i}) + (\\text{ii}) + (\\text{iii})] + (\\text{iv})$, releasing $2(0.42 + 1.02 + 5.49) + 12.86 \\approx 26.7\\text{ MeV}$."
+  },
+  {
+    "id": "nfe-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Three alpha particles (${}_2\\text{He}^4$, atomic mass $4.002603\\text{ u}$) combine to form a ${}_6\\text{C}^{12}$ nucleus (atomic mass $12\\text{ u}$). Using $1\\text{ u} = 931\\text{ MeV}/c^2$, what is the energy released?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2.42\\text{ MeV}$"
+      },
+      {
+        "id": "B",
+        "text": "$4.85\\text{ MeV}$"
+      },
+      {
+        "id": "C",
+        "text": "$7.27\\text{ MeV}$"
+      },
+      {
+        "id": "D",
+        "text": "$14.54\\text{ MeV}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The mass defect is $\\Delta m = 3(4.002603\\text{ u}) - 12\\text{ u} = 0.007809\\text{ u}$. Multiplying by $931\\text{ MeV/u}$ gives $Q = 0.007809 \\times 931\\text{ MeV} = 7.27\\text{ MeV}$."
+  },
+  {
+    "id": "nfe-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two deuterons moving toward each other with equal speeds require $K = 5.7 \\times 10^{-14}\\text{ J}$ each to reach a closest separation of $2\\text{ fm}$, corresponding to a gas temperature of $2.8 \\times 10^9\\text{ K}$ via $K = 1.5\\,kT$. If they instead needed to reach a closest separation of $1\\text{ fm}$, what gas temperature would be required?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.4 \\times 10^9\\text{ K}$"
+      },
+      {
+        "id": "B",
+        "text": "$2.8 \\times 10^9\\text{ K}$"
+      },
+      {
+        "id": "C",
+        "text": "$5.6 \\times 10^9\\text{ K}$"
+      },
+      {
+        "id": "D",
+        "text": "$1.12 \\times 10^{10}\\text{ K}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "From $2K = \\frac{e^2}{4\\pi\\varepsilon_0 r}$ and $K = 1.5\\,kT$, the required temperature $T$ is inversely proportional to the closest separation $r$. Halving $r$ from $2\\text{ fm}$ to $1\\text{ fm}$ doubles the required temperature from $2.8 \\times 10^9\\text{ K}$ to $5.6 \\times 10^9\\text{ K}$."
+  }
+]

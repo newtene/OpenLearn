@@ -1,0 +1,158 @@
+[
+  {
+    "id": "idlh-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the value of $C_1 + 2C_2 + 3C_3 + \\dots + nC_n$, where $C_k = \\binom{n}{k}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$n \\cdot 2^n$"
+      },
+      {
+        "id": "B",
+        "text": "$n \\cdot 2^{n-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$(n+1) \\cdot 2^{n-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$(n-1) \\cdot 2^{n-1}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Differentiating $(1+x)^n = C_0 + C_1 x + C_2 x^2 + \\dots + C_n x^n$ with respect to $x$ gives $n(1+x)^{n-1} = C_1 + 2C_2 x + \\dots + nC_n x^{n-1}$. Setting $x = 1$ yields $n \\cdot 2^{n-1}$."
+  },
+  {
+    "id": "idlh-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which indeterminate forms allow direct application of L'Hospital's Rule without prior algebraic or logarithmic transformation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0 \\cdot \\infty$ and $\\infty - \\infty$"
+      },
+      {
+        "id": "B",
+        "text": "$1^{\\infty}$ and $0^0$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{0}{0}$ and $\\frac{\\infty}{\\infty}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\infty^0$ and $\\frac{0}{0}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "L'Hospital's Rule applies directly only to the $\\frac{0}{0}$ and $\\frac{\\infty}{\\infty}$ indeterminate forms. All other forms ($0 \\cdot \\infty$, $\\infty - \\infty$, $1^\\infty$, $\\infty^0$, $0^0$) must first be transformed into $\\frac{0}{0}$ or $\\frac{\\infty}{\\infty}$."
+  },
+  {
+    "id": "idlh-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $f(x) = \\begin{vmatrix} e^x & x^2+x+1 & \\sin x \\\\ x^2 & \\cos x & 1 \\\\ x^3+x & \\tan x & 3x^2+1 \\end{vmatrix}$, then $f'(0)$ equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$2$"
+      },
+      {
+        "id": "D",
+        "text": "$-1$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Differentiating row-wise gives three determinants. At $x = 0$, the first determinant is upper triangular with diagonal $(1, 1, 1)$, so its value is $1$. The second determinant has a zero second row, giving $0$. The third determinant has identical first and third rows $(1, 1, 0)$, giving $0$. Thus $f'(0) = 1 + 0 + 0 = 1$."
+  },
+  {
+    "id": "idlh-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The value of $\\lim_{n \\to \\infty} \\left(\\frac{e^n}{\\pi}\\right)^{1/n}$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{e}{\\pi}$"
+      },
+      {
+        "id": "C",
+        "text": "$e$"
+      },
+      {
+        "id": "D",
+        "text": "$\\pi$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Let $A = \\lim_{n \\to \\infty} \\left(\\frac{e^n}{\\pi}\\right)^{1/n}$ ($\\infty^0$ form). Taking natural logarithms, $\\ln A = \\lim_{n \\to \\infty} \\frac{n \\ln e - \\ln \\pi}{n}$, which is $\\frac{\\infty}{\\infty}$. By L'Hospital's Rule, $\\ln A = \\lim_{n \\to \\infty} \\frac{\\ln e - 0}{1} = 1$, so $A = e$."
+  },
+  {
+    "id": "idlh-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the value of $\\lim_{x \\to 0^+} \\log_{\\sin x} \\sin 2x$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$1$"
+      },
+      {
+        "id": "D",
+        "text": "$2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "By change of base, $\\lim_{x \\to 0^+} \\frac{\\ln(\\sin 2x)}{\\ln(\\sin x)}$ is of the $\\frac{-\\infty}{-\\infty}$ form. Applying L'Hospital's Rule gives $\\lim_{x \\to 0^+} \\frac{2\\cos 2x / \\sin 2x}{\\cos x / \\sin x} = \\lim_{x \\to 0^+} \\frac{\\sin x / x}{\\sin(2x)/(2x)} \\cdot \\frac{\\cos 2x}{\\cos x} = \\frac{1}{1} \\cdot \\frac{1}{1} = 1$."
+  },
+  {
+    "id": "idlh-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Given $\\cos\\frac{x}{2}\\cos\\frac{x}{2^2}\\cdots\\cos\\frac{x}{2^n} = \\frac{\\sin x}{2^n \\sin(x/2^n)}$ for $x \\in (0, \\pi)$, the sum $\\sum_{r=1}^{n} \\frac{1}{2^r}\\tan\\frac{x}{2^r}$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\cot x - \\frac{1}{2^n}\\cot\\frac{x}{2^n}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{2^n}\\cot\\frac{x}{2^n} - \\cot x$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{2^n}\\tan\\frac{x}{2^n} - \\tan x$"
+      },
+      {
+        "id": "D",
+        "text": "$\\tan x - \\frac{1}{2^n}\\tan\\frac{x}{2^n}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Taking the natural logarithm of both sides gives $\\sum_{r=1}^n \\ln\\cos(x/2^r) = \\ln\\sin x - \\ln 2^n - \\ln\\sin(x/2^n)$. Differentiating with respect to $x$ yields $-\\sum_{r=1}^n \\frac{1}{2^r}\\tan\\frac{x}{2^r} = \\cot x - \\frac{1}{2^n}\\cot\\frac{x}{2^n}$. Multiplying by $-1$ gives $\\frac{1}{2^n}\\cot\\frac{x}{2^n} - \\cot x$."
+  }
+]

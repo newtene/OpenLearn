@@ -1,0 +1,158 @@
+[
+  {
+    "id": "adb-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which mathematical condition strictly defines an adiabatic process?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\Delta Q = 0$ over the entire process"
+      },
+      {
+        "id": "B",
+        "text": "$dQ = 0$ at every infinitesimal step of the process"
+      },
+      {
+        "id": "C",
+        "text": "$dU = 0$ at every infinitesimal step of the process"
+      },
+      {
+        "id": "D",
+        "text": "$dW = 0$ throughout the process"
+      }
+    ],
+    "answer": "B",
+    "solution": "An adiabatic process requires zero heat exchange between the system and surroundings at every step ($dQ = 0$). A process with $\\Delta Q = 0$ may still exchange heat in opposite directions during different stages."
+  },
+  {
+    "id": "adb-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When an ideal gas undergoes an adiabatic expansion, what happens to its internal energy $U$ and temperature $T$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$U$ increases and $T$ increases"
+      },
+      {
+        "id": "B",
+        "text": "$U$ remains constant and $T$ remains constant"
+      },
+      {
+        "id": "C",
+        "text": "$U$ decreases and $T$ decreases"
+      },
+      {
+        "id": "D",
+        "text": "$U$ decreases and $T$ increases"
+      }
+    ],
+    "answer": "C",
+    "solution": "In an adiabatic process, $dQ = dU + dW = 0$, so $dU = -dW$. During expansion, the gas does positive work ($dW > 0$), which means $dU < 0$. Because internal energy of an ideal gas depends on temperature, $T$ also decreases."
+  },
+  {
+    "id": "adb-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For a quasi-static adiabatic process of an ideal gas with constant $\\gamma > 1$, what are the signs of the first and second derivatives of the $P$-$T$ curve ($\\frac{dP}{dT}$ and $\\frac{d^2P}{dT^2}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{dP}{dT} < 0$ and $\\frac{d^2P}{dT^2} > 0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{dP}{dT} > 0$ and $\\frac{d^2P}{dT^2} < 0$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{dP}{dT} < 0$ and $\\frac{d^2P}{dT^2} < 0$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{dP}{dT} > 0$ and $\\frac{d^2P}{dT^2} > 0$"
+      }
+    ],
+    "answer": "D",
+    "solution": "From $P^{1 - \\gamma}T^{\\gamma} = K$, we have $P = K' T^{\\frac{\\gamma}{\\gamma - 1}}$. Differentiating gives $\\frac{dP}{dT} = \\left(\\frac{\\gamma}{\\gamma - 1}\\right) K' T^{\\frac{1}{\\gamma - 1}} > 0$ and $\\frac{d^2P}{dT^2} = \\left(\\frac{\\gamma}{\\gamma - 1}\\right)\\left(\\frac{1}{\\gamma - 1}\\right) K' T^{\\frac{1}{\\gamma - 1} - 1} > 0$ because $\\gamma > 1$."
+  },
+  {
+    "id": "adb-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following is the correct adiabatic process equation relating temperature $T$ and volume $V$ for an ideal gas with constant $\\gamma$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$TV^{\\gamma} = K$"
+      },
+      {
+        "id": "B",
+        "text": "$TV^{\\gamma - 1} = K$"
+      },
+      {
+        "id": "C",
+        "text": "$T^{\\gamma - 1}V = K$"
+      },
+      {
+        "id": "D",
+        "text": "$T^{1 - \\gamma}V^{\\gamma} = K$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Starting from $nC_V dT + P\\,dV = 0$ with $C_V = \\frac{R}{\\gamma - 1}$ and $P = \\frac{nRT}{V}$ gives $\\frac{dT}{T} + (\\gamma - 1)\\frac{dV}{V} = 0$. Integrating yields $\\ln T + (\\gamma - 1)\\ln V = \\ln K$, or $TV^{\\gamma - 1} = K$."
+  },
+  {
+    "id": "adb-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An ideal gas has molar heat capacity at constant volume $C_V = b + KT$, where $b$ and $K$ are positive constants. Which differential relation holds during an adiabatic process?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{b + KT}{T}\\,dT + R\\,\\frac{dV}{V} = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$(b + KT)\\,dT + R\\,\\frac{dV}{V} = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{b + KT}{T}\\,dT - R\\,\\frac{dV}{V} = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{b}{T}\\,dT + K\\,dV = 0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "From the First Law for an adiabatic process, $nC_V dT + P\\,dV = 0$. Substituting $C_V = b + KT$ and $P = \\frac{nRT}{V}$ gives $n(b + KT)dT + \\frac{nRT}{V}dV = 0$. Dividing by $nT$ yields $\\frac{b + KT}{T}\\,dT + R\\,\\frac{dV}{V} = 0$."
+  },
+  {
+    "id": "adb-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "One mole of a monatomic ideal gas ($\\gamma = \\frac{5}{3}$) undergoes an adiabatic expansion from $A$ to $B$ ($T_A = 1000\\text{ K}$, $P_B = \\frac{2}{3}P_A$), followed by isochoric cooling from $B$ to $C$ ($P_C = \\frac{1}{3}P_A$). Given $\\left(\\frac{2}{3}\\right)^{2/5} = 0.85$, what is the temperature $T_C$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$850\\text{ K}$"
+      },
+      {
+        "id": "B",
+        "text": "$500\\text{ K}$"
+      },
+      {
+        "id": "C",
+        "text": "$425\\text{ K}$"
+      },
+      {
+        "id": "D",
+        "text": "$340\\text{ K}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Along adiabatic $A \\to B$, $T_B = T_A\\left(\\frac{P_B}{P_A}\\right)^{1 - 1/\\gamma} = 1000\\left(\\frac{2}{3}\\right)^{2/5} = 850\\text{ K}$. Along isochoric $B \\to C$, $P \\propto T$, so $T_C = \\frac{P_C}{P_B}T_B = \\frac{1/3}{2/3} \\times 850 = 425\\text{ K}$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ihb-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following pairs of functions are identical?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$f(x) = x$ and $g(x) = \\frac{x^2}{x}$"
+      },
+      {
+        "id": "B",
+        "text": "$f(x) = \\frac{1}{x}$ and $g(x) = \\frac{x}{x^2}$"
+      },
+      {
+        "id": "C",
+        "text": "$f(x) = \\log(x-1) - \\log(x-2)$ and $g(x) = \\log\\left(\\frac{x-1}{x-2}\\right)$ on $\\mathbb{R}$"
+      },
+      {
+        "id": "D",
+        "text": "None of these"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $f(x) = \\frac{1}{x}$ and $g(x) = \\frac{x}{x^2}$, both have domain $\\mathbb{R} - \\{0\\}$ and $g(x) = \\frac{1}{x} = f(x)$ for all $x \\neq 0$. In (A), $x = 0$ is in $D_f$ but not in $D_g$. In (C), $f$ is undefined on $(-\\infty, 1)$ while $g$ is defined there."
+  },
+  {
+    "id": "ihb-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is an implicit function?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$y = x^2$"
+      },
+      {
+        "id": "B",
+        "text": "$y = \\frac{x^2 \\log x}{\\sin x}$"
+      },
+      {
+        "id": "C",
+        "text": "$xy - \\sin(x + y) = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$y = \\frac{x^2 + e^x + 5}{1 - \\cos^{-1} x}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In $xy - \\sin(x + y) = 0$, the dependent variable $y$ is not solved for or expressed in terms of $x$ alone, so it defines $y$ as an implicit function of $x$."
+  },
+  {
+    "id": "ihb-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The functions $f(x) = \\log(x - 1) - \\log(x - 2)$ and $g(x) = \\log\\left(\\frac{x - 1}{x - 2}\\right)$ are identical when $x$ lies in the interval:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[1, 2]$"
+      },
+      {
+        "id": "B",
+        "text": "$[2, \\infty)$"
+      },
+      {
+        "id": "C",
+        "text": "$(2, \\infty)$"
+      },
+      {
+        "id": "D",
+        "text": "$(-\\infty, \\infty)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The domain of $f(x)$ requires $x - 1 > 0$ and $x - 2 > 0$, giving $x \\in (2, \\infty)$. The domain of $g(x)$ requires $\\frac{x-1}{x-2} > 0$, giving $(-\\infty, 1) \\cup (2, \\infty)$. Their common domain is $(2, \\infty)$."
+  },
+  {
+    "id": "ihb-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following functions is NOT homogeneous?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x^3 + 8x^2y + 7y^3$"
+      },
+      {
+        "id": "B",
+        "text": "$y^2 + x^2 + 5xy$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{xy}{x^2 + y^2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2x - y + 1}{2y - x + 1}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "In $\\frac{2x - y + 1}{2y - x + 1}$, the variable terms have degree $1$ while the constant $+1$ has degree $0$, so it does not satisfy $f(tx, ty) = t^n f(x, y)$."
+  },
+  {
+    "id": "ihb-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The minimum value of the quadratic expression $4x^2 - 7x + 4$ for all $x \\in [1, 4]$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$-1$"
+      },
+      {
+        "id": "C",
+        "text": "$6$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{15}{16}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The vertex of $f(x) = 4x^2 - 7x + 4$ is at $x = \\frac{7}{8}$, which lies outside $[1, 4]$. Since $a = 4 > 0$, $f(x)$ is strictly increasing on $[1, 4]$, so the minimum occurs at $x = 1$: $f(1) = 4(1)^2 - 7(1) + 4 = 1$."
+  },
+  {
+    "id": "ihb-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The domain of definition of the function $y(x)$ given implicitly by the equation $2^x + 2^y = 2$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(-\\infty, 1]$"
+      },
+      {
+        "id": "B",
+        "text": "$(-\\infty, 1)$"
+      },
+      {
+        "id": "C",
+        "text": "$(1, \\infty)$"
+      },
+      {
+        "id": "D",
+        "text": "$(0, 1)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "From $2^x + 2^y = 2$, we get $2^y = 2 - 2^x$, or $y = \\log_2(2 - 2^x)$. Since $2^y > 0$, we need $2 - 2^x > 0 \\implies 2^x < 2^1 \\implies x < 1$, so the domain is $(-\\infty, 1)$."
+  }
+]

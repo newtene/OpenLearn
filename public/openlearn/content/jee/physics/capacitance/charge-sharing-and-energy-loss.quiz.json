@@ -1,0 +1,158 @@
+[
+  {
+    "id": "csr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Two charged metal spheres of radii $R$ and $3R$ are brought into contact and then separated. What is the ratio of their surface charge densities $\\sigma_1 / \\sigma_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3 : 1$"
+      },
+      {
+        "id": "B",
+        "text": "$1 : 3$"
+      },
+      {
+        "id": "C",
+        "text": "$9 : 1$"
+      },
+      {
+        "id": "D",
+        "text": "$1 : 1$"
+      }
+    ],
+    "answer": "A",
+    "solution": "After contact, both spheres reach the same potential, so charges divide in proportion to their radii: $\\frac{q_1}{q_2} = \\frac{R_1}{R_2} = \\frac{1}{3}$. Since surface charge density is $\\sigma = \\frac{q}{4\\pi R^2}$, the ratio is $\\frac{\\sigma_1}{\\sigma_2} = \\frac{q_1}{q_2}\\left(\\frac{R_2}{R_1}\\right)^2 = \\frac{1}{3} \\times 3^2 = 3 : 1$."
+  },
+  {
+    "id": "csr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When two isolated conductors at different potentials are connected by a conducting wire, charge flows between them until:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both conductors hold equal charges"
+      },
+      {
+        "id": "B",
+        "text": "Both conductors reach the same potential"
+      },
+      {
+        "id": "C",
+        "text": "Both conductors have the same surface electric field"
+      },
+      {
+        "id": "D",
+        "text": "Both conductors store equal electrostatic energy"
+      }
+    ],
+    "answer": "B",
+    "solution": "Charge flows whenever there is a potential difference between the conductors. The flow stops only when the potential difference vanishes and both conductors reach a common potential $V$."
+  },
+  {
+    "id": "csr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two capacitors of capacitances $4\\,\\mu\\text{F}$ and $6\\,\\mu\\text{F}$ are charged to potentials $10\\,\\text{V}$ and $20\\,\\text{V}$ respectively. If they are connected in parallel with plates of similar polarity joined together, what is their common potential?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$12\\,\\text{V}$"
+      },
+      {
+        "id": "B",
+        "text": "$15\\,\\text{V}$"
+      },
+      {
+        "id": "C",
+        "text": "$16\\,\\text{V}$"
+      },
+      {
+        "id": "D",
+        "text": "$8\\,\\text{V}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For same-polarity connection, $V = \\frac{C_1 V_1 + C_2 V_2}{C_1 + C_2} = \\frac{4(10) + 6(20)}{4 + 6} = \\frac{40 + 120}{10} = 16\\,\\text{V}$."
+  },
+  {
+    "id": "csr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two capacitors of capacitances $3\\,\\mu\\text{F}$ and $6\\,\\mu\\text{F}$ are charged to $20\\,\\text{V}$ and $10\\,\\text{V}$ respectively, and connected with plates of similar polarity together. How much heat is dissipated in the connecting wires?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$50\\,\\mu\\text{J}$"
+      },
+      {
+        "id": "B",
+        "text": "$100\\,\\mu\\text{J}$"
+      },
+      {
+        "id": "C",
+        "text": "$200\\,\\mu\\text{J}$"
+      },
+      {
+        "id": "D",
+        "text": "$450\\,\\mu\\text{J}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The heat loss during redistribution for same-polarity connection is $\\Delta H = \\frac{1}{2}\\left(\\frac{C_1 C_2}{C_1 + C_2}\\right)(V_1 - V_2)^2 = \\frac{1}{2}\\left(\\frac{3 \\times 6}{3 + 6}\\right)(20 - 10)^2 = \\frac{1}{2}(2)(100) = 100\\,\\mu\\text{J}$."
+  },
+  {
+    "id": "csr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two capacitors of capacitances $2\\,\\mu\\text{F}$ and $4\\,\\mu\\text{F}$ are charged to $40\\,\\text{V}$ and $5\\,\\text{V}$ respectively. If they are connected with plates of opposite polarity joined together ($+$ to $-$), what is the final charge on the $2\\,\\mu\\text{F}$ capacitor?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10\\,\\mu\\text{C}$"
+      },
+      {
+        "id": "B",
+        "text": "$20\\,\\mu\\text{C}$"
+      },
+      {
+        "id": "C",
+        "text": "$33.3\\,\\mu\\text{C}$"
+      },
+      {
+        "id": "D",
+        "text": "$40\\,\\mu\\text{C}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For opposite-polarity connection, the common potential is $V = \\frac{C_1 V_1 - C_2 V_2}{C_1 + C_2} = \\frac{2(40) - 4(5)}{2 + 4} = \\frac{80 - 20}{6} = 10\\,\\text{V}$. Thus, the final charge on the $2\\,\\mu\\text{F}$ capacitor is $Q_1' = C_1 V = 2 \\times 10 = 20\\,\\mu\\text{C}$."
+  },
+  {
+    "id": "csr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A $4\\,\\mu\\text{F}$ capacitor charged to $50\\,\\text{V}$ is connected in parallel with a $6\\,\\mu\\text{F}$ capacitor charged to $20\\,\\text{V}$ with opposite polarity ($+$ to $-$). How much heat energy is lost during redistribution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.08\\,\\text{mJ}$"
+      },
+      {
+        "id": "B",
+        "text": "$2.94\\,\\text{mJ}$"
+      },
+      {
+        "id": "C",
+        "text": "$5.88\\,\\text{mJ}$"
+      },
+      {
+        "id": "D",
+        "text": "$11.76\\,\\text{mJ}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For opposite-polarity connection, $\\Delta H = \\frac{1}{2}\\left(\\frac{C_1 C_2}{C_1 + C_2}\\right)(V_1 + V_2)^2 = \\frac{1}{2}\\left(\\frac{4 \\times 6}{4 + 6}\\right)(50 + 20)^2 = \\frac{1}{2}(2.4)(4900) = 5880\\,\\mu\\text{J} = 5.88\\,\\text{mJ}$."
+  }
+]

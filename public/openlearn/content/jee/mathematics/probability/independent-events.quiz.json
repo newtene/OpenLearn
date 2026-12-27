@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ind-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $A$ and $B$ are independent events with $P(A) = \\frac{1}{2}$ and $P(B) = \\frac{1}{3}$, what is $P(A \\cup B)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{5}{6}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{6}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $A$ and $B$ are independent, $P(A \\cap B) = P(A)P(B) = \\frac{1}{2} \\times \\frac{1}{3} = \\frac{1}{6}$. Therefore, $P(A \\cup B) = P(A) + P(B) - P(A \\cap B) = \\frac{1}{2} + \\frac{1}{3} - \\frac{1}{6} = \\frac{2}{3}$."
+  },
+  {
+    "id": "ind-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement is always true for two events $A$ and $B$ with $P(A) > 0$ and $P(B) > 0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "If $A$ and $B$ are mutually exclusive, they must be independent."
+      },
+      {
+        "id": "B",
+        "text": "If $A$ and $B$ are independent, then $P(A \\cap B) = 0$."
+      },
+      {
+        "id": "C",
+        "text": "$A$ and $B$ cannot be both mutually exclusive and independent."
+      },
+      {
+        "id": "D",
+        "text": "Independent events must come from the same experiment."
+      }
+    ],
+    "answer": "C",
+    "solution": "If $A$ and $B$ are mutually exclusive, $P(A \\cap B) = 0$. If they are independent with $P(A) > 0$ and $P(B) > 0$, then $P(A \\cap B) = P(A)P(B) > 0$. Since $0$ cannot equal a positive number, they cannot be both."
+  },
+  {
+    "id": "ind-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "On throwing a fair die, let $A = \\{1, 2, 3\\}$, $B = \\{3, 4\\}$, and $C = \\{3, 4, 5\\}$. Which of the following is true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$A$ and $B$ are independent, and $A$ and $C$ are independent."
+      },
+      {
+        "id": "B",
+        "text": "$A$ and $B$ are independent, while $A$ and $C$ are dependent."
+      },
+      {
+        "id": "C",
+        "text": "$B$ and $C$ are mutually exclusive."
+      },
+      {
+        "id": "D",
+        "text": "$A$ and $B$ are exhaustive."
+      }
+    ],
+    "answer": "B",
+    "solution": "$P(A) = \\frac{1}{2}$, $P(B) = \\frac{1}{3}$, $P(C) = \\frac{1}{2}$. For $A$ and $B$, $P(A \\cap B) = \\frac{1}{6} = P(A)P(B)$, so they are independent. For $A$ and $C$, $P(A \\cap C) = \\frac{1}{6} \\neq \\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{4}$, so they are dependent."
+  },
+  {
+    "id": "ind-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The probability that a teacher takes a surprise test on any day is $\\frac{1}{3}$. If a student is absent for $2$ days, what is the probability that the student misses at least one test?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{4}{9}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{5}{9}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{9}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2}{3}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The probability of no test on a given day is $1 - \\frac{1}{3} = \\frac{2}{3}$. Since the two days are independent, $P(\\text{at least one test}) = 1 - \\left(\\frac{2}{3} \\times \\frac{2}{3}\\right) = 1 - \\frac{4}{9} = \\frac{5}{9}$."
+  },
+  {
+    "id": "ind-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An anti-aircraft gun hits an enemy plane at the $1\\text{st}$, $2\\text{nd}$, and $3\\text{rd}$ shot with probabilities $0.6$, $0.7$, and $0.1$ respectively. What is the probability that the gun hits the plane?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.108$"
+      },
+      {
+        "id": "B",
+        "text": "$0.880$"
+      },
+      {
+        "id": "C",
+        "text": "$0.892$"
+      },
+      {
+        "id": "D",
+        "text": "$0.958$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using the complement of missing all three independent shots: $P(\\text{hit}) = 1 - (1 - 0.6)(1 - 0.7)(1 - 0.1) = 1 - (0.4 \\times 0.3 \\times 0.9) = 1 - 0.108 = 0.892$."
+  },
+  {
+    "id": "ind-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Three fair coins are tossed simultaneously. Let $E$ be 'three heads or three tails', $F$ be 'at least two heads', and $G$ be 'at most two heads'. Which pairs are independent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only $(E, F)$"
+      },
+      {
+        "id": "B",
+        "text": "Only $(E, G)$"
+      },
+      {
+        "id": "C",
+        "text": "Both $(E, F)$ and $(F, G)$"
+      },
+      {
+        "id": "D",
+        "text": "All three pairs $(E, F)$, $(E, G)$, and $(F, G)$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Out of $8$ outcomes, $P(E) = \\frac{2}{8} = \\frac{1}{4}$, $P(F) = \\frac{4}{8} = \\frac{1}{2}$, and $P(G) = \\frac{7}{8}$. Only $(E, F)$ satisfies the product rule: $P(E \\cap F) = \\frac{1}{8} = \\frac{1}{4} \\times \\frac{1}{2}$. For $(E, G)$, $\\frac{1}{8} \\neq \\frac{7}{32}$; for $(F, G)$, $\\frac{3}{8} \\neq \\frac{7}{16}$."
+  }
+]

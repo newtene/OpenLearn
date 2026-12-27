@@ -1,0 +1,158 @@
+[
+  {
+    "id": "teq-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which fundamental interaction is responsible for tension in a taut string?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gravitational force between the ends of the string"
+      },
+      {
+        "id": "B",
+        "text": "Electromagnetic attraction and repulsion between atoms/molecules"
+      },
+      {
+        "id": "C",
+        "text": "Strong nuclear force within the string's nuclei"
+      },
+      {
+        "id": "D",
+        "text": "Pseudo force arising from string motion"
+      }
+    ],
+    "answer": "B",
+    "solution": "Tension in a string is an electromagnetic pulling force that manifests from electromagnetic attractions and repulsions between atoms and molecules when the string is pulled."
+  },
+  {
+    "id": "teq-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A body is in translational equilibrium under the action of only two external forces. Which statement must be true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The two forces must be perpendicular to each other"
+      },
+      {
+        "id": "B",
+        "text": "One force must be larger than the other"
+      },
+      {
+        "id": "C",
+        "text": "The two forces must be equal in magnitude and opposite in direction"
+      },
+      {
+        "id": "D",
+        "text": "The body must be at rest and cannot move at constant velocity"
+      }
+    ],
+    "answer": "C",
+    "solution": "For translational equilibrium, $\\sum \\vec{F} = \\vec{0}$. With only two external forces $\\vec{F}_1 + \\vec{F}_2 = \\vec{0}$, we must have $\\vec{F}_1 = -\\vec{F}_2$, meaning they are equal in magnitude and opposite in direction."
+  },
+  {
+    "id": "teq-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A uniform rod of mass $M$ and length $L$ lies on a smooth horizontal surface and is pulled at one end by a horizontal force $F$. What is the tension in the rod at a distance $\\frac{L}{4}$ from the pulled end?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{F}{4}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{F}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3F}{4}$"
+      },
+      {
+        "id": "D",
+        "text": "$F$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using $T = F\\left(1 - \\frac{x}{L}\\right)$ with $x = \\frac{L}{4}$, we get $T = F\\left(1 - \\frac{1}{4}\\right) = \\frac{3F}{4}$."
+  },
+  {
+    "id": "teq-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A $2\\text{ kg}$ block is suspended above a $3\\text{ kg}$ block by massless strings, and the system accelerates upward at $5\\text{ m/s}^2$ (take $g = 10\\text{ m/s}^2$). If $T_1$ is the tension in the upper string and $T_2$ is the tension in the string between the blocks, what is the ratio $T_1 / T_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{3}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{5}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2}{3}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{5}{2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For the $3\\text{ kg}$ block, $T_2 - 3(10) = 3(5) \\implies T_2 = 45\\text{ N}$. For the $2\\text{ kg}$ block, $T_1 - T_2 - 2(10) = 2(5) \\implies T_1 = 75\\text{ N}$. Thus $\\frac{T_1}{T_2} = \\frac{75}{45} = \\frac{5}{3}$."
+  },
+  {
+    "id": "teq-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Three coplanar concurrent forces $\\vec{F}_1$, $\\vec{F}_2$, and $\\vec{F}_3$ keep a particle in equilibrium. The angle between $\\vec{F}_2$ and $\\vec{F}_3$ is $30^\\circ$, and the angle between $\\vec{F}_1$ and $\\vec{F}_3$ is $60^\\circ$. If $F_1 = 10\\text{ N}$, what is $F_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10\\text{ N}$"
+      },
+      {
+        "id": "B",
+        "text": "$10\\sqrt{2}\\text{ N}$"
+      },
+      {
+        "id": "C",
+        "text": "$10\\sqrt{3}\\text{ N}$"
+      },
+      {
+        "id": "D",
+        "text": "$20\\text{ N}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "By Lami's Theorem, $\\frac{F_1}{\\sin A} = \\frac{F_2}{\\sin B}$, where $A = 30^\\circ$ (opposite $\\vec{F}_1$) and $B = 60^\\circ$ (opposite $\\vec{F}_2$). Thus $F_2 = F_1 \\frac{\\sin 60^\\circ}{\\sin 30^\\circ} = 10 \\times \\frac{\\sqrt{3}/2}{1/2} = 10\\sqrt{3}\\text{ N}$."
+  },
+  {
+    "id": "teq-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A uniform massive rope of mass $M$, length $L$, and breaking strength $T_{\\max}$ lies on a smooth horizontal table and is pulled at one end by a horizontal force $F$. As $F$ is gradually increased, where is the rope most likely to snap first, and at what value of $F$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "At the free end ($x = L$), when $F = T_{\\max}$"
+      },
+      {
+        "id": "B",
+        "text": "At the midpoint ($x = L/2$), when $F = 2T_{\\max}$"
+      },
+      {
+        "id": "C",
+        "text": "At the pulled end ($x = 0$), when $F = T_{\\max}$"
+      },
+      {
+        "id": "D",
+        "text": "Uniformly anywhere along the rope, when $F = T_{\\max}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In a massive rope pulled by $F$, tension is $T = F\\left(1 - \\frac{x}{L}\\right)$, which is maximum at the pulled end ($x = 0$) where $T = F$. Therefore, the rope reaches its breaking strength $T_{\\max}$ first at $x = 0$ when $F = T_{\\max}$."
+  }
+]

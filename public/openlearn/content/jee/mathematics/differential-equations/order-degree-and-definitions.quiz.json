@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ord-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is an Ordinary Differential Equation (ODE)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\partial u}{\\partial x} + \\frac{\\partial u}{\\partial y} + \\frac{\\partial u}{\\partial z} = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{d^2y}{dx^2} - 2\\frac{dy}{dx} + \\cos x = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$y = 3x^2 + 5x - 1$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\partial^2 u}{\\partial x^2} = \\frac{\\partial u}{\\partial t}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "An Ordinary Differential Equation contains derivatives with respect to a single independent variable. Only option (B) has one independent variable ($x$) and ordinary derivatives $\\frac{dy}{dx}$ and $\\frac{d^2y}{dx^2}$. Options (A) and (D) have multiple independent variables (PDEs), and option (C) has no derivatives."
+  },
+  {
+    "id": "ord-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the order and degree of the differential equation $\\left(\\frac{d^2s}{dt^2}\\right)^2 + 3\\left(\\frac{ds}{dt}\\right)^3 + 4 = 0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Order $2$, Degree $2$"
+      },
+      {
+        "id": "B",
+        "text": "Order $2$, Degree $3$"
+      },
+      {
+        "id": "C",
+        "text": "Order $3$, Degree $2$"
+      },
+      {
+        "id": "D",
+        "text": "Order $2$, Degree not defined"
+      }
+    ],
+    "answer": "A",
+    "solution": "The highest-order differential coefficient is $\\frac{d^2s}{dt^2}$, so the order is $2$. Since the equation is already a polynomial in $\\frac{d^2s}{dt^2}$ and $\\frac{ds}{dt}$, the degree is the highest exponent of the highest-order derivative $\\frac{d^2s}{dt^2}$, which is $2$."
+  },
+  {
+    "id": "ord-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For the differential equation $\\frac{d^2y}{dx^2} = \\sin\\left(\\frac{dy}{dx}\\right)$, which statement is true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Order is $2$ and degree is $1$"
+      },
+      {
+        "id": "B",
+        "text": "Order is $1$ and degree is not defined"
+      },
+      {
+        "id": "C",
+        "text": "Order is $2$ and degree is not defined"
+      },
+      {
+        "id": "D",
+        "text": "Order is not defined and degree is $1$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The highest-order derivative is $\\frac{d^2y}{dx^2}$, so the order is $2$. Because $\\frac{dy}{dx}$ appears inside the $\\sin$ function, the equation cannot be written as a finite polynomial in all differential coefficients, so the degree is not defined."
+  },
+  {
+    "id": "ord-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Find the order and degree of $\\left[1 + \\left(\\frac{dy}{dx}\\right)^2\\right]^{3/2} = k\\frac{d^2y}{dx^2}$ ($k \\neq 0$).",
+    "options": [
+      {
+        "id": "A",
+        "text": "Order $2$, Degree $1$"
+      },
+      {
+        "id": "B",
+        "text": "Order $2$, Degree $2$"
+      },
+      {
+        "id": "C",
+        "text": "Order $2$, Degree $3$"
+      },
+      {
+        "id": "D",
+        "text": "Order $1$, Degree $6$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Squaring both sides to remove the fractional exponent $\\frac{3}{2}$ gives $\\left[1 + \\left(\\frac{dy}{dx}\\right)^2\\right]^3 = k^2\\left(\\frac{d^2y}{dx^2}\\right)^2$. The highest-order derivative is $\\frac{d^2y}{dx^2}$, and its exponent is $2$. Hence, order $= 2$ and degree $= 2$."
+  },
+  {
+    "id": "ord-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What are the order and degree of the differential equation $\\frac{d^3y}{dx^3} + \\sqrt{\\frac{dy}{dx} + 1} = \\cos x$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Order $3$, Degree $1$"
+      },
+      {
+        "id": "B",
+        "text": "Order $3$, Degree $2$"
+      },
+      {
+        "id": "C",
+        "text": "Order $3$, Degree not defined"
+      },
+      {
+        "id": "D",
+        "text": "Order $1$, Degree $2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "First isolate the radical: $\\sqrt{\\frac{dy}{dx} + 1} = \\cos x - \\frac{d^3y}{dx^3}$. Squaring both sides to clear the radical gives $\\frac{dy}{dx} + 1 = \\left(\\cos x - \\frac{d^3y}{dx^3}\\right)^2$. Now all derivatives have positive integer exponents, the highest-order derivative is $\\frac{d^3y}{dx^3}$, and its highest power is $2$. Thus, order $= 3$ and degree $= 2$."
+  },
+  {
+    "id": "ord-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Consider the differential equation $\\ln\\left(\\frac{d^2y}{dx^2}\\right) = x + \\frac{dy}{dx}$. What are its order and degree?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Order $2$, Degree $1$"
+      },
+      {
+        "id": "B",
+        "text": "Order $2$, Degree $2$"
+      },
+      {
+        "id": "C",
+        "text": "Order $2$, Degree not defined"
+      },
+      {
+        "id": "D",
+        "text": "Order $1$, Degree not defined"
+      }
+    ],
+    "answer": "C",
+    "solution": "The highest-order derivative is $\\frac{d^2y}{dx^2}$, so the order is $2$. If we exponentiate both sides to remove $\\ln$ from $\\frac{d^2y}{dx^2}$, we get $\\frac{d^2y}{dx^2} = e^x \\cdot e^{dy/dx}$, which still traps $\\frac{dy}{dx}$ inside an exponential function. Thus, the equation cannot be expressed as a polynomial in all differential coefficients, so the degree is not defined."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "rao-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to Raoult's law, for a binary ideal solution of volatile liquids $A$ and $B$, the total vapour pressure $P_S$ in terms of the mole fraction $\\chi_A$ of component $A$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$P_S = \\chi_A (P^0_A - P^0_B) + P^0_B$"
+      },
+      {
+        "id": "B",
+        "text": "$P_S = \\chi_A (P^0_A + P^0_B) - P^0_B$"
+      },
+      {
+        "id": "C",
+        "text": "$P_S = \\frac{P^0_A}{\\chi_A} + \\frac{P^0_B}{1 - \\chi_A}$"
+      },
+      {
+        "id": "D",
+        "text": "$P_S = \\chi_A P^0_B + (1 - \\chi_A) P^0_A$"
+      }
+    ],
+    "answer": "A",
+    "solution": "From Raoult's law, $P_S = \\chi_A P^0_A + \\chi_B P^0_B$. Substituting $\\chi_B = 1 - \\chi_A$ gives $P_S = \\chi_A P^0_A + (1 - \\chi_A) P^0_B = \\chi_A (P^0_A - P^0_B) + P^0_B$."
+  },
+  {
+    "id": "rao-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Raoult's law becomes a special case of Henry's law ($P = K_H \\chi$) when:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$K_H = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$K_H = P^0$"
+      },
+      {
+        "id": "C",
+        "text": "$K_H = 1 / P^0$"
+      },
+      {
+        "id": "D",
+        "text": "$K_H = R T$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In Henry's law, $P = K_H \\chi$, while in Raoult's law, $P = P^0 \\chi$. Both express direct proportionality between partial pressure and mole fraction; Raoult's law is the special case where $K_H = P^0$."
+  },
+  {
+    "id": "rao-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Liquids $A$ and $B$ form an ideal solution with $P^0_A = 0.2\\text{ atm}$ and $P^0_B = 0.5\\text{ atm}$. What is the mole fraction of $A$ in the vapour phase above a liquid solution containing $25\\text{ mole-percent}$ of $A$ at equilibrium?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{4}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2}{17}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{15}{17}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{5}{17}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $Y_A = \\frac{\\chi_A P^0_A}{\\chi_A P^0_A + \\chi_B P^0_B}$ with $\\chi_A = 0.25$ and $\\chi_B = 0.75$: $Y_A = \\frac{0.25 \\times 0.2}{(0.25 \\times 0.2) + (0.75 \\times 0.5)} = \\frac{0.05}{0.05 + 0.375} = \\frac{0.05}{0.425} = \\frac{2}{17}$."
+  },
+  {
+    "id": "rao-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The vapour pressure lowering caused by adding $50\\text{ g}$ of sucrose (molar mass $= 342\\text{ g/mol}$) to $500\\text{ g}$ of water at $25^\\circ\\text{C}$ (where $P^0 = 23.8\\text{ mm Hg}$) is closest to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.124\\text{ mm Hg}$"
+      },
+      {
+        "id": "B",
+        "text": "$1.24\\text{ mm Hg}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.238\\text{ mm Hg}$"
+      },
+      {
+        "id": "D",
+        "text": "$2.38\\text{ mm Hg}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Moles of sucrose $n = \\frac{50}{342} \\approx 0.146\\text{ mol}$ and moles of water $N = \\frac{500}{18} \\approx 27.78\\text{ mol}$. Using $\\Delta P = \\frac{n}{n + N} P^0 = \\frac{0.146}{0.146 + 27.78} \\times 23.8 \\approx 0.124\\text{ mm Hg}$."
+  },
+  {
+    "id": "rao-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a vapour pressure versus composition diagram for an ideal binary solution of $A$ and $B$ ($P^0_A < P^0_B$), which statement is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both $P_T$ vs. liquid mole fraction ($\\chi_B$) and $P_T$ vs. vapour mole fraction ($Y_B$) are straight lines."
+      },
+      {
+        "id": "B",
+        "text": "$P_T$ vs. $\\chi_B$ is a straight line (liquidus), while $P_T$ vs. $Y_B$ is a curve (vaporous) lying below it, with both phases coexisting between them."
+      },
+      {
+        "id": "C",
+        "text": "$P_T$ vs. $Y_B$ is a straight line lying above the $P_T$ vs. $\\chi_B$ curve."
+      },
+      {
+        "id": "D",
+        "text": "Below the vaporous curve, the system is $100\\%$ liquid."
+      }
+    ],
+    "answer": "B",
+    "solution": "$P_T = P^0_A + \\chi_B(P^0_B - P^0_A)$ is linear in $\\chi_B$ (the liquidus line), whereas $\\frac{1}{P_T} = \\frac{1}{P^0_A} + Y_B(\\frac{1}{P^0_B} - \\frac{1}{P^0_A})$ makes $P_T$ vs. $Y_B$ a downward-bowing curve (vaporous curve) below the liquidus. Above the liquidus is $100\\%$ liquid, below the vaporous is $100\\%$ vapour, and between them both phases coexist."
+  },
+  {
+    "id": "rao-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "At constant temperature, an ideal liquid solution initially contains $1\\text{ mol}$ of $A$ ($P^0_A = 0.4\\text{ bar}$) and $1\\text{ mol}$ of $B$ ($P^0_B = 1.2\\text{ bar}$). All the equilibrium vapour is collected and condensed, then heated back to the same temperature and its vapour is collected and condensed a second time ($2$ steps total). What is the mole fraction of $B$ in the second condensate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{3}{4}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{9}{10}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{10}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{9}{16}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using the multi-step condensation formula $\\frac{n_{fB}}{n_{fA}} = \\left(\\frac{n_{iB}}{n_{iA}}\\right)\\left(\\frac{P^0_B}{P^0_A}\\right)^n$ with $n = 2$ and $\\frac{n_{iB}}{n_{iA}} = 1$: $\\frac{n_{fB}}{n_{fA}} = 1 \\times \\left(\\frac{1.2}{0.4}\\right)^2 = 3^2 = 9$. Thus, the mole fraction of $B$ is $\\frac{9}{9 + 1} = \\frac{9}{10}$."
+  }
+]

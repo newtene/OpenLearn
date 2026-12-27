@@ -1,0 +1,158 @@
+[
+  {
+    "id": "vsp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to VSEPR theory (Gillespie and Nyholm, 1957), what is the correct decreasing order of electronic repulsion between electron pairs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{bp–bp} > \\text{lp–bp} > \\text{lp–lp}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{lp–lp} > \\text{lp–bp} > \\text{bp–bp}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{lp–bp} > \\text{lp–lp} > \\text{bp–bp}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{lp–lp} > \\text{bp–bp} > \\text{lp–bp}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "A lone pair is under the influence of only one nucleus and occupies more space than a bond pair. Therefore, the repulsion order is $\\text{lp–lp} > \\text{lp–bp} > \\text{bp–bp}$."
+  },
+  {
+    "id": "vsp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the hybridisation and molecular shape of $\\text{NH}_3$, and what is its $\\text{H}-\\text{N}-\\text{H}$ bond angle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$sp^2$, trigonal planar, $120^\\circ$"
+      },
+      {
+        "id": "B",
+        "text": "$sp^3$, tetrahedral, $109^\\circ 28'$"
+      },
+      {
+        "id": "C",
+        "text": "$sp^3$, trigonal pyramidal, $107^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "$sp^3$, V-shaped (bent), $104.5^\\circ$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Nitrogen in $\\text{NH}_3$ has 3 bond pairs and 1 lone pair ($\\text{S.N.} = 4$, $sp^3$ hybridisation). Due to $\\text{lp–bp}$ repulsion, the shape is trigonal pyramidal and the bond angle is compressed from $109^\\circ 28'$ to $107^\\circ$."
+  },
+  {
+    "id": "vsp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following species has $sp^3d$ hybridisation with 2 lone pairs on the central atom and a T-shaped geometry?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{SF}_4$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{ClF}_3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{XeF}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{PF}_5$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In $\\text{ClF}_3$, chlorine has 3 bond pairs and 2 lone pairs ($\\text{S.N.} = 5$, $sp^3d$). Both lone pairs occupy equatorial positions, resulting in a T-shaped geometry with bond angles $< 90^\\circ$."
+  },
+  {
+    "id": "vsp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How many bond pairs, lone pairs, and what molecular shape does $\\text{XeF}_4$ possess?",
+    "options": [
+      {
+        "id": "A",
+        "text": "4 b.p., 0 l.p., tetrahedral"
+      },
+      {
+        "id": "B",
+        "text": "4 b.p., 1 l.p., seesaw"
+      },
+      {
+        "id": "C",
+        "text": "4 b.p., 2 l.p., square planar"
+      },
+      {
+        "id": "D",
+        "text": "4 b.p., 2 l.p., pentagonal planar"
+      }
+    ],
+    "answer": "C",
+    "solution": "Xenon has 8 valence electrons; 4 form $\\sigma$-bonds with $\\text{F}$, leaving 2 lone pairs ($\\text{S.N.} = 6$, $sp^3d^2$). The two lone pairs occupy opposite axial positions, giving a square planar shape."
+  },
+  {
+    "id": "vsp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following pairs of species are BOTH planar, even though their central atoms have different hybridisations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CO}_3^{2-}$ and $\\text{XeF}_5^-$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{SF}_4$ and $\\text{XeF}_4$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{IF}_5$ and $\\text{IF}_7$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{NH}_3$ and $\\text{ClF}_3$"
+      }
+    ],
+    "answer": "A",
+    "solution": "$\\text{CO}_3^{2-}$ is $sp^2$ hybridised (3 b.p., 0 l.p.) with a trigonal planar shape, while $\\text{XeF}_5^-$ is $sp^3d^3$ hybridised (5 b.p., 2 axial l.p.) with a pentagonal planar shape. Both are planar."
+  },
+  {
+    "id": "vsp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the number of planes containing the maximum number of atoms in $\\text{SF}_6$, $\\text{CO}_3^{2-}$, and $\\text{XeO}_3\\text{F}_2$, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1, 1, 3"
+      },
+      {
+        "id": "B",
+        "text": "3, 1, 4"
+      },
+      {
+        "id": "C",
+        "text": "4, 1, 3"
+      },
+      {
+        "id": "D",
+        "text": "3, 3, 4"
+      }
+    ],
+    "answer": "B",
+    "solution": "$\\text{SF}_6$ (octahedral) has 3 mutually perpendicular planes containing 5 atoms each. $\\text{CO}_3^{2-}$ (trigonal planar) has 1 plane containing all 4 atoms. $\\text{XeO}_3\\text{F}_2$ (trigonal bipyramidal) has 1 equatorial plane ($\\text{Xe} + 3\\,\\text{O}$) and 3 axial-equatorial planes ($\\text{Xe} + 2\\,\\text{F} + 1\\,\\text{O}$), giving 4 planes."
+  }
+]

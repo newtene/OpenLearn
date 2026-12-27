@@ -1,0 +1,158 @@
+[
+  {
+    "id": "poh-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to the Principle of Homogeneity, which mathematical operations require two physical quantities to have the exact same dimensions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Multiplication and division"
+      },
+      {
+        "id": "B",
+        "text": "Addition and subtraction"
+      },
+      {
+        "id": "C",
+        "text": "Taking logarithms and exponents"
+      },
+      {
+        "id": "D",
+        "text": "All arithmetic operations without exception"
+      }
+    ],
+    "answer": "B",
+    "solution": "Two physical quantities having the same dimensions can be added or subtracted, whereas there is no such restriction in division and multiplication."
+  },
+  {
+    "id": "poh-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $F$ represents force and the term $(F - \\beta)$ appears in a valid physical equation, what are the dimensions of $(F - \\beta)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[M^0 L^0 T^0]$"
+      },
+      {
+        "id": "B",
+        "text": "$[M^1 L^1 T^{-2}]$"
+      },
+      {
+        "id": "C",
+        "text": "$[M^2 L^2 T^{-4}]$"
+      },
+      {
+        "id": "D",
+        "text": "$[M^1 L^2 T^{-2}]$"
+      }
+    ],
+    "answer": "B",
+    "solution": "A force can only be subtracted from another force, and the resulting difference $(F - \\beta)$ is also a force with dimensions $[M^1 L^1 T^{-2}]$."
+  },
+  {
+    "id": "poh-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the expression $\\sin\\left(\\frac{kx}{t}\\right)$, where $x$ is distance and $t$ is time, what is the dimensional formula of $k$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[L T^{-1}]$"
+      },
+      {
+        "id": "B",
+        "text": "$[T L^{-1}]$"
+      },
+      {
+        "id": "C",
+        "text": "$[M^0 L^0 T^0]$"
+      },
+      {
+        "id": "D",
+        "text": "$[L T]$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The argument of a trigonometric function is dimensionless, so $\\left[\\frac{kx}{t}\\right] = [M^0 L^0 T^0] = 1$. Substituting $[x] = [L]$ and $[t] = [T]$ gives $[k] = [T L^{-1}]$."
+  },
+  {
+    "id": "poh-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The time dependence of a physical quantity $P$ is given by $P = P_0 e^{-\\alpha t^2}$, where $t$ is time and $\\alpha$ is a constant. The constant $\\alpha$ will:",
+    "options": [
+      {
+        "id": "A",
+        "text": "be dimensionless"
+      },
+      {
+        "id": "B",
+        "text": "have dimensions of $T^{-2}$"
+      },
+      {
+        "id": "C",
+        "text": "have dimensions of $P$"
+      },
+      {
+        "id": "D",
+        "text": "have dimensions of $P$ multiplied by $T^{-2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In $e^x$, the exponent $x$ is dimensionless, so $[\\alpha t^2] = [M^0 L^0 T^0]$. Since $[t^2] = [T^2]$, we get $[\\alpha] = [M^0 L^0 T^{-2}]$."
+  },
+  {
+    "id": "poh-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the equation $\\frac{\\alpha}{t^2} = Fv + \\frac{\\beta}{x^2}$, where $t$ is time, $F$ is force, $v$ is velocity, and $x$ is distance, what are the dimensions of $\\alpha$ and $\\beta$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[\\alpha] = [M^1 L^2 T^{-1}]$ and $[\\beta] = [M^1 L^4 T^{-3}]$"
+      },
+      {
+        "id": "B",
+        "text": "$[\\alpha] = [M^1 L^2 T^{-3}]$ and $[\\beta] = [M^1 L^2 T^{-3}]$"
+      },
+      {
+        "id": "C",
+        "text": "$[\\alpha] = [M^1 L^4 T^{-3}]$ and $[\\beta] = [M^1 L^2 T^{-1}]$"
+      },
+      {
+        "id": "D",
+        "text": "$[\\alpha] = [M^1 L^1 T^{-1}]$ and $[\\beta] = [M^1 L^3 T^{-3}]$"
+      }
+    ],
+    "answer": "A",
+    "solution": "First, $[Fv] = [M^1 L^1 T^{-2}][L^1 T^{-1}] = [M^1 L^2 T^{-3}]$. By homogeneity, $[\\beta]/[x^2] = [M^1 L^2 T^{-3}]$, so $[\\beta] = [M^1 L^4 T^{-3}]$. Similarly, $[\\alpha]/[t^2] = [M^1 L^2 T^{-3}]$, so $[\\alpha] = [M^1 L^2 T^{-1}]$."
+  },
+  {
+    "id": "poh-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Given $\\alpha = \\frac{Fv^2}{\\beta^2}\\log_e\\left(\\frac{2\\pi\\beta}{v^2}\\right)$, where $F$ is force and $v$ is velocity, what are the dimensions of $\\alpha$ and $\\beta$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[\\beta] = [L^2 T^{-2}]$ and $[\\alpha] = [M^1 L^{-1} T^0]$"
+      },
+      {
+        "id": "B",
+        "text": "$[\\beta] = [L^1 T^{-1}]$ and $[\\alpha] = [M^1 L^1 T^{-2}]$"
+      },
+      {
+        "id": "C",
+        "text": "$[\\beta] = [L^2 T^{-2}]$ and $[\\alpha] = [M^1 L^1 T^0]$"
+      },
+      {
+        "id": "D",
+        "text": "$[\\beta] = [M^0 L^0 T^0]$ and $[\\alpha] = [M^1 L^3 T^{-4}]$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The argument of $\\log_e$ is dimensionless, so $\\frac{[2\\pi][\\beta]}{[v^2]} = 1 \\implies [\\beta] = [L^2 T^{-2}]$. Since $\\log_e(\\dots)$ is dimensionless, $[\\alpha] = \\frac{[F][v^2]}{[\\beta^2]} = \\frac{[M^1 L^1 T^{-2}][L^2 T^{-2}]}{[L^2 T^{-2}]^2} = [M^1 L^{-1} T^0]$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "gnp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the E–Z nomenclature system, what do the letters E and Z stand for?",
+    "options": [
+      {
+        "id": "A",
+        "text": "E = Entgegen (opposite), Z = Zussamen (same)"
+      },
+      {
+        "id": "B",
+        "text": "E = Entgegen (same), Z = Zussamen (opposite)"
+      },
+      {
+        "id": "C",
+        "text": "E = Equal (same), Z = Zero (opposite)"
+      },
+      {
+        "id": "D",
+        "text": "E = Equatorial (opposite), Z = Axial (same)"
+      }
+    ],
+    "answer": "A",
+    "solution": "In the E–Z system, E stands for Entgegen (meaning the high-priority groups are on opposite sides) and Z stands for Zussamen (meaning the high-priority groups are on the same side)."
+  },
+  {
+    "id": "gnp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which comparison of physical properties between cis and trans isomers is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Melting point: cis > trans; Boiling point: trans > cis"
+      },
+      {
+        "id": "B",
+        "text": "Dipole moment: cis > trans; Stability: trans > cis"
+      },
+      {
+        "id": "C",
+        "text": "Solubility in water: trans > cis; Stability: cis > trans"
+      },
+      {
+        "id": "D",
+        "text": "Boiling point: trans > cis; Melting point: trans > cis"
+      }
+    ],
+    "answer": "B",
+    "solution": "The cis isomer has a net resultant dipole moment (cis > trans), giving it a higher boiling point and water solubility, while the trans isomer is more symmetric (higher melting point) and has less van der Waals strain (higher stability: trans > cis)."
+  },
+  {
+    "id": "gnp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In syn-acetaldoxime ($\\text{CH}_3-\\text{CH}=\\text{N}-\\text{OH}$), which two groups lie on the same side of the $\\text{C}=\\text{N}$ double bond?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-\\text{CH}_3$ and $-\\text{OH}$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\text{H}$ and $-\\text{OH}$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\text{CH}_3$ and the lone pair on nitrogen"
+      },
+      {
+        "id": "D",
+        "text": "$-\\text{H}$ and $-\\text{CH}_3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In aldoximes such as acetaldoxime and benzaldoxime, the isomer is called syn when $-\\text{H}$ and $-\\text{OH}$ are on the same side of the $\\text{C}=\\text{N}$ bond, and anti when $-\\text{H}$ and $-\\text{OH}$ are on opposite sides."
+  },
+  {
+    "id": "gnp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "According to the Cahn–Ingold–Prelog (CIP) priority rules, which of the following groups has the highest priority?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-\\text{CH}_2\\text{CH}_2\\text{I}$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\text{CH}_2\\text{Cl}$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\text{CH}=\\text{CH}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\text{CH}_3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "All four groups attach via a carbon atom. Listing the atoms attached to that first carbon: $-\\text{CH}_2\\text{Cl}$ has $(\\text{Cl}, \\text{H}, \\text{H})$, $-\\text{CH}=\\text{CH}_2$ has $(\\text{C}, \\text{C}, \\text{H})$, $-\\text{CH}_2\\text{CH}_2\\text{I}$ has $(\\text{C}, \\text{H}, \\text{H})$, and $-\\text{CH}_3$ has $(\\text{H}, \\text{H}, \\text{H})$. At the first point of difference, $\\text{Cl}$ ($Z = 17$) beats $\\text{C}$ ($Z = 6$), so $-\\text{CH}_2\\text{Cl}$ has the highest priority."
+  },
+  {
+    "id": "gnp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A symmetrical polyene (showing no optical isomerism) has $n = 5$ double bonds capable of showing geometrical isomerism. How many geometrical isomers does it have?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$16$"
+      },
+      {
+        "id": "B",
+        "text": "$20$"
+      },
+      {
+        "id": "C",
+        "text": "$24$"
+      },
+      {
+        "id": "D",
+        "text": "$32$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For a symmetrical compound with odd $n$, the number of geometrical isomers is $2^{n-1} + 2^{p-1}$ with $p = \\frac{n+1}{2}$. Here $n = 5$, so $p = \\frac{5+1}{2} = 3$. Thus $\\text{GI} = 2^{5-1} + 2^{3-1} = 2^4 + 2^2 = 16 + 4 = 20$."
+  },
+  {
+    "id": "gnp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Consider an imine $\\text{C}=\\text{N}$ double bond where carbon is bonded to $-\\text{COOH}$ (top) and $-\\text{H}$ (bottom), while nitrogen is bonded to $-\\text{OH}$ (bottom) and a lone pair (top). What is its E–Z configuration?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Z, because $-\\text{COOH}$ and $-\\text{OH}$ are on opposite sides"
+      },
+      {
+        "id": "B",
+        "text": "E, because $-\\text{COOH}$ and $-\\text{OH}$ are on opposite sides"
+      },
+      {
+        "id": "C",
+        "text": "Z, because $-\\text{H}$ and the lone pair are on opposite sides"
+      },
+      {
+        "id": "D",
+        "text": "E, because the lone pair has higher priority than $-\\text{OH}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "On carbon, $-\\text{COOH}$ ($Z=6$ at C) has higher priority than $-\\text{H}$ ($Z=1$), so $-\\text{COOH}$ is HP (top). On nitrogen, $-\\text{OH}$ ($Z=8$ at O) has higher priority than the lone pair ($Z=0$), so $-\\text{OH}$ is HP (bottom). Because the two HP groups ($-\\text{COOH}$ on top and $-\\text{OH}$ on bottom) are on opposite sides, the configuration is E."
+  }
+]

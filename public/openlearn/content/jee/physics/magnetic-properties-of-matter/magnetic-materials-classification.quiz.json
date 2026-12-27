@@ -1,0 +1,158 @@
+[
+  {
+    "id": "mmc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which set of ranges correctly describes a paramagnetic material (where $\\varepsilon$ is a small positive number)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-1 \\le \\chi < 0$, $0 \\le \\mu_r < 1$, $\\mu < \\mu_0$"
+      },
+      {
+        "id": "B",
+        "text": "$0 < \\chi < \\varepsilon$, $1 < \\mu_r < 1 + \\varepsilon$, $\\mu > \\mu_0$"
+      },
+      {
+        "id": "C",
+        "text": "$\\chi \\gg 1$, $\\mu_r \\gg 1$, $\\mu \\gg \\mu_0$"
+      },
+      {
+        "id": "D",
+        "text": "$\\chi = -1$, $\\mu_r = 0$, $\\mu = 0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Paramagnetic materials have a small positive susceptibility $0 < \\chi < \\varepsilon$. Since $\\mu_r = 1 + \\chi$ and $\\mu = \\mu_0 \\mu_r$, this gives $1 < \\mu_r < 1 + \\varepsilon$ and $\\mu > \\mu_0$."
+  },
+  {
+    "id": "mmc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why does a diamagnetic substance experience a net magnetic moment opposite to an applied external magnetic field?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its permanent atomic dipoles align opposite to the field due to thermal agitation."
+      },
+      {
+        "id": "B",
+        "text": "Domains inside the material rotate away from the applied field."
+      },
+      {
+        "id": "C",
+        "text": "By Lenz's law, orbiting electrons with moments along the field slow down while those opposite speed up."
+      },
+      {
+        "id": "D",
+        "text": "Its relative permeability is greater than $1000$."
+      }
+    ],
+    "answer": "C",
+    "solution": "Diamagnetic atoms have zero net magnetic moment initially. When an external field is applied, Lenz's law induces changes in electron orbital speeds slowing down electrons whose moments align with the field and speeding up those opposite producing a net moment opposing the applied field."
+  },
+  {
+    "id": "mmc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A gas is allowed to ascend between the poles of a strong magnet and is observed to spread across (perpendicular to) the magnetic field. Which statement is also true for a substance in this same magnetic class?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its susceptibility is inversely proportional to Kelvin temperature."
+      },
+      {
+        "id": "B",
+        "text": "A freely suspended rod of this material aligns parallel to the magnetic field."
+      },
+      {
+        "id": "C",
+        "text": "Its susceptibility is independent of temperature."
+      },
+      {
+        "id": "D",
+        "text": "In a U-tube, the liquid level rises in the arm placed between magnetic poles."
+      }
+    ],
+    "answer": "C",
+    "solution": "A gas that spreads across the magnetic field is diamagnetic. For diamagnetic substances, susceptibility is independent of temperature, a suspended rod aligns perpendicular to the field, and a U-tube liquid level is depressed between magnetic poles."
+  },
+  {
+    "id": "mmc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "According to Curie's law, how does the magnetic susceptibility $\\chi$ of a paramagnetic material (below saturation) change if its temperature increases from $27^\\circ\\text{C}$ to $327^\\circ\\text{C}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It becomes half of its initial value."
+      },
+      {
+        "id": "B",
+        "text": "It doubles."
+      },
+      {
+        "id": "C",
+        "text": "It decreases by a factor of $\\frac{27}{327}$."
+      },
+      {
+        "id": "D",
+        "text": "It remains unchanged."
+      }
+    ],
+    "answer": "A",
+    "solution": "Curie's law uses absolute (Kelvin) temperature: $T_1 = 27 + 273 = 300\\text{ K}$ and $T_2 = 327 + 273 = 600\\text{ K}$. Since $\\chi = \\frac{C \\mu_0}{T} \\propto \\frac{1}{T}$, we get $\\frac{\\chi_2}{\\chi_1} = \\frac{300}{600} = \\frac{1}{2}$."
+  },
+  {
+    "id": "mmc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A ferromagnetic sample of iron ($T_c = 770^\\circ\\text{C}$) has a magnetic susceptibility of $\\chi_1$ at $870^\\circ\\text{C}$. What is its susceptibility at $1070^\\circ\\text{C}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\chi_1}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\chi_1}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$3\\chi_1$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{870}{1070}\\chi_1$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Above the Curie temperature ($T > T_c$), susceptibility is given by $\\chi = \\frac{C}{T - T_c}$. At $870^\\circ\\text{C}$, $T_1 - T_c = 870 - 770 = 100\\text{ K}$. At $1070^\\circ\\text{C}$, $T_2 - T_c = 1070 - 770 = 300\\text{ K}$. Therefore, $\\frac{\\chi_2}{\\chi_1} = \\frac{100}{300} = \\frac{1}{3}$, so $\\chi_2 = \\frac{\\chi_1}{3}$."
+  },
+  {
+    "id": "mmc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A cubic domain in ferromagnetic iron has side length $1\\ \\mu\\text{m}$, contains $8.65 \\times 10^{10}$ atoms, and each atom has a dipole moment of $9.27 \\times 10^{-24}\\text{ A m}^2$. If all atomic dipoles in this domain are perfectly aligned, what is its magnetisation $M_{\\max}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$8.0 \\times 10^{-13}\\text{ A/m}$"
+      },
+      {
+        "id": "B",
+        "text": "$8.0 \\times 10^2\\text{ A/m}$"
+      },
+      {
+        "id": "C",
+        "text": "$8.0 \\times 10^5\\text{ A/m}$"
+      },
+      {
+        "id": "D",
+        "text": "$8.0 \\times 10^8\\text{ A/m}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "First find the maximum dipole moment: $m_{\\max} = (8.65 \\times 10^{10}) \\times (9.27 \\times 10^{-24}\\text{ A m}^2) = 8.0 \\times 10^{-13}\\text{ A m}^2$. The volume of the cubic domain is $V = (10^{-6}\\text{ m})^3 = 10^{-18}\\text{ m}^3$. Thus, $M_{\\max} = \\frac{m_{\\max}}{V} = \\frac{8.0 \\times 10^{-13}}{10^{-18}} = 8.0 \\times 10^5\\text{ A/m}$."
+  }
+]

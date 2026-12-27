@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cry-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement best defines the freezing point of a pure liquid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The temperature at which the liquid and solid states have the same vapour pressure and coexist in equilibrium."
+      },
+      {
+        "id": "B",
+        "text": "The temperature at which the vapour pressure of the liquid becomes zero."
+      },
+      {
+        "id": "C",
+        "text": "The temperature at which the solute and solvent crystallize together."
+      },
+      {
+        "id": "D",
+        "text": "The temperature at which the vapour pressure of the liquid equals $1\\text{ atm}$."
+      }
+    ],
+    "answer": "A",
+    "solution": "The freezing point is the temperature at which the liquid and solid states of a substance coexist in dynamic equilibrium and have equal vapour pressures."
+  },
+  {
+    "id": "cry-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the freezing point of a $0.1\\text{ m}$ aqueous solution of a non-volatile non-electrolyte? ($K_f$ of water $= 1.86\\text{ K kg mol}^{-1}$)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.186\\,^\\circ\\text{C}$"
+      },
+      {
+        "id": "B",
+        "text": "$-0.186\\,^\\circ\\text{C}$"
+      },
+      {
+        "id": "C",
+        "text": "$-1.86\\,^\\circ\\text{C}$"
+      },
+      {
+        "id": "D",
+        "text": "$-0.0186\\,^\\circ\\text{C}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $\\Delta T_f = K_f \\times m = 1.86 \\times 0.1 = 0.186\\,^\\circ\\text{C}$. Therefore, the freezing point of the solution is $T_f = 0 - 0.186 = -0.186\\,^\\circ\\text{C}$."
+  },
+  {
+    "id": "cry-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When $2.0\\text{ g}$ of a non-electrolyte solute is dissolved in $50\\text{ g}$ of benzene ($K_f = 5.12\\text{ K kg mol}^{-1}$), the freezing point of benzene is lowered by $0.40\\text{ K}$. What is the molar mass of the solute?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$256\\text{ g mol}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$512\\text{ g mol}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$128\\text{ g mol}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$102.4\\text{ g mol}^{-1}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $M_{\\text{solute}} = \\frac{K_f \\times w_{\\text{solute}} \\times 1000}{\\Delta T_f \\times W_{\\text{solvent}}} = \\frac{5.12 \\times 2.0 \\times 1000}{0.40 \\times 50} = \\frac{10240}{20} = 512\\text{ g mol}^{-1}$."
+  },
+  {
+    "id": "cry-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A pure solvent freezes at $300\\text{ K}$ and has a latent heat of fusion $L_{\\text{fus}} = 45\\text{ cal g}^{-1}$. Taking $R = 2\\text{ cal mol}^{-1}\\text{ K}^{-1}$, what is the cryoscopic constant $K_f$ of the solvent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2.0\\text{ K kg mol}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$4.0\\text{ K kg mol}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$6.0\\text{ K kg mol}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$4.5\\text{ K kg mol}^{-1}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "From $K_f = \\frac{R (T_f^0)^2}{1000 L_{\\text{fus}}}$, we get $K_f = \\frac{2 \\times (300)^2}{1000 \\times 45} = \\frac{180000}{45000} = 4.0\\text{ K kg mol}^{-1}$."
+  },
+  {
+    "id": "cry-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A $4\\text{ m}$ aqueous urea solution is cooled to $-9.30\\,^\\circ\\text{C}$. What mass percent of the water initially present in the solution separates as ice? ($K_f$ of water $= 1.86\\text{ K kg mol}^{-1}$)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$20\\%$"
+      },
+      {
+        "id": "B",
+        "text": "$25\\%$"
+      },
+      {
+        "id": "C",
+        "text": "$50\\%$"
+      },
+      {
+        "id": "D",
+        "text": "$80\\%$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Take $1\\text{ kg}$ of initial water, which contains $4\\text{ mol}$ of urea. At $-9.30\\,^\\circ\\text{C}$, $\\Delta T_f = 9.30\\text{ K} = 1.86 \\times \\frac{4}{W_{\\text{liquid water}}}$, giving $W_{\\text{liquid water}} = \\frac{7.44}{9.30} = 0.8\\text{ kg}$. The mass of ice separated is $1 - 0.8 = 0.2\\text{ kg}$, which is $\\frac{0.2}{1} \\times 100 = 20\\%$."
+  },
+  {
+    "id": "cry-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "During the depression of freezing point of a dilute aqueous solution, which two phases are in equilibrium at the freezing point, and what happens to the freezing point of the remaining solution as pure ice continues to separate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Liquid solvent and solid solute; the freezing point increases."
+      },
+      {
+        "id": "B",
+        "text": "Liquid solvent and solid solvent; the freezing point decreases further."
+      },
+      {
+        "id": "C",
+        "text": "Liquid solute and solid solvent; the freezing point remains constant."
+      },
+      {
+        "id": "D",
+        "text": "Liquid solvent and solid solvent; the freezing point increases."
+      }
+    ],
+    "answer": "B",
+    "solution": "At the freezing point, equilibrium exists between liquid solvent and solid solvent. As pure solid solvent (ice) separates out, the solute remains in the liquid phase, increasing its molality and causing the freezing point of the remaining solution to decrease further."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "toe-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $\\alpha$ and $\\beta$ are the roots of $2x^2 - 5x + 3 = 0$, which equation has roots $-\\frac{2}{\\alpha}$ and $-\\frac{2}{\\beta}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3x^2 + 10x + 8 = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$3x^2 - 10x + 8 = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$2x^2 + 10x + 3 = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$3x^2 + 5x + 4 = 0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Set $y = -\\frac{2}{\\alpha}$, so $\\alpha = -\\frac{2}{y}$. Substituting into $2\\alpha^2 - 5\\alpha + 3 = 0$ gives $2\\left(\\frac{4}{y^2}\\right) - 5\\left(-\\frac{2}{y}\\right) + 3 = 0$. Multiplying by $y^2$ yields $3y^2 + 10y + 8 = 0$, so the required equation is $3x^2 + 10x + 8 = 0$."
+  },
+  {
+    "id": "toe-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $\\alpha$ and $\\beta$ are the roots of $x^2 - 4x + 5 = 0$, which equation has roots $\\alpha + 2$ and $\\beta + 2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x^2 - 8x + 17 = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$x^2 + 8x + 17 = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$x^2 - 4x + 17 = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$x^2 - 8x + 13 = 0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Set $y = \\alpha + 2$, so $\\alpha = y - 2$. Substituting into $\\alpha^2 - 4\\alpha + 5 = 0$ gives $(y - 2)^2 - 4(y - 2) + 5 = 0 \\implies y^2 - 4y + 4 - 4y + 8 + 5 = 0 \\implies y^2 - 8y + 17 = 0$. Replacing $y$ with $x$ gives $x^2 - 8x + 17 = 0$."
+  },
+  {
+    "id": "toe-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $\\alpha$ and $\\beta$ are the roots of $x^2 - 3x + 4 = 0$, find the equation whose roots are $\\alpha^2$ and $\\beta^2$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x^2 - x + 16 = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$x^2 + x + 16 = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$x^2 - 17x + 16 = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$x^2 - 9x + 16 = 0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Set $y = \\alpha^2$, so $\\alpha = \\sqrt{y}$. Substituting into $\\alpha^2 - 3\\alpha + 4 = 0$ gives $y - 3\\sqrt{y} + 4 = 0 \\implies 3\\sqrt{y} = y + 4$. Squaring both sides gives $9y = y^2 + 8y + 16 \\implies y^2 - y + 16 = 0$, so the equation is $x^2 - x + 16 = 0$."
+  },
+  {
+    "id": "toe-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $\\alpha$ and $\\beta$ are the roots of $2x^2 + 3x - 1 = 0$, which equation has roots $\\frac{\\alpha}{\\alpha + 1}$ and $\\frac{\\beta}{\\beta + 1}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2x^2 - 5x + 1 = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$2x^2 + 5x + 1 = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$2x^2 - 5x - 1 = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$4x^2 - 5x + 1 = 0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using the transformation $y = \\frac{\\alpha}{\\alpha + 1} \\implies \\alpha = \\frac{y}{1 - y}$ in $2\\alpha^2 + 3\\alpha - 1 = 0$, we get $2y^2 + 3y(1 - y) - (1 - y)^2 = 0$. Expanding gives $2y^2 + 3y - 3y^2 - (1 - 2y + y^2) = -2y^2 + 5y - 1 = 0$, which simplifies to $2x^2 - 5x + 1 = 0$."
+  },
+  {
+    "id": "toe-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $\\alpha, \\beta, \\gamma$ are the roots of $2x^3 - 3x^2 + 4x + 5 = 0$, find the cubic equation whose roots are $\\frac{1}{\\alpha\\beta}, \\frac{1}{\\beta\\gamma}, \\frac{1}{\\gamma\\alpha}$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$25x^3 + 15x^2 + 8x - 4 = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$25x^3 - 15x^2 + 8x - 4 = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$25x^3 + 15x^2 - 8x + 4 = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$5x^3 + 3x^2 + 4x - 2 = 0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Here $\\alpha\\beta\\gamma = -\\frac{5}{2}$. Setting $y = \\frac{1}{\\alpha\\beta} = \\frac{\\gamma}{\\alpha\\beta\\gamma} = -\\frac{2\\gamma}{5}$ gives $\\gamma = -\\frac{5y}{2}$. Substituting into $2\\gamma^3 - 3\\gamma^2 + 4\\gamma + 5 = 0$ gives $2\\left(-\\frac{125y^3}{8}\\right) - 3\\left(\\frac{25y^2}{4}\\right) + 4\\left(-\\frac{5y}{2}\\right) + 5 = 0$. Multiplying by $-\\frac{4}{5}$ gives $25x^3 + 15x^2 + 8x - 4 = 0$."
+  },
+  {
+    "id": "toe-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $\\alpha, \\beta, \\gamma$ are the roots of $x^3 + 5x - 2 = 0$, find the cubic equation whose roots are $\\alpha + \\beta, \\beta + \\gamma, \\gamma + \\alpha$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x^3 + 5x + 2 = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$x^3 - 5x + 2 = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$x^3 + 5x - 2 = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$x^3 - 5x - 2 = 0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "From $x^3 + 5x - 2 = 0$, the sum of roots is $\\alpha + \\beta + \\gamma = 0$, so $\\alpha + \\beta = -\\gamma$. Setting $y = -\\gamma$ gives $\\gamma = -y$. Substituting into $\\gamma^3 + 5\\gamma - 2 = 0$ yields $(-y)^3 + 5(-y) - 2 = 0 \\implies y^3 + 5y + 2 = 0$, so the required equation is $x^3 + 5x + 2 = 0$."
+  }
+]

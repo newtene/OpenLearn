@@ -1,0 +1,158 @@
+[
+  {
+    "id": "alph-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $a$ moles of a reactant are taken initially and $x$ moles dissociate at equilibrium, what is the degree of dissociation $\\alpha$ in percentage?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\alpha = \\frac{x}{a} \\times 100$"
+      },
+      {
+        "id": "B",
+        "text": "$\\alpha = \\frac{a}{x} \\times 100$"
+      },
+      {
+        "id": "C",
+        "text": "$\\alpha = \\frac{a - x}{a} \\times 100$"
+      },
+      {
+        "id": "D",
+        "text": "$\\alpha = \\frac{x}{a - x} \\times 100$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Degree of dissociation in percentage is defined as $\\alpha = \\frac{x}{a} \\times 100$, where $x$ is the number of moles dissociated and $a$ is the initial number of moles."
+  },
+  {
+    "id": "alph-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "How are theoretical vapour density ($D_T$) and observed vapour density ($D_O$) related to theoretical molar mass ($M_T$) and observed molar mass ($M_O$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$D_T = 2M_T$ and $D_O = 2M_O$"
+      },
+      {
+        "id": "B",
+        "text": "$D_T = \\frac{M_T}{2}$ and $D_O = \\frac{M_O}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$D_T = \\frac{M_O}{2}$ and $D_O = \\frac{M_T}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$D_T = M_T$ and $D_O = M_O$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Vapour density is half of molar mass, so $D_T = \\frac{M_T}{2}$ and $D_O = \\frac{M_O}{2}$."
+  },
+  {
+    "id": "alph-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For the dissociation equilibrium $A(g) \\rightleftharpoons nB(g)$, which expression correctly gives the fractional degree of dissociation $\\alpha$ in terms of vapour density?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\alpha = \\frac{D_T - D_O}{D_T(n - 1)}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\alpha = \\frac{D_O - D_T}{D_O(n - 1)}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\alpha = \\frac{D_T - D_O}{D_O(n - 1)}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\alpha = \\frac{D_T - D_O}{D_O\\left(\\frac{1}{n} - 1\\right)}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For $A(g) \\rightleftharpoons nB(g)$, total equilibrium moles per initial mole are $1 + (n - 1)\\alpha$. Conservation of mass gives $D_T = D_O[1 + (n - 1)\\alpha]$, which rearranges to $\\alpha = \\frac{D_T - D_O}{D_O(n - 1)}$."
+  },
+  {
+    "id": "alph-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For the association reaction $nA(g) \\rightleftharpoons A_n(g)$, which formula gives the fractional degree of association $\\alpha$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\alpha = \\frac{M_T - M_O}{M_O(n - 1)}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\alpha = \\frac{M_T - M_O}{M_O\\left(\\frac{1}{n} - 1\\right)}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\alpha = \\frac{M_O - M_T}{M_T\\left(\\frac{1}{n} - 1\\right)}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\alpha = \\frac{M_T - M_O}{M_T(n - 1)}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $nA(g) \\rightleftharpoons A_n(g)$, total equilibrium moles per initial mole are $1 + \\left(\\frac{1}{n} - 1\\right)\\alpha$. Mass conservation gives $\\alpha = \\frac{M_T - M_O}{M_O\\left(\\frac{1}{n} - 1\\right)}$."
+  },
+  {
+    "id": "alph-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "At total pressures $P_1\\text{ atm}$ and $P_2\\text{ atm}$ at the same temperature, $N_2O_4(g)$ is dissociated to an extent of $33.33\\%$ and $50.00\\%$, respectively. What is the ratio $P_1 : P_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3 : 8$"
+      },
+      {
+        "id": "B",
+        "text": "$2 : 1$"
+      },
+      {
+        "id": "C",
+        "text": "$8 : 3$"
+      },
+      {
+        "id": "D",
+        "text": "$1 : 2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "At constant temperature, $K_p = \\frac{4\\alpha^2 P}{1 - \\alpha^2}$ is constant. With $\\alpha_1 = \\frac{1}{3}$ and $\\alpha_2 = \\frac{1}{2}$, we get $\\frac{4(1/9)P_1}{1 - 1/9} = \\frac{4(1/4)P_2}{1 - 1/4}$, which simplifies to $\\frac{P_1}{2} = \\frac{4P_2}{3}$, so $\\frac{P_1}{P_2} = \\frac{8}{3}$."
+  },
+  {
+    "id": "alph-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "At $0^\\circ\\text{C}$ and $1\\text{ atm}$, $1\\text{ L}$ of $N_2O_4(g)$ decomposes according to $N_2O_4(g) \\rightleftharpoons 2NO_2(g)$. To what extent has the decomposition proceeded when the original volume is $25\\%$ less than the existing volume?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.67$"
+      },
+      {
+        "id": "B",
+        "text": "$0.33$"
+      },
+      {
+        "id": "C",
+        "text": "$0.25$"
+      },
+      {
+        "id": "D",
+        "text": "$0.75$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Let initial moles be $a$ and equilibrium moles be $(a - x) + 2x = a + x$. At constant $T$ and $P$, $V \\propto n$, so $(a + x) \\times \\frac{75}{100} = a$. Solving gives $\\frac{x}{a} = \\frac{1}{3} \\approx 0.33$."
+  }
+]

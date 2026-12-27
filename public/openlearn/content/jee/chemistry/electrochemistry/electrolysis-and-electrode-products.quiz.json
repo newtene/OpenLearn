@@ -1,0 +1,158 @@
+[
+  {
+    "id": "elx-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In an electrolytic cell, which statement correctly describes the electrode polarity and the reaction occurring at each electrode?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cathode is negative and reduction occurs there; anode is positive and oxidation occurs there."
+      },
+      {
+        "id": "B",
+        "text": "Cathode is positive and reduction occurs there; anode is negative and oxidation occurs there."
+      },
+      {
+        "id": "C",
+        "text": "Cathode is negative and oxidation occurs there; anode is positive and reduction occurs there."
+      },
+      {
+        "id": "D",
+        "text": "Cathode is positive and oxidation occurs there; anode is negative and reduction occurs there."
+      }
+    ],
+    "answer": "A",
+    "solution": "When an electric potential is applied to an electrolytic cell, positively charged cations move toward the negative cathode and gain electrons (reduction), while negatively charged anions move toward the positive anode and lose electrons (oxidation)."
+  },
+  {
+    "id": "elx-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the products obtained at the anode and cathode, respectively, during the electrolysis of fused (molten) $\\text{NaCl}$ using inert electrodes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{O}_2$ at anode and $\\text{Na}$ at cathode"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Cl}_2$ at anode and $\\text{H}_2$ at cathode"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Cl}_2$ at anode and $\\text{Na}$ at cathode"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Na}$ at anode and $\\text{Cl}_2$ at cathode"
+      }
+    ],
+    "answer": "C",
+    "solution": "In molten $\\text{NaCl}$, no water is present. At the cathode, $\\text{Na}^+ + e^- \\rightarrow \\text{Na}(s)$, and at the anode, $\\text{Cl}^- \\rightarrow \\frac{1}{2}\\text{Cl}_2(g) + e^-$."
+  },
+  {
+    "id": "elx-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "During the electrolysis of aqueous $\\text{CuSO}_4$ using platinum electrodes versus copper electrodes, what is the difference in the products?",
+    "options": [
+      {
+        "id": "A",
+        "text": "With $\\text{Pt}$ electrodes, $\\text{H}_2$ forms at the cathode and $\\text{O}_2$ at the anode; with $\\text{Cu}$ electrodes, $\\text{Cu}$ deposits at both electrodes."
+      },
+      {
+        "id": "B",
+        "text": "With $\\text{Pt}$ electrodes, $\\text{Cu}$ deposits at the cathode and $\\text{O}_2$ evolves at the anode; with $\\text{Cu}$ electrodes, $\\text{Cu}$ dissolves at the anode and deposits at the cathode."
+      },
+      {
+        "id": "C",
+        "text": "With $\\text{Pt}$ electrodes, $\\text{Cu}$ deposits at the cathode and $\\text{S}_2\\text{O}_8^{2-}$ forms at the anode; with $\\text{Cu}$ electrodes, $\\text{O}_2$ evolves at the anode."
+      },
+      {
+        "id": "D",
+        "text": "Both setups produce $\\text{Cu}$ at the cathode and $\\text{O}_2$ at the anode, but at different rates."
+      }
+    ],
+    "answer": "B",
+    "solution": "With inert $\\text{Pt}$ electrodes, $\\text{Cu}^{2+}$ ($E^\\circ = +0.34\\text{ V}$) reduces at the cathode and $\\text{H}_2\\text{O}$ ($E^\\circ_{\\text{ox}} = -1.23\\text{ V}$) oxidises to $\\text{O}_2$ at the anode. With attackable $\\text{Cu}$ electrodes, $\\text{Cu}(s) \\rightarrow \\text{Cu}^{2+} + 2e^-$ ($E^\\circ_{\\text{ox}} = -0.34\\text{ V}$) occurs at the anode instead of water oxidation, keeping the solution density constant."
+  },
+  {
+    "id": "elx-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which set of electrolytes will all yield $\\text{O}_2$ at the anode and $\\text{H}_2$ at the cathode when electrolysed using inert $\\text{Pt}$ or graphite electrodes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dilute $\\text{NaCl}$, aqueous $\\text{NaOH}$, and dilute $\\text{H}_2\\text{SO}_4$"
+      },
+      {
+        "id": "B",
+        "text": "Concentrated aqueous $\\text{NaCl}$, dilute $\\text{HCl}$, and aqueous $\\text{NaOH}$"
+      },
+      {
+        "id": "C",
+        "text": "Fused $\\text{NaOH}$, dilute $\\text{NaCl}$, and aqueous $\\text{AgNO}_3$"
+      },
+      {
+        "id": "D",
+        "text": "Aqueous $\\text{CuSO}_4$, dilute $\\text{H}_2\\text{SO}_4$, and aqueous $\\text{CH}_3\\text{COONa}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Dilute $\\text{NaCl}$, aqueous $\\text{NaOH}$, and dilute $\\text{H}_2\\text{SO}_4$ all produce $\\text{O}_2$ at the anode and $\\text{H}_2$ at the cathode with inert electrodes. Concentrated $\\text{NaCl}$ and dilute $\\text{HCl}$ give $\\text{Cl}_2$ at the anode; fused $\\text{NaOH}$ gives $\\text{Na}$ at the cathode; $\\text{CuSO}_4$ and $\\text{AgNO}_3$ deposit $\\text{Cu}$ and $\\text{Ag}$ at the cathode; and $\\text{CH}_3\\text{COONa}$ gives $\\text{CH}_3\\text{–CH}_3 + \\text{CO}_2$ at the anode."
+  },
+  {
+    "id": "elx-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Given $E^\\circ(\\text{Pb}^{2+}/\\text{Pb}) = -0.126\\text{ V}$ and $E^\\circ_{\\text{ox}}(\\text{Br}^-/\\text{Br}_2) = -1.08\\text{ V}$, what minimum external potential $E_{\\text{ext}}$ is needed to electrolyse aqueous $\\text{PbBr}_2$ using inert electrodes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$E_{\\text{ext}} > 0.954\\text{ V}$"
+      },
+      {
+        "id": "B",
+        "text": "$E_{\\text{ext}} > 1.080\\text{ V}$"
+      },
+      {
+        "id": "C",
+        "text": "$E_{\\text{ext}} > 1.206\\text{ V}$"
+      },
+      {
+        "id": "D",
+        "text": "$E_{\\text{ext}} > 2.412\\text{ V}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For the electrolytic cell, $E^\\circ_{\\text{cell}} = E^\\circ_{\\text{red}}(\\text{cathode}) + E^\\circ_{\\text{ox}}(\\text{anode}) = -0.126\\text{ V} + (-1.08\\text{ V}) = -1.206\\text{ V}$. Therefore, the applied external voltage must exceed $1.206\\text{ V}$ ($E_{\\text{ext}} > 1.206\\text{ V}$)."
+  },
+  {
+    "id": "elx-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why does concentrated aqueous $\\text{NaCl}$ evolve $\\text{Cl}_2$ at the anode instead of $\\text{O}_2$, even though $E^\\circ_{\\text{ox}}(\\text{H}_2\\text{O}/\\text{O}_2) = -1.23\\text{ V}$ is higher than $E^\\circ_{\\text{ox}}(\\text{Cl}^-/\\text{Cl}_2) = -1.30\\text{ V}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Na}^+$ ions raise the reduction potential of $\\text{Cl}^-$ above $+1.23\\text{ V}$."
+      },
+      {
+        "id": "B",
+        "text": "Water oxidation has a high activation energy barrier, so its overvoltage makes $\\text{Cl}^-$ oxidation kinetically faster."
+      },
+      {
+        "id": "C",
+        "text": "Graphite and platinum anodes react chemically with $\\text{H}_2\\text{O}$ to block $\\text{O}_2$ formation."
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Cl}_2$ has a lower standard reduction potential than $\\text{O}_2$."
+      }
+    ],
+    "answer": "B",
+    "solution": "Standard electrode potentials are thermodynamic quantities and ignore reaction kinetics. Because $\\text{O}_2$ evolution from water has a large activation energy barrier, an additional potential (overvoltage/overpotential) is needed to drive it at an appreciable rate, making $\\text{Cl}^-$ oxidation to $\\text{Cl}_2$ faster and feasible at the anode."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "kirc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Kirchhoff's First Law (Junction Rule) and Second Law (Loop Rule) are based, respectively, on the conservation of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Energy and charge"
+      },
+      {
+        "id": "B",
+        "text": "Charge and energy"
+      },
+      {
+        "id": "C",
+        "text": "Momentum and charge"
+      },
+      {
+        "id": "D",
+        "text": "Charge and momentum"
+      }
+    ],
+    "answer": "B",
+    "solution": "Kirchhoff's First Law ($\\sum i = 0$) states that current entering a junction equals current leaving it, which is based on the conservation of charge. Kirchhoff's Second Law ($\\sum IR + \\sum E = 0$) is based on the conservation of energy."
+  },
+  {
+    "id": "kirc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "At a circuit junction, currents $i_1 = 3\\text{ A}$ and $i_5 = 5\\text{ A}$ enter the junction, while $i_2 = 2\\text{ A}$ and $i_3 = 3.5\\text{ A}$ leave the junction. What is the magnitude of the remaining leaving current $i_4$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.5\\text{ A}$"
+      },
+      {
+        "id": "B",
+        "text": "$2.5\\text{ A}$"
+      },
+      {
+        "id": "C",
+        "text": "$3.5\\text{ A}$"
+      },
+      {
+        "id": "D",
+        "text": "$8.0\\text{ A}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By KCL, $i_1 + i_5 = i_2 + i_3 + i_4$. Substituting the values gives $3 + 5 = 2 + 3.5 + i_4 \\implies 8 = 5.5 + i_4 \\implies i_4 = 2.5\\text{ A}$."
+  },
+  {
+    "id": "kirc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the 3-branch nodal circuit where junction $E$ (potential $x$) connects to $+10\\text{ V}$ via $1\\,\\Omega$, $+30\\text{ V}$ via $2\\,\\Omega$, and $-14\\text{ V}$ via $2\\,\\Omega$, what is the potential $x$ at junction $E$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6\\text{ V}$"
+      },
+      {
+        "id": "B",
+        "text": "$9\\text{ V}$"
+      },
+      {
+        "id": "C",
+        "text": "$12\\text{ V}$"
+      },
+      {
+        "id": "D",
+        "text": "$18\\text{ V}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Applying KCL at junction $E$: $$\\frac{x - 10}{1} + \\frac{x - 30}{2} + \\frac{x + 14}{2} = 0$$ Multiplying by $2$ gives $2x - 20 + x - 30 + x + 14 = 0 \\implies 4x = 36 \\implies x = 9\\text{ V}$."
+  },
+  {
+    "id": "kirc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Using Kirchhoff's Voltage Law, what is the sign convention for a cell of e.m.f. $E$ and a resistor $R$ carrying current $I$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$+E$ when moving from negative to positive terminal inside the cell; $-IR$ when moving in the direction of current"
+      },
+      {
+        "id": "B",
+        "text": "$-E$ when moving from negative to positive terminal inside the cell; $+IR$ when moving in the direction of current"
+      },
+      {
+        "id": "C",
+        "text": "$+E$ when moving from positive to negative terminal inside the cell; $-IR$ when moving in the direction of current"
+      },
+      {
+        "id": "D",
+        "text": "$+E$ when moving from negative to positive terminal inside the cell; $+IR$ when moving in the direction of current"
+      }
+    ],
+    "answer": "A",
+    "solution": "While moving from the negative to positive terminal inside a cell, e.m.f. is taken as positive ($+E$). While moving in the direction of current across a resistor, the potential drop is taken as negative ($-IR$)."
+  },
+  {
+    "id": "kirc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a single closed loop, the upper path from $P$ to $Q$ has a $1\\,\\Omega$ resistor, an $8\\text{ V}$ cell (rising from $P$ to $Q$), a $12\\text{ V}$ cell (opposing, dropping from $P$ to $Q$), and a $2\\,\\Omega$ resistor. The lower path from $Q$ to $P$ has a $9\\,\\Omega$ resistor. What is the potential difference $V_P - V_Q$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1\\text{ V}$"
+      },
+      {
+        "id": "B",
+        "text": "$3\\text{ V}$"
+      },
+      {
+        "id": "C",
+        "text": "$4\\text{ V}$"
+      },
+      {
+        "id": "D",
+        "text": "$9\\text{ V}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Applying KVL clockwise starting from $P$ (with anticlockwise current $I$): $I + 8 - 12 + 2I + 9I = 0 \\implies 12I = 4 \\implies I = \\frac{1}{3}\\text{ A}$. Then $V_P + I + 8 - 12 + 2I = V_Q \\implies V_P - V_Q = 4 - 3(\\frac{1}{3}) = 3\\text{ V}$."
+  },
+  {
+    "id": "kirc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Four branches meet at junction $A$ (potential $x$), giving the KCL equation $\\frac{x - 20 - 10}{1} + \\frac{x - 15 - 20}{2} + \\frac{x + 45}{2} + \\frac{x + 30}{1} = 0$. What is the potential at point $A$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-\\frac{5}{3}\\text{ V}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{5}{3}\\text{ V}$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\frac{10}{3}\\text{ V}$"
+      },
+      {
+        "id": "D",
+        "text": "$-5\\text{ V}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Combining over a denominator of $2$: $$\\frac{2x - 60 + x - 35 + x + 45 + 2x + 60}{2} = 0$$ This simplifies to $6x + 10 = 0 \\implies x = -\\frac{5}{3}\\text{ V}$."
+  }
+]

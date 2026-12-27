@@ -1,0 +1,158 @@
+[
+  {
+    "id": "chk-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A choke coil is constructed as a copper coil wound over which type of core?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Solid steel core"
+      },
+      {
+        "id": "B",
+        "text": "Soft iron laminated core"
+      },
+      {
+        "id": "C",
+        "text": "Air core with high-resistance wire"
+      },
+      {
+        "id": "D",
+        "text": "Solid copper core"
+      }
+    ],
+    "answer": "B",
+    "solution": "A choke coil is a copper coil wound over a **soft iron laminated core**. Soft iron minimizes hysteresis loss and increases inductance, while laminating the core reduces eddy current losses."
+  },
+  {
+    "id": "chk-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Although a capacitor can also reduce AC current without power dissipation, why is a choke coil preferred in practice?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A capacitor cannot carry alternating current"
+      },
+      {
+        "id": "B",
+        "text": "A choke coil works equally well for steady DC circuits"
+      },
+      {
+        "id": "C",
+        "text": "The cost of a capacitor is much higher than that of an inductance of the same reactance"
+      },
+      {
+        "id": "D",
+        "text": "A capacitor has a power factor of 1"
+      }
+    ],
+    "answer": "C",
+    "solution": "Like a choke coil, an ideal capacitor consumes zero average power in an AC circuit. However, the cost of a capacitor is much more than the cost of an inductance (choke coil) of the same reactance, which is why a choke coil is used."
+  },
+  {
+    "id": "chk-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A choke coil and a resistor are connected in series to an AC source of $130\\text{ V}$. If the potential difference across the resistor is $50\\text{ V}$, what is the potential difference across the choke coil (assuming negligible coil resistance)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$80\\text{ V}$"
+      },
+      {
+        "id": "B",
+        "text": "$120\\text{ V}$"
+      },
+      {
+        "id": "C",
+        "text": "$130\\text{ V}$"
+      },
+      {
+        "id": "D",
+        "text": "$180\\text{ V}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In a series $L\\text{-}R$ circuit, $V_R$ and $V_L$ are $90^\\circ$ out of phase, so $V = \\sqrt{V_R^2 + V_L^2}$. Solving for $V_L$ gives $$V_L = \\sqrt{V^2 - V_R^2} = \\sqrt{130^2 - 50^2} = \\sqrt{16900 - 2500} = \\sqrt{14400} = 120\\text{ V}$$"
+  },
+  {
+    "id": "chk-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For a choke coil of small resistance $r$ and large inductance $L$ ($r \\ll \\omega L$) carrying an alternating current of angular frequency $\\omega$, which expression best approximates its power factor $\\cos\\phi$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\omega L}{r}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{r}{\\omega L}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{r}{r + \\omega L}$"
+      },
+      {
+        "id": "D",
+        "text": "$1$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The power factor of the choke coil is $$\\cos\\phi = \\frac{r}{Z} = \\frac{r}{\\sqrt{r^2 + \\omega^2 L^2}}$$ Since $r \\ll \\omega L$, $\\sqrt{r^2 + \\omega^2 L^2} \\approx \\omega L$, so $\\cos\\phi \\approx \\frac{r}{\\omega L} \\to 0$."
+  },
+  {
+    "id": "chk-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A lamp rated at $(60\\text{ V}, 10\\text{ W})$ is to be operated from a $(100\\text{ V}, 50\\text{ Hz})$ AC source. What series inductance $L$ is required to run the lamp at its rated current?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.02\\text{ H}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.76\\text{ H}$"
+      },
+      {
+        "id": "C",
+        "text": "$1.5\\text{ H}$"
+      },
+      {
+        "id": "D",
+        "text": "$2.4\\text{ H}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The rated current of the lamp is $I = \\frac{10}{60} = \\frac{1}{6}\\text{ A}$. Using $V_{\\text{lamp}}^2 + V_L^2 = V^2$, we get $60^2 + V_L^2 = 100^2 \\implies V_L = 80\\text{ V}$. Then $X_L = \\frac{V_L}{I} = 80 \\times 6 = 480\\ \\Omega$. Since $X_L = 2\\pi f L$ with $f = 50\\text{ Hz}$, $$L = \\frac{480}{2\\pi \\times 50} \\approx 1.5\\text{ H}$$"
+  },
+  {
+    "id": "chk-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A choke coil of resistance $R$ and inductance $L$ is connected in series with a capacitor $C$ across an AC source. At the resonant angular frequency $\\omega_0 = \\frac{1}{\\sqrt{LC}}$, what happens to the phase difference $\\phi$ between voltage $V$ and current $I$ if $R$ is reduced to zero?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It changes from $0$ to $+\\frac{\\pi}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "It changes from $0$ to $-\\frac{\\pi}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "It remains $0$ (independent of $R$)"
+      },
+      {
+        "id": "D",
+        "text": "It becomes $\\frac{\\pi}{4}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "At resonance ($\\omega_0 = \\frac{1}{\\sqrt{LC}}$), $X_L = X_C$, so the reactive part of the impedance vanishes and $Z = R$. Thus $\\cos\\phi = \\frac{R}{Z} = \\frac{R}{R} = 1$, giving $\\phi = 0$. Even if $R = 0$, the reactances still cancel completely at $\\omega_0$, so the phase difference is always zero."
+  }
+]

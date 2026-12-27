@@ -1,0 +1,158 @@
+[
+  {
+    "id": "rpm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which refining method is used for metals having low boiling points such as zinc, cadmium, and mercury?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Distillation"
+      },
+      {
+        "id": "B",
+        "text": "Liquation"
+      },
+      {
+        "id": "C",
+        "text": "Zone refining"
+      },
+      {
+        "id": "D",
+        "text": "Cupellation"
+      }
+    ],
+    "answer": "A",
+    "solution": "Distillation is used for metals with low boiling points such as $\\text{Zn}$, $\\text{Cd}$, and $\\text{Hg}$, where the metal vaporizes and is condensed away from higher-boiling impurities."
+  },
+  {
+    "id": "rpm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Zone refining (fractional crystallisation) is based on the principle that impurities are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "More volatile than the pure metal"
+      },
+      {
+        "id": "B",
+        "text": "More soluble in the melt than in the solid state of the metal"
+      },
+      {
+        "id": "C",
+        "text": "More easily oxidized than the pure metal"
+      },
+      {
+        "id": "D",
+        "text": "More soluble in the solid state than in the melt"
+      }
+    ],
+    "answer": "B",
+    "solution": "Zone refining relies on impurities being more soluble in the molten zone than in the solid metal. As the induction-coil heater moves forward, pure metal crystallizes behind it and impurities concentrate in the moving melt."
+  },
+  {
+    "id": "rpm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In Mond's process for refining nickel, at what temperature range does $\\text{Ni(CO)}_4$ decompose to yield pure nickel?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$330\\text{--}350\\text{ K}$"
+      },
+      {
+        "id": "B",
+        "text": "$450\\text{--}470\\text{ K}$"
+      },
+      {
+        "id": "C",
+        "text": "$523\\text{ K}$"
+      },
+      {
+        "id": "D",
+        "text": "$1700\\text{--}1800\\text{ K}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In Mond's process, nickel reacts with $\\text{CO}$ at $330\\text{--}350\\text{ K}$ to form volatile $\\text{Ni(CO)}_4$, which is then decomposed at $450\\text{--}470\\text{ K}$ to give pure $\\text{Ni}$ and $\\text{CO}$."
+  },
+  {
+    "id": "rpm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "During the poling of impure copper in a $\\text{SiO}_2$-lined reverberatory furnace, what is the role of methane ($\\text{CH}_4$) liberated from green wood poles?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It oxidizes $\\text{Fe}$ to $\\text{FeO}$ to form $\\text{FeSiO}_3$ slag"
+      },
+      {
+        "id": "B",
+        "text": "It volatilizes $\\text{S}$, $\\text{Sb}$, and $\\text{As}$ as hydrides"
+      },
+      {
+        "id": "C",
+        "text": "It reduces $\\text{CuO}$ back to $99.5\\%$ pure tough pitch copper"
+      },
+      {
+        "id": "D",
+        "text": "It reacts with $\\text{SiO}_2$ to form a protective scum"
+      }
+    ],
+    "answer": "C",
+    "solution": "Green wood poles liberate hydrocarbon gases that convert into $\\text{CH}_4$, which reduces $\\text{CuO}$ back to metallic copper ($4\\text{CuO} + \\text{CH}_4 \\rightarrow 4\\text{Cu} + \\text{CO}_2 + 2\\text{H}_2\\text{O}$), giving $99.5\\%$ pure tough pitch copper."
+  },
+  {
+    "id": "rpm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following correctly pairs the furnace lining and slag reaction in the basic oxygen process for converting pig iron into steel?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{SiO}_2$ lining; $6\\text{SiO}_2 + \\text{P}_4\\text{O}_{10} \\rightarrow 2\\text{Si}_3(\\text{PO}_4)_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CaO}$ lining; $6\\text{CaO} + \\text{P}_4\\text{O}_{10} \\rightarrow 2\\text{Ca}_3(\\text{PO}_4)_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CaO}$ lining; $\\text{CaO} + \\text{MnO} \\rightarrow \\text{CaMnO}_2$"
+      },
+      {
+        "id": "D",
+        "text": "Bone-ash cupel; $2\\text{Pb} + \\text{O}_2 \\rightarrow 2\\text{PbO}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the basic oxygen process, molten pig iron is blown with pure $\\text{O}_2$ for about $20\\text{ min}$ in a $\\text{CaO}$-lined furnace. Phosphorus is oxidized to acidic $\\text{P}_4\\text{O}_{10}$, which reacts with basic $\\text{CaO}$ via $6\\text{CaO} + \\text{P}_4\\text{O}_{10} \\rightarrow 2\\text{Ca}_3(\\text{PO}_4)_2$."
+  },
+  {
+    "id": "rpm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A crude metal sample of titanium contains oxygen and nitrogen impurities, while a separate sample of $\\text{TiCl}_4$ is to be reduced to titanium using sodium. Which pair of processes correctly matches these two operations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Van Arkel method ($523\\text{ K}$ / $1700\\text{ K}$ with $\\text{I}_2$) and IMI method"
+      },
+      {
+        "id": "B",
+        "text": "Mond's process ($330\\text{--}350\\text{ K}$ with $\\text{CO}$) and Kroll-Collen process"
+      },
+      {
+        "id": "C",
+        "text": "Van Arkel method ($523\\text{ K}$ / $1700\\text{ K}$ with $\\text{I}_2$) and Kroll-Collen process"
+      },
+      {
+        "id": "D",
+        "text": "Cupellation and amalgamation process"
+      }
+    ],
+    "answer": "A",
+    "solution": "The Van Arkel method removes $\\text{O}$ and $\\text{N}$ impurities from $\\text{Ti}$ using $\\text{I}_2$ at $523\\text{ K}$ followed by decomposition of $\\text{TiI}_4$ at $1700\\text{ K}$. Reduction of $\\text{TiCl}_4$ with sodium ($\\text{TiCl}_4 + 4\\text{Na} \\rightarrow 4\\text{NaCl} + \\text{Ti}$) is the IMI method (whereas Kroll-Collen uses $\\text{Mg}$)."
+  }
+]

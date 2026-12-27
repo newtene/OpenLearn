@@ -1,0 +1,158 @@
+[
+  {
+    "id": "liq-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When a liquid in a glass flask is heated from below, the liquid level initially falls from $P$ to $Q$ before rising to $R$. What causes the initial drop $PQ$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The liquid initially contracts upon heating"
+      },
+      {
+        "id": "B",
+        "text": "The vessel absorbs heat first and expands before the liquid expands significantly"
+      },
+      {
+        "id": "C",
+        "text": "Evaporation reduces the liquid volume"
+      },
+      {
+        "id": "D",
+        "text": "Atmospheric pressure pushes the liquid down"
+      }
+    ],
+    "answer": "B",
+    "solution": "Heat reaches the solid vessel first, so the flask expands and increases its capacity before the liquid absorbs enough heat to expand appreciably, causing the level to drop initially from $P$ to $Q$."
+  },
+  {
+    "id": "liq-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "At what temperature does pure water reach its maximum density, and what is the sign of its coefficient of volume expansion $\\gamma$ between $0\\,^\\circ\\text{C}$ and $4\\,^\\circ\\text{C}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0\\,^\\circ\\text{C}$, positive"
+      },
+      {
+        "id": "B",
+        "text": "$4\\,^\\circ\\text{C}$, positive"
+      },
+      {
+        "id": "C",
+        "text": "$4\\,^\\circ\\text{C}$, negative"
+      },
+      {
+        "id": "D",
+        "text": "$100\\,^\\circ\\text{C}$, negative"
+      }
+    ],
+    "answer": "C",
+    "solution": "Between $0\\,^\\circ\\text{C}$ and $4\\,^\\circ\\text{C}$, water contracts when heated (its density increases), so $\\gamma$ is negative. Water reaches its maximum density (and minimum volume per unit mass) at $4\\,^\\circ\\text{C}$."
+  },
+  {
+    "id": "liq-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A cylindrical vessel of linear expansion coefficient $\\alpha$ contains a liquid of volume expansion coefficient $\\gamma_L$ up to a height $h$. When the temperature increases by $\\Delta T$, the change in height $\\Delta h$ of the liquid column is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$h(\\gamma_L - 3\\alpha)\\Delta T$"
+      },
+      {
+        "id": "B",
+        "text": "$h(\\gamma_L - 2\\alpha)\\Delta T$"
+      },
+      {
+        "id": "C",
+        "text": "$h(\\gamma_L - \\alpha)\\Delta T$"
+      },
+      {
+        "id": "D",
+        "text": "$h(\\gamma_L + 2\\alpha)\\Delta T$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $V_L = h A_{\\text{vessel}}$, taking fractional changes gives $\\frac{\\Delta V_L}{V_L} = \\frac{\\Delta h}{h} + \\frac{\\Delta A_V}{A_V}$. Substituting $\\gamma_L \\Delta T = \\frac{\\Delta h}{h} + 2\\alpha \\Delta T$ yields $\\Delta h = h(\\gamma_L - 2\\alpha)\\Delta T$."
+  },
+  {
+    "id": "liq-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A glass vessel of volume $100\\text{ cm}^3$ is completely filled with mercury ($\\gamma_L = 1.8 \\times 10^{-4}\\,^\\circ\\text{C}^{-1}$) at $25\\,^\\circ\\text{C}$. If $\\alpha_{\\text{glass}} = 1.8 \\times 10^{-6}\\,^\\circ\\text{C}^{-1}$, what volume of mercury overflows when heated to $75\\,^\\circ\\text{C}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.87\\text{ cm}^3$"
+      },
+      {
+        "id": "B",
+        "text": "$0.90\\text{ cm}^3$"
+      },
+      {
+        "id": "C",
+        "text": "$1.71\\text{ cm}^3$"
+      },
+      {
+        "id": "D",
+        "text": "$0.43\\text{ cm}^3$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Here $\\gamma_V = 3\\alpha_{\\text{glass}} = 5.4 \\times 10^{-6}\\,^\\circ\\text{C}^{-1}$ and $\\Delta T = 75 - 25 = 50\\,^\\circ\\text{C}$. Thus $\\Delta V_{\\text{overflow}} = V_0(\\gamma_L - \\gamma_V)\\Delta T = 100 \\times (1.8 \\times 10^{-4} - 5.4 \\times 10^{-6}) \\times 50 = 0.873\\text{ cm}^3 \\approx 0.87\\text{ cm}^3$."
+  },
+  {
+    "id": "liq-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A vessel of volume $V_V$ holds a liquid of volume $V_L$ such that the empty space above the liquid is $4\\text{ cm}^3$. If $\\gamma_V = 2 \\times 10^{-6}\\,^\\circ\\text{C}^{-1}$ and $\\gamma_L = 3 \\times 10^{-6}\\,^\\circ\\text{C}^{-1}$, what should $V_V$ and $V_L$ be so that the empty space remains constant at all temperatures?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$V_V = 10\\text{ cm}^3$, $V_L = 6\\text{ cm}^3$"
+      },
+      {
+        "id": "B",
+        "text": "$V_V = 12\\text{ cm}^3$, $V_L = 8\\text{ cm}^3$"
+      },
+      {
+        "id": "C",
+        "text": "$V_V = 8\\text{ cm}^3$, $V_L = 4\\text{ cm}^3$"
+      },
+      {
+        "id": "D",
+        "text": "$V_V = 16\\text{ cm}^3$, $V_L = 12\\text{ cm}^3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For constant empty space, $\\Delta V_V = \\Delta V_L \\implies V_V \\gamma_V = V_L \\gamma_L$, so $\\frac{V_V}{V_L} = \\frac{3}{2}$. Given $V_V - V_L = 4$, we get $\\frac{3}{2}V_L - V_L = 4 \\implies V_L = 8\\text{ cm}^3$ and $V_V = 12\\text{ cm}^3$."
+  },
+  {
+    "id": "liq-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A solid sphere ($\\gamma_S$) is completely submerged in a liquid ($\\gamma_L > \\gamma_S$). When the temperature of the system is increased by $\\Delta \\theta$, how do the buoyant force $F_B'$ and the apparent weight of the sphere change?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Buoyant force increases and apparent weight decreases"
+      },
+      {
+        "id": "B",
+        "text": "Buoyant force remains constant and apparent weight remains constant"
+      },
+      {
+        "id": "C",
+        "text": "Buoyant force decreases and apparent weight increases"
+      },
+      {
+        "id": "D",
+        "text": "Buoyant force decreases and apparent weight decreases"
+      }
+    ],
+    "answer": "C",
+    "solution": "For a completely submerged body, $\\frac{F_B'}{F_B} = \\frac{1 + \\gamma_S \\Delta \\theta}{1 + \\gamma_L \\Delta \\theta} \\approx 1 + (\\gamma_S - \\gamma_L)\\Delta \\theta$. Since $\\gamma_S < \\gamma_L$, $F_B' < F_B$ (buoyant force decreases), so the apparent weight $W - F_B'$ increases."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "rsn-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to the standard rules for writing a Fischer projection formula, which statement is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Groups on the vertical line point towards the observer, and groups on the horizontal line point away."
+      },
+      {
+        "id": "B",
+        "text": "Groups on the horizontal line point towards the observer, and groups on the vertical line point away."
+      },
+      {
+        "id": "C",
+        "text": "The lowest priority group must always be placed at the top of the vertical line."
+      },
+      {
+        "id": "D",
+        "text": "All four bonds at the intersection lie flat in the plane of the paper."
+      }
+    ],
+    "answer": "B",
+    "solution": "In a Fischer projection, groups on the vertical line are directed away from the observer, groups on the horizontal line are directed towards the observer, and the highest priority group lies at the top of the vertical line."
+  },
+  {
+    "id": "rsn-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement correctly describes the relationship between $R/S$ configuration and the sign of optical rotation, $(+)/(-)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "All $R$ isomers are dextrorotatory $(+)$ and all $S$ isomers are laevorotatory $(-)$."
+      },
+      {
+        "id": "B",
+        "text": "All $R$ isomers are laevorotatory $(-)$ and all $S$ isomers are dextrorotatory $(+)$."
+      },
+      {
+        "id": "C",
+        "text": "The $R/S$ designation is independent of the sign of rotation; for example, lactic acid exists as $R$-$(-)$-lactic acid and $S$-$(+)$-lactic acid."
+      },
+      {
+        "id": "D",
+        "text": "The $R/S$ designation can only be assigned after measuring the specific rotation in a polarimeter."
+      }
+    ],
+    "answer": "C",
+    "solution": "The Cahn-Ingold-Prelog $R/S$ designation depends solely on 3D arrangement and has nothing to do with the sign of optical rotation. For lactic acid, the $R$ form is laevorotatory, $R$-$(-)$-lactic acid, and its enantiomer is $S$-$(+)$-lactic acid."
+  },
+  {
+    "id": "rsn-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A sample of 2-butanol has an observed optical rotation of $+9.72^\\circ$, while pure $(+)$-2-butanol has a rotation of $+13.5^\\circ$. What is the percentage of $(+)$-2-butanol in this sample?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$72\\%$"
+      },
+      {
+        "id": "B",
+        "text": "$28\\%$"
+      },
+      {
+        "id": "C",
+        "text": "$86\\%$"
+      },
+      {
+        "id": "D",
+        "text": "$14\\%$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Optical purity is $\\frac{9.72}{13.5} \\times 100 = 72\\%$. The remaining $28\\%$ is a racemic $(\\pm)$ mixture ($14\\%$ $(+)$ and $14\\%$ $(-)$). Thus, the total $(+)$ isomer is $72\\% + 14\\% = 86\\%$."
+  },
+  {
+    "id": "rsn-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For a symmetrical molecule containing $n = 4$ asymmetric carbon atoms, what are the numbers of optically active isomers ($a$) and meso forms ($m$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$a = 8, m = 2$"
+      },
+      {
+        "id": "B",
+        "text": "$a = 6, m = 2$"
+      },
+      {
+        "id": "C",
+        "text": "$a = 8, m = 4$"
+      },
+      {
+        "id": "D",
+        "text": "$a = 4, m = 2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For a symmetrical molecule with even $n = 4$, $a = 2^{n-1} = 2^{3} = 8$ and $m = 2^{\\frac{n}{2} - 1} = 2^{2-1} = 2$."
+  },
+  {
+    "id": "rsn-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A symmetrical molecule has an odd number of asymmetric carbon atoms, $n = 3$. What is the total number of optical isomers, and how many of them are optically active?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Total $= 4$, optically active $= 4$"
+      },
+      {
+        "id": "B",
+        "text": "Total $= 4$, optically active $= 2$"
+      },
+      {
+        "id": "C",
+        "text": "Total $= 6$, optically active $= 4$"
+      },
+      {
+        "id": "D",
+        "text": "Total $= 8$, optically active $= 6$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For symmetrical molecules with odd $n = 3$, $a = 2^{n-1} - 2^{\\frac{n-1}{2}} = 2^2 - 2^1 = 2$, $m = 2^{\\frac{n-1}{2}} = 2$, and total $= 2^{n-1} = 4$."
+  },
+  {
+    "id": "rsn-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why can a racemic mixture of $(R)$- and $(S)$-butan-2-ol be separated by reacting it with pure $(R)$-2-deuteriopropanoic acid followed by fractional distillation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The reaction converts the enantiomers into a meso compound with a lower boiling point."
+      },
+      {
+        "id": "B",
+        "text": "The reaction forms a diastereomeric pair, $(SR)$ and $(RR)$, which have different boiling points and physical properties."
+      },
+      {
+        "id": "C",
+        "text": "The $(R)$-reagent destroys the $(S)$-enantiomer, leaving pure $(R)$-butan-2-ol."
+      },
+      {
+        "id": "D",
+        "text": "The reaction produces a new pair of enantiomers that rotate light in the same direction."
+      }
+    ],
+    "answer": "B",
+    "solution": "Introducing an optically active $(R)$ compound to a racemic mixture of $(R)$ and $(S)$ enantiomers produces a diastereomeric pair, $(SR)$ and $(RR)$. Because diastereomers differ in boiling point and other physical properties, they can be separated by fractional distillation."
+  }
+]

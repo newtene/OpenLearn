@@ -1,0 +1,158 @@
+[
+  {
+    "id": "div-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the remainder when $7^{15}$ is divided by $8$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$5$"
+      },
+      {
+        "id": "C",
+        "text": "$7$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Write $7^{15} = (8 - 1)^{15} = 8I + (-1)^{15} = 8I - 1 = 8(I - 1) + 7$. Since $0 \\le 7 < 8$, the remainder is $7$."
+  },
+  {
+    "id": "div-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For all $n \\in \\mathbb{N}$, the expression $3^{2n} - 1$ is always divisible by which of the following?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5$"
+      },
+      {
+        "id": "B",
+        "text": "$8$"
+      },
+      {
+        "id": "C",
+        "text": "$7$"
+      },
+      {
+        "id": "D",
+        "text": "$10$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Rewrite $3^{2n} - 1 = (3^2)^n - 1 = 9^n - 1 = (1 + 8)^n - 1 = \\left[1 + {}^nC_1(8) + {}^nC_2(8)^2 + \\dots + {}^nC_n(8)^n\\right] - 1 = 8I$, where $I$ is an integer. Thus it is always divisible by $8$."
+  },
+  {
+    "id": "div-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Find the remainder when $2^{100}$ is divided by $9$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2$"
+      },
+      {
+        "id": "B",
+        "text": "$4$"
+      },
+      {
+        "id": "C",
+        "text": "$7$"
+      },
+      {
+        "id": "D",
+        "text": "$8$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Write $2^{100} = 2 \\times (2^3)^{33} = 2(8)^{33} = 2(9 - 1)^{33} = 2(9I - 1) = 18I - 2 = 9(2I - 1) + 7$. Since $0 \\le 7 < 9$, the remainder is $7$."
+  },
+  {
+    "id": "div-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What are the last two digits of $(21)^{15}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$01$"
+      },
+      {
+        "id": "B",
+        "text": "$21$"
+      },
+      {
+        "id": "C",
+        "text": "$41$"
+      },
+      {
+        "id": "D",
+        "text": "$81$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Expand $(21)^{15} = (20 + 1)^{15}$. Every term with $(20)^k$ for $k \\ge 2$ is a multiple of $20^2 = 400$, hence a multiple of $100$. The last two terms are ${}^{15}C_{14}(20) + 1 = 15 \\times 20 + 1 = 301 = 300 + 1$. Thus $(21)^{15} = 100I + 1$, so the last two digits are $01$."
+  },
+  {
+    "id": "div-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $\\{x\\}$ denotes the fractional part of $x$, then $26\\left\\{\\frac{5^{1001}}{26}\\right\\}$ equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$5$"
+      },
+      {
+        "id": "C",
+        "text": "$21$"
+      },
+      {
+        "id": "D",
+        "text": "$25$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Write $5^{1001} = 5 \\times (5^2)^{500} = 5(26 - 1)^{500} = 5\\left[26I + (-1)^{500}\\right] = 5(26I + 1) = 26(5I) + 5$. Dividing by $26$ gives $5I + \\frac{5}{26}$, so $\\left\\{\\frac{5^{1001}}{26}\\right\\} = \\frac{5}{26}$. Multiplying by $26$ yields $5$."
+  },
+  {
+    "id": "div-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $N = (3\\sqrt{3} + 5)^{2n+1}$ where $n \\in \\mathbb{N}$. If $I$ is the integral part of $N$ and $F$ is the fractional part of $N$, then $NF$ equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2^{2n}$"
+      },
+      {
+        "id": "B",
+        "text": "$2^{2n+1}$"
+      },
+      {
+        "id": "C",
+        "text": "$2^{n+1}$"
+      },
+      {
+        "id": "D",
+        "text": "$1$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Let $F' = (3\\sqrt{3} - 5)^{2n+1}$, where $0 < F' < 1$. Subtracting gives $I + F - F' = (3\\sqrt{3} + 5)^{2n+1} - (3\\sqrt{3} - 5)^{2n+1}$, which cancels all irrational terms and leaves an even integer. Since $-1 < F - F' < 1$ and $F - F'$ is an integer, $F - F' = 0 \\implies F = F'$. Thus $NF = NF' = (3\\sqrt{3} + 5)^{2n+1}(3\\sqrt{3} - 5)^{2n+1} = (27 - 25)^{2n+1} = 2^{2n+1}$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "wat-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following are classified as the most serious water pollutants?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pathogens (disease-causing agents)"
+      },
+      {
+        "id": "B",
+        "text": "Sulphate ions at moderate concentrations"
+      },
+      {
+        "id": "C",
+        "text": "Zinc ions below $5.0\\text{ ppm}$"
+      },
+      {
+        "id": "D",
+        "text": "Fluoride ions at $1\\text{ ppm}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Pathogens, which are disease-causing agents, are the most serious water pollutants. Moderate sulphate, zinc below $5.0\\text{ ppm}$, and fluoride at $1\\text{ ppm}$ are within safe drinking water levels."
+  },
+  {
+    "id": "wat-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Excess nitrate in drinking water above $50\\text{ ppm}$ can cause which of the following conditions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Brown mottling of teeth"
+      },
+      {
+        "id": "B",
+        "text": "Methemoglobinemia ('blue baby' syndrome)"
+      },
+      {
+        "id": "C",
+        "text": "Laxative effect"
+      },
+      {
+        "id": "D",
+        "text": "Tooth decay"
+      }
+    ],
+    "answer": "B",
+    "solution": "The maximum limit of nitrate in drinking water is $50\\text{ ppm}$; excess nitrate causes methemoglobinemia ('blue baby' syndrome). Brown mottling of teeth is caused by fluoride $> 2\\text{ ppm}$, laxative effect by sulphate $> 500\\text{ ppm}$, and tooth decay by fluoride deficiency."
+  },
+  {
+    "id": "wat-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A water sample has a Biochemical Oxygen Demand (BOD) of $18\\text{ ppm}$ and a dissolved oxygen (DO) level of $5.2\\text{ ppm}$. Which statement is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The water is clean and suitable for fish growth."
+      },
+      {
+        "id": "B",
+        "text": "The water is clean, but fish growth is inhibited."
+      },
+      {
+        "id": "C",
+        "text": "The water is highly polluted and fish growth is inhibited."
+      },
+      {
+        "id": "D",
+        "text": "The water is highly polluted, but DO is sufficient for normal fish growth."
+      }
+    ],
+    "answer": "C",
+    "solution": "Clean water has $\\text{BOD} < 5\\text{ ppm}$, whereas highly polluted water has $\\text{BOD} \\ge 17\\text{ ppm}$. Since $\\text{BOD} = 18\\text{ ppm}$, the water is highly polluted. Moreover, fish growth gets inhibited when dissolved oxygen falls below $6\\text{ ppm}$, which applies here since $\\text{DO} = 5.2\\text{ ppm}$."
+  },
+  {
+    "id": "wat-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Fluoride ions at $1\\text{ ppm}$ strengthen tooth enamel by converting hydroxyapatite into which compound?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[3(\\text{Ca}_3(\\text{PO}_4)_2.\\text{CaF}_2]$"
+      },
+      {
+        "id": "B",
+        "text": "$[3(\\text{Ca}_3(\\text{PO}_4)_2.\\text{Ca(OH)}_2]$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CaF}_2.\\text{CaSO}_4$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Ca}_3(\\text{PO}_4)_2.\\text{CaO}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Fluoride ions convert hydroxyapatite, $[3(\\text{Ca}_3(\\text{PO}_4)_2.\\text{Ca(OH)}_2]$, on the surface of teeth into much harder fluorapatite, $[3(\\text{Ca}_3(\\text{PO}_4)_2.\\text{CaF}_2]$."
+  },
+  {
+    "id": "wat-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following drinking water samples complies with ALL international drinking water standards?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Pb} = 40\\text{ ppb}$, $\\text{Cd} = 0.004\\text{ ppm}$, $\\text{Fe} = 0.15\\text{ ppm}$, $\\text{NO}_3^- = 45\\text{ ppm}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Pb} = 0.5\\text{ ppm}$, $\\text{Cd} = 0.005\\text{ ppm}$, $\\text{Fe} = 0.2\\text{ ppm}$, $\\text{NO}_3^- = 40\\text{ ppm}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Pb} = 30\\text{ ppb}$, $\\text{Cd} = 0.01\\text{ ppm}$, $\\text{Mn} = 0.05\\text{ ppm}$, $\\text{SO}_4^{2-} = 400\\text{ ppm}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{F}^- = 2.5\\text{ ppm}$, $\\text{Al} = 0.2\\text{ ppm}$, $\\text{Cu} = 2.0\\text{ ppm}$, $\\text{Zn} = 4.0\\text{ ppm}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In option A, $\\text{Pb}$ ($40\\text{ ppb} < 50\\text{ ppb}$), $\\text{Cd}$ ($0.004\\text{ ppm} < 0.005\\text{ ppm}$), $\\text{Fe}$ ($0.15\\text{ ppm} < 0.2\\text{ ppm}$), and $\\text{NO}_3^-$ ($45\\text{ ppm} < 50\\text{ ppm}$) are all within limits. In B, $\\text{Pb} = 0.5\\text{ ppm} = 500\\text{ ppb} > 50\\text{ ppb}$. In C, $\\text{Cd} = 0.01\\text{ ppm} > 0.005\\text{ ppm}$. In D, $\\text{F}^- = 2.5\\text{ ppm} > 2\\text{ ppm}$, which causes brown mottling of teeth."
+  },
+  {
+    "id": "wat-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Arrange the metals $\\text{Cd}$, $\\text{Mn}$, $\\text{Fe}$, $\\text{Cu}$, and $\\text{Zn}$ in increasing order of their maximum prescribed concentration (in $\\text{ppm}$) in drinking water.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Cd} < \\text{Mn} < \\text{Fe} < \\text{Cu} < \\text{Zn}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Mn} < \\text{Cd} < \\text{Fe} < \\text{Zn} < \\text{Cu}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Cd} < \\text{Fe} < \\text{Mn} < \\text{Cu} < \\text{Zn}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Fe} < \\text{Mn} < \\text{Cd} < \\text{Zn} < \\text{Cu}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "From the prescribed drinking water limits: $\\text{Cd} = 0.005\\text{ ppm}$, $\\text{Mn} = 0.05\\text{ ppm}$, $\\text{Fe} = 0.2\\text{ ppm}$, $\\text{Cu} = 3.0\\text{ ppm}$, and $\\text{Zn} = 5.0\\text{ ppm}$. Thus, the increasing order is $\\text{Cd} < \\text{Mn} < \\text{Fe} < \\text{Cu} < \\text{Zn}$."
+  }
+]

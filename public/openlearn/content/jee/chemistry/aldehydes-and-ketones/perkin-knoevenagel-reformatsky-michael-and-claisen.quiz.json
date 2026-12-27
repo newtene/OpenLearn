@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cond-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the Perkin reaction between benzaldehyde and acetic anhydride in the presence of sodium acetate, what is the role of $\\text{CH}_3\\text{COONa}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It acts as a base to abstract an $\\alpha$-proton from acetic anhydride"
+      },
+      {
+        "id": "B",
+        "text": "It acts as an oxidizing agent for benzaldehyde"
+      },
+      {
+        "id": "C",
+        "text": "It acts as a Lewis acid catalyst"
+      },
+      {
+        "id": "D",
+        "text": "It acts as the electrophilic acceptor"
+      }
+    ],
+    "answer": "A",
+    "solution": "In the Perkin reaction, $\\text{CH}_3\\text{COONa}$ acts as a base ($B^-$) that removes an $\\alpha$-proton from $(\\text{CH}_3\\text{CO})_2\\text{O}$ to generate the nucleophilic carbanion ${}^-\\text{CH}_2\\text{COOCOCH}_3$."
+  },
+  {
+    "id": "cond-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which class of product is obtained when a carbonyl compound and an $\\alpha$-halogenated ester are heated with $\\text{Zn}$ followed by treatment with $\\text{H}_2\\text{O}$ (Reformatsky reaction)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\alpha,\\beta$-Unsaturated acid"
+      },
+      {
+        "id": "B",
+        "text": "$\\beta$-Hydroxy ester"
+      },
+      {
+        "id": "C",
+        "text": "$\\beta$-Keto ester"
+      },
+      {
+        "id": "D",
+        "text": "gem-Dicarboxylic acid"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the Reformatsky reaction, $\\text{Zn}/\\Delta$ converts $\\text{Br}-\\text{CH}(\\text{R})-\\text{COOC}_2\\text{H}_5$ into the organozinc reagent $\\text{Br}-\\text{Zn}-\\text{CH}(\\text{R})-\\text{COOC}_2\\text{H}_5$, which adds to $\\text{C}=\\text{O}$ and yields a $\\beta$-hydroxy ester upon hydrolysis with $\\text{H}_2\\text{O}$."
+  },
+  {
+    "id": "cond-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the Knoevenagel reaction of benzaldehyde with malonic ester, $\\text{CH}_2(\\text{COOC}_2\\text{H}_5)_2$, in pyridine, which sequence of steps occurs after acidic hydrolysis of the $\\beta$-hydroxy diester?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Decarboxylation ($-\\text{CO}_2$) followed by dehydration ($-\\text{H}_2\\text{O}$) on heating"
+      },
+      {
+        "id": "B",
+        "text": "Reduction followed by esterification"
+      },
+      {
+        "id": "C",
+        "text": "Direct nucleophilic substitution of $-\\text{OH}$ by pyridine"
+      },
+      {
+        "id": "D",
+        "text": "Hydride shift followed by Cannizzaro disproportionation"
+      }
+    ],
+    "answer": "A",
+    "solution": "Hydrolysis of $\\text{C}_6\\text{H}_5-\\text{CH}(\\text{OH})-\\text{CH}(\\text{COOC}_2\\text{H}_5)_2$ gives the dicarboxylic acid $\\text{C}_6\\text{H}_5-\\text{CH}(\\text{OH})-\\text{CH}(\\text{COOH})_2$. Heating causes decarboxylation ($-\\text{CO}_2$) to the $\\beta$-hydroxy acid and then dehydration ($-\\text{H}_2\\text{O}$) to cinnamic acid."
+  },
+  {
+    "id": "cond-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why does a Michael addition nucleophile preferentially attack the $\\beta$-carbon of an $\\alpha,\\beta$-unsaturated carbonyl compound instead of the carbonyl carbon directly?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The $\\text{C}=\\text{O}$ bond ($178\\text{ kcal}$) is stronger than the $\\text{C}=\\text{C}$ bond ($146\\text{ kcal}$), so preserving $\\text{C}=\\text{O}$ gives a thermodynamic advantage"
+      },
+      {
+        "id": "B",
+        "text": "The carbonyl carbon is not electrophilic in conjugated systems"
+      },
+      {
+        "id": "C",
+        "text": "The $\\alpha$-carbon has a permanent positive charge"
+      },
+      {
+        "id": "D",
+        "text": "Oxygen cannot accept electrons during nucleophilic addition"
+      }
+    ],
+    "answer": "A",
+    "solution": "Michael addition preserves the strong $\\text{C}=\\text{O}$ group ($178\\text{ kcal}$ vs. $146\\text{ kcal}$ for $\\text{C}=\\text{C}$), giving $\\beta$-attack a thermodynamic advantage over direct 1,2-attack at the carbonyl carbon."
+  },
+  {
+    "id": "cond-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When subsequent cyclization of a Michael addition product is to be avoided, which type of catalyst should be used instead of $\\text{C}_2\\text{H}_5\\text{ONa}$ or $\\text{KOH}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mild amine catalysts such as piperidine, pyridine, or a secondary/tertiary amine"
+      },
+      {
+        "id": "B",
+        "text": "Concentrated aqueous $\\text{KOH}$ at high temperature"
+      },
+      {
+        "id": "C",
+        "text": "Zinc dust followed by water"
+      },
+      {
+        "id": "D",
+        "text": "Aluminium ethoxide"
+      }
+    ],
+    "answer": "A",
+    "solution": "Strong basic catalysts like alcoholic/aqueous $\\text{KOH}$ and $\\text{C}_2\\text{H}_5\\text{ONa}$ bring about cyclization of the Michael product. To avoid subsequent cyclization, mild catalysts such as secondary amines, piperidine, pyridine, or tertiary amines are used."
+  },
+  {
+    "id": "cond-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the Cross Claisen condensation between ethyl acetate (I) and ethyl propanoate (II), which combination produces the Cross Claisen $\\beta$-keto ester $\\text{CH}_3-\\text{C}(=\\text{O})-\\text{CH}(\\text{CH}_3)-\\text{COOEt}$ (Product D)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carbanion from ethyl propanoate (II) attacking ethyl acetate (I) as acceptor"
+      },
+      {
+        "id": "B",
+        "text": "Carbanion from ethyl acetate (I) attacking ethyl propanoate (II) as acceptor"
+      },
+      {
+        "id": "C",
+        "text": "Self-condensation of ethyl acetate (I)"
+      },
+      {
+        "id": "D",
+        "text": "Self-condensation of ethyl propanoate (II)"
+      }
+    ],
+    "answer": "A",
+    "solution": "Product D, $\\text{CH}_3-\\text{C}(=\\text{O})-\\text{CH}(\\text{CH}_3)-\\text{COOEt}$, is a Cross Claisen product formed when the carbanion $\\text{CH}_3-{}^-\\text{CH}-\\text{COOEt}$ (from ethyl propanoate, II) attacks ethyl acetate, $\\text{CH}_3-\\text{C}(=\\text{O})-\\text{OEt}$ (I), as the acceptor."
+  }
+]

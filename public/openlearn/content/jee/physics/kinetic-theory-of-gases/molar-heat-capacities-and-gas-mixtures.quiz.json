@@ -1,0 +1,158 @@
+[
+  {
+    "id": "mix-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the total internal energy $U$ of $2\\text{ mol}$ of $\\text{CO}_2$ gas at absolute temperature $T$ (ordinary temperature, $f = 5$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3RT$"
+      },
+      {
+        "id": "B",
+        "text": "$5RT$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{5}{2}RT$"
+      },
+      {
+        "id": "D",
+        "text": "$7RT$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $n$ moles of an ideal gas with $f$ degrees of freedom, $U = n\\left(\\frac{fR}{2}\\right)T$. Since $\\text{CO}_2$ is a linear polyatomic gas with $f = 5$ at ordinary temperature and $n = 2$, we get $U = 2 \\times \\frac{5R}{2} \\times T = 5RT$."
+  },
+  {
+    "id": "mix-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For a monoatomic ideal gas, what are the standard values of $C_V$, $C_P$, and $\\gamma$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$C_V = \\frac{3R}{2}$, $C_P = \\frac{5R}{2}$, $\\gamma = \\frac{5}{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$C_V = \\frac{5R}{2}$, $C_P = \\frac{7R}{2}$, $\\gamma = \\frac{7}{5}$"
+      },
+      {
+        "id": "C",
+        "text": "$C_V = \\frac{3R}{2}$, $C_P = \\frac{7R}{2}$, $\\gamma = \\frac{7}{3}$"
+      },
+      {
+        "id": "D",
+        "text": "$C_V = 3R$, $C_P = 4R$, $\\gamma = \\frac{4}{3}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "A monoatomic gas has $f = 3$ translational degrees of freedom. Therefore, $C_V = \\frac{fR}{2} = \\frac{3R}{2}$, $C_P = C_V + R = \\frac{5R}{2}$, and $\\gamma = \\frac{C_P}{C_V} = \\frac{5}{3}$."
+  },
+  {
+    "id": "mix-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A gas mixture consists of $2\\text{ mol}$ of a monoatomic gas ($\\gamma_1 = \\frac{5}{3}$) and $3\\text{ mol}$ of a diatomic gas ($\\gamma_2 = \\frac{7}{5}$) at ordinary temperature. What is the adiabatic index $\\gamma_{\\text{mix}}$ of the mixture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{19}{13}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{31}{21}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{21}{11}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $(C_V)_{\\text{mix}} = \\frac{n_1 C_{V1} + n_2 C_{V2}}{n_1 + n_2} = \\frac{2(3R/2) + 3(5R/2)}{2 + 3} = \\frac{3R + 7.5R}{5} = \\frac{10.5R}{5} = 2.1R$. Then $(C_P)_{\\text{mix}} = 2.1R + R = 3.1R$, so $\\gamma_{\\text{mix}} = \\frac{3.1R}{2.1R} = \\frac{31}{21}$."
+  },
+  {
+    "id": "mix-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $1\\text{ mol}$ of a monoatomic gas ($\\gamma_1 = \\frac{5}{3}$) is mixed with $n_2$ moles of a diatomic gas ($\\gamma_2 = \\frac{7}{5}$) such that the resulting mixture has $\\gamma_{\\text{mix}} = 1.5$, find $n_2$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.5\\text{ mol}$"
+      },
+      {
+        "id": "B",
+        "text": "$1\\text{ mol}$"
+      },
+      {
+        "id": "C",
+        "text": "$1.5\\text{ mol}$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\text{ mol}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $\\frac{n_1 + n_2}{\\gamma_{\\text{mix}} - 1} = \\frac{n_1}{\\gamma_1 - 1} + \\frac{n_2}{\\gamma_2 - 1}$: $\\frac{1 + n_2}{1.5 - 1} = \\frac{1}{5/3 - 1} + \\frac{n_2}{7/5 - 1}$, which simplifies to $2(1 + n_2) = \\frac{3}{2} + \\frac{5}{2}n_2$. Solving gives $2 + 2n_2 = 1.5 + 2.5n_2 \\implies 0.5n_2 = 0.5 \\implies n_2 = 1\\text{ mol}$."
+  },
+  {
+    "id": "mix-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A container holds $1\\text{ mol}$ of $\\text{He}$ ($f = 3$), $2\\text{ mol}$ of $\\text{N}_2$ ($f = 5$), and $1\\text{ mol}$ of a non-linear polyatomic gas ($f = 6$) at ordinary temperature. What is $(C_P)_{\\text{mix}}$ for this mixture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{19R}{8}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{23R}{8}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{27R}{8}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{11R}{4}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The individual $C_V$ values are $C_{V1} = \\frac{3R}{2}$, $C_{V2} = \\frac{5R}{2}$, and $C_{V3} = \\frac{6R}{2} = 3R$. Thus $(C_V)_{\\text{mix}} = \\frac{1(1.5R) + 2(2.5R) + 1(3R)}{1 + 2 + 1} = \\frac{9.5R}{4} = \\frac{19R}{8}$. Using Mayer's relation, $(C_P)_{\\text{mix}} = (C_V)_{\\text{mix}} + R = \\frac{19R}{8} + R = \\frac{27R}{8}$."
+  },
+  {
+    "id": "mix-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Initially, a vessel contains $1\\text{ mol}$ of a diatomic gas $\\text{X}_2$ at ordinary temperature. If $40\\%$ of $\\text{X}_2$ dissociates into gaseous atoms ($\\text{X}_2(\\text{g}) \\rightarrow 2\\text{X}(\\text{g})$), what is $\\gamma$ of the resulting mixture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{41}{27}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{31}{21}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{27}{14}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{7}{5}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "After $40\\%$ dissociation of $1\\text{ mol}$ of $\\text{X}_2$, we have $n_1 = 0.6\\text{ mol}$ of diatomic $\\text{X}_2$ ($C_{V1} = \\frac{5R}{2}$) and $n_2 = 2 \\times 0.4 = 0.8\\text{ mol}$ of monoatomic $\\text{X}$ ($C_{V2} = \\frac{3R}{2}$). Total moles $= 0.6 + 0.8 = 1.4\\text{ mol}$. Then $(C_V)_{\\text{mix}} = \\frac{0.6(2.5R) + 0.8(1.5R)}{1.4} = \\frac{1.5R + 1.2R}{1.4} = \\frac{27R}{14}$, and $(C_P)_{\\text{mix}} = \\frac{27R}{14} + R = \\frac{41R}{14}$. Therefore, $\\gamma_{\\text{mix}} = \\frac{41}{27}$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "dop-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When a light source moves away from a stationary observer, how do the apparent frequency $f'$ and apparent wavelength $\\lambda'$ compare to the actual frequency $f$ and actual wavelength $\\lambda$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$f' < f$ and $\\lambda' > \\lambda$ (red shift)"
+      },
+      {
+        "id": "B",
+        "text": "$f' > f$ and $\\lambda' < \\lambda$ (violet shift)"
+      },
+      {
+        "id": "C",
+        "text": "$f' < f$ and $\\lambda' < \\lambda$ (red shift)"
+      },
+      {
+        "id": "D",
+        "text": "$f' > f$ and $\\lambda' > \\lambda$ (violet shift)"
+      }
+    ],
+    "answer": "A",
+    "solution": "When a light source moves away from a stationary observer, the wavefronts are stretched, resulting in a lower apparent frequency ($f' < f$) and a longer apparent wavelength ($\\lambda' > \\lambda$), which is called red shift."
+  },
+  {
+    "id": "dop-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A star is moving away from Earth with a speed of $3 \\times 10^6 \\text{ m/s}$. Taking $c = 3 \\times 10^8 \\text{ m/s}$, what is the percentage increase in the wavelength of light received from the star?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.1\\%$"
+      },
+      {
+        "id": "B",
+        "text": "$1\\%$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\%$"
+      },
+      {
+        "id": "D",
+        "text": "$0.5\\%$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $v \\ll c$, the fractional increase in wavelength is $\\frac{\\Delta \\lambda}{\\lambda} = \\frac{v}{c} = \\frac{3 \\times 10^6}{3 \\times 10^8} = 0.01$. Converting to a percentage gives $0.01 \\times 100\\% = 1\\%$."
+  },
+  {
+    "id": "dop-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A radar system transmits radio waves of frequency $10 \\text{ GHz}$ ($10^{10} \\text{ Hz}$) toward an approaching aircraft moving at $150 \\text{ m/s}$. What is the frequency shift $\\Delta f$ of the reflected wave? (Take $c = 3 \\times 10^8 \\text{ m/s}$.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5 \\text{ kHz}$"
+      },
+      {
+        "id": "B",
+        "text": "$10 \\text{ kHz}$"
+      },
+      {
+        "id": "C",
+        "text": "$15 \\text{ kHz}$"
+      },
+      {
+        "id": "D",
+        "text": "$20 \\text{ kHz}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For a radar wave reflecting off an approaching target, $\\Delta f = \\frac{2v}{c} f$. Substituting the values: $\\Delta f = \\frac{2 \\times 150}{3 \\times 10^8} \\times 10^{10} = 10^{-6} \\times 10^{10} = 10^4 \\text{ Hz} = 10 \\text{ kHz}$."
+  },
+  {
+    "id": "dop-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a gas discharge tube, the Doppler broadening $2\\Delta \\lambda$ of a spectral line at temperature $300 \\text{ K}$ is $\\Delta_0$. If the gas temperature is raised to $1200 \\text{ K}$, the new Doppler broadening will be:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4\\Delta_0$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\Delta_0$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{2}\\Delta_0$"
+      },
+      {
+        "id": "D",
+        "text": "$\\Delta_0 / 2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Doppler broadening $2\\Delta \\lambda$ is proportional to the thermal speed $v$, which is proportional to $\\sqrt{T}$ (where $T$ is in Kelvin). Since $T$ increases by a factor of $\\frac{1200}{300} = 4$, the broadening increases by $\\sqrt{4} = 2$, giving $2\\Delta_0$."
+  },
+  {
+    "id": "dop-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A light source moves towards a stationary observer at a relativistic speed $v = 0.6c$. Using the exact Doppler formula, what is the ratio of the apparent frequency $f'$ to the actual frequency $f$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.6$"
+      },
+      {
+        "id": "B",
+        "text": "$2.0$"
+      },
+      {
+        "id": "C",
+        "text": "$2.5$"
+      },
+      {
+        "id": "D",
+        "text": "$0.5$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using the exact formula for a source moving towards a stationary observer: $$\\frac{f'}{f} = \\sqrt{\\frac{1 + v/c}{1 - v/c}} = \\sqrt{\\frac{1 + 0.6}{1 - 0.6}} = \\sqrt{\\frac{1.6}{0.4}} = \\sqrt{4} = 2.0$$"
+  },
+  {
+    "id": "dop-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A spectral line of true wavelength $5000 \\text{ \\AA}$ from a distant galaxy is observed on Earth at $4950 \\text{ \\AA}$. What is the velocity of the galaxy relative to Earth? (Take $c = 3 \\times 10^8 \\text{ m/s}$.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3 \\times 10^6 \\text{ m/s}$ towards Earth"
+      },
+      {
+        "id": "B",
+        "text": "$3 \\times 10^6 \\text{ m/s}$ away from Earth"
+      },
+      {
+        "id": "C",
+        "text": "$1.5 \\times 10^6 \\text{ m/s}$ towards Earth"
+      },
+      {
+        "id": "D",
+        "text": "$6 \\times 10^6 \\text{ m/s}$ away from Earth"
+      }
+    ],
+    "answer": "A",
+    "solution": "Since the observed wavelength ($4950 \\text{ \\AA}$) is less than the true wavelength ($5000 \\text{ \\AA}$), it is a violet shift, meaning the galaxy is moving towards Earth. The shift is $\\Delta \\lambda = 5000 - 4950 = 50 \\text{ \\AA}$. Using $v = c \\frac{\\Delta \\lambda}{\\lambda} = 3 \\times 10^8 \\times \\frac{50}{5000} = 3 \\times 10^6 \\text{ m/s}$."
+  }
+]

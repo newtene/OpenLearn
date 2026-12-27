@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cha-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In Step-II preliminary examination with concentrated $\\text{H}_2\\text{SO}_4$, which anion evolves a colourless, odourless gas mixture that turns lime water milky and burns with a blue flame?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chloride ($\\text{Cl}^-$)"
+      },
+      {
+        "id": "B",
+        "text": "Nitrate ($\\text{NO}_3^-$)"
+      },
+      {
+        "id": "C",
+        "text": "Oxalate ($\\text{C}_2\\text{O}_4^{2-}$)"
+      },
+      {
+        "id": "D",
+        "text": "Bromide ($\\text{Br}^-$)"
+      }
+    ],
+    "answer": "C",
+    "solution": "Oxalate salts react with concentrated $\\text{H}_2\\text{SO}_4$ according to $\\text{Na}_2\\text{C}_2\\text{O}_4 + \\text{conc. H}_2\\text{SO}_4 \\rightarrow \\text{Na}_2\\text{SO}_4 + \\text{H}_2\\text{O} + \\text{CO}_2\\uparrow + \\text{CO}\\uparrow$. Carbon dioxide ($\\text{CO}_2$) turns lime water milky, and carbon monoxide ($\\text{CO}$) burns with a blue flame."
+  },
+  {
+    "id": "cha-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which observation correctly matches the $\\text{AgNO}_3$ confirmatory test for iodide ($\\text{I}^-$) ion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Curdy white precipitate readily soluble in $\\text{NH}_4\\text{OH}$"
+      },
+      {
+        "id": "B",
+        "text": "Pale yellow precipitate soluble with difficulty in $\\text{NH}_4\\text{OH}$"
+      },
+      {
+        "id": "C",
+        "text": "Yellow precipitate insoluble in excess $\\text{NH}_4\\text{OH}$"
+      },
+      {
+        "id": "D",
+        "text": "White precipitate soluble in $\\text{dil. HCl}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Acidifying the extract with $\\text{dil. HNO}_3$ and adding $\\text{AgNO}_3$ precipitates yellow $\\text{AgI}$ ($\\text{NaI} + \\text{AgNO}_3 \\rightarrow \\text{AgI} + \\text{NaNO}_3$), which is insoluble in excess $\\text{NH}_4\\text{OH}$."
+  },
+  {
+    "id": "cha-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the chromyl chloride test for chloride ($\\text{Cl}^-$), the yellow $\\text{Na}_2\\text{CrO}_4$ solution is acidified with $\\text{dil. H}_2\\text{SO}_4$ and shaken with amyl alcohol and $10\\%\\ \\text{H}_2\\text{O}_2$. The organic layer turns blue due to the formation of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CrO}_2\\text{Cl}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CrO}_5$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{PbCrO}_4$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Cr}_2(\\text{SO}_4)_3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Chromate ions react with hydrogen peroxide in acidic medium to form chromium pentoxide ($\\text{CrO}_5$): $\\text{CrO}_4^{2-} + 2\\text{H}^+ + 2\\text{H}_2\\text{O}_2 \\rightarrow \\text{CrO}_5 + 3\\text{H}_2\\text{O}$, which dissolves in amyl alcohol to give a blue colour."
+  },
+  {
+    "id": "cha-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When a nitrate salt is heated with copper turnings and concentrated $\\text{H}_2\\text{SO}_4$, dense brown fumes evolve and the solution turns blue. Which species is responsible for the blue colour of the solution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[\\text{Fe}(\\text{NO})]\\text{SO}_4$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CuSO}_4$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{NO}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Cu}(\\text{NO}_3)_2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Copper reduces nitrate in the presence of concentrated $\\text{H}_2\\text{SO}_4$ according to $2\\text{NaNO}_3 + 4\\text{H}_2\\text{SO}_4 + 3\\text{Cu} \\rightarrow 3\\text{CuSO}_4 + \\text{Na}_2\\text{SO}_4 + 4\\text{H}_2\\text{O} + 2\\text{NO}$. The formation of $\\text{CuSO}_4$ turns the solution blue, while $\\text{NO}$ oxidises in air to brown $\\text{NO}_2$ fumes."
+  },
+  {
+    "id": "cha-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the organic layer test using $\\text{CCl}_4$ and excess chlorine water, why must the sodium carbonate extract be neutralised with $\\text{HCl}$ rather than left alkaline, and what colours confirm $\\text{Br}^-$ and $\\text{I}^-$ respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Brown for $\\text{Br}^-$ and violet for $\\text{I}^-$"
+      },
+      {
+        "id": "B",
+        "text": "Violet for $\\text{Br}^-$ and brown for $\\text{I}^-$"
+      },
+      {
+        "id": "C",
+        "text": "Greenish-yellow for $\\text{Br}^-$ and blue for $\\text{I}^-$"
+      },
+      {
+        "id": "D",
+        "text": "Blue for $\\text{Br}^-$ and yellow for $\\text{I}^-$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Chlorine water displaces $\\text{Br}_2$ from $\\text{Br}^-$ ($2\\text{NaBr} + \\text{Cl}_2 \\rightarrow 2\\text{NaCl} + \\text{Br}_2$) and $\\text{I}_2$ from $\\text{I}^-$ ($2\\text{NaI} + \\text{Cl}_2 \\rightarrow 2\\text{NaCl} + \\text{I}_2$). In $\\text{CCl}_4$/$\\text{CHCl}_3$/$\\text{CS}_2$, $\\text{Br}_2$ gives an orange-brown layer and $\\text{I}_2$ gives a violet layer."
+  },
+  {
+    "id": "cha-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "During the $\\text{KMnO}_4$ confirmatory test for oxalate, the white precipitate of $\\text{CaC}_2\\text{O}_4$ is dissolved in $\\text{dil. H}_2\\text{SO}_4$ and warmed with $\\text{KMnO}_4$. How many moles of $\\text{CO}_2$ are evolved per $2\\text{ moles}$ of $\\text{KMnO}_4$ reduced?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5\\text{ moles}$"
+      },
+      {
+        "id": "B",
+        "text": "$8\\text{ moles}$"
+      },
+      {
+        "id": "C",
+        "text": "$10\\text{ moles}$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\text{ moles}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "From the balanced equation $2\\text{KMnO}_4 + 3\\text{H}_2\\text{SO}_4 + 5\\text{H}_2\\text{C}_2\\text{O}_4 \\rightarrow 2\\text{MnSO}_4 + \\text{K}_2\\text{SO}_4 + 8\\text{H}_2\\text{O} + 10\\text{CO}_2$, $2\\text{ moles}$ of $\\text{KMnO}_4$ oxidise $5\\text{ moles}$ of $\\text{H}_2\\text{C}_2\\text{O}_4$ to produce $10\\text{ moles}$ of $\\text{CO}_2$."
+  }
+]

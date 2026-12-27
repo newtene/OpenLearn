@@ -1,0 +1,158 @@
+[
+  {
+    "id": "impf-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $x^3 + 8xy + y^3 = 64$, then $\\frac{dy}{dx}$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-\\frac{3x^2 + 8y}{8x + 3y^2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{3x^2 + 8y}{8x + 3y^2}$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\frac{3x^2 + 8x}{8y + 3y^2}$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{x^2 + 8y}{8x + y^2}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Differentiating both sides with respect to $x$ gives $3x^2 + 8\\left(y + x\\frac{dy}{dx}\\right) + 3y^2\\frac{dy}{dx} = 0$. Grouping $\\frac{dy}{dx}$ terms yields $(8x + 3y^2)\\frac{dy}{dx} = -(3x^2 + 8y)$, so $\\frac{dy}{dx} = -\\frac{3x^2 + 8y}{8x + 3y^2}$."
+  },
+  {
+    "id": "impf-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $y = e^{x + e^{x + \\dots \\infty}}$, then $\\frac{dy}{dx}$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{y}{1 + y}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{y}{1 - y}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1 - y}{y}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{y}{y - 1}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Substituting $y$ for the repeating exponent gives $y = e^{x + y}$. Taking the natural logarithm on both sides yields $\\log_e y = x + y$. Differentiating with respect to $x$ gives $\\frac{1}{y}\\frac{dy}{dx} = 1 + \\frac{dy}{dx}$, so $\\left(\\frac{1 - y}{y}\\right)\\frac{dy}{dx} = 1$, which gives $\\frac{dy}{dx} = \\frac{y}{1 - y}$."
+  },
+  {
+    "id": "impf-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $\\sin^2 x + 2\\cos y + xy = 0$, then $\\frac{dy}{dx}$ equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{y - \\sin 2x}{2\\sin y - x}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{y + \\sin 2x}{2\\sin y + x}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{y + \\sin 2x}{2\\sin y - x}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{y + 2\\sin x}{2\\sin y - x}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Differentiating term-by-term with respect to $x$ gives $2\\sin x \\cos x - 2\\sin y\\frac{dy}{dx} + y + x\\frac{dy}{dx} = 0$. Using $2\\sin x\\cos x = \\sin 2x$ and isolating $\\frac{dy}{dx}$, we obtain $(2\\sin y - x)\\frac{dy}{dx} = y + \\sin 2x$, so $\\frac{dy}{dx} = \\frac{y + \\sin 2x}{2\\sin y - x}$."
+  },
+  {
+    "id": "impf-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $y = \\sqrt{\\log_e x + \\sqrt{\\log_e x + \\dots \\infty}}$, then $\\frac{dy}{dx}$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{x(2y - 1)}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{x(2y + 1)}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{x}{2y - 1}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{2y - 1}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Rewriting the infinite radical as $y = \\sqrt{\\log_e x + y}$ and squaring both sides gives $y^2 = \\log_e x + y$. Differentiating with respect to $x$ gives $2y\\frac{dy}{dx} = \\frac{1}{x} + \\frac{dy}{dx}$, so $(2y - 1)\\frac{dy}{dx} = \\frac{1}{x}$, yielding $\\frac{dy}{dx} = \\frac{1}{x(2y - 1)}$."
+  },
+  {
+    "id": "impf-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $y = (\\sin x)^{(\\sin x)^{\\dots \\infty}}$ for $\\sin x > 0$, then $\\frac{dy}{dx}$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{y^2\\tan x}{1 - y\\log_e(\\sin x)}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{y^2\\cot x}{1 - y\\log_e(\\sin x)}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{y\\cot x}{1 - y\\log_e(\\sin x)}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{y^2\\cot x}{1 + y\\log_e(\\sin x)}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Substituting $y$ for the repeating exponent gives $y = (\\sin x)^y$. Taking $\\log_e$ on both sides yields $\\log_e y = y\\log_e(\\sin x)$. Differentiating with respect to $x$ gives $\\frac{1}{y}\\frac{dy}{dx} = \\frac{dy}{dx}\\log_e(\\sin x) + y\\cot x$. Isolating $\\frac{dy}{dx}$ yields $\\left(\\frac{1 - y\\log_e(\\sin x)}{y}\\right)\\frac{dy}{dx} = y\\cot x$, so $\\frac{dy}{dx} = \\frac{y^2\\cot x}{1 - y\\log_e(\\sin x)}$."
+  },
+  {
+    "id": "impf-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $x\\sqrt{1 + y} + y\\sqrt{1 + x} = 0$ (for $x \\neq y$ and $x > -1, y > -1$), then $\\frac{dy}{dx}$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{(1 + x)^2}$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\frac{1}{1 + x}$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\frac{1}{(1 + x)^2}$"
+      },
+      {
+        "id": "D",
+        "text": "$1$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Rearranging $x\\sqrt{1 + y} = -y\\sqrt{1 + x}$ and squaring both sides gives $x^2(1 + y) = y^2(1 + x)$, which factors as $(x - y)(xy + x + y) = 0$. Since $x \\neq y$, we have $xy + x + y = 0$, so $y = -\\frac{x}{1 + x} = \\frac{1}{1 + x} - 1$. Differentiating with respect to $x$ gives $\\frac{dy}{dx} = -\\frac{1}{(1 + x)^2}$."
+  }
+]

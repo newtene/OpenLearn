@@ -1,0 +1,158 @@
+[
+  {
+    "id": "comm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is the correct common name for $\\text{C}_6\\text{H}_5\\text{-O-CH}_3$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acetone"
+      },
+      {
+        "id": "B",
+        "text": "Anisole"
+      },
+      {
+        "id": "C",
+        "text": "Azulene"
+      },
+      {
+        "id": "D",
+        "text": "o-Cresol"
+      }
+    ],
+    "answer": "B",
+    "solution": "$\\text{C}_6\\text{H}_5\\text{-O-CH}_3$ is methyl phenyl ether, whose essential common name is anisole."
+  },
+  {
+    "id": "comm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which compound is also known as 'oil of mirbane'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nitrobenzene"
+      },
+      {
+        "id": "B",
+        "text": "Perbenzoic acid"
+      },
+      {
+        "id": "C",
+        "text": "o-Xylene"
+      },
+      {
+        "id": "D",
+        "text": "Thiophene"
+      }
+    ],
+    "answer": "A",
+    "solution": "Nitrobenzene ($\\text{C}_6\\text{H}_5\\text{NO}_2$) is listed in the reference table with the trivial name 'oil of mirbane'."
+  },
+  {
+    "id": "comm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Identify the correct pair of formula and common name:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CH}_2=\\text{CH-OH}$ : Allyl alcohol"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{HO-CH}_2\\text{-COOH}$ : Malonic acid"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{ClCH}=\\text{CCl}_2$ : Westrosol (Triclean)"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{CH}_2(\\text{COOH})_2$ : Malic acid"
+      }
+    ],
+    "answer": "C",
+    "solution": "$\\text{ClCH}=\\text{CCl}_2$ is Westrosol or Triclean. $\\text{CH}_2=\\text{CH-OH}$ is vinyl alcohol, $\\text{HO-CH}_2\\text{-COOH}$ is glycolic acid, and $\\text{CH}_2(\\text{COOH})_2$ is malonic acid."
+  },
+  {
+    "id": "comm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which structural description corresponds to sulphanilic acid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Benzene ring with $-\\text{NH}_2$ and $-\\text{SO}_3\\text{H}$ at $1,2$ positions"
+      },
+      {
+        "id": "B",
+        "text": "Benzene ring with $-\\text{NH}_2$ and $-\\text{SO}_3\\text{H}$ at $1,4$ positions"
+      },
+      {
+        "id": "C",
+        "text": "Benzene ring with $-\\text{CH}_3$ and $-\\text{OH}$ at $1,3$ positions"
+      },
+      {
+        "id": "D",
+        "text": "Benzene ring with two $-\\text{COOH}$ groups at $1,2$ positions"
+      }
+    ],
+    "answer": "B",
+    "solution": "Sulphanilic acid has $-\\text{NH}_2$ and $-\\text{SO}_3\\text{H}$ at the $1,4$ (para) positions, whereas the $1,2$ (ortho) isomer is orthanilic acid."
+  },
+  {
+    "id": "comm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly compares the melting points of the toluic acid isomers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$o$-toluic acid ($180^\\circ\\text{C}$) > $m$-toluic acid ($111^\\circ\\text{C}$) > $p$-toluic acid ($105^\\circ\\text{C}$)"
+      },
+      {
+        "id": "B",
+        "text": "$p$-toluic acid ($180^\\circ\\text{C}$) > $m$-toluic acid ($111^\\circ\\text{C}$) > $o$-toluic acid ($105^\\circ\\text{C}$)"
+      },
+      {
+        "id": "C",
+        "text": "$m$-toluic acid ($180^\\circ\\text{C}$) > $p$-toluic acid ($111^\\circ\\text{C}$) > $o$-toluic acid ($105^\\circ\\text{C}$)"
+      },
+      {
+        "id": "D",
+        "text": "$p$-toluic acid ($111^\\circ\\text{C}$) > $o$-toluic acid ($105^\\circ\\text{C}$) > $m$-toluic acid ($100^\\circ\\text{C}$)"
+      }
+    ],
+    "answer": "B",
+    "solution": "From the reference table, the melting points are $o$-toluic acid = $105^\\circ\\text{C}$, $m$-toluic acid = $111^\\circ\\text{C}$, and $p$-toluic acid = $180^\\circ\\text{C}$."
+  },
+  {
+    "id": "comm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A student examines two dicarboxylic acids: $\\text{HOOC-CH}_2\\text{-CH}_2\\text{-CH}_2\\text{-COOH}$ and $1,3$-benzenedicarboxylic acid. What are their respective essential common names?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Succinic acid and Phthalic acid"
+      },
+      {
+        "id": "B",
+        "text": "Glutaric acid and Phthalic acid"
+      },
+      {
+        "id": "C",
+        "text": "Glutaric acid and Isophthalic acid"
+      },
+      {
+        "id": "D",
+        "text": "Malonic acid and Isophthalic acid"
+      }
+    ],
+    "answer": "C",
+    "solution": "$\\text{HOOC-CH}_2\\text{-CH}_2\\text{-CH}_2\\text{-COOH}$ is the $5$-carbon dicarboxylic acid (glutaric acid), and $1,3$-benzenedicarboxylic acid is isophthalic acid."
+  }
+]

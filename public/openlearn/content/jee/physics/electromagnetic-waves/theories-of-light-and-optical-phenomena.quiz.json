@@ -1,0 +1,158 @@
+[
+  {
+    "id": "tol-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to Newton's corpuscular theory, what causes the different colours of light?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Different frequencies of oscillating electric fields"
+      },
+      {
+        "id": "B",
+        "text": "Different sizes of corpuscles"
+      },
+      {
+        "id": "C",
+        "text": "Different densities of the ether medium"
+      },
+      {
+        "id": "D",
+        "text": "Different speeds of corpuscles in vacuum"
+      }
+    ],
+    "answer": "B",
+    "solution": "In Newton's corpuscular theory, light propagates as tiny particles called corpuscles, and the colour of light is attributed to the different sizes of these corpuscles."
+  },
+  {
+    "id": "tol-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In Huygens' wave theory, what properties were attributed to the hypothetical medium 'ether' through which light waves travel?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Low elasticity and high density"
+      },
+      {
+        "id": "B",
+        "text": "High elasticity and high density"
+      },
+      {
+        "id": "C",
+        "text": "High elasticity and very low density"
+      },
+      {
+        "id": "D",
+        "text": "Zero elasticity and zero density"
+      }
+    ],
+    "answer": "C",
+    "solution": "Huygens proposed that light travels as waves in a hypothetical medium called ether having high elasticity and very low density."
+  },
+  {
+    "id": "tol-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Using Einstein's quantum theory with Planck's constant $h = 6.6 \\times 10^{-34}\\text{ J-sec}$, what is the energy of a photon of frequency $\\nu = 5 \\times 10^{14}\\text{ Hz}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3.3 \\times 10^{-19}\\text{ J}$"
+      },
+      {
+        "id": "B",
+        "text": "$1.32 \\times 10^{-48}\\text{ J}$"
+      },
+      {
+        "id": "C",
+        "text": "$3.3 \\times 10^{-20}\\text{ J}$"
+      },
+      {
+        "id": "D",
+        "text": "$6.6 \\times 10^{-19}\\text{ J}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The energy of a photon is given by $E = h\\nu = (6.6 \\times 10^{-34}) \\times (5 \\times 10^{14}) = 33.0 \\times 10^{-20}\\text{ J} = 3.3 \\times 10^{-19}\\text{ J}$."
+  },
+  {
+    "id": "tol-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following optical phenomena CANNOT be explained by Maxwell's electromagnetic wave theory?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Polarisation"
+      },
+      {
+        "id": "B",
+        "text": "Double refraction"
+      },
+      {
+        "id": "C",
+        "text": "Doppler's effect"
+      },
+      {
+        "id": "D",
+        "text": "Photoelectric effect"
+      }
+    ],
+    "answer": "D",
+    "solution": "Maxwell's EM wave theory explains rectilinear propagation, reflection, refraction, dispersion, interference, diffraction, polarisation, double refraction, and Doppler's effect, but it cannot explain the photoelectric effect."
+  },
+  {
+    "id": "tol-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly compares the explanatory power of Newton's corpuscular theory and Einstein's quantum theory across optical phenomena?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both explain dispersion and interference, but only quantum theory explains the photoelectric effect."
+      },
+      {
+        "id": "B",
+        "text": "Both explain rectilinear propagation, reflection, and refraction, while only quantum theory explains the photoelectric effect."
+      },
+      {
+        "id": "C",
+        "text": "Corpuscular theory explains polarisation, whereas quantum theory explains diffraction."
+      },
+      {
+        "id": "D",
+        "text": "Neither theory can explain rectilinear propagation or reflection."
+      }
+    ],
+    "answer": "B",
+    "solution": "Both Newton's corpuscular theory and Einstein's quantum theory explain rectilinear propagation, reflection, and refraction, and neither explains dispersion, interference, diffraction, polarisation, double refraction, or Doppler's effect. However, Einstein's quantum theory explains the photoelectric effect, whereas Newton's corpuscular theory does not."
+  },
+  {
+    "id": "tol-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Light of wavelength $\\lambda = 3.3 \\times 10^{-7}\\text{ m}$ strikes a metal surface and ejects electrons. Which nature of light dominates in this interaction, and what is the energy of each photon? (Take $h = 6.6 \\times 10^{-34}\\text{ J-sec}$ and $c = 3 \\times 10^8\\text{ m s}^{-1}$.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "Wave nature dominates; $E = 6.0 \\times 10^{-19}\\text{ J}$"
+      },
+      {
+        "id": "B",
+        "text": "Particle nature dominates; $E = 6.0 \\times 10^{-19}\\text{ J}$"
+      },
+      {
+        "id": "C",
+        "text": "Wave nature dominates; $E = 2.0 \\times 10^{-19}\\text{ J}$"
+      },
+      {
+        "id": "D",
+        "text": "Particle nature dominates; $E = 1.5 \\times 10^{-19}\\text{ J}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "When light interacts with matter (microscopic particles such as electrons in the photoelectric effect), its particle nature dominates. Using $E = \\frac{hc}{\\lambda} = \\frac{6.6 \\times 10^{-34} \\times 3 \\times 10^8}{3.3 \\times 10^{-7}} = 2 \\times 3 \\times 10^{-19}\\text{ J} = 6.0 \\times 10^{-19}\\text{ J}$."
+  }
+]

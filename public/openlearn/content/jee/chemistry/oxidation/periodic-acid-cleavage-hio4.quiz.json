@@ -1,0 +1,158 @@
+[
+  {
+    "id": "per-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which class of alcohols undergoes cleavage with periodic acid ($\\text{HIO}_4$) to form aldehydes and ketones?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Monohydric primary alcohols"
+      },
+      {
+        "id": "B",
+        "text": "Diols and polyols with $-\\text{OH}$ groups on vicinal carbon atoms"
+      },
+      {
+        "id": "C",
+        "text": "Diols with $-\\text{OH}$ groups separated by two or more carbons"
+      },
+      {
+        "id": "D",
+        "text": "Aromatic ethers"
+      }
+    ],
+    "answer": "B",
+    "solution": "Diols and polyols in which $-\\text{OH}$ groups are attached to vicinal (adjacent) carbon atoms react with $\\text{HIO}_4$ to form aldehydes and ketones."
+  },
+  {
+    "id": "per-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the product when ethylene glycol ($\\text{HO}-\\text{CH}_2-\\text{CH}_2-\\text{OH}$) is oxidized by $\\text{HIO}_4$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{HCHO} + \\text{HCHO}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{HCOOH} + \\text{HCOOH}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CH}_3\\text{CHO} + \\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "D",
+        "text": "No reaction"
+      }
+    ],
+    "answer": "A",
+    "solution": "Cleaving the vicinal $\\text{C}-\\text{C}$ bond of ethylene glycol with $\\text{HIO}_4$ gives two $\\text{HO}-\\text{CH}_2-\\text{OH}$ intermediates, which lose $2\\text{H}_2\\text{O}$ to form $\\text{HCHO} + \\text{HCHO}$."
+  },
+  {
+    "id": "per-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What are the products formed when glycerol ($\\text{HO}-\\text{CH}_2-\\text{CH}(\\text{OH})-\\text{CH}_2-\\text{OH}$) reacts with $\\text{HIO}_4$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3\\,\\text{HCHO}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{HCHO} + \\text{HCOOH} + \\text{HCHO}$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\,\\text{HCOOH} + \\text{HCHO}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{CH}_3\\text{COCH}_3 + \\text{H}_2\\text{O}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Glycerol has two vicinal $\\text{C}-\\text{C}$ bonds between $-\\text{OH}$-bearing carbons. Cleaving both bonds and eliminating $3\\text{H}_2\\text{O}$ gives $\\text{HCHO} + \\text{HCOOH} + \\text{HCHO}$."
+  },
+  {
+    "id": "per-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which structural condition must be satisfied for a molecule to undergo oxidation by $\\text{HIO}_4$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "At least one $-\\text{OH}$ group must be attached to a tertiary carbon"
+      },
+      {
+        "id": "B",
+        "text": "At least two $-\\text{OH}$, or two $\\text{C}=\\text{O}$, or one $-\\text{OH}$ and one $\\text{C}=\\text{O}$ must be on adjacent carbons"
+      },
+      {
+        "id": "C",
+        "text": "The molecule must contain at least three $-\\text{OH}$ groups anywhere on the chain"
+      },
+      {
+        "id": "D",
+        "text": "Two $-\\text{OH}$ groups must be attached to the same carbon atom"
+      }
+    ],
+    "answer": "B",
+    "solution": "Oxidation by $\\text{HIO}_4$ requires at least two $-\\text{OH}$ groups, or two $\\text{C}=\\text{O}$ groups, or one $-\\text{OH}$ and one $\\text{C}=\\text{O}$ group on adjacent (vicinal) carbons."
+  },
+  {
+    "id": "per-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following compounds will NOT react with $\\text{HIO}_4$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CH}_3-\\text{C}(=\\text{O})-\\text{C}(=\\text{O})-\\text{CH}_3$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CH}_3-\\text{CH}(\\text{OH})-\\text{C}(=\\text{O})-\\text{CH}_3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{HO}-\\text{CH}_2-\\text{CH}_2-\\text{CH}_2-\\text{OH}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{HO}-\\text{CH}_2-\\text{CH}(\\text{OH})-\\text{CH}_3$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In $\\text{HO}-\\text{CH}_2-\\text{CH}_2-\\text{CH}_2-\\text{OH}$, the two $-\\text{OH}$ groups are on $\\text{C}_1$ and $\\text{C}_3$ (not adjacent carbons), so it does not satisfy the structural condition for $\\text{HIO}_4$ oxidation. Options A, B, and D have two $\\text{C}=\\text{O}$, one $-\\text{OH}$ and one $\\text{C}=\\text{O}$, and two $-\\text{OH}$ on adjacent carbons, respectively."
+  },
+  {
+    "id": "per-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why is the $\\text{HIO}_4$ oxidation of polyols useful in analytical organic chemistry, and what intermediate is formed at the middle carbon of glycerol before water elimination?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It identifies the number of $-\\text{OH}$ groups in a polyol; the middle carbon of glycerol forms $\\text{HC}(\\text{OH})_3$ before losing $\\text{H}_2\\text{O}$ to give $\\text{HCOOH}$"
+      },
+      {
+        "id": "B",
+        "text": "It distinguishes primary from tertiary monohydric alcohols; the middle carbon forms $\\text{HO}-\\text{CH}_2-\\text{OH}$"
+      },
+      {
+        "id": "C",
+        "text": "It measures boiling point elevation; the middle carbon forms $\\text{CH}_3\\text{COOH}$"
+      },
+      {
+        "id": "D",
+        "text": "It converts ethers into alcohols; the middle carbon forms $\\text{CO}_2$ directly"
+      }
+    ],
+    "answer": "A",
+    "solution": "Reaction with $\\text{HIO}_4$ is used to identify the number of $-\\text{OH}$ groups in a polyol. In glycerol, the middle carbon is cleaved on both sides to give $\\text{HC}(\\text{OH})_3$, which loses $\\text{H}_2\\text{O}$ to yield $\\text{HCOOH}$."
+  }
+]

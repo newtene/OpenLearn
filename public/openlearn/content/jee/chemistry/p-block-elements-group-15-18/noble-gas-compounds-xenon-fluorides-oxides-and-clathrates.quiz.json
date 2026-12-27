@@ -1,0 +1,158 @@
+[
+  {
+    "id": "xeno-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Neil Bartlett's synthesis of $\\text{Xe}^+\\text{PtF}_6^-$ in 1962 was inspired by the nearly identical first ionisation enthalpies of xenon ($1170\\text{ kJ mol}^{-1}$) and which other species?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{F}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{O}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Kr}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{N}_2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Bartlett first prepared the red compound $\\text{O}_2^+\\text{PtF}_6^-$ and noticed that the first ionisation enthalpy of $\\text{O}_2$ ($1175\\text{ kJ mol}^{-1}$) is almost identical to that of $\\text{Xe}$ ($1170\\text{ kJ mol}^{-1}$), prompting him to react $\\text{PtF}_6$ with $\\text{Xe}$."
+  },
+  {
+    "id": "xeno-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following noble gases do NOT form clathrate hydrates ($M\\cdot 6\\text{H}_2\\text{O}$) when water freezes under high pressure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Ar}$ and $\\text{Kr}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Kr}$ and $\\text{Xe}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{He}$ and $\\text{Ne}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Ar}$ and $\\text{Xe}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Only $\\text{Ar}$, $\\text{Kr}$, and $\\text{Xe}$ form clathrate hydrates such as $\\text{Ar}\\cdot 6\\text{H}_2\\text{O}$, $\\text{Kr}\\cdot 6\\text{H}_2\\text{O}$, and $\\text{Xe}\\cdot 6\\text{H}_2\\text{O}$. Helium and neon cannot form clathrates because of their smaller atomic size."
+  },
+  {
+    "id": "xeno-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What are the VSEPR molecular shapes of $\\text{XeF}_4$ and $\\text{XeOF}_4$, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tetrahedral and trigonal bipyramidal"
+      },
+      {
+        "id": "B",
+        "text": "Square planar and square pyramidal"
+      },
+      {
+        "id": "C",
+        "text": "Square planar and distorted octahedral"
+      },
+      {
+        "id": "D",
+        "text": "Linear and pyramidal"
+      }
+    ],
+    "answer": "B",
+    "solution": "In $\\text{XeF}_4$, xenon has $4$ bonding pairs and $2$ lone pairs, giving a square planar structure. In $\\text{XeOF}_4$, xenon has $5$ bonded atoms ($1$ oxygen and $4$ fluorines) and $1$ lone pair, giving a square pyramidal structure."
+  },
+  {
+    "id": "xeno-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which reaction conditions directly produce $\\text{XeF}_6(s)$ from $\\text{Xe}(g)$ and $\\text{F}_2(g)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$673\\text{ K}$, $1\\text{ bar}$, excess $\\text{Xe}$"
+      },
+      {
+        "id": "B",
+        "text": "$873\\text{ K}$, $7\\text{ bar}$, $1:5$ ratio"
+      },
+      {
+        "id": "C",
+        "text": "$573\\text{ K}$, $60\\text{--}70\\text{ bar}$, $1:20$ ratio"
+      },
+      {
+        "id": "D",
+        "text": "$143\\text{ K}$, $1\\text{ bar}$, $1:1$ ratio"
+      }
+    ],
+    "answer": "C",
+    "solution": "Direct synthesis of $\\text{XeF}_6(s)$ requires heating $\\text{Xe}(g)$ and $\\text{F}_2(g)$ in a $1:20$ ratio at $573\\text{ K}$ and $60\\text{--}70\\text{ bar}$ ($673\\text{ K}/1\\text{ bar}$ gives $\\text{XeF}_2$, and $873\\text{ K}/7\\text{ bar}$ gives $\\text{XeF}_4$)."
+  },
+  {
+    "id": "xeno-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When $\\text{XeF}_6$ undergoes hydrolysis in alkaline medium ($\\text{OH}^-$), it initially forms the xenate ion ($\\text{HXeO}_4^-$), which then disproportionates to give:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{XeO}_3$ and $\\text{HF}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{XeO}_6^{4-}$ and $\\text{Xe}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{XeOF}_4$ and $\\text{F}^-$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{XeO}_2\\text{F}_2$ and $\\text{O}_2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In alkaline medium, $\\text{XeF}_6 + 7\\text{OH}^- \\rightarrow \\text{HXeO}_4^- + 3\\text{H}_2\\text{O} + 6\\text{F}^-$. The xenate ion then disproportionates according to $2\\text{HXeO}_4^- + 2\\text{OH}^- \\rightarrow \\text{XeO}_6^{4-}\\downarrow + \\text{Xe} + 2\\text{H}_2\\text{O} + \\text{O}_2$."
+  },
+  {
+    "id": "xeno-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In which of the following reactions does a xenon fluoride act as a fluoride ion ACCEPTOR rather than a fluoride ion donor?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{XeF}_2 + \\text{MF}_5 \\rightarrow [\\text{XeF}]^+[\\text{MF}_6]^-$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{XeF}_6 + \\text{BF}_3 \\rightarrow [\\text{XeF}_5]^+[\\text{BF}_4]^-$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{XeF}_6 + \\text{HF} \\rightarrow [\\text{XeF}_5]^+[\\text{HF}_2]^-$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{XeF}_6 + \\text{MF} \\rightarrow M^+[\\text{XeF}_7]^-$"
+      }
+    ],
+    "answer": "D",
+    "solution": "When $\\text{XeF}_6$ reacts with an alkali metal fluoride $\\text{MF}$ ($M = \\text{Na}, \\text{K}, \\text{Rb}, \\text{Cs}$), it accepts $\\text{F}^-$ to form the fluoroanion $[\\text{XeF}_7]^-$. In A, B, and C, the xenon fluoride donates $\\text{F}^-$ to form cationic species ($[\\text{XeF}]^+$ or $[\\text{XeF}_5]^+$)."
+  }
+]

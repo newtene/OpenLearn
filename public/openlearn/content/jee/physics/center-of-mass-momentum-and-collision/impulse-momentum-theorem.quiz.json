@@ -1,0 +1,158 @@
+[
+  {
+    "id": "imp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following correctly states the dimensions and SI unit of impulse?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[M L T^{-1}]$ and $\\text{kg m/s}$"
+      },
+      {
+        "id": "B",
+        "text": "$[M L T^{-2}]$ and $\\text{kg m/s}^2$"
+      },
+      {
+        "id": "C",
+        "text": "$[M L^2 T^{-2}]$ and $\\text{kg m}^2/\\text{s}^2$"
+      },
+      {
+        "id": "D",
+        "text": "$[M L^{-1} T^{-1}]$ and $\\text{kg/(m s)}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Impulse is defined as $\\vec{I} = \\int \\vec{F} \\, dt = \\Delta \\vec{P}$. Since it equals the change in linear momentum, it has dimensions $[M L T^{-1}]$ and SI unit $\\text{kg m/s}$."
+  },
+  {
+    "id": "imp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following forces is ALWAYS non-impulsive during a short-duration collision?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Normal force between the colliding surfaces"
+      },
+      {
+        "id": "B",
+        "text": "Tension in a taut inextensible string when jerked"
+      },
+      {
+        "id": "C",
+        "text": "Gravitational force"
+      },
+      {
+        "id": "D",
+        "text": "Friction at a surface where the normal force is impulsive"
+      }
+    ],
+    "answer": "C",
+    "solution": "Gravitational force and spring force are always non-impulsive because their magnitudes are finite and their impulse over an infinitesimally short time interval is negligible. Normal force at colliding surfaces, tension during a jerk, and friction when the normal is impulsive can all be impulsive."
+  },
+  {
+    "id": "imp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A gun fires $10$ bullets per second, each of mass $40\\text{ g}$, at a speed of $500\\text{ m/s}$. What average force must the shooter exert against the gun to hold it steady?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$100\\text{ N}$"
+      },
+      {
+        "id": "B",
+        "text": "$200\\text{ N}$"
+      },
+      {
+        "id": "C",
+        "text": "$250\\text{ N}$"
+      },
+      {
+        "id": "D",
+        "text": "$400\\text{ N}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The mass of each bullet is $m = 0.040\\text{ kg}$ and its speed is $u = 500\\text{ m/s}$. The average force equals the rate of change of momentum: $$F_{\\text{av}} = \\frac{n m u}{\\Delta t} = \\frac{10 \\times 0.040 \\times 500}{1} = 200\\text{ N}$$"
+  },
+  {
+    "id": "imp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A net force acts on a $2\\text{ kg}$ block initially at rest from $t = 0$ to $t = 4\\text{ s}$. If the area under the force-time ($F\\text{-}t$) graph during this interval is $24\\text{ N s}$, what is the speed of the block at $t = 4\\text{ s}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6\\text{ m/s}$"
+      },
+      {
+        "id": "B",
+        "text": "$12\\text{ m/s}$"
+      },
+      {
+        "id": "C",
+        "text": "$24\\text{ m/s}$"
+      },
+      {
+        "id": "D",
+        "text": "$48\\text{ m/s}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The magnitude of impulse equals the area under the $F\\text{-}t$ graph, which also equals the change in momentum: $$I = P_{t_2} - P_{t_1} = m(v - 0)$$ Substituting $I = 24\\text{ N s}$ and $m = 2\\text{ kg}$ gives $24 = 2v$, so $v = 12\\text{ m/s}$."
+  },
+  {
+    "id": "imp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A block of mass $2m$ and a pan of mass $m$ are connected by a light inextensible string passing over a smooth light pulley, initially at rest. A particle of mass $m$ falls on the pan with speed $v$ and sticks to it. What is the speed $V$ of the system just after the collision?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{v}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{v}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{v}{4}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2v}{3}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Let $J_1$ be the normal impulse between the particle and pan, and $J_2$ be the string tension impulse. Using $\\text{Impulse} = \\Delta P$: for the particle, $J_1 = mv - mV$; for the pan, $J_1 - J_2 = mV$; for the block, $J_2 = 2mV$. Substituting $J_2 = 2mV$ into the pan equation gives $J_1 = 3mV$. Then $3mV = mv - mV \\implies 4mV = mv \\implies V = \\frac{v}{4}$."
+  },
+  {
+    "id": "imp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two blocks $A$ (mass $2m$) and $B$ (mass $m$), connected by a massless taut string, rest on a frictionless horizontal plane. A bullet $C$ of mass $m$ moving with speed $u$ strikes block $B$ from behind and gets embedded in it. What is the magnitude of the impulse on block $B$ due to the normal force of collision?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{mu}{4}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{mu}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2mu}{3}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{3mu}{4}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "By conservation of linear momentum for the system $(A + B + C)$, the common velocity after collision is $v = \\frac{mu}{2m + m + m} = \\frac{u}{4}$. For bullet $C$, the normal impulse is $\\int N \\, dt = \\Delta P_C = m\\left(\\frac{u}{4} - u\\right) = -\\frac{3mu}{4}$. By Newton's Third Law (or by writing $\\int N \\, dt - \\int T \\, dt = m\\frac{u}{4}$ with $\\int T \\, dt = 2m\\frac{u}{4} = \\frac{mu}{2}$), the magnitude of the normal impulse on block $B$ is $\\frac{3mu}{4}$."
+  }
+]

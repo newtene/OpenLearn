@@ -1,0 +1,158 @@
+[
+  {
+    "id": "fcc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the expression for the magnetic force on a current element, $d\\vec{F} = i(d\\vec{l} \\times \\vec{B})$, what is the direction of the vector $d\\vec{l}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Along the direction of conventional current $i$"
+      },
+      {
+        "id": "B",
+        "text": "Along the direction of electron drift velocity $\\vec{v}_d$"
+      },
+      {
+        "id": "C",
+        "text": "Perpendicular to the wire and parallel to $\\vec{B}$"
+      },
+      {
+        "id": "D",
+        "text": "Always radially outward from the wire"
+      }
+    ],
+    "answer": "A",
+    "solution": "In the derivation from drift velocity, electrons have charge $-e$ and drift opposite to conventional current. Defining $d\\vec{l}$ along the direction of conventional current $i$ absorbs the negative sign so that $d\\vec{F} = i(d\\vec{l} \\times \\vec{B})$."
+  },
+  {
+    "id": "fcc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Two infinitely long parallel wires separated by $1\\text{ m}$ carry equal currents of $1\\text{ A}$ in the same direction. What is the magnetic force per unit length between them?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2 \\times 10^{-7}\\text{ N/m}$, repulsive"
+      },
+      {
+        "id": "B",
+        "text": "$2 \\times 10^{-7}\\text{ N/m}$, attractive"
+      },
+      {
+        "id": "C",
+        "text": "$4\\pi \\times 10^{-7}\\text{ N/m}$, attractive"
+      },
+      {
+        "id": "D",
+        "text": "$10^{-7}\\text{ N/m}$, repulsive"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $\\frac{F}{l} = \\frac{\\mu_0 I_1 I_2}{2\\pi d}$ with $I_1 = I_2 = 1\\text{ A}$ and $d = 1\\text{ m}$ gives $\\frac{F}{l} = 2 \\times 10^{-7}\\text{ N/m}$. Since the currents are in the same direction, the force is attractive."
+  },
+  {
+    "id": "fcc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A wire bent into an equilateral triangle $PQR$ of side $20\\text{ cm}$ carries a current of $2.5\\text{ A}$ in a uniform magnetic field of $2.0\\text{ T}$ perpendicular to its plane. What are the magnitude of the force on side $PQ$ and the net magnetic force on the triangle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.0\\text{ N}$ on $PQ$; $3.0\\text{ N}$ net force"
+      },
+      {
+        "id": "B",
+        "text": "$1.0\\text{ N}$ on $PQ$; $0\\text{ N}$ net force"
+      },
+      {
+        "id": "C",
+        "text": "$100\\text{ N}$ on $PQ$; $0\\text{ N}$ net force"
+      },
+      {
+        "id": "D",
+        "text": "$0.5\\text{ N}$ on $PQ$; $1.5\\text{ N}$ net force"
+      }
+    ],
+    "answer": "B",
+    "solution": "The force on side $PQ$ is $F_1 = i l B = (2.5\\text{ A})(0.20\\text{ m})(2.0\\text{ T}) = 1.0\\text{ N}$. Because $PQR$ is a closed loop in a uniform magnetic field, $\\vec{L} = \\oint d\\vec{l} = \\vec{0}$, so the net magnetic force is $0\\text{ N}$."
+  },
+  {
+    "id": "fcc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A wire of mass $m$ rests on two horizontal rails separated by $y$ in a vertically upward uniform magnetic field $B$. When a current $i$ flows, the minimum coefficient of friction to prevent sliding is $\\mu_0 = \\frac{i y B}{m g}$. If the actual coefficient of friction is $\\mu = \\frac{\\mu_0}{2}$, what is the acceleration of the wire?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{i y B}{m}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{i y B}{2 m}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2 i y B}{m}$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The magnetic force is $F = i y B$. With $\\mu = \\frac{\\mu_0}{2} = \\frac{i y B}{2 m g}$, the friction force is $f = \\mu m g = \\frac{i y B}{2}$. Thus $F_{net} = i y B - \\frac{i y B}{2} = \\frac{i y B}{2}$, and $a = \\frac{F_{net}}{m} = \\frac{i y B}{2 m}$."
+  },
+  {
+    "id": "fcc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A semicircular wire of radius $R$ carrying current $I$ is placed in a uniform magnetic field $B$ directed perpendicularly into the plane of the wire. What are the net magnetic force on the wire and the torque about one of its endpoints $P$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Force $= \\pi I R B$, Torque $= I B R^2$"
+      },
+      {
+        "id": "B",
+        "text": "Force $= 2 I R B$, Torque $= 0$"
+      },
+      {
+        "id": "C",
+        "text": "Force $= 2 I R B$, Torque $= 2 I B R^2$"
+      },
+      {
+        "id": "D",
+        "text": "Force $= 0$, Torque $= \\frac{I \\pi R^2 B}{2}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The effective straight length between endpoints is $2R$, so $F_{net} = I(2R)B = 2 I R B$. For torque about endpoint $P$, each element $dl = R\\,d\\theta$ experiences radial force $dF = I B R\\,d\\theta$ with lever arm $R\\sin\\theta$ from $P$, giving $\\tau_P = \\int_0^\\pi I B R^2 \\sin\\theta\\,d\\theta = 2 I B R^2$."
+  },
+  {
+    "id": "fcc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A square loop $PQRS$ of side $a$ carrying current $I_2$ lies coplanar with an infinitely long wire carrying current $I_1$. The nearest side $QR$ is at distance $a$ from the long wire and carries current in the same direction as $I_1$, while the opposite side $PS$ is at distance $2a$. What is the net magnetic force on the loop?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\mu_0 I_1 I_2}{4\\pi}$ towards the long wire"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\mu_0 I_1 I_2}{4\\pi}$ away from the long wire"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\mu_0 I_1 I_2}{2\\pi}$ towards the long wire"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{3 \\mu_0 I_1 I_2}{4\\pi}$ towards the long wire"
+      }
+    ],
+    "answer": "A",
+    "solution": "Forces on the two horizontal sides cancel. Side $QR$ (distance $a$) is attracted with force $\\frac{\\mu_0 I_1 I_2}{2\\pi a} a$, while side $PS$ (distance $2a$) is repelled with force $\\frac{\\mu_0 I_1 I_2}{2\\pi(2a)} a$. Subtracting gives $\\frac{\\mu_0 I_1 I_2}{2\\pi} - \\frac{\\mu_0 I_1 I_2}{4\\pi} = \\frac{\\mu_0 I_1 I_2}{4\\pi}$ towards the long wire."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "chm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which reagent set converts a vicinal dihalide such as $\\text{CH}_2\\text{X}-\\text{CH}_2\\text{X}$ into an alkyne ($\\text{CH}\\equiv\\text{CH}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aqueous $\\text{KOH}$"
+      },
+      {
+        "id": "B",
+        "text": "(i) $\\text{KOH(alc.)}$, (ii) $\\text{NaNH}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Na}$ in dry ether"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Zn}$ in dry ether"
+      }
+    ],
+    "answer": "B",
+    "solution": "Dehydrohalogenation of a dihalide to an alkyne requires two successive eliminations of $\\text{HX}$: first with alcoholic $\\text{KOH}$ to form a vinyl halide, and then with the stronger base $\\text{NaNH}_2$ to form the alkyne."
+  },
+  {
+    "id": "chm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In Frankland's reaction, which metal is used in place of sodium ($\\text{Na}$) to couple alkyl halides?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Zinc ($\\text{Zn}$)"
+      },
+      {
+        "id": "B",
+        "text": "Potassium ($\\text{K}$)"
+      },
+      {
+        "id": "C",
+        "text": "Copper ($\\text{Cu}$)"
+      },
+      {
+        "id": "D",
+        "text": "Iron ($\\text{Fe}$)"
+      }
+    ],
+    "answer": "A",
+    "solution": "When zinc ($\\text{Zn}$) is used instead of sodium ($\\text{Na}$) in the coupling of alkyl halides, the reaction is called Frankland's reaction."
+  },
+  {
+    "id": "chm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Treatment of 1,2-dihalopropane ($\\text{CH}_3\\text{CHXCH}_2\\text{X}$) with aqueous $\\text{KOH}$ yields:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Propanal"
+      },
+      {
+        "id": "B",
+        "text": "Acetone"
+      },
+      {
+        "id": "C",
+        "text": "Propane-1,2-diol"
+      },
+      {
+        "id": "D",
+        "text": "Propyne"
+      }
+    ],
+    "answer": "C",
+    "solution": "1,2-Dihalopropane is a vicinal dihalide. Hydrolysis with $\\text{KOH(aq.)}$ replaces both halogens with $-\\text{OH}$ groups to yield the glycol propane-1,2-diol ($\\text{CH}_3\\text{CH(OH)CH}_2\\text{OH}$)."
+  },
+  {
+    "id": "chm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is the reactivity of geminal dihalides lower than that of vicinal dihalides or monohalides?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Geminal dihalides form unstable glycols"
+      },
+      {
+        "id": "B",
+        "text": "The strong $-\\text{I}$ effect of one halogen makes the other halogen harder to replace"
+      },
+      {
+        "id": "C",
+        "text": "Geminal dihalides cannot react with aqueous $\\text{KOH}$"
+      },
+      {
+        "id": "D",
+        "text": "Vicinal dihalides have a higher boiling point"
+      }
+    ],
+    "answer": "B",
+    "solution": "In a geminal dihalide, both halogens are on the same carbon. The strong electron-withdrawing $-\\text{I}$ effect of one halogen makes the second halogen atom much harder to displace."
+  },
+  {
+    "id": "chm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following chlorobenzene derivatives undergoes hydrolysis most easily?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chlorobenzene"
+      },
+      {
+        "id": "B",
+        "text": "$p$-Nitrochlorobenzene"
+      },
+      {
+        "id": "C",
+        "text": "2,4-Dinitrochlorobenzene"
+      },
+      {
+        "id": "D",
+        "text": "2,4,6-Trinitrochlorobenzene"
+      }
+    ],
+    "answer": "D",
+    "solution": "Increasing the number of meta-directing $-\\text{NO}_2$ groups on the chlorobenzene ring increases its susceptibility to nucleophilic aromatic substitution (hydrolysis). Thus, 2,4,6-trinitrochlorobenzene hydrolyzes most easily."
+  },
+  {
+    "id": "chm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An unknown dihalide $\\text{C}_3\\text{H}_6\\text{Cl}_2$ gives acetone ($\\text{CH}_3\\text{COCH}_3$) upon hydrolysis with $\\text{KOH(aq.)}$. What is the structure of the dihalide?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1,2-Dichloropropane"
+      },
+      {
+        "id": "B",
+        "text": "1,3-Dichloropropane"
+      },
+      {
+        "id": "C",
+        "text": "2,2-Dichloropropane"
+      },
+      {
+        "id": "D",
+        "text": "1,1-Dichloropropane"
+      }
+    ],
+    "answer": "C",
+    "solution": "Aqueous $\\text{KOH}$ distinguishes geminal from vicinal dihalides: internal geminal dihalides ($\\text{CH}_3\\text{CX}_2\\text{CH}_3$, i.e., 2,2-dichloropropane) hydrolyze to ketones such as acetone ($\\text{CH}_3\\text{COCH}_3$), whereas 1,1-dichloropropane gives propanal and 1,2-dichloropropane gives propane-1,2-diol."
+  }
+]

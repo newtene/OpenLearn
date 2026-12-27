@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cat-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which two fundamental properties of transition metals primarily account for their strong catalytic activity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "High density and low ionisation enthalpy"
+      },
+      {
+        "id": "B",
+        "text": "Ability to adopt multiple oxidation states and to form complexes"
+      },
+      {
+        "id": "C",
+        "text": "Completely filled $d$ orbitals and high melting points"
+      },
+      {
+        "id": "D",
+        "text": "Diamagnetism and ability to form interstitial compounds"
+      }
+    ],
+    "answer": "B",
+    "solution": "Transition metals and their compounds owe their catalytic activity to their ability to adopt multiple oxidation states and to form intermediate complexes with reactants."
+  },
+  {
+    "id": "cat-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which catalyst is used in the Contact process to convert $\\text{SO}_2$ to $\\text{SO}_3$ for the manufacture of $\\text{H}_2\\text{SO}_4$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{TiCl}_3$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{MnO}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{V}_2\\text{O}_5$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{CuCl}_2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Vanadium(V) oxide ($\\text{V}_2\\text{O}_5$) is used as the catalyst to convert $\\text{SO}_2$ to $\\text{SO}_3$ in the Contact process for making $\\text{H}_2\\text{SO}_4$."
+  },
+  {
+    "id": "cat-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In solid-surface catalysis by first-row transition metals, which electrons are utilised to form bonds between reactant molecules and surface atoms, and what is the resulting effect?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3d$ and $4s$ electrons; reactant concentration increases at the surface and reactant bonds weaken, lowering activation energy"
+      },
+      {
+        "id": "B",
+        "text": "$4s$ and $4p$ electrons; reactant bonds strengthen, increasing activation energy"
+      },
+      {
+        "id": "C",
+        "text": "Only $3d$ electrons; reactant concentration decreases at the surface"
+      },
+      {
+        "id": "D",
+        "text": "$3p$ and $3d$ electrons; the overall enthalpy change ($\\Delta H$) of the reaction becomes more negative"
+      }
+    ],
+    "answer": "A",
+    "solution": "First-row transition metals use $3d$ and $4s$ electrons to bond with reactant molecules at the solid surface, increasing local reactant concentration and weakening bonds in the reacting molecules, which lowers the activation energy."
+  },
+  {
+    "id": "cat-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following catalyst–process pairs is INCORRECTLY matched?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{TiCl}_3$   Ziegler-Natta catalyst for polythene"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CuCl}_2$   Deacon process for making $\\text{Cl}_2$ from $\\text{HCl}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Pt}/\\text{Rh}$   Ostwald process for oxidising $\\text{NH}_3$ to $\\text{NO}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{FeCl}_3$   Direct process for manufacturing $(\\text{CH}_3)_2\\text{SiCl}_2$"
+      }
+    ],
+    "answer": "D",
+    "solution": "$\\text{FeCl}_3$ is used in the production of $\\text{CCl}_4$ from $\\text{CS}_2$ and $\\text{Cl}_2$. The direct process for manufacturing $(\\text{CH}_3)_2\\text{SiCl}_2$ (used to make silicones) uses $\\text{Cu}$ as the catalyst."
+  },
+  {
+    "id": "cat-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When $\\text{Fe}^{3+}$ catalyses the reaction $2\\text{I}^- + \\text{S}_2\\text{O}_8^{2-} \\rightarrow \\text{I}_2 + 2\\text{SO}_4^{2-}$, which sequence of redox steps occurs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\text{Fe}^{3+} + \\text{S}_2\\text{O}_8^{2-} \\rightarrow 2\\text{Fe}^{4+} + 2\\text{SO}_4^{2-}$, followed by $2\\text{Fe}^{4+} + 2\\text{I}^- \\rightarrow 2\\text{Fe}^{3+} + \\text{I}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\text{Fe}^{3+} + 2\\text{I}^- \\rightarrow 2\\text{Fe}^{2+} + \\text{I}_2$, followed by $2\\text{Fe}^{2+} + \\text{S}_2\\text{O}_8^{2-} \\rightarrow 2\\text{Fe}^{3+} + 2\\text{SO}_4^{2-}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Fe}^{3+} + \\text{I}^- \\rightarrow \\text{Fe}^0 + \\text{I}_2$, followed by $\\text{Fe}^0 + \\text{S}_2\\text{O}_8^{2-} \\rightarrow \\text{Fe}^{3+} + 2\\text{SO}_4^{2-}$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\text{Fe}^{2+} + 2\\text{I}^- \\rightarrow 2\\text{Fe}^{3+} + \\text{I}_2$, followed by $2\\text{Fe}^{3+} + \\text{S}_2\\text{O}_8^{2-} \\rightarrow 2\\text{Fe}^{2+} + 2\\text{SO}_4^{2-}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Iron(III) first oxidises iodide to iodine while being reduced to iron(II): $$2\\text{Fe}^{3+} + 2\\text{I}^- \\rightarrow 2\\text{Fe}^{2+} + \\text{I}_2$$ Then iron(II) reduces persulphate to sulphate while regenerating iron(III): $$2\\text{Fe}^{2+} + \\text{S}_2\\text{O}_8^{2-} \\rightarrow 2\\text{Fe}^{3+} + 2\\text{SO}_4^{2-}$$"
+  },
+  {
+    "id": "cat-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A chemist needs three catalysts for the following steps: (i) converting $\\text{C}_2\\text{H}_4 + \\text{H}_2\\text{O}$ to $\\text{CH}_3\\text{CHO}$, (ii) oxidising a cyclohexanol/cyclohexanone mixture to adipic acid for nylon-66, and (iii) oxidising alcohols to aldehydes. Which set of catalysts is required?",
+    "options": [
+      {
+        "id": "A",
+        "text": "(i) $\\text{Pd}$, (ii) $\\text{Ni}$, (iii) $\\text{Pt}/\\text{PtO}$"
+      },
+      {
+        "id": "B",
+        "text": "(i) $\\text{PdCl}_2$, (ii) $\\text{Cu}/\\text{V}$, (iii) $\\text{FeSO}_4 + \\text{H}_2\\text{O}_2$"
+      },
+      {
+        "id": "C",
+        "text": "(i) $\\text{CuCl}_2$, (ii) $\\text{V}_2\\text{O}_5$, (iii) $\\text{MnO}_2$"
+      },
+      {
+        "id": "D",
+        "text": "(i) $\\text{PdCl}_2$, (ii) $\\text{Cu}$, (iii) $\\text{FeCl}_3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "$\\text{PdCl}_2$ is used in the Wacker process ($\\text{C}_2\\text{H}_4 + \\text{H}_2\\text{O} + \\text{PdCl}_2 \\rightarrow \\text{CH}_3\\text{CHO} + 2\\text{HCl} + \\text{Pd}$), $\\text{Cu}/\\text{V}$ oxidises cyclohexanol/cyclohexanone to adipic acid for nylon-66, and $\\text{FeSO}_4 + \\text{H}_2\\text{O}_2$ (Fenton's reagent) oxidises alcohols to aldehydes."
+  }
+]

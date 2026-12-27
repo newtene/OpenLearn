@@ -1,0 +1,158 @@
+[
+  {
+    "id": "clb-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the dimensional formula of the permittivity of free space $\\varepsilon_0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[M^{-1} L^{-3} T^4 A^2]$"
+      },
+      {
+        "id": "B",
+        "text": "$[M^1 L^3 T^{-4} A^{-2}]$"
+      },
+      {
+        "id": "C",
+        "text": "$[M^{-1} L^{-2} T^4 A^2]$"
+      },
+      {
+        "id": "D",
+        "text": "$[M^1 L^1 T^{-3} A^{-1}]$"
+      }
+    ],
+    "answer": "A",
+    "solution": "From Coulomb's law, $\\varepsilon_0 = \\frac{q_1 q_2}{4\\pi F r^2}$. Substituting $[q] = [T^1 A^1]$, $[F] = [M^1 L^1 T^{-2}]$, and $[r] = [L^1]$ gives $[\\varepsilon_0] = \\frac{[T^2 A^2]}{[M^1 L^1 T^{-2}][L^2]} = [M^{-1} L^{-3} T^4 A^2]$."
+  },
+  {
+    "id": "clb-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Two point charges separated by a fixed distance repel each other with a force of $243\\text{ N}$ in vacuum. If the entire system is placed in an infinitely extended medium of water ($\\varepsilon_r = 81$) at the same separation, what is the new force between them?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$19683\\text{ N}$"
+      },
+      {
+        "id": "B",
+        "text": "$81\\text{ N}$"
+      },
+      {
+        "id": "C",
+        "text": "$3\\text{ N}$"
+      },
+      {
+        "id": "D",
+        "text": "$0\\text{ N}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In an infinitely extended medium of relative permittivity $\\varepsilon_r$, the electrostatic force is $F_{\\text{medium}} = \\frac{F_{\\text{vacuum}}}{\\varepsilon_r} = \\frac{243}{81} = 3\\text{ N}$."
+  },
+  {
+    "id": "clb-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In an isolated two-particle system where the particles interact only via electrostatic force, which of the following statements is true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The force is non-conservative, so work done in a closed loop is non-zero."
+      },
+      {
+        "id": "B",
+        "text": "The angular momentum of one particle with respect to the other is conserved."
+      },
+      {
+        "id": "C",
+        "text": "The heavier particle always experiences a smaller electrostatic force."
+      },
+      {
+        "id": "D",
+        "text": "The force acts perpendicular to the line joining the two charges."
+      }
+    ],
+    "answer": "B",
+    "solution": "The electrostatic force between two point charges is a central force (always acting along the line joining the two charges) and is conservative. Because it is a central force, in the absence of external forces, the angular momentum of one particle with respect to the other is conserved."
+  },
+  {
+    "id": "clb-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "$ABC$ is a right-angled triangle with $AB = 3\\text{ cm}$, $BC = 4\\text{ cm}$, and $\\angle ABC = \\frac{\\pi}{2}$. Three charges $+15\\text{ esu}$, $+12\\text{ esu}$, and $-20\\text{ esu}$ are placed at $A$, $B$, and $C$ respectively. What is the net force acting on the charge at $B$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$125\\text{ dyne}$"
+      },
+      {
+        "id": "B",
+        "text": "$35\\text{ dyne}$"
+      },
+      {
+        "id": "C",
+        "text": "$25\\text{ dyne}$"
+      },
+      {
+        "id": "D",
+        "text": "$0\\text{ dyne}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In CGS units, $F_A = \\frac{15 \\times 12}{3^2} = 20\\text{ dyne}$ and $F_C = \\frac{12 \\times 20}{4^2} = 15\\text{ dyne}$. Since $\\angle ABC = 90^\\circ$, the two forces are perpendicular, so $F_{\\text{net}} = \\sqrt{20^2 + 15^2} = \\sqrt{625} = 25\\text{ dyne}$."
+  },
+  {
+    "id": "clb-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two equal point charges $Q$ are separated by a distance $d$. A third charge $q$ is placed on the perpendicular bisector of the line joining them at a distance $x$ from the midpoint. At what value of $x$ does $q$ experience the maximum electrostatic force?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x = \\pm \\frac{d}{\\sqrt{2}}$"
+      },
+      {
+        "id": "B",
+        "text": "$x = \\pm \\frac{d}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$x = \\pm \\frac{d}{2\\sqrt{2}}$"
+      },
+      {
+        "id": "D",
+        "text": "$x = \\pm \\frac{d}{2\\sqrt{3}}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The net force along the perpendicular bisector is $F_{\\text{net}} = \\frac{2 Q q x}{4\\pi\\varepsilon_0 (x^2 + d^2/4)^{3/2}}$. Setting $\\frac{dF_{\\text{net}}}{dx} = 0$ gives $(x^2 + \\frac{d^2}{4}) - 3x^2 = 0$, so $2x^2 = \\frac{d^2}{4}$ and $x = \\pm \\frac{d}{2\\sqrt{2}}$."
+  },
+  {
+    "id": "clb-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Equal charges $Q$ are placed at the four corners $A, B, C, D$ of a square of side $a$ in order. What is the magnitude of the net electrostatic force on the charge at $B$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{3 Q^2}{4\\pi\\varepsilon_0 a^2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{4 Q^2}{4\\pi\\varepsilon_0 a^2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\left(\\frac{1 + 2\\sqrt{2}}{2}\\right)\\frac{Q^2}{4\\pi\\varepsilon_0 a^2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\left(2 + \\frac{1}{\\sqrt{2}}\\right)\\frac{Q^2}{4\\pi\\varepsilon_0 a^2}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The adjacent charges at $A$ and $C$ each exert a force $F = \\frac{Q^2}{4\\pi\\varepsilon_0 a^2}$ at $90^\\circ$ to each other, giving a resultant $F_{AC} = \\sqrt{2}\\frac{Q^2}{4\\pi\\varepsilon_0 a^2}$ along the diagonal $DB$. The opposite charge at $D$ is at distance $a\\sqrt{2}$ and exerts $F_D = \\frac{Q^2}{4\\pi\\varepsilon_0 (2a^2)}$ in the same diagonal direction. Adding them gives $F_{\\text{net}} = \\left(\\sqrt{2} + \\frac{1}{2}\\right)\\frac{Q^2}{4\\pi\\varepsilon_0 a^2} = \\left(\\frac{1 + 2\\sqrt{2}}{2}\\right)\\frac{Q^2}{4\\pi\\varepsilon_0 a^2}$."
+  }
+]

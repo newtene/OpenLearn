@@ -1,0 +1,158 @@
+[
+  {
+    "id": "sub-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Under which conditions is electrical discharge observed through gases in a cathode ray discharge tube?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Very high pressure and very low voltage"
+      },
+      {
+        "id": "B",
+        "text": "Very low pressure and very high voltage"
+      },
+      {
+        "id": "C",
+        "text": "Atmospheric pressure and moderate voltage"
+      },
+      {
+        "id": "D",
+        "text": "Very low pressure and zero voltage"
+      }
+    ],
+    "answer": "B",
+    "solution": "Electrical discharge through gases in a cathode ray tube is observed only at very low pressures (adjusted by evacuation) and very high voltages across the electrodes."
+  },
+  {
+    "id": "sub-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement about cathode rays is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Their properties depend on the nature of the gas in the tube."
+      },
+      {
+        "id": "B",
+        "text": "Their properties depend on the metal used for the cathode."
+      },
+      {
+        "id": "C",
+        "text": "Their properties are independent of both the electrode material and the gas present."
+      },
+      {
+        "id": "D",
+        "text": "They travel from the anode toward the cathode."
+      }
+    ],
+    "answer": "C",
+    "solution": "Cathode rays start from the cathode and move toward the anode, and their characteristics do not depend on the electrode material or the nature of the gas in the tube, proving that electrons are basic constituents of all atoms."
+  },
+  {
+    "id": "sub-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In J.J. Thomson's experiment to measure $e/m_e$, how are the electric and magnetic fields oriented relative to each other and to the electron beam?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Parallel to each other and parallel to the electron beam"
+      },
+      {
+        "id": "B",
+        "text": "Parallel to each other and perpendicular to the electron beam"
+      },
+      {
+        "id": "C",
+        "text": "Perpendicular to each other and both perpendicular to the electron beam"
+      },
+      {
+        "id": "D",
+        "text": "Perpendicular to each other with the magnetic field parallel to the electron beam"
+      }
+    ],
+    "answer": "C",
+    "solution": "J.J. Thomson applied electrical and magnetic fields perpendicular to each other as well as perpendicular to the path of the electrons so their deflections could be balanced."
+  },
+  {
+    "id": "sub-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In Millikan's oil drop experiment, how did the oil droplets acquire their electrical charge, and how was $e$ determined from the droplet charges?",
+    "options": [
+      {
+        "id": "A",
+        "text": "By heating the oil; $e$ was taken as the average of all droplet charges."
+      },
+      {
+        "id": "B",
+        "text": "By colliding with gaseous ions produced by X-rays; $e$ was taken as the highest common factor (HCF) of droplet charges."
+      },
+      {
+        "id": "C",
+        "text": "By friction against the atomizer; $e$ was taken as the largest droplet charge."
+      },
+      {
+        "id": "D",
+        "text": "By connecting the oil reservoir to a battery; $e$ was taken as the lowest common multiple of droplet charges."
+      }
+    ],
+    "answer": "B",
+    "solution": "Millikan ionized the air inside the chamber using a beam of X-rays, and the oil droplets acquired charge by colliding with gaseous ions. Since $q = ne$, the highest common factor (HCF) of the droplet charges gave the charge on an electron."
+  },
+  {
+    "id": "sub-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which nuclear reaction represents Chadwick's 1932 discovery of the neutron?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$^9_4\\text{Be} + ^4_2\\text{He} \\rightarrow ^{12}_6\\text{C} + ^1_0\\text{n}$"
+      },
+      {
+        "id": "B",
+        "text": "$^{12}_6\\text{C} + ^4_2\\text{He} \\rightarrow ^{15}_8\\text{O} + ^1_0\\text{n}$"
+      },
+      {
+        "id": "C",
+        "text": "$^9_4\\text{Be} + ^1_1\\text{H} \\rightarrow ^9_5\\text{B} + ^1_0\\text{n}$"
+      },
+      {
+        "id": "D",
+        "text": "$^4_2\\text{He} + ^1_1\\text{H} \\rightarrow ^4_3\\text{Li} + ^1_0\\text{n}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Chadwick bombarded beryllium ($^9_4\\text{Be}$) with $\\alpha$-particles ($^4_2\\text{He}$), producing carbon ($^{12}_6\\text{C}$) and emitting neutral particles called neutrons ($^1_0\\text{n}$)."
+  },
+  {
+    "id": "sub-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the correct increasing order of specific charge ($e/m$) among the ions $\\text{Na}^+$, $\\text{Li}^+$, $\\text{F}^-$, $\\text{Mg}^{2+}$, and $\\text{Al}^{3+}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Li}^+ < \\text{Al}^{3+} < \\text{Mg}^{2+} < \\text{F}^- < \\text{Na}^+$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Na}^+ < \\text{F}^- < \\text{Mg}^{2+} < \\text{Al}^{3+} < \\text{Li}^+$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{F}^- < \\text{Na}^+ < \\text{Li}^+ < \\text{Mg}^{2+} < \\text{Al}^{3+}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Na}^+ < \\text{Mg}^{2+} < \\text{F}^- < \\text{Li}^+ < \\text{Al}^{3+}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Computing the magnitude of charge divided by mass in amu: $\\text{Na}^+ = 1/23 \\approx 0.0435$, $\\text{F}^- = 1/19 \\approx 0.0526$, $\\text{Mg}^{2+} = 2/24 = 1/12 \\approx 0.0833$, $\\text{Al}^{3+} = 3/27 = 1/9 \\approx 0.1111$, and $\\text{Li}^+ = 1/7 \\approx 0.1429$. Thus $\\text{Na}^+ < \\text{F}^- < \\text{Mg}^{2+} < \\text{Al}^{3+} < \\text{Li}^+$."
+  }
+]

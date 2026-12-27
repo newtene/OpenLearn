@@ -1,0 +1,158 @@
+[
+  {
+    "id": "comp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following represents the correct sequence of components in a complete IUPAC name?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Primary prefix + Secondary prefix + Word root + Primary suffix + Secondary suffix"
+      },
+      {
+        "id": "B",
+        "text": "Secondary prefix + Primary prefix + Word root + Primary suffix + Secondary suffix"
+      },
+      {
+        "id": "C",
+        "text": "Secondary prefix + Word root + Primary prefix + Secondary suffix + Primary suffix"
+      },
+      {
+        "id": "D",
+        "text": "Word root + Primary prefix + Secondary prefix + Primary suffix + Secondary suffix"
+      }
+    ],
+    "answer": "B",
+    "solution": "A complete IUPAC name always follows the fixed sequence: $\\text{Secondary prefix} + \\text{Primary prefix} + \\text{Word root} + \\text{Primary suffix} + \\text{Secondary suffix}$."
+  },
+  {
+    "id": "comp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the word roots for principal carbon chains containing $11$ and $13$ carbon atoms, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Undec and Tridec"
+      },
+      {
+        "id": "B",
+        "text": "Dodec and Tridec"
+      },
+      {
+        "id": "C",
+        "text": "Dec and Undec"
+      },
+      {
+        "id": "D",
+        "text": "Non and Dodec"
+      }
+    ],
+    "answer": "A",
+    "solution": "According to the IUPAC word root table, $11$ carbons correspond to **Undec**, $12$ carbons to **Dodec**, and $13$ carbons to **Tridec**."
+  },
+  {
+    "id": "comp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which combination of word root, primary suffix, and secondary suffix correctly produces the IUPAC name **Propenal** ($\\text{CH}_2=\\text{CHCHO}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Eth + en(e) + al"
+      },
+      {
+        "id": "B",
+        "text": "Prop + an(e) + al"
+      },
+      {
+        "id": "C",
+        "text": "Prop + en(e) + al"
+      },
+      {
+        "id": "D",
+        "text": "Prop + en(e) + ol"
+      }
+    ],
+    "answer": "C",
+    "solution": "In $\\text{CH}_2=\\text{CHCHO}$, there are $3$ carbons in the principal chain (including the $-\\text{CHO}$ carbon), giving the word root **Prop**. The $\\text{C}=\\text{C}$ double bond gives the primary suffix **en(e)**, and the aldehyde group ($-\\text{CHO}$) gives the secondary suffix **-al**, forming **Propenal**."
+  },
+  {
+    "id": "comp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is the terminal 'e' of the primary suffix retained in **Propanenitrile** ($\\text{CH}_3\\text{CH}_2\\text{CN}$) but dropped in **Propanamine** ($\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{NH}_2$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nitriles have a triple bond whereas amines have only single bonds."
+      },
+      {
+        "id": "B",
+        "text": "The secondary suffix `-nitrile` starts with a consonant, whereas `-amine` starts with a vowel."
+      },
+      {
+        "id": "C",
+        "text": "The carbon of $-\\text{CN}$ is not counted in the word root."
+      },
+      {
+        "id": "D",
+        "text": "Amines are always treated as secondary prefixes."
+      }
+    ],
+    "answer": "B",
+    "solution": "The terminal 'e' of `-ane`, `-ene`, or `-yne` is dropped only when followed by a secondary suffix beginning with a vowel (such as `-amine`, `-ol`, `-al`, or `-oic acid`). Since `-nitrile` begins with the consonant 'n', the 'e' is retained in **Propanenitrile**."
+  },
+  {
+    "id": "comp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following groups is **always** treated as a substituent (secondary prefix) in IUPAC nomenclature, regardless of whether the compound is monofunctional or polyfunctional?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-\\text{OH}$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\text{CN}$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\text{NO}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\text{CHO}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Halo groups ($-\\text{F}$, $-\\text{Cl}$, $-\\text{Br}$, $-\\text{I}$), nitroso ($-\\text{NO}$), and nitro ($-\\text{NO}_2$) are always treated as substituents (secondary prefixes) and never as principal functional groups with a secondary suffix."
+  },
+  {
+    "id": "comp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An organic compound has a 7-carbon saturated principal chain with an ethyl group at C3, methyl groups at C2 and C3, and a propyl group at C4. What is its correct IUPAC name?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2,3-Dimethyl-3-ethyl-4-propylheptane"
+      },
+      {
+        "id": "B",
+        "text": "3-Ethyl-2,3-dimethyl-4-propylheptane"
+      },
+      {
+        "id": "C",
+        "text": "4-Propyl-3-ethyl-2,3-dimethylheptane"
+      },
+      {
+        "id": "D",
+        "text": "3-Ethyl-4-propyl-2,3-dimethylheptane"
+      }
+    ],
+    "answer": "B",
+    "solution": "Substituents are listed in alphabetical order before the parent name (`heptane`), and numerical prefixes like `di` are ignored when alphabetizing. Comparing `ethyl`, `methyl`, and `propyl`, `ethyl` comes first, followed by `dimethyl`, then `propyl`, giving **3-Ethyl-2,3-dimethyl-4-propylheptane**."
+  }
+]

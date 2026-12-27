@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cor-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to the modern (electronic) concept, which process defines oxidation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Electronation (gain of one or more electrons)"
+      },
+      {
+        "id": "B",
+        "text": "De-electronation (loss of one or more electrons)"
+      },
+      {
+        "id": "C",
+        "text": "Decrease in positive valency"
+      },
+      {
+        "id": "D",
+        "text": "Addition of hydrogen to a compound"
+      }
+    ],
+    "answer": "B",
+    "solution": "Under the modern (electronic) concept, oxidation is defined as de-electronation, which is the loss of one or more electrons by an atom, ion, or molecule (for example, $\\text{Mg} \\to \\text{Mg}^{2+} + 2e^-$)."
+  },
+  {
+    "id": "cor-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the reaction $\\text{H}_2\\text{O} + \\text{C} \\to \\text{CO} + \\text{H}_2$ (water gas formation), which statement is correct under the classical concept?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{H}_2\\text{O}$ is reduced because oxygen is removed from it"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{H}_2\\text{O}$ is oxidized because hydrogen is formed"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{C}$ is reduced because it combines with oxygen"
+      },
+      {
+        "id": "D",
+        "text": "Neither oxidation nor reduction takes place"
+      }
+    ],
+    "answer": "A",
+    "solution": "In $\\text{H}_2\\text{O} \\text{ (Steam)} + \\text{C} \\text{ (Coke)} \\to \\text{CO} + \\text{H}_2$, oxygen is removed from $\\text{H}_2\\text{O}$ to form $\\text{H}_2$, so $\\text{H}_2\\text{O}$ undergoes reduction. Meanwhile, oxygen is added to $\\text{C}$ to form $\\text{CO}$, so $\\text{C}$ undergoes oxidation."
+  },
+  {
+    "id": "cor-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following half-reactions represents **oxidation**?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Sn}^{4+} + 2e^- \\to \\text{Sn}^{2+}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{MnO}_4^- + e^- \\to \\text{MnO}_4^{2-}$"
+      },
+      {
+        "id": "C",
+        "text": "$[\\text{Fe(CN)}_6]^{4-} \\to [\\text{Fe(CN)}_6]^{3-} + e^-$"
+      },
+      {
+        "id": "D",
+        "text": "$[\\text{Fe(CN)}_6]^{3-} + e^- \\to [\\text{Fe(CN)}_6]^{4-}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In $[\\text{Fe(CN)}_6]^{4-} \\to [\\text{Fe(CN)}_6]^{3-} + e^-$, the ferrocyanide ion loses an electron (charge increases from $-4$ to $-3$), which is de-electronation (oxidation). All other options show gain of electrons (reduction)."
+  },
+  {
+    "id": "cor-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the reaction $2\\text{KI} + \\text{Cl}_2 \\to 2\\text{KCl} + \\text{I}_2$, $\\text{KI}$ is oxidized because:",
+    "options": [
+      {
+        "id": "A",
+        "text": "An electronegative element is removed from $\\text{KI}$"
+      },
+      {
+        "id": "B",
+        "text": "An electropositive element ($\\text{K}$) is removed from $\\text{KI}$"
+      },
+      {
+        "id": "C",
+        "text": "Oxygen is added to $\\text{KI}$"
+      },
+      {
+        "id": "D",
+        "text": "The positive valency of $\\text{K}$ decreases"
+      }
+    ],
+    "answer": "B",
+    "solution": "Under the classical concept, removal of an electropositive element (such as potassium, $\\text{K}$, from $\\text{KI}$ to leave $\\text{I}_2$) is defined as oxidation."
+  },
+  {
+    "id": "cor-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following reactions is **NOT** a redox reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\text{HgCl}_2 + \\text{SnCl}_2 \\to \\text{Hg}_2\\text{Cl}_2 + \\text{SnCl}_4$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CuSO}_4 + \\text{Fe} \\to \\text{FeSO}_4 + \\text{Cu}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{AgNO}_3 + \\text{NaCl} \\to \\text{AgCl} + \\text{NaNO}_3$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\text{K}_2\\text{MnO}_4 + \\text{Cl}_2 \\to 2\\text{KCl} + 2\\text{KMnO}_4$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In $\\text{AgNO}_3 + \\text{NaCl} \\to \\text{AgCl} + \\text{NaNO}_3$, none of the elements change their oxidation numbers ($\\text{Ag}$ stays $+1$, $\\text{N}$ stays $+5$, $\\text{O}$ stays $-2$, $\\text{Na}$ stays $+1$, $\\text{Cl}$ stays $-1$). Therefore, neither oxidation nor reduction occurs."
+  },
+  {
+    "id": "cor-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the reaction $2\\text{MnO}_4^- + 6\\text{H}^+ + 5\\text{H}_2\\text{S} \\to 2\\text{Mn}^{2+} + 5\\text{S} + 8\\text{H}_2\\text{O}$, which pair correctly identifies the oxidant and the reductant?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oxidant: $\\text{MnO}_4^-$; Reductant: $\\text{H}_2\\text{S}$"
+      },
+      {
+        "id": "B",
+        "text": "Oxidant: $\\text{H}_2\\text{S}$; Reductant: $\\text{MnO}_4^-$"
+      },
+      {
+        "id": "C",
+        "text": "Oxidant: $\\text{H}^+$; Reductant: $\\text{H}_2\\text{S}$"
+      },
+      {
+        "id": "D",
+        "text": "Oxidant: $\\text{MnO}_4^-$; Reductant: $\\text{H}^+$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In this reaction, the oxidation number of $\\text{Mn}$ decreases from $+7$ in $\\text{MnO}_4^-$ to $+2$ in $\\text{Mn}^{2+}$, so $\\text{MnO}_4^-$ is reduced and acts as the oxidant. The oxidation number of $\\text{S}$ increases from $-2$ in $\\text{H}_2\\text{S}$ to $0$ in $\\text{S}$, so $\\text{H}_2\\text{S}$ is oxidized and acts as the reductant."
+  }
+]

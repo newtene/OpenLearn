@@ -1,0 +1,158 @@
+[
+  {
+    "id": "det-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement accurately describes synthetic detergents?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They contain sodium stearate mixed with glycerol and fail in hard water."
+      },
+      {
+        "id": "B",
+        "text": "They have all the properties of soaps, contain no soap, and work in both soft and hard water."
+      },
+      {
+        "id": "C",
+        "text": "They only work in hot, soft water because they precipitate with calcium ions."
+      },
+      {
+        "id": "D",
+        "text": "They are exclusively non-ionic compounds derived from stearic acid."
+      }
+    ],
+    "answer": "B",
+    "solution": "Synthetic detergents are cleansing agents that have all the properties of soaps without containing any soap. They produce foam and clean effectively in both soft and hard water, and some even work in ice-cold water."
+  },
+  {
+    "id": "det-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which category of synthetic detergents is commonly used in liquid dishwashing detergents?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Anionic detergents"
+      },
+      {
+        "id": "B",
+        "text": "Cationic detergents"
+      },
+      {
+        "id": "C",
+        "text": "Non-ionic detergents"
+      },
+      {
+        "id": "D",
+        "text": "Quaternary ammonium bromides"
+      }
+    ],
+    "answer": "C",
+    "solution": "Liquid dishwashing detergents are of the non-ionic type, meaning they contain no ions in their constitution and are formed from reactions such as stearic acid with polyethyleneglycol."
+  },
+  {
+    "id": "det-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the preparation of sodium laurylsulphate from lauryl alcohol ($\\text{CH}_3(\\text{CH}_2)_{10}\\text{CH}_2\\text{OH}$), which two reagents are used in sequence?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{NaOH(aq)}$ followed by $\\text{CaCl}_2$"
+      },
+      {
+        "id": "B",
+        "text": "Concentrated $\\text{H}_2\\text{SO}_4$ followed by $\\text{NaOH(aq)}$"
+      },
+      {
+        "id": "C",
+        "text": "Polyethyleneglycol followed by $\\text{H}_2\\text{SO}_4$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{HBr}$ followed by trimethylamine"
+      }
+    ],
+    "answer": "B",
+    "solution": "Lauryl alcohol is first treated with concentrated $\\text{H}_2\\text{SO}_4$ to form lauryl hydrogensulphate ($\\text{CH}_3(\\text{CH}_2)_{10}\\text{CH}_2\\text{OSO}_3\\text{H}$), which is then neutralised with $\\text{NaOH(aq)}$ to give sodium laurylsulphate ($\\text{CH}_3(\\text{CH}_2)_{10}\\text{CH}_2\\text{OSO}_3^-\\text{Na}^+$)."
+  },
+  {
+    "id": "det-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following correctly describes cetyltrimethylammonium bromide, $[\\text{CH}_3(\\text{CH}_2)_{15}\\text{N}(\\text{CH}_3)_3]^+\\text{Br}^-$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is an anionic detergent used in toothpastes."
+      },
+      {
+        "id": "B",
+        "text": "It is a non-ionic detergent used in liquid dishwashing liquids."
+      },
+      {
+        "id": "C",
+        "text": "It is a cationic detergent with germicidal properties used in hair conditioners."
+      },
+      {
+        "id": "D",
+        "text": "It is an insoluble calcium salt formed when soap reacts with hard water."
+      }
+    ],
+    "answer": "C",
+    "solution": "Cetyltrimethylammonium bromide is a popular cationic detergent (a quaternary ammonium salt with a long hydrocarbon chain and a positively charged nitrogen atom). Cationic detergents have germicidal properties, are expensive, and are used in hair conditioners."
+  },
+  {
+    "id": "det-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why do certain synthetic detergents persist even after sewage treatment and cause foaming in rivers, ponds, and streams?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They contain quaternary ammonium ions that react with river $\\text{Ca}^{2+}$ ions."
+      },
+      {
+        "id": "B",
+        "text": "They have highly branched hydrocarbon chains that bacteria cannot degrade easily."
+      },
+      {
+        "id": "C",
+        "text": "They are unbranched chains that resist bacterial breakdown in cold water."
+      },
+      {
+        "id": "D",
+        "text": "They hydrolyse into glycerol and insoluble stearates in sewage effluents."
+      }
+    ],
+    "answer": "B",
+    "solution": "When a detergent has a highly branched hydrocarbon chain, bacteria cannot degrade it easily. Slow degradation causes the detergent to accumulate in effluents, persist even after sewage treatment, and cause foaming and water pollution in rivers, ponds, and streams."
+  },
+  {
+    "id": "det-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which pair of statements is completely correct regarding non-ionic detergents and their cleansing mechanism?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are formed from stearic acid and polyethyleneglycol with loss of $\\text{H}_2\\text{O}$, and they remove grease by micelle formation."
+      },
+      {
+        "id": "B",
+        "text": "They are formed from lauryl alcohol and polyethyleneglycol, and they remove grease without forming micelles."
+      },
+      {
+        "id": "C",
+        "text": "They contain acetate anions to stay neutral, and they fail in hard water."
+      },
+      {
+        "id": "D",
+        "text": "They are sodium salts of alkylbenzenesulphonic acids, and they work only in soft water."
+      }
+    ],
+    "answer": "A",
+    "solution": "Non-ionic detergents contain no ions and can be formed by reacting stearic acid with polyethyleneglycol (releasing $\\text{H}_2\\text{O}$). Their cleansing mechanism is the same as soaps: they remove grease and oil via micelle formation."
+  }
+]

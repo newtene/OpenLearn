@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pom-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement correctly describes the relationship between periodic motion and oscillatory motion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Every periodic motion is always oscillatory"
+      },
+      {
+        "id": "B",
+        "text": "Every oscillatory motion is always periodic"
+      },
+      {
+        "id": "C",
+        "text": "Every oscillatory motion need not be periodic, and every periodic motion need not be oscillatory"
+      },
+      {
+        "id": "D",
+        "text": "Periodic and oscillatory motions are completely unrelated"
+      }
+    ],
+    "answer": "C",
+    "solution": "A planet orbiting the Sun is periodic because it repeats at regular intervals, yet it is not oscillatory because it does not move back and forth about a mean position. Conversely, an oscillatory motion need not repeat in equal time intervals (for instance, if its amplitude decays over time)."
+  },
+  {
+    "id": "pom-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If a periodic motion has a time period $T = 0.04\\text{ s}$, what is its frequency $f$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.04\\text{ Hz}$"
+      },
+      {
+        "id": "B",
+        "text": "$25\\text{ Hz}$"
+      },
+      {
+        "id": "C",
+        "text": "$4\\text{ Hz}$"
+      },
+      {
+        "id": "D",
+        "text": "$50\\text{ Hz}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Frequency is the reciprocal of the time period: $$f = \\frac{1}{T} = \\frac{1}{0.04\\text{ s}} = 25\\text{ Hz}$$"
+  },
+  {
+    "id": "pom-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following functions is a harmonic function?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$y = A \\tan(\\omega t)$"
+      },
+      {
+        "id": "B",
+        "text": "$y = A \\sec(\\omega t)$"
+      },
+      {
+        "id": "C",
+        "text": "$y = A_0 e^{-kt} \\cos(\\omega t)$"
+      },
+      {
+        "id": "D",
+        "text": "$y = A \\cos(\\omega t)$"
+      }
+    ],
+    "answer": "D",
+    "solution": "A harmonic function is a trigonometric function of constant amplitude and single frequency; in basic form, only $\\sin$ and $\\cos$ functions are harmonic. Functions formed by $\\tan$, $\\cot$, $\\sec$, $\\csc$, or functions whose amplitude is not constant (such as $A_0 e^{-kt}\\cos(\\omega t)$), are non-harmonic."
+  },
+  {
+    "id": "pom-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the time period of the function $f(t) = \\sin(\\omega t) + \\cos(\\omega t)$, where $\\omega > 0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\pi}{\\omega}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2\\pi}{\\omega}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\pi}{2\\omega}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{4\\pi}{\\omega}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "We can write $\\sin(\\omega t) + \\cos(\\omega t) = \\sqrt{2}\\sin\\left(\\omega t + \\frac{\\pi}{4}\\right)$. Increasing $t$ by $\\frac{2\\pi}{\\omega}$ increases the angle by $2\\pi$, leaving the function unchanged. Hence the period is $T = \\frac{2\\pi}{\\omega}$."
+  },
+  {
+    "id": "pom-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the smallest time period of the function $f(t) = \\sin(\\omega t) + \\cos(2\\omega t) + \\sin(4\\omega t)$, where $\\omega > 0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\pi}{2\\omega}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\pi}{\\omega}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2\\pi}{\\omega}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{4\\pi}{\\omega}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The individual periods are $T_1 = \\frac{2\\pi}{\\omega} = T$ for $\\sin(\\omega t)$, $T_2 = \\frac{\\pi}{\\omega} = \\frac{T}{2}$ for $\\cos(2\\omega t)$, and $T_3 = \\frac{2\\pi}{4\\omega} = \\frac{T}{4}$ for $\\sin(4\\omega t)$. Because $T$ is an integer multiple of both $T_2$ and $T_3$, the smallest interval after which the entire sum repeats is $T = \\frac{2\\pi}{\\omega}$."
+  },
+  {
+    "id": "pom-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A ball is released from rest at a height $H = 40\\text{ m}$ on one of two frictionless $45^\\circ$ inclined planes connected at the bottom (neglect energy loss at the link, and take $g = 10\\text{ m/s}^2$). What is its time period of oscillation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4\\text{ s}$"
+      },
+      {
+        "id": "B",
+        "text": "$8\\text{ s}$"
+      },
+      {
+        "id": "C",
+        "text": "$12\\text{ s}$"
+      },
+      {
+        "id": "D",
+        "text": "$16\\text{ s}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "The time to slide down Incline 1 is $$T_1 = \\sqrt{\\frac{2H}{g\\sin^2 45^\\circ}} = \\sqrt{\\frac{2 \\times 40}{10 \\times \\frac{1}{2}}} = \\sqrt{16} = 4\\text{ s}$$ By energy conservation and symmetry, the time to climb up Incline 2 is $T_2 = 4\\text{ s}$. One full oscillation includes going across and returning back, so $T = 2(T_1 + T_2) = 2(4 + 4) = 16\\text{ s}$."
+  }
+]

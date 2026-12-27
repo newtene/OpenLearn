@@ -1,0 +1,158 @@
+[
+  {
+    "id": "env-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement best defines a pollutant?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only synthetic solid chemicals released by factories"
+      },
+      {
+        "id": "B",
+        "text": "A solid, liquid, or gaseous substance present in greater concentration than in natural abundance"
+      },
+      {
+        "id": "C",
+        "text": "Any gas found in the stratosphere above $10\\text{ km}$"
+      },
+      {
+        "id": "D",
+        "text": "Only gaseous compounds produced exclusively by human activities"
+      }
+    ],
+    "answer": "B",
+    "solution": "Pollutants can be solid, liquid, or gaseous substances present in greater concentration than in natural abundance, and they are produced due to human activities or natural happenings."
+  },
+  {
+    "id": "env-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Up to approximately what height from sea level does the troposphere extend?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sim 10\\text{ km}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sim 50\\text{ km}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sim 100\\text{ km}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sim 5\\text{ km}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The troposphere is the lowest region of the atmosphere where humans and other organisms live, and it extends up to a height of approximately $10\\text{ km}$ from sea level."
+  },
+  {
+    "id": "env-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which set of components accurately describes the composition of the stratosphere ($10\\text{ to }50\\text{ km}$ above sea level)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dinitrogen, carbon monoxide, smog, and high water vapour"
+      },
+      {
+        "id": "B",
+        "text": "Dinitrogen, dioxygen, ozone, and little water vapour"
+      },
+      {
+        "id": "C",
+        "text": "Dioxygen, hydrogen sulphide, dust, and mist"
+      },
+      {
+        "id": "D",
+        "text": "Carbon dioxide, hydrocarbons, fumes, and high water vapour"
+      }
+    ],
+    "answer": "B",
+    "solution": "Above the troposphere ($10\\text{ to }50\\text{ km}$ above sea level) lies the stratosphere, which contains dinitrogen ($\\text{N}_2$), dioxygen ($\\text{O}_2$), ozone ($\\text{O}_3$), and little water vapour."
+  },
+  {
+    "id": "env-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following lists contains ONLY particulate pollutants?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dust, mist, fumes, smoke, smog"
+      },
+      {
+        "id": "B",
+        "text": "Dust, ozone, hydrocarbons, smoke"
+      },
+      {
+        "id": "C",
+        "text": "Mist, hydrogen sulphide, fumes, smog"
+      },
+      {
+        "id": "D",
+        "text": "Oxides of sulphur, oxides of nitrogen, dust, mist"
+      }
+    ],
+    "answer": "A",
+    "solution": "Tropospheric pollutants are classified into gaseous air pollutants (oxides of sulphur, nitrogen, carbon, $\\text{H}_2\\text{S}$, hydrocarbons, ozone, and other oxidants) and particulate pollutants (dust, mist, fumes, smoke, smog)."
+  },
+  {
+    "id": "env-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Stratospheric ozone prevents about $99.5\\%$ of the sun's harmful UV radiations from reaching Earth's surface. If $4000\\text{ units}$ of harmful UV radiation enter the upper stratosphere, how many units reach Earth's surface?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$200\\text{ units}$"
+      },
+      {
+        "id": "B",
+        "text": "$3980\\text{ units}$"
+      },
+      {
+        "id": "C",
+        "text": "$20\\text{ units}$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\text{ units}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since $99.5\\%$ is prevented from reaching the surface, the transmitted fraction is $100\\% - 99.5\\% = 0.5\\%$. Therefore, the UV radiation reaching Earth's surface is $$\\frac{0.5}{100} \\times 4000 = 20\\text{ units}$$"
+  },
+  {
+    "id": "env-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Consider the following statements about ozone ($\\text{O}_3$) and atmospheric layers:\nI. Ozone in the stratosphere is formed when UV radiation splits $\\text{O}_2$ into free $\\text{O}$ atoms that combine with $\\text{O}_2$.\nII. Ozone in the troposphere is classified as a particulate pollutant.\nIII. The stratosphere has a vertical thickness of $40\\text{ km}$.\nWhich statements are correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "I and II only"
+      },
+      {
+        "id": "B",
+        "text": "I and III only"
+      },
+      {
+        "id": "C",
+        "text": "II and III only"
+      },
+      {
+        "id": "D",
+        "text": "I, II, and III"
+      }
+    ],
+    "answer": "B",
+    "solution": "Statement I is correct: UV radiation splits $\\text{O}_2$ into $\\text{O}$ atoms, which combine with $\\text{O}_2$ to form $\\text{O}_3$. Statement II is incorrect because tropospheric ozone is classified as a gaseous air pollutant, not a particulate pollutant. Statement III is correct because the stratosphere spans $10\\text{ km}$ to $50\\text{ km}$ above sea level, giving a thickness of $50 - 10 = 40\\text{ km}$."
+  }
+]

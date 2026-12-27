@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ppr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For a fixed alkyl group $\\text{R}$, what is the correct decreasing order of boiling points of alkyl halides?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{R}-\\text{F} > \\text{R}-\\text{Cl} > \\text{R}-\\text{Br} > \\text{R}-\\text{I}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{R}-\\text{I} > \\text{R}-\\text{Br} > \\text{R}-\\text{Cl} > \\text{R}-\\text{F}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{R}-\\text{Cl} > \\text{R}-\\text{Br} > \\text{R}-\\text{I} > \\text{R}-\\text{F}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{R}-\\text{I} > \\text{R}-\\text{Cl} > \\text{R}-\\text{Br} > \\text{R}-\\text{F}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For the same alkyl group, the magnitude of van der Waals forces increases with the size and mass of the halogen atom, giving the boiling point order $\\text{R}-\\text{I} > \\text{R}-\\text{Br} > \\text{R}-\\text{Cl} > \\text{R}-\\text{F}$."
+  },
+  {
+    "id": "ppr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following alkyl halides is heavier than water?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CH}_3\\text{F}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{C}_2\\text{H}_5\\text{Cl}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{C}_2\\text{H}_5\\text{Br}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{C}_3\\text{H}_7\\text{Cl}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Monohaloalkanes $\\text{R}-\\text{F}$ and $\\text{R}-\\text{Cl}$ are lighter than water, whereas $\\text{R}-\\text{Br}$ and $\\text{R}-\\text{I}$ are heavier than water. Thus, $\\text{C}_2\\text{H}_5\\text{Br}$ is heavier than water."
+  },
+  {
+    "id": "ppr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why are haloalkanes virtually insoluble in water despite being polar covalent compounds?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They have higher boiling points than water"
+      },
+      {
+        "id": "B",
+        "text": "They cannot form hydrogen bonds with water molecules"
+      },
+      {
+        "id": "C",
+        "text": "They undergo instant photodecomposition in water"
+      },
+      {
+        "id": "D",
+        "text": "They are all gases at room temperature"
+      }
+    ],
+    "answer": "B",
+    "solution": "Although haloalkanes are polar covalent compounds, they are insoluble (or only slightly soluble) in water because they cannot form hydrogen bonds with water molecules."
+  },
+  {
+    "id": "ppr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement correctly describes the boiling and melting points of isomeric dihalobenzenes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both boiling point and melting point follow the order $para > ortho > meta$"
+      },
+      {
+        "id": "B",
+        "text": "Boiling points are nearly the same, while melting points follow $para > ortho > meta$"
+      },
+      {
+        "id": "C",
+        "text": "Melting points are nearly the same, while boiling points follow $para > ortho > meta$"
+      },
+      {
+        "id": "D",
+        "text": "Both boiling point and melting point follow the order $ortho > meta > para$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Isomeric dihalobenzenes have nearly the same boiling points, but the $para$-isomer has a higher melting point ($para > ortho > meta$) because its symmetry allows it to fit better into a crystal lattice."
+  },
+  {
+    "id": "ppr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An alkyl halide darkens on exposure to light to form an alkane and $\\text{I}_2$, and another isomer of $\\text{C}_4\\text{H}_9\\text{Br}$ has the lowest boiling point among its isomers. Identify the two compounds respectively.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{R}-\\text{I}$ and $tert$-butyl bromide"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{R}-\\text{Br}$ and $n$-butyl bromide"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{R}-\\text{I}$ and $n$-butyl bromide"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{R}-\\text{Cl}$ and $sec$-butyl bromide"
+      }
+    ],
+    "answer": "A",
+    "solution": "Alkyl iodides ($\\text{R}-\\text{I}$) are the least stable ($\\text{R}-\\text{F} > \\text{R}-\\text{Cl} > \\text{R}-\\text{Br} > \\text{R}-\\text{I}$) and undergo photodecomposition: $2\\text{R}-\\text{I} \\xrightarrow{h\\nu} \\text{R}-\\text{R} + \\text{I}_2$. Among bromobutanes, boiling point decreases with branching ($1^\\circ > 2^\\circ > 3^\\circ$), so $tert$-butyl bromide ($3^\\circ$) has the lowest boiling point."
+  },
+  {
+    "id": "ppr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why is the reactivity of a $gem$-dihalide lower than that of a $vic$-dihalide or a monohalide?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because $gem$-dihalides are lighter than water and escape as gases"
+      },
+      {
+        "id": "B",
+        "text": "Because in the presence of one halogen atom with a strong $-I$ effect, the second halogen atom on the same carbon cannot be easily replaced"
+      },
+      {
+        "id": "C",
+        "text": "Because $gem$-dihalides form strong intramolecular hydrogen bonds"
+      },
+      {
+        "id": "D",
+        "text": "Because $gem$-dihalides pack symmetrically into a crystal lattice"
+      }
+    ],
+    "answer": "B",
+    "solution": "In a $gem$-dihalide, two halogen atoms are attached to the same carbon atom. Due to the strong electron-attracting $-I$ effect of one halogen atom, the other halogen atom cannot be replaced easily, making $gem$-dihalides less reactive than $vic$-dihalides or monohalides."
+  }
+]

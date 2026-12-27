@@ -1,0 +1,158 @@
+[
+  {
+    "id": "efi-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the SI unit and dimensional formula of electric field intensity $\\vec{E}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{N/C}$ and $[M L T^{-3} A^{-1}]$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{N/C}$ and $[M L T^{-2} A^{-1}]$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{N}\\cdot\\text{C}$ and $[M L T^{-2} A]$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{J/C}$ and $[M L^2 T^{-3} A^{-1}]$"
+      }
+    ],
+    "answer": "A",
+    "solution": "From $\\vec{E} = \\frac{\\vec{F}}{q_0}$, the SI unit is $\\text{N/C}$. Using $[F] = [M L T^{-2}]$ and $[q_0] = [A T]$, we get $[E] = \\frac{[M L T^{-2}]}{[A T]} = [M L T^{-3} A^{-1}]$."
+  },
+  {
+    "id": "efi-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A point charge $-q$ is placed in a region where the electric field intensity $\\vec{E}$ points along the $+x$-axis. What is the direction of the electrostatic force acting on $-q$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Along the $+x$-axis"
+      },
+      {
+        "id": "B",
+        "text": "Along the $-x$-axis"
+      },
+      {
+        "id": "C",
+        "text": "Perpendicular to the $x$-axis"
+      },
+      {
+        "id": "D",
+        "text": "Zero force acts on a negative charge"
+      }
+    ],
+    "answer": "B",
+    "solution": "The electrostatic force on a charge $q$ in an electric field is $\\vec{F} = q\\vec{E}$. Because the charge is negative ($-q$), the force points in the direction opposite to $\\vec{E}$, which is along the $-x$-axis."
+  },
+  {
+    "id": "efi-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A positively charged ball hangs from a silk thread. To measure the electric field $E$ at a point $P$ in the same horizontal plane, a positive test charge $q_0$ of non-negligible magnitude is placed at $P$, and $F/q_0$ is measured. How does the measured value $E_{\\text{measured}} = F/q_0$ compare with the actual field $E_{\\text{actual}}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$E_{\\text{measured}} > E_{\\text{actual}}$ because $q_0$ attracts the hanging ball"
+      },
+      {
+        "id": "B",
+        "text": "$E_{\\text{measured}} = E_{\\text{actual}}$ because electric field is independent of $q_0$"
+      },
+      {
+        "id": "C",
+        "text": "$E_{\\text{measured}} < E_{\\text{actual}}$ because $q_0$ repels the hanging ball farther away"
+      },
+      {
+        "id": "D",
+        "text": "$E_{\\text{measured}} = 0$ because the two positive charges cancel each other"
+      }
+    ],
+    "answer": "C",
+    "solution": "Placing a positive test charge $q_0$ at $P$ repels the positively charged hanging ball, pushing it farther from $P$ and reducing the force $F$ acting on $q_0$. Therefore, $E_{\\text{measured}} = F/q_0 < E_{\\text{actual}}$."
+  },
+  {
+    "id": "efi-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A point charge $Q = +10\\text{ }\\mu\\text{C}$ is located at $(1\\text{ m}, 2\\text{ m}, 0)$. What is the electric field intensity at $(3\\text{ m}, 4\\text{ m}, 1\\text{ m})$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{10^4}{3}(2\\hat{i} + 2\\hat{j} + \\hat{k})\\text{ N/C}$"
+      },
+      {
+        "id": "B",
+        "text": "$10^4(2\\hat{i} + 2\\hat{j} + \\hat{k})\\text{ N/C}$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\frac{10^4}{3}(2\\hat{i} + 2\\hat{j} + \\hat{k})\\text{ N/C}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{10^4}{9}(2\\hat{i} + 2\\hat{j} + \\hat{k})\\text{ N/C}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The position vector from source to field point is $\\vec{r} = (3-1)\\hat{i} + (4-2)\\hat{j} + (1-0)\\hat{k} = 2\\hat{i} + 2\\hat{j} + \\hat{k}\\text{ m}$, with $|\\vec{r}| = \\sqrt{2^2 + 2^2 + 1^2} = 3\\text{ m}$. Using $\\vec{E} = \\frac{kQ}{|\\vec{r}|^3}\\vec{r} = \\frac{9 \\times 10^9 \\times 10 \\times 10^{-6}}{27}(2\\hat{i} + 2\\hat{j} + \\hat{k}) = \\frac{10^4}{3}(2\\hat{i} + 2\\hat{j} + \\hat{k})\\text{ N/C}$."
+  },
+  {
+    "id": "efi-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two point charges $+4\\text{ }\\mu\\text{C}$ and $-4\\text{ }\\mu\\text{C}$ are placed at $(-1\\text{ m}, 0)$ and $(1\\text{ m}, 0)$, respectively. What is the net electric field intensity at the axial point $(3\\text{ m}, 0)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$11250\\hat{i}\\text{ N/C}$"
+      },
+      {
+        "id": "B",
+        "text": "$-6750\\hat{i}\\text{ N/C}$"
+      },
+      {
+        "id": "C",
+        "text": "$6750\\hat{i}\\text{ N/C}$"
+      },
+      {
+        "id": "D",
+        "text": "$-9000\\hat{i}\\text{ N/C}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At $(3\\text{ m}, 0)$, the field due to $+4\\text{ }\\mu\\text{C}$ (at distance $4\\text{ m}$) points along $+\\hat{i}$ with magnitude $E_+ = \\frac{9 \\times 10^9 \\times 4 \\times 10^{-6}}{4^2} = 2250\\text{ N/C}$. The field due to $-4\\text{ }\\mu\\text{C}$ (at distance $2\\text{ m}$) points along $-\\hat{i}$ with magnitude $E_- = \\frac{9 \\times 10^9 \\times 4 \\times 10^{-6}}{2^2} = 9000\\text{ N/C}$. Thus $\\vec{E}_{\\text{net}} = (2250 - 9000)\\hat{i} = -6750\\hat{i}\\text{ N/C}$."
+  },
+  {
+    "id": "efi-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two point charges $+4\\text{ }\\mu\\text{C}$ and $-4\\text{ }\\mu\\text{C}$ are placed at $(-\\sqrt{3}\\text{ m}, 0)$ and $(\\sqrt{3}\\text{ m}, 0)$, respectively. What is the net electric field intensity at the equatorial point $(0, 1\\text{ m})$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$9000\\hat{i}\\text{ N/C}$"
+      },
+      {
+        "id": "B",
+        "text": "$9000\\sqrt{3}\\hat{j}\\text{ N/C}$"
+      },
+      {
+        "id": "C",
+        "text": "$9000\\sqrt{3}\\hat{i}\\text{ N/C}$"
+      },
+      {
+        "id": "D",
+        "text": "$-9000\\sqrt{3}\\hat{i}\\text{ N/C}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The distance from each charge to $(0, 1\\text{ m})$ is $r = \\sqrt{(\\sqrt{3})^2 + 1^2} = 2\\text{ m}$. Each charge produces a field of magnitude $E = \\frac{9 \\times 10^9 \\times 4 \\times 10^{-6}}{2^2} = 9000\\text{ N/C}$. By symmetry, the vertical components cancel and the horizontal components add along $+\\hat{i}$ with $\\cos\\theta = \\frac{\\sqrt{3}}{2}$, giving $\\vec{E}_{\\text{net}} = 2E\\cos\\theta\\hat{i} = 2(9000)\\left(\\frac{\\sqrt{3}}{2}\\right)\\hat{i} = 9000\\sqrt{3}\\hat{i}\\text{ N/C}$."
+  }
+]

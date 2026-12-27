@@ -1,0 +1,158 @@
+[
+  {
+    "id": "php-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a physical pendulum, angular simple harmonic motion occurs when the restoring torque $\\tau$ and angular displacement $\\theta$ satisfy which condition?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\tau \\propto -\\theta$"
+      },
+      {
+        "id": "B",
+        "text": "$\\tau \\propto +\\theta$"
+      },
+      {
+        "id": "C",
+        "text": "$\\tau \\propto -\\theta^2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\tau$ is constant"
+      }
+    ],
+    "answer": "A",
+    "solution": "For angular SHM, the restoring torque (or angular acceleration $\\alpha$) acting on the rigid body must be proportional to the angular displacement $\\theta$ and directed toward the equilibrium position, so $\\tau \\propto -\\theta$."
+  },
+  {
+    "id": "php-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "An extended object of moment of inertia $I$ about an axis passing through its center of mass is suspended by a light torsion wire of torsional constant $C$. What is its time period of small torsional oscillations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\pi \\sqrt{\\frac{C}{I}}$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\pi \\sqrt{\\frac{I}{C}}$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\pi \\sqrt{\\frac{I}{mgd}}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{2\\pi} \\sqrt{\\frac{I}{C}}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For a torsional pendulum, $I\\alpha = -C\\theta$, which gives $\\frac{d^2\\theta}{dt^2} + \\frac{C}{I}\\theta = 0$. Thus $\\omega = \\sqrt{\\frac{C}{I}}$ and $T = \\frac{2\\pi}{\\omega} = 2\\pi \\sqrt{\\frac{I}{C}}$."
+  },
+  {
+    "id": "php-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A uniform rod of mass $m$ and length $l$ oscillates as a compound pendulum about a horizontal axis at a distance $d = \\frac{2l}{3}$ from its center of mass. What is its time period for small oscillations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\pi \\sqrt{\\frac{2l}{3g}}$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\pi \\sqrt{\\frac{l}{12g}}$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\pi \\sqrt{\\frac{19l}{24g}}$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\pi \\sqrt{\\frac{19l}{12g}}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using $I = I_{\\text{com}} + md^2 = \\frac{ml^2}{12} + m\\left(\\frac{2l}{3}\\right)^2 = \\frac{19ml^2}{36}$ and $d = \\frac{2l}{3}$, we get $T = 2\\pi \\sqrt{\\frac{I}{mgd}} = 2\\pi \\sqrt{\\frac{19l^2/36}{g(2l/3)}} = 2\\pi \\sqrt{\\frac{19l}{24g}}$."
+  },
+  {
+    "id": "php-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A uniform disc of mass $M = 2\\text{ kg}$ and radius $R = 5\\text{ m}$ is pivoted at its center in a vertical plane. A point mass $m = 1\\text{ kg}$ is attached to its periphery. Taking $g = 10\\text{ m/s}^2$, what is the time period of small oscillations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\pi\\text{ s}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\pi\\text{ s}$"
+      },
+      {
+        "id": "C",
+        "text": "$4\\pi\\text{ s}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\pi}{2}\\text{ s}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The center of mass distance from the pivot is $d = \\frac{1 \\times 5}{2 + 1} = \\frac{5}{3}\\text{ m}$. The total moment of inertia about the pivot is $I = \\frac{2 \\times 5^2}{2} + 1 \\times 5^2 = 50\\text{ kg m}^2$. With total mass $3\\text{ kg}$, $T = 2\\pi \\sqrt{\\frac{50}{3 \\times 10 \\times (5/3)}} = 2\\pi\\text{ s}$."
+  },
+  {
+    "id": "php-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A metal rod of length $1.25\\text{ m}$ and mass $m$ is pivoted at one end. A solid sphere of the same mass $m$ and radius $0.25\\text{ m}$ is attached at its center to the free end of the rod and is free to rotate about its center. Taking $g = 10\\text{ m/s}^2$, what is $\\omega^2$ (in $\\text{rad}^2/\\text{s}^2$) for small oscillations in a vertical plane?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6$"
+      },
+      {
+        "id": "B",
+        "text": "$9$"
+      },
+      {
+        "id": "C",
+        "text": "$12$"
+      },
+      {
+        "id": "D",
+        "text": "$15$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For small $\\theta$, $\\tau = -\\left(mg\\frac{l}{2} + mgl\\right)\\theta = -\\frac{3}{2}mgl\\theta$. Because the sphere is free to rotate about its center, $I = \\frac{ml^2}{3} + ml^2 = \\frac{4ml^2}{3}$. Thus $\\omega^2 = \\frac{3mgl/2}{4ml^2/3} = \\frac{9g}{8l} = \\frac{9 \\times 10}{8 \\times 1.25} = 9$."
+  },
+  {
+    "id": "php-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A disc of mass $m$ and radius $R$ is fastened with two rods of torsional constants $6C$ and $3C$, first in series (period $T_1$) and then in parallel (period $T_2$). What is the value of $\\left(\\frac{T_1}{T_2}\\right)^2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{9}{4}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2}{9}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{9}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{3}{4}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In series, $C_1 = \\frac{(6C)(3C)}{6C + 3C} = 2C$. In parallel, $C_2 = 6C + 3C = 9C$. Since $T \\propto \\frac{1}{\\sqrt{C}}$, we obtain $\\left(\\frac{T_1}{T_2}\\right)^2 = \\frac{C_2}{C_1} = \\frac{9C}{2C} = \\frac{9}{2}$."
+  }
+]

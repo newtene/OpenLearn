@@ -1,0 +1,158 @@
+[
+  {
+    "id": "acl-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to Ampere's circuital law, the line integral $\\oint \\vec{B} \\cdot d\\vec{l}$ around a closed plane curve equals $\\mu_0 i_{\\text{enc}}$. Which statement about $\\vec{B}$ and $i_{\\text{enc}}$ is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\vec{B}$ is only due to enclosed currents, and $i_{\\text{enc}}$ includes all currents anywhere."
+      },
+      {
+        "id": "B",
+        "text": "$\\vec{B}$ is the resultant field due to all currents anywhere, and $i_{\\text{enc}}$ is only the net current crossing the area bounded by the curve."
+      },
+      {
+        "id": "C",
+        "text": "$\\vec{B}$ is only due to currents outside the loop, and $i_{\\text{enc}}$ is zero."
+      },
+      {
+        "id": "D",
+        "text": "$\\vec{B}$ must be constant in magnitude at every point on any closed curve."
+      }
+    ],
+    "answer": "B",
+    "solution": "In Ampere's circuital law, $\\vec{B}$ on the left-hand side is the resultant magnetic field due to all currents existing anywhere, whereas $i_{\\text{enc}}$ on the right-hand side includes only the net signed current crossing the area bounded by the closed curve."
+  },
+  {
+    "id": "acl-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "An infinitely long hollow conducting cylinder of radius $R$ carries a steady current $I$ uniformly distributed around its circumference. What is the magnetic field at a distance $r = R/2$ from the axis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\mu_0 I}{4\\pi R}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\mu_0 I}{\\pi R}$"
+      },
+      {
+        "id": "C",
+        "text": "$0$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\mu_0 I}{2\\pi R}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For $r < R$ inside a hollow current-carrying cylinder, a circular Amperian loop of radius $r$ encloses zero current ($I_e = 0$). By Ampere's law, $B(2\\pi r) = 0$, so $B_{\\text{in}} = 0$."
+  },
+  {
+    "id": "acl-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A closed Amperian loop is traversed in the anticlockwise sense as viewed from above. It encloses three long straight wires: $I_1 = 5\\text{ A}$ upward, $I_2 = 2\\text{ A}$ downward, and $I_3 = 4\\text{ A}$ upward. A fourth wire carrying $I_4 = 10\\text{ A}$ upward lies outside the loop. What is $\\oint \\vec{B} \\cdot d\\vec{l}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$7\\mu_0$"
+      },
+      {
+        "id": "B",
+        "text": "$17\\mu_0$"
+      },
+      {
+        "id": "C",
+        "text": "$3\\mu_0$"
+      },
+      {
+        "id": "D",
+        "text": "$11\\mu_0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Curling right-hand fingers anticlockwise as seen from above gives an upward positive direction. Thus $I_1$ and $I_3$ are positive, $I_2$ is negative, and $I_4$ (outside) is excluded: $i_{\\text{enc}} = 5 - 2 + 4 = 7\\text{ A}$, so $\\oint \\vec{B} \\cdot d\\vec{l} = 7\\mu_0$."
+  },
+  {
+    "id": "acl-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An infinite flat conducting sheet carries a uniform linear current density $j$ (in $\\text{A/m}$). What is the magnetic field magnitude at a perpendicular distance $d$ from the sheet?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\mu_0 j}{2\\pi d}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\mu_0 j$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\mu_0 j}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\mu_0 j d}{2}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Applying Ampere's law to a square loop of side $l$ straddling the sheet gives $2Bl = \\mu_0 j l$, which yields $B = \\frac{\\mu_0 j}{2}$, independent of the distance $d$ from the sheet."
+  },
+  {
+    "id": "acl-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A coaxial cable has an inner solid wire of radius $a$ and an outer cylindrical shell of inner radius $b$ and outer radius $c$. Both carry equal current $i_0$ in the same direction with uniform current densities. What is the magnetic field at distance $x$ in the region $b < x < c$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\mu_0 i_0 (c^2 - x^2)}{2\\pi x (c^2 - b^2)}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\mu_0 i_0 (c^2 + x^2 - 2b^2)}{2\\pi x (c^2 - b^2)}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\mu_0 i_0 (x^2 - b^2)}{2\\pi x (c^2 - b^2)}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\mu_0 i_0}{\\pi x}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $b < x < c$, the enclosed current is $i_{\\text{net}} = i_0 + i_0 \\frac{x^2 - b^2}{c^2 - b^2} = i_0 \\frac{c^2 + x^2 - 2b^2}{c^2 - b^2}$. Setting $B(2\\pi x) = \\mu_0 i_{\\text{net}}$ gives $B = \\frac{\\mu_0 i_0 (c^2 + x^2 - 2b^2)}{2\\pi x (c^2 - b^2)}$."
+  },
+  {
+    "id": "acl-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A long solid cylinder of radius $R$ carries current along its $+z$ axis with non-uniform current density $J = \\alpha r$. Another long solid cylinder of the same radius $R$ carries uniform current density $J_0$. If both cylinders have the same magnetic field at $r = R$, what is the ratio of their magnetic fields at $r = R/2$ ($B_{\\text{non-uniform}} / B_{\\text{uniform}}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{4}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2}{3}$"
+      },
+      {
+        "id": "D",
+        "text": "$1$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For the non-uniform cylinder ($J = \\alpha r$), $B_{\\text{non-uniform}}(r) = \\frac{\\alpha \\mu_0 r^2}{3} = B(R)\\left(\\frac{r}{R}\\right)^2$. For the uniform cylinder, $B_{\\text{uniform}}(r) = \\frac{\\mu_0 J_0 r}{2} = B(R)\\left(\\frac{r}{R}\\right)$. Since $B(R)$ is the same for both, at $r = R/2$ the ratio is $\\frac{(1/2)^2}{1/2} = \\frac{1}{2}$."
+  }
+]

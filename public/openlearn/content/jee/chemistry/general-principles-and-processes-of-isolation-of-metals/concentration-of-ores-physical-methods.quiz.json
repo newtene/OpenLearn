@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cop-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Removal of unwanted earthy materials such as sand and clays from an ore is known as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Calcination"
+      },
+      {
+        "id": "B",
+        "text": "Concentration, dressing, or benefaction"
+      },
+      {
+        "id": "C",
+        "text": "Roasting"
+      },
+      {
+        "id": "D",
+        "text": "Electro-refining"
+      }
+    ],
+    "answer": "B",
+    "solution": "Removal of unwanted materials (gangue such as sand and clays) from the ore is known as concentration, dressing, or benefaction."
+  },
+  {
+    "id": "cop-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Hydraulic washing (levigation) separates ore from gangue based on the difference in their:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Magnetic susceptibilities"
+      },
+      {
+        "id": "B",
+        "text": "Wettability by oil and water"
+      },
+      {
+        "id": "C",
+        "text": "Specific gravities"
+      },
+      {
+        "id": "D",
+        "text": "Solubility in aqueous $\\text{NaOH}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Hydraulic washing (gravity separation or levigation) is based on the difference between the specific gravities of the ore and gangue particles. An upward stream of running water washes away lighter gangue particles, leaving heavier ore particles behind."
+  },
+  {
+    "id": "cop-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the electromagnetic separation of cassiterite ($\\text{SnO}_2$) containing wolframite ($\\text{FeWO}_4 + \\text{MnWO}_4$) as an impurity, which statement is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cassiterite is magnetic and falls closer to the magnetic roller."
+      },
+      {
+        "id": "B",
+        "text": "Wolframite is magnetic and falls closer to the magnetic roller, while cassiterite falls farther away."
+      },
+      {
+        "id": "C",
+        "text": "Both cassiterite and wolframite are non-magnetic and cannot be separated by this method."
+      },
+      {
+        "id": "D",
+        "text": "Silicious impurities are magnetic and remain attracted to the belt."
+      }
+    ],
+    "answer": "B",
+    "solution": "Cassiterite ($\\text{SnO}_2$) is non-magnetic, whereas wolframite ($\\text{FeWO}_4 + \\text{MnWO}_4$) is magnetic. Therefore, wolframite remains attracted to the conveyor belt over the magnetic roller and falls closer to it, while $\\text{SnO}_2$ falls farther away."
+  },
+  {
+    "id": "cop-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which pair of reagents acts specifically as froth stabilizers in the froth floatation process?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aniline and cresol"
+      },
+      {
+        "id": "B",
+        "text": "Potassium ethyl xanthate and $\\text{NaCN}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Na}_2\\text{CO}_3$ and $\\text{CuSO}_4$"
+      },
+      {
+        "id": "D",
+        "text": "Camphor oil and $\\text{CuSO}_4$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Aniline and cresol are added to frothers as froth stabilizers so that the froth remains stable for a longer period. Pine oil and camphor oil are frothers, while potassium ethyl xanthate is a collector."
+  },
+  {
+    "id": "cop-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "During the concentration of galena ($\\text{PbS}$) containing $\\text{ZnS}$ and $\\text{FeS}_2$ impurities using potassium ethyl xanthate, $\\text{NaCN}$ and $\\text{Na}_2\\text{CO}_3$ are added. What is the correct sequence of minerals collected in the froth when $\\text{CuSO}_4$ and then acid are subsequently used?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{ZnS}$ first, then $\\text{PbS}$, then $\\text{FeS}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{FeS}_2$ first, then $\\text{PbS}$, then $\\text{ZnS}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{PbS}$ first, then $\\text{ZnS}$ (after adding $\\text{CuSO}_4$), then $\\text{FeS}_2$ (after acidification)"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{PbS}$ and $\\text{ZnS}$ together first, then $\\text{FeS}_2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "$\\text{NaCN}$ and $\\text{Na}_2\\text{CO}_3$ depress the floatation of $\\text{ZnS}$ and $\\text{FeS}_2$, so $\\text{PbS}$ floats first. Adding $\\text{CuSO}_4$ activates $\\text{ZnS}$ so it floats second. Acidification of the remaining material in the floatation cell leads to the floatation of $\\text{FeS}_2$ last."
+  },
+  {
+    "id": "cop-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following statements about collectors in froth floatation is TRUE?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Collectors make gangue particles water-repellent so they pass into the froth."
+      },
+      {
+        "id": "B",
+        "text": "Collectors such as pine oil, fatty acids, or sodium ethyl xanthate attach to sulphide ore particles and make them water-repellent."
+      },
+      {
+        "id": "C",
+        "text": "Collectors must be added in large excess to dissolve the gangue completely."
+      },
+      {
+        "id": "D",
+        "text": "Collectors are used only for oxide ores like chromite ($\\text{FeO.Cr}_2\\text{O}_3$)."
+      }
+    ],
+    "answer": "B",
+    "solution": "Collectors (pine oil, fatty acids, potassium or sodium ethyl xanthate) are added in small quantities. They attach to the sulphide ore particles, making them water-repellent so they pass into the froth, while gangue particles are preferentially wetted by water."
+  }
+]

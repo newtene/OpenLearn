@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cct-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "To find the center of mass of a composite body made by joining two uniform bodies, how is each component body treated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "As a point mass equal to its total mass placed at its own center of mass"
+      },
+      {
+        "id": "B",
+        "text": "As a point mass equal to half its mass placed at the joint between the bodies"
+      },
+      {
+        "id": "C",
+        "text": "As a massless frame with all mass concentrated at the origin"
+      },
+      {
+        "id": "D",
+        "text": "As a uniform body whose COM is always the midpoint of the two geometric centers"
+      }
+    ],
+    "answer": "A",
+    "solution": "For locating the center of mass of a composite body, each component body is assumed to be a particle of mass equal to the component's mass located at its own center of mass. Then the discrete formula $x_c = \\frac{m_1 x_1 + m_2 x_2}{m_1 + m_2}$ is applied."
+  },
+  {
+    "id": "cct-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the superposition method for a truncated body, if $m_{tb}$, $m_{rp}$, and $m_{ob}$ are the masses of the truncated body, removed portion, and original body respectively, which mass-moment relation is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$m_{tb} x_{tb} - m_{rp} x_{rp} = m_{ob} x_{ob}$"
+      },
+      {
+        "id": "B",
+        "text": "$m_{tb} x_{tb} + m_{rp} x_{rp} = m_{ob} x_{ob}$"
+      },
+      {
+        "id": "C",
+        "text": "$m_{ob} x_{ob} + m_{rp} x_{rp} = m_{tb} x_{tb}$"
+      },
+      {
+        "id": "D",
+        "text": "$m_{tb} x_{tb} + m_{ob} x_{ob} = m_{rp} x_{rp}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Adding the removed portion back into its original place in the truncated body yields the original intact body. Therefore, the sum of their mass moments equals that of the original body: $$m_{tb} x_{tb} + m_{rp} x_{rp} = m_{ob} x_{ob}$$"
+  },
+  {
+    "id": "cct-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A uniform circular disc of radius $r$ is joined edge-to-edge to a uniform square plate of side $2r$ (both of surface mass density $\\sigma$). With the origin at the leftmost point of the disc and the $x$-axis passing through both centers, what is the $x$-coordinate of the composite center of mass?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{r(\\pi + 8)}{\\pi + 4}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{r(\\pi + 12)}{\\pi + 4}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{r(\\pi + 6)}{\\pi + 2}$"
+      },
+      {
+        "id": "D",
+        "text": "$2r$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The disc has mass $m_d = \\sigma \\pi r^2$ at $x_d = r$, and the square plate has mass $m_p = 4\\sigma r^2$ at $x_p = 3r$. Thus, $$x_c = \\frac{(\\sigma \\pi r^2)(r) + (4\\sigma r^2)(3r)}{\\sigma \\pi r^2 + 4\\sigma r^2} = \\frac{r(\\pi + 12)}{\\pi + 4}$$"
+  },
+  {
+    "id": "cct-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A uniform circular disc of radius $r$ centered at the origin has a circular disc of radius $\\frac{r}{2}$ removed tangentially from its right half (center of cavity at $x = \\frac{r}{2}$). What is the $x$-coordinate of the center of mass of the remaining body?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-\\frac{r}{4}$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\frac{r}{8}$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\frac{r}{6}$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{r}{3}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Here $m_{ob} = \\sigma \\pi r^2$ ($x_{ob} = 0$), $m_{rp} = \\frac{\\sigma \\pi r^2}{4}$ ($x_{rp} = \\frac{r}{2}$), and $m_{tb} = \\frac{3\\sigma \\pi r^2}{4}$. Using superposition: $$x_{tb} = \\frac{0 - \\left(\\frac{\\sigma \\pi r^2}{4}\\right)\\left(\\frac{r}{2}\\right)}{\\frac{3\\sigma \\pi r^2}{4}} = -\\frac{r}{6}$$"
+  },
+  {
+    "id": "cct-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A uniform circular disc of radius $R$ centered at the origin has a smaller circular disc of radius $\\frac{R}{3}$ removed such that the center of the cavity is at $\\left(\\frac{2R}{3}, 0\\right)$. Where does the center of mass of the remaining portion lie?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\left(-\\frac{R}{12}, 0\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\left(-\\frac{R}{9}, 0\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\left(-\\frac{2R}{27}, 0\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\left(-\\frac{R}{8}, 0\\right)$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Original mass $m_{ob} = \\sigma \\pi R^2$ at $x_{ob} = 0$. Removed mass $m_{rp} = \\sigma \\pi \\left(\\frac{R}{3}\\right)^2 = \\frac{\\sigma \\pi R^2}{9}$ at $x_{rp} = \\frac{2R}{3}$. Remaining mass $m_{tb} = \\frac{8}{9}\\sigma \\pi R^2$. Applying superposition: $$x_{tb} = \\frac{0 - \\left(\\frac{1}{9}\\right)\\left(\\frac{2R}{3}\\right)}{\\frac{8}{9}} = -\\frac{2R}{24} = -\\frac{R}{12}$$ By symmetry, $y_{tb} = 0$."
+  },
+  {
+    "id": "cct-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A uniform square plate of side $2a$ is centered at the origin $(0, 0)$. A smaller square of side $a$ is removed from its first quadrant (with vertices at $(0,0)$, $(a,0)$, $(a,a)$, and $(0,a)$). What are the coordinates of the center of mass of the remaining L-shaped plate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\left(-\\frac{a}{4}, -\\frac{a}{4}\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\left(-\\frac{a}{6}, -\\frac{a}{6}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\left(-\\frac{a}{8}, -\\frac{a}{8}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\left(-\\frac{a}{3}, -\\frac{a}{3}\\right)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Original plate mass $m_{ob} = 4\\sigma a^2$ at $(0, 0)$. Removed square mass $m_{rp} = \\sigma a^2$ at $\\left(\\frac{a}{2}, \\frac{a}{2}\\right)$. Remaining mass $m_{tb} = 3\\sigma a^2$. By superposition: $$x_{tb} = \\frac{0 - \\sigma a^2 \\left(\\frac{a}{2}\\right)}{3\\sigma a^2} = -\\frac{a}{6}$$ Similarly, $y_{tb} = -\\frac{a}{6}$, so the COM is at $\\left(-\\frac{a}{6}, -\\frac{a}{6}\\right)$."
+  }
+]

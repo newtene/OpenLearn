@@ -1,0 +1,158 @@
+[
+  {
+    "id": "srl-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In Searle's experiment, a wire of length $L$ and mean radius $r$ stretches by $l$ when loaded with mass $M$. What is the formula for Young's modulus $Y$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$Y = \\frac{MgL}{\\pi r^2 l}$"
+      },
+      {
+        "id": "B",
+        "text": "$Y = \\frac{Mgl}{\\pi r^2 L}$"
+      },
+      {
+        "id": "C",
+        "text": "$Y = \\frac{\\pi r^2 Mg}{Ll}$"
+      },
+      {
+        "id": "D",
+        "text": "$Y = \\frac{MgL}{2\\pi r l}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Stress is $\\frac{F}{A} = \\frac{Mg}{\\pi r^2}$ and strain is $\\frac{l}{L}$. Therefore, $Y = \\frac{\\text{Stress}}{\\text{Strain}} = \\frac{MgL}{\\pi r^2 l}$."
+  },
+  {
+    "id": "srl-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why is the diameter of the experimental wire measured at about 10 different places and in two mutually perpendicular directions ($P$-$Q$ and $R$-$S$) at each place?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To remove elastic fatigue from the wire"
+      },
+      {
+        "id": "B",
+        "text": "To eliminate backlash error in the screw gauge"
+      },
+      {
+        "id": "C",
+        "text": "To account for non-uniformity and ovality of the wire's cross-section"
+      },
+      {
+        "id": "D",
+        "text": "To ensure the spirit level bubble stays centred"
+      }
+    ],
+    "answer": "C",
+    "solution": "A metal wire may not have a perfectly uniform or circular cross-section throughout its length. Measuring at 10 places in two mutually perpendicular directions ($P$-$Q$ and $R$-$S$) averages out these variations to give an accurate mean radius $r$."
+  },
+  {
+    "id": "srl-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A screw gauge has a pitch of $0.5\\text{ mm}$ and $100$ cap divisions, with a zero error of $-0.015\\text{ mm}$. For a wire, the main scale reads $2$ divisions ($1.0\\text{ mm}$) and the cap scale reads $30$ divisions. What is the corrected diameter?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.135\\text{ mm}$"
+      },
+      {
+        "id": "B",
+        "text": "$1.150\\text{ mm}$"
+      },
+      {
+        "id": "C",
+        "text": "$1.165\\text{ mm}$"
+      },
+      {
+        "id": "D",
+        "text": "$1.180\\text{ mm}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The least count is $\\frac{0.5\\text{ mm}}{100} = 0.005\\text{ mm}$. Observed diameter is $1.0\\text{ mm} + 30 \\times 0.005\\text{ mm} = 1.150\\text{ mm}$. Subtracting the negative zero error gives $d_{\\text{corrected}} = 1.150 - (-0.015) = 1.165\\text{ mm}$."
+  },
+  {
+    "id": "srl-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In Searle's experiment, a graph of extension $\\Delta l$ (vertical axis) versus load $W = Mg$ (horizontal axis) is a straight line through the origin with slope $\\tan \\theta$. Which expression gives Young's modulus $Y$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$Y = \\frac{\\pi r^2}{L \\tan \\theta}$"
+      },
+      {
+        "id": "B",
+        "text": "$Y = \\frac{L \\tan \\theta}{\\pi r^2}$"
+      },
+      {
+        "id": "C",
+        "text": "$Y = \\frac{L}{\\pi r^2 \\tan \\theta}$"
+      },
+      {
+        "id": "D",
+        "text": "$Y = \\pi r^2 L \\tan \\theta$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The slope of the $\\Delta l$ vs. $W$ graph is $\\tan \\theta = \\frac{\\Delta l}{W} = \\frac{l}{Mg}$. Substituting $\\frac{l}{Mg} = \\tan \\theta$ into $Y = \\frac{MgL}{\\pi r^2 l}$ yields $Y = \\frac{L}{\\pi r^2 \\tan \\theta}$."
+  },
+  {
+    "id": "srl-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In Searle's experiment, $L = 100.0\\text{ cm}$ (least count $0.1\\text{ cm}$), wire diameter $d = 0.50\\text{ mm}$ (least count $0.005\\text{ mm}$), and extension $l = 0.25\\text{ mm}$ (least count $0.005\\text{ mm}$). Assuming $M$ is exact, what is the maximum percentage error in $Y$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2.1\\%$"
+      },
+      {
+        "id": "B",
+        "text": "$3.1\\%$"
+      },
+      {
+        "id": "C",
+        "text": "$4.1\\%$"
+      },
+      {
+        "id": "D",
+        "text": "$5.1\\%$"
+      }
+    ],
+    "answer": "C",
+    "solution": "From $Y = \\frac{MgL}{\\pi r^2 l}$, $\\frac{\\Delta Y}{Y} = \\frac{\\Delta L}{L} + 2\\frac{\\Delta r}{r} + \\frac{\\Delta l}{l}$. Here $\\frac{\\Delta L}{L} = \\frac{0.1}{100.0} = 0.1\\%$, $2\\frac{\\Delta r}{r} = 2\\frac{\\Delta d}{d} = 2 \\times \\frac{0.005}{0.50} \\times 100\\% = 2.0\\%$, and $\\frac{\\Delta l}{l} = \\frac{0.005}{0.25} \\times 100\\% = 2.0\\%$. Total maximum percentage error $= 0.1\\% + 2.0\\% + 2.0\\% = 4.1\\%$."
+  },
+  {
+    "id": "srl-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A steel wire of mean radius $0.5\\text{ mm}$ has a breaking stress of $6.0 \\times 10^8\\text{ N/m}^2$. Using $g = 10\\text{ m/s}^2$ and $\\pi = 3.14$, what is the maximum permissible mass that can be suspended on the hanger?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$15.7\\text{ kg}$"
+      },
+      {
+        "id": "B",
+        "text": "$31.4\\text{ kg}$"
+      },
+      {
+        "id": "C",
+        "text": "$47.1\\text{ kg}$"
+      },
+      {
+        "id": "D",
+        "text": "$62.8\\text{ kg}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The cross-sectional area is $A = \\pi r^2 = 3.14 \\times (5 \\times 10^{-4})^2 = 7.85 \\times 10^{-7}\\text{ m}^2$. Maximum permissible stress is $\\frac{1}{3}$ of breaking stress: $\\sigma_{\\max} = 2.0 \\times 10^8\\text{ N/m}^2$. Thus $F_{\\max} = \\sigma_{\\max} A = 2.0 \\times 10^8 \\times 7.85 \\times 10^{-7} = 157\\text{ N}$, giving $M_{\\max} = \\frac{157}{10} = 15.7\\text{ kg}$."
+  }
+]

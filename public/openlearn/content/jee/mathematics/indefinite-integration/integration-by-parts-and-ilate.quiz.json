@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ibp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to the ILATE rule, which function should be chosen as the first function ($u$) when evaluating $\\int x^4 \\ln x \\, dx$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\ln x$"
+      },
+      {
+        "id": "B",
+        "text": "$x^4$"
+      },
+      {
+        "id": "C",
+        "text": "$x^5$"
+      },
+      {
+        "id": "D",
+        "text": "$1$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In the ILATE preference order (Inverse, Logarithmic, Algebraic, Trigonometric, Exponential), Logarithmic (L) comes before Algebraic (A). Also, $\\ln x$ is not directly integrable, so $\\ln x$ is chosen as the first function ($u$) and $x^4$ as the second function ($v$)."
+  },
+  {
+    "id": "ibp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is $\\int \\ln x \\, dx$ for $x > 0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{x} + C$"
+      },
+      {
+        "id": "B",
+        "text": "$x \\ln x + x + C$"
+      },
+      {
+        "id": "C",
+        "text": "$x \\ln x - x + C$"
+      },
+      {
+        "id": "D",
+        "text": "$x \\ln x - 1 + C$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Write the integral as $\\int \\ln x \\cdot 1 \\, dx$ with $u = \\ln x$ and $v = 1$. Then $\\int \\ln x \\, dx = x \\ln x - \\int \\frac{1}{x} \\cdot x \\, dx = x \\ln x - \\int 1 \\, dx = x \\ln x - x + C$."
+  },
+  {
+    "id": "ibp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Evaluate $\\int x \\cos 2x \\, dx$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{x \\sin 2x}{2} - \\frac{\\cos 2x}{4} + C$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{x \\sin 2x}{2} + \\frac{\\cos 2x}{4} + C$"
+      },
+      {
+        "id": "C",
+        "text": "$x \\sin 2x + \\frac{\\cos 2x}{2} + C$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{x \\sin 2x}{2} + \\frac{\\cos 2x}{4} + C$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Taking $u = x$ and $v = \\cos 2x$, we get $\\int x \\cos 2x \\, dx = x \\cdot \\frac{\\sin 2x}{2} - \\int 1 \\cdot \\frac{\\sin 2x}{2} \\, dx = \\frac{x \\sin 2x}{2} + \\frac{\\cos 2x}{4} + C$."
+  },
+  {
+    "id": "ibp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Evaluate $\\int x^2 e^x \\, dx$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x^2 e^x - 2x e^x - 2e^x + C$"
+      },
+      {
+        "id": "B",
+        "text": "$x^2 e^x + 2x e^x + 2e^x + C$"
+      },
+      {
+        "id": "C",
+        "text": "$x^2 e^x - x e^x + e^x + C$"
+      },
+      {
+        "id": "D",
+        "text": "$x^2 e^x - 2x e^x + 2e^x + C$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Applying integration by parts with $u = x^2$ and $v = e^x$ gives $x^2 e^x - 2 \\int x e^x \\, dx$. Applying IBP again to $\\int x e^x \\, dx$ gives $x^2 e^x - 2(x e^x - e^x) + C = x^2 e^x - 2x e^x + 2e^x + C$."
+  },
+  {
+    "id": "ibp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Evaluate $\\int \\cos\\sqrt{x} \\, dx$ for $x > 0$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\left[\\sqrt{x}\\sin\\sqrt{x} + \\cos\\sqrt{x}\\right] + C$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\left[\\sqrt{x}\\sin\\sqrt{x} - \\cos\\sqrt{x}\\right] + C$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{x}\\sin\\sqrt{x} + \\cos\\sqrt{x} + C$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\left[\\sqrt{x}\\cos\\sqrt{x} + \\sin\\sqrt{x}\\right] + C$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Substitute $\\sqrt{x} = t$ so $dx = 2t \\, dt$. The integral becomes $2 \\int t \\cos t \\, dt = 2[t \\sin t - \\int \\sin t \\, dt] = 2[t \\sin t + \\cos t] + C = 2[\\sqrt{x}\\sin\\sqrt{x} + \\cos\\sqrt{x}] + C$."
+  },
+  {
+    "id": "ibp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Evaluate $\\int \\frac{x}{1 + \\sin x} \\, dx$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{x(1 - \\sin x)}{\\cos x} + \\ln|1 + \\sin x| + C$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\frac{x(1 - \\sin x)}{\\cos x} + \\ln|1 + \\sin x| + C$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\frac{x(1 + \\sin x)}{\\cos x} - \\ln|1 + \\sin x| + C$"
+      },
+      {
+        "id": "D",
+        "text": "$x(\\tan x + \\sec x) + \\ln|1 - \\sin x| + C$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Multiply numerator and denominator by $(1 - \\sin x)$ to get $\\int x \\sec^2 x \\, dx - \\int x \\sec x \\tan x \\, dx$. Integrating each by parts with $u = x$ gives $[x \\tan x - \\ln|\\sec x|] - [x \\sec x - \\ln|\\sec x + \\tan x|] + C = x(\\tan x - \\sec x) + \\ln\\left|\\frac{\\sec x + \\tan x}{\\sec x}\\right| + C = -\\frac{x(1 - \\sin x)}{\\cos x} + \\ln|1 + \\sin x| + C$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pht-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which pair of phenomena correctly demonstrates the wave character and particle character of light, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Photoelectric effect (wave) and double-slit interference (particle)"
+      },
+      {
+        "id": "B",
+        "text": "Double-slit interference (wave) and photoelectric effect (particle)"
+      },
+      {
+        "id": "C",
+        "text": "Both double-slit interference and photoelectric effect demonstrate only wave character"
+      },
+      {
+        "id": "D",
+        "text": "Both double-slit interference and photoelectric effect demonstrate only particle character"
+      }
+    ],
+    "answer": "B",
+    "solution": "Double-slit interference can only be understood in terms of the wave theory of light, whereas the photoelectric effect can only be understood in terms of the particle (photon) theory of light."
+  },
+  {
+    "id": "pht-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement about a photon in vacuum is correct across all frames of reference?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its rest mass is non-zero and its speed depends on the observer's velocity"
+      },
+      {
+        "id": "B",
+        "text": "Its rest mass is zero and its speed is always $c \\approx 3.0 \\times 10^8\\text{ m/s}$"
+      },
+      {
+        "id": "C",
+        "text": "Its speed is $c$ only in a frame at rest relative to the light source"
+      },
+      {
+        "id": "D",
+        "text": "Its linear momentum is always zero because its rest mass is zero"
+      }
+    ],
+    "answer": "B",
+    "solution": "A photon has zero rest mass and always travels at $c = 299,792,458\\text{ m/s} \\approx 3.0 \\times 10^8\\text{ m/s}$ in vacuum in any frame of reference. It still carries a definite linear momentum $p = \\frac{h}{\\lambda} = \\frac{E}{c}$."
+  },
+  {
+    "id": "pht-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A monochromatic light beam has a wavelength of $600\\text{ nm}$. Taking $h = 4.14 \\times 10^{-15}\\text{ eV}\\cdot\\text{s}$ and $c = 3 \\times 10^8\\text{ m/s}$, what are the energy and linear momentum of each photon?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2.07\\text{ eV}$ and $0.69 \\times 10^{-8}\\text{ eV}\\cdot\\text{s/m}$"
+      },
+      {
+        "id": "B",
+        "text": "$4.14\\text{ eV}$ and $1.38 \\times 10^{-8}\\text{ eV}\\cdot\\text{s/m}$"
+      },
+      {
+        "id": "C",
+        "text": "$2.07\\text{ eV}$ and $6.21 \\times 10^{8}\\text{ eV}\\cdot\\text{s/m}$"
+      },
+      {
+        "id": "D",
+        "text": "$1.04\\text{ eV}$ and $0.35 \\times 10^{-8}\\text{ eV}\\cdot\\text{s/m}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The energy of each photon is $E = \\frac{hc}{\\lambda} = \\frac{(4.14 \\times 10^{-15}\\text{ eV}\\cdot\\text{s})(3 \\times 10^8\\text{ m/s})}{600 \\times 10^{-9}\\text{ m}} = 2.07\\text{ eV}$. Its linear momentum is $p = \\frac{E}{c} = \\frac{2.07\\text{ eV}}{3 \\times 10^8\\text{ m/s}} = 0.69 \\times 10^{-8}\\text{ eV}\\cdot\\text{s/m}$."
+  },
+  {
+    "id": "pht-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If the intensity of a monochromatic light beam of wavelength $\\lambda$ is tripled while keeping $\\lambda$ constant, how do the energy per photon and the number of photons crossing a unit area per second change?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Energy per photon triples; photon flux remains unchanged"
+      },
+      {
+        "id": "B",
+        "text": "Both energy per photon and photon flux triple"
+      },
+      {
+        "id": "C",
+        "text": "Energy per photon remains unchanged; photon flux triples"
+      },
+      {
+        "id": "D",
+        "text": "Energy per photon becomes one-third; photon flux triples"
+      }
+    ],
+    "answer": "C",
+    "solution": "For a given wavelength $\\lambda$, every photon has the same energy $E = \\frac{hc}{\\lambda}$. Increasing the intensity increases only the photon flux (the number of photons crossing a given area per unit time), so tripling the intensity triples the photon flux while leaving individual photon energy unchanged."
+  },
+  {
+    "id": "pht-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When a photon collides with a free electron or an atom, which quantities are conserved?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Total energy, total linear momentum, and total number of photons"
+      },
+      {
+        "id": "B",
+        "text": "Total energy and total linear momentum, while the number of photons may not be conserved"
+      },
+      {
+        "id": "C",
+        "text": "Total number of photons and total energy, while linear momentum is not conserved"
+      },
+      {
+        "id": "D",
+        "text": "Only total energy is conserved because a photon has zero rest mass"
+      }
+    ],
+    "answer": "B",
+    "solution": "In a collision between a photon and a material particle, both total energy and total linear momentum remain conserved. However, the photon may be absorbed and/or a new photon may be emitted, so the number of photons is not necessarily conserved."
+  },
+  {
+    "id": "pht-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A parallel beam of light of wavelength $600\\text{ nm}$ (photon energy $2.07\\text{ eV}$) and intensity $100\\text{ W/m}^2$ falls normally on a $1\\text{ cm}^2$ area. Approximately how many photons cross this area in one second?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3.0 \\times 10^{12}$"
+      },
+      {
+        "id": "B",
+        "text": "$3.0 \\times 10^{14}$"
+      },
+      {
+        "id": "C",
+        "text": "$3.0 \\times 10^{16}$"
+      },
+      {
+        "id": "D",
+        "text": "$3.0 \\times 10^{18}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The energy crossing $A = 1\\text{ cm}^2 = 10^{-4}\\text{ m}^2$ in $t = 1\\text{ s}$ is $U = IAt = (100\\text{ W/m}^2)(10^{-4}\\text{ m}^2)(1\\text{ s}) = 1.0 \\times 10^{-2}\\text{ J}$. Dividing by the energy of one photon in joules ($2.07 \\times 1.6 \\times 10^{-19}\\text{ J}$) gives $n = \\frac{1.0 \\times 10^{-2}}{2.07 \\times 1.6 \\times 10^{-19}} \\approx 3.0 \\times 10^{16}$ photons/s."
+  }
+]

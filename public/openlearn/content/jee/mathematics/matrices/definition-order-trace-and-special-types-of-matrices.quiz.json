@@ -1,0 +1,158 @@
+[
+  {
+    "id": "matd-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A matrix $A = [a_{ij}]_{m \\times n}$ is a square matrix if and only if:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$m < n$"
+      },
+      {
+        "id": "B",
+        "text": "$m > n$"
+      },
+      {
+        "id": "C",
+        "text": "$m = n$"
+      },
+      {
+        "id": "D",
+        "text": "$mn = 1$"
+      }
+    ],
+    "answer": "C",
+    "solution": "A matrix is a square matrix when the number of rows equals the number of columns, which means $m = n$. Options (A) and (B) describe horizontal ($n > m$) and vertical ($m > n$) matrices, respectively."
+  },
+  {
+    "id": "matd-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following statements is always true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Every scalar matrix is an identity matrix"
+      },
+      {
+        "id": "B",
+        "text": "Every identity matrix is a scalar matrix"
+      },
+      {
+        "id": "C",
+        "text": "Every diagonal matrix is an identity matrix"
+      },
+      {
+        "id": "D",
+        "text": "A square matrix whose every element is $1$ is an identity matrix"
+      }
+    ],
+    "answer": "B",
+    "solution": "An identity matrix has $a_{ij} = 0$ for $i \\neq j$ and $a_{11} = a_{22} = \\dots = a_{nn} = 1$. Since all principal diagonal elements are equal (to $1$), every identity matrix is a scalar matrix. The converses in (A) and (C) fail for $\\operatorname{diag}(2, 2)$ and $\\operatorname{diag}(1, 2)$, and (D) fails because off-diagonal entries must be $0$."
+  },
+  {
+    "id": "matd-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For the matrix $A = \\begin{bmatrix} 2 & 5 & 19 & 0 \\\\ 1 & 2 & 0 & 1 \\\\ 2 & 7 & \\sqrt{3} & 5 \\end{bmatrix}$, what is the value of $a_{13} + a_{24} - a_{23}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$20$"
+      },
+      {
+        "id": "B",
+        "text": "$18$"
+      },
+      {
+        "id": "C",
+        "text": "$19 + \\sqrt{3}$"
+      },
+      {
+        "id": "D",
+        "text": "$21$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Reading row first and column second: $a_{13}$ (row 1, col 3) $= 19$, $a_{24}$ (row 2, col 4) $= 1$, and $a_{23}$ (row 2, col 3) $= 0$. Therefore, $a_{13} + a_{24} - a_{23} = 19 + 1 - 0 = 20$."
+  },
+  {
+    "id": "matd-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $A$ and $B$ are square matrices of order $3$ such that $\\operatorname{tr}(A) = 7$ and $\\operatorname{tr}(2A - 3B) = 5$, then $\\operatorname{tr}(B)$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3$"
+      },
+      {
+        "id": "B",
+        "text": "$-3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{19}{3}$"
+      },
+      {
+        "id": "D",
+        "text": "$9$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using the linearity properties $\\operatorname{tr}(\\lambda A) = \\lambda \\operatorname{tr}(A)$ and $\\operatorname{tr}(A + B) = \\operatorname{tr}(A) + \\operatorname{tr}(B)$, we get $\\operatorname{tr}(2A - 3B) = 2\\operatorname{tr}(A) - 3\\operatorname{tr}(B)$. Substituting $\\operatorname{tr}(A) = 7$ gives $5 = 2(7) - 3\\operatorname{tr}(B) = 14 - 3\\operatorname{tr}(B)$, so $3\\operatorname{tr}(B) = 9$ and $\\operatorname{tr}(B) = 3$."
+  },
+  {
+    "id": "matd-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $M$ be a triangular matrix of order $n$ and $D$ be a diagonal matrix of order $n$. If the minimum number of zeros in $D$ exceeds the minimum number of zeros in $M$ by $15$, then the order $n$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5$"
+      },
+      {
+        "id": "B",
+        "text": "$6$"
+      },
+      {
+        "id": "C",
+        "text": "$7$"
+      },
+      {
+        "id": "D",
+        "text": "$10$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The minimum number of zeros in a diagonal matrix of order $n$ is $n(n - 1)$, and in a triangular matrix of order $n$ is $\\frac{n(n - 1)}{2}$. Their difference is $$n(n - 1) - \\frac{n(n - 1)}{2} = \\frac{n(n - 1)}{2} = 15.$$ Thus $n(n - 1) = 30$. Since $n$ is a positive integer, $n = 6$ (as $6 \\times 5 = 30$)."
+  },
+  {
+    "id": "matd-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $A = [a_{ij}]_{4 \\times 4}$ be an upper triangular matrix with $\\operatorname{tr}(A) = 12$. Which of the following must be true about $A$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$a_{32} + a_{41} = 0$ and $A$ has at most $10$ non-zero entries"
+      },
+      {
+        "id": "B",
+        "text": "$a_{23} + a_{14} = 0$ and $A$ has exactly $6$ zero entries"
+      },
+      {
+        "id": "C",
+        "text": "$A$ has at least $12$ zero entries"
+      },
+      {
+        "id": "D",
+        "text": "All conjugate pairs $(a_{ij}, a_{ji})$ with $i \\neq j$ are equal"
+      }
+    ],
+    "answer": "A",
+    "solution": "Since $A$ is upper triangular of order $4$, $a_{ij} = 0$ for all $i > j$. Thus $a_{32} = 0$ and $a_{41} = 0$, giving $a_{32} + a_{41} = 0$. The minimum number of zeros is $\\frac{4(4 - 1)}{2} = 6$, so out of $4^2 = 16$ total entries, at most $16 - 6 = 10$ entries can be non-zero."
+  }
+]

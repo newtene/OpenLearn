@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ada-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the Van der Waals equation $\\left(P + \\frac{a}{V^2}\\right)(V - b) = RT$, where $P$ is pressure and $V$ is volume, what are the dimensions of the constant $b$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[L^3]$"
+      },
+      {
+        "id": "B",
+        "text": "$[ML^{-1}T^{-2}]$"
+      },
+      {
+        "id": "C",
+        "text": "$[ML^5T^{-2}]$"
+      },
+      {
+        "id": "D",
+        "text": "$[L^6]$"
+      }
+    ],
+    "answer": "A",
+    "solution": "By the principle of homogeneity, only quantities with the same dimensions can be added or subtracted. Since $b$ is subtracted from volume $V$ in $(V - b)$, we must have $[b] = [V] = [L^3]$."
+  },
+  {
+    "id": "ada-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement is true about checking equations using dimensional analysis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Every dimensionally correct equation is always physically correct."
+      },
+      {
+        "id": "B",
+        "text": "Every physically correct equation must be dimensionally correct, but a dimensionally correct equation may or may not be physically correct."
+      },
+      {
+        "id": "C",
+        "text": "Dimensional analysis can determine exact numerical constants like $2\\pi$ or $6\\pi$."
+      },
+      {
+        "id": "D",
+        "text": "Quantities with different dimensions can be added if a numerical constant is included."
+      }
+    ],
+    "answer": "B",
+    "solution": "A physically correct equation must obey the principle of homogeneity and therefore be dimensionally correct. However, dimensional analysis cannot detect wrong dimensionless constants (such as $2\\pi$ vs $5$), so a dimensionally correct equation is not guaranteed to be physically correct."
+  },
+  {
+    "id": "ada-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the Van der Waals equation $\\left(P + \\frac{a}{V^2}\\right)(V - b) = RT$, what is the dimensional formula of $a$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[ML^2T^{-2}]$"
+      },
+      {
+        "id": "B",
+        "text": "$[ML^3T^{-2}]$"
+      },
+      {
+        "id": "C",
+        "text": "$[ML^5T^{-2}]$"
+      },
+      {
+        "id": "D",
+        "text": "$[M^{-1}L^5T^{-2}]$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since $\\frac{a}{V^2}$ is added to pressure $P$, $\\left[\\frac{a}{V^2}\\right] = [P]$. Using $[P] = [ML^{-1}T^{-2}]$ and $[V^2] = [L^6]$, we get $[a] = [ML^{-1}T^{-2}][L^6] = [ML^5T^{-2}]$."
+  },
+  {
+    "id": "ada-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Using dimensional analysis, the time of revolution $T$ of a satellite around Earth depends on $G$, $M$, and $R$ as $T = K G^a M^b R^c$. What are the values of $(a, b, c)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(-1/2, -1/2, 3/2)$"
+      },
+      {
+        "id": "B",
+        "text": "$(1/2, 1/2, -3/2)$"
+      },
+      {
+        "id": "C",
+        "text": "$(-1/2, 1/2, 3/2)$"
+      },
+      {
+        "id": "D",
+        "text": "$(-1, -1, 3)$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Equating $[M^0L^0T^1] = [M^{-1}L^3T^{-2}]^a [M]^b [L]^c = [M^{b-a} L^{c+3a} T^{-2a}]$ gives $-2a = 1 \\implies a = -1/2$, $b - a = 0 \\implies b = -1/2$, and $c + 3a = 0 \\implies c = 3/2$. Thus $T = K\\sqrt{\\frac{R^3}{GM}}$."
+  },
+  {
+    "id": "ada-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If velocity ($V$), force ($F$), and time ($T$) are chosen as fundamental quantities, what is the dimensional formula for mass ($M$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[V^1 F^1 T^1]$"
+      },
+      {
+        "id": "B",
+        "text": "$[V^{-1} F^1 T^1]$"
+      },
+      {
+        "id": "C",
+        "text": "$[V^1 F^{-1} T^1]$"
+      },
+      {
+        "id": "D",
+        "text": "$[V^{-1} F^1 T^{-1}]$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Let $[M] = [V]^a [F]^b [T]^c$, so $[M^1L^0T^0] = [LT^{-1}]^a [MLT^{-2}]^b [T]^c = [M^b L^{a+b} T^{-a-2b+c}]$. Comparing powers: $b = 1$, $a + b = 0 \\implies a = -1$, and $-a - 2b + c = 0 \\implies c = 1$. Hence $[M] = [V^{-1}F^1T^1]$."
+  },
+  {
+    "id": "ada-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a new system of units where force ($F$), momentum ($p$), and length ($L$) are taken as fundamental quantities, what are the dimensions of energy ($E$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[F^1 p^1 L^0]$"
+      },
+      {
+        "id": "B",
+        "text": "$[F^0 p^1 L^1]$"
+      },
+      {
+        "id": "C",
+        "text": "$[F^1 p^0 L^1]$"
+      },
+      {
+        "id": "D",
+        "text": "$[F^1 p^{-1} L^1]$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Let $E = k F^a p^b L^c$. Substituting standard dimensions: $[M^1L^2T^{-2}] = [MLT^{-2}]^a [MLT^{-1}]^b [L]^c = [M^{a+b} L^{a+b+c} T^{-2a-b}]$. Comparing exponents: $a + b = 1$, $a + b + c = 2$, and $2a + b = 2$. Solving gives $a = 1$, $b = 0$, and $c = 1$, so $[E] = [F^1 p^0 L^1]$."
+  }
+]

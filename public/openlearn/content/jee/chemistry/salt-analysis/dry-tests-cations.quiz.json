@@ -1,0 +1,158 @@
+[
+  {
+    "id": "dtc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to the Colour Test (Table 6), which cation corresponds to a bright green solid salt?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Fe}^{2+}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Ni}^{2+}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Cu}^{2+}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Mn}^{2+}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In Table 6, $\\text{Ni}^{2+}$ salts are **bright green**, whereas $\\text{Fe}^{2+}$ salts are light green, $\\text{Cu}^{2+}$ salts are blue, and $\\text{Mn}^{2+}$ salts are light pink."
+  },
+  {
+    "id": "dtc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the flame test, a salt paste in concentrated $\\text{HCl}$ produces a brick red flame to the naked eye and appears green through a blue glass. Which cation is indicated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Sr}^{2+}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Ba}^{2+}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Ca}^{2+}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Cu}^{2+}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "According to Table 8, $\\text{Ca}^{2+}$ imparts a **brick red** flame to the naked eye, which appears **green** when viewed through a blue glass."
+  },
+  {
+    "id": "dtc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "During the dry heating test, a salt residue appears yellow when hot and turns white when cold. Which of the following cations shows this behaviour in both the dry heating test and the charcoal cavity test?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Pb}^{2+}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Zn}^{2+}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Fe}^{2+}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Co}^{2+}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In Table 7 (dry heating test) and Table 10 (charcoal cavity test), $\\text{Zn}^{2+}$ forms $\\text{ZnO}$, which is **yellow when hot** and **white when cold**. By contrast, $\\text{Pb}^{2+}$ gives a yellow residue when hot and a grey metal when cold in the charcoal cavity test."
+  },
+  {
+    "id": "dtc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the charcoal cavity test, what is the role of moistening the mixture of $0.2\\text{ g}$ salt and $0.5\\text{ g}$ anhydrous $\\text{Na}_2\\text{CO}_3$ with 1–2 drops of water before heating?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To convert the salt into a volatile chloride"
+      },
+      {
+        "id": "B",
+        "text": "To prevent the salt/mixture from blowing away when using the blowpipe"
+      },
+      {
+        "id": "C",
+        "text": "To oxidise $\\text{Fe}^{2+}$ to $\\text{Fe}^{3+}$"
+      },
+      {
+        "id": "D",
+        "text": "To dissolve $\\text{Co(NO}_3)_2$ into a transparent bead"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the charcoal cavity test procedure, the mixture of $0.2\\text{ g}$ salt and $0.5\\text{ g}$ anhydrous $\\text{Na}_2\\text{CO}_3$ is moistened with 1–2 drops of water so that the dry powder does not blow away under the blowpipe flame."
+  },
+  {
+    "id": "dtc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When $\\text{CuSO}_4$ is tested in the borax bead test, the bead turns red and opaque when cold in the luminous (reducing) flame. Which chemical species is responsible for this red opaque appearance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Cu(BO}_2)_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CuBO}_2$"
+      },
+      {
+        "id": "C",
+        "text": "Metallic $\\text{Cu}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Cu}_2\\text{O}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In the luminous reducing flame, $\\text{Cu(BO}_2)_2$ can be reduced either to colourless cuprous metaborate ($\\text{CuBO}_2$, seen when hot) or further to **metallic copper** ($\\text{Cu}$) via $2\\text{Cu(BO}_2)_2 + 4\\text{NaBO}_2 + 2\\text{C} \\rightarrow 2\\text{Cu} + 2\\text{Na}_2\\text{B}_4\\text{O}_7 + 2\\text{CO}$, making the cold bead appear **red and opaque**."
+  },
+  {
+    "id": "dtc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A white salt leaves a white residue in the charcoal cavity test (with no garlic odour). When treated with 2–3 drops of $\\text{Co(NO}_3)_2$ solution and heated strongly in a non-luminous flame, a pink mass is formed. What is the composition of the pink mass and the cation present?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CoO.ZnO}$, indicating $\\text{Zn}^{2+}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CoO.Al}_2\\text{O}_3$, indicating $\\text{Al}^{3+}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CoO.MgO}$, indicating $\\text{Mg}^{2+}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{CoO}$, indicating $\\text{Co}^{2+}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In the cobalt nitrate test, $\\text{Co(NO}_3)_2$ decomposes to $\\text{CoO}$, which reacts with white metal oxides in the cavity: $\\text{CoO.ZnO}$ is green, $\\text{CoO.Al}_2\\text{O}_3$ is blue, and **$\\text{CoO.MgO}$** is **pink**, indicating $\\text{Mg}^{2+}$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "eng-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A particle executes SHM with amplitude $A$ and force constant $k$ (with $U_0 = 0$). At which displacement is its kinetic energy equal to its potential energy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x = \\pm \\frac{A}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$x = \\pm \\frac{A}{\\sqrt{2}}$"
+      },
+      {
+        "id": "C",
+        "text": "$x = \\pm \\frac{A}{4}$"
+      },
+      {
+        "id": "D",
+        "text": "$x = \\pm \\frac{\\sqrt{3}A}{2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Setting $K = U$ gives $\\frac{1}{2}k(A^2 - x^2) = \\frac{1}{2}kx^2$, so $2x^2 = A^2$ and $x = \\pm \\frac{A}{\\sqrt{2}}$."
+  },
+  {
+    "id": "eng-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "The potential energy of a particle in SHM (with $U_0 = 0$) is $2.5\\text{ J}$ when its displacement is half the amplitude ($x = A/2$). What is its total mechanical energy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5\\text{ J}$"
+      },
+      {
+        "id": "B",
+        "text": "$7.5\\text{ J}$"
+      },
+      {
+        "id": "C",
+        "text": "$10\\text{ J}$"
+      },
+      {
+        "id": "D",
+        "text": "$12.5\\text{ J}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "At $x = A/2$, $U = \\frac{1}{2}k(A/2)^2 = \\frac{1}{4}\\left(\\frac{1}{2}kA^2\\right) = \\frac{1}{4}E$. Since $U = 2.5\\text{ J}$, we get $E = 4 \\times 2.5\\text{ J} = 10\\text{ J}$."
+  },
+  {
+    "id": "eng-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The potential energy of a particle at its mean position is $U_0 = 3\\text{ J}$, and its time-averaged kinetic energy over one complete cycle is $4\\text{ J}$. What is the total mechanical energy of the particle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$7\\text{ J}$"
+      },
+      {
+        "id": "B",
+        "text": "$8\\text{ J}$"
+      },
+      {
+        "id": "C",
+        "text": "$11\\text{ J}$"
+      },
+      {
+        "id": "D",
+        "text": "$14\\text{ J}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The time-averaged kinetic energy is $\\langle KE \\rangle_t = \\frac{1}{4}kA^2 = 4\\text{ J}$, which gives $\\frac{1}{2}kA^2 = 8\\text{ J}$. Including $U_0 = 3\\text{ J}$, the total energy is $E = \\frac{1}{2}kA^2 + U_0 = 8\\text{ J} + 3\\text{ J} = 11\\text{ J}$."
+  },
+  {
+    "id": "eng-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For a particle in SHM with force constant $k$, amplitude $A$, and $U_0 = 0$, what is the ratio of its position-averaged kinetic energy $\\langle KE \\rangle_x$ (over $-A \\le x \\le A$) to its position-averaged potential energy $\\langle PE \\rangle_x$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1 : 1$"
+      },
+      {
+        "id": "B",
+        "text": "$2 : 1$"
+      },
+      {
+        "id": "C",
+        "text": "$1 : 2$"
+      },
+      {
+        "id": "D",
+        "text": "$3 : 2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Between $x = -A$ and $x = +A$, $\\langle KE \\rangle_x = \\frac{1}{3}kA^2$ and $\\langle PE \\rangle_x = \\frac{1}{6}kA^2$. Their ratio is $\\frac{1/3}{1/6} = 2 : 1$."
+  },
+  {
+    "id": "eng-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A particle of mass $0.1\\text{ kg}$ moves along the $x$-axis under the potential energy $U(x) = 5x(x - 4)\\text{ J}$ (where $x$ is in meters). Which of the following gives its equilibrium position and angular frequency $\\omega$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x = 2\\text{ m}$ and $\\omega = 10\\text{ s}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$x = 4\\text{ m}$ and $\\omega = 10\\text{ s}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$x = 2\\text{ m}$ and $\\omega = 5\\text{ s}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$x = 0\\text{ m}$ and $\\omega = 100\\text{ s}^{-1}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Expanding gives $U = 5x^2 - 20x$. Then $F = -\\frac{dU}{dx} = -10x + 20 = -10(x - 2)$. Equilibrium ($F = 0$) is at $x = 2\\text{ m}$, and the force constant is $k = 10\\text{ N/m}$. Thus $\\omega = \\sqrt{\\frac{k}{m}} = \\sqrt{\\frac{10}{0.1}} = 10\\text{ s}^{-1}$."
+  },
+  {
+    "id": "eng-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A particle of mass $m$ is in a potential field $U(x) = U_0(1 - \\cos(ax))$, where $U_0$ and $a$ are positive constants. What is the time period of small oscillations about $x = 0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\pi\\sqrt{\\frac{U_0}{ma^2}}$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\pi\\sqrt{\\frac{mU_0}{a^2}}$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\pi\\sqrt{\\frac{a^2}{mU_0}}$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\pi\\sqrt{\\frac{m}{U_0 a^2}}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "The force is $F = -\\frac{dU}{dx} = -U_0 a \\sin(ax)$. For small oscillations, $\\sin(ax) \\approx ax$, so $F \\approx -U_0 a^2 x$. Hence $k_{\\text{eff}} = U_0 a^2$ and $T = 2\\pi\\sqrt{\\frac{m}{U_0 a^2}}$."
+  }
+]

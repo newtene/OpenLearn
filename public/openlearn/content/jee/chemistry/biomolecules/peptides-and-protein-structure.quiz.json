@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pep-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "During the formation of a peptide linkage between two $\\alpha$-amino acids, which small molecule is eliminated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{NH}_3$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CO}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{H}_2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "A peptide linkage ($-\\text{CO}-\\text{NH}-$) forms when the $-\\text{COOH}$ group of one $\\alpha$-amino acid reacts with the $-\\text{NH}_2$ group of another $\\alpha$-amino acid by eliminating one molecule of $\\text{H}_2\\text{O}$."
+  },
+  {
+    "id": "pep-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is an exception to the rule that proteins contain more than $100$ amino acid residues, as it contains only $51$ amino acids?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Keratin"
+      },
+      {
+        "id": "B",
+        "text": "Myosin"
+      },
+      {
+        "id": "C",
+        "text": "Insulin"
+      },
+      {
+        "id": "D",
+        "text": "Haemoglobin"
+      }
+    ],
+    "answer": "C",
+    "solution": "A protein typically has more than $100$ amino acid residues and a molecular mass greater than $10{,}000$, but insulin is an exception containing $51$ amino acids with a well-defined protein conformation."
+  },
+  {
+    "id": "pep-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How many different tripeptides can be formed using only Glycine ($\\text{Gly}$) and Alanine ($\\text{Ala}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4$"
+      },
+      {
+        "id": "B",
+        "text": "$6$"
+      },
+      {
+        "id": "C",
+        "text": "$8$"
+      },
+      {
+        "id": "D",
+        "text": "$9$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using the formula $X^n$, where $X = 2$ types of amino acids ($\\text{Gly}$ and $\\text{Ala}$) and $n = 3$ residues in a tripeptide, the total number of possible tripeptides is $2^3 = 8$."
+  },
+  {
+    "id": "pep-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the correct name for the tripeptide represented by $\\text{Ala-Gly-Phe}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phenylalanylglycylalanine"
+      },
+      {
+        "id": "B",
+        "text": "Alanylglycylphenylalanine"
+      },
+      {
+        "id": "C",
+        "text": "Alanineglycinephenylalanine"
+      },
+      {
+        "id": "D",
+        "text": "Alanylglycinephenylalanyl"
+      }
+    ],
+    "answer": "B",
+    "solution": "Polypeptides are named from the N-terminal residue (left) to the C-terminal residue (right), replacing the suffix $-\\text{ine}$ with $-\\text{yl}$ for all residues except the C-terminal residue. Thus, $\\text{Ala-Gly-Phe}$ is Alanylglycylphenylalanine."
+  },
+  {
+    "id": "pep-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In sickle cell anemia, which single amino acid substitution occurs in the primary structure sequence of haemoglobin?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Valine is replaced by Glutamic acid"
+      },
+      {
+        "id": "B",
+        "text": "Glutamic acid is replaced by Valine"
+      },
+      {
+        "id": "C",
+        "text": "Proline is replaced by Lysine"
+      },
+      {
+        "id": "D",
+        "text": "Histidine is replaced by Leucine"
+      }
+    ],
+    "answer": "B",
+    "solution": "Normal haemoglobin has the sequence $-\\text{Val}-\\text{His}-\\text{Leu}-\\text{Thr}-\\text{Pro}-\\text{Glu}-\\text{Lys}-$, whereas sickle cell anemia haemoglobin has $-\\text{Val}-\\text{His}-\\text{Leu}-\\text{Thr}-\\text{Pro}-\\text{Val}-\\text{Lys}-$, meaning Glutamic acid ($\\text{Glu}$) is replaced by Valine ($\\text{Val}$)."
+  },
+  {
+    "id": "pep-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement accurately describes the effect of denaturation on a native globular protein?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Primary and secondary structures are destroyed, while tertiary structure remains intact."
+      },
+      {
+        "id": "B",
+        "text": "Only the primary structure is destroyed due to hydrolysis of peptide bonds."
+      },
+      {
+        "id": "C",
+        "text": "Secondary and tertiary structures are destroyed as H-bonds are disturbed, while primary structure remains intact."
+      },
+      {
+        "id": "D",
+        "text": "All four levels of protein structure are destroyed simultaneously."
+      }
+    ],
+    "answer": "C",
+    "solution": "During denaturation caused by changes in temperature or $\\text{pH}$, hydrogen bonds are disturbed, causing globules to unfold and helices to uncoil. This destroys the $2^\\circ$ and $3^\\circ$ structures and causes loss of biological activity, while the $1^\\circ$ structure remains intact."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "rld-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a series R-L DC circuit connected to a battery of EMF $E$, how does the inductor behave just after the switch is closed ($t = 0$) and long after ($t \\to \\infty$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Short circuit at $t = 0$, open circuit at $t \\to \\infty$"
+      },
+      {
+        "id": "B",
+        "text": "Open circuit at $t = 0$, short circuit at $t \\to \\infty$"
+      },
+      {
+        "id": "C",
+        "text": "Open circuit at both $t = 0$ and $t \\to \\infty$"
+      },
+      {
+        "id": "D",
+        "text": "Short circuit at both $t = 0$ and $t \\to \\infty$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Just after closing the switch ($t = 0$), current cannot change suddenly, so $I = 0$ and the inductor behaves like an open circuit (infinite resistance). As $t \\to \\infty$, the current becomes steady ($dI/dt = 0$), so the inductor behaves like a simple connecting wire (short circuit)."
+  },
+  {
+    "id": "rld-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In an R-L DC circuit during current growth, the time constant $\\lambda = L/R$ is the time in which the current increases to what percentage of its peak value $I_0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$37\\%$"
+      },
+      {
+        "id": "B",
+        "text": "$50\\%$"
+      },
+      {
+        "id": "C",
+        "text": "$63\\%$"
+      },
+      {
+        "id": "D",
+        "text": "$100\\%$"
+      }
+    ],
+    "answer": "C",
+    "solution": "From the growth equation $I = I_0(1 - e^{-t/\\lambda})$, setting $t = \\lambda$ gives $I = I_0(1 - e^{-1}) \\approx 0.63 I_0$, which is $63\\%$ of the peak current."
+  },
+  {
+    "id": "rld-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a series R-L DC circuit with EMF $E$, resistance $R$, and inductance $L$, which statement is true about the peak current $I_0$ and the initial maximum rate of growth $(dI/dt)_{\\max}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$I_0$ is independent of $L$, and $(dI/dt)_{\\max}$ is independent of $R$"
+      },
+      {
+        "id": "B",
+        "text": "$I_0$ is independent of $R$, and $(dI/dt)_{\\max}$ is independent of $L$"
+      },
+      {
+        "id": "C",
+        "text": "Both $I_0$ and $(dI/dt)_{\\max}$ depend on both $R$ and $L$"
+      },
+      {
+        "id": "D",
+        "text": "Both $I_0$ and $(dI/dt)_{\\max}$ are independent of $R$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In steady state, $I_0 = \\frac{E}{R}$, which does not depend on $L$. At $t = 0$, $I = 0$, so $(dI/dt)_{\\max} = \\frac{E}{L}$, which does not depend on $R$."
+  },
+  {
+    "id": "rld-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A series R-L circuit with battery voltage $V$, resistance $R$, and inductance $L$ is switched on at $t = 0$ with zero initial current. What is the total charge $Q$ that has flown through the circuit at time $t$ when the current is $i$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$Q = \\frac{Vt + Li}{R}$"
+      },
+      {
+        "id": "B",
+        "text": "$Q = \\frac{Vt - Li}{R}$"
+      },
+      {
+        "id": "C",
+        "text": "$Q = \\frac{Li - Vt}{R}$"
+      },
+      {
+        "id": "D",
+        "text": "$Q = \\frac{Vt}{R}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "From KVL, $V - L\\frac{di}{dt} - iR = 0$. Integrating with respect to $t$ from $0$ to $t$ gives $\\int_0^t V\\,dt - \\int_0^i L\\,di = R\\int_0^t i\\,dt \\implies Vt - Li = QR$, so $Q = \\frac{Vt - Li}{R}$."
+  },
+  {
+    "id": "rld-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A resistor $R_1$ is in parallel with a series branch of resistor $R_2$ and inductor $L$, and both are connected to a battery $V_0$ through a switch. After steady state is reached, the switch is opened, leaving $R_1$, $R_2$, and $L$ in a single closed loop. What is the current $i(t)$ in the inductor during decay?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$i(t) = \\frac{V_0}{R_2} e^{-t R_2 / L}$"
+      },
+      {
+        "id": "B",
+        "text": "$i(t) = \\frac{V_0}{R_1 + R_2} e^{-t(R_1 + R_2)/L}$"
+      },
+      {
+        "id": "C",
+        "text": "$i(t) = \\frac{V_0}{R_2} e^{-t(R_1 + R_2)/L}$"
+      },
+      {
+        "id": "D",
+        "text": "$i(t) = \\frac{V_0}{R_1} e^{-t R_1 / L}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In steady state before opening the switch, the current through the inductor branch is $i_0 = \\frac{V_0}{R_2}$. Once the switch is opened, $R_1$ and $R_2$ are in series with $L$ in the closed decay loop, so KVL gives $L\\frac{di}{dt} = -i(R_1 + R_2)$, yielding $i(t) = i_0 e^{-t(R_1 + R_2)/L} = \\frac{V_0}{R_2} e^{-t(R_1 + R_2)/L}$."
+  },
+  {
+    "id": "rld-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a switched network, a battery $\\varepsilon$ and resistor $R$ are connected in series with a parallel combination of a resistor $R$ and a branch containing resistor $R$ in series with inductor $L$. The switch is closed at $t = 0$ with zero initial current. What is the current $i(t)$ in the inductor branch as a function of time?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$i(t) = \\frac{\\varepsilon}{2R}\\left(1 - e^{-2Rt/L}\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$i(t) = \\frac{\\varepsilon}{3R}\\left(1 - e^{-3Rt/2L}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$i(t) = \\frac{\\varepsilon}{3R}\\left(1 - e^{-2Rt/3L}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$i(t) = \\frac{2\\varepsilon}{3R}\\left(1 - e^{-3Rt/2L}\\right)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Writing KVL for the left loop gives $i_1 = \\frac{iR + \\varepsilon}{2R}$, where $i_1$ is the battery current and $i$ is the inductor current. Substituting into the outer-loop KVL equation $-\\varepsilon + i_1 R + iR + L\\frac{di}{dt} = 0$ yields $-\\frac{\\varepsilon}{2} + \\frac{3iR}{2} = -L\\frac{di}{dt}$. Integrating from $0$ to $t$ gives $i(t) = \\frac{\\varepsilon}{3R}\\left(1 - e^{-3Rt/2L}\\right)$."
+  }
+]

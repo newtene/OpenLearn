@@ -1,0 +1,158 @@
+[
+  {
+    "id": "flt-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following thermodynamic quantities is path-independent for a system moving between two equilibrium states?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Heat ($Q$)"
+      },
+      {
+        "id": "B",
+        "text": "Work ($W$)"
+      },
+      {
+        "id": "C",
+        "text": "Change in internal energy ($\\Delta U$)"
+      },
+      {
+        "id": "D",
+        "text": "Molar heat capacity ($C$)"
+      }
+    ],
+    "answer": "C",
+    "solution": "Both heat ($Q$) and work ($W$) depend on the thermodynamic path taken between two states, and molar heat capacity ($C$) depends on the process. Their difference $Q - W = \\Delta U$ is path-independent and depends only on the initial and final states."
+  },
+  {
+    "id": "flt-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the First Law of Thermodynamics written as $Q = \\Delta U + W$, what does a negative value of $W$ ($W < 0$) represent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Heat is removed from the system"
+      },
+      {
+        "id": "B",
+        "text": "Work is done on the system by its surroundings"
+      },
+      {
+        "id": "C",
+        "text": "Work is done by the system on its surroundings"
+      },
+      {
+        "id": "D",
+        "text": "Internal energy of the system increases"
+      }
+    ],
+    "answer": "B",
+    "solution": "According to the standard thermodynamic sign convention, $W > 0$ represents work done by the system (such as an expanding gas), whereas $W < 0$ represents work done on the system by its surroundings (such as compressing a gas)."
+  },
+  {
+    "id": "flt-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A gas undergoes a cyclic process on a $P$-$V$ diagram (with $P$ on the vertical axis and $V$ on the horizontal axis) traced in the anticlockwise direction. If the enclosed area of the loop is $450\\text{ J}$, what is the net heat $Q$ absorbed by the gas in one cycle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$+450\\text{ J}$"
+      },
+      {
+        "id": "B",
+        "text": "$-450\\text{ J}$"
+      },
+      {
+        "id": "C",
+        "text": "$0\\text{ J}$"
+      },
+      {
+        "id": "D",
+        "text": "$+900\\text{ J}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For any cyclic process, $\\Delta U = 0$, so $Q = W$. On a $P$-$V$ diagram, an anticlockwise loop corresponds to negative work equal to minus the enclosed area, giving $W = -450\\text{ J}$ and therefore $Q = -450\\text{ J}$."
+  },
+  {
+    "id": "flt-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An ideal gas is heated from temperature $T_i$ to $T_f$ along two different paths: an isochoric path (Path 1) and an isobaric expansion path (Path 2). Which statement correctly compares the internal energy changes ($\\Delta U_1, \\Delta U_2$) and heats supplied ($Q_1, Q_2$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\Delta U_1 = \\Delta U_2$ and $Q_1 = Q_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\Delta U_1 < \\Delta U_2$ and $Q_1 < Q_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\Delta U_1 = \\Delta U_2$ and $Q_1 < Q_2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\Delta U_1 > \\Delta U_2$ and $Q_1 > Q_2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Because internal energy depends only on initial and final states ($\\Delta U = n C_V \\Delta T$), $\\Delta U_1 = \\Delta U_2$. In the isochoric path, $W_1 = 0$, while in the isobaric expansion, $W_2 > 0$. By $Q = \\Delta U + W$, we get $Q_2 > Q_1$."
+  },
+  {
+    "id": "flt-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An ideal diatomic gas ($\\gamma = 7/5$) undergoes a polytropic process $P V^{3/2} = \\text{constant}$. What is its molar heat capacity $C$ during this process?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2}R$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{3}{2}R$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{5}{2}R$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{9}{2}R$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using the molar heat capacity formula $C = \\frac{R}{\\gamma - 1} + \\frac{R}{1 - x}$ with $\\gamma = \\frac{7}{5}$ and $x = \\frac{3}{2}$, we obtain $C = \\frac{R}{(7/5) - 1} + \\frac{R}{1 - (3/2)} = \\frac{5}{2}R - 2R = \\frac{1}{2}R$."
+  },
+  {
+    "id": "flt-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "$1\\text{ kg}$ of water at $100^\\circ\\text{C}$ is completely converted into steam at $100^\\circ\\text{C}$ under constant atmospheric pressure $P_{\\text{atm}} = 10^5\\text{ N/m}^2$. Given $L_V = 2.5 \\times 10^6\\text{ J/kg}$ and $\\rho_{\\text{steam}} = 0.5\\text{ kg/m}^3$ (neglecting the volume of liquid water), what is the increase in internal energy $\\Delta U$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2.5 \\times 10^6\\text{ J}$"
+      },
+      {
+        "id": "B",
+        "text": "$2.3 \\times 10^6\\text{ J}$"
+      },
+      {
+        "id": "C",
+        "text": "$2.7 \\times 10^6\\text{ J}$"
+      },
+      {
+        "id": "D",
+        "text": "$2.0 \\times 10^5\\text{ J}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The heat supplied for vaporization is $\\Delta Q = m L_V = 1 \\times 2.5 \\times 10^6 = 2.5 \\times 10^6\\text{ J}$. The volume of steam is $V_{\\text{steam}} = \\frac{1}{0.5} = 2\\text{ m}^3$, so $\\Delta W = P_{\\text{atm}} \\Delta V = 10^5 \\times 2 = 0.2 \\times 10^6\\text{ J}$. By the First Law, $\\Delta U = \\Delta Q - \\Delta W = 2.5 \\times 10^6 - 0.2 \\times 10^6 = 2.3 \\times 10^6\\text{ J}$."
+  }
+]

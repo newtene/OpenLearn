@@ -1,0 +1,158 @@
+[
+  {
+    "id": "mul-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "While sorting a mixed collection of electronic components by physical appearance, which component is identified by having more than three pins (such as 8, 10, 14, or 16) on a flat face?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Transistor"
+      },
+      {
+        "id": "B",
+        "text": "Integrated Circuit (IC)"
+      },
+      {
+        "id": "C",
+        "text": "Junction diode"
+      },
+      {
+        "id": "D",
+        "text": "Capacitor"
+      }
+    ],
+    "answer": "B",
+    "solution": "An Integrated Circuit (IC) is in the form of a chip with a flat face/back and has more than three terminals (commonly $8, 10, 14,$ or $16$ pins). A transistor has $3$ pins, while a diode, LED, resistor, and capacitor each have $2$ pins."
+  },
+  {
+    "id": "mul-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When testing a two-terminal component with a multimeter set as an ohmmeter, you observe the exact same constant deflection before and after interchanging the probes. What is the component?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Capacitor"
+      },
+      {
+        "id": "B",
+        "text": "Junction diode"
+      },
+      {
+        "id": "C",
+        "text": "Resistor"
+      },
+      {
+        "id": "D",
+        "text": "Light Emitting Diode (LED)"
+      }
+    ],
+    "answer": "C",
+    "solution": "A resistor conducts equally in both directions even when the DC battery terminals (probes) are reversed, so it produces the same constant deflection in both cases."
+  },
+  {
+    "id": "mul-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A two-terminal device shows a large initial deflection on an ohmmeter that falls to zero within no time (almost instantly). Which device is this?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A capacitor with capacitance of the order of picofarads ($\\text{pF}$)"
+      },
+      {
+        "id": "B",
+        "text": "A forward-biased junction diode"
+      },
+      {
+        "id": "C",
+        "text": "A damaged resistor"
+      },
+      {
+        "id": "D",
+        "text": "An $n\\text{-}p\\text{-}n$ transistor"
+      }
+    ],
+    "answer": "A",
+    "solution": "A capacitor shows an initial deflection that decays to zero as it charges. If its capacitance is very small of the order of picofarads ($\\text{pF}$) the deflection drops to zero within no time."
+  },
+  {
+    "id": "mul-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When using a multimeter in ohmmeter ($R$) mode with the black lead in Com and the red lead in $P$, a transistor conducts between the base and both other pins only when the black lead (Com) touches the base. What type of transistor is it?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$p\\text{-}n\\text{-}p$ transistor"
+      },
+      {
+        "id": "B",
+        "text": "$n\\text{-}p\\text{-}n$ transistor"
+      },
+      {
+        "id": "C",
+        "text": "Damaged transistor"
+      },
+      {
+        "id": "D",
+        "text": "Unidirectional diode"
+      }
+    ],
+    "answer": "B",
+    "solution": "In ohmmeter mode, the Com terminal (black lead) acts as $+\\text{ve}$ and $P$ (red lead) acts as $-\\text{ve}$ of the internal battery. Because the base must be connected to $+\\text{ve}$ for conduction in both cases, the base is $p$-type, making it an $n\\text{-}p\\text{-}n$ transistor."
+  },
+  {
+    "id": "mul-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Once the base of a working transistor is identified, how do you distinguish the emitter lead from the collector lead using a multimeter in ohmmeter ($R$) mode?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The emitter-base forward resistance is higher than the collector-base forward resistance because the emitter is lightly doped."
+      },
+      {
+        "id": "B",
+        "text": "The emitter-base forward resistance is lower than the collector-base forward resistance because the emitter is heavily doped."
+      },
+      {
+        "id": "C",
+        "text": "The collector conducts with the emitter in one direction only."
+      },
+      {
+        "id": "D",
+        "text": "The emitter is always the pin physically closest to the base."
+      }
+    ],
+    "answer": "B",
+    "solution": "In a transistor, the emitter region is heavily doped relative to the collector region. Consequently, the forward resistance of the emitter-base junction is lower than that of the collector-base junction ($R_{\\text{EB, forward}} < R_{\\text{CB, forward}}$)."
+  },
+  {
+    "id": "mul-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A student tests a three-terminal transistor with an ohmmeter and finds that conduction occurs between the emitter and collector terminals when the probes are connected in one direction. What does this indicate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The transistor is a healthy $n\\text{-}p\\text{-}n$ transistor."
+      },
+      {
+        "id": "B",
+        "text": "The transistor is a healthy $p\\text{-}n\\text{-}p$ transistor."
+      },
+      {
+        "id": "C",
+        "text": "The transistor is damaged."
+      },
+      {
+        "id": "D",
+        "text": "The emitter and collector are equally doped."
+      }
+    ],
+    "answer": "C",
+    "solution": "In a working transistor, there must be no conduction between the emitter and collector in either forward or reverse biasing. If conduction occurs between them in either direction, the transistor is damaged."
+  }
+]

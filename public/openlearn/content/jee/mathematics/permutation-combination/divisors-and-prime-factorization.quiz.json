@@ -1,0 +1,158 @@
+[
+  {
+    "id": "div-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following pairs consists of two composite numbers that are coprime to each other?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4$ and $25$"
+      },
+      {
+        "id": "B",
+        "text": "$6$ and $15$"
+      },
+      {
+        "id": "C",
+        "text": "$5$ and $7$"
+      },
+      {
+        "id": "D",
+        "text": "$1$ and $9$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Both $4 = 2^2$ and $25 = 5^2$ are composite numbers, and their $\\text{HCF}$ is $1$, so they are coprime. Options B has $\\text{HCF}(6, 15) = 3$, C has two primes, and D includes $1$, which is neither prime nor composite."
+  },
+  {
+    "id": "div-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the number of proper divisors of $N = 2^3 \\times 3^2 \\times 5^1$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$24$"
+      },
+      {
+        "id": "B",
+        "text": "$23$"
+      },
+      {
+        "id": "C",
+        "text": "$22$"
+      },
+      {
+        "id": "D",
+        "text": "$6$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The total number of positive divisors is $(3 + 1)(2 + 1)(1 + 1) = 4 \\times 3 \\times 2 = 24$. Proper divisors exclude $N$ itself, so the count is $24 - 1 = 23$."
+  },
+  {
+    "id": "div-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In how many ways can $38808$ be resolved into two positive factors that are relatively prime to each other?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4$"
+      },
+      {
+        "id": "B",
+        "text": "$8$"
+      },
+      {
+        "id": "C",
+        "text": "$16$"
+      },
+      {
+        "id": "D",
+        "text": "$72$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Prime factorize $38808 = 2^3 \\times 3^2 \\times 7^2 \\times 11^1$. There are $n = 4$ distinct prime factors. The number of ways to resolve a composite number into two coprime factors is $2^{n - 1} = 2^{4 - 1} = 8$."
+  },
+  {
+    "id": "div-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In how many ways can $900$ be resolved as a product of two positive factors?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$13$"
+      },
+      {
+        "id": "B",
+        "text": "$14$"
+      },
+      {
+        "id": "C",
+        "text": "$15$"
+      },
+      {
+        "id": "D",
+        "text": "$27$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Factorize $900 = 2^2 \\times 3^2 \\times 5^2$. All exponents are even, so $900$ is a perfect square. Total divisors $T = (2 + 1)(2 + 1)(2 + 1) = 27$. For a perfect square, the number of ways to resolve into two positive factors is $\\frac{1}{2}(T + 1) = \\frac{1}{2}(27 + 1) = 14$."
+  },
+  {
+    "id": "div-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Find the sum of all proper divisors of $38808$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$133380$"
+      },
+      {
+        "id": "B",
+        "text": "$94572$"
+      },
+      {
+        "id": "C",
+        "text": "$94571$"
+      },
+      {
+        "id": "D",
+        "text": "$133379$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $38808 = 2^3 \\times 3^2 \\times 7^2 \\times 11^1$, the sum of all positive divisors is $(2^0+2^1+2^2+2^3)(3^0+3^1+3^2)(7^0+7^1+7^2)(11^0+11^1) = 15 \\times 13 \\times 57 \\times 12 = 133380$. Subtracting $38808$ gives the sum of proper divisors: $133380 - 38808 = 94572$."
+  },
+  {
+    "id": "div-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Find the number of positive integral solutions $(x, y, z)$ to the equation $xyz = 360$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$120$"
+      },
+      {
+        "id": "B",
+        "text": "$180$"
+      },
+      {
+        "id": "C",
+        "text": "$360$"
+      },
+      {
+        "id": "D",
+        "text": "$720$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Factorize $360 = 2^3 \\times 3^2 \\times 5^1$. Distributing the exponents of $2, 3,$ and $5$ among $x, y, z$ gives $\\binom{3+3-1}{3-1} = \\binom{5}{2} = 10$ ways for $2$, $\\binom{2+3-1}{3-1} = \\binom{4}{2} = 6$ ways for $3$, and $\\binom{1+3-1}{3-1} = \\binom{3}{2} = 3$ ways for $5$. Total positive integral solutions $= 10 \\times 6 \\times 3 = 180$."
+  }
+]

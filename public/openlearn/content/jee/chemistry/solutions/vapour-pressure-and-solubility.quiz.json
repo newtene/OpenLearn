@@ -1,0 +1,158 @@
+[
+  {
+    "id": "slb-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When a pure liquid is placed in a closed container at constant temperature, dynamic equilibrium is reached when:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Evaporation stops completely while condensation continues"
+      },
+      {
+        "id": "B",
+        "text": "The rate of evaporation equals the rate of condensation"
+      },
+      {
+        "id": "C",
+        "text": "The rate of condensation becomes zero"
+      },
+      {
+        "id": "D",
+        "text": "All of the liquid has converted into vapour"
+      }
+    ],
+    "answer": "B",
+    "solution": "At constant temperature in a closed vessel, evaporation continues at a constant rate while the rate of condensation increases until both rates become equal, establishing dynamic equilibrium."
+  },
+  {
+    "id": "slb-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Comparing diethyl ether ($\\text{Et}_2\\text{O}$), ethanol ($\\text{EtOH}$), and water ($\\text{H}_2\\text{O}$) at the same temperature, which liquid has the highest vapour pressure and why?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{H}_2\\text{O}$, because it has the strongest intermolecular attraction forces"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{EtOH}$, because its intermolecular forces are intermediate"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Et}_2\\text{O}$, because it has the weakest intermolecular attraction forces"
+      },
+      {
+        "id": "D",
+        "text": "All three have the same vapour pressure at a given temperature"
+      }
+    ],
+    "answer": "C",
+    "solution": "Vapour pressure is inversely proportional to intermolecular attraction forces (I.M.A.F.). Since $\\text{Et}_2\\text{O}$ has the weakest intermolecular forces among the three, its molecules escape most easily, giving it the highest vapour pressure."
+  },
+  {
+    "id": "slb-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "On the solubility curve of sodium sulphate in water, the solubility of $\\text{Na}_2\\text{SO}_4\\cdot 10\\text{H}_2\\text{O}$ increases sharply up to its transition temperature (around $32\\,^\\circ\\text{C}$), after which the solubility of anhydrous $\\text{Na}_2\\text{SO}_4$ decreases with rising temperature. Which statement explains this behaviour?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dissolution is endothermic ($\\Delta_{\\text{sol}} H > 0$) below the transition temperature and exothermic ($\\Delta_{\\text{sol}} H < 0$) above it"
+      },
+      {
+        "id": "B",
+        "text": "Pressure increases above $32\\,^\\circ\\text{C}$, reducing solid solubility"
+      },
+      {
+        "id": "C",
+        "text": "Dissolution is exothermic ($\\Delta_{\\text{sol}} H < 0$) at all temperatures"
+      },
+      {
+        "id": "D",
+        "text": "Water becomes non-polar above $32\\,^\\circ\\text{C}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "By Le Chatelier's Principle, solubility increases with temperature when dissolution is endothermic ($\\Delta_{\\text{sol}} H > 0$) and decreases with temperature when dissolution is exothermic ($\\Delta_{\\text{sol}} H < 0$)."
+  },
+  {
+    "id": "slb-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "At $293\\text{ K}$, Henry's Law constants ($K_H$) in water are $144.97\\text{ kbar}$ for $\\text{He}$, $69.16\\text{ kbar}$ for $\\text{H}_2$, $76.48\\text{ kbar}$ for $\\text{N}_2$, and $34.86\\text{ kbar}$ for $\\text{O}_2$. At the same partial pressure, which gas is the least soluble in water?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{O}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{H}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{N}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{He}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "From Henry's Law, $x = \\frac{P}{K_H}$, so a higher $K_H$ corresponds to a lower mole fraction (lower solubility) at the same partial pressure. Since $\\text{He}$ has the highest $K_H$ ($144.97\\text{ kbar}$), it is the least soluble."
+  },
+  {
+    "id": "slb-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $\\text{O}_2$ gas is bubbled through water at $293\\text{ K}$ ($K_H = 34.86\\text{ kbar}$) at a partial pressure of $0.6972\\text{ bar}$, how many millimoles of $\\text{O}_2$ dissolve in $1\\text{ L}$ of water ($55.5\\text{ mol}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.555\\text{ mmol}$"
+      },
+      {
+        "id": "B",
+        "text": "$1.11\\text{ mmol}$"
+      },
+      {
+        "id": "C",
+        "text": "$2.00\\text{ mmol}$"
+      },
+      {
+        "id": "D",
+        "text": "$11.1\\text{ mmol}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Converting $K_H = 34.86\\text{ kbar} = 34{,}860\\text{ bar}$, we get $$\\chi_{\\text{O}_2} = \\frac{0.6972}{34{,}860} = 2.00 \\times 10^{-5}.$$ Using $n \\approx \\chi_{\\text{O}_2} \\times 55.5\\text{ mol}$, we obtain $n = 2.00 \\times 10^{-5} \\times 55.5 = 1.11 \\times 10^{-3}\\text{ mol} = 1.11\\text{ mmol}$."
+  },
+  {
+    "id": "slb-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "To prevent 'bends' and nitrogen toxicity, scuba divers use tanks filled with air diluted with helium ($11.7\\%\\text{ He}$, $56.2\\%\\text{ N}_2$, $32.1\\%\\text{ O}_2$). Which principle explains why bends occur when divers ascend rapidly with ordinary compressed air?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Decreasing pressure during ascent lowers the solubility of dissolved $\\text{N}_2$ in blood, releasing $\\text{N}_2$ bubbles that block capillaries"
+      },
+      {
+        "id": "B",
+        "text": "Increasing pressure during ascent forces $\\text{O}_2$ out of blood as bubbles"
+      },
+      {
+        "id": "C",
+        "text": "Lower water temperature near the surface decreases $K_H$ for $\\text{N}_2$, causing $\\text{N}_2$ to precipitate"
+      },
+      {
+        "id": "D",
+        "text": "Pressure has no effect on gas solubility in blood, so only temperature changes matter"
+      }
+    ],
+    "answer": "A",
+    "solution": "At high underwater pressure, more $\\text{N}_2$ dissolves in blood by Henry's Law. As the diver ascends, external pressure decreases, reducing $\\text{N}_2$ solubility and releasing dissolved nitrogen as bubbles in the blood, which block capillaries (bends)."
+  }
+]

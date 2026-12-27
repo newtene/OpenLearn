@@ -1,0 +1,158 @@
+[
+  {
+    "id": "amm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to the 1961 IUPAC standard, one atomic mass unit ($1\\text{ a.m.u.}$ or $1\\text{ u}$) is defined as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The mass of one atom of hydrogen ($^{1}\\text{H}$)"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{12}$ of the mass of one atom of the carbon-12 ($^{12}\\text{C}$) isotope"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{16}$ of the mass of one atom of oxygen ($^{16}\\text{O}$)"
+      },
+      {
+        "id": "D",
+        "text": "The mass of $1\\text{ mole}$ of $^{12}\\text{C}$ atoms"
+      }
+    ],
+    "answer": "B",
+    "solution": "In 1961, carbon-12 ($^{12}\\text{C}$) was adopted as the standard reference, and $1\\text{ a.m.u.}$ (now $1\\text{ u}$) was defined as exactly $\\frac{1}{12}$ of the mass of one $^{12}\\text{C}$ atom."
+  },
+  {
+    "id": "amm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following equals $1\\text{ gram molecular mass (GMM)}$ of $\\text{H}_2\\text{SO}_4$ (molecular mass $= 98\\text{ a.m.u.}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$98\\text{ a.m.u.}$"
+      },
+      {
+        "id": "B",
+        "text": "$98 \\times 1.67 \\times 10^{-24}\\text{ g}$"
+      },
+      {
+        "id": "C",
+        "text": "$98\\text{ g}$ (mass of $N_A$ molecules of $\\text{H}_2\\text{SO}_4$)"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{98}{N_A}\\text{ g}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Gram Molecular Mass (GMM) is the mass of $1\\text{ mole}$ ($N_A = 6.022 \\times 10^{23}$) of molecules, which equals the molecular mass expressed in grams: $\\left(\\frac{98}{N_A}\\text{ g}\\right) \\times N_A = 98\\text{ g}$."
+  },
+  {
+    "id": "amm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How many atoms of helium are present in $52\\text{ u}$ of $\\text{He}$ (atomic mass of $\\text{He} = 4\\text{ u}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$13\\text{ atoms}$"
+      },
+      {
+        "id": "B",
+        "text": "$13 N_A\\text{ atoms}$"
+      },
+      {
+        "id": "C",
+        "text": "$52\\text{ atoms}$"
+      },
+      {
+        "id": "D",
+        "text": "$52 N_A\\text{ atoms}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Since $1$ atom of $\\text{He}$ has a mass of $4\\text{ u}$, the number of atoms in $52\\text{ u}$ is $\\frac{52\\text{ u}}{4\\text{ u/atom}} = 13\\text{ atoms}$."
+  },
+  {
+    "id": "amm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Oxygen exists as three isotopes $^{16}\\text{O}$, $^{17}\\text{O}$, and $^{18}\\text{O}$ with relative abundances $90\\%$, $7\\%$, and $3\\%$ respectively. What is its average atomic mass?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$17.00\\text{ u}$"
+      },
+      {
+        "id": "B",
+        "text": "$16.13\\text{ u}$"
+      },
+      {
+        "id": "C",
+        "text": "$16.30\\text{ u}$"
+      },
+      {
+        "id": "D",
+        "text": "$16.03\\text{ u}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $M_{\\text{avg}} = \\sum \\frac{X_i}{100} M_i$: $$M_{\\text{avg}} = 0.90(16) + 0.07(17) + 0.03(18) = 14.4 + 1.19 + 0.54 = 16.13\\text{ u}$$"
+  },
+  {
+    "id": "amm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An element $\\text{M}$ exists in nature as only two isotopes, $^{50}\\text{M}$ and $^{52}\\text{M}$, and has an average atomic mass of $51.7$. What is the percentage natural abundance of $^{50}\\text{M}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$85\\%$"
+      },
+      {
+        "id": "B",
+        "text": "$30\\%$"
+      },
+      {
+        "id": "C",
+        "text": "$15\\%$"
+      },
+      {
+        "id": "D",
+        "text": "$25\\%$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Let $^{50}\\text{M}$ be $x\\%$ and $^{52}\\text{M}$ be $(100 - x)\\%$. Then: $$51.7 = \\frac{50x + 52(100 - x)}{100} \\implies 5170 = 5200 - 2x \\implies 2x = 30 \\implies x = 15\\%$$"
+  },
+  {
+    "id": "amm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A gaseous mixture of $\\text{H}_2$ ($M = 2\\text{ g/mol}$) and $\\text{NH}_3$ ($M = 17\\text{ g/mol}$) contains $68\\%$ by mass of $\\text{NH}_3$. What is the average molecular mass ($M_{\\text{avg}}$) of the mixture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$9.5\\text{ g/mol}$"
+      },
+      {
+        "id": "B",
+        "text": "$12.2\\text{ g/mol}$"
+      },
+      {
+        "id": "C",
+        "text": "$5.0\\text{ g/mol}$"
+      },
+      {
+        "id": "D",
+        "text": "$10.0\\text{ g/mol}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In $100\\text{ g}$ of mixture, there is $68\\text{ g}$ of $\\text{NH}_3$ ($\\frac{68}{17} = 4\\text{ mol}$) and $32\\text{ g}$ of $\\text{H}_2$ ($\\frac{32}{2} = 16\\text{ mol}$). Therefore: $$M_{\\text{avg}} = \\frac{\\text{Total mass}}{\\text{Total moles}} = \\frac{100}{4 + 16} = \\frac{100}{20} = 5.0\\text{ g/mol}$$"
+  }
+]

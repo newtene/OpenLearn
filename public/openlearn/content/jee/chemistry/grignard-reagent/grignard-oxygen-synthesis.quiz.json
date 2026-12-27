@@ -1,0 +1,158 @@
+[
+  {
+    "id": "gox-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When a Grignard reagent ($R\\text{-MgX}$) reacts with molecular oxygen ($\\text{O=O}$) in the first step, what intermediate is formed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$R\\text{-O-MgX}$"
+      },
+      {
+        "id": "B",
+        "text": "$R\\text{-O-O-MgX}$"
+      },
+      {
+        "id": "C",
+        "text": "$R\\text{-OH}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Mg(OH)X}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the first step, molecular oxygen inserts into the $R\\text{-MgX}$ bond to form the peroxy intermediate $R\\text{-O-O-MgX}$: $$R\\text{-MgX} + \\text{O=O} \\longrightarrow R\\text{-O-O-MgX}$$"
+  },
+  {
+    "id": "gox-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the products formed when $R\\text{-O-MgX}$ undergoes hydrolysis with water ($\\text{HOH}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$R\\text{-O-H}$ and $\\text{MgX}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$R\\text{-O-O-H}$ and $\\text{Mg(OH)X}$"
+      },
+      {
+        "id": "C",
+        "text": "$R\\text{-O-H}$ and $\\text{Mg(OH)X}$"
+      },
+      {
+        "id": "D",
+        "text": "$R\\text{-H}$ and $\\text{Mg(OH)X}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Hydrolysis of the alkoxide intermediate $R\\text{-O-MgX}$ with $\\text{HOH}$ yields the alcohol $R\\text{-O-H}$ and the basic magnesium halide $\\text{Mg(OH)X}$: $$R\\text{-O-MgX} + \\text{HOH} \\longrightarrow R\\text{-O-H} + \\text{Mg(OH)X}$$"
+  },
+  {
+    "id": "gox-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How many moles of $R\\text{-O-MgX}$ are produced when $1\\text{ mol}$ of $R\\text{-O-O-MgX}$ reacts with $1\\text{ mol}$ of $R\\text{-MgX}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1\\text{ mol}$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\text{ mol}$"
+      },
+      {
+        "id": "C",
+        "text": "$3\\text{ mol}$"
+      },
+      {
+        "id": "D",
+        "text": "$0.5\\text{ mol}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In Step 2, one equivalent of the peroxy intermediate $R\\text{-O-O-MgX}$ reacts with one equivalent of $R\\text{-MgX}$ to produce two equivalents of $R\\text{-O-MgX}$: $$R\\text{-O-O-MgX} + R\\text{-MgX} \\longrightarrow 2\\,R\\text{-O-MgX}$$"
+  },
+  {
+    "id": "gox-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which classes of alcohols can be obtained by reacting a Grignard reagent with molecular oxygen followed by hydrolysis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only primary ($1^\\circ$) alcohols"
+      },
+      {
+        "id": "B",
+        "text": "Only primary ($1^\\circ$) and secondary ($2^\\circ$) alcohols"
+      },
+      {
+        "id": "C",
+        "text": "Only tertiary ($3^\\circ$) alcohols"
+      },
+      {
+        "id": "D",
+        "text": "Primary ($1^\\circ$), secondary ($2^\\circ$), and tertiary ($3^\\circ$) alcohols"
+      }
+    ],
+    "answer": "D",
+    "solution": "All three classes primary ($1^\\circ$), secondary ($2^\\circ$), and tertiary ($3^\\circ$) alcohols can be obtained by this reaction, depending on the nature of the $R$ group in $R\\text{-MgX}$."
+  },
+  {
+    "id": "gox-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $4\\text{ mol}$ of $\\text{CH}_3\\text{CH}_2\\text{-MgBr}$ react completely with $\\text{O=O}$ followed by hydrolysis with $\\text{HOH}$, how many moles of $\\text{O}_2$ are consumed and how many moles of ethanol are formed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\text{ mol}$ of $\\text{O}_2$ consumed and $4\\text{ mol}$ of ethanol formed"
+      },
+      {
+        "id": "B",
+        "text": "$4\\text{ mol}$ of $\\text{O}_2$ consumed and $4\\text{ mol}$ of ethanol formed"
+      },
+      {
+        "id": "C",
+        "text": "$2\\text{ mol}$ of $\\text{O}_2$ consumed and $2\\text{ mol}$ of ethanol formed"
+      },
+      {
+        "id": "D",
+        "text": "$1\\text{ mol}$ of $\\text{O}_2$ consumed and $2\\text{ mol}$ of ethanol formed"
+      }
+    ],
+    "answer": "A",
+    "solution": "The overall balanced equation is $2\\,R\\text{-MgX} + \\text{O=O} + 2\\,\\text{HOH} \\longrightarrow 2\\,R\\text{-O-H} + 2\\,\\text{Mg(OH)X}$. Thus, $4\\text{ mol}$ of $\\text{CH}_3\\text{CH}_2\\text{-MgBr}$ require $\\frac{4}{2} = 2\\text{ mol}$ of $\\text{O}_2$ and yield $4\\text{ mol}$ of ethanol."
+  },
+  {
+    "id": "gox-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which Grignard reagent must be reacted with $\\text{O=O}$ and then hydrolyzed with $\\text{HOH}$ to produce $2\\text{-methylpropan-2-ol}$, $(\\text{CH}_3)_3\\text{C-OH}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CH}_3\\text{-MgBr}$"
+      },
+      {
+        "id": "B",
+        "text": "$(\\text{CH}_3)_2\\text{CH-MgBr}$"
+      },
+      {
+        "id": "C",
+        "text": "$(\\text{CH}_3)_3\\text{C-MgBr}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{-MgBr}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Reacting $R\\text{-MgX}$ with $\\text{O=O}$ followed by $\\text{HOH}$ replaces $-\\text{MgX}$ with $-\\text{OH}$ without altering the carbon skeleton. To obtain $(\\text{CH}_3)_3\\text{C-OH}$, the Grignard reagent must have $R = (\\text{CH}_3)_3\\text{C-}$, which is $(\\text{CH}_3)_3\\text{C-MgBr}$."
+  }
+]

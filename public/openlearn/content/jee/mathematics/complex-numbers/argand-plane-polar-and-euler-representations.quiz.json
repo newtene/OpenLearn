@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ape-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the Cartesian form of $\\frac{1 + 7i}{(2 - i)^2}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1 + i$"
+      },
+      {
+        "id": "B",
+        "text": "$-1 - i$"
+      },
+      {
+        "id": "C",
+        "text": "$-1 + i$"
+      },
+      {
+        "id": "D",
+        "text": "$1 - i$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Expanding the denominator gives $(2 - i)^2 = 4 - 4i + i^2 = 3 - 4i$. Multiplying numerator and denominator by $3 + 4i$ yields $$\\frac{(1 + 7i)(3 + 4i)}{(3 - 4i)(3 + 4i)} = \\frac{3 + 25i + 28i^2}{9 + 16} = \\frac{-25 + 25i}{25} = -1 + i.$$"
+  },
+  {
+    "id": "ape-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the modulus and principal argument of $z = -1 + \\sqrt{2}i$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sqrt{3}$ and $\\tan^{-1}(\\sqrt{2})$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sqrt{3}$ and $\\pi - \\tan^{-1}(\\sqrt{2})$"
+      },
+      {
+        "id": "C",
+        "text": "$3$ and $\\pi - \\tan^{-1}(\\sqrt{2})$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sqrt{3}$ and $-\\pi + \\tan^{-1}(\\sqrt{2})$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The modulus is $|z| = \\sqrt{(-1)^2 + (\\sqrt{2})^2} = \\sqrt{1 + 2} = \\sqrt{3}$. Since $a = -1 < 0$ and $b = \\sqrt{2} > 0$, $z$ lies in the second quadrant, so $\\text{Arg}(z) = \\pi - \\tan^{-1}\\left|\\frac{\\sqrt{2}}{-1}\\right| = \\pi - \\tan^{-1}(\\sqrt{2})$."
+  },
+  {
+    "id": "ape-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the exponential form of $z = \\frac{1 + i}{1 - i}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$e^{-i\\pi/2}$"
+      },
+      {
+        "id": "B",
+        "text": "$e^{-i\\pi/4}$"
+      },
+      {
+        "id": "C",
+        "text": "$e^{-i3\\pi/4}$"
+      },
+      {
+        "id": "D",
+        "text": "$e^{i\\pi/2}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Rationalizing the denominator: $$z = \\frac{(1 + i)(1 + i)}{(1 - i)(1 + i)} = \\frac{1 + 2i - 1}{2} = i.$$ Since $|i| = 1$ and $\\text{Arg}(i) = \\frac{\\pi}{2}$, the exponential form is $e^{i\\pi/2}$."
+  },
+  {
+    "id": "ape-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The modulus and the principal argument of $z = -2(\\cos 30^\\circ + i\\sin 30^\\circ)$ are respectively:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2, \\; -\\frac{\\pi}{6}$"
+      },
+      {
+        "id": "B",
+        "text": "$2, \\; -\\frac{5\\pi}{6}$"
+      },
+      {
+        "id": "C",
+        "text": "$-2, \\; \\frac{\\pi}{6}$"
+      },
+      {
+        "id": "D",
+        "text": "$2, \\; \\frac{7\\pi}{6}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Writing $-1 = e^{i\\pi}$ and $30^\\circ = \\frac{\\pi}{6}$, we have $z = 2e^{i\\pi} e^{i\\pi/6} = 2e^{i7\\pi/6}$. Since $\\frac{7\\pi}{6} \\notin (-\\pi, \\pi]$, subtracting $2\\pi$ gives $-\\frac{5\\pi}{6}$, so $|z| = 2$ and $\\text{Arg}(z) = -\\frac{5\\pi}{6}$."
+  },
+  {
+    "id": "ape-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $z_1$ and $z_2$ are two non-zero complex numbers such that $|z_1 + z_2| = |z_1| + |z_2|$, then $\\arg(z_1) - \\arg(z_2)$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-\\pi$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\frac{\\pi}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\pi}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Let $z_1 = r_1 e^{i\\theta_1}$ and $z_2 = r_2 e^{i\\theta_2}$ with $r_1, r_2 > 0$. Squaring $|z_1 + z_2| = |z_1| + |z_2|$ gives $r_1^2 + r_2^2 + 2r_1 r_2 \\cos(\\theta_1 - \\theta_2) = r_1^2 + r_2^2 + 2r_1 r_2$, so $\\cos(\\theta_1 - \\theta_2) = 1$, which gives $\\theta_1 - \\theta_2 = 0$."
+  },
+  {
+    "id": "ape-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $(\\cos\\theta + i\\sin\\theta)(\\cos 2\\theta + i\\sin 2\\theta)\\cdots(\\cos n\\theta + i\\sin n\\theta) = 1$, then $\\theta$ equals (for $m \\in \\mathbb{Z}$):",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4m\\pi$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2m\\pi}{n(n+1)}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{4m\\pi}{n(n+1)}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{m\\pi}{n(n+1)}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In Euler form, the product is $e^{i\\theta} e^{i2\\theta} \\cdots e^{in\\theta} = e^{i\\theta(1 + 2 + \\dots + n)} = e^{i\\frac{n(n+1)}{2}\\theta} = 1$. Setting the exponent's angle equal to $2m\\pi$ ($m \\in \\mathbb{Z}$) gives $\\frac{n(n+1)\\theta}{2} = 2m\\pi$, so $\\theta = \\frac{4m\\pi}{n(n+1)}$."
+  }
+]

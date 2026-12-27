@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cnc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $15\\text{ g}$ of a solute is dissolved in $85\\text{ g}$ of water, what is the mass percentage ($\\text{\\% w/W}$) of the solute in the solution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$15\\%$"
+      },
+      {
+        "id": "B",
+        "text": "$17.6\\%$"
+      },
+      {
+        "id": "C",
+        "text": "$85\\%$"
+      },
+      {
+        "id": "D",
+        "text": "$10\\%$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Total mass of the solution $= 15\\text{ g} + 85\\text{ g} = 100\\text{ g}$. Mass percentage $= \\frac{15}{100} \\times 100 = 15\\%$."
+  },
+  {
+    "id": "cnc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the normality of a decinormal ($N/10$) solution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.5\\text{ N}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.1\\text{ N}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.01\\text{ N}$"
+      },
+      {
+        "id": "D",
+        "text": "$0.001\\text{ N}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "A decinormal solution ($N/10$) contains $0.1\\text{ g}$ equivalent of solute per litre of solution, so its normality is $0.1\\text{ N}$."
+  },
+  {
+    "id": "cnc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $250\\text{ mL}$ of $2\\text{ M}$ $\\text{HCl}$ is diluted with water to a final volume of $1000\\text{ mL}$, what is the molarity of the resulting solution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.25\\text{ M}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.5\\text{ M}$"
+      },
+      {
+        "id": "C",
+        "text": "$1.0\\text{ M}$"
+      },
+      {
+        "id": "D",
+        "text": "$8.0\\text{ M}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using the dilution equation $M_1 V_1 = M_2 V_2$: $2 \\times 250 = M_2 \\times 1000$, which gives $M_2 = \\frac{500}{1000} = 0.5\\text{ M}$."
+  },
+  {
+    "id": "cnc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the normality of a $0.4\\text{ M}$ $\\text{H}_2\\text{SO}_4$ solution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.2\\text{ N}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.4\\text{ N}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.8\\text{ N}$"
+      },
+      {
+        "id": "D",
+        "text": "$1.2\\text{ N}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For $\\text{H}_2\\text{SO}_4$, the valency factor ($n$-factor) is $2$. Using $N = M \\times n$, we get $N = 0.4 \\times 2 = 0.8\\text{ N}$."
+  },
+  {
+    "id": "cnc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A $2\\text{ M}$ aqueous solution of a solute (molecular mass $50\\text{ g mol}^{-1}$) has a density of $1.1\\text{ g mL}^{-1}$. What is its molality ($m$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.82\\text{ m}$"
+      },
+      {
+        "id": "B",
+        "text": "$2.0\\text{ m}$"
+      },
+      {
+        "id": "C",
+        "text": "$2.2\\text{ m}$"
+      },
+      {
+        "id": "D",
+        "text": "$2.5\\text{ m}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $m = \\frac{M \\times 1000}{1000d - M \\cdot m_A}$, we have $m = \\frac{2 \\times 1000}{1000(1.1) - 2(50)} = \\frac{2000}{1100 - 100} = \\frac{2000}{1000} = 2.0\\text{ m}$."
+  },
+  {
+    "id": "cnc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A $20\\%$ ($\\text{w/W}$) aqueous solution of $\\text{NaOH}$ (molecular mass $40\\text{ g mol}^{-1}$) has a density of $1.2\\text{ g mL}^{-1}$. What is its molarity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3.0\\text{ M}$"
+      },
+      {
+        "id": "B",
+        "text": "$5.0\\text{ M}$"
+      },
+      {
+        "id": "C",
+        "text": "$6.0\\text{ M}$"
+      },
+      {
+        "id": "D",
+        "text": "$12.0\\text{ M}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using $M = \\frac{\\%\\text{ W/W} \\times d \\times 10}{m_A}$, we get $M = \\frac{20 \\times 1.2 \\times 10}{40} = \\frac{240}{40} = 6.0\\text{ M}$."
+  }
+]

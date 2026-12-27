@@ -1,0 +1,158 @@
+[
+  {
+    "id": "gal-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A moving-coil galvanometer works on the principle that a current-carrying coil placed in a uniform magnetic field experiences a torque. In equilibrium, which relation holds between the current $I$ and deflection $\\theta$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$I = \\left(\\frac{C}{BAN}\\right)\\theta$"
+      },
+      {
+        "id": "B",
+        "text": "$I = \\left(\\frac{BAN}{C}\\right)\\theta$"
+      },
+      {
+        "id": "C",
+        "text": "$I = \\left(\\frac{C}{BAN}\\right)\\frac{1}{\\theta}$"
+      },
+      {
+        "id": "D",
+        "text": "$I = \\left(\\frac{CB}{AN}\\right)\\theta^2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In equilibrium, the deflecting torque $\\tau_{\\text{deflecting}} = NIAB$ balances the restoring torque $\\tau_{\\text{restoring}} = C\\theta$. Equating the two gives $NIAB = C\\theta$, so $I = \\left(\\frac{C}{BAN}\\right)\\theta = k\\theta$."
+  },
+  {
+    "id": "gal-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If the figure of merit of a galvanometer is $F = 2.5 \\times 10^{-5}\\text{ A/div}$, what is its current sensitivity $S_C$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2.5 \\times 10^{-5}\\text{ div/A}$"
+      },
+      {
+        "id": "B",
+        "text": "$4.0 \\times 10^{4}\\text{ div/A}$"
+      },
+      {
+        "id": "C",
+        "text": "$4.0 \\times 10^{5}\\text{ div/A}$"
+      },
+      {
+        "id": "D",
+        "text": "$2.5 \\times 10^{4}\\text{ div/A}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Current sensitivity is the reciprocal of the figure of merit: $$S_C = \\frac{1}{F} = \\frac{1}{2.5 \\times 10^{-5}} = 4.0 \\times 10^{4}\\text{ div/A}$$"
+  },
+  {
+    "id": "gal-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the half-deflection method, why should a very high resistance $R$ be introduced from the high resistance box (HRB) BEFORE closing key $K_1$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To ensure the shunt resistance $S$ is larger than $R$"
+      },
+      {
+        "id": "B",
+        "text": "To prevent over-current damage to the galvanometer"
+      },
+      {
+        "id": "C",
+        "text": "To increase the emf of the battery"
+      },
+      {
+        "id": "D",
+        "text": "To make the galvanometer divisions non-uniform"
+      }
+    ],
+    "answer": "B",
+    "solution": "Introducing a very high resistance $R$ first limits the initial current in the series circuit when $K_1$ is closed, protecting the delicate galvanometer coil from over-current damage."
+  },
+  {
+    "id": "gal-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a half-deflection experiment, key $K_1$ is closed with $R = 5900\\ \\Omega$ ($K_2$ open) to obtain a deflection $\\theta$. When $K_2$ is closed and $S = 100\\ \\Omega$ is introduced in the LRB, the deflection drops to $\\frac{\\theta}{2}$. What is the exact resistance $G$ of the galvanometer?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$100.00\\ \\Omega$"
+      },
+      {
+        "id": "B",
+        "text": "$98.33\\ \\Omega$"
+      },
+      {
+        "id": "C",
+        "text": "$101.72\\ \\Omega$"
+      },
+      {
+        "id": "D",
+        "text": "$105.00\\ \\Omega$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using the exact half-deflection formula: $$G = \\frac{RS}{R - S} = \\frac{5900 \\times 100}{5900 - 100} = \\frac{590000}{5800} \\approx 101.72\\ \\Omega$$"
+  },
+  {
+    "id": "gal-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A galvanometer of resistance $G = 80\\ \\Omega$ is connected in series with a $2\\text{ V}$ battery and $R = 4920\\ \\Omega$. It shows a deflection of $20$ divisions. If the galvanometer scale has $30$ divisions on one side of zero, what is its full-scale deflection current?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.4\\text{ mA}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.6\\text{ mA}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.8\\text{ mA}$"
+      },
+      {
+        "id": "D",
+        "text": "$1.2\\text{ mA}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "First find the figure of merit: $$k = \\frac{1}{\\theta}\\left(\\frac{E}{R+G}\\right) = \\frac{1}{20}\\left(\\frac{2}{4920 + 80}\\right) = \\frac{2}{20 \\times 5000} = 2 \\times 10^{-5}\\text{ A/div}$$ Then the full-scale deflection current is $I_{\\text{max}} = 30 \\times k = 30 \\times 2 \\times 10^{-5} = 6 \\times 10^{-4}\\text{ A} = 0.6\\text{ mA}$."
+  },
+  {
+    "id": "gal-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the figure of merit experiment (with $K_2$ open), a graph is plotted with $\\frac{1}{\\theta}$ on the $y$-axis and $R$ on the $x$-axis using a battery of constant emf $E$. What do the slope and the $y$-intercept of this straight line represent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Slope $= \\frac{k}{E}$, $y$-intercept $= \\frac{k}{E}G$"
+      },
+      {
+        "id": "B",
+        "text": "Slope $= \\frac{E}{k}$, $y$-intercept $= G$"
+      },
+      {
+        "id": "C",
+        "text": "Slope $= kE$, $y$-intercept $= kG$"
+      },
+      {
+        "id": "D",
+        "text": "Slope $= \\frac{k}{G}$, $y$-intercept $= \\frac{k}{E}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "From $k\\theta = \\frac{E}{R+G}$, rearranging for $\\frac{1}{\\theta}$ yields $$\\frac{1}{\\theta} = \\left(\\frac{k}{E}\\right)R + \\left(\\frac{k}{E}\\right)G$$ Comparing with $y = mx + c$, the slope is $\\frac{k}{E}$ and the $y$-intercept is $\\frac{k}{E}G$."
+  }
+]

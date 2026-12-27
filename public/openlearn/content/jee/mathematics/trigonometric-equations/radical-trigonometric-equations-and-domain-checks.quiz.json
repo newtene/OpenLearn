@@ -1,0 +1,158 @@
+[
+  {
+    "id": "rad-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For real $x$, the expression $\\sqrt{1 - \\sin 2x}$ is always equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sin x - \\cos x$"
+      },
+      {
+        "id": "B",
+        "text": "$\\cos x - \\sin x$"
+      },
+      {
+        "id": "C",
+        "text": "$|\\sin x - \\cos x|$"
+      },
+      {
+        "id": "D",
+        "text": "$|\\sin x + \\cos x|$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since $1 - \\sin 2x = \\sin^2 x + \\cos^2 x - 2\\sin x\\cos x = (\\sin x - \\cos x)^2$, taking the principal square root gives $\\sqrt{(\\sin x - \\cos x)^2} = |\\sin x - \\cos x|$."
+  },
+  {
+    "id": "rad-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "The number of solutions of $\\sqrt{1 - \\sin 2x} = \\sin x$ in $\\left[0, \\frac{\\pi}{4}\\right]$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$2$"
+      },
+      {
+        "id": "D",
+        "text": "$3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "On $\\left[0, \\frac{\\pi}{4}\\right]$, $\\cos x \\ge \\sin x$, so $\\sqrt{1 - \\sin 2x} = \\cos x - \\sin x$. Setting $\\cos x - \\sin x = \\sin x$ gives $\\tan x = \\frac{1}{2}$, which has exactly $1$ solution $x = \\tan^{-1}\\left(\\frac{1}{2}\\right)$ in $\\left(0, \\frac{\\pi}{4}\\right)$."
+  },
+  {
+    "id": "rad-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The set of all $x \\in \\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$ satisfying $|4\\sin x - 1| < \\sqrt{5}$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\left(-\\frac{\\pi}{10}, \\frac{3\\pi}{10}\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\left(-\\frac{3\\pi}{10}, \\frac{\\pi}{10}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\left(-\\frac{\\pi}{5}, \\frac{3\\pi}{10}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\left(0, \\frac{3\\pi}{10}\\right)$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Unwrapping the modulus gives $\\frac{1 - \\sqrt{5}}{4} < \\sin x < \\frac{1 + \\sqrt{5}}{4}$, which is $\\sin\\left(-\\frac{\\pi}{10}\\right) < \\sin x < \\sin\\left(\\frac{3\\pi}{10}\\right)$. Since $\\sin x$ is strictly increasing on $\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$, $x \\in \\left(-\\frac{\\pi}{10}, \\frac{3\\pi}{10}\\right)$."
+  },
+  {
+    "id": "rad-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The general solution of $\\sqrt{\\sin x} + 2^{1/4}\\cos x = 0$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$n\\pi + (-1)^n\\frac{\\pi}{4}, \\; n \\in \\mathbb{Z}$"
+      },
+      {
+        "id": "B",
+        "text": "$2n\\pi + \\frac{\\pi}{4}, \\; n \\in \\mathbb{Z}$"
+      },
+      {
+        "id": "C",
+        "text": "$2n\\pi + \\frac{3\\pi}{4}, \\; n \\in \\mathbb{Z}$"
+      },
+      {
+        "id": "D",
+        "text": "$2n\\pi \\pm \\frac{3\\pi}{4}, \\; n \\in \\mathbb{Z}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Rewriting gives $\\sqrt{\\sin x} = -2^{1/4}\\cos x$, requiring $\\sin x \\ge 0$ and $\\cos x \\le 0$ (Quadrant II). Squaring gives $\\sqrt{2}\\sin^2 x + \\sin x - \\sqrt{2} = 0$, so $\\sin x = \\frac{1}{\\sqrt{2}}$. In Quadrant II, this yields $x = 2n\\pi + \\frac{3\\pi}{4}$ for $n \\in \\mathbb{Z}$."
+  },
+  {
+    "id": "rad-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The number of solutions of $\\cos x = \\sqrt{1 - \\sin 2x}$ in $[0, 2\\pi]$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$3$"
+      },
+      {
+        "id": "D",
+        "text": "$4$"
+      }
+    ],
+    "answer": "C",
+    "solution": "We require $\\cos x \\ge 0$, so $x \\in \\left[0, \\frac{\\pi}{2}\\right] \\cup \\left[\\frac{3\\pi}{2}, 2\\pi\\right]$. If $\\sin x \\ge \\cos x$, then $2\\cos x = \\sin x \\implies \\tan x = 2$, giving $1$ solution $x = \\tan^{-1}(2) \\in \\left(\\frac{\\pi}{4}, \\frac{\\pi}{2}\\right)$. If $\\sin x < \\cos x$, then $\\cos x = \\cos x - \\sin x \\implies \\sin x = 0$, giving $x = 0$ and $x = 2\\pi$. Total: $3$ solutions."
+  },
+  {
+    "id": "rad-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The number of values of $x$ in $(-2\\pi, 2\\pi)$ satisfying $\\sqrt{13 - 18\\tan x} = 6\\tan x - 3$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2$"
+      },
+      {
+        "id": "B",
+        "text": "$4$"
+      },
+      {
+        "id": "C",
+        "text": "$6$"
+      },
+      {
+        "id": "D",
+        "text": "$8$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Let $t = \\tan x$. Sign and domain checks require $\\frac{1}{2} \\le t \\le \\frac{13}{18}$. Squaring gives $13 - 18t = 36t^2 - 36t + 9 \\implies 18t^2 - 9t - 2 = 0$, which factors as $(6t + 1)(3t - 2) = 0$. Thus $t = -\\frac{1}{6}$ is rejected and $t = \\frac{2}{3}$ is accepted. Since $\\tan x = \\frac{2}{3}$ has $1$ solution per period of $\\pi$, there are $4$ solutions in $(-2\\pi, 2\\pi)$."
+  }
+]

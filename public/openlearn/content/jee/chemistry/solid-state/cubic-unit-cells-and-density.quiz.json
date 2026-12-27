@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cud-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a simple cubic (SC) unit cell, what are the effective number of atoms ($Z$) and the coordination number ($\\text{CN}$), respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$Z = 1$, $\\text{CN} = 6$"
+      },
+      {
+        "id": "B",
+        "text": "$Z = 2$, $\\text{CN} = 8$"
+      },
+      {
+        "id": "C",
+        "text": "$Z = 4$, $\\text{CN} = 12$"
+      },
+      {
+        "id": "D",
+        "text": "$Z = 1$, $\\text{CN} = 8$"
+      }
+    ],
+    "answer": "A",
+    "solution": "A simple cubic unit cell has 8 corner atoms, each shared by 8 unit cells, giving $Z = 8 \\times \\frac{1}{8} = 1$. Each corner atom touches 6 equidistant neighbours at distance $a$, so $\\text{CN} = 6$."
+  },
+  {
+    "id": "cud-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which expression gives the exact packing fraction of a body-centred cubic (BCC) unit cell?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\pi}{6}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\sqrt{3}\\pi}{8}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\pi}{3\\sqrt{2}}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\sqrt{2}\\pi}{6}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For BCC, $Z = 2$ and $r = \\frac{\\sqrt{3}a}{4}$. Thus $\\text{P.F.} = \\frac{2 \\times \\frac{4}{3}\\pi \\left(\\frac{\\sqrt{3}a}{4}\\right)^3}{a^3} = \\frac{\\sqrt{3}\\pi}{8} \\approx 0.68$ ($68\\%$)."
+  },
+  {
+    "id": "cud-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a body-centred cubic (BCC) lattice of edge length $a$, what are the distances to the 1st, 2nd, and 3rd nearest neighbours, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$a$, $\\sqrt{2}a$, $\\sqrt{3}a$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{a}{\\sqrt{2}}$, $a$, $\\sqrt{2}a$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\sqrt{3}a}{2}$, $a$, $\\sqrt{2}a$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\sqrt{3}a}{4}$, $\\frac{a}{2}$, $a$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In a BCC unit cell, the 1st nearest neighbours (8 atoms) are at $\\frac{\\sqrt{3}a}{2}$, the 2nd nearest neighbours (6 atoms) are at $a$, and the 3rd nearest neighbours (12 atoms) are at $\\sqrt{2}a$."
+  },
+  {
+    "id": "cud-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An element with molar mass $60\\text{ g mol}^{-1}$ crystallises in a CCP lattice with a density of $6.25\\text{ g cm}^{-3}$. Taking $N_A = 6 \\times 10^{23}\\text{ mol}^{-1}$, what is the distance between its next-nearest neighbours?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\sqrt{2}\\text{ \\AA}$"
+      },
+      {
+        "id": "B",
+        "text": "$4\\text{ \\AA}$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\text{ \\AA}$"
+      },
+      {
+        "id": "D",
+        "text": "$4\\sqrt{2}\\text{ \\AA}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For CCP (FCC), $Z = 4$. Using $d = \\frac{ZM}{N_A a^3}$, we get $a^3 = \\frac{4 \\times 60}{6.25 \\times 6 \\times 10^{23}} = 64 \\times 10^{-24}\\text{ cm}^3$, so $a = 4 \\times 10^{-8}\\text{ cm} = 4\\text{ \\AA}$. In FCC, the nearest neighbours are at $\\frac{a}{\\sqrt{2}}$, and the next-nearest neighbours are at distance $a = 4\\text{ \\AA}$."
+  },
+  {
+    "id": "cud-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A compound $\\text{KBr}$ (molar mass $119\\text{ g mol}^{-1}$) has a density of $2.75\\text{ g cm}^{-3}$ and a cubic unit cell edge length of $654\\text{ pm}$. Taking $N_A = 6.023 \\times 10^{23}\\text{ mol}^{-1}$, what is the value of $Z$ and the corresponding cubic lattice type?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$Z \\approx 1$, Simple Cubic"
+      },
+      {
+        "id": "B",
+        "text": "$Z \\approx 2$, Body-Centred Cubic"
+      },
+      {
+        "id": "C",
+        "text": "$Z \\approx 4$, Face-Centred Cubic"
+      },
+      {
+        "id": "D",
+        "text": "$Z \\approx 6$, Simple Cubic"
+      }
+    ],
+    "answer": "C",
+    "solution": "Converting $a = 654\\text{ pm} = 6.54 \\times 10^{-8}\\text{ cm}$, we compute $Z = \\frac{d \\times a^3 \\times N_A}{M} = \\frac{2.75 \\times (6.54 \\times 10^{-8})^3 \\times 6.023 \\times 10^{23}}{119} \\approx 3.9 \\approx 4$, which corresponds to a face-centred cubic (FCC) unit cell."
+  },
+  {
+    "id": "cud-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An element $X$ (atomic weight $125$) crystallises in a simple cubic structure. The diameter of the largest guest atom that can be placed in its cubic void without disturbing the unit cell is $366\\text{ pm}$. Given $\\sqrt{3} = 1.732$ and $N_A = 6 \\times 10^{23}\\text{ mol}^{-1}$, what is the density of pure element $X$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.67\\text{ g cm}^{-3}$"
+      },
+      {
+        "id": "B",
+        "text": "$3.33\\text{ g cm}^{-3}$"
+      },
+      {
+        "id": "C",
+        "text": "$5.00\\text{ g cm}^{-3}$"
+      },
+      {
+        "id": "D",
+        "text": "$0.83\\text{ g cm}^{-3}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In SC, $2r = a$. Along the body diagonal, $2r + 2R = \\sqrt{3}a \\implies a + 366 = 1.732a \\implies a = \\frac{366}{0.732} = 500\\text{ pm} = 5 \\times 10^{-8}\\text{ cm}$. With $Z = 1$, $d = \\frac{1 \\times 125}{(5 \\times 10^{-8})^3 \\times 6 \\times 10^{23}} = \\frac{125}{125 \\times 10^{-24} \\times 6 \\times 10^{23}} = \\frac{5}{3}\\text{ g cm}^{-3} \\approx 1.67\\text{ g cm}^{-3}$."
+  }
+]

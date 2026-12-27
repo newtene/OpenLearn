@@ -1,0 +1,158 @@
+[
+  {
+    "id": "sbo-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why are there exactly two groups (Groups 1 and 2) in the s-block of the periodic table?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because the outermost $s$-orbital can accommodate a maximum of two electrons"
+      },
+      {
+        "id": "B",
+        "text": "Because only two periods contain alkali and alkaline earth metals"
+      },
+      {
+        "id": "C",
+        "text": "Because $s$-block elements only form $+1$ and $+2$ ions in nature"
+      },
+      {
+        "id": "D",
+        "text": "Because there are only two naturally occurring noble gas cores"
+      }
+    ],
+    "answer": "A",
+    "solution": "The s-block elements are defined as those in which the last electron enters the outermost $s$-orbital. Since an $s$-orbital can hold at most two electrons ($ns^1$ or $ns^2$), only two groups belong to the s-block."
+  },
+  {
+    "id": "sbo-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which Group 2 element is excluded from the traditional name 'alkaline earth metals'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Magnesium ($\\text{Mg}$)"
+      },
+      {
+        "id": "B",
+        "text": "Beryllium ($\\text{Be}$)"
+      },
+      {
+        "id": "C",
+        "text": "Strontium ($\\text{Sr}$)"
+      },
+      {
+        "id": "D",
+        "text": "Radium ($\\text{Ra}$)"
+      }
+    ],
+    "answer": "B",
+    "solution": "The elements of Group 2 beryllium, magnesium, calcium, strontium, barium, and radium with the exception of beryllium are commonly known as alkaline earth metals, because beryllium's oxide and hydroxide are amphoteric rather than alkaline."
+  },
+  {
+    "id": "sbo-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement correctly describes the natural abundance and radioactivity of s-block elements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lithium and rubidium are more abundant than sodium and potassium in the earth's crust"
+      },
+      {
+        "id": "B",
+        "text": "Calcium and magnesium rank first and second in abundance in the earth's crust"
+      },
+      {
+        "id": "C",
+        "text": "Francium's longest-lived isotope $^{223}\\text{Fr}$ has a half-life of only $21\\text{ minutes}$, and radium comprises $10^{-10}\\%$ of igneous rocks"
+      },
+      {
+        "id": "D",
+        "text": "Beryllium is the rarest Group 2 element, while radium is more abundant than strontium"
+      }
+    ],
+    "answer": "C",
+    "solution": "Francium is highly radioactive with its longest-lived isotope $^{223}\\text{Fr}$ having a half-life of $21\\text{ minutes}$. In Group 2, calcium ($5\\text{th}$) and magnesium ($6\\text{th}$) are abundant in the earth's crust, beryllium is rare, and radium is the rarest of all at $10^{-10}\\%$ of igneous rocks."
+  },
+  {
+    "id": "sbo-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the primary reason for the diagonal relationship between beryllium ($\\text{Be}^{2+}$) and aluminium ($\\text{Al}^{3+}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both have the exact same number of valence electrons"
+      },
+      {
+        "id": "B",
+        "text": "Both have nearly the same charge-to-radius ratio ($q/r$)"
+      },
+      {
+        "id": "C",
+        "text": "Both belong to the same period of the periodic table"
+      },
+      {
+        "id": "D",
+        "text": "Both form strongly basic hydroxides that are insoluble in excess alkali"
+      }
+    ],
+    "answer": "B",
+    "solution": "The ionic radius of $\\text{Be}^{2+}$ is estimated to be $31\\text{ pm}$, giving it a charge/radius ratio nearly the same as that of $\\text{Al}^{3+}$. This causes beryllium to resemble aluminium in forming amphoteric hydroxides and covalent bridged chlorides."
+  },
+  {
+    "id": "sbo-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In human blood, how do the concentrations of $\\text{Na}^+$ and $\\text{K}^+$ compare between blood plasma and red blood cells?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both $\\text{Na}^+$ and $\\text{K}^+$ are higher in blood plasma than inside red blood cells"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Na}^+$ is $143\\text{ mmol L}^{-1}$ in plasma and $10\\text{ mmol L}^{-1}$ in red blood cells, whereas $\\text{K}^+$ is $5\\text{ mmol L}^{-1}$ in plasma and $105\\text{ mmol L}^{-1}$ in red blood cells"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{K}^+$ is $143\\text{ mmol L}^{-1}$ in plasma and $10\\text{ mmol L}^{-1}$ in red blood cells, whereas $\\text{Na}^+$ is $5\\text{ mmol L}^{-1}$ in plasma and $105\\text{ mmol L}^{-1}$ in red blood cells"
+      },
+      {
+        "id": "D",
+        "text": "Both $\\text{Na}^+$ and $\\text{K}^+$ have equal concentrations of $105\\text{ mmol L}^{-1}$ across the cell membrane"
+      }
+    ],
+    "answer": "B",
+    "solution": "Sodium ions are predominantly extracellular ($143\\text{ mmol L}^{-1}$ in blood plasma vs. $10\\text{ mmol L}^{-1}$ inside red blood cells), while potassium ions are predominantly intracellular ($105\\text{ mmol L}^{-1}$ inside red blood cells vs. $5\\text{ mmol L}^{-1}$ in blood plasma), maintained by the sodium-potassium pump."
+  },
+  {
+    "id": "sbo-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which combination of s-block ions and biological roles is completely accurate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Mg}^{2+}$ is present in chlorophyll and acts as a cofactor for ATP-utilising enzymes; $99\\%$ of $\\text{Ca}^{2+}$ is in bones and teeth and is regulated in plasma by calcitonin and parathyroid hormone"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Ca}^{2+}$ is the main metal in chlorophyll; $\\text{Mg}^{2+}$ makes up $99\\%$ of bones and teeth"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Na}^+$ is the primary cofactor for ATP phosphate-transfer enzymes; $\\text{K}^+$ is mainly extracellular in blood plasma"
+      },
+      {
+        "id": "D",
+        "text": "The sodium-potassium pump consumes less than $5\\%$ of a resting human's ATP, while $\\text{Ca}^{2+}$ plasma levels are unregulated"
+      }
+    ],
+    "answer": "A",
+    "solution": "All enzymes that utilise ATP in phosphate transfer require $\\text{Mg}^{2+}$ as a cofactor, and chlorophyll contains magnesium. About $99\\%$ of body calcium is in bones and teeth, and plasma calcium ($\\sim 100\\text{ mg L}^{-1}$) is regulated by calcitonin and parathyroid hormone."
+  }
+]

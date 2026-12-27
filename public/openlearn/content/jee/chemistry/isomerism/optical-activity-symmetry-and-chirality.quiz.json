@@ -1,0 +1,158 @@
+[
+  {
+    "id": "opt-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which optical component is used to convert ordinary light into plane-polarized light (PPL) in a polarimeter?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Convex lens"
+      },
+      {
+        "id": "B",
+        "text": "Nicol prism"
+      },
+      {
+        "id": "C",
+        "text": "Diffraction grating"
+      },
+      {
+        "id": "D",
+        "text": "Concave mirror"
+      }
+    ],
+    "answer": "B",
+    "solution": "Ordinary light vibrates in all planes perpendicular to the direction of propagation. Passing it through a Nicol prism filters out all vibrations except those in a single plane, producing plane-polarized light."
+  },
+  {
+    "id": "opt-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A compound that rotates the plane of polarized light in the anti-clockwise (left) direction is called:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dextrorotatory, denoted by $d$ or $(+)$"
+      },
+      {
+        "id": "B",
+        "text": "Dextrorotatory, denoted by $l$ or $(-)$"
+      },
+      {
+        "id": "C",
+        "text": "Laevorotatory, denoted by $l$ or $(-)$"
+      },
+      {
+        "id": "D",
+        "text": "Racemic, denoted by $(\\pm)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Rotation of plane-polarized light to the left (anti-clockwise) is called laevorotatory and is indicated by $l$ or $(-)$, whereas rotation to the right (clockwise) is dextrorotatory, $d$ or $(+)$."
+  },
+  {
+    "id": "opt-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An optically active sample in a $2\\text{ dm}$ tube at concentration $0.25\\text{ g/mL}$ produces an observed rotation of $-15^\\circ$ at $25^\\circ\\text{C}$ with the sodium D-line. What is its specific rotation $[\\alpha]_D^{25}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-7.5^\\circ$"
+      },
+      {
+        "id": "B",
+        "text": "$-15^\\circ$"
+      },
+      {
+        "id": "C",
+        "text": "$-30^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "$+30^\\circ$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using the specific rotation formula $[\\alpha]_D^t = \\frac{\\alpha_{\\text{obs}}}{l \\times C}$, we get $[\\alpha]_D^{25} = \\frac{-15^\\circ}{2 \\times 0.25} = \\frac{-15^\\circ}{0.5} = -30^\\circ$."
+  },
+  {
+    "id": "opt-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An optically active solution shows an observed rotation of $180^\\circ$ in a polarimeter. To resolve whether it is $+180^\\circ$ or $-180^\\circ$, the concentration is halved and the new observed rotation is $-90^\\circ$. Which statement is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The compound is dextrorotatory ($d$)."
+      },
+      {
+        "id": "B",
+        "text": "The compound is laevorotatory ($l$)."
+      },
+      {
+        "id": "C",
+        "text": "The solution is a racemic mixture."
+      },
+      {
+        "id": "D",
+        "text": "The compound has a Plane of Symmetry."
+      }
+    ],
+    "answer": "B",
+    "solution": "Halving the concentration halves the observed angle of rotation while keeping the sign unchanged. Since the new rotation is $-90^\\circ$ (anti-clockwise), the original rotation was $-180^\\circ$, meaning the compound is laevorotatory ($l$)."
+  },
+  {
+    "id": "opt-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following statements about symmetry elements and optical activity is ALWAYS true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "If a molecule lacks a Centre of Symmetry (COS), it must be optically active."
+      },
+      {
+        "id": "B",
+        "text": "A molecule without an asymmetric carbon atom cannot be optically active."
+      },
+      {
+        "id": "C",
+        "text": "A molecule containing only one asymmetric carbon atom is chiral and optically active."
+      },
+      {
+        "id": "D",
+        "text": "All *trans*-disubstituted cyclobutanes are optically active."
+      }
+    ],
+    "answer": "C",
+    "solution": "A molecule with a single asymmetric carbon ($^*Cabde$) has no element of symmetry and is guaranteed to be chiral and optically active. A molecule lacking COS can still be inactive if it has a POS; allenes, spiro compounds, and biphenyls can be optically active without asymmetric carbons; and *trans*-2,4-dimethylcyclobutane-1,3-dicarboxylic acid has a COS and is optically inactive."
+  },
+  {
+    "id": "opt-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "At room temperature, which nitrogen-containing species can exhibit optical isomerism?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A chiral tertiary amine $\\text{R}_1\\text{R}_2\\text{R}_3\\text{N}$ only"
+      },
+      {
+        "id": "B",
+        "text": "A chiral tetraalkylammonium ion $\\text{R}_1\\text{R}_2\\text{R}_3\\text{R}_4\\text{N}^+$ only"
+      },
+      {
+        "id": "C",
+        "text": "Both chiral tertiary amines and chiral tetraalkylammonium ions"
+      },
+      {
+        "id": "D",
+        "text": "Neither, because nitrogen always undergoes rapid umbrella inversion"
+      }
+    ],
+    "answer": "B",
+    "solution": "Chiral tertiary amines undergo rapid umbrella inversion at room temperature, interconverting their mirror-image forms and preventing optical isomerism. Chiral tetraalkylammonium ions have four different groups and no lone pair, so they cannot invert and exist as resolvable enantiomers."
+  }
+]

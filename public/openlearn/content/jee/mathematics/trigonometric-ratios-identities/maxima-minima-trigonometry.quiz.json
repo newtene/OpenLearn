@@ -1,0 +1,158 @@
+[
+  {
+    "id": "max-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the range of the expression $y = 4\\tan x \\cos x$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[-4, 4]$"
+      },
+      {
+        "id": "B",
+        "text": "$(-4, 4)$"
+      },
+      {
+        "id": "C",
+        "text": "$[7]$"
+      },
+      {
+        "id": "D",
+        "text": "$(-\\infty, \\infty)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $\\tan x$ is defined only when $\\cos x \\neq 0$, we have $x \\neq (2n+1)\\frac{\\pi}{2}$. For all $x$ in the domain, $y = 4\\sin x$, and because $\\sin x \\neq \\pm 1$ when $\\cos x \\neq 0$, the values $\\pm 4$ are excluded. Hence $y \\in (-4, 4)$."
+  },
+  {
+    "id": "max-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "The range of $y = 3\\sin x + 4\\cos x + 5$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[2]$"
+      },
+      {
+        "id": "B",
+        "text": "$[-5, 5]$"
+      },
+      {
+        "id": "C",
+        "text": "$[-2, 12]$"
+      },
+      {
+        "id": "D",
+        "text": "$[2, 8]$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $-\\sqrt{a^2 + b^2} \\le a\\sin x + b\\cos x \\le \\sqrt{a^2 + b^2}$ with $a = 3, b = 4$, we get $-5 \\le 3\\sin x + 4\\cos x \\le 5$. Adding $5$ gives $0 \\le y \\le 10$, so $y \\in [2]$."
+  },
+  {
+    "id": "max-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the maximum value of $y = \\cos 2x + 3\\sin x$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{17}{8}$"
+      },
+      {
+        "id": "C",
+        "text": "$2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{9}{4}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Rewrite $\\cos 2x = 1 - 2\\sin^2 x$, giving $y = 1 - 2\\sin^2 x + 3\\sin x = \\frac{17}{8} - 2\\left(\\sin x - \\frac{3}{4}\\right)^2$. Since $\\sin x = \\frac{3}{4}$ lies in $[-1, 1]$, the squared term vanishes at $\\sin x = \\frac{3}{4}$, so $y_{\\max} = \\frac{17}{8}$."
+  },
+  {
+    "id": "max-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Find the minimum value of $y = \\cos^2 x - 4\\cos x + 13$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$9$"
+      },
+      {
+        "id": "B",
+        "text": "$10$"
+      },
+      {
+        "id": "C",
+        "text": "$13$"
+      },
+      {
+        "id": "D",
+        "text": "$18$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Completing the square gives $y = (\\cos x - 2)^2 + 9$. Since $\\cos x \\in [-1, 1]$, we have $-3 \\le \\cos x - 2 \\le -1$, so $(\\cos x - 2)^2 \\ge 1$ (attained at $\\cos x = 1$). Thus $y_{\\min} = 1 + 9 = 10$."
+  },
+  {
+    "id": "max-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $b \\le 3\\sin^2 x + 6\\cos^2 x - 4\\sin x \\cos x + 5 \\le a$ for all $x \\in \\mathbb{R}$, then $(b, a)$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(5, 11)$"
+      },
+      {
+        "id": "B",
+        "text": "$(7, 12)$"
+      },
+      {
+        "id": "C",
+        "text": "$(6, 13)$"
+      },
+      {
+        "id": "D",
+        "text": "$(8, 12)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Rewrite the expression as $3(\\sin^2 x + \\cos^2 x) + 3\\cos^2 x - 2\\sin 2x + 5 = 3 + \\frac{3}{2}(1 + \\cos 2x) - 2\\sin 2x + 5 = \\frac{3}{2}\\cos 2x - 2\\sin 2x + \\frac{19}{2}$. The amplitude of $\\frac{3}{2}\\cos 2x - 2\\sin 2x$ is $\\sqrt{\\frac{9}{4} + 4} = \\frac{5}{2}$, so $b = \\frac{19}{2} - \\frac{5}{2} = 7$ and $a = \\frac{19}{2} + \\frac{5}{2} = 12$."
+  },
+  {
+    "id": "max-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the minimum value of $y = 8\\sec^2\\theta + 18\\cos^2\\theta$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$24$"
+      },
+      {
+        "id": "B",
+        "text": "$26$"
+      },
+      {
+        "id": "C",
+        "text": "$12$"
+      },
+      {
+        "id": "D",
+        "text": "$18$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Rewrite as $y = (2\\sqrt{2}\\sec\\theta - 3\\sqrt{2}\\cos\\theta)^2 + 24$. Equality holds when $2\\sqrt{2}\\sec\\theta = 3\\sqrt{2}\\cos\\theta$, i.e., $\\cos^2\\theta = \\frac{2}{3} \\in (0, 1]$, which is achievable for real $\\theta$. Thus $y_{\\min} = 24$."
+  }
+]

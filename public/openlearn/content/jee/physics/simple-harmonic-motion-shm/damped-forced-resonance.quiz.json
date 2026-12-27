@@ -1,0 +1,158 @@
+[
+  {
+    "id": "dfr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A simple pendulum has a time period $T_0$ in vacuum. When it oscillates in air with a small air resistance, its time period $T$:",
+    "options": [
+      {
+        "id": "A",
+        "text": "is initially greater than $T_0$ and decreases with time"
+      },
+      {
+        "id": "B",
+        "text": "is less than $T_0$ and remains constant with time"
+      },
+      {
+        "id": "C",
+        "text": "is greater than $T_0$ and remains constant with time"
+      },
+      {
+        "id": "D",
+        "text": "equals $T_0$ at all times"
+      }
+    ],
+    "answer": "C",
+    "solution": "With damping constant $\\lambda = \\frac{b}{2m} > 0$, the damped angular frequency is $\\omega = \\sqrt{\\omega_0^2 - \\lambda^2} < \\omega_0$. Thus, the time period $T = \\frac{2\\pi}{\\sqrt{\\omega_0^2 - \\lambda^2}} > T_0$, and since $\\omega_0$ and $\\lambda$ are constants, $T$ remains constant with time."
+  },
+  {
+    "id": "dfr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In steady-state forced oscillations, a system with natural angular frequency $\\omega_0$ driven by an external force $F = F_0 \\cos(\\omega_d t + \\phi')$ oscillates at:",
+    "options": [
+      {
+        "id": "A",
+        "text": "its natural frequency $\\omega_0$"
+      },
+      {
+        "id": "B",
+        "text": "the driving frequency $\\omega_d$"
+      },
+      {
+        "id": "C",
+        "text": "the damped frequency $\\sqrt{\\omega_0^2 - \\lambda^2}$"
+      },
+      {
+        "id": "D",
+        "text": "the average frequency $\\frac{\\omega_0 + \\omega_d}{2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In steady-state forced oscillations, the transient natural motion dies out and the oscillator always oscillates at the driving frequency $\\omega_d$ of the external force."
+  },
+  {
+    "id": "dfr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When a damped oscillator completes $100$ oscillations, its amplitude decreases to $\\frac{1}{3}$ of its initial value. What will be its amplitude when it completes $200$ oscillations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{6}$ of the initial value"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{8}$ of the initial value"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{9}$ of the initial value"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2}{3}$ of the initial value"
+      }
+    ],
+    "answer": "C",
+    "solution": "Amplitude decays as $A = A_0 e^{-\\lambda t}$. After $100$ oscillations ($t = 100T$), $e^{-100\\lambda T} = \\frac{1}{3}$. After $200$ oscillations ($t = 200T$), $A = A_0 e^{-200\\lambda T} = A_0 (e^{-100\\lambda T})^2 = A_0 \\left(\\frac{1}{3}\\right)^2 = \\frac{A_0}{9}$."
+  },
+  {
+    "id": "dfr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a damped oscillation, the amplitude after $10\\text{ s}$ is $0.6 A_0$, where $A_0$ is the initial amplitude. What is the damping constant $\\lambda$ (given $\\ln 3 = 1.1$ and $\\ln 5 = 1.61$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.05\\text{ s}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.10\\text{ s}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.50\\text{ s}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$0.025\\text{ s}^{-1}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "At $t = 10\\text{ s}$, $e^{-10\\lambda} = 0.6 = \\frac{3}{5}$. Taking the natural logarithm gives $-10\\lambda = \\ln(3) - \\ln(5) = 1.1 - 1.61 = -0.51 \\approx -0.5$, so $\\lambda = 0.05\\text{ s}^{-1}$."
+  },
+  {
+    "id": "dfr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A damped harmonic oscillator consists of a block of mass $m = 2\\text{ kg}$, a spring of constant $k = 50\\pi^2\\text{ N/m}$, and a damping force $F_d = -12\\pi v\\text{ N}$. What is the ratio of its damped time period $T$ to its undamped time period $T_0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{4}{5}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{5}{4}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{5}{3}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{3}{5}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Here $\\omega_0 = \\sqrt{\\frac{k}{m}} = \\sqrt{\\frac{50\\pi^2}{2}} = 5\\pi\\text{ rad/s}$ and $\\lambda = \\frac{b}{2m} = \\frac{12\\pi}{4} = 3\\pi\\text{ s}^{-1}$. Thus $\\omega = \\sqrt{\\omega_0^2 - \\lambda^2} = \\sqrt{25\\pi^2 - 9\\pi^2} = 4\\pi\\text{ rad/s}$. Since $T = \\frac{2\\pi}{\\omega}$ and $T_0 = \\frac{2\\pi}{\\omega_0}$, the ratio is $\\frac{T}{T_0} = \\frac{\\omega_0}{\\omega} = \\frac{5\\pi}{4\\pi} = \\frac{5}{4}$."
+  },
+  {
+    "id": "dfr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly compares the mechanical energy decay and resonance behavior of a damped oscillator?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Energy decays with constant $\\lambda$, and a larger damping constant $b$ produces a sharper resonance peak."
+      },
+      {
+        "id": "B",
+        "text": "Energy decays with constant $2\\lambda$, and a smaller damping constant $b$ produces a sharper, taller resonance peak at $\\omega_d = \\omega_0$."
+      },
+      {
+        "id": "C",
+        "text": "Energy decays with constant $2\\lambda$, and at resonance the applied force is $90^\\circ$ out of phase with velocity."
+      },
+      {
+        "id": "D",
+        "text": "The energy half-time is twice the amplitude half-time, and resonance occurs only when $\\lambda > \\omega_0$."
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $E = \\frac{1}{2}kA^2$ and $A = A_0 e^{-\\lambda t}$, mechanical energy decays as $E = E_0 e^{-2\\lambda t}$ (energy damping constant $2\\lambda$, half-time $t_h/2$). At resonance ($\\omega_d = \\omega_0$), the applied force is in phase with velocity for maximum power transfer, and weaker damping (smaller $b$) gives a sharper, taller resonance peak."
+  }
+]

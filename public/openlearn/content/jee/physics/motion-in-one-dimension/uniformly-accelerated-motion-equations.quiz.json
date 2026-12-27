@@ -1,0 +1,158 @@
+[
+  {
+    "id": "uam-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A particle moves along a straight line and is slowing down (retarding). Which statement is always true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its acceleration is negative."
+      },
+      {
+        "id": "B",
+        "text": "Its acceleration is in the direction opposite to its velocity."
+      },
+      {
+        "id": "C",
+        "text": "Its velocity is zero."
+      },
+      {
+        "id": "D",
+        "text": "Its acceleration is zero."
+      }
+    ],
+    "answer": "B",
+    "solution": "Retardation (deceleration) means the speed of the particle is decreasing, which occurs whenever acceleration points in the direction opposite to velocity. It does not necessarily mean negative acceleration (for example, if velocity is negative and acceleration is positive, the particle is retarding)."
+  },
+  {
+    "id": "uam-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A particle starts with an initial velocity of $10\\text{ m/s}$ and moves with a constant acceleration of $4\\text{ m/s}^2$ in the same direction. What is its displacement in $5\\text{ s}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$50\\text{ m}$"
+      },
+      {
+        "id": "B",
+        "text": "$75\\text{ m}$"
+      },
+      {
+        "id": "C",
+        "text": "$100\\text{ m}$"
+      },
+      {
+        "id": "D",
+        "text": "$150\\text{ m}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using $s = ut + \\frac{1}{2}at^2$ with $u = 10\\text{ m/s}$, $a = 4\\text{ m/s}^2$, and $t = 5\\text{ s}$: $$s = 10(5) + \\frac{1}{2}(4)(5)^2 = 50 + 50 = 100\\text{ m}$$"
+  },
+  {
+    "id": "uam-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A particle starts with velocity $12\\text{ m/s}$ and constant acceleration $-4\\text{ m/s}^2$. What is the total distance travelled by the particle in $5\\text{ s}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10\\text{ m}$"
+      },
+      {
+        "id": "B",
+        "text": "$18\\text{ m}$"
+      },
+      {
+        "id": "C",
+        "text": "$26\\text{ m}$"
+      },
+      {
+        "id": "D",
+        "text": "$36\\text{ m}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "First find the displacement at $t = 5\\text{ s}$: $s = 12(5) + \\frac{1}{2}(-4)(5)^2 = 60 - 50 = 10\\text{ m}$. Next find the turning point where $v = 0$: $x_{\\text{turn}} = \\frac{0^2 - 12^2}{2(-4)} = 18\\text{ m}$. The total distance is $|18 - 0| + |10 - 18| = 18 + 8 = 26\\text{ m}$."
+  },
+  {
+    "id": "uam-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A car is moving at $72\\text{ km/h}$. The driver notices a red light and applies the brakes after a reaction time of $0.5\\text{ s}$. If the car retards uniformly at $4\\text{ m/s}^2$, what is the total distance travelled before it stops?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$40\\text{ m}$"
+      },
+      {
+        "id": "B",
+        "text": "$50\\text{ m}$"
+      },
+      {
+        "id": "C",
+        "text": "$60\\text{ m}$"
+      },
+      {
+        "id": "D",
+        "text": "$70\\text{ m}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Convert speed to $\\text{m/s}$: $u = 72 \\times \\frac{5}{18} = 20\\text{ m/s}$. Reaction distance: $s_1 = 20 \\times 0.5 = 10\\text{ m}$. Braking distance: $s_2 = \\frac{u^2}{2a} = \\frac{20^2}{2 \\times 4} = 50\\text{ m}$. Total stopping distance: $s = 10 + 50 = 60\\text{ m}$."
+  },
+  {
+    "id": "uam-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A particle moving in a straight line with constant acceleration has velocity $6\\text{ m/s}$ at point $A$ and $8\\text{ m/s}$ at point $B$. What is its velocity at the mid-point of $AB$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$7\\text{ m/s}$"
+      },
+      {
+        "id": "B",
+        "text": "$5\\sqrt{2}\\text{ m/s}$"
+      },
+      {
+        "id": "C",
+        "text": "$10\\text{ m/s}$"
+      },
+      {
+        "id": "D",
+        "text": "$4\\sqrt{3}\\text{ m/s}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Let the distance $AB$ be $2x$ and the mid-point velocity be $v$. Applying $v^2 = u^2 + 2as$ to each half gives $v^2 = 6^2 + 2ax$ and $8^2 = v^2 + 2ax$. Subtracting eliminates $2ax$: $8^2 - v^2 = v^2 - 6^2 \\implies 2v^2 = 64 + 36 = 100 \\implies v = \\sqrt{50} = 5\\sqrt{2}\\text{ m/s}$."
+  },
+  {
+    "id": "uam-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A car moving at constant speed $v$ is $36\\text{ m}$ behind a truck. At that instant, the truck starts from rest with a constant acceleration of $2\\text{ m/s}^2$. What is the minimum speed $v$ required for the car to catch the truck?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6\\text{ m/s}$"
+      },
+      {
+        "id": "B",
+        "text": "$12\\text{ m/s}$"
+      },
+      {
+        "id": "C",
+        "text": "$18\\text{ m/s}$"
+      },
+      {
+        "id": "D",
+        "text": "$24\\text{ m/s}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "If the car catches the truck at time $t$, then $\\frac{1}{2}at^2 + d = vt$, or $at^2 - 2vt + 2d = 0$. For $t$ to be real, $v^2 \\ge 2ad$, so $v \\ge \\sqrt{2ad} = \\sqrt{2 \\times 2 \\times 36} = \\sqrt{144} = 12\\text{ m/s}$."
+  }
+]

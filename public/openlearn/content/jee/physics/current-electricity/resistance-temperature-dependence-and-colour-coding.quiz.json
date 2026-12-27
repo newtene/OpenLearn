@@ -1,0 +1,158 @@
+[
+  {
+    "id": "res-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following correctly arranges the resistivities of alloys, semiconductors, and conductors?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\rho_{\\text{conductor}} > \\rho_{\\text{semiconductor}} > \\rho_{\\text{alloy}}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\rho_{\\text{alloy}} > \\rho_{\\text{semiconductor}} > \\rho_{\\text{conductor}}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\rho_{\\text{semiconductor}} > \\rho_{\\text{alloy}} > \\rho_{\\text{conductor}}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\rho_{\\text{alloy}} > \\rho_{\\text{conductor}} > \\rho_{\\text{semiconductor}}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Resistivity follows the order $\\rho_{\\text{alloy}} > \\rho_{\\text{semiconductor}} > \\rho_{\\text{conductor}}$."
+  },
+  {
+    "id": "res-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A carbon resistor has colour bands Yellow, Violet, Brown, and Gold in order. What is its resistance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$47\\ \\Omega \\pm 5\\%$"
+      },
+      {
+        "id": "B",
+        "text": "$470\\ \\Omega \\pm 10\\%$"
+      },
+      {
+        "id": "C",
+        "text": "$470\\ \\Omega \\pm 5\\%$"
+      },
+      {
+        "id": "D",
+        "text": "$4.7\\text{ k}\\Omega \\pm 5\\%$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Yellow corresponds to $4$, Violet to $7$, Brown gives multiplier $10^1$, and Gold gives tolerance $\\pm 5\\%$. Thus, $R = 47 \\times 10^1\\ \\Omega \\pm 5\\% = 470\\ \\Omega \\pm 5\\%$."
+  },
+  {
+    "id": "res-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A wire of resistance $20\\ \\Omega$ is stretched at constant volume to three times its original length. What is its new resistance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$60\\ \\Omega$"
+      },
+      {
+        "id": "B",
+        "text": "$120\\ \\Omega$"
+      },
+      {
+        "id": "C",
+        "text": "$180\\ \\Omega$"
+      },
+      {
+        "id": "D",
+        "text": "$6.67\\ \\Omega$"
+      }
+    ],
+    "answer": "C",
+    "solution": "At constant volume, $R_1 / R_2 = (\\ell_1 / \\ell_2)^2$. With $\\ell_2 = 3\\ell_1$, we get $20 / R_2 = (1/3)^2 = 1/9$, so $R_2 = 180\\ \\Omega$."
+  },
+  {
+    "id": "res-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The resistance of a thin silver wire is $1.0\\ \\Omega$ at $20^\\circ\\text{C}$. When placed in a liquid bath, its resistance rises to $1.2\\ \\Omega$. If $\\alpha = 10^{-2}\\ ^\\circ\\text{C}^{-1}$, what is the temperature of the bath?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$20^\\circ\\text{C}$"
+      },
+      {
+        "id": "B",
+        "text": "$30^\\circ\\text{C}$"
+      },
+      {
+        "id": "C",
+        "text": "$40^\\circ\\text{C}$"
+      },
+      {
+        "id": "D",
+        "text": "$60^\\circ\\text{C}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using $R = R_0(1 + \\alpha \\Delta \\theta)$, we have $1.2 = 1.0(1 + 10^{-2} \\Delta \\theta)$, which gives $\\Delta \\theta = 20^\\circ\\text{C}$. Therefore, $\\theta = 20^\\circ\\text{C} + 20^\\circ\\text{C} = 40^\\circ\\text{C}$."
+  },
+  {
+    "id": "res-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A cuboid conductor of resistivity $\\rho$ has edge lengths $a$, $b$, and $c$. Terminals $A$-$B$ are across faces separated by $c$, $C$-$D$ across faces separated by $b$, and $E$-$F$ across faces separated by $a$. What is the ratio $R_{AB} : R_{CD} : R_{EF}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$c^2 : b^2 : a^2$"
+      },
+      {
+        "id": "B",
+        "text": "$a^2 : b^2 : c^2$"
+      },
+      {
+        "id": "C",
+        "text": "$ab : ac : bc$"
+      },
+      {
+        "id": "D",
+        "text": "$c : b : a$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $R = \\rho \\ell / A$, we have $R_{AB} = \\frac{\\rho c}{ab}$, $R_{CD} = \\frac{\\rho b}{ac}$, and $R_{EF} = \\frac{\\rho a}{bc}$. Multiplying all three by $abc / \\rho$ gives the ratio $c^2 : b^2 : a^2$."
+  },
+  {
+    "id": "res-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A metallic wire is stretched so that its radius decreases by $1\\%$. Assuming constant volume and small percentage change, what is the approximate percentage increase in its resistance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1\\%$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\%$"
+      },
+      {
+        "id": "C",
+        "text": "$4\\%$"
+      },
+      {
+        "id": "D",
+        "text": "$8\\%$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For constant volume, $R \\propto \\frac{1}{r^4}$, so $\\frac{R_2}{R_1} = \\left(\\frac{r_1}{r_2}\\right)^4$. For a small decrease of $1\\%$ in radius ($\\frac{\\Delta r}{r} = -1\\%$), the fractional change in resistance is $\\frac{\\Delta R}{R} \\cong -4\\frac{\\Delta r}{r} = 4\\%$."
+  }
+]

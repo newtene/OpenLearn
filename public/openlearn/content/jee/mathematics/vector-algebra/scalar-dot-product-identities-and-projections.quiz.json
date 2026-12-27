@@ -1,0 +1,158 @@
+[
+  {
+    "id": "dot-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $\\vec{a}$ and $\\vec{b}$ are unit vectors, which of the following values of $\\vec{a} \\cdot \\vec{b}$ is NOT possible?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\sqrt{3}}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$3$"
+      },
+      {
+        "id": "C",
+        "text": "$0$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{1}{2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $|\\vec{a}| = |\\vec{b}| = 1$, we have $\\vec{a} \\cdot \\vec{b} = \\cos\\theta$. Because $-1 \\le \\cos\\theta \\le 1$ for all real $\\theta$, $\\vec{a} \\cdot \\vec{b}$ cannot equal $3$."
+  },
+  {
+    "id": "dot-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $\\vec{a}$ and $\\vec{b}$ are two non-zero vectors such that $|\\vec{a} + 2\\vec{b}| = |\\vec{a} - 2\\vec{b}|$, then the angle between $\\vec{a}$ and $\\vec{b}$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$30^\\circ$"
+      },
+      {
+        "id": "B",
+        "text": "$60^\\circ$"
+      },
+      {
+        "id": "C",
+        "text": "$90^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "$120^\\circ$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Squaring both sides gives $a^2 + 4b^2 + 4(\\vec{a} \\cdot \\vec{b}) = a^2 + 4b^2 - 4(\\vec{a} \\cdot \\vec{b})$, which simplifies to $8(\\vec{a} \\cdot \\vec{b}) = 0 \\implies \\vec{a} \\cdot \\vec{b} = 0$. Since both vectors are non-zero, the angle between them is $90^\\circ$."
+  },
+  {
+    "id": "dot-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $a^2 + b^2 + c^2 = 1$ for $a, b, c \\in \\mathbb{R}$, what is the maximum possible value of $3a + 4b + 12c$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10$"
+      },
+      {
+        "id": "B",
+        "text": "$12$"
+      },
+      {
+        "id": "C",
+        "text": "$13$"
+      },
+      {
+        "id": "D",
+        "text": "$19$"
+      }
+    ],
+    "answer": "C",
+    "solution": "By the dot product bound $(3\\hat{i} + 4\\hat{j} + 12\\hat{k}) \\cdot (a\\hat{i} + b\\hat{j} + c\\hat{k}) \\le |3\\hat{i} + 4\\hat{j} + 12\\hat{k}||a\\hat{i} + b\\hat{j} + c\\hat{k}| = \\sqrt{3^2 + 4^2 + 12^2}\\sqrt{a^2 + b^2 + c^2} = 13 \\times 1 = 13$."
+  },
+  {
+    "id": "dot-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The vector component of $\\vec{b}$ perpendicular to $\\vec{a}$ (for $\\vec{a} \\neq \\vec{0}$) is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\vec{b} - \\left(\\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{a}|^2}\\right)\\vec{a}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\vec{b} - \\left(\\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{b}|^2}\\right)\\vec{a}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\left(\\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{a}|^2}\\right)\\vec{a}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\vec{a} - \\left(\\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{a}|^2}\\right)\\vec{b}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The vector component of $\\vec{b}$ along $\\vec{a}$ is $(\\vec{b} \\cdot \\hat{a})\\hat{a} = \\left(\\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{a}|^2}\\right)\\vec{a}$. Subtracting this from $\\vec{b}$ gives the perpendicular component $\\vec{b} - \\left(\\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{a}|^2}\\right)\\vec{a}$."
+  },
+  {
+    "id": "dot-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $\\hat{a}, \\hat{b}, \\hat{c}$ are unit vectors, then the least value of $|\\hat{a} + \\hat{b}|^2 + |\\hat{b} + \\hat{c}|^2 + |\\hat{c} + \\hat{a}|^2$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$3$"
+      },
+      {
+        "id": "C",
+        "text": "$6$"
+      },
+      {
+        "id": "D",
+        "text": "$9$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Expanding gives $6 + 2(\\hat{a}\\cdot\\hat{b} + \\hat{b}\\cdot\\hat{c} + \\hat{c}\\cdot\\hat{a})$. Since $|\\hat{a} + \\hat{b} + \\hat{c}|^2 = 3 + 2(\\hat{a}\\cdot\\hat{b} + \\hat{b}\\cdot\\hat{c} + \\hat{c}\\cdot\\hat{a}) \\ge 0$, we have $\\hat{a}\\cdot\\hat{b} + \\hat{b}\\cdot\\hat{c} + \\hat{c}\\cdot\\hat{a} \\ge -\\frac{3}{2}$. Thus the minimum value is $6 + 2\\left(-\\frac{3}{2}\\right) = 3$."
+  },
+  {
+    "id": "dot-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a parallelogram $ABCD$, $AB = 2$ and $AD = 3$. If $M$ and $m$ denote the maximum and minimum integral values of the product $AC \\cdot BD$ of the lengths of its diagonals, then $M - m$ equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6$"
+      },
+      {
+        "id": "B",
+        "text": "$7$"
+      },
+      {
+        "id": "C",
+        "text": "$8$"
+      },
+      {
+        "id": "D",
+        "text": "$9$"
+      }
+    ],
+    "answer": "B",
+    "solution": "We have $AC \\cdot BD = \\sqrt{13 + 12\\cos\\theta}\\sqrt{13 - 12\\cos\\theta} = \\sqrt{169 - 144\\cos^2\\theta}$, where $\\theta \\in (0, \\pi)$. Since $0 \\le \\cos^2\\theta < 1$, we get $5 < AC \\cdot BD \\le 13$. Hence $m = 6$, $M = 13$, and $M - m = 7$."
+  }
+]

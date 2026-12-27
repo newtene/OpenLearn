@@ -1,0 +1,158 @@
+[
+  {
+    "id": "grp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In how many ways can 10 distinct books be divided into two unequal groups containing 4 and 6 books?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{10!}{4!\\,6!}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{10!}{4!\\,6!\\,2!}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{10!}{4!\\,6!} \\times 2!$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{10!}{5!\\,5!\\,2!}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Since the two group sizes $m = 4$ and $n = 6$ are unequal ($m \\neq n$), no division by $2!$ is required. The number of ways is ${}^{10}C_4 = \\frac{10!}{4!\\,6!}$."
+  },
+  {
+    "id": "grp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In how many ways can 5 different toys be distributed among 3 children if every child may receive any number of toys (including zero)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5^3$"
+      },
+      {
+        "id": "B",
+        "text": "$3^5$"
+      },
+      {
+        "id": "C",
+        "text": "${}^5C_3$"
+      },
+      {
+        "id": "D",
+        "text": "$5! \\times 3!$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Each of the $m = 5$ different toys can independently be given to any of the $n = 3$ children. By the Multiplication Principle, the total number of ways is $n^m = 3^5 = 243$."
+  },
+  {
+    "id": "grp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In how many ways can 10 distinct objects be divided into 3 unlabelled groups of sizes 4, 4, and 2?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{10!}{4!\\,4!\\,2!}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{10!}{(4!)^2\\,2!\\,2!}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{10!}{(4!)^2\\,2!\\,3!}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{10! \\times 3!}{(4!)^2\\,2!\\,2!}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Two of the three groups have equal size 4, while the third has size 2. To avoid double-counting the two equal-sized groups, we divide $\\frac{10!}{4!\\,4!\\,2!}$ by $2!$, giving $\\frac{10!}{(4!)^2\\,2!\\,2!}$."
+  },
+  {
+    "id": "grp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In how many ways can a standard pack of 52 playing cards be divided equally into 4 unlabelled sets?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{52!}{(13!)^4}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{52!}{(13!)^4\\,4!}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{52! \\times 4!}{(13!)^4}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{52!}{(13!)^4\\,3!}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Dividing 52 distinct cards into 4 equal unlabelled sets of 13 cards each requires dividing by $4!$ to remove permutations among the 4 identical-sized sets: $\\frac{52!}{(13!)^4\\,4!}$."
+  },
+  {
+    "id": "grp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Find the number of ways of dividing 52 playing cards equally among 4 players such that each player gets exactly one Ace.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{48!}{(12!)^4} \\times 4!$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{48!}{(12!)^4}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{48!}{(12!)^4\\,4!}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{52!}{(13!)^4} \\times 4!$"
+      }
+    ],
+    "answer": "A",
+    "solution": "First divide the 48 non-Ace cards into 4 equal groups of 12 cards in $\\frac{48!}{(12!)^4\\,4!}$ ways. Next, distribute 1 Ace to each group in $4!$ ways, and finally distribute the 4 groups to the 4 players in $4!$ ways. Total ways $= \\frac{48!}{(12!)^4\\,4!} \\times 4! \\times 4! = \\frac{48!}{(12!)^4} \\times 4!$."
+  },
+  {
+    "id": "grp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Find the number of ways in which 8 persons can be seated in 3 different taxis, each having 3 numbered seats for passengers, if the internal arrangement of persons inside each taxi also matters.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$8!$"
+      },
+      {
+        "id": "B",
+        "text": "$9!$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{8! \\times 3!}{2!\\,3!\\,3!}$"
+      },
+      {
+        "id": "D",
+        "text": "$3^8$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The 8 persons must be split into groups of sizes $2, 3, 3$ and assigned to 3 different taxis in $\\left(\\frac{8!}{2!\\,3!\\,3!\\,2!}\\right) \\times 3!$ ways. Within each taxi's 3 numbered seats, the passengers can be arranged in $3!$ ways (since ${}^3P_2 = 3!$). Thus total ways $= \\left(\\frac{8!}{2!\\,3!\\,3!\\,2!} \\times 3!\\right) \\times 3!\\,3!\\,3! = \\frac{8! \\times 36}{4} = 9 \\times 8! = 9!$."
+  }
+]

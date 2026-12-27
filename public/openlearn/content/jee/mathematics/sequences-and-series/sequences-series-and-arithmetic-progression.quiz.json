@@ -1,0 +1,158 @@
+[
+  {
+    "id": "apg-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For an arithmetic progression whose $n\\text{th}$ term is given by $T_n = 7n - 4$, what is its common difference?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-4$"
+      },
+      {
+        "id": "B",
+        "text": "$3$"
+      },
+      {
+        "id": "C",
+        "text": "$7$"
+      },
+      {
+        "id": "D",
+        "text": "$11$"
+      }
+    ],
+    "answer": "C",
+    "solution": "When the $n\\text{th}$ term of an A.P. is of the linear form $T_n = An + B$, the common difference is the coefficient of $n$, which is $A = 7$. (Checking directly: $T_1 = 3$ and $T_2 = 10$, so $d = T_2 - T_1 = 7$.)"
+  },
+  {
+    "id": "apg-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If the first term of an A.P. is $a = 5$, the last term is $l = 35$, and there are $n = 10$ terms, what is the sum $S_{10}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$150$"
+      },
+      {
+        "id": "B",
+        "text": "$200$"
+      },
+      {
+        "id": "C",
+        "text": "$350$"
+      },
+      {
+        "id": "D",
+        "text": "$400$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using the sum formula $S_n = \\frac{n}{2}[a + l]$, we have $$S_{10} = \\frac{10}{2}(5 + 35) = 5 \\times 40 = 200.$$"
+  },
+  {
+    "id": "apg-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If the sum of the first $n$ terms of an A.P. is $S_n = 4n^2 - 3n$, what is its $n\\text{th}$ term $T_n$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$8n - 7$"
+      },
+      {
+        "id": "B",
+        "text": "$8n + 1$"
+      },
+      {
+        "id": "C",
+        "text": "$4n - 7$"
+      },
+      {
+        "id": "D",
+        "text": "$8n - 3$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For $n \\ge 2$, use $T_n = S_n - S_{n-1}$:\n$$S_{n-1} = 4(n - 1)^2 - 3(n - 1) = 4(n^2 - 2n + 1) - 3n + 3 = 4n^2 - 11n + 7$$\nSubtracting gives $T_n = (4n^2 - 3n) - (4n^2 - 11n + 7) = 8n - 7$. At $n = 1$, $T_1 = 8(1) - 7 = 1 = S_1$, so $T_n = 8n - 7$ holds for all $n \\ge 1$."
+  },
+  {
+    "id": "apg-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $(2k - 1)$, $(3k + 2)$, and $(6k - 1)$ are three consecutive terms of an A.P., what is the value of $k$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2$"
+      },
+      {
+        "id": "B",
+        "text": "$3$"
+      },
+      {
+        "id": "C",
+        "text": "$4$"
+      },
+      {
+        "id": "D",
+        "text": "$6$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since the common difference is constant, $(3k + 2) - (2k - 1) = (6k - 1) - (3k + 2)$. Simplifying both sides gives $k + 3 = 3k - 3$, so $2k = 6$ and $k = 3$. (The terms are $5, 11, 17$ with $d = 6$.)"
+  },
+  {
+    "id": "apg-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The sums of the first $n$ terms of two A.P.s are in the ratio $\\frac{3n + 8}{7n + 15}$. What is the ratio of their $12\\text{th}$ terms?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{7}{16}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{44}{107}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{3}{7}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The ratio of sums simplifies to $\\frac{a_1 + \\left(\\frac{n-1}{2}\\right)d_1}{a_2 + \\left(\\frac{n-1}{2}\\right)d_2} = \\frac{3n + 8}{7n + 15}$. For the ratio of $12\\text{th}$ terms $\\frac{a_1 + 11d_1}{a_2 + 11d_2}$, set $\\frac{n - 1}{2} = 11$, which gives $n = 23$. Substituting $n = 23$ yields $$\\frac{3(23) + 8}{7(23) + 15} = \\frac{77}{176} = \\frac{7}{16}.$$"
+  },
+  {
+    "id": "apg-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a finite A.P. with first term $a = 5$, the sum of the first $3$ terms is $27$ and the sum of the last $3$ terms is $111$. How many terms are in the A.P.?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$8$"
+      },
+      {
+        "id": "B",
+        "text": "$9$"
+      },
+      {
+        "id": "C",
+        "text": "$10$"
+      },
+      {
+        "id": "D",
+        "text": "$12$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The sum of the first $3$ terms is $a + (a + d) + (a + 2d) = 3a + 3d = 27$, so $a + d = 9$. With $a = 5$, we get $d = 4$. The sum of the last $3$ terms is $[a + (n - 1)d] + [a + (n - 2)d] + [a + (n - 3)d] = 3a + (3n - 6)d = 111$. Substituting $a = 5$ and $d = 4$ gives $15 + 4(3n - 6) = 111 \\implies 4(3n - 6) = 96 \\implies 3n - 6 = 24 \\implies n = 10$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cyc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which hydroxyl group of open-chain D-glucose adds intramolecularly to the C-1 aldehyde group to form the six-membered cyclic hemiacetal?",
+    "options": [
+      {
+        "id": "A",
+        "text": "C-2 hydroxyl group"
+      },
+      {
+        "id": "B",
+        "text": "C-3 hydroxyl group"
+      },
+      {
+        "id": "C",
+        "text": "C-4 hydroxyl group"
+      },
+      {
+        "id": "D",
+        "text": "C-5 hydroxyl group"
+      }
+    ],
+    "answer": "D",
+    "solution": "Hydrolysis of pentamethyl derivatives of glucose regenerates the aldehyde group and the $-\\text{OH}$ group at C-5, confirming that the C-5 hydroxyl group is involved in cyclic hemiacetal formation."
+  },
+  {
+    "id": "cyc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which carbon atom is the anomeric carbon in the cyclic furanose form of D-fructose?",
+    "options": [
+      {
+        "id": "A",
+        "text": "C-1"
+      },
+      {
+        "id": "B",
+        "text": "C-2"
+      },
+      {
+        "id": "C",
+        "text": "C-5"
+      },
+      {
+        "id": "D",
+        "text": "C-6"
+      }
+    ],
+    "answer": "B",
+    "solution": "In D-fructose (a ketohexose), the carbonyl group is at C-2. Addition of the C-5 $-\\text{OH}$ group to C-2 produces a cyclic hemiketal where C-2 is bonded to two oxygen atoms, making C-2 the anomeric carbon."
+  },
+  {
+    "id": "cyc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When pure $\\beta$-D-glucose is dissolved in water, how does its specific rotation change as it reaches equilibrium?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Decreases from $+112^\\circ$ to $+52.7^\\circ$"
+      },
+      {
+        "id": "B",
+        "text": "Increases from $+19^\\circ$ to $+52.7^\\circ$"
+      },
+      {
+        "id": "C",
+        "text": "Decreases from $-21^\\circ$ to $-92^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "Remains constant at $+19^\\circ$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Pure $\\beta$-D-glucose has an initial specific rotation of $+19^\\circ$. Through mutarotation via the open-chain intermediate, it equilibrates with $\\alpha$-D-glucose ($+112^\\circ$) until the specific rotation stabilizes at $+52.7^\\circ$."
+  },
+  {
+    "id": "cyc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement correctly compares $\\alpha$-D-glucose and $\\beta$-D-glucose?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are enantiomers and $\\alpha$-D-glucose is more stable."
+      },
+      {
+        "id": "B",
+        "text": "They are C-2 epimers and have identical specific rotations."
+      },
+      {
+        "id": "C",
+        "text": "They are anomers differing at C-1, and $\\beta$-D-glucose is more stable."
+      },
+      {
+        "id": "D",
+        "text": "They are structural isomers with different ring sizes."
+      }
+    ],
+    "answer": "C",
+    "solution": "$\\alpha$-D-glucose and $\\beta$-D-glucose are diastereomers differing in configuration only at the anomeric carbon C-1, so they are anomers. Between the two, $\\beta$-D-glucose is more stable than $\\alpha$-D-glucose."
+  },
+  {
+    "id": "cyc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why does methyl $\\alpha$-D-glucopyranoside NOT undergo mutarotation in neutral aqueous solution, whereas maltose does?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Methyl $\\alpha$-D-glucopyranoside is a five-membered furanose ring."
+      },
+      {
+        "id": "B",
+        "text": "Methyl $\\alpha$-D-glucopyranoside is an acetal (glycoside) lacking a free hemiacetal group, whereas maltose retains a free hemiacetal group."
+      },
+      {
+        "id": "C",
+        "text": "Maltose has a higher specific rotation than methyl $\\alpha$-D-glucopyranoside."
+      },
+      {
+        "id": "D",
+        "text": "Methyl $\\alpha$-D-glucopyranoside rapidly hydrolyses to open-chain glucose in neutral water."
+      }
+    ],
+    "answer": "B",
+    "solution": "Mutarotation requires at least one free hemiacetal group so the ring can open to the open-chain intermediate. Glycosides like methyl $\\alpha$-D-glucopyranoside are acetals that are stable in neutral/basic water and cannot open, whereas maltose ($\\alpha$-1,4-glycosidic linkage) still has one free hemiacetal group."
+  },
+  {
+    "id": "cyc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In an aqueous solution of D-glucose, weak carbonyl reagents like $\\text{NaHSO}_3$ and Schiff's reagent give no reaction, yet $\\text{HCN}$ and $\\text{H}_2\\text{NOH}$ react. What explains this difference?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only about $0.02\\%$ of glucose exists in the open-chain form at equilibrium, which is enough for strong reagents to react but not weak reagents."
+      },
+      {
+        "id": "B",
+        "text": "Cyclic hemiacetals react directly with $\\text{HCN}$ without ring opening."
+      },
+      {
+        "id": "C",
+        "text": "$\\text{NaHSO}_3$ converts $\\alpha$-D-glucose into $\\beta$-D-glucose instead of adding to the carbonyl."
+      },
+      {
+        "id": "D",
+        "text": "D-glucose is a ketose rather than an aldose in aqueous solution."
+      }
+    ],
+    "answer": "A",
+    "solution": "In aqueous solution, $\\alpha$- and $\\beta$-anomers are in equilibrium with a very small amount ($0.02\\%$) of the open-chain form. This low concentration of free aldehyde is insufficient to react with weak reagents ($\\text{NaHSO}_3$, DNP, Schiff's reagent), but strong reagents ($\\text{HCN}$, $\\text{H}_2\\text{NOH}$, $\\text{H}_2\\text{NNHPh}$) shift the equilibrium and react."
+  }
+]

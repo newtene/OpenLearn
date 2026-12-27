@@ -1,0 +1,158 @@
+[
+  {
+    "id": "sep-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is the general solution of the differential equation $y\\,dx - x\\,dy = 0$ (for $x, y \\neq 0$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$y = cx$"
+      },
+      {
+        "id": "B",
+        "text": "$xy = c$"
+      },
+      {
+        "id": "C",
+        "text": "$x^2 + y^2 = c$"
+      },
+      {
+        "id": "D",
+        "text": "$x + y = c$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Separating variables gives $\\frac{dy}{y} = \\frac{dx}{x}$. Integrating both sides yields $\\ln|y| = \\ln|x| + \\ln c$, which simplifies to $y = cx$."
+  },
+  {
+    "id": "sep-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For the differential equation $\\frac{dy}{dx} = (x - 3)(y + 1)^{2/3}$, which constant function is a valid solution that is lost if we divide by $(y + 1)^{2/3}$ without checking?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$y = 3$"
+      },
+      {
+        "id": "B",
+        "text": "$y = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$y = -1$"
+      },
+      {
+        "id": "D",
+        "text": "$y = 1$"
+      }
+    ],
+    "answer": "C",
+    "solution": "When $y = -1$, $\\frac{dy}{dx} = 0$ and $(x - 3)(-1 + 1)^{2/3} = 0$. Thus $y = -1$ satisfies the equation identically and must be included alongside the general family."
+  },
+  {
+    "id": "sep-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Applying the substitution $x + y + 1 = t$ to $y' = (x + y + 1)^2$ gives the general solution:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$y = \\tan(x + C) - x - 1$"
+      },
+      {
+        "id": "B",
+        "text": "$y = \\tan(x + C) + x + 1$"
+      },
+      {
+        "id": "C",
+        "text": "$y = \\cot(x + C) - x - 1$"
+      },
+      {
+        "id": "D",
+        "text": "$y = \\tan^{-1}(x + C) - x - 1$"
+      }
+    ],
+    "answer": "A",
+    "solution": "With $t = x + y + 1$, $\\frac{dt}{dx} = 1 + y' = 1 + t^2$. Separating variables gives $\\int \\frac{dt}{1 + t^2} = \\int dx \\implies \\tan^{-1}t = x + C$, so $x + y + 1 = \\tan(x + C)$, giving $y = \\tan(x + C) - x - 1$."
+  },
+  {
+    "id": "sep-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the polar coordinate substitution $x = r\\cos\\theta$, $y = r\\sin\\theta$, what does the expression $y\\,dx - x\\,dy$ equal?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$r\\,dr$"
+      },
+      {
+        "id": "B",
+        "text": "$r^2\\,d\\theta$"
+      },
+      {
+        "id": "C",
+        "text": "$-r^2\\,d\\theta$"
+      },
+      {
+        "id": "D",
+        "text": "$r^2\\sec\\theta\\,d\\theta$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since $x\\,dy - y\\,dx = r^2\\,d\\theta$, reversing the order gives $y\\,dx - x\\,dy = -(x\\,dy - y\\,dx) = -r^2\\,d\\theta$."
+  },
+  {
+    "id": "sep-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When the equation $y\\,f(xy)\\,dx + x\\,g(xy)\\,dy = 0$ is transformed using $xy = z$, it reduces to which separated form?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{dx}{x} + \\frac{g(z)\\,dz}{z(f(z) - g(z))} = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{dx}{x} + \\frac{f(z)\\,dz}{z(f(z) + g(z))} = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{dx}{x} - \\frac{g(z)\\,dz}{z(f(z) + g(z))} = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{dx}{x} + \\frac{g(z)\\,dz}{f(z) - g(z)} = 0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Substituting $y = \\frac{z}{x}$ and $dy = \\frac{x\\,dz - z\\,dx}{x^2}$ gives $\\frac{z}{x}f(z)\\,dx + x g(z)\\frac{x\\,dz - z\\,dx}{x^2} = 0$, which simplifies to $\\frac{z}{x}(f(z) - g(z))\\,dx + g(z)\\,dz = 0$, or $\\frac{dx}{x} + \\frac{g(z)\\,dz}{z(f(z) - g(z))} = 0$."
+  },
+  {
+    "id": "sep-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $x = r\\sec\\theta$ and $y = r\\tan\\theta$, then $x\\,dy - y\\,dx$ simplifies to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$r^2\\,d\\theta$"
+      },
+      {
+        "id": "B",
+        "text": "$r^2\\sec\\theta\\,d\\theta$"
+      },
+      {
+        "id": "C",
+        "text": "$r^2\\tan\\theta\\,d\\theta$"
+      },
+      {
+        "id": "D",
+        "text": "$r\\sec\\theta\\,d\\theta$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Differentiating gives $dx = \\sec\\theta\\,dr + r\\sec\\theta\\tan\\theta\\,d\\theta$ and $dy = \\tan\\theta\\,dr + r\\sec^2\\theta\\,d\\theta$. Computing $x\\,dy - y\\,dx$ cancels the $dr$ terms and leaves $r^2\\sec\\theta(\\sec^2\\theta - \\tan^2\\theta)\\,d\\theta = r^2\\sec\\theta\\,d\\theta$."
+  }
+]

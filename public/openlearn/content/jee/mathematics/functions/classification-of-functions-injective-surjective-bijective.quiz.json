@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cls-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following statements is always true for an even-degree polynomial function $f: \\mathbb{R} \\to \\mathbb{R}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "One-one and onto"
+      },
+      {
+        "id": "B",
+        "text": "One-one and into"
+      },
+      {
+        "id": "C",
+        "text": "Many-one and onto"
+      },
+      {
+        "id": "D",
+        "text": "Many-one and into"
+      }
+    ],
+    "answer": "D",
+    "solution": "Every even-degree polynomial defined on $\\mathbb{R} \\to \\mathbb{R}$ has a global minimum or global maximum, so its range is never $\\mathbb{R}$ (hence it is into) and horizontal lines near the extremum cut the graph at least twice (hence it is many-one)."
+  },
+  {
+    "id": "cls-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "The function $f: \\mathbb{R} \\to \\mathbb{R}$ defined by $f(x) = x + \\cos x$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "One-one"
+      },
+      {
+        "id": "B",
+        "text": "Many-one"
+      },
+      {
+        "id": "C",
+        "text": "Constant"
+      },
+      {
+        "id": "D",
+        "text": "Not defined on $\\mathbb{R}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "We have $f'(x) = 1 - \\sin x \\ge 0$ for all $x \\in \\mathbb{R}$, with equality holding only at discrete points $x = 2n\\pi + \\frac{\\pi}{2}$. Thus $f(x)$ is strictly increasing on $\\mathbb{R}$ and hence one-one."
+  },
+  {
+    "id": "cls-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The function $f: [1] \\to [4, 5]$ defined by $f(x) = 2x^3 - 15x^2 + 36x + 1$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "One-one and onto"
+      },
+      {
+        "id": "B",
+        "text": "Onto but not one-one"
+      },
+      {
+        "id": "C",
+        "text": "One-one but not onto"
+      },
+      {
+        "id": "D",
+        "text": "Neither one-one nor onto"
+      }
+    ],
+    "answer": "B",
+    "solution": "Differentiating gives $f'(x) = 6(x - 2)(x - 3)$, which changes sign at $x = 2 \\in (0, 3)$, so $f$ has a local maximum and is many-one. Evaluating $f(0) = 1$, $f(2) = 29$, and $f(3) = 28$ gives range $[4, 5]$, which equals the co-domain. Hence $f$ is onto but not one-one."
+  },
+  {
+    "id": "cls-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For $f: X \\to Y$ defined by $f(x) = x^2 - 4x + 5$, which choice of $(X, Y)$ fails to make $f$ bijective?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$X = [2, \\infty)$ and $Y = [1, \\infty)$"
+      },
+      {
+        "id": "B",
+        "text": "$X = (-\\infty, 2]$ and $Y = [1, \\infty)$"
+      },
+      {
+        "id": "C",
+        "text": "$X = [3, \\infty)$ and $Y = [2, \\infty)$"
+      },
+      {
+        "id": "D",
+        "text": "$X = (-\\infty, 2]$ and $Y = (1, \\infty)$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Since $f(x) = (x - 2)^2 + 1$, its range on $X = (-\\infty, 2]$ is $[1, \\infty)$, which includes $1$. Because $Y = (1, \\infty)$ excludes $1$, range $\\neq$ co-domain, so $f$ is not onto (hence not bijective)."
+  },
+  {
+    "id": "cls-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $X$ have $5$ elements and $Y$ have $7$ elements. If $\\alpha$ is the number of one-one functions from $X$ to $Y$ and $\\beta$ is the number of onto functions from $Y$ to $X$, then $\\frac{1}{5!}(\\beta - \\alpha)$ equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$105$"
+      },
+      {
+        "id": "B",
+        "text": "$119$"
+      },
+      {
+        "id": "C",
+        "text": "$140$"
+      },
+      {
+        "id": "D",
+        "text": "$161$"
+      }
+    ],
+    "answer": "B",
+    "solution": "We have $\\alpha = {}^7C_5 \\times 5! = 21 \\times 5!$. For onto functions from $Y$ to $X$, the $7$ elements partition into $5$ non-empty groups of sizes $(1,1,1,1,3)$ or $(1,1,1,2,2)$, giving $\\beta = \\left(\\frac{7!}{3!4!} + \\frac{7!}{(2!)^3 3!}\\right) \\times 5! = 4 \\times {}^7C_3 \\times 5! = 140 \\times 5!$. Thus $\\frac{\\beta - \\alpha}{5!} = 140 - 21 = 119$."
+  },
+  {
+    "id": "cls-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $f(x) = x^{135} + x^{125} - x^{115} + x^5 + 1$. When $f(x)$ is divided by $x^3 - x$, the remainder is a function $g: \\mathbb{R} \\to \\mathbb{R}$. Then $g(x)$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "One-one and onto"
+      },
+      {
+        "id": "B",
+        "text": "Many-one and onto"
+      },
+      {
+        "id": "C",
+        "text": "One-one and into"
+      },
+      {
+        "id": "D",
+        "text": "Many-one and into"
+      }
+    ],
+    "answer": "A",
+    "solution": "Writing $f(x) = (x^3 - x)Q(x) + ax^2 + bx + c$ and substituting $x = 0, 1, -1$ gives $c = 1$, $a + b + c = 3$, and $a - b + c = -1$. Solving yields $a = 0, b = 2, c = 1$, so $g(x) = 2x + 1$, which is linear and hence one-one and onto on $\\mathbb{R} \\to \\mathbb{R}$."
+  }
+]

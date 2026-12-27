@@ -1,0 +1,158 @@
+[
+  {
+    "id": "bga-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A point $P$ lies at a distance of $4\\text{ cm}$ from the centre $O$ of a circle of radius $10\\text{ cm}$. What is the smallest distance from $P$ to the circumference of the circle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4\\text{ cm}$"
+      },
+      {
+        "id": "B",
+        "text": "$6\\text{ cm}$"
+      },
+      {
+        "id": "C",
+        "text": "$10\\text{ cm}$"
+      },
+      {
+        "id": "D",
+        "text": "$14\\text{ cm}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The smallest distance from any point $P$ to the circumference of a circle with centre $O$ and radius $r$ is $|PO - r|$. Here $PO = 4\\text{ cm}$ and $r = 10\\text{ cm}$, so $d_{\\min} = |4 - 10| = 6\\text{ cm}$."
+  },
+  {
+    "id": "bga-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a circle with diameter $AC$, chord $ED$ is parallel to $AC$, and $B$ is a point on the circle on the opposite side of $AC$ from $E$ such that $\\angle CBE = 50^\\circ$. What is $\\angle CED$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$40^\\circ$"
+      },
+      {
+        "id": "B",
+        "text": "$50^\\circ$"
+      },
+      {
+        "id": "C",
+        "text": "$65^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "$90^\\circ$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Since $\\angle CAE$ and $\\angle CBE$ lie in the same segment subtended by arc $CE$, $\\angle CAE = 50^\\circ$. Because $AC$ is a diameter, $\\angle AEC = 90^\\circ$. In $\\triangle AEC$, $\\angle ACE = 180^\\circ - 90^\\circ - 50^\\circ = 40^\\circ$. Since $ED \\parallel AC$, alternate interior angles give $\\angle CED = \\angle ACE = 40^\\circ$."
+  },
+  {
+    "id": "bga-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Tangents $BA$ and $BC$ are drawn to a circle with centre $O$ at points $A$ and $C$. Points $D$ and $E$ lie on opposite arcs of the circle so that $ADCE$ is a cyclic quadrilateral with $\\angle AEC = 110^\\circ$. What is $\\angle ABC$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$20^\\circ$"
+      },
+      {
+        "id": "B",
+        "text": "$35^\\circ$"
+      },
+      {
+        "id": "C",
+        "text": "$40^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "$70^\\circ$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In cyclic quadrilateral $ADCE$, opposite angles sum to $180^\\circ$, so $\\angle ADC = 180^\\circ - 110^\\circ = 70^\\circ$. By the central-angle theorem, $\\angle AOC = 2\\angle ADC = 140^\\circ$. Since $BA$ and $BC$ are tangents, $\\angle BAO = \\angle BCO = 90^\\circ$. In quadrilateral $ABCO$, $\\angle ABC = 360^\\circ - 90^\\circ - 90^\\circ - 140^\\circ = 40^\\circ$."
+  },
+  {
+    "id": "bga-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Chords $AB$ and $CD$ of a circle intersect outside the circle at $P$ when produced. If $AB = 6\\text{ cm}$, $PB = 2\\text{ cm}$, and $PD = 2.5\\text{ cm}$, what is the length of $CD$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3.9\\text{ cm}$"
+      },
+      {
+        "id": "B",
+        "text": "$4.8\\text{ cm}$"
+      },
+      {
+        "id": "C",
+        "text": "$6.4\\text{ cm}$"
+      },
+      {
+        "id": "D",
+        "text": "$8.9\\text{ cm}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "We have $PA = AB + PB = 6 + 2 = 8\\text{ cm}$. By the Power of a Point theorem, $(PA)(PB) = (PC)(PD)$, so $8 \\times 2 = PC \\times 2.5$, which gives $PC = \\frac{16}{2.5} = 6.4\\text{ cm}$. Thus $CD = PC - PD = 6.4 - 2.5 = 3.9\\text{ cm}$."
+  },
+  {
+    "id": "bga-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An acute isosceles triangle $ABC$ is inscribed in a circle. Tangents to the circle at $B$ and $C$ meet at $D$. If $\\angle ABC = \\angle ACB = 2\\angle D$, what is the measure of $\\angle A$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{180^\\circ}{7}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{360^\\circ}{7}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{540^\\circ}{7}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{720^\\circ}{7}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Let $\\angle D = \\theta$, so $\\angle ABC = \\angle ACB = 2\\theta$. By the Alternate Segment Theorem, the tangent at $B$ on the side of $A$ makes angle $2\\theta$ with $AB$, so $\\angle DBC = 180^\\circ - 2\\theta - 2\\theta = 180^\\circ - 4\\theta$. Similarly, $\\angle DCB = 180^\\circ - 4\\theta$. In $\\triangle BCD$, $(180^\\circ - 4\\theta) + (180^\\circ - 4\\theta) + \\theta = 180^\\circ \\implies 7\\theta = 180^\\circ \\implies \\theta = \\frac{180^\\circ}{7}$. Therefore, $\\angle A = 180^\\circ - 4\\theta = \\frac{3 \\times 180^\\circ}{7} = \\frac{540^\\circ}{7}$."
+  },
+  {
+    "id": "bga-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two circles of radii $1\\text{ cm}$ and $4\\text{ cm}$ touch each other externally. What is the length of their direct common tangent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3\\text{ cm}$"
+      },
+      {
+        "id": "B",
+        "text": "$4\\text{ cm}$"
+      },
+      {
+        "id": "C",
+        "text": "$5\\text{ cm}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sqrt{7}\\text{ cm}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Because the two circles touch externally, the distance between their centres is $d = r_1 + r_2 = 4 + 1 = 5\\text{ cm}$. The length of the direct common tangent is $\\sqrt{d^2 - (r_1 - r_2)^2} = \\sqrt{5^2 - (4 - 1)^2} = \\sqrt{25 - 9} = 4\\text{ cm}$."
+  }
+]

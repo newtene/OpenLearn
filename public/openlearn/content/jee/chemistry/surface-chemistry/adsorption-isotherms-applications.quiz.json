@@ -1,0 +1,158 @@
+[
+  {
+    "id": "iso-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the Freundlich adsorption isotherm equation $\\frac{x}{m} = k P^{1/n}$, which condition is satisfied by the constant $n$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$n > 1$"
+      },
+      {
+        "id": "B",
+        "text": "$0 < n < 1$"
+      },
+      {
+        "id": "C",
+        "text": "$n = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$n < 0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In the empirical Freundlich adsorption isotherm $\\frac{x}{m} = k P^{1/n}$, the constant $n$ satisfies $n > 1$, so the exponent $1/n$ lies between $0$ and $1$."
+  },
+  {
+    "id": "iso-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which pair of adsorbents is commonly used for removing moisture and controlling humidity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Animal charcoal and coconut charcoal"
+      },
+      {
+        "id": "B",
+        "text": "Silica gel and aluminium gel"
+      },
+      {
+        "id": "C",
+        "text": "Finely divided nickel and iron"
+      },
+      {
+        "id": "D",
+        "text": "Silver halides and pine oil"
+      }
+    ],
+    "answer": "B",
+    "solution": "Silica gel and aluminium gel are used as adsorbents for removing moisture and controlling humidity. (Anhydrous calcium chloride, by contrast, removes water vapour by absorption.)"
+  },
+  {
+    "id": "iso-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For the adsorption of a gas on a solid, a plot of $\\log(x/m)$ versus $\\log P$ gives a straight line making an angle of $45^\\circ$ with the $\\log P$ axis and having an intercept of $0.3$ on the $\\log(x/m)$ axis. What mass of gas is adsorbed by $50\\text{ g}$ of adsorbent at $2\\text{ atm}$? (Given $\\log_{10} 2 = 0.3$)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$50\\text{ g}$"
+      },
+      {
+        "id": "B",
+        "text": "$100\\text{ g}$"
+      },
+      {
+        "id": "C",
+        "text": "$200\\text{ g}$"
+      },
+      {
+        "id": "D",
+        "text": "$400\\text{ g}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "From $\\log(x/m) = \\frac{1}{n}\\log P + \\log k$, the slope is $\\frac{1}{n} = \\tan 45^\\circ = 1 \\implies n = 1$, and the intercept is $\\log k = 0.3 = \\log 2 \\implies k = 2$. Thus $\\frac{x}{m} = 2P$. At $P = 2\\text{ atm}$ and $m = 50\\text{ g}$, $x = 50 \\times (2 \\times 2) = 200\\text{ g}$."
+  },
+  {
+    "id": "iso-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following is NOT an assumption of the Langmuir adsorption isotherm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adsorption is limited to a monolayer."
+      },
+      {
+        "id": "B",
+        "text": "The solid surface is uniform."
+      },
+      {
+        "id": "C",
+        "text": "Adsorbate particles do not interact with each other on the surface."
+      },
+      {
+        "id": "D",
+        "text": "Adsorption forms multilayers at high pressure."
+      }
+    ],
+    "answer": "D",
+    "solution": "Langmuir derived his isotherm assuming (1) monolayer adsorption, (2) a uniform solid surface, and (3) no interaction between adsorbate particles on the surface. Multilayer formation occurs in physisorption at high pressure, not in the Langmuir model."
+  },
+  {
+    "id": "iso-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the Langmuir adsorption isotherm $\\frac{x}{m} = \\frac{aP}{1 + bP}$, what are the effective orders of adsorption with respect to pressure $P$ in the low-pressure ($bP \\ll 1$) and high-pressure ($bP \\gg 1$) limits, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Zero order at low pressure; first order at high pressure"
+      },
+      {
+        "id": "B",
+        "text": "First order at low pressure; zero order at high pressure"
+      },
+      {
+        "id": "C",
+        "text": "First order at both low and high pressure"
+      },
+      {
+        "id": "D",
+        "text": "Fractional order $1/n$ at both low and high pressure"
+      }
+    ],
+    "answer": "B",
+    "solution": "At low pressure, $1 + bP \\approx 1$, so $\\frac{x}{m} \\approx aP$ (first order in $P$). At high pressure, $1 + bP \\approx bP$, so $\\frac{x}{m} \\approx \\frac{aP}{bP} = \\frac{a}{b}$, which is independent of $P$ (zero order)."
+  },
+  {
+    "id": "iso-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the kinetic derivation of the Langmuir isotherm, the rate of adsorption is $r_a = K_a P(1 - \\theta)$ and the rate of desorption is $r_d = K_d \\theta$. If $K_{\\text{eq}} = K_a / K_d$, what is the fraction of surface occupied ($\\theta$) at equilibrium?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\theta = \\frac{K_{\\text{eq}} P}{1 - K_{\\text{eq}} P}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\theta = \\frac{1}{1 + K_{\\text{eq}} P}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\theta = \\frac{K_{\\text{eq}} P}{1 + K_{\\text{eq}} P}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\theta = \\frac{K_d P}{K_a + K_d P}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "At equilibrium, $r_a = r_d \\implies K_a P(1 - \\theta) = K_d \\theta \\implies K_a P = (K_d + K_a P)\\theta$. Dividing numerator and denominator by $K_d$ and substituting $K_{\\text{eq}} = K_a / K_d$ gives $\\theta = \\frac{K_{\\text{eq}} P}{1 + K_{\\text{eq}} P}$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "nfr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which type of neutrons have a large probability of being absorbed by ${}^{235}_{92}\\text{U}$ to trigger fission?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fast neutrons with kinetic energy $\\approx 2\\text{ MeV}$"
+      },
+      {
+        "id": "B",
+        "text": "Thermal neutrons with kinetic energy $\\approx 0.04\\text{ eV}$"
+      },
+      {
+        "id": "C",
+        "text": "Neutrons with kinetic energy $\\approx 5\\text{ MeV}$"
+      },
+      {
+        "id": "D",
+        "text": "Neutrons with kinetic energy $\\approx 200\\text{ MeV}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "A ${}^{235}_{92}\\text{U}$ nucleus has a large probability of absorbing slow-moving (thermal) neutrons whose kinetic energy is approximately $0.04\\text{ eV}$, forming ${}^{236}_{92}\\text{U}$ which then fissions."
+  },
+  {
+    "id": "nfr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is used as a moderator in the 'Apsara' reactor at BARC and in RAPP, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cadmium and graphite"
+      },
+      {
+        "id": "B",
+        "text": "Heavy water ($\\text{D}_2\\text{O}$) and ordinary water ($\\text{H}_2\\text{O}$)"
+      },
+      {
+        "id": "C",
+        "text": "Ordinary water ($\\text{H}_2\\text{O}$) and heavy water ($\\text{D}_2\\text{O}$)"
+      },
+      {
+        "id": "D",
+        "text": "Graphite and cadmium"
+      }
+    ],
+    "answer": "C",
+    "solution": "The 'Apsara' reactor at BARC uses ordinary water ($\\text{H}_2\\text{O}$) as its moderator, whereas RAPP uses heavy water ($\\text{D}_2\\text{O}$) as its moderator."
+  },
+  {
+    "id": "nfr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a single fission event of ${}^{235}_{92}\\text{U}$ releasing about $200\\text{ MeV}$ of energy, roughly how much energy is carried away by the emitted neutrons, and what happens to the total binding energy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\approx 5\\text{ MeV}$; total binding energy increases"
+      },
+      {
+        "id": "B",
+        "text": "$\\approx 5\\text{ MeV}$; total binding energy decreases"
+      },
+      {
+        "id": "C",
+        "text": "$\\approx 195\\text{ MeV}$; total binding energy increases"
+      },
+      {
+        "id": "D",
+        "text": "$\\approx 2\\text{ MeV}$; total binding energy stays constant"
+      }
+    ],
+    "answer": "A",
+    "solution": "In nuclear fission, medium-mass fragments have higher binding energy per nucleon than heavy nuclei, so the total binding energy increases and excess energy ($\\approx 200\\text{ MeV}$) is released. Most of this energy appears as kinetic energy of the two fragments, while the emitted neutrons take away about $5\\text{ MeV}$."
+  },
+  {
+    "id": "nfr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For steady generation of power in a nuclear reactor, what must the multiplication factor $K$ equal, and what material is used in control rods to regulate $K$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$K > 1$; graphite"
+      },
+      {
+        "id": "B",
+        "text": "$K = 1$; cadmium"
+      },
+      {
+        "id": "C",
+        "text": "$K = 1$; heavy water"
+      },
+      {
+        "id": "D",
+        "text": "$K < 1$; cadmium"
+      }
+    ],
+    "answer": "B",
+    "solution": "For steady power generation, the reactor must be critical ($K = 1$). The reaction rate is controlled using control rods made of neutron-absorbing material such as cadmium."
+  },
+  {
+    "id": "nfr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Using atomic masses $M_{\\text{U}}$, $M_{\\text{Ba}}$, $M_{\\text{Kr}}$, and neutron mass $m_n$, what is the correct $Q$-value expression for ${}^{235}_{92}\\text{U} + {}^{1}_{0}\\text{n} \\rightarrow {}^{141}_{56}\\text{Ba} + {}^{92}_{36}\\text{Kr} + 3\\,{}^{1}_{0}\\text{n}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\left[(M_{\\text{U}} + m_n) - (M_{\\text{Ba}} + M_{\\text{Kr}} + 3m_n) - 92m_e\\right]c^2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\left[(M_{\\text{Ba}} + M_{\\text{Kr}} + 3m_n) - (M_{\\text{U}} + m_n)\\right]c^2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\left[(M_{\\text{U}} + m_n) - (M_{\\text{Ba}} + M_{\\text{Kr}} + 3m_n)\\right]c^2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\left[M_{\\text{U}} - (M_{\\text{Ba}} + M_{\\text{Kr}} + 2m_n)\\right]c^2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Subtracting electron masses gives nuclear masses $(M_{\\text{U}} - 92m_e)$ on the reactant side and $(M_{\\text{Ba}} - 56m_e) + (M_{\\text{Kr}} - 36m_e)$ on the product side. Since $56 + 36 = 92$, the electron masses cancel out, leaving $Q = \\left[(M_{\\text{U}} + m_n) - (M_{\\text{Ba}} + M_{\\text{Kr}} + 3m_n)\\right]c^2$."
+  },
+  {
+    "id": "nfr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A nuclear reactor operates at a steady power of $1.6\\text{ MW}$, releasing $200\\text{ MeV}$ per fission event. If a brief disturbance raises the multiplication factor to $K = 1.2$ when a particular generation has $500$ fissions, how many fissions occur per second during steady operation, and how many fissions occur two generations after the $500$-fission generation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5 \\times 10^{16}\\text{ s}^{-1}$ and $720$ fissions"
+      },
+      {
+        "id": "B",
+        "text": "$5 \\times 10^{16}\\text{ s}^{-1}$ and $600$ fissions"
+      },
+      {
+        "id": "C",
+        "text": "$3.2 \\times 10^{16}\\text{ s}^{-1}$ and $720$ fissions"
+      },
+      {
+        "id": "D",
+        "text": "$5 \\times 10^{17}\\text{ s}^{-1}$ and $1200$ fissions"
+      }
+    ],
+    "answer": "A",
+    "solution": "Each fission releases $200\\text{ MeV} = 200 \\times 10^6 \\times 1.6 \\times 10^{-19}\\text{ J} = 3.2 \\times 10^{-11}\\text{ J}$. At $P = 1.6 \\times 10^6\\text{ J/s}$, the fission rate is $\\frac{1.6 \\times 10^6}{3.2 \\times 10^{-11}} = 5 \\times 10^{16}\\text{ s}^{-1}$. Two generations later at $K = 1.2$, the number of fissions is $500 \\times (1.2)^2 = 500 \\times 1.44 = 720$."
+  }
+]

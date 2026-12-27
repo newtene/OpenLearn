@@ -1,0 +1,158 @@
+[
+  {
+    "id": "mtd-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the initial rate method, if doubling the initial concentration of reactant $A$ (while keeping all other concentrations constant) quadruples the initial rate, what is the order of reaction with respect to $A$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$2$"
+      },
+      {
+        "id": "D",
+        "text": "$4$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using $\\frac{r_{02}}{r_{01}} = \\left(\\frac{[C_0]_2}{[C_0]_1}\\right)^a$, we get $4 = (2)^a$, so $a = 2$."
+  },
+  {
+    "id": "mtd-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement best describes Ostwald's isolation method?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Measuring the half-life of a reaction at two different temperatures"
+      },
+      {
+        "id": "B",
+        "text": "Taking all reactants in large excess except one so the rate depends only on the isolated reactant"
+      },
+      {
+        "id": "C",
+        "text": "Plotting $1/[C]_t$ against time to check for linearity"
+      },
+      {
+        "id": "D",
+        "text": "Equating the order of reaction to the stoichiometric coefficients of the balanced equation"
+      }
+    ],
+    "answer": "B",
+    "solution": "In Ostwald's isolation method, all reactants except one are taken in large excess so their concentrations remain effectively constant, reducing the rate law to $\\text{Rate} = k_0[A]^a$."
+  },
+  {
+    "id": "mtd-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A gas decomposes on the surface of a solid catalyst. Its pressure is $4 \\times 10^3\\text{ Pa}$ at $t = 0\\text{ s}$, $3.5 \\times 10^3\\text{ Pa}$ at $t = 100\\text{ s}$, and $3 \\times 10^3\\text{ Pa}$ at $t = 200\\text{ s}$. What are the order and rate constant of this reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Zero order, $k = 5\\text{ Pa/s}$"
+      },
+      {
+        "id": "B",
+        "text": "First order, $k = 5\\text{ s}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "Zero order, $k = 500\\text{ Pa/s}$"
+      },
+      {
+        "id": "D",
+        "text": "Second order, $k = 5\\text{ Pa}^{-1}\\text{ s}^{-1}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using the zero-order relation $k = \\frac{P_0 - P_t}{t}$, at $t = 100\\text{ s}$ we get $k = \\frac{4000 - 3500}{100} = 5\\text{ Pa/s}$, and at $t = 200\\text{ s}$ we get $k = \\frac{4000 - 3000}{200} = 5\\text{ Pa/s}$. Since $k$ is constant, it is zero order with $k = 5\\text{ Pa/s}$."
+  },
+  {
+    "id": "mtd-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For a reaction $A + B \\rightarrow \\text{Products}$, doubling $[A]_0$ at constant $[B]_0$ increases the initial rate by $4$ times, while doubling $[B]_0$ at constant $[A]_0$ leaves the initial rate unchanged. What is the overall order of the reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$3$"
+      },
+      {
+        "id": "D",
+        "text": "$4$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Doubling $[A]_0$ quadruples the rate ($4 = 2^a \\implies a = 2$). Doubling $[B]_0$ leaves the rate unchanged ($1 = 2^b \\implies b = 0$). Overall order $= 2 + 0 = 2$."
+  },
+  {
+    "id": "mtd-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For a certain reaction, the half-life is $60\\text{ s}$ when the initial concentration is $0.20\\text{ M}$ and $120\\text{ s}$ when the initial concentration is $0.40\\text{ M}$. What is the order of the reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$2$"
+      },
+      {
+        "id": "D",
+        "text": "$3$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $\\frac{(t_{1/2})_1}{(t_{1/2})_2} = \\left(\\frac{[C_0]_2}{[C_0]_1}\\right)^{n-1}$, we get $\\frac{60}{120} = \\left(\\frac{0.40}{0.20}\\right)^{n-1}$, so $\\frac{1}{2} = 2^{n-1} \\implies n - 1 = -1 \\implies n = 0$."
+  },
+  {
+    "id": "mtd-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The decomposition of $\\text{N}_2\\text{O}_5$ in $\\text{CCl}_4$ at $318\\text{ K}$ follows first-order kinetics with $k = 6.31 \\times 10^{-4}\\text{ min}^{-1}$. Which statement about this reaction is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its half-life depends on the initial concentration of $\\text{N}_2\\text{O}_5$ and equals $1.094 \\times 10^3\\text{ min}$ only at $2.08\\text{ M}$"
+      },
+      {
+        "id": "B",
+        "text": "Its half-life is independent of initial concentration and equals approximately $1.094 \\times 10^3\\text{ min}$"
+      },
+      {
+        "id": "C",
+        "text": "A plot of $[\\text{N}_2\\text{O}_5]$ versus $t$ is a straight line with slope $-6.31 \\times 10^{-4}\\text{ min}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "Doubling the initial concentration of $\\text{N}_2\\text{O}_5$ will halve the rate constant $k$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For a first-order reaction, $t_{1/2} = \\frac{0.693}{k} \\approx \\frac{0.693}{6.31 \\times 10^{-4}} \\approx 1.094 \\times 10^3\\text{ min}$, which is independent of initial concentration. The linear plot is $\\ln[\\text{N}_2\\text{O}_5]$ vs. $t$, and $k$ does not depend on concentration."
+  }
+]

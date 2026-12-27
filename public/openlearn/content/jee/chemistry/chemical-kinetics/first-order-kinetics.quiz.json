@@ -1,0 +1,158 @@
+[
+  {
+    "id": "fst-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the units of the rate constant $k$ for a first order reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{mol L}^{-1}\\text{ s}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{s}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{L mol}^{-1}\\text{ s}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{mol}^{-2}\\text{ L}^{2}\\text{ s}^{-1}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For a first order reaction, $\\text{Rate} = k[A]$, so $k = \\frac{\\text{mol L}^{-1}\\text{ s}^{-1}}{\\text{mol L}^{-1}} = \\text{s}^{-1}$ (or $\\text{time}^{-1}$)."
+  },
+  {
+    "id": "fst-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following processes is an example of a first order reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Photochemical reaction $\\text{H}_2(g) + \\text{Cl}_2(g) \\rightarrow 2\\text{HCl}(g)$"
+      },
+      {
+        "id": "B",
+        "text": "Decomposition of $\\text{NH}_3(g)$ on a platinum surface at high pressure"
+      },
+      {
+        "id": "C",
+        "text": "Radioactive decay"
+      },
+      {
+        "id": "D",
+        "text": "Adsorption of gases on a metal surface at high pressure"
+      }
+    ],
+    "answer": "C",
+    "solution": "All radioactive decay processes follow first order kinetics. The other three options are examples of zero order reactions."
+  },
+  {
+    "id": "fst-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For a first order reaction $A \\rightarrow B$, what is the shape of the plot of $t_{1/2}$ versus $[A]$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A straight line passing through the origin with positive slope"
+      },
+      {
+        "id": "B",
+        "text": "A straight line with negative slope"
+      },
+      {
+        "id": "C",
+        "text": "A horizontal straight line parallel to the $[A]$ axis"
+      },
+      {
+        "id": "D",
+        "text": "A rectangular hyperbola"
+      }
+    ],
+    "answer": "C",
+    "solution": "For a first order reaction, $t_{1/2} = \\frac{\\ln 2}{k} = \\frac{0.693}{k}$, which is independent of $[A]$. Therefore, plotting $t_{1/2}$ against $[A]$ gives a horizontal straight line parallel to the concentration axis."
+  },
+  {
+    "id": "fst-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A first order reaction is $90\\%$ complete after $40\\text{ min}$. What is its half-life?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$12.03\\text{ min}$"
+      },
+      {
+        "id": "B",
+        "text": "$20.00\\text{ min}$"
+      },
+      {
+        "id": "C",
+        "text": "$4.00\\text{ min}$"
+      },
+      {
+        "id": "D",
+        "text": "$24.06\\text{ min}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $k = \\frac{2.303}{t}\\log\\left(\\frac{a}{a - x}\\right) = \\frac{2.303}{40}\\log\\left(\\frac{100}{10}\\right) = 5.757 \\times 10^{-2}\\text{ min}^{-1}$. Then $t_{1/2} = \\frac{0.693}{5.757 \\times 10^{-2}} = 12.03\\text{ min}$."
+  },
+  {
+    "id": "fst-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $90\\%$ of a first order reaction is completed in $10\\text{ hours}$, how long will it take for $99.9\\%$ of the reaction to complete?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$20\\text{ hours}$"
+      },
+      {
+        "id": "B",
+        "text": "$30\\text{ hours}$"
+      },
+      {
+        "id": "C",
+        "text": "$40\\text{ hours}$"
+      },
+      {
+        "id": "D",
+        "text": "$100\\text{ hours}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "From $90\\%$ completion in $10\\text{ hours}$, $k = \\frac{2.303}{10}\\log\\left(\\frac{100}{10}\\right) = 2.303 \\times 10^{-1}\\text{ hour}^{-1}$. For $99.9\\%$ completion, $t = \\frac{2.303}{k}\\log\\left(\\frac{100}{0.1}\\right) = \\frac{2.303}{2.303 \\times 10^{-1}} \\times 3 = 30\\text{ hours}$."
+  },
+  {
+    "id": "fst-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For a first order reaction, what is the ratio $\\frac{t_{87.5\\%}}{t_{75\\%}}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.5$"
+      },
+      {
+        "id": "B",
+        "text": "$2.0$"
+      },
+      {
+        "id": "C",
+        "text": "$3.0$"
+      },
+      {
+        "id": "D",
+        "text": "$4.0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Since $t_{87.5\\%} = 3\\,t_{1/2}$ and $t_{75\\%} = 2\\,t_{1/2}$, the ratio is $\\frac{3\\,t_{1/2}}{2\\,t_{1/2}} = 1.5$."
+  }
+]

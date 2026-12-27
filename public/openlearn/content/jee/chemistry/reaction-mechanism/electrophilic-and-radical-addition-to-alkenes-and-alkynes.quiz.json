@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ead-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why do alkenes, alkynes, and alkadienes primarily undergo electrophilic addition reactions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are electron-deficient due to $sp^2$ hybridization and attract nucleophiles first."
+      },
+      {
+        "id": "B",
+        "text": "They are electron-rich due to loosely bound $\\pi$-electrons and act as nucleophiles toward $\\text{E}^+$."
+      },
+      {
+        "id": "C",
+        "text": "They contain weak $\\sigma$-bonds that break more easily than $\\pi$-bonds."
+      },
+      {
+        "id": "D",
+        "text": "They always form free-radical intermediates in the absence of peroxides."
+      }
+    ],
+    "answer": "B",
+    "solution": "Alkenes, alkynes, and alkadienes are electron-rich species because of their loosely bound $\\pi$-electrons, so they act as nucleophiles and initiate reaction by attacking an electrophile $\\text{E}^+$."
+  },
+  {
+    "id": "ead-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which reagent and condition converts propene ($\\text{CH}_3-\\text{CH}=\\text{CH}_2$) into 1-bromopropane as the major product?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{HBr}$ in the dark without peroxides"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{HCl}$ in the presence of $\\text{H}_2\\text{O}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{HBr}$ in the presence of $\\text{H}_2\\text{O}_2$ or benzoyl peroxide"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Br}_2$ in $\\text{CCl}_4$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Anti-Markovnikov addition of $\\text{HBr}$ is achieved in the presence of peroxides ($\\text{H}_2\\text{O}_2$ or benzoyl peroxide) via a free-radical mechanism through a $2^\\circ$ radical intermediate ($\\text{CH}_3-\\dot{\\text{C}}\\text{H}-\\text{CH}_2\\text{Br}$)."
+  },
+  {
+    "id": "ead-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which stereoisomeric outcome is observed when *cis*-2-butene and *trans*-2-butene are separately treated with $\\text{Br}_2 / \\text{CCl}_4$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "*cis*-2-Butene gives *meso*-2,3-dibromobutane; *trans*-2-butene gives racemic $(\\pm)$-2,3-dibromobutane."
+      },
+      {
+        "id": "B",
+        "text": "*cis*-2-Butene gives racemic $(\\pm)$-2,3-dibromobutane; *trans*-2-butene gives *meso*-2,3-dibromobutane."
+      },
+      {
+        "id": "C",
+        "text": "Both alkenes give exclusively *meso*-2,3-dibromobutane."
+      },
+      {
+        "id": "D",
+        "text": "Both alkenes give exclusively racemic $(\\pm)$-2,3-dibromobutane."
+      }
+    ],
+    "answer": "B",
+    "solution": "Halogenation with $\\text{Br}_2 / \\text{CCl}_4$ proceeds by stereospecific anti addition via a cyclic bromonium ion: *cis*-2-butene yields racemic $(\\pm)$-2,3-dibromobutane, whereas *trans*-2-butene yields *meso*-2,3-dibromobutane."
+  },
+  {
+    "id": "ead-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement correctly describes the addition of $\\text{HOX}$ (or $\\text{X}_2 + \\text{H}_2\\text{O}$) to an unsymmetrical alkene?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It proceeds via an open carbocation with possible rearrangement and syn addition."
+      },
+      {
+        "id": "B",
+        "text": "It proceeds via a cyclic halonium ion with anti addition, Markovnikov orientation, and no rearrangement."
+      },
+      {
+        "id": "C",
+        "text": "It proceeds via a free-radical intermediate giving anti-Markovnikov orientation."
+      },
+      {
+        "id": "D",
+        "text": "It proceeds via a cyclic halonium ion with syn addition and anti-Markovnikov orientation."
+      }
+    ],
+    "answer": "B",
+    "solution": "In $\\text{HOX}$ addition, $\\text{X}^+$ is the electrophile forming a cyclic bridged halonium ion. The reaction shows anti addition, Markovnikov regioselectivity, and no carbocation rearrangement."
+  },
+  {
+    "id": "ead-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the correct decreasing order of reactivity of the following alkenes toward electrophilic addition?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{R}_2\\text{C}=\\text{CR}_2 > \\text{R}_2\\text{C}=\\text{CH}_2 > \\text{trans}-\\text{RCH}=\\text{CHR} > \\text{cis}-\\text{RCH}=\\text{CHR} > \\text{CH}_2=\\text{CH}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CH}_2=\\text{CH}_2 > \\text{RCH}=\\text{CH}_2 > \\text{cis}-\\text{RCH}=\\text{CHR} > \\text{R}_2\\text{C}=\\text{CR}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{R}_2\\text{C}=\\text{CR}_2 > \\text{R}_2\\text{C}=\\text{CH}_2 > \\text{cis}-\\text{RCH}=\\text{CHR} > \\text{trans}-\\text{RCH}=\\text{CHR} > \\text{CH}_2=\\text{CH}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{R}_2\\text{C}=\\text{CH}_2 > \\text{R}_2\\text{C}=\\text{CR}_2 > \\text{cis}-\\text{RCH}=\\text{CHR} > \\text{trans}-\\text{RCH}=\\text{CHR} > \\text{CH}_2=\\text{CH}_2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Electron-releasing alkyl groups ($+I$) increase alkene nucleophilicity and stabilize the carbocation intermediate. The reactivity order is tetra-substituted ($\\text{R}_2\\text{C}=\\text{CR}_2$) $>$ tri-substituted $>$ *gem*-disubstituted ($\\text{R}_2\\text{C}=\\text{CH}_2$) $>$ *cis*-disubstituted $>$ *trans*-disubstituted $>$ mono-substituted $>$ ethene ($\\text{CH}_2=\\text{CH}_2$)."
+  },
+  {
+    "id": "ead-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When propyne ($\\text{CH}_3-\\text{C}\\equiv\\text{CH}$) reacts with two equivalents of $\\text{HBr}$ in the dark, what are the intermediate and major final product?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Allyl carbocation intermediate; 1,2-dibromopropane (vicinal dihalide) major"
+      },
+      {
+        "id": "B",
+        "text": "Vinyl carbocation intermediate; 2,2-dibromopropane (*gem*-dihalide) major"
+      },
+      {
+        "id": "C",
+        "text": "Cyclic bromonium ion intermediate; *trans*-1,2-dibromopropene major"
+      },
+      {
+        "id": "D",
+        "text": "$2^\\circ$ free-radical intermediate; 1,1-dibromopropane major"
+      }
+    ],
+    "answer": "B",
+    "solution": "Addition of $\\text{HBr}$ to a terminal alkyne proceeds through a vinyl carbocation to give a vinyl halide, and a second Markovnikov addition yields the *gem*-dihalide (2,2-dibromopropane) as the major product and the vicinal dihalide as the minor product."
+  }
+]

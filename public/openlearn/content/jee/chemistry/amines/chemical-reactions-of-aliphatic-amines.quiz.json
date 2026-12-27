@@ -1,0 +1,158 @@
+[
+  {
+    "id": "rxn-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When a primary aliphatic amine ($\\text{RNH}_2$) is heated with chloroform ($\\text{CHCl}_3$) and alcoholic $\\text{KOH}$, the foul-smelling compound formed is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alkyl isocyanide ($\\text{R-N=C}$)"
+      },
+      {
+        "id": "B",
+        "text": "Alkyl isothiocyanate ($\\text{R-N=C=S}$)"
+      },
+      {
+        "id": "C",
+        "text": "Dialkylnitrosoamine ($\\text{R}_2\\text{N-NO}$)"
+      },
+      {
+        "id": "D",
+        "text": "$N$-alkyl acetamide ($\\text{RNHCOCH}_3$)"
+      }
+    ],
+    "answer": "A",
+    "solution": "In the carbylamine reaction (isocyanide test), a primary amine reacts with $\\text{CHCl}_3$ and $3\\,\\text{KOH}$ upon heating to form a foul-smelling alkyl isocyanide ($\\text{R-N=C}$), $3\\,\\text{KCl}$, and $3\\,\\text{H}_2\\text{O}$."
+  },
+  {
+    "id": "rxn-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which class(es) of aliphatic amines react with active metals like sodium ($\\text{Na}$) to liberate $\\text{H}_2$ gas?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only $1^\\circ$ amines"
+      },
+      {
+        "id": "B",
+        "text": "$1^\\circ$ and $2^\\circ$ amines only"
+      },
+      {
+        "id": "C",
+        "text": "Only $3^\\circ$ amines"
+      },
+      {
+        "id": "D",
+        "text": "$1^\\circ$, $2^\\circ$, and $3^\\circ$ amines"
+      }
+    ],
+    "answer": "B",
+    "solution": "Amines are very weak acids, and only $1^\\circ$ and $2^\\circ$ amines possess $\\text{N-H}$ bonds that react with active metals like $\\text{Na}$ to form sodamides and release $\\frac{1}{2}\\,\\text{H}_2$. Tertiary amines lack $\\text{N-H}$ bonds."
+  },
+  {
+    "id": "rxn-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the Schotten-Baumann reaction, benzoyl chloride ($\\text{C}_6\\text{H}_5\\text{COCl}$) reacts with a primary aliphatic amine ($\\text{RNH}_2$) in the presence of $\\text{NaOH}$ to yield:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$N$-alkyl acetamide"
+      },
+      {
+        "id": "B",
+        "text": "$N$-alkyl benzamide"
+      },
+      {
+        "id": "C",
+        "text": "Schiff's base"
+      },
+      {
+        "id": "D",
+        "text": "Alkyl chloride"
+      }
+    ],
+    "answer": "B",
+    "solution": "Benzoylation of a primary amine with $\\text{C}_6\\text{H}_5\\text{COCl}$ in the presence of $\\text{NaOH}$ (the Schotten-Baumann reaction) gives an $N$-alkyl benzamide ($\\text{C}_6\\text{H}_5\\text{CONHR}$) and $\\text{HCl}$."
+  },
+  {
+    "id": "rxn-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is observed when a primary aliphatic amine reacts with Tilden reagent ($\\text{NOCl}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Formation of $\\text{RCl}$, $\\text{N}_2$, and $\\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "B",
+        "text": "Formation of $\\text{ROH}$, $\\text{N}_2$, and $\\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "C",
+        "text": "Formation of a yellow oily nitrosoamine"
+      },
+      {
+        "id": "D",
+        "text": "Formation of a Schiff's base"
+      }
+    ],
+    "answer": "A",
+    "solution": "Tilden reagent is nitrosyl chloride ($\\text{NOCl}$). A primary aliphatic amine reacts with $\\text{NOCl}$ according to $\\text{R-NH}_2 + \\text{NOCl} \\rightarrow \\text{RCl} + \\text{N}_2 + \\text{H}_2\\text{O}$."
+  },
+  {
+    "id": "rxn-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In Hofmann's mustard oil test, how does a secondary amine ($\\text{R}_2\\text{NH}$) behave when treated sequentially with $\\text{CS}_2$ and $\\text{HgCl}_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It does not react with $\\text{CS}_2$ at all."
+      },
+      {
+        "id": "B",
+        "text": "It forms $\\text{R}_2\\text{N-C(=S)-SH}$ with $\\text{CS}_2$, which then gives no reaction with $\\text{HgCl}_2$."
+      },
+      {
+        "id": "C",
+        "text": "It forms an alkyl isothiocyanate with a mustard oil smell and $\\text{HgS}$."
+      },
+      {
+        "id": "D",
+        "text": "It forms a water-soluble ammonium salt with $\\text{HgCl}_2$."
+      }
+    ],
+    "answer": "B",
+    "solution": "A $2^\\circ$ amine reacts with $\\text{CS}_2$ to form dialkyl dithiocarbamic acid ($\\text{R}_2\\text{N-C(=S)-SH}$), but unlike the $1^\\circ$ amine intermediate, it shows no reaction with $\\text{HgCl}_2$ and does not produce a mustard oil smell."
+  },
+  {
+    "id": "rxn-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Three separate test tubes contain $1^\\circ$, $2^\\circ$, and $3^\\circ$ aliphatic amines. On treating each with nitrous acid ($\\text{HNO}_2$), the observations in the three tubes are, respectively:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Yellow oily layer; $\\text{N}_2$ bubbles; no reaction"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{N}_2$ bubbles; yellow oily layer; water-soluble trialkyl ammonium nitrite"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{N}_2$ bubbles; water-soluble salt; yellow oily layer"
+      },
+      {
+        "id": "D",
+        "text": "Water-soluble salt; $\\text{N}_2$ bubbles; yellow oily layer"
+      }
+    ],
+    "answer": "B",
+    "solution": "With $\\text{HNO}_2$: $1^\\circ$ amines give $\\text{ROH} + \\text{N}_2$ (bubbles) $+ \\text{H}_2\\text{O}$; $2^\\circ$ amines give a carcinogenic yellow oily layer of dialkylnitrosoamine ($\\text{R}_2\\text{N-NO}$); and $3^\\circ$ amines form a water-soluble trialkyl ammonium nitrite salt ($\\text{R}_3\\text{NH}^+\\text{NO}_2^-$)."
+  }
+]

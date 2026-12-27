@@ -1,0 +1,158 @@
+[
+  {
+    "id": "rxn-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which reagent is used to distinguish D-glucose (an aldose) from D-fructose (a ketose)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tollen's reagent"
+      },
+      {
+        "id": "B",
+        "text": "Fehling's solution"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Br}_2 + \\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "D",
+        "text": "Excess $\\text{C}_6\\text{H}_5\\text{NHNH}_2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Bromine water ($\\text{Br}_2 + \\text{H}_2\\text{O}$) is a mild, neutral oxidising agent that oxidises only the aldehydic group of D-glucose to gluconic acid, while giving no reaction with D-fructose. Both glucose and fructose give positive Tollen's, Fehling's, and osazone tests."
+  },
+  {
+    "id": "rxn-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Prolonged heating of D-glucose with $\\text{Red P} + \\text{HI}$ gives $n$-hexane. What does this reaction prove about the structure of glucose?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Presence of five $-\\text{OH}$ groups"
+      },
+      {
+        "id": "B",
+        "text": "All six carbon atoms are linked in a straight (linear) chain"
+      },
+      {
+        "id": "C",
+        "text": "Presence of a cyclic pyranose ring"
+      },
+      {
+        "id": "D",
+        "text": "Presence of one primary alcohol group"
+      }
+    ],
+    "answer": "B",
+    "solution": "Reduction with $\\text{Red P} + \\text{HI}$ converts glucose into $n$-hexane, proving that all six carbon atoms are arranged linearly without branching."
+  },
+  {
+    "id": "rxn-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the formation of gluco osazone from $1\\text{ mol}$ of D-glucose using $3\\text{ mol}$ of phenylhydrazine ($\\text{C}_6\\text{H}_5\\text{NHNH}_2$), what are the roles of the three phenylhydrazine molecules?",
+    "options": [
+      {
+        "id": "A",
+        "text": "All $3\\text{ mol}$ undergo nucleophilic addition–elimination"
+      },
+      {
+        "id": "B",
+        "text": "$1\\text{ mol}$ undergoes addition–elimination and $2\\text{ mol}$ undergo redox"
+      },
+      {
+        "id": "C",
+        "text": "$2\\text{ mol}$ undergo nucleophilic addition–elimination and $1\\text{ mol}$ undergoes redox"
+      },
+      {
+        "id": "D",
+        "text": "All $3\\text{ mol}$ undergo redox reactions"
+      }
+    ],
+    "answer": "C",
+    "solution": "Out of the $3\\text{ mol}$ of $\\text{C}_6\\text{H}_5\\text{NHNH}_2$ consumed, $2\\text{ mol}$ react via nucleophilic addition–elimination to form the two hydrazone linkages, while $1\\text{ mol}$ undergoes a redox reaction (oxidising $\\text{C}_2$ and releasing $\\text{PhNH}_2$ and $\\text{NH}_3$)."
+  },
+  {
+    "id": "rxn-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why does D-fructose give a positive silver mirror test with Tollen's reagent and a red precipitate with Fehling's and Benedict's solutions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ketones are directly oxidised by $\\text{Cu}^{2+}$ and $\\text{Ag}^+$"
+      },
+      {
+        "id": "B",
+        "text": "Fructose undergoes enediol rearrangement (tautomerisation) in basic medium to form D-glucose and D-mannose"
+      },
+      {
+        "id": "C",
+        "text": "Fructose forms an acetal with $\\text{NH}_4\\text{OH}$"
+      },
+      {
+        "id": "D",
+        "text": "Fructose is a stronger reducing agent than glucose in acidic medium"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the basic medium of Tollen's, Fehling's, and Benedict's reagents, D-fructose remains in dynamic equilibrium with the $\\text{C}_2$-epimeric aldoses D-glucose and D-mannose via an enediol intermediate, which then reduce the reagents."
+  },
+  {
+    "id": "rxn-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When $\\beta$-D-glucose is exhaustively methylated with $\\text{NaH}/\\text{CH}_3\\text{Br}$ to form a pentamethyl derivative and then hydrolysed with $\\text{H}_3\\text{O}^+$, which functional groups are regenerated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "All five $-\\text{OH}$ groups and the $-\\text{CHO}$ group"
+      },
+      {
+        "id": "B",
+        "text": "Only the $\\text{C}_1$ $-\\text{CHO}$ group and the $\\text{C}_5$ $-\\text{OH}$ group"
+      },
+      {
+        "id": "C",
+        "text": "Only the $\\text{C}_1$ $-\\text{CHO}$ group and the $\\text{C}_4$ $-\\text{OH}$ group"
+      },
+      {
+        "id": "D",
+        "text": "Only the $\\text{C}_6$ $-\\text{CH}_2\\text{OH}$ group"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the pentamethyl derivative, $\\text{C}_2, \\text{C}_3, \\text{C}_4,$ and $\\text{C}_6$ carry acid-stable methyl ether ($-\\text{OCH}_3$) groups, while $\\text{C}_1$ is an acid-labile methyl acetal. Hydrolysis with $\\text{H}_3\\text{O}^+$ cleaves the acetal, regenerating the $\\text{C}_1$ aldehyde and the $\\text{C}_5$ $-\\text{OH}$ group, proving that $\\text{C}_5$ $-\\text{OH}$ forms the hemiacetal ring."
+  },
+  {
+    "id": "rxn-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What are the products obtained when $1\\text{ mol}$ of D-glucose is reduced with $\\text{H}_2/\\text{Ni}$ and the resulting product is treated with excess acetic anhydride ($\\text{Ac}_2\\text{O}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gluconic acid followed by penta-O-acetylgluconic acid"
+      },
+      {
+        "id": "B",
+        "text": "Sorbitol followed by penta-O-acetylsorbitol"
+      },
+      {
+        "id": "C",
+        "text": "Sorbitol (glucitol) followed by hexa-O-acetylsorbitol"
+      },
+      {
+        "id": "D",
+        "text": "A mixture of sorbitol and mannitol followed by their hexa-acetates"
+      }
+    ],
+    "answer": "C",
+    "solution": "Reduction of D-glucose with $\\text{H}_2/\\text{Ni}$ converts the $\\text{C}_1$ $-\\text{CHO}$ group into $-\\text{CH}_2\\text{OH}$, yielding a single alcohol, sorbitol (glucitol), with $6$ $-\\text{OH}$ groups. Reaction with excess $\\text{Ac}_2\\text{O}$ acetylates all six $-\\text{OH}$ groups to form hexa-O-acetylsorbitol."
+  }
+]

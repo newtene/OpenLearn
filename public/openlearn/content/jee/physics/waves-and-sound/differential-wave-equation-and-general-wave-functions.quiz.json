@@ -1,0 +1,158 @@
+[
+  {
+    "id": "dwe-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the 1D differential wave equation $\\frac{\\partial^2 y}{\\partial t^2} = k \\frac{\\partial^2 y}{\\partial x^2}$, what does the constant $k$ equal?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The wave speed $v$"
+      },
+      {
+        "id": "B",
+        "text": "The square of the wave speed $v^2$"
+      },
+      {
+        "id": "C",
+        "text": "The reciprocal of the wave speed $\\frac{1}{v}$"
+      },
+      {
+        "id": "D",
+        "text": "The reciprocal of the squared wave speed $\\frac{1}{v^2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The 1D differential wave equation is $\\frac{\\partial^2 y}{\\partial t^2} = v^2 \\frac{\\partial^2 y}{\\partial x^2}$, so the constant $k$ equals the square of the wave speed, $v^2$."
+  },
+  {
+    "id": "dwe-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A wave function is given by $y(x, t) = f(ax + bt)$ where $a > 0$ and $b > 0$. In which direction does the wave travel, and at what speed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Positive $x$-direction with speed $\\frac{b}{a}$"
+      },
+      {
+        "id": "B",
+        "text": "Negative $x$-direction with speed $\\frac{b}{a}$"
+      },
+      {
+        "id": "C",
+        "text": "Positive $x$-direction with speed $\\frac{a}{b}$"
+      },
+      {
+        "id": "D",
+        "text": "Negative $x$-direction with speed $\\frac{a}{b}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $y(x, t) = f(ax + bt)$, the $+$ sign between $ax$ and $bt$ indicates propagation along the negative $x$-direction, and the wave speed is $v = \\frac{\\text{coefficient of } t}{\\text{coefficient of } x} = \\frac{b}{a}$."
+  },
+  {
+    "id": "dwe-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following functions represents a valid travelling wave?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$y(x, t) = (x - vt)^2$"
+      },
+      {
+        "id": "B",
+        "text": "$y(x, t) = \\ln(x + vt)$"
+      },
+      {
+        "id": "C",
+        "text": "$y(x, t) = \\frac{1}{x + vt}$"
+      },
+      {
+        "id": "D",
+        "text": "$y(x, t) = e^{-(x - vt)^2}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "All four functions have the form $f(ax \\pm bt)$, but a valid wave must remain finite everywhere at all times. Options A, B, and C diverge or become undefined for certain values of $x$ and $t$, whereas $0 < e^{-(x - vt)^2} \\le 1$ is always finite."
+  },
+  {
+    "id": "dwe-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For a longitudinal sound wave propagating through a gas, which physical quantity can $y(x, t)$ represent in the wave equation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only particle displacement from the mean position"
+      },
+      {
+        "id": "B",
+        "text": "Only electric and magnetic fields"
+      },
+      {
+        "id": "C",
+        "text": "Particle displacement, pressure difference ($dP$), or density difference ($d\\rho$)"
+      },
+      {
+        "id": "D",
+        "text": "Only the steady equilibrium pressure $P_0$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In a sound wave in a gas, the oscillating quantity $y(x, t)$ can represent the displacement of particles from their mean position, the pressure difference ($dP$), or the density difference ($d\\rho$)."
+  },
+  {
+    "id": "dwe-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A moving pulse is given by $y(x, t) = \\frac{1.2}{(3x - 9t)^2 + 4}$, where $x$ and $y$ are in metres and $t$ is in seconds. What is its maximum displacement and how far does it travel in $3\\text{ s}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.30\\text{ m}$ and $9\\text{ m}$ in the positive $x$-direction"
+      },
+      {
+        "id": "B",
+        "text": "$0.30\\text{ m}$ and $1\\text{ m}$ in the negative $x$-direction"
+      },
+      {
+        "id": "C",
+        "text": "$1.20\\text{ m}$ and $9\\text{ m}$ in the positive $x$-direction"
+      },
+      {
+        "id": "D",
+        "text": "$0.30\\text{ m}$ and $9\\text{ m}$ in the negative $x$-direction"
+      }
+    ],
+    "answer": "A",
+    "solution": "Maximum displacement occurs when $3x - 9t = 0$, giving $y_{\\max} = \\frac{1.2}{4} = 0.30\\text{ m}$. The wave speed is $v = \\frac{b}{a} = \\frac{9}{3} = 3\\text{ m/s}$, and the minus sign indicates the positive $x$-direction. In $3\\text{ s}$, it travels $3\\text{ m/s} \\times 3\\text{ s} = 9\\text{ m}$."
+  },
+  {
+    "id": "dwe-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A pulse described by $y(x, t) = \\frac{0.8}{(4x + 5t)^2 + 5}$ (with $x, y$ in $\\text{m}$ and $t$ in $\\text{s}$) has its peak at $x = 0$ when $t = 0$. At what position $x$ is the peak located at $t = 2\\text{ s}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x = +2.5\\text{ m}$"
+      },
+      {
+        "id": "B",
+        "text": "$x = -2.5\\text{ m}$"
+      },
+      {
+        "id": "C",
+        "text": "$x = -1.25\\text{ m}$"
+      },
+      {
+        "id": "D",
+        "text": "$x = +1.6\\text{ m}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The peak occurs when the squared term in the denominator is zero: $4x + 5t = 0$. At $t = 2\\text{ s}$, $4x + 5(2) = 0 \\implies 4x = -10 \\implies x = -2.5\\text{ m}$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "exp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Evaluate $\\int e^x (\\tan x + \\sec^2 x)\\,dx$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$e^x \\tan x + C$"
+      },
+      {
+        "id": "B",
+        "text": "$e^x \\sec^2 x + C$"
+      },
+      {
+        "id": "C",
+        "text": "$e^x \\sec x + C$"
+      },
+      {
+        "id": "D",
+        "text": "$e^x \\cot x + C$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Let $f(x) = \\tan x$. Then $f'(x) = \\sec^2 x$. Using $\\int e^x [f(x) + f'(x)]\\,dx = e^x f(x) + C$, we get $e^x \\tan x + C$."
+  },
+  {
+    "id": "exp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Evaluate $\\int (\\cos x - x \\sin x)\\,dx$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x \\sin x + C$"
+      },
+      {
+        "id": "B",
+        "text": "$x \\cos x + C$"
+      },
+      {
+        "id": "C",
+        "text": "$-x \\cos x + C$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sin x - x \\cos x + C$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Let $f(x) = \\cos x$, so $f'(x) = -\\sin x$. The integrand is $f(x) + x f'(x)$, which integrates to $x f(x) + C = x \\cos x + C$."
+  },
+  {
+    "id": "exp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Evaluate $\\int e^x \\left(\\frac{x + 2}{(x + 3)^2}\\right) dx$ for $x \\ne -3$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{e^x}{(x + 3)^2} + C$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{x e^x}{x + 3} + C$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{e^x}{x + 3} + C$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{e^x}{x + 3} + C$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Write $x + 2 = (x + 3) - 1$, so $\\frac{x + 2}{(x + 3)^2} = \\frac{1}{x + 3} - \\frac{1}{(x + 3)^2}$. With $f(x) = \\frac{1}{x + 3}$ and $f'(x) = -\\frac{1}{(x + 3)^2}$, the integral is $\\frac{e^x}{x + 3} + C$."
+  },
+  {
+    "id": "exp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Evaluate $\\int e^{2x} (2\\sin x + \\cos x)\\,dx$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$e^{2x} \\cos x + C$"
+      },
+      {
+        "id": "B",
+        "text": "$2e^{2x} \\sin x + C$"
+      },
+      {
+        "id": "C",
+        "text": "$e^{2x} \\sin x + C$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{2} e^{2x} \\sin x + C$"
+      }
+    ],
+    "answer": "C",
+    "solution": "This matches $\\int e^{g(x)} [g'(x) f(x) + f'(x)]\\,dx$ with $g(x) = 2x$ ($g'(x) = 2$) and $f(x) = \\sin x$ ($f'(x) = \\cos x$). Therefore, the integral equals $e^{2x} \\sin x + C$."
+  },
+  {
+    "id": "exp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Evaluate $\\int e^x \\left(\\frac{1 + \\sin x}{1 + \\cos x}\\right) dx$ for $x \\ne (2n + 1)\\pi$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$e^x \\tan\\left(\\frac{x}{2}\\right) + C$"
+      },
+      {
+        "id": "B",
+        "text": "$e^x \\cot\\left(\\frac{x}{2}\\right) + C$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{2} e^x \\sec^2\\left(\\frac{x}{2}\\right) + C$"
+      },
+      {
+        "id": "D",
+        "text": "$e^x \\sin\\left(\\frac{x}{2}\\right) + C$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $1 + \\cos x = 2\\cos^2\\frac{x}{2}$ and $\\sin x = 2\\sin\\frac{x}{2}\\cos\\frac{x}{2}$, we get $\\frac{1 + \\sin x}{1 + \\cos x} = \\frac{1}{2}\\sec^2\\left(\\frac{x}{2}\\right) + \\tan\\left(\\frac{x}{2}\\right)$. With $f(x) = \\tan\\left(\\frac{x}{2}\\right)$ and $f'(x) = \\frac{1}{2}\\sec^2\\left(\\frac{x}{2}\\right)$, the integral is $e^x \\tan\\left(\\frac{x}{2}\\right) + C$."
+  },
+  {
+    "id": "exp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $\\int e^{3x} \\cos(2x)\\,dx = e^{3x}(A \\cos 2x + B \\sin 2x) + C$, what is the value of $A + B$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{13}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{5}{13}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{6}{13}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{5}{5}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $\\int e^{ax} \\cos(bx)\\,dx = \\frac{e^{ax}}{a^2 + b^2}(a \\cos bx + b \\sin bx) + C$ with $a = 3$ and $b = 2$, we get $A = \\frac{3}{3^2 + 2^2} = \\frac{3}{13}$ and $B = \\frac{2}{13}$. Thus, $A + B = \\frac{5}{13}$."
+  }
+]

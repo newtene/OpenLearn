@@ -1,0 +1,158 @@
+[
+  {
+    "id": "mat-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following conditions corresponds to the **triple point** of a substance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Solid and liquid co-exist"
+      },
+      {
+        "id": "B",
+        "text": "Liquid and gas co-exist"
+      },
+      {
+        "id": "C",
+        "text": "Solid and gas co-exist"
+      },
+      {
+        "id": "D",
+        "text": "Solid, liquid, and gas all co-exist"
+      }
+    ],
+    "answer": "D",
+    "solution": "For the same substance, solid and liquid co-exist at the melting point, liquid and gas co-exist at the boiling point, solid and gas co-exist at the sublimation point, and all three states (solid, liquid, and gas) co-exist at the triple point."
+  },
+  {
+    "id": "mat-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which metal is the **most ductile** metal?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gold"
+      },
+      {
+        "id": "B",
+        "text": "Platinum"
+      },
+      {
+        "id": "C",
+        "text": "Silver"
+      },
+      {
+        "id": "D",
+        "text": "Copper"
+      }
+    ],
+    "answer": "B",
+    "solution": "Ductility is the property of a metal to be drawn into wires. Platinum is the most ductile metal, whereas gold is the most malleable metal."
+  },
+  {
+    "id": "mat-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following is a **heterogeneous mixture** with $2$ phases?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{NaCl} + \\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "B",
+        "text": "Glucose $+ \\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "C",
+        "text": "Graphite $+$ Diamond"
+      },
+      {
+        "id": "D",
+        "text": "Mixture of gases"
+      }
+    ],
+    "answer": "C",
+    "solution": "A phase is a state of matter uniform in density and composition. Graphite and diamond have different densities and crystal structures, so a mixture of Graphite $+$ Diamond is heterogeneous and has $2$ phases. The other three options are homogeneous (single-phase) mixtures."
+  },
+  {
+    "id": "mat-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which set consists **only** of **efflorescent** substances?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{NaOH}, \\text{KOH}, \\text{CaCl}_2$"
+      },
+      {
+        "id": "B",
+        "text": "Anhydrous $\\text{CuSO}_4, \\text{CaO}$, anhydrous $\\text{Na}_2\\text{CO}_3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{FeSO}_4\\cdot 7\\text{H}_2\\text{O}, \\text{Na}_2\\text{CO}_3\\cdot 10\\text{H}_2\\text{O}, \\text{Na}_2\\text{SO}_4\\cdot 10\\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{MgCl}_2, \\text{FeCl}_3$, potash alum"
+      }
+    ],
+    "answer": "C",
+    "solution": "Efflorescent salts lose their water of crystallisation on exposure to air and become powdery on the surface. Examples include $\\text{FeSO}_4\\cdot 7\\text{H}_2\\text{O}$, $\\text{Na}_2\\text{CO}_3\\cdot 10\\text{H}_2\\text{O}$, $\\text{Na}_2\\text{SO}_4\\cdot 10\\text{H}_2\\text{O}$, and potash alum. Option A lists deliquescent compounds, and Option B lists hygroscopic compounds."
+  },
+  {
+    "id": "mat-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Consider the thermal decomposition of mercuric oxide at room temperature:\n$$2\\text{HgO} \\xrightarrow{\\Delta} 2\\text{Hg} + \\text{O}_2\\uparrow$$\nHow many distinct **phases** are observed in this system at room temperature, and which statement about the substances is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2$ phases; $\\text{HgO}$ is a mixture"
+      },
+      {
+        "id": "B",
+        "text": "$3$ phases; $\\text{HgO}$ is a compound and $\\text{Hg}, \\text{O}_2$ are elements"
+      },
+      {
+        "id": "C",
+        "text": "$3$ phases; $\\text{HgO}$ can be separated into $\\text{Hg}$ and $\\text{O}_2$ by physical methods"
+      },
+      {
+        "id": "D",
+        "text": "$1$ phase; all species are uniform in composition"
+      }
+    ],
+    "answer": "B",
+    "solution": "At room temperature, $\\text{HgO}$ is a solid, $\\text{Hg}$ is a liquid, and $\\text{O}_2$ is a gas, giving $3$ distinct phases. $\\text{HgO}$ is a compound (made of two types of atoms in a fixed ratio) that breaks down only by a chemical method (heating) into the elements $\\text{Hg}$ and $\\text{O}_2$."
+  },
+  {
+    "id": "mat-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following statements is **incorrect** regarding the classification and properties of matter?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A measured physical quantity requires both a numerical coefficient and a unit to be meaningful."
+      },
+      {
+        "id": "B",
+        "text": "Candela ($\\text{cd}$) is the SI base unit for luminous intensity."
+      },
+      {
+        "id": "C",
+        "text": "Combustibility and acidity are physical properties because they can be observed without a chemical reaction."
+      },
+      {
+        "id": "D",
+        "text": "Ice and diamond are brittle solids that break into small pieces on hammering."
+      }
+    ],
+    "answer": "C",
+    "solution": "Acidity, basicity, combustibility, and reactivity are chemical properties because they can be measured only by a chemical reaction and cannot be determined merely by viewing or touching the substance."
+  }
+]

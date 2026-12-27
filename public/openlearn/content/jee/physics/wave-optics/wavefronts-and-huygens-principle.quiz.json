@@ -1,0 +1,158 @@
+[
+  {
+    "id": "whp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A wavefront is defined as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A surface of constant amplitude"
+      },
+      {
+        "id": "B",
+        "text": "A surface of constant phase"
+      },
+      {
+        "id": "C",
+        "text": "A line parallel to the direction of energy propagation"
+      },
+      {
+        "id": "D",
+        "text": "The boundary between two different optical media"
+      }
+    ],
+    "answer": "B",
+    "solution": "By definition, a wavefront is a surface of constant phase the locus of all points in a medium oscillating in the same phase at a given instant."
+  },
+  {
+    "id": "whp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which optical phenomenon is explained ONLY by Einstein's quantum theory and the dual theory of light, and NOT by wave theory or EM wave theory?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Interference"
+      },
+      {
+        "id": "B",
+        "text": "Polarisation"
+      },
+      {
+        "id": "C",
+        "text": "Photoelectric effect"
+      },
+      {
+        "id": "D",
+        "text": "Double refraction"
+      }
+    ],
+    "answer": "C",
+    "solution": "Wave theory and EM wave theory explain dispersion, interference, diffraction, polarisation, double refraction, and Doppler's effect, but fail to explain the photoelectric effect. Only quantum theory and dual theory explain the photoelectric effect."
+  },
+  {
+    "id": "whp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For a cylindrical wavefront emitted by a linear source, how do the intensity $I$ and amplitude $A$ vary with perpendicular distance $r$ from the source?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$I \\propto \\frac{1}{r^2}$ and $A \\propto \\frac{1}{r}$"
+      },
+      {
+        "id": "B",
+        "text": "$I \\propto \\frac{1}{r}$ and $A \\propto \\frac{1}{r}$"
+      },
+      {
+        "id": "C",
+        "text": "$I \\propto \\frac{1}{r}$ and $A \\propto \\frac{1}{\\sqrt{r}}$"
+      },
+      {
+        "id": "D",
+        "text": "$I \\propto r^0$ and $A \\propto r^0$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For a cylindrical wavefront from a line source, intensity scales as $I \\propto \\frac{1}{r}$ and amplitude scales as $A \\propto \\frac{1}{\\sqrt{r}}$."
+  },
+  {
+    "id": "whp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In Huygens' geometrical construction for a plane wave in a uniform medium of wave speed $v$, each point on wavefront $F_1$ emits a secondary wavelet. After time $t$, what forms the new wavefront $F_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The backward envelope of secondary wavelets of radius $vt$"
+      },
+      {
+        "id": "B",
+        "text": "The forward envelope tangent to all secondary wavelets of radius $vt$"
+      },
+      {
+        "id": "C",
+        "text": "A plane at distance $v/t$ parallel to $F_1$"
+      },
+      {
+        "id": "D",
+        "text": "The intersection points of rays with $F_1$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Each point on $F_1$ acts as a secondary source emitting spherical wavelets of radius $vt$ after time $t$. The forward surface tangent to all these spheres the forward envelope forms the new wavefront $F_2$."
+  },
+  {
+    "id": "whp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the modified Huygens' construction for refraction from medium 1 (speed $v_1$) to medium 2 (speed $v_2$), a plane wavefront $AB$ is incident at angle $i$ on boundary $AC$. When point $A$ touches the boundary, how far does point $B$ still have to travel to reach $C$, and what is the radius of the secondary wavelet from $A$ in medium 2 when $B$ reaches $C$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Distance $AC \\cos i$; wavelet radius $\\frac{v_2}{v_1} AC \\cos i$"
+      },
+      {
+        "id": "B",
+        "text": "Distance $AC \\sin i$; wavelet radius $\\frac{v_2}{v_1} AC \\sin i$"
+      },
+      {
+        "id": "C",
+        "text": "Distance $AC \\sin i$; wavelet radius $\\frac{v_1}{v_2} AC \\sin i$"
+      },
+      {
+        "id": "D",
+        "text": "Distance $AC \\tan i$; wavelet radius $v_2 t$"
+      }
+    ],
+    "answer": "B",
+    "solution": "From right triangle $ABC$, $BC = AC \\sin i$, so the time taken for $B$ to reach $C$ is $t = \\frac{AC \\sin i}{v_1}$. During this time $t$, the secondary wavelet from $A$ expands into medium 2 to a radius $AE = v_2 t = \\frac{v_2}{v_1} AC \\sin i$."
+  },
+  {
+    "id": "whp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When a plane wavefront passes through a thin convex lens to form a real image at a focus, why do rays passing through the thick centre of the lens take the same total time as rays passing near the thin edge?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The central ray has a longer geometrical path but travels faster in glass"
+      },
+      {
+        "id": "B",
+        "text": "The central ray has a shorter geometrical path, but travels slower through a greater thickness of glass"
+      },
+      {
+        "id": "C",
+        "text": "The frequency of light increases inside the glass at the centre"
+      },
+      {
+        "id": "D",
+        "text": "The refractive index of glass is smaller at the centre of the lens"
+      }
+    ],
+    "answer": "B",
+    "solution": "Rays through the centre of a convex lens have a shorter geometrical path, but they traverse the thickest portion of glass where light travels more slowly ($v = c/n$). As a result, the central part of the wavefront is delayed the most, making the total travel time identical along every ray."
+  }
+]

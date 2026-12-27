@@ -1,0 +1,158 @@
+[
+  {
+    "id": "carp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following correctly classifies the Group 14 elements $\\text{C}$, $\\text{Ge}$, and $\\text{Sn}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{C}$: non-metal, $\\text{Ge}$: metalloid, $\\text{Sn}$: soft metal"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{C}$: metalloid, $\\text{Ge}$: metal, $\\text{Sn}$: metal"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{C}$: non-metal, $\\text{Ge}$: non-metal, $\\text{Sn}$: metalloid"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{C}$: non-metal, $\\text{Ge}$: metal, $\\text{Sn}$: metalloid"
+      }
+    ],
+    "answer": "A",
+    "solution": "In Group 14, all members are solids: Carbon ($\\text{C}$) and Silicon ($\\text{Si}$) are non-metals, Germanium ($\\text{Ge}$) is a metalloid, and Tin ($\\text{Sn}$) and Lead ($\\text{Pb}$) are soft metals."
+  },
+  {
+    "id": "carp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the correct order of covalent radii for Group 14 elements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{C} < \\text{Ge} < \\text{Si} < \\text{Sn} < \\text{Pb}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{C} < \\text{Si} < \\text{Ge} < \\text{Sn} < \\text{Pb}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{C} < \\text{Si} < \\text{Ge} < \\text{Pb} < \\text{Sn}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Si} < \\text{C} < \\text{Ge} < \\text{Sn} < \\text{Pb}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Covalent radius increases down Group 14 in the order $\\text{C} (77\\text{ pm}) < \\text{Si} (118\\text{ pm}) < \\text{Ge} (122\\text{ pm}) < \\text{Sn} (140\\text{ pm}) < \\text{Pb} (146\\text{ pm})$. There is a large jump from $\\text{C}$ to $\\text{Si}$, followed by smaller increases from $\\text{Si}$ to $\\text{Pb}$ due to completely filled $d$ and $f$ orbitals."
+  },
+  {
+    "id": "carp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is the first ionisation enthalpy ($\\Delta_i H_1$) of Lead ($715\\text{ kJ mol}^{-1}$) slightly higher than that of Tin ($708\\text{ kJ mol}^{-1}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lead has a smaller atomic number than Tin"
+      },
+      {
+        "id": "B",
+        "text": "Lead has a half-filled $6p$ subshell"
+      },
+      {
+        "id": "C",
+        "text": "Poor shielding effect of intervening $d$ and $f$ orbitals in Lead"
+      },
+      {
+        "id": "D",
+        "text": "Lead is a non-metal while Tin is a metal"
+      }
+    ],
+    "answer": "C",
+    "solution": "In Lead ($[\\text{Xe}]4f^{14}5d^{10}6s^2 6p^2$), the intervening $4f$ and $5d$ orbitals offer poor shielding against the increased nuclear charge, causing a slight increase in $\\Delta_i H_1$ from $\\text{Sn}$ ($708\\text{ kJ mol}^{-1}$) to $\\text{Pb}$ ($715\\text{ kJ mol}^{-1}$)."
+  },
+  {
+    "id": "carp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following gives the correct decreasing order of melting points for Group 14 elements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{C} > \\text{Si} > \\text{Ge} > \\text{Sn} > \\text{Pb}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Si} > \\text{C} > \\text{Ge} > \\text{Pb} > \\text{Sn}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{C} > \\text{Si} > \\text{Ge} > \\text{Pb} > \\text{Sn}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{C} > \\text{Ge} > \\text{Si} > \\text{Pb} > \\text{Sn}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The melting point order in Group 14 is $\\text{C} (4373\\text{ K}) > \\text{Si} (1693\\text{ K}) > \\text{Ge} (1218\\text{ K}) > \\text{Pb} (600\\text{ K}) > \\text{Sn} (505\\text{ K})$. Lead has a higher melting point than Tin."
+  },
+  {
+    "id": "carp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "At $293\\text{ K}$, which pair of Group 14 elements has the exact same electrical resistivity ($50\\text{ }\\Omega\\text{ cm}$) and the exact same Pauling electronegativity ($1.8$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Si}$ and $\\text{Ge}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Ge}$ and $\\text{Sn}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Sn}$ and $\\text{Pb}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{C}$ and $\\text{Si}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "From the table of Atomic and Physical Properties of Group 14 Elements, both Silicon ($\\text{Si}$) and Germanium ($\\text{Ge}$) have a Pauling electronegativity of $1.8$ and an electrical resistivity of $50\\text{ }\\Omega\\text{ cm}$ at $293\\text{ K}$."
+  },
+  {
+    "id": "carp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement comparing Group 14 elements with their Group 13 counterparts is INCORRECT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Group 14 elements have higher first ionisation enthalpies than corresponding Group 13 elements"
+      },
+      {
+        "id": "B",
+        "text": "Group 14 elements have much higher melting and boiling points than corresponding Group 13 elements"
+      },
+      {
+        "id": "C",
+        "text": "Group 14 elements are slightly more electronegative than Group 13 elements"
+      },
+      {
+        "id": "D",
+        "text": "The boiling point of Lead is higher than that of Tin, just as the melting point of Lead is higher than that of Tin"
+      }
+    ],
+    "answer": "D",
+    "solution": "While the melting point of Lead ($600\\text{ K}$) is higher than that of Tin ($505\\text{ K}$), the boiling point order is $\\text{Si} (3550\\text{ K}) > \\text{Ge} (3123\\text{ K}) > \\text{Sn} (2896\\text{ K}) > \\text{Pb} (2024\\text{ K})$, so Tin has a higher boiling point than Lead."
+  }
+]

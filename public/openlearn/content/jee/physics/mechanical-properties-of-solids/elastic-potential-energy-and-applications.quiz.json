@@ -1,0 +1,158 @@
+[
+  {
+    "id": "epen-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following expressions correctly represents the elastic strain energy density (energy per unit volume) stored in a stretched wire within its elastic limit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2} \\times \\text{Stress} \\times \\text{Strain}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Stress} \\times \\text{Strain}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\text{Stress}^2}{Y}$"
+      },
+      {
+        "id": "D",
+        "text": "$Y \\times (\\text{Strain})^2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Strain energy density is $\\frac{\\text{Strain energy}}{\\text{Volume}} = \\frac{1}{2} \\times \\text{Stress} \\times \\text{Strain} = \\frac{\\text{Stress}^2}{2Y} = \\frac{1}{2}Y(\\text{Strain})^2$. Options B, C, and D are all missing the factor of $\\frac{1}{2}$."
+  },
+  {
+    "id": "epen-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why are bridges declared unsafe after a long period of use?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Their Young's modulus increases indefinitely with age"
+      },
+      {
+        "id": "B",
+        "text": "They lose elastic strength over time due to repeated strains (elastic fatigue)"
+      },
+      {
+        "id": "C",
+        "text": "Gravity increases the density of the bridge material"
+      },
+      {
+        "id": "D",
+        "text": "Their cross-sectional area doubles due to plastic flow"
+      }
+    ],
+    "answer": "B",
+    "solution": "Repeated straining over time causes elastic fatigue, which is the loss of strength of the material. Because of this loss of elastic strength, bridges are declared unsafe after long use."
+  },
+  {
+    "id": "epen-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A steel wire of length $4.0\\text{ m}$ and cross-sectional area $2.0\\text{ mm}^2$ is stretched by $2.00\\text{ mm}$. Given $Y = 2.0 \\times 10^{11}\\text{ N/m}^2$, what is the elastic potential energy stored in the wire?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.10\\text{ J}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.20\\text{ J}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.40\\text{ J}$"
+      },
+      {
+        "id": "D",
+        "text": "$2.5 \\times 10^4\\text{ J}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Strain $= \\frac{2.00 \\times 10^{-3}}{4.0} = 5.0 \\times 10^{-4}$. Energy density $= \\frac{1}{2} Y (\\text{Strain})^2 = \\frac{1}{2}(2.0 \\times 10^{11})(5.0 \\times 10^{-4})^2 = 2.5 \\times 10^4\\text{ J/m}^3$. Multiplying by Volume $= (2.0 \\times 10^{-6}\\text{ m}^2)(4.0\\text{ m}) = 8.0 \\times 10^{-6}\\text{ m}^3$ gives $U = 0.20\\text{ J}$."
+  },
+  {
+    "id": "epen-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A block of mass $m$ is attached to a vertical wire of parameters $(Y, A, L)$ and stops at its equilibrium position. What fraction of the work done by gravity is lost as heat?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Zero; all gravitational work is stored as elastic potential energy"
+      },
+      {
+        "id": "B",
+        "text": "One-third of the work done by gravity"
+      },
+      {
+        "id": "C",
+        "text": "One-half of the work done by gravity"
+      },
+      {
+        "id": "D",
+        "text": "Two-thirds of the work done by gravity"
+      }
+    ],
+    "answer": "C",
+    "solution": "At equilibrium, the elastic potential energy stored is $U = \\frac{m^2 g^2 L}{2AY}$, while the work done by gravity is $W_g = mg\\Delta L = \\frac{m^2 g^2 L}{AY}$. Thus, half of the energy ($W_g - U = \\frac{m^2 g^2 L}{2AY}$) is lost as heat."
+  },
+  {
+    "id": "epen-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A heavy uniform steel wire of mass $M$, length $L$, cross-sectional area $A$, and Young's modulus $Y$ hangs vertically under its own weight. What is the elastic potential energy stored in the wire at equilibrium?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{M^2 g^2 L}{2AY}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{M^2 g^2 L}{3AY}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{M^2 g^2 L}{6AY}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{M^2 g^2 L}{12AY}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "At distance $x$ from the lower end, tension is $T = \\left(\\frac{M}{L}\\right)xg$. Integrating $dU = \\frac{1}{2}\\left(\\frac{T}{A}\\right)\\left(\\frac{T}{AY}\\right)A\\,dx$ from $0$ to $L$ yields $U = \\int_0^L \\frac{M^2 g^2}{2L^2 AY} x^2\\,dx = \\frac{M^2 g^2 L}{6AY}$."
+  },
+  {
+    "id": "epen-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If the elastic limit of rock on a planet with $g = 10\\text{ m s}^{-2}$ is $3 \\times 10^8\\text{ N m}^{-2}$ and the rock density is $3 \\times 10^3\\text{ kg m}^{-3}$, what is the estimated maximum height $h$ of a mountain before the rock begins to flow?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1\\text{ km}$"
+      },
+      {
+        "id": "B",
+        "text": "$9\\text{ km}$"
+      },
+      {
+        "id": "C",
+        "text": "$10\\text{ km}$"
+      },
+      {
+        "id": "D",
+        "text": "$30\\text{ km}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The base pressure $h\\rho g$ must be less than the elastic limit $3 \\times 10^8\\text{ N m}^{-2}$. Thus, $h < \\frac{3 \\times 10^8}{3 \\times 10^3 \\times 10} = 10^4\\text{ m} = 10\\text{ km}$."
+  }
+]

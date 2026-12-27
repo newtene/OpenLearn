@@ -1,0 +1,158 @@
+[
+  {
+    "id": "wal-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Evaluate $\\int_0^{\\pi/2} \\sin^4 x \\, dx$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{3\\pi}{16}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{3}{8}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3\\pi}{8}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{5\\pi}{32}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Here $n = 4$ is even, so by Walli's Theorem $K = \\frac{\\pi}{2}$. Thus $\\int_0^{\\pi/2} \\sin^4 x \\, dx = \\frac{3 \\times 1}{4 \\times 2} \\times \\frac{\\pi}{2} = \\frac{3\\pi}{16}$."
+  },
+  {
+    "id": "wal-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $I_n = \\int_0^{\\pi/2} \\sin^n x \\, dx$ and $I_5 = \\frac{8}{15}$, what is the value of $I_7$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{8}{21}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{16}{35}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{48}{105}\\pi$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{32}{35}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using the reduction formula $I_n = \\frac{n - 1}{n} I_{n - 2}$ with $n = 7$, we get $I_7 = \\frac{6}{7} I_5 = \\frac{6}{7} \\times \\frac{8}{15} = \\frac{16}{35}$."
+  },
+  {
+    "id": "wal-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Evaluate $\\int_0^{\\pi/4} \\cos^6(2x) \\, dx$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{5\\pi}{32}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{5\\pi}{64}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{5\\pi}{16}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{5}{32}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Substitute $2x = t$, so $dx = \\frac{dt}{2}$ and the limits change from $[0, \\pi/4]$ to $[0, \\pi/2]$. Then $\\frac{1}{2}\\int_0^{\\pi/2} \\cos^6 t \\, dt = \\frac{1}{2} \\left(\\frac{5 \\times 3 \\times 1}{6 \\times 4 \\times 2} \\times \\frac{\\pi}{2}\\right) = \\frac{1}{2} \\times \\frac{5\\pi}{32} = \\frac{5\\pi}{64}$."
+  },
+  {
+    "id": "wal-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Evaluate $\\int_0^{\\pi/2} \\sin^5 x \\cos^2 x \\, dx$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{4\\pi}{105}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{8}{105}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{4}{105}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{16}{105}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Here $n = 5$ (odd) and $m = 2$ (even), so $K = 1$ and $m + n = 7$. By Walli's product formula, $\\frac{(4 \\times 2)(1)}{7 \\times 5 \\times 3 \\times 1} \\times 1 = \\frac{8}{105}$."
+  },
+  {
+    "id": "wal-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Evaluate $\\int_0^{\\pi} \\sin^4 x \\cos^2 x \\, dx$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\pi}{32}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\pi}{16}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3\\pi}{16}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\pi}{8}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Let $f(x) = \\sin^4 x \\cos^2 x$. Since $f(\\pi - x) = \\sin^4(\\pi - x)\\cos^2(\\pi - x) = \\sin^4 x \\cos^2 x = f(x)$, the integral equals $2\\int_0^{\\pi/2} \\sin^4 x \\cos^2 x \\, dx$. With $n = 4, m = 2$ (both even), $K = \\frac{\\pi}{2}$ and $m + n = 6$: $2 \\times \\frac{(3 \\times 1)(1)}{6 \\times 4 \\times 2} \\times \\frac{\\pi}{2} = \\frac{3\\pi}{48} = \\frac{\\pi}{16}$."
+  },
+  {
+    "id": "wal-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Evaluate $\\int_0^{\\pi/2} \\sin^3(2x) \\, dx$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{4}{3}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\pi}{3}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Rewrite $\\sin^3(2x) = (2\\sin x \\cos x)^3 = 8\\sin^3 x \\cos^3 x$. Applying Walli's product formula with $n = 3, m = 3$ (not both even, so $K = 1$) and $m + n = 6$: $8 \\times \\frac{(2)(2)}{6 \\times 4 \\times 2} \\times 1 = 8 \\times \\frac{4}{48} = \\frac{2}{3}$."
+  }
+]

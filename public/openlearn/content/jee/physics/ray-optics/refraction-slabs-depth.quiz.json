@@ -1,0 +1,158 @@
+[
+  {
+    "id": "rsd-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When a ray of light passes from an optically rarer medium into an optically denser medium at an angle of incidence $i$ ($0^\\circ < i < 90^\\circ$), which of the following statements is true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its frequency increases and it bends towards the normal."
+      },
+      {
+        "id": "B",
+        "text": "Its frequency remains unchanged and it bends towards the normal."
+      },
+      {
+        "id": "C",
+        "text": "Its frequency remains unchanged and it bends away from the normal."
+      },
+      {
+        "id": "D",
+        "text": "Its speed increases and its wavelength decreases."
+      }
+    ],
+    "answer": "B",
+    "solution": "During refraction, the frequency of light never changes. When moving from a rarer to a denser medium ($n_1 < n_2$), Snell's law gives $\\sin r < \\sin i$, so $r < i$ and the ray bends towards the normal."
+  },
+  {
+    "id": "rsd-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "An object lies at a real depth of $100\\text{ cm}$ inside water ($n_{\\text{water}} = \\frac{4}{3}$) and is viewed nearly normally from air ($n_{\\text{air}} = 1$). What is the apparent shift in its position?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$25\\text{ cm}$"
+      },
+      {
+        "id": "B",
+        "text": "$33.3\\text{ cm}$"
+      },
+      {
+        "id": "C",
+        "text": "$50\\text{ cm}$"
+      },
+      {
+        "id": "D",
+        "text": "$75\\text{ cm}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The apparent depth is $d' = \\frac{d}{n_{\\text{rel}}} = \\frac{100}{4/3} = 75\\text{ cm}$. Therefore, the apparent shift is $S = d - d' = 100 - 75 = 25\\text{ cm}$."
+  },
+  {
+    "id": "rsd-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A ray of light passes through a parallel glass slab of thickness $10\\text{ cm}$ placed in air. If the angle of incidence in air is $60^\\circ$ and the angle of refraction in glass is $45^\\circ$, what is the lateral shift of the emergent ray?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10\\sin 15^\\circ\\text{ cm}$"
+      },
+      {
+        "id": "B",
+        "text": "$10\\sqrt{2}\\sin 15^\\circ\\text{ cm}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{10}{\\sqrt{2}}\\sin 15^\\circ\\text{ cm}$"
+      },
+      {
+        "id": "D",
+        "text": "$10\\sqrt{3}\\sin 15^\\circ\\text{ cm}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using the lateral shift formula $d = \\frac{t\\sin(i - r)}{\\cos r} = \\frac{10\\sin(60^\\circ - 45^\\circ)}{\\cos 45^\\circ} = \\frac{10\\sin 15^\\circ}{1/\\sqrt{2}} = 10\\sqrt{2}\\sin 15^\\circ\\text{ cm}$."
+  },
+  {
+    "id": "rsd-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A coin lies under two immiscible liquid layers: an upper layer of thickness $8\\text{ cm}$ ($\\mu_1 = \\frac{4}{3}$) and a lower layer of thickness $4.5\\text{ cm}$ ($\\mu_2 = \\frac{3}{2}$). Viewed normally from air, what is the effective refractive index $\\mu_{\\text{eff}}$ of the two-layer combination?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.25$"
+      },
+      {
+        "id": "B",
+        "text": "$1.39$"
+      },
+      {
+        "id": "C",
+        "text": "$1.42$"
+      },
+      {
+        "id": "D",
+        "text": "$1.50$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The total real depth is $d_{\\text{AC}} = 8 + 4.5 = 12.5\\text{ cm}$. The total apparent depth is $d_{\\text{AP}} = \\frac{8}{4/3} + \\frac{4.5}{3/2} = 6 + 3 = 9\\text{ cm}$. Thus $\\mu_{\\text{eff}} = \\frac{12.5}{9} \\approx 1.39$."
+  },
+  {
+    "id": "rsd-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A fish is in a pond ($n = \\frac{4}{3}$) moving upward at $12\\text{ cm/s}$ while a bird directly above it in air ($n = 1$) moves downward at $12\\text{ cm/s}$. What is the velocity of the bird with respect to the fish as observed by the fish?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$21\\text{ cm/s}$"
+      },
+      {
+        "id": "B",
+        "text": "$24\\text{ cm/s}$"
+      },
+      {
+        "id": "C",
+        "text": "$28\\text{ cm/s}$"
+      },
+      {
+        "id": "D",
+        "text": "$32\\text{ cm/s}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Light travels from the bird (air, $n_i = 1$) to the fish (water, $n_r = \\frac{4}{3}$), so $n_{\\text{rel}} = \\frac{3}{4}$. The apparent downward speed of the bird seen by the fish is $\\frac{12}{3/4} = 16\\text{ cm/s}$. Since the fish itself moves upward at $12\\text{ cm/s}$, the relative speed is $12 + 16 = 28\\text{ cm/s}$."
+  },
+  {
+    "id": "rsd-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A $20\\text{ cm}$ thick glass slab ($\\mu = 1.5$) is kept in front of a plane mirror. A point object is placed in air at $40\\text{ cm}$ from the mirror (on the side of the slab away from the mirror). What is the distance of the final image behind the mirror as seen by an observer looking through the slab?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{40}{3}\\text{ cm}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{80}{3}\\text{ cm}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{100}{3}\\text{ cm}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{140}{3}\\text{ cm}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The slab produces an apparent shift $S = 20\\left(1 - \\frac{1}{1.5}\\right) = \\frac{20}{3}\\text{ cm}$ in the direction of light. On the first pass toward the mirror, the object shifts to $40 - \\frac{20}{3} = \\frac{100}{3}\\text{ cm}$ in front of the mirror. The mirror forms an image $\\frac{100}{3}\\text{ cm}$ behind it. On the second pass back through the slab toward the observer, the image shifts toward the mirror by $\\frac{20}{3}\\text{ cm}$, placing it at $\\frac{100}{3} - \\frac{20}{3} = \\frac{80}{3}\\text{ cm}$ behind the mirror."
+  }
+]

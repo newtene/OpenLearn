@@ -1,0 +1,158 @@
+[
+  {
+    "id": "dcs-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "An isolated parallel-plate capacitor has an electric field $E_0 = 200\\text{ V/m}$ between its plates when filled with air. If a dielectric slab of dielectric constant $K = 4$ completely fills the space between the plates, what is the net electric field inside the dielectric?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$50\\text{ V/m}$"
+      },
+      {
+        "id": "B",
+        "text": "$200\\text{ V/m}$"
+      },
+      {
+        "id": "C",
+        "text": "$800\\text{ V/m}$"
+      },
+      {
+        "id": "D",
+        "text": "$150\\text{ V/m}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For an isolated capacitor (constant charge), inserting a dielectric of constant $K$ reduces the electric field by a factor of $K$: $$E = \\frac{E_0}{K} = \\frac{200}{4} = 50\\text{ V/m}$$"
+  },
+  {
+    "id": "dcs-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A parallel-plate air capacitor has plate separation $d = 10\\text{ mm}$ and capacitance $C_0 = 12\\text{ pF}$. An uncharged metal slab of thickness $t = 4\\text{ mm}$ is inserted parallel to the plates. What is the new capacitance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$16\\text{ pF}$"
+      },
+      {
+        "id": "B",
+        "text": "$20\\text{ pF}$"
+      },
+      {
+        "id": "C",
+        "text": "$30\\text{ pF}$"
+      },
+      {
+        "id": "D",
+        "text": "$7.2\\text{ pF}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For a conducting (metal) slab ($K \\to \\infty$), the capacitance is $C = \\frac{\\epsilon_0 A}{d - t} = C_0 \\frac{d}{d - t}$. Substituting the values: $$C = 12 \\times \\frac{10}{10 - 4} = 12 \\times \\frac{10}{6} = 20\\text{ pF}$$"
+  },
+  {
+    "id": "dcs-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A parallel-plate capacitor of plate separation $d$ has capacitance $C_0$ with air. A dielectric slab of thickness $t = \\frac{d}{2}$ and dielectric constant $K = 3$ is inserted parallel to the plates. What is the new capacitance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{2}{3} C_0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{4}{3} C_0$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3}{2} C_0$"
+      },
+      {
+        "id": "D",
+        "text": "$3 C_0$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using the partially filled capacitor formula $C = \\frac{\\epsilon_0 A}{d - t\\left(1 - \\frac{1}{K}\\right)}$ with $t = \\frac{d}{2}$ and $K = 3$: $$C = \\frac{\\epsilon_0 A}{d - \\frac{d}{2}\\left(1 - \\frac{1}{3}\\right)} = \\frac{\\epsilon_0 A}{d - \\frac{d}{3}} = \\frac{\\epsilon_0 A}{\\frac{2d}{3}} = \\frac{3}{2} C_0$$"
+  },
+  {
+    "id": "dcs-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two dielectric slabs of equal area $A/2$ and thickness $d$ with dielectric constants $K_1 = 2$ and $K_2 = 6$ are placed side-by-side to completely fill a parallel-plate capacitor of plate area $A$ and separation $d$. What is the effective dielectric constant $K_{\\text{eq}}$ of the combination?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.5$"
+      },
+      {
+        "id": "B",
+        "text": "$3.0$"
+      },
+      {
+        "id": "C",
+        "text": "$4.0$"
+      },
+      {
+        "id": "D",
+        "text": "$8.0$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since both slabs span the full plate separation $d$ side-by-side, they are in parallel: $$C = \\frac{A_1 K_1 \\epsilon_0}{d} + \\frac{A_2 K_2 \\epsilon_0}{d} = \\frac{(A/2)\\epsilon_0}{d}(2 + 6) = 4\\frac{A\\epsilon_0}{d} = 4 C_0$$ Thus, $K_{\\text{eq}} = 4.0$."
+  },
+  {
+    "id": "dcs-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A parallel-plate capacitor has plate area $A = 200\\text{ cm}^2$ and is completely filled with a dielectric of dielectric constant $K = 4$ and dielectric strength $1.5 \\times 10^7\\text{ V/m}$. Taking $\\epsilon_0 = 8.85 \\times 10^{-12}\\text{ F/m}$, what is the maximum charge that can be stored on the capacitor without causing dielectric breakdown?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2.66\\ \\mu\\text{C}$"
+      },
+      {
+        "id": "B",
+        "text": "$5.31\\ \\mu\\text{C}$"
+      },
+      {
+        "id": "C",
+        "text": "$10.62\\ \\mu\\text{C}$"
+      },
+      {
+        "id": "D",
+        "text": "$21.24\\ \\mu\\text{C}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The electric field inside the dielectric is $E = \\frac{Q}{K A \\epsilon_0}$. Setting $E = E_{\\max} = 1.5 \\times 10^7\\text{ V/m}$ and $A = 200 \\times 10^{-4}\\text{ m}^2 = 2 \\times 10^{-2}\\text{ m}^2$: $$Q_{\\max} = K A \\epsilon_0 E_{\\max} = 4 \\times (2 \\times 10^{-2}) \\times (8.85 \\times 10^{-12}) \\times (1.5 \\times 10^7) = 1.062 \\times 10^{-5}\\text{ C} = 10.62\\ \\mu\\text{C}$$"
+  },
+  {
+    "id": "dcs-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A parallel-plate capacitor of total plate area $A$, separation $d$, and air capacitance $C_0$ is divided into two equal-area halves ($A_1 = A_2 = A/2$). The left half is completely filled with a dielectric of constant $K_1 = 4$. The right half is split horizontally into two equal-thickness layers ($d_1 = d_2 = d/2$) with dielectric constants $K_2 = 2$ and $K_3 = 6$. What is the equivalent capacitance $C$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{5}{2} C_0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{7}{2} C_0$"
+      },
+      {
+        "id": "C",
+        "text": "$4 C_0$"
+      },
+      {
+        "id": "D",
+        "text": "$6 C_0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The left block has capacitance $C_1 = \\frac{(A/2) K_1 \\epsilon_0}{d} = \\frac{4}{2} C_0 = 2 C_0$. In the right half, the two layers have capacitances $C_2 = \\frac{(A/2) K_2 \\epsilon_0}{d/2} = K_2 C_0 = 2 C_0$ and $C_3 = \\frac{(A/2) K_3 \\epsilon_0}{d/2} = K_3 C_0 = 6 C_0$ in series. Their series combination is $C_{23} = \\frac{C_2 C_3}{C_2 + C_3} = \\frac{2 \\times 6}{2 + 6} C_0 = 1.5 C_0$. Adding $C_1$ in parallel gives: $$C = C_1 + C_{23} = 2 C_0 + 1.5 C_0 = \\frac{7}{2} C_0$$"
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "minv-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A square matrix $A$ of order $n$ is invertible if and only if:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$|A| = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$|A| \\neq 0$"
+      },
+      {
+        "id": "C",
+        "text": "$A = A^T$"
+      },
+      {
+        "id": "D",
+        "text": "$A^2 = O$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The necessary and sufficient condition for a square matrix $A$ to be invertible is that it is non-singular, i.e., $|A| \\neq 0$, in which case $A^{-1} = \\frac{\\operatorname{adj} A}{|A|}$."
+  },
+  {
+    "id": "minv-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $A$, $B$, and $C$ are invertible square matrices of the same order, then $(ABC)^{-1}$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$A^{-1}B^{-1}C^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$C^{-1}A^{-1}B^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$C^{-1}B^{-1}A^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$B^{-1}C^{-1}A^{-1}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "By the generalized reversal law for inverses of products, $(A_1 A_2 \\dots A_n)^{-1} = A_n^{-1} \\dots A_2^{-1} A_1^{-1}$. Hence $(ABC)^{-1} = C^{-1}B^{-1}A^{-1}$."
+  },
+  {
+    "id": "minv-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $A = \\begin{bmatrix} 0 & -1 & 2 \\\\ 2 & -2 & 0 \\end{bmatrix}$, $B = \\begin{bmatrix} 0 & 1 \\\\ 1 & 0 \\\\ 1 & 1 \\end{bmatrix}$, and $M = AB$, then $M^{-1}$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\begin{bmatrix} 2 & -2 \\\\ 2 & 1 \\end{bmatrix}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\begin{bmatrix} 1/3 & 1/3 \\\\ -1/3 & 1/6 \\end{bmatrix}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\begin{bmatrix} 1/3 & -1/3 \\\\ 1/3 & 1/6 \\end{bmatrix}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\begin{bmatrix} 1/3 & -1/3 \\\\ -1/3 & 1/6 \\end{bmatrix}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "First compute $M = AB = \\begin{bmatrix} 1 & 2 \\\\ -2 & 2 \\end{bmatrix}$. Then $|M| = (1)(2) - (2)(-2) = 6$ and $\\operatorname{adj} M = \\begin{bmatrix} 2 & -2 \\\\ 2 & 1 \\end{bmatrix}$. Thus $M^{-1} = \\frac{1}{6}\\begin{bmatrix} 2 & -2 \\\\ 2 & 1 \\end{bmatrix} = \\begin{bmatrix} 1/3 & -1/3 \\\\ 1/3 & 1/6 \\end{bmatrix}$."
+  },
+  {
+    "id": "minv-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following statements is ALWAYS true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Every nilpotent matrix is invertible."
+      },
+      {
+        "id": "B",
+        "text": "If $AB = AC$ and $A \\neq O$, then $B = C$."
+      },
+      {
+        "id": "C",
+        "text": "If $A$ is an invertible idempotent matrix, then $A^{-1} = I$."
+      },
+      {
+        "id": "D",
+        "text": "The inverse of a non-singular symmetric matrix is skew-symmetric."
+      }
+    ],
+    "answer": "C",
+    "solution": "If $A$ is idempotent ($A^2 = A$) and invertible, multiplying both sides by $A^{-1}$ gives $A = I$, so $A^{-1} = I$. A nilpotent matrix has $|A| = 0$ and is never invertible; cancellation requires $|A| \\neq 0$, not just $A \\neq O$; and the inverse of a non-singular symmetric matrix is symmetric."
+  },
+  {
+    "id": "minv-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $A = \\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 1 \\\\ 0 & -2 & 4 \\end{bmatrix}$, $I = \\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & 1 \\end{bmatrix}$, and $A^{-1} = \\frac{1}{6}(A^2 + cA + dI)$, then the ordered pair $(c, d)$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(-6, -11)$"
+      },
+      {
+        "id": "B",
+        "text": "$(6, 11)$"
+      },
+      {
+        "id": "C",
+        "text": "$(-6, 11)$"
+      },
+      {
+        "id": "D",
+        "text": "$(6, -11)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Here $|A| = 6$ and $6A^{-1} = \\operatorname{adj} A = \\begin{bmatrix} 6 & 0 & 0 \\\\ 0 & 4 & -1 \\\\ 0 & 2 & 1 \\end{bmatrix}$. Also $A^2 = \\begin{bmatrix} 1 & 0 & 0 \\\\ 0 & -1 & 5 \\\\ 0 & -10 & 14 \\end{bmatrix}$. Comparing the $(2,3)$ entry of $6A^{-1} = A^2 + cA + dI$ gives $-1 = 5 + c \\implies c = -6$. Comparing the $(3,3)$ entry gives $1 = 14 + 4(-6) + d \\implies d = 11$."
+  },
+  {
+    "id": "minv-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $P = \\begin{bmatrix} \\frac{\\sqrt{3}}{2} & \\frac{1}{2} \\\\ -\\frac{1}{2} & \\frac{\\sqrt{3}}{2} \\end{bmatrix}$, $A = \\begin{bmatrix} 1 & 1 \\\\ 0 & 1 \\end{bmatrix}$, $Q = PAP^T$, and $X = P^T Q^{2005} P$, then $X$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\begin{bmatrix} 1 & 2005 \\\\ 0 & 1 \\end{bmatrix}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\begin{bmatrix} 4 + 2005\\sqrt{3} & 6015 \\\\ 2005 & 4 - 2005\\sqrt{3} \\end{bmatrix}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{4}\\begin{bmatrix} 2 + \\sqrt{3} & 1 \\\\ -1 & 2 - \\sqrt{3} \\end{bmatrix}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{4}\\begin{bmatrix} 2005 & 2 - \\sqrt{3} \\\\ 2 + \\sqrt{3} & 2005 \\end{bmatrix}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Direct multiplication shows $PP^T = I_2$, so $P$ is orthogonal and $P^T = P^{-1}$. Hence $Q^{2005} = (PAP^T)^{2005} = PA^{2005}P^T$, which simplifies $X = P^T(PA^{2005}P^T)P = A^{2005}$. Since $A^n = \\begin{bmatrix} 1 & n \\\\ 0 & 1 \\end{bmatrix}$, we get $X = \\begin{bmatrix} 1 & 2005 \\\\ 0 & 1 \\end{bmatrix}$."
+  }
+]

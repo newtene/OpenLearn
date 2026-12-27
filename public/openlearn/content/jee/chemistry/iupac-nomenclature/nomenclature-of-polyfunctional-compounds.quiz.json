@@ -1,0 +1,158 @@
+[
+  {
+    "id": "func-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is a chain-terminating functional group?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-\\text{O}-$"
+      },
+      {
+        "id": "B",
+        "text": "$>\\text{C}=\\text{O}$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\text{CN}$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\text{N}=\\text{N}-$"
+      }
+    ],
+    "answer": "C",
+    "solution": "A cyanide ($-\\text{CN}$) group has only one free bond on its carbon atom and therefore always terminates a carbon chain. Ether ($-\\text{O}-$), ketone ($>\\text{C}=\\text{O}$), and azo ($-\\text{N}=\\text{N}-$) groups are non-chain-terminating."
+  },
+  {
+    "id": "func-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which group is ALWAYS treated as a substituent (secondary prefix) and never as a principal functional group in IUPAC nomenclature?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-\\text{OH}$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\text{NO}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\text{NH}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\text{SH}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Halo groups ($-\\text{F}, -\\text{Cl}, -\\text{Br}, -\\text{I}$), nitroso ($-\\text{NO}$), and nitro ($-\\text{NO}_2$) are always treated as substituents. Alcohols ($-\\text{OH}$), amines ($-\\text{NH}_2$), and thioalcohols ($-\\text{SH}$) have suffixes (`-ol`, `-amine`, `-thiol`) when they are the principal functional group."
+  },
+  {
+    "id": "func-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the correct IUPAC name of $\\text{CH}_3-\\text{CH}(\\text{NH}_2)-\\text{CH}(\\text{Cl})-\\text{CH}(\\text{OH})-\\text{CH}_3$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2-amino-3-chloropentan-4-ol"
+      },
+      {
+        "id": "B",
+        "text": "4-amino-3-chloropentan-2-ol"
+      },
+      {
+        "id": "C",
+        "text": "3-chloro-4-aminopentan-2-ol"
+      },
+      {
+        "id": "D",
+        "text": "4-amino-3-chloro-2-hydroxypentane"
+      }
+    ],
+    "answer": "B",
+    "solution": "The $-\\text{OH}$ group has higher priority than $-\\text{NH}_2$ and $-\\text{Cl}$, so it is the principal functional group (`-ol`) and receives the lowest locant (2) by numbering from the right. The substituents at C-4 (`amino`) and C-3 (`chloro`) are listed alphabetically, giving `4-amino-3-chloropentan-2-ol`."
+  },
+  {
+    "id": "func-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When a $-\\text{CONH}_2$ group is directly attached to a cyclohexane ring, which suffix is used for the principal functional group?",
+    "options": [
+      {
+        "id": "A",
+        "text": "amide"
+      },
+      {
+        "id": "B",
+        "text": "carbamoyl"
+      },
+      {
+        "id": "C",
+        "text": "carboxamide"
+      },
+      {
+        "id": "D",
+        "text": "carbonyl amide"
+      }
+    ],
+    "answer": "C",
+    "solution": "When a chain-terminating functional group is directly attached to a ring, the ring is the parent chain and the carbon-excluded special suffix is used. For $-\\text{CONH}_2$, the special suffix is `carboxamide` (e.g., `cyclohexanecarboxamide`). `Carbamoyl` is the prefix when $-\\text{CONH}_2$ is subordinate."
+  },
+  {
+    "id": "func-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following is the correct IUPAC name for $\\text{CH}_3-\\text{CH}_2-\\text{CH}(\\text{CH}_3)-\\text{CH}=\\text{CH}-\\text{CH}_2-\\text{CHO}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "3-methylhept-4-en-7-al"
+      },
+      {
+        "id": "B",
+        "text": "5-methylhept-3-en-1-al"
+      },
+      {
+        "id": "C",
+        "text": "5-methylhept-4-en-1-al"
+      },
+      {
+        "id": "D",
+        "text": "5-ethylhex-3-en-1-al"
+      }
+    ],
+    "answer": "B",
+    "solution": "The longest chain containing both the principal functional group ($-\\text{CHO}$) and the double bond has 7 carbons (`hept-`). Numbering starts at the $-\\text{CHO}$ carbon (C-1), placing the double bond at C-3 (`3-en`) and the methyl group at C-5, giving `5-methylhept-3-en-1-al`."
+  },
+  {
+    "id": "func-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the polyfunctional compound $\\text{O}=\\text{CH}-\\text{CH}_2-\\text{CH}_2-\\text{C}(=\\text{O})-\\text{CH}_2-\\text{COOH}$, which pair of names are both valid IUPAC representations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "3,6-dioxohexanoic acid or 5-formyl-3-oxopentanoic acid"
+      },
+      {
+        "id": "B",
+        "text": "1,4-dioxohexanoic acid or 1-formyl-3-oxopentanoic acid"
+      },
+      {
+        "id": "C",
+        "text": "6-al-3-oxohexanoic acid or 5-keto-3-formylpentanoic acid"
+      },
+      {
+        "id": "D",
+        "text": "3,6-diformylhexanoic acid or 5-oxo-3-formylpentanoic acid"
+      }
+    ],
+    "answer": "A",
+    "solution": "Carboxylic acid ($-\\text{COOH}$, priority 1) is the principal functional group at C-1. Including the $-\\text{CHO}$ carbon as C-6 gives a 6-carbon chain with two `oxo` oxygens at C-3 and C-6 (`3,6-dioxohexanoic acid`). Excluding the $-\\text{CHO}$ carbon treats $-\\text{CHO}$ as a `formyl` substituent at C-5 on a 5-carbon chain (`5-formyl-3-oxopentanoic acid`)."
+  }
+]

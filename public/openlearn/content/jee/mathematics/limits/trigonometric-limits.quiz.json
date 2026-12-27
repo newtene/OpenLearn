@@ -1,0 +1,158 @@
+[
+  {
+    "id": "trg-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which condition is required for the standard limit $\\lim_{x \\to 0} \\frac{\\sin x}{x} = 1$ to hold?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x$ must be measured in radians"
+      },
+      {
+        "id": "B",
+        "text": "$x$ must be measured in degrees"
+      },
+      {
+        "id": "C",
+        "text": "$x$ must be a positive integer"
+      },
+      {
+        "id": "D",
+        "text": "$x$ must approach $\\pi$ instead of $0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The standard trigonometric limit $\\lim_{x \\to 0} \\frac{\\sin x}{x} = 1$ holds only when $x$ is measured in radians, because the geometric proof compares $\\sin x$, arc length $x$, and $\\tan x$ on a unit circle."
+  },
+  {
+    "id": "trg-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the value of $\\lim_{x \\to 1} \\frac{\\sin(\\ln x)}{\\ln x}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$e$"
+      },
+      {
+        "id": "D",
+        "text": "Does not exist"
+      }
+    ],
+    "answer": "B",
+    "solution": "Let $f(x) = \\ln x$. As $x \\to 1$, $\\lim_{x \\to 1} \\ln x = \\ln 1 = 0$. By the generalized trigonometric limit form $\\lim_{x \\to a} \\frac{\\sin(f(x))}{f(x)} = 1$ whenever $\\lim_{x \\to a} f(x) = 0$, the limit equals $1$."
+  },
+  {
+    "id": "trg-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Evaluate $\\lim_{x \\to 0} \\frac{x^3 \\cot x}{1 - \\cos x}$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$2$"
+      },
+      {
+        "id": "D",
+        "text": "$4$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Rewrite $\\cot x = \\frac{\\cos x}{\\sin x}$ and multiply numerator and denominator by $(1 + \\cos x)$:\n$$\\lim_{x \\to 0} \\frac{x^3 \\cos x (1 + \\cos x)}{\\sin x (1 - \\cos^2 x)} = \\lim_{x \\to 0} \\left(\\frac{x}{\\sin x}\\right)^3 \\cos x (1 + \\cos x) = 1^3 \\cdot 1 \\cdot (1 + 1) = 2.$$"
+  },
+  {
+    "id": "trg-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Evaluate $\\lim_{n \\to \\infty} \\frac{\\sin(a/n)}{\\tan(b/(n+1))}$, where $b \\neq 0$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{b}{a}$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{a}{b}$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "C",
+    "solution": "As $n \\to \\infty$, both $\\frac{a}{n} \\to 0$ and $\\frac{b}{n+1} \\to 0$. Rewriting the expression as\n$$\\lim_{n \\to \\infty} \\left(\\frac{\\sin(a/n)}{a/n}\\right)\\left(\\frac{b/(n+1)}{\\tan(b/(n+1))}\\right)\\cdot\\frac{a}{b}\\left(1 + \\frac{1}{n}\\right) = 1 \\cdot 1 \\cdot \\frac{a}{b}(1) = \\frac{a}{b}.$$"
+  },
+  {
+    "id": "trg-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Evaluate $\\lim_{x \\to 0} \\frac{(2 + x)\\sin(2 + x) - 2\\sin 2}{x}$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\cos 2 + \\sin 2$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\cos 2 - \\sin 2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\cos 2 + 2\\sin 2$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\sin 2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Split the numerator as $2(\\sin(2+x) - \\sin 2) + x\\sin(2+x)$:\n$$\\lim_{x \\to 0} \\left(\\frac{2 \\cdot 2\\cos(2 + x/2)\\sin(x/2)}{x} + \\sin(2+x)\\right) = \\lim_{x \\to 0} 2\\cos\\left(2 + \\frac{x}{2}\\right)\\frac{\\sin(x/2)}{x/2} + \\lim_{x \\to 0} \\sin(2+x) = 2\\cos 2 + \\sin 2.$$"
+  },
+  {
+    "id": "trg-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Evaluate $\\lim_{x \\to 0} \\frac{\\tan^{-1}(x) + \\sin^{-1}(2x)}{x}$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$3$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{3}{2}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Split the fraction into two limits:\n$$\\lim_{x \\to 0} \\frac{\\tan^{-1}(x)}{x} + \\lim_{x \\to 0} 2 \\cdot \\frac{\\sin^{-1}(2x)}{2x} = 1 + 2(1) = 3.$$"
+  }
+]

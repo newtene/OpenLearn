@@ -1,0 +1,158 @@
+[
+  {
+    "id": "thrm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which set of conditions defines the standard state for a chemical reaction in solution and gas phase?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$P = 1\\text{ bar}$, concentration $= 1\\text{ M}$, default $T = 25^\\circ\\text{C}$ ($298\\text{ K}$)"
+      },
+      {
+        "id": "B",
+        "text": "$P = 1\\text{ atm}$, concentration $= 0.1\\text{ M}$, default $T = 0^\\circ\\text{C}$ ($273\\text{ K}$)"
+      },
+      {
+        "id": "C",
+        "text": "$P = 1\\text{ bar}$, concentration $= 1\\text{ M}$, fixed $T = 0\\text{ K}$"
+      },
+      {
+        "id": "D",
+        "text": "$P = 10\\text{ bar}$, concentration $= 1\\text{ M}$, default $T = 100^\\circ\\text{C}$ ($373\\text{ K}$)"
+      }
+    ],
+    "answer": "A",
+    "solution": "The standard state is defined as $P = 1\\text{ bar}$, concentration $= 1\\text{ M}$, and any specified temperature with a default of $25^\\circ\\text{C}$ ($298\\text{ K}$)."
+  },
+  {
+    "id": "thrm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "At chemical equilibrium, which condition holds true in the relation $\\Delta G = \\Delta G^\\circ + RT \\ln Q$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\Delta G^\\circ = 0$ and $Q = 1$"
+      },
+      {
+        "id": "B",
+        "text": "$\\Delta G = 0$ and $Q = K_{\\text{eq}}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\Delta G = \\Delta G^\\circ$ and $Q = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$\\Delta G > 0$ and $Q = K_{\\text{eq}}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At equilibrium, the net Gibbs free energy change is zero ($\\Delta G = 0$) and the reaction quotient equals the equilibrium constant ($Q = K_{\\text{eq}}$), yielding $\\Delta G^\\circ = -RT \\ln K_{\\text{eq}}$."
+  },
+  {
+    "id": "thrm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For a reversible reaction with $\\Delta H^\\circ = 0$, $K_1$ and $K_2$ are the equilibrium constants at temperatures $T_1$ and $T_2$ ($T_1 < T_2$). Which statement is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$K_1 > K_2$ at high temperature"
+      },
+      {
+        "id": "B",
+        "text": "$K_1 < K_2$ at high temperature"
+      },
+      {
+        "id": "C",
+        "text": "$K_1 = K_2$ only at $298\\text{ K}$"
+      },
+      {
+        "id": "D",
+        "text": "$K_1 = K_2$ at any temperature"
+      }
+    ],
+    "answer": "D",
+    "solution": "From the Van't Hoff equation, $\\ln(K_2/K_1) = \\frac{\\Delta H^\\circ}{R}\\left(\\frac{1}{T_1} - \\frac{1}{T_2}\\right)$. When $\\Delta H^\\circ = 0$, $\\ln(K_2/K_1) = 0$, so $K_1 = K_2$ at any temperature."
+  },
+  {
+    "id": "thrm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For the reaction $2\\text{NO}(g) \\rightleftharpoons \\text{N}_2(g) + \\text{O}_2(g)$, $\\Delta H = -43.5\\text{ kcal}$. Which statement is true for the reverse reaction $\\text{N}_2(g) + \\text{O}_2(g) \\rightleftharpoons 2\\text{NO}(g)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$K$ is independent of $T$"
+      },
+      {
+        "id": "B",
+        "text": "$K$ decreases as $T$ decreases"
+      },
+      {
+        "id": "C",
+        "text": "$K$ increases as $T$ decreases"
+      },
+      {
+        "id": "D",
+        "text": "$K$ varies with the addition of $\\text{NO}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $\\text{N}_2(g) + \\text{O}_2(g) \\rightleftharpoons 2\\text{NO}(g)$, reversing the given reaction gives $\\Delta H = +43.5\\text{ kcal}$ (endothermic). For endothermic reactions, $K_{\\text{eq}}$ increases with increasing temperature and decreases as temperature decreases."
+  },
+  {
+    "id": "thrm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For the reaction $2\\text{NOCl}(g) \\rightleftharpoons 2\\text{NO}(g) + \\text{Cl}_2(g)$, $\\Delta H^\\circ = 18\\text{ kcal}$ and $\\Delta S^\\circ = 30\\text{ cal K}^{-1}$ at $300\\text{ K}$. Taking $R = 2\\text{ cal mol}^{-1}\\text{ K}^{-1}$, what is the standard equilibrium constant $K_p^\\circ$ at $300\\text{ K}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$e^{15}$"
+      },
+      {
+        "id": "B",
+        "text": "$e^{-15}$"
+      },
+      {
+        "id": "C",
+        "text": "$e^{-18}$"
+      },
+      {
+        "id": "D",
+        "text": "$e^{-12}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $\\Delta G^\\circ = \\Delta H^\\circ - T\\Delta S^\\circ = -RT \\ln K_p^\\circ$: $18 - 300 \\times \\frac{30}{1000} = -\\frac{2}{1000} \\times 300 \\ln K_p^\\circ$, which gives $9 = -0.6 \\ln K_p^\\circ \\implies \\ln K_p^\\circ = -15 \\implies K_p^\\circ = e^{-15}$."
+  },
+  {
+    "id": "thrm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a linear Van't Hoff plot of $\\ln K_{\\text{eq}}$ versus $1/T$, assuming $\\Delta H^\\circ$ and $\\Delta S^\\circ$ are constant over the temperature range, what are the slope and y-intercept?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Slope $= -\\Delta H^\\circ / R$, y-intercept $= \\Delta S^\\circ / R$"
+      },
+      {
+        "id": "B",
+        "text": "Slope $= \\Delta H^\\circ / R$, y-intercept $= -\\Delta S^\\circ / R$"
+      },
+      {
+        "id": "C",
+        "text": "Slope $= -\\Delta S^\\circ / R$, y-intercept $= \\Delta H^\\circ / R$"
+      },
+      {
+        "id": "D",
+        "text": "Slope $= -\\Delta H^\\circ / (2.303 R)$, y-intercept $= \\Delta S^\\circ / R$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Dividing $\\Delta H^\\circ - T\\Delta S^\\circ = -RT \\ln K_{\\text{eq}}$ by $-RT$ yields $\\ln K_{\\text{eq}} = \\left(\\frac{-\\Delta H^\\circ}{R}\\right)\\left(\\frac{1}{T}\\right) + \\frac{\\Delta S^\\circ}{R}$, so a plot of $\\ln K_{\\text{eq}}$ versus $1/T$ has slope $-\\Delta H^\\circ / R$ and y-intercept $\\Delta S^\\circ / R$."
+  }
+]

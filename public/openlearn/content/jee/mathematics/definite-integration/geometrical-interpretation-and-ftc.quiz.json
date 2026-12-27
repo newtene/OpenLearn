@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ftc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $f(x) < 0$ for all $x \\in [a, b]$ with $a < b$, what is true about $\\int_a^b f(x)\\,dx$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is always positive"
+      },
+      {
+        "id": "B",
+        "text": "It is always negative"
+      },
+      {
+        "id": "C",
+        "text": "It is always zero"
+      },
+      {
+        "id": "D",
+        "text": "Its sign cannot be determined"
+      }
+    ],
+    "answer": "B",
+    "solution": "When $a < b$ (left-to-right integration) and $f(x) < 0$ throughout $[a, b]$, the entire region lies below the $x$-axis, so its algebraic area $\\int_a^b f(x)\\,dx$ is always negative."
+  },
+  {
+    "id": "ftc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the value of $\\int_{-1}^2 x\\,dx$ using the algebraic sum of areas?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{5}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{3}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$2$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{3}{2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "On $[-1, 0]$, the triangle lies below the $x$-axis with area $\\frac{1}{2}(1)(1) = \\frac{1}{2}$, entering as $-\\frac{1}{2}$. On $[1]$, the triangle lies above the $x$-axis with area $\\frac{1}{2}(2)(2) = 2$, entering as $+2$. Thus $\\int_{-1}^2 x\\,dx = -\\frac{1}{2} + 2 = \\frac{3}{2}$."
+  },
+  {
+    "id": "ftc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A continuous curve $y = f(x)$ crosses the $x$-axis at $c, d, e$ ($a < c < d < e < b$). The unsigned areas are $5$ (below, on $[a, c]$), $20$ (above, on $[c, d]$), $7$ (below, on $[d, e]$), and $2$ (above, on $[e, b]$). What is $\\int_e^c f(x)\\,dx$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$13$"
+      },
+      {
+        "id": "B",
+        "text": "$-13$"
+      },
+      {
+        "id": "C",
+        "text": "$27$"
+      },
+      {
+        "id": "D",
+        "text": "$-27$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The integral $\\int_e^c f(x)\\,dx$ runs right to left from $e$ to $c$. Under right-to-left sign convention, $[d, e]$ (below $x$-axis) enters as $+7$, and $[c, d]$ (above $x$-axis) enters as $-20$. Hence $\\int_e^c f(x)\\,dx = 7 - 20 = -13$."
+  },
+  {
+    "id": "ftc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $f(x)$ is continuous on $[1, 2]$ with $f(x) \\ge 0$ for all $x \\in [1, 2]$ and $\\int_4^8 f(x)\\,dx = 0$, what is $f(6)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$6$"
+      },
+      {
+        "id": "D",
+        "text": "Cannot be determined"
+      }
+    ],
+    "answer": "A",
+    "solution": "Since $f(x) \\ge 0$ and continuous, if $f(x) > 0$ anywhere in $[3, 4]$, then $\\int_4^8 f(x)\\,dx$ would be strictly positive. Because $\\int_4^8 f(x)\\,dx = 0$, we must have $f(x) = 0$ for all $x \\in [3, 4]$, so $f(6) = 0$."
+  },
+  {
+    "id": "ftc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $f(x) = \\int_0^x (t - 1)(t - 2)^2\\,dt$. At which value of $x$ does $f(x)$ attain a local minimum?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$x = 1$"
+      },
+      {
+        "id": "C",
+        "text": "$x = 2$"
+      },
+      {
+        "id": "D",
+        "text": "$x = \\frac{3}{2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By FTC Part 1, $f'(x) = (x - 1)(x - 2)^2$. Since $(x - 2)^2 \\ge 0$ everywhere, $f'(x) < 0$ for $x < 1$ and $f'(x) > 0$ for $x > 1$ ($x \\neq 2$). Because $f'(x)$ changes sign from negative to positive at $x = 1$, $f(x)$ has a local minimum at $x = 1$."
+  },
+  {
+    "id": "ftc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $\\frac{d}{dx}f(x) = \\frac{e^{\\sin x}}{x}$ for $x > 0$ and $\\int_1^4 \\frac{2e^{\\sin(x^2)}}{x}\\,dx = f(k) - f(1)$, what is the value of $k$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2$"
+      },
+      {
+        "id": "B",
+        "text": "$4$"
+      },
+      {
+        "id": "C",
+        "text": "$8$"
+      },
+      {
+        "id": "D",
+        "text": "$16$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Rewrite the integral as $\\int_1^4 \\frac{2x e^{\\sin(x^2)}}{x^2}\\,dx$ and substitute $t = x^2$ ($dt = 2x\\,dx$). The limits become $t = 1$ to $t = 16$, giving $\\int_1^{16} \\frac{e^{\\sin t}}{t}\\,dt = \\int_1^{16} f'(t)\\,dt = f(16) - f(1)$ by FTC Part 2. Thus $k = 16$."
+  }
+]

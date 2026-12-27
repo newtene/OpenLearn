@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pst-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A pendulum clock keeps correct time at temperature $\\theta_0$. If the ambient temperature drops to $\\theta < \\theta_0$, how does the clock behave?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its time period decreases, so the clock becomes fast and gains time."
+      },
+      {
+        "id": "B",
+        "text": "Its time period increases, so the clock becomes slow and loses time."
+      },
+      {
+        "id": "C",
+        "text": "Its time period stays constant, so it continues to keep correct time."
+      },
+      {
+        "id": "D",
+        "text": "Its time period decreases, so the clock becomes slow and loses time."
+      }
+    ],
+    "answer": "A",
+    "solution": "When $\\theta < \\theta_0$, the pendulum rod contracts, reducing its length $L'$. Since $T' = 2\\pi\\sqrt{L'/g}$, the time period decreases ($T' < T$), meaning the clock ticks faster and gains time."
+  },
+  {
+    "id": "pst-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A uniform metal rod is fixed rigidly at one end while its other end is completely free. If the temperature of the rod is increased by $\\Delta\\theta$, what is the thermal strain produced in the rod?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\alpha \\Delta\\theta$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{2}\\alpha \\Delta\\theta$"
+      },
+      {
+        "id": "C",
+        "text": "Zero"
+      },
+      {
+        "id": "D",
+        "text": "$-\\alpha \\Delta\\theta$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Because one end of the rod is free, the rod can expand without any external restriction. In the absence of constraint, no thermal stress or thermal strain is produced."
+  },
+  {
+    "id": "pst-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A bar measured with a Vernier caliper at $10^\\circ\\text{C}$ gives a reading of $180\\text{ mm}$. The caliper scale was graduated at $20^\\circ\\text{C}$ and has $\\alpha = 1.1 \\times 10^{-5}\\ ^\\circ\\text{C}^{-1}$. Assuming the length of the bar does not change, what is the measurement error?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.98 \\times 10^{-1}\\text{ mm}$"
+      },
+      {
+        "id": "B",
+        "text": "$1.98 \\times 10^{-2}\\text{ mm}$"
+      },
+      {
+        "id": "C",
+        "text": "$1.98 \\times 10^{-3}\\text{ mm}$"
+      },
+      {
+        "id": "D",
+        "text": "$1.98 \\times 10^{-4}\\text{ mm}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $\\text{True measurement} = \\text{Scale reading}\\,[1 + \\alpha(\\theta - \\theta_0)] = 180[1 + 1.1 \\times 10^{-5} \\times (10 - 20)] = 180(1 - 1.1 \\times 10^{-4})\\text{ mm}$. The error is $180 - 180(1 - 1.1 \\times 10^{-4}) = 180 \\times 1.1 \\times 10^{-4} = 1.98 \\times 10^{-2}\\text{ mm}$."
+  },
+  {
+    "id": "pst-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A bimetallic strip is made of brass ($\\alpha_1 = 19 \\times 10^{-6}\\ ^\\circ\\text{C}^{-1}$) and steel ($\\alpha_2 = 12 \\times 10^{-6}\\ ^\\circ\\text{C}^{-1}$) bonded together. When the strip is heated, how does it bend?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It bends into an arc with brass on the outer side (larger radius) and steel on the inner side."
+      },
+      {
+        "id": "B",
+        "text": "It bends into an arc with steel on the outer side (larger radius) and brass on the inner side."
+      },
+      {
+        "id": "C",
+        "text": "It remains straight because both metals expand together."
+      },
+      {
+        "id": "D",
+        "text": "It twists helically without forming a circular arc."
+      }
+    ],
+    "answer": "A",
+    "solution": "Because brass has a larger coefficient of linear expansion than steel, it expands more when heated. Since the two strips are bonded together, the longer brass strip must lie on the outer side of the arc with a larger radius than the steel strip."
+  },
+  {
+    "id": "pst-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A bimetallic strip of initial length $L_0$ and layer separation $d$ has coefficients of linear expansion $\\alpha_1$ and $\\alpha_2$ ($\\alpha_1 > \\alpha_2$). When heated by $\\Delta\\theta$, it bends into a circular arc of mean radius $R$. Which equation correctly relates $R$ to the expansion coefficients?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$$\\frac{R + d/2}{R - d/2} = \\frac{1 + \\alpha_1 \\Delta\\theta}{1 + \\alpha_2 \\Delta\\theta}$$"
+      },
+      {
+        "id": "B",
+        "text": "$$\\frac{R + d}{R - d} = \\frac{1 + \\alpha_1 \\Delta\\theta}{1 + \\alpha_2 \\Delta\\theta}$$"
+      },
+      {
+        "id": "C",
+        "text": "$$\\frac{R + d/2}{R - d/2} = \\frac{1 + \\alpha_2 \\Delta\\theta}{1 + \\alpha_1 \\Delta\\theta}$$"
+      },
+      {
+        "id": "D",
+        "text": "$$\\frac{R}{R - d/2} = \\frac{\\alpha_1 \\Delta\\theta}{\\alpha_2 \\Delta\\theta}$$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The outer layer has arc length $(R + d/2)\\phi = L_0(1 + \\alpha_1 \\Delta\\theta)$ and the inner layer has arc length $(R - d/2)\\phi = L_0(1 + \\alpha_2 \\Delta\\theta)$. Dividing the first equation by the second gives $\\frac{R + d/2}{R - d/2} = \\frac{1 + \\alpha_1 \\Delta\\theta}{1 + \\alpha_2 \\Delta\\theta}$."
+  },
+  {
+    "id": "pst-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two rods of equal cross-sectional area $A$ with properties $(\\alpha_1, L_1, Y_1)$ and $(\\alpha_2, L_2, Y_2)$ are joined end-to-end and fixed between rigid walls. When the temperature increases by $\\Delta T$, what is the shift $x$ of their interface toward rod 2?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$$x = \\frac{(Y_1 \\alpha_1 - Y_2 \\alpha_2)\\Delta T}{\\frac{Y_1}{L_1} + \\frac{Y_2}{L_2}}$$"
+      },
+      {
+        "id": "B",
+        "text": "$$x = \\frac{(Y_1 \\alpha_1 + Y_2 \\alpha_2)\\Delta T}{\\frac{Y_1}{L_1} + \\frac{Y_2}{L_2}}$$"
+      },
+      {
+        "id": "C",
+        "text": "$$x = \\frac{(L_1 \\alpha_1 - L_2 \\alpha_2)\\Delta T}{Y_1 + Y_2}$$"
+      },
+      {
+        "id": "D",
+        "text": "$$x = \\frac{(Y_1 \\alpha_1 - Y_2 \\alpha_2)\\Delta T}{Y_1 L_1 + Y_2 L_2}$$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Equating the compressive forces $F_1 = F_2$ gives $\\frac{Y_1 A(L_1 \\alpha_1 \\Delta T - x)}{L_1} = \\frac{Y_2 A(L_2 \\alpha_2 \\Delta T + x)}{L_2}$. Solving for $x$ yields $x = \\frac{(Y_1 \\alpha_1 - Y_2 \\alpha_2)\\Delta T}{\\frac{Y_1}{L_1} + \\frac{Y_2}{L_2}}$."
+  }
+]

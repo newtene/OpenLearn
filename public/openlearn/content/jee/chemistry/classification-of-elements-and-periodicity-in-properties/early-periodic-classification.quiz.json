@@ -1,0 +1,158 @@
+[
+  {
+    "id": "his-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to Lavoisier's classification, how are metals distinguished from non-metals?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Metals gain electrons to form anions, while non-metals lose electrons to form cations."
+      },
+      {
+        "id": "B",
+        "text": "Metals lose electrons to form cations, while non-metals gain electrons to form anions."
+      },
+      {
+        "id": "C",
+        "text": "Metals occupy the bottom of Lothar Meyer's curve, while non-metals occupy the peaks."
+      },
+      {
+        "id": "D",
+        "text": "Metals have higher atomic weights than all non-metals."
+      }
+    ],
+    "answer": "B",
+    "solution": "In Lavoisier's classification, metals are elements with a tendency to lose electrons (e.g., $\\text{Na} \\rightarrow \\text{Na}^+ + e^-$), whereas non-metals are elements with a tendency to gain electrons (e.g., $\\text{F} + e^- \\rightarrow \\text{F}^-$)."
+  },
+  {
+    "id": "his-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In Dobereiner's triad $(\\text{Cl}, \\text{Br}, \\text{I})$, the atomic weights of $\\text{Cl}$ and $\\text{I}$ are $35.5$ and $127$, respectively. What is the mean value predicted by Dobereiner's rule for $\\text{Br}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$79.8$"
+      },
+      {
+        "id": "B",
+        "text": "$80.0$"
+      },
+      {
+        "id": "C",
+        "text": "$81.25$"
+      },
+      {
+        "id": "D",
+        "text": "$88.5$"
+      }
+    ],
+    "answer": "C",
+    "solution": "By Dobereiner's triad rule, the mean of the first and third elements is $\\frac{35.5 + 127}{2} = \\frac{162.5}{2} = 81.25$, which is close to the actual atomic weight of bromine ($80$)."
+  },
+  {
+    "id": "his-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For which of the following pairs is Newland's octave rule NOT applicable?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Li}, \\text{Na}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{C}, \\text{Si}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Mg}, \\text{Ca}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Cl}, \\text{Br}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Newland's octave rule is valid only up to calcium ($\\text{Ca}$). Because bromine ($\\text{Br}$) lies after calcium, the presence of d-block elements creates an 18-element gap instead of an 8-element interval, so the rule does not apply to $(\\text{Cl}, \\text{Br})$."
+  },
+  {
+    "id": "his-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "On Lothar Meyer's curve of atomic volume versus atomic weight, which set of elements occupies the descending positions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alkali metals ($\\text{Li}, \\text{Na}, \\text{K}, \\text{Rb}, \\text{Cs}$)"
+      },
+      {
+        "id": "B",
+        "text": "Alkaline earth metals ($\\text{Be}, \\text{Mg}, \\text{Ca}, \\text{Sr}, \\text{Ba}$)"
+      },
+      {
+        "id": "C",
+        "text": "Halogens ($\\text{F}, \\text{Cl}, \\text{Br}, \\text{I}$)"
+      },
+      {
+        "id": "D",
+        "text": "Metalloids and transition metals"
+      }
+    ],
+    "answer": "B",
+    "solution": "On Lothar Meyer's curve, alkali metals occupy the peaks, alkaline earth metals occupy the descending positions, metalloids and transition metals occupy the bottom part, and halogens occupy the ascending positions."
+  },
+  {
+    "id": "his-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why did the discovery of inert gases force chemists to drop Newland's octave rule?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inert gases had negative atomic volumes on Lothar Meyer's curve."
+      },
+      {
+        "id": "B",
+        "text": "When inert gases were included, the inert gas became the 8th element from the alkali metal, breaking the similarity between the 1st and 8th elements."
+      },
+      {
+        "id": "C",
+        "text": "Inert gases formed triads with halogens instead of octaves."
+      },
+      {
+        "id": "D",
+        "text": "Inert gases were metalloids that could not be placed in Lavoisier's scheme."
+      }
+    ],
+    "answer": "B",
+    "solution": "Inert gases were unknown when Newlands proposed his rule in 1865. Once discovered and placed in the table, an inert gas became the 8th element after an alkali metal, meaning the 8th element no longer shared properties with the 1st."
+  },
+  {
+    "id": "his-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement best summarizes the conclusion Lothar Meyer drew from his 1869 curve, and how did it influence later classification?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chemical properties are a periodic function of atomic number, forming the basis of Bohr's table."
+      },
+      {
+        "id": "B",
+        "text": "Every 8th element has identical atomic volume, forming the basis of Dobereiner's triads."
+      },
+      {
+        "id": "C",
+        "text": "Physical properties of elements are a periodic function of their atomic weight, forming the basis of Mendeleev's periodic table."
+      },
+      {
+        "id": "D",
+        "text": "Metalloids and halogens always have identical atomic weights at the bottom of the curve."
+      }
+    ],
+    "answer": "C",
+    "solution": "From his plot of atomic weight versus atomic volume, Lothar Meyer concluded that the physical properties of elements are a periodic function of their atomic weight, which became the basis of Mendeleev's periodic table."
+  }
+]

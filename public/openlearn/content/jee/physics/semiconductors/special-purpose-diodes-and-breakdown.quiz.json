@@ -1,0 +1,158 @@
+[
+  {
+    "id": "spd-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which semiconductor material is commonly used in LEDs to emit visible light radiation, and what is the approximate reverse breakdown voltage of an LED?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pure silicon ($\\text{Si}$); about $35\\text{ V}$"
+      },
+      {
+        "id": "B",
+        "text": "Phosphorus-doped gallium arsenide ($\\text{GaAs}$); about $5\\text{ V}$"
+      },
+      {
+        "id": "C",
+        "text": "Cadmium sulphide ($\\text{CdS}$); about $25\\text{ V}$"
+      },
+      {
+        "id": "D",
+        "text": "Pure germanium ($\\text{Ge}$); about $12\\text{ V}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For visible radiation, phosphorus-doped $\\text{GaAs}$ is commonly used in LEDs. LEDs have a very low reverse breakdown voltage of about $5\\text{ V}$."
+  },
+  {
+    "id": "spd-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why is a photodiode operated in reverse bias rather than forward bias to measure light intensity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Forward bias produces no current when illuminated"
+      },
+      {
+        "id": "B",
+        "text": "In reverse bias, the dark current is small, making it easier to observe changes in current with light intensity"
+      },
+      {
+        "id": "C",
+        "text": "Reverse bias increases the band gap of the semiconductor"
+      },
+      {
+        "id": "D",
+        "text": "Photocurrent in reverse bias is due to majority carriers only"
+      }
+    ],
+    "answer": "B",
+    "solution": "Although forward-bias current is larger than reverse-bias current, in reverse bias the baseline dark current is very small (in $\\mu\\text{A}$), so changes in minority-carrier photocurrent with light intensity are much easier to observe."
+  },
+  {
+    "id": "spd-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement correctly distinguishes Zener breakdown from Avalanche breakdown in a $p$-$n$ junction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Zener breakdown occurs in lightly doped junctions with a thick depletion layer"
+      },
+      {
+        "id": "B",
+        "text": "Avalanche breakdown breaks covalent bonds directly via the electric field without carrier collisions"
+      },
+      {
+        "id": "C",
+        "text": "Zener breakdown occurs at lower breakdown voltage in heavily doped junctions with a thin depletion layer and causes no permanent damage"
+      },
+      {
+        "id": "D",
+        "text": "Zener breakdown permanently damages the junction due to heating from repetitive collisions"
+      }
+    ],
+    "answer": "C",
+    "solution": "Zener breakdown dominates at lower breakdown voltages in heavily doped junctions with thin depletion layers, where the high electric field directly breaks covalent bonds without permanent damage. Avalanche breakdown occurs at high voltages in lightly doped, thick depletion layers via carrier collisions and can cause permanent heating damage."
+  },
+  {
+    "id": "spd-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A solar cell operates without external biasing when incident photons satisfy $h\\nu > E_g$. Which set lists suitable materials for solar cells?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Si}$, $\\text{GaAs}$, $\\text{CdS}$, and $\\text{CdSe}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Cu}$, $\\text{Al}$, $\\text{Fe}$, and $\\text{Ag}$"
+      },
+      {
+        "id": "C",
+        "text": "Only pure $\\text{Ge}$ and $\\text{Sn}$"
+      },
+      {
+        "id": "D",
+        "text": "Glass, mica, and quartz"
+      }
+    ],
+    "answer": "A",
+    "solution": "Suitable materials for solar cells operating in photovoltaic mode are silicon ($\\text{Si}$), gallium arsenide ($\\text{GaAs}$), cadmium sulphide ($\\text{CdS}$), and cadmium selenide ($\\text{CdSe}$)."
+  },
+  {
+    "id": "spd-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a Zener voltage regulator, $V_z = 6\\text{ V}$, the series resistance is $R = 20\\text{ }\\Omega$, and the load resistance is $R_L = 120\\text{ }\\Omega$. If the unregulated input voltage is $V_{in} = 10\\text{ V}$, what is the Zener diode current $I_Z$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$50\\text{ mA}$"
+      },
+      {
+        "id": "B",
+        "text": "$150\\text{ mA}$"
+      },
+      {
+        "id": "C",
+        "text": "$200\\text{ mA}$"
+      },
+      {
+        "id": "D",
+        "text": "$250\\text{ mA}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In breakdown, $V_0 = V_z = 6\\text{ V}$. The total current through $R$ is $I = \\frac{V_{in} - V_z}{R} = \\frac{10 - 6}{20} = 0.20\\text{ A} = 200\\text{ mA}$. The load current is $I_L = \\frac{V_z}{R_L} = \\frac{6}{120} = 0.05\\text{ A} = 50\\text{ mA}$. Therefore, $I_Z = I - I_L = 200\\text{ mA} - 50\\text{ mA} = 150\\text{ mA}$."
+  },
+  {
+    "id": "spd-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A $5\\text{ V}$ Zener diode regulator has a series resistor $R = 100\\text{ }\\Omega$ and a load resistor $R_L = 250\\text{ }\\Omega$. What is the minimum input voltage $V_{in,\\min}$ required to maintain a regulated $5\\text{ V}$ output?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5.0\\text{ V}$"
+      },
+      {
+        "id": "B",
+        "text": "$6.0\\text{ V}$"
+      },
+      {
+        "id": "C",
+        "text": "$7.0\\text{ V}$"
+      },
+      {
+        "id": "D",
+        "text": "$8.5\\text{ V}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "At the threshold of regulation, $I_Z = 0$ and $V_0 = V_z = 5\\text{ V}$. The load current is $I_L = \\frac{V_z}{R_L} = \\frac{5}{250} = 0.02\\text{ A} = 20\\text{ mA}$. Since $I = I_L = 0.02\\text{ A}$, the drop across $R$ is $R I = 100 \\times 0.02 = 2.0\\text{ V}$. Thus $V_{in,\\min} = V_z + R I = 5.0\\text{ V} + 2.0\\text{ V} = 7.0\\text{ V}$."
+  }
+]

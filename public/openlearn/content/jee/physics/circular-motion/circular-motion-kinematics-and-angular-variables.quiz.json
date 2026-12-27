@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ang-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the dimensions and SI unit of instantaneous angular velocity $\\vec{\\omega}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[T^{-1}]$ and $\\text{rad/s}$"
+      },
+      {
+        "id": "B",
+        "text": "$[LT^{-1}]$ and $\\text{m/s}$"
+      },
+      {
+        "id": "C",
+        "text": "$[T^{-2}]$ and $\\text{rad/s}^2$"
+      },
+      {
+        "id": "D",
+        "text": "Dimensionless and $\\text{rad}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Instantaneous angular velocity is defined as $\\vec{\\omega} = \\frac{d\\vec{\\theta}}{dt}$. Since angular displacement is dimensionless and time has dimension $[T]$, angular velocity has dimensions $[T^{-1}]$ and SI unit $\\text{rad/s}$."
+  },
+  {
+    "id": "ang-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement correctly describes the vector or scalar nature of angular displacement?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both finite and infinitesimal angular displacements are vectors."
+      },
+      {
+        "id": "B",
+        "text": "Finite angular displacement is a vector, while infinitesimal angular displacement is a scalar."
+      },
+      {
+        "id": "C",
+        "text": "Infinitesimal angular displacement $d\\vec{\\theta}$ is a vector, whereas finite angular displacement $\\theta$ is a scalar."
+      },
+      {
+        "id": "D",
+        "text": "Both finite and infinitesimal angular displacements are scalars."
+      }
+    ],
+    "answer": "C",
+    "solution": "Infinitesimally small angular displacements commute ($d\\vec{\\theta}_1 + d\\vec{\\theta}_2 = d\\vec{\\theta}_2 + d\\vec{\\theta}_1$) and are vectors directed by the right-hand thumb rule. Finite angular displacements do not commute ($\\theta_1 + \\theta_2 \\neq \\theta_2 + \\theta_1$), so finite angular displacement is a scalar."
+  },
+  {
+    "id": "ang-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A wheel rotating at $60\\text{ rev/s}$ is switched off and comes to rest in $2\\text{ minutes}$ under uniform angular retardation. How many revolutions does it make before stopping?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1800$"
+      },
+      {
+        "id": "B",
+        "text": "$3600$"
+      },
+      {
+        "id": "C",
+        "text": "$7200$"
+      },
+      {
+        "id": "D",
+        "text": "$60$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Here $\\omega_0 = 60\\text{ rev/s}$, $\\omega = 0$, and $t = 2 \\times 60 = 120\\text{ s}$. Using $\\theta = \\left(\\frac{\\omega_0 + \\omega}{2}\\right)t$, we get $$\\theta = \\left(\\frac{60 + 0}{2}\\right) \\times 120 = 30 \\times 120 = 3600\\text{ revolutions}.$$"
+  },
+  {
+    "id": "ang-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A particle moves with constant speed $v$ in a circular path of radius $R$. What is the ratio of the magnitude of its average velocity to its instantaneous velocity when it sweeps an angle $\\theta = \\frac{\\pi}{2}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\sqrt{2}}{\\pi}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2}{\\pi}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2\\sqrt{2}}{\\pi}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\pi}{2\\sqrt{2}}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For $\\theta = \\frac{\\pi}{2}$, the displacement is $\\sqrt{R^2 + R^2} = \\sqrt{2}R$ and the time taken is $t = \\frac{\\theta R}{v} = \\frac{\\pi R}{2v}$. Thus, $$v_{\\text{av}} = \\frac{\\sqrt{2}R}{\\pi R / (2v)} = \\frac{2\\sqrt{2}}{\\pi}v.$$ Dividing by the instantaneous speed $v$ gives $\\frac{2\\sqrt{2}}{\\pi}$."
+  },
+  {
+    "id": "ang-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A fan rotating with $\\omega_0 = 80\\text{ rad/s}$ is switched off and decelerates uniformly. After $4n$ rotations, its angular velocity drops to $40\\text{ rad/s}$. What is its angular velocity after $2n$ rotations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$20\\sqrt{10}\\text{ rad/s}$"
+      },
+      {
+        "id": "B",
+        "text": "$60\\text{ rad/s}$"
+      },
+      {
+        "id": "C",
+        "text": "$40\\sqrt{2}\\text{ rad/s}$"
+      },
+      {
+        "id": "D",
+        "text": "$20\\sqrt{5}\\text{ rad/s}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $\\omega^2 = \\omega_0^2 + 2\\alpha\\theta$ for $4n$ rotations and $2n$ rotations: $$40^2 - 80^2 = 2\\alpha(2\\pi \\cdot 4n)$$ $$\\omega_{2n}^2 - 80^2 = 2\\alpha(2\\pi \\cdot 2n)$$ Dividing the two equations gives $\\frac{40^2 - 80^2}{\\omega_{2n}^2 - 80^2} = 2$, so $$\\omega_{2n}^2 = \\frac{40^2 + 80^2}{2} = \\frac{1600 + 6400}{2} = 4000 \\implies \\omega_{2n} = 20\\sqrt{10}\\text{ rad/s}.$$"
+  },
+  {
+    "id": "ang-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A particle starts from rest ($\\omega_0 = 0$) and moves in a circle with constant angular acceleration $\\alpha = 4\\text{ rad/s}^2$. What is its angular displacement during the $3\\text{rd}$ second of its motion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6\\text{ rad}$"
+      },
+      {
+        "id": "B",
+        "text": "$10\\text{ rad}$"
+      },
+      {
+        "id": "C",
+        "text": "$12\\text{ rad}$"
+      },
+      {
+        "id": "D",
+        "text": "$18\\text{ rad}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using the $n\\text{th}$-second angular displacement formula $\\theta_{n\\text{th}} = \\omega_0 + \\frac{\\alpha}{2}(2n - 1)$ with $\\omega_0 = 0$, $\\alpha = 4\\text{ rad/s}^2$, and $n = 3$: $$\\theta_{3\\text{rd}} = 0 + \\frac{4}{2}(2(3) - 1) = 2 \\times 5 = 10\\text{ rad}.$$"
+  }
+]

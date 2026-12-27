@@ -1,0 +1,158 @@
+[
+  {
+    "id": "rws-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A circular body of radius $R$ moves on a rough horizontal surface with center-of-mass velocity $v$ to the right and clockwise angular velocity $\\omega$ such that $v < \\omega R$. What is the direction of the kinetic friction force acting on the body?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Forward (to the right), increasing $v$ and decreasing $\\omega$"
+      },
+      {
+        "id": "B",
+        "text": "Backward (to the left), decreasing $v$ and increasing $\\omega$"
+      },
+      {
+        "id": "C",
+        "text": "Zero, because the body is already in pure rolling"
+      },
+      {
+        "id": "D",
+        "text": "Upward, opposing gravity"
+      }
+    ],
+    "answer": "A",
+    "solution": "When $v < \\omega R$, the point of contact has a net backward velocity relative to the surface. Kinetic friction opposes this relative motion by acting forward (to the right), which increases $v$ and decreases $\\omega$ until $v = \\omega R$."
+  },
+  {
+    "id": "rws-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A uniform disc ($K^2/R^2 = 1/2$) is projected on a rough horizontal surface with pure sliding velocity $v_0$ and $\\omega_0 = 0$. What is its linear velocity once it starts pure rolling?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{v_0}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2v_0}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{5v_0}{7}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{v_0}{3}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For pure sliding transitioning to pure rolling, $v = \\frac{v_0}{1 + K^2/R^2}$. For a disc, $K^2/R^2 = \\frac{1}{2}$, so $v = \\frac{v_0}{1 + 1/2} = \\frac{2v_0}{3}$."
+  },
+  {
+    "id": "rws-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A solid cylinder of radius $R$ is given a clockwise angular velocity $\\omega_0$ and placed gently ($v_0 = 0$) on a rough horizontal surface with coefficient of kinetic friction $\\mu$. What distance does it travel before pure rolling begins?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\omega_0^2 R^2}{9\\mu g}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\omega_0^2 R^2}{18\\mu g}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\omega_0^2 R^2}{6\\mu g}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\omega_0^2 R^2}{2\\mu g}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The cylinder accelerates linearly at $a = \\mu g$ and decelerates angularly at $\\alpha = \\frac{2\\mu g}{R}$, reaching pure rolling at $\\omega = \\frac{\\omega_0}{3}$ and $v = \\frac{\\omega_0 R}{3}$. Using $v^2 = 2as$, we get $s = \\frac{(\\omega_0 R/3)^2}{2\\mu g} = \\frac{\\omega_0^2 R^2}{18\\mu g}$."
+  },
+  {
+    "id": "rws-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A hollow sphere of mass $M$ and radius $R$ is projected on a rough horizontal surface with linear velocity $v_0$ to the right and clockwise angular velocity $\\omega_0 = \\frac{v_0}{2R}$. What is its linear velocity after pure rolling starts?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{3v_0}{5}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{4v_0}{5}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{5v_0}{7}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2v_0}{3}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $v_0 > \\omega_0 R = \\frac{v_0}{2}$, kinetic friction $f$ acts backward, giving $v(t) = v_0 - \\frac{f}{M}t$ and $\\alpha = \\frac{3f}{2MR}$. At pure rolling, $v(t) = R\\omega(t) = \\frac{v_0}{2} + \\frac{3f}{2M}t$. Solving these two equations gives $v(t) = \\frac{4v_0}{5}$."
+  },
+  {
+    "id": "rws-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A uniform disc of mass $m$ and radius $R$ is projected to the right with speed $v$ and anticlockwise angular velocity $\\omega_0$ on a rough horizontal surface. For what value of $\\omega_0$ will the disc eventually come to a complete stop?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{v}{2R}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{v}{R}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2v}{R}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{4v}{R}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For the disc to stop completely, its conserved angular momentum about the point of contact must be zero: $L = mvR - I_{CM}\\omega_0 = 0$. With $I_{CM} = \\frac{1}{2}mR^2$, we get $mvR = \\frac{1}{2}mR^2\\omega_0 \\implies \\omega_0 = \\frac{2v}{R}$."
+  },
+  {
+    "id": "rws-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A hollow sphere is projected horizontally along a rough surface with linear speed $v$ to the right and anticlockwise angular velocity $\\omega_0$. What must the ratio $\\frac{v}{\\omega_0}$ be so that the sphere stops moving after some time?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{R}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2R}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2R}{5}$"
+      },
+      {
+        "id": "D",
+        "text": "$R$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Linear deceleration is $a = \\mu g$, so $v$ reaches zero in $t = \\frac{v}{\\mu g}$. Angular deceleration is $\\alpha = \\frac{\\mu mgR}{\\frac{2}{3}mR^2} = \\frac{3\\mu g}{2R}$, so $\\omega$ reaches zero in $t = \\frac{2\\omega_0 R}{3\\mu g}$. Equating the times gives $\\frac{v}{\\mu g} = \\frac{2\\omega_0 R}{3\\mu g} \\implies \\frac{v}{\\omega_0} = \\frac{2R}{3}$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "rec-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the eccentricity and the angle between the asymptotes of a rectangular hyperbola?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$e = \\sqrt{2}$ and $90^\\circ$"
+      },
+      {
+        "id": "B",
+        "text": "$e = 2$ and $60^\\circ$"
+      },
+      {
+        "id": "C",
+        "text": "$e = \\sqrt{2}$ and $45^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "$e = \\frac{1}{\\sqrt{2}}$ and $90^\\circ$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For a rectangular hyperbola, $b = a$, so $e = \\sqrt{1 + \\frac{b^2}{a^2}} = \\sqrt{2}$. Its asymptotes $y = \\pm x$ have slopes $1$ and $-1$, whose product is $-1$, so the angle between them is $90^\\circ$."
+  },
+  {
+    "id": "rec-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For the rectangular hyperbola $xy = -36$, what are the coordinates of its vertices?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(6, 6)$ and $(-6, -6)$"
+      },
+      {
+        "id": "B",
+        "text": "$(6, -6)$ and $(-6, 6)$"
+      },
+      {
+        "id": "C",
+        "text": "$(6\\sqrt{2}, -6\\sqrt{2})$ and $(-6\\sqrt{2}, 6\\sqrt{2})$"
+      },
+      {
+        "id": "D",
+        "text": "$(18, -2)$ and $(-18, 2)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Comparing $xy = -36$ with $xy = -c^2$ gives $c = 6$. The transverse axis is $y = -x$. Substituting $y = -x$ into $xy = -36$ gives $-x^2 = -36 \\implies x = \\pm 6$, so the vertices are $(6, -6)$ and $(-6, 6)$."
+  },
+  {
+    "id": "rec-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the equation of the chord of the hyperbola $xy = 16$ that is bisected at the point $(5, 6)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5x + 6y = 60$"
+      },
+      {
+        "id": "B",
+        "text": "$6x + 5y = 30$"
+      },
+      {
+        "id": "C",
+        "text": "$6x + 5y = 60$"
+      },
+      {
+        "id": "D",
+        "text": "$3x + 2y = 32$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using $kx + hy = 2hk$ (from $T = S_1$) with $(h, k) = (5, 6)$, we get $6x + 5y = 2(5)(6) = 60$."
+  },
+  {
+    "id": "rec-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following is the equation of a normal to the hyperbola $xy = 16$ having slope $2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2x - y = 3\\sqrt{8}$"
+      },
+      {
+        "id": "B",
+        "text": "$2x + y = 3\\sqrt{8}$"
+      },
+      {
+        "id": "C",
+        "text": "$x - 2y = 3\\sqrt{8}$"
+      },
+      {
+        "id": "D",
+        "text": "$2x - y = 6$"
+      }
+    ],
+    "answer": "A",
+    "solution": "On $xy = 16$, $\\frac{dy}{dx} = -\\frac{y}{x}$, so the normal slope is $\\frac{x}{y} = 2 \\implies x = 2y$. Solving with $xy = 16$ gives $2y^2 = 16 \\implies y = \\pm\\sqrt{8}$ and $x = \\pm 2\\sqrt{8}$. At $(2\\sqrt{8}, \\sqrt{8})$, the normal is $y - \\sqrt{8} = 2(x - 2\\sqrt{8}) \\implies 2x - y = 3\\sqrt{8}$."
+  },
+  {
+    "id": "rec-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A triangle $PQR$ is inscribed in the rectangular hyperbola $xy = c^2$ with vertices $P(ct_1, c/t_1)$, $Q(ct_2, c/t_2)$, and $R(ct_3, c/t_3)$. What are the coordinates of its orthocentre?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\left(\\frac{c}{t_1 t_2 t_3},\\; ct_1 t_2 t_3\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\left(-\\frac{c}{t_1 t_2 t_3},\\; -ct_1 t_2 t_3\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\left(-ct_1 t_2 t_3,\\; -\\frac{c}{t_1 t_2 t_3}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\left(\\frac{c(t_1+t_2+t_3)}{3},\\; \\frac{c}{3}\\left(\\frac{1}{t_1}+\\frac{1}{t_2}+\\frac{1}{t_3}\\right)\\right)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The altitudes from $P$ and $Q$ are $y + ct_1 t_2 t_3 = t_2 t_3\\left(x + \\frac{c}{t_1 t_2 t_3}\\right)$ and $y + ct_1 t_2 t_3 = t_1 t_3\\left(x + \\frac{c}{t_1 t_2 t_3}\\right)$. Solving simultaneously gives the orthocentre $\\left(-\\frac{c}{t_1 t_2 t_3},\\; -ct_1 t_2 t_3\\right)$, which also lies on $xy = c^2$."
+  },
+  {
+    "id": "rec-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A circle $x^2 + y^2 + 2gx + 2fy + k = 0$ intersects the rectangular hyperbola $xy = c^2$ at four points with parameters $t_1, t_2, t_3, t_4$. What is the centre of mean position of these four points?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(-g, -f)$"
+      },
+      {
+        "id": "B",
+        "text": "$(g/2, f/2)$"
+      },
+      {
+        "id": "C",
+        "text": "$(-g/2, -f/2)$"
+      },
+      {
+        "id": "D",
+        "text": "$(0, 0)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Substituting $x = ct, y = c/t$ into the circle gives $c^2 t^4 + 2gct^3 + kt^2 + 2fct + c^2 = 0$. From Vieta's formulas, $\\sum t_i = -\\frac{2g}{c}$ and $\\sum \\frac{1}{t_i} = -\\frac{2f}{c}$ (using $t_1 t_2 t_3 t_4 = 1$). Thus the centre of mean position is $\\left(\\frac{c}{4}\\sum t_i, \\frac{c}{4}\\sum \\frac{1}{t_i}\\right) = (-g/2, -f/2)$."
+  }
+]

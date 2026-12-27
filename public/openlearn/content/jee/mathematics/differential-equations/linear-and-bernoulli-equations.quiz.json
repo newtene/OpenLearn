@@ -1,0 +1,158 @@
+[
+  {
+    "id": "lin-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following differential equations is linear?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{dy}{dx} + xy^2 = 1$"
+      },
+      {
+        "id": "B",
+        "text": "$x^2 \\frac{dy}{dx} + y = e^x$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{dy}{dx} + 3y = xy^2$"
+      },
+      {
+        "id": "D",
+        "text": "$x \\frac{dy}{dx} + y^2 = \\sin x$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In $x^2 \\frac{dy}{dx} + y = e^x$, the dependent variable $y$ and its derivative $\\frac{dy}{dx}$ occur in the first degree only and are not multiplied together. Options (A), (C), and (D) all contain $y^2$, making them non-linear."
+  },
+  {
+    "id": "lin-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the order, degree, and linearity of the differential equation $\\frac{d^2 y}{dx^2} + \\left(\\frac{dy}{dx}\\right)^3 + y^2 = 0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Order $2$, degree $3$, non-linear"
+      },
+      {
+        "id": "B",
+        "text": "Order $2$, degree $1$, linear"
+      },
+      {
+        "id": "C",
+        "text": "Order $2$, degree $1$, non-linear"
+      },
+      {
+        "id": "D",
+        "text": "Order $3$, degree $1$, non-linear"
+      }
+    ],
+    "answer": "C",
+    "solution": "The highest-order derivative is $\\frac{d^2 y}{dx^2}$ (order $2$), and its exponent is $1$ (degree $1$). However, it is non-linear because it contains $\\left(\\frac{dy}{dx}\\right)^3$ and $y^2$. This illustrates that degree $1$ does not imply linearity."
+  },
+  {
+    "id": "lin-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The solution of the differential equation $(x^2 - 1)\\frac{dy}{dx} + 2xy = \\frac{1}{x^2 - 1}$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$y(x^2 - 1) = \\frac{1}{2}\\log\\left|\\frac{x - 1}{x + 1}\\right| + C$"
+      },
+      {
+        "id": "B",
+        "text": "$y(x^2 + 1) = \\frac{1}{2}\\log\\left|\\frac{x - 1}{x + 1}\\right| - C$"
+      },
+      {
+        "id": "C",
+        "text": "$y(x^2 - 1) = \\frac{5}{2}\\log\\left|\\frac{x - 1}{x + 1}\\right| + C$"
+      },
+      {
+        "id": "D",
+        "text": "$y(x^2 - 1) = \\log\\left|\\frac{x - 1}{x + 1}\\right| + C$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Dividing by $(x^2 - 1)$ gives $\\frac{dy}{dx} + \\frac{2x}{x^2 - 1}y = \\frac{1}{(x^2 - 1)^2}$. Here $\\text{I.F.} = e^{\\int \\frac{2x}{x^2 - 1}\\,dx} = x^2 - 1$. Thus $y(x^2 - 1) = \\int \\frac{1}{x^2 - 1}\\,dx + C = \\frac{1}{2}\\log\\left|\\frac{x - 1}{x + 1}\\right| + C$."
+  },
+  {
+    "id": "lin-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "To reduce Bernoulli's equation $\\frac{dy}{dx} + Py = Qy^n$ ($n \\neq 0, 1$) to a linear differential equation in $t$, we divide by $y^n$ and substitute $t = y^{-n+1}$. What is the resulting linear equation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{dt}{dx} + P(1 - n)t = Q(1 - n)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{dt}{dx} + Pt = Q$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{dt}{dx} + P(n - 1)t = Q(n - 1)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{dt}{dx} + \\frac{P}{1 - n}t = \\frac{Q}{1 - n}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Dividing by $y^n$ yields $y^{-n}\\frac{dy}{dx} + P y^{-n+1} = Q$. Setting $t = y^{-n+1}$ gives $\\frac{dt}{dx} = (1 - n)y^{-n}\\frac{dy}{dx}$, so $\\frac{1}{1 - n}\\frac{dt}{dx} + Pt = Q$, which multiplies to $\\frac{dt}{dx} + P(1 - n)t = Q(1 - n)$."
+  },
+  {
+    "id": "lin-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The general solution of $(1 + y^2) + \\left(x - e^{\\tan^{-1} y}\\right)\\frac{dy}{dx} = 0$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x e^{\\tan^{-1} y} = e^{2\\tan^{-1} y} + c$"
+      },
+      {
+        "id": "B",
+        "text": "$2x e^{\\tan^{-1} y} = e^{2\\tan^{-1} y} + c$"
+      },
+      {
+        "id": "C",
+        "text": "$2x e^{-\\tan^{-1} y} = e^{2\\tan^{-1} y} + c$"
+      },
+      {
+        "id": "D",
+        "text": "$x e^{\\tan^{-1} y} = \\tan^{-1} y + c$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Rewriting in terms of $\\frac{dx}{dy}$ gives $\\frac{dx}{dy} + \\frac{1}{1 + y^2}x = \\frac{e^{\\tan^{-1} y}}{1 + y^2}$, which is linear in $x$ with $\\text{I.F.} = e^{\\tan^{-1} y}$. Then $x e^{\\tan^{-1} y} = \\int \\frac{e^{2\\tan^{-1} y}}{1 + y^2}\\,dy$. Setting $t = e^{\\tan^{-1} y}$ gives $x e^{\\tan^{-1} y} = \\frac{t^2}{2} + \\frac{c}{2}$, so $2x e^{\\tan^{-1} y} = e^{2\\tan^{-1} y} + c$."
+  },
+  {
+    "id": "lin-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The non-trivial general solution of $(y\\log x - 1)y\\,dx = x\\,dy$ ($x > 0$) is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$y(\\log x + Cx) = 1$"
+      },
+      {
+        "id": "B",
+        "text": "$y(\\log(ex) + Cx) = 1$"
+      },
+      {
+        "id": "C",
+        "text": "$y(1 - \\log x + Cx) = 1$"
+      },
+      {
+        "id": "D",
+        "text": "$x(\\log(ey) + Cy) = 1$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Rearranging gives $x\\frac{dy}{dx} + y = y^2\\log x$, so $\\frac{1}{y^2}\\frac{dy}{dx} + \\frac{1}{xy} = \\frac{1}{x}\\log x$. Setting $v = \\frac{1}{y}$ yields $\\frac{dv}{dx} - \\frac{1}{x}v = -\\frac{1}{x}\\log x$ with $\\text{I.F.} = \\frac{1}{x}$. Integrating gives $\\frac{v}{x} = -\\int \\frac{\\log x}{x^2}\\,dx = \\frac{\\log x}{x} + \\frac{1}{x} + C$, so $\\frac{1}{y} = 1 + \\log x + Cx = \\log(ex) + Cx$, i.e., $y(\\log(ex) + Cx) = 1$."
+  }
+]

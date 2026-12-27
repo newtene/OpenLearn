@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cmt-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the conjugate of the complex number $6i - 5$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6i + 5$"
+      },
+      {
+        "id": "B",
+        "text": "$-6i - 5$"
+      },
+      {
+        "id": "C",
+        "text": "$-6i + 5$"
+      },
+      {
+        "id": "D",
+        "text": "$5 - 6i$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Writing $6i - 5$ in standard form gives $-5 + 6i$. Replacing $i$ with $-i$ yields $-5 - 6i = -6i - 5$."
+  },
+  {
+    "id": "cmt-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $|z_1| = |z_2| = \\frac{p}{2}$, then $|z_1 + z_2|^2 + |z_1 - z_2|^2$ equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$p^2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{p^2}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$2p^2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{p^2}{4}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $|z_1 \\pm z_2|^2 = |z_1|^2 + |z_2|^2 \\pm 2|z_1||z_2|\\cos(\\theta_1 - \\theta_2)$, adding the two expressions cancels the cosine terms and gives $2(|z_1|^2 + |z_2|^2) = 2\\left(\\frac{p^2}{4} + \\frac{p^2}{4}\\right) = p^2$."
+  },
+  {
+    "id": "cmt-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The conjugate of $\\frac{(1+i)^2}{1-i}$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1 - i$"
+      },
+      {
+        "id": "B",
+        "text": "$1 + i$"
+      },
+      {
+        "id": "C",
+        "text": "$-1 + i$"
+      },
+      {
+        "id": "D",
+        "text": "$-1 - i$"
+      }
+    ],
+    "answer": "D",
+    "solution": "First simplify $\\frac{(1+i)^2}{1-i} = \\frac{2i}{1-i} = \\frac{2i(1+i)}{1-i^2} = \\frac{-2+2i}{2} = -1 + i$. Its conjugate is $-1 - i$."
+  },
+  {
+    "id": "cmt-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $z_1$ and $z_2$ are two non-zero complex numbers such that $|z_1 + z_2| = |z_1| + |z_2|$, then $\\arg(z_1) - \\arg(z_2)$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-\\pi$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\frac{\\pi}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\pi}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Squaring $|z_1 + z_2| = |z_1| + |z_2|$ gives $|z_1|^2 + |z_2|^2 + 2|z_1||z_2|\\cos(\\theta_1 - \\theta_2) = |z_1|^2 + |z_2|^2 + 2|z_1||z_2|$, so $\\cos(\\theta_1 - \\theta_2) = 1$, which gives $\\arg(z_1) - \\arg(z_2) = 0$."
+  },
+  {
+    "id": "cmt-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The real part of $\\frac{3}{\\cos\\theta + i\\sin\\theta + 2}$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{3(2 + \\cos\\theta)}{5 + 4\\cos\\theta}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{3(2 - \\cos\\theta)}{5 + 4\\cos\\theta}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2(3 + \\cos\\theta)}{5 + 4\\cos\\theta}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{3(2 + \\cos\\theta)}{5 - 4\\cos\\theta}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Let $x + iy = \\frac{3}{(2 + \\cos\\theta) + i\\sin\\theta}$. Taking the conjugate gives $x - iy = \\frac{3}{(2 + \\cos\\theta) - i\\sin\\theta}$. Adding both equations gives $2x = \\frac{6(2 + \\cos\\theta)}{(2 + \\cos\\theta)^2 + \\sin^2\\theta} = \\frac{6(2 + \\cos\\theta)}{5 + 4\\cos\\theta}$, so $x = \\frac{3(2 + \\cos\\theta)}{5 + 4\\cos\\theta}$."
+  },
+  {
+    "id": "cmt-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For any complex number $z$, the minimum value of $|1 + z| + |1 - z|$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$2$"
+      },
+      {
+        "id": "D",
+        "text": "$4$"
+      }
+    ],
+    "answer": "C",
+    "solution": "By the triangle inequality, $|1 + z| + |1 - z| \\ge |(1 + z) + (1 - z)| = |2| = 2$. Equality holds at $z = 0$, so the minimum value is $2$."
+  }
+]

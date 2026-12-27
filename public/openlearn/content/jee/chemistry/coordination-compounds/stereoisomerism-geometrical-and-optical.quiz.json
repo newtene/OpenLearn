@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ste-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following complexes does NOT exhibit geometrical (*cis-trans*) isomerism?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Square planar $[\\text{Pt}(\\text{NH}_3)_2\\text{Cl}_2]$"
+      },
+      {
+        "id": "B",
+        "text": "Square planar $[\\text{Pt}(\\text{NH}_3)_2\\text{ClBr}]$"
+      },
+      {
+        "id": "C",
+        "text": "Tetrahedral $[\\text{Zn}(\\text{NH}_3)_2\\text{Cl}_2]$"
+      },
+      {
+        "id": "D",
+        "text": "Octahedral $[\\text{Co}(\\text{NH}_3)_4\\text{Cl}_2]^+$"
+      }
+    ],
+    "answer": "C",
+    "solution": "4-coordinated complexes with **tetrahedral** geometry do not exhibit geometrical (*cis-trans*) isomerism because all four ligand positions are equivalent (all bond angles are $109^\\circ 28'$). Square planar $[Ma_2b_2]$, square planar $[Ma_2bc]$, and octahedral $[Ma_4b_2]$ all exhibit geometrical isomerism."
+  },
+  {
+    "id": "ste-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "How many geometrical isomers are possible for the square planar complex $[\\text{RhCl}(\\text{CO})(\\text{PPh}_3)(\\text{NH}_3)]$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2"
+      },
+      {
+        "id": "B",
+        "text": "3"
+      },
+      {
+        "id": "C",
+        "text": "4"
+      },
+      {
+        "id": "D",
+        "text": "6"
+      }
+    ],
+    "answer": "B",
+    "solution": "$[\\text{RhCl}(\\text{CO})(\\text{PPh}_3)(\\text{NH}_3)]$ is a square planar complex of the type $[Mabcd]$. Fixing one ligand (e.g., $\\text{CO}$) and placing each of the other three ligands ($\\text{NH}_3$, $\\text{Cl}^-$, or $\\text{PPh}_3$) *trans* to it gives **3** unique geometrical isomers."
+  },
+  {
+    "id": "ste-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement correctly describes the stereoisomerism of $[\\text{CoCl}_3(\\text{NH}_3)_3]$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It forms *fac* and *mer* isomers, and only the *fac* isomer is optically active."
+      },
+      {
+        "id": "B",
+        "text": "It forms *fac* and *mer* isomers, and both are optically inactive."
+      },
+      {
+        "id": "C",
+        "text": "It forms 3 geometrical isomers and 1 enantiomeric pair."
+      },
+      {
+        "id": "D",
+        "text": "It does not show geometrical isomerism because it has only monodentate ligands."
+      }
+    ],
+    "answer": "B",
+    "solution": "$[\\text{CoCl}_3(\\text{NH}_3)_3]$ is an octahedral $[Ma_3b_3]$ complex, which exhibits **facial (*fac*)** and **meridional (*mer*)** geometrical isomerism. Both the *fac* and *mer* isomers possess a plane of symmetry and are **optically inactive**."
+  },
+  {
+    "id": "ste-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following tetrahedral complexes is optically active?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[Ma_2bc]$"
+      },
+      {
+        "id": "B",
+        "text": "$[M(AA)bc]$"
+      },
+      {
+        "id": "C",
+        "text": "$[M(AB)c_2]$"
+      },
+      {
+        "id": "D",
+        "text": "$[M(AB)_2]$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Among tetrahedral complexes, $[Ma_2bc]$, $[M(AA)bc]$, and $[M(AB)c_2]$ all possess a plane of symmetry and are optically inactive. Only $[Mabcd]$, **$[M(AB)_2]$**, and $[M(AB)cd]$ lack a plane of symmetry and are **optically active**."
+  },
+  {
+    "id": "ste-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For an octahedral complex of the type $[M(AB)_2c_2]$ (where $AB$ is an unsymmetrical bidentate ligand), what are the numbers of geometrical isomers, total stereoisomers, and enantiomeric pairs, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2, 3, 1"
+      },
+      {
+        "id": "B",
+        "text": "5, 8, 3"
+      },
+      {
+        "id": "C",
+        "text": "6, 11, 5"
+      },
+      {
+        "id": "D",
+        "text": "4, 6, 2"
+      }
+    ],
+    "answer": "B",
+    "solution": "An octahedral $[M(AB)_2c_2]$ complex has **5** geometrical isomers: 2 are optically inactive and 3 are optically active (forming **3** enantiomeric pairs, i.e., $3 \\times 2 = 6$ optically active isomers). Thus, total stereoisomers $= 2 + 6 = 8$."
+  },
+  {
+    "id": "ste-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Consider the octahedral complex $[\\text{Pt}(\\text{py})_2(\\text{NH}_3)_2\\text{Cl}_2]^{2+}$. How many total stereoisomers does it form, and how many of them are optically active?",
+    "options": [
+      {
+        "id": "A",
+        "text": "5 stereoisomers, 0 optically active"
+      },
+      {
+        "id": "B",
+        "text": "6 stereoisomers, 2 optically active"
+      },
+      {
+        "id": "C",
+        "text": "8 stereoisomers, 4 optically active"
+      },
+      {
+        "id": "D",
+        "text": "6 stereoisomers, 4 optically active"
+      }
+    ],
+    "answer": "B",
+    "solution": "$[\\text{Pt}(\\text{py})_2(\\text{NH}_3)_2\\text{Cl}_2]^{2+}$ is of the $[Ma_2b_2c_2]$ octahedral type. It has **5 geometrical isomers**: 4 possess a plane of symmetry (optically inactive) and 1 (the all-*cis* arrangement) lacks a plane of symmetry, forming 1 enantiomeric pair ($2$ optically active isomers). Therefore, it has **6 total stereoisomers**, of which **2 are optically active**."
+  }
+]

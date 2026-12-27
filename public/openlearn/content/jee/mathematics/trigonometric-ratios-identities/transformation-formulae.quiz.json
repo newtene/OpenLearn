@@ -1,0 +1,158 @@
+[
+  {
+    "id": "trf-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is equal to $2\\sin A \\sin B$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\cos(A + B) - \\cos(A - B)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\cos(A - B) - \\cos(A + B)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\cos(A + B) + \\cos(A - B)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sin(A + B) - \\sin(A - B)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Subtracting $\\cos(A+B) = \\cos A \\cos B - \\sin A \\sin B$ from $\\cos(A-B) = \\cos A \\cos B + \\sin A \\sin B$ gives $\\cos(A-B) - \\cos(A+B) = 2\\sin A \\sin B$."
+  },
+  {
+    "id": "trf-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "The value of $\\sin 50^\\circ - \\sin 70^\\circ + \\sin 10^\\circ$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{1}{2}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $\\sin C - \\sin D = 2\\cos\\left(\\frac{C+D}{2}\\right)\\sin\\left(\\frac{C-D}{2}\\right)$, we get $\\sin 50^\\circ - \\sin 70^\\circ = 2\\cos 60^\\circ \\sin(-10^\\circ) = -\\sin 10^\\circ$. Adding $\\sin 10^\\circ$ gives $0$."
+  },
+  {
+    "id": "trf-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the value of $\\sin 132^\\circ \\sin 12^\\circ$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\sqrt{5} + 1}{8}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\sqrt{5} - 1}{8}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\sqrt{5} - 1}{4}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\sqrt{3} - 1}{8}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $2\\sin A \\sin B = \\cos(A-B) - \\cos(A+B)$, we have $\\frac{1}{2}[\\cos 120^\\circ - \\cos 144^\\circ] = \\frac{1}{2}[-\\frac{1}{2} + \\cos 36^\\circ] = \\frac{1}{2}\\left[\\frac{\\sqrt{5}+1}{4} - \\frac{1}{2}\\right] = \\frac{\\sqrt{5}-1}{8}$."
+  },
+  {
+    "id": "trf-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If three angles $A, B, C$ are in Arithmetic Progression (A.P.) and $\\cos C \\neq \\cos A$, then $\\frac{\\sin A - \\sin C}{\\cos C - \\cos A}$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\tan B$"
+      },
+      {
+        "id": "B",
+        "text": "$\\cot\\left(\\frac{A-C}{2}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\cot B$"
+      },
+      {
+        "id": "D",
+        "text": "$\\tan\\left(\\frac{A-C}{2}\\right)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since $A, B, C$ are in A.P., $A + C = 2B$. Factoring gives $\\frac{2\\cos\\left(\\frac{A+C}{2}\\right)\\sin\\left(\\frac{A-C}{2}\\right)}{2\\sin\\left(\\frac{A+C}{2}\\right)\\sin\\left(\\frac{A-C}{2}\\right)} = \\cot\\left(\\frac{A+C}{2}\\right) = \\cot B$."
+  },
+  {
+    "id": "trf-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The value of $\\cos 20^\\circ \\cos 100^\\circ + \\cos 100^\\circ \\cos 140^\\circ - \\cos 140^\\circ \\cos 200^\\circ$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$-1$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3}{4}$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{3}{4}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Multiplying and dividing by $2$ and applying $2\\cos A \\cos B = \\cos(A+B) + \\cos(A-B)$ gives $\\frac{1}{2}[\\cos 120^\\circ + \\cos 80^\\circ + \\cos 240^\\circ + \\cos 40^\\circ - \\cos 340^\\circ - \\cos 60^\\circ] = \\frac{1}{2}[-\\frac{3}{2} + (\\cos 80^\\circ + \\cos 40^\\circ) - \\cos 20^\\circ]$. Since $\\cos 80^\\circ + \\cos 40^\\circ = 2\\cos 60^\\circ \\cos 20^\\circ = \\cos 20^\\circ$, the expression equals $-\\frac{3}{4}$."
+  },
+  {
+    "id": "trf-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For any real angles $\\alpha, \\beta, \\gamma$, the expression $\\cos\\alpha + \\cos\\beta + \\cos\\gamma + \\cos(\\alpha + \\beta + \\gamma)$ is identically equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4\\sin\\left(\\frac{\\alpha+\\beta}{2}\\right)\\sin\\left(\\frac{\\beta+\\gamma}{2}\\right)\\sin\\left(\\frac{\\gamma+\\alpha}{2}\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$4\\cos\\left(\\frac{\\alpha+\\beta}{2}\\right)\\cos\\left(\\frac{\\beta+\\gamma}{2}\\right)\\cos\\left(\\frac{\\gamma+\\alpha}{2}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$4\\cos\\left(\\frac{\\alpha-\\beta}{2}\\right)\\cos\\left(\\frac{\\beta-\\gamma}{2}\\right)\\cos\\left(\\frac{\\gamma-\\alpha}{2}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\cos\\left(\\frac{\\alpha+\\beta}{2}\\right)\\cos\\left(\\frac{\\beta+\\gamma}{2}\\right)\\cos\\left(\\frac{\\gamma+\\alpha}{2}\\right)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Grouping $(\\cos\\alpha + \\cos\\beta) + (\\cos\\gamma + \\cos(\\alpha+\\beta+\\gamma))$ gives $2\\cos\\left(\\frac{\\alpha+\\beta}{2}\\right)\\left[\\cos\\left(\\frac{\\alpha-\\beta}{2}\\right) + \\cos\\left(\\frac{\\alpha+\\beta+2\\gamma}{2}\\right)\\right]$. Applying $\\cos C + \\cos D$ again yields $4\\cos\\left(\\frac{\\alpha+\\beta}{2}\\right)\\cos\\left(\\frac{\\beta+\\gamma}{2}\\right)\\cos\\left(\\frac{\\gamma+\\alpha}{2}\\right)$."
+  }
+]

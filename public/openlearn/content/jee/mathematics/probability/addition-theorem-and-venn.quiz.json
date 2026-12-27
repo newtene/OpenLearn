@@ -1,0 +1,158 @@
+[
+  {
+    "id": "add-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $A$ and $B$ are two events such that $P(A) = \\frac{1}{2}$ and $P(B) = \\frac{1}{3}$, and $A, B$ are mutually exclusive, what is $P(A \\cup B)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{2}{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{5}{6}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{6}$"
+      },
+      {
+        "id": "D",
+        "text": "$1$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $A$ and $B$ are mutually exclusive, $P(A \\cap B) = 0$. By the Addition Theorem, $P(A \\cup B) = P(A) + P(B) = \\frac{1}{2} + \\frac{1}{3} = \\frac{5}{6}$."
+  },
+  {
+    "id": "add-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which set expression represents the event \"neither $A$ nor $B$\" in a sample space $S$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$A \\cap B'$"
+      },
+      {
+        "id": "B",
+        "text": "$\\overline{A} \\cup \\overline{B}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\overline{A} \\cap \\overline{B}$"
+      },
+      {
+        "id": "D",
+        "text": "$A - B$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The event \"neither $A$ nor $B$\" is $S - (A \\cup B) = (A \\cup B)'$. By De Morgan's Law, $(A \\cup B)' = \\overline{A} \\cap \\overline{B}$."
+  },
+  {
+    "id": "add-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two students Anil ($E$) and Ashima ($F$) appear in an exam with $P(E) = 0.05$, $P(F) = 0.10$, and $P(E \\cap F) = 0.02$. What is the probability that both will not qualify?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.87$"
+      },
+      {
+        "id": "B",
+        "text": "$0.98$"
+      },
+      {
+        "id": "C",
+        "text": "$0.13$"
+      },
+      {
+        "id": "D",
+        "text": "$0.85$"
+      }
+    ],
+    "answer": "A",
+    "solution": "First, $P(E \\cup F) = P(E) + P(F) - P(E \\cap F) = 0.05 + 0.10 - 0.02 = 0.13$. By De Morgan's Law, $P(E' \\cap F') = 1 - P(E \\cup F) = 1 - 0.13 = 0.87$."
+  },
+  {
+    "id": "add-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A card is drawn from a well-shuffled deck of $52$ cards. Let $A$ be the event of getting a red card and $B$ be the event of getting a face card. What is $P(A \\setminus B)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{3}{26}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{5}{13}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{8}{13}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{23}{26}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "There are $26$ red cards and $6$ red face cards ($J, Q, K$ of hearts and diamonds). Thus $P(A \\setminus B) = P(A) - P(A \\cap B) = \\frac{26}{52} - \\frac{6}{52} = \\frac{20}{52} = \\frac{5}{13}$."
+  },
+  {
+    "id": "add-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The probability of occurrence of at least one of two events $A$ and $B$ is $p$, and the probability that exactly one of $A, B$ occurs is $q$. What is $P(A') + P(B')$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2 - p - q$"
+      },
+      {
+        "id": "B",
+        "text": "$2 - 2p - q$"
+      },
+      {
+        "id": "C",
+        "text": "$2 - 2p + q$"
+      },
+      {
+        "id": "D",
+        "text": "$1 - p + q$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Given $P(A \\cup B) = p$ and $P(A \\cup B) - P(A \\cap B) = q$, we get $P(A \\cap B) = p - q$. Now $P(A') + P(B') = 2 - [P(A) + P(B)] = 2 - [P(A \\cup B) + P(A \\cap B)] = 2 - (p + p - q) = 2 - 2p + q$."
+  },
+  {
+    "id": "add-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "There are $3$ clubs $A, B, C$ in a town with $40, 50,$ and $60$ members respectively. $10$ people are members of all $3$ clubs, and $70$ are members of only one club. If a member is selected at random, what is the probability that he is a member of exactly $2$ clubs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{5}{21}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2}{21}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{5}{14}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Let $x, y, z$ be members in only one club ($x+y+z=70$) and $a, b, c$ be members in exactly two clubs. Then $x+a+b=30$, $y+a+c=40$, $z+b+c=50$. Adding these gives $70 + 2(a+b+c) = 120 \\implies a+b+c = 25$. Total members $= 70 + 25 + 10 = 105$, so the required probability is $\\frac{25}{105} = \\frac{5}{21}$."
+  }
+]

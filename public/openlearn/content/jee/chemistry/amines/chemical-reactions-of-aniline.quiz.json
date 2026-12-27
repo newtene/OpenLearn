@@ -1,0 +1,158 @@
+[
+  {
+    "id": "anlr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why is aniline a weaker base than aliphatic amines?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The lone pair on nitrogen interacts with the delocalized $\\pi$-orbital of the benzene ring"
+      },
+      {
+        "id": "B",
+        "text": "The benzene ring donates electrons to nitrogen by $+I$ effect"
+      },
+      {
+        "id": "C",
+        "text": "Aniline cannot accept a proton from mineral acids"
+      },
+      {
+        "id": "D",
+        "text": "The $-\\text{NH}_2$ group has no lone pair on nitrogen"
+      }
+    ],
+    "answer": "A",
+    "solution": "The lone pair of electrons on the nitrogen atom in aniline interacts with the delocalized $\\pi$-orbital of the benzene ring, making it less available for protonation on the N-atom."
+  },
+  {
+    "id": "anlr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the product when aniline reacts with benzaldehyde ($\\text{C}_6\\text{H}_5\\text{CHO}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acetanilide"
+      },
+      {
+        "id": "B",
+        "text": "Benzylideneaniline (Schiff's base)"
+      },
+      {
+        "id": "C",
+        "text": "Phenyl isocyanide"
+      },
+      {
+        "id": "D",
+        "text": "$N$-phenylbenzene sulphonamide"
+      }
+    ],
+    "answer": "B",
+    "solution": "Aniline condenses with benzaldehyde with the elimination of $\\text{H}_2\\text{O}$ to form benzylideneaniline ($\\text{C}_6\\text{H}_5\\text{N=CHC}_6\\text{H}_5$), which is a Schiff's base (anil)."
+  },
+  {
+    "id": "anlr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the carbylamine reaction of aniline with $\\text{CHCl}_3$ and alcoholic $\\text{KOH}$, which intermediate species is formed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Benzene diazonium ion"
+      },
+      {
+        "id": "B",
+        "text": "Phenylsulphamic acid"
+      },
+      {
+        "id": "C",
+        "text": "Dichlorocarbene ($:\\text{CCl}_2$)"
+      },
+      {
+        "id": "D",
+        "text": "Anilinium ion"
+      }
+    ],
+    "answer": "C",
+    "solution": "The carbylamine (isocyanide) test converts aniline into foul-smelling phenyl isocyanide ($\\text{C}_6\\text{H}_5\\text{NC}$) via the reactive intermediate dichlorocarbene ($:\\text{CCl}_2$)."
+  },
+  {
+    "id": "anlr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Aniline reacts with Hinsberg's reagent ($\\text{C}_6\\text{H}_5\\text{SO}_2\\text{Cl}$) to form a precipitate of $N$-phenylbenzene sulphonamide. How does this product behave toward $\\text{KOH}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is insoluble in $\\text{KOH}$"
+      },
+      {
+        "id": "B",
+        "text": "It is soluble in $\\text{KOH}$"
+      },
+      {
+        "id": "C",
+        "text": "It decomposes to phenyl isothiocyanate"
+      },
+      {
+        "id": "D",
+        "text": "No precipitate is formed at all"
+      }
+    ],
+    "answer": "B",
+    "solution": "Aniline is a $1^\\circ$ amine, so its product with benzenesulphonyl chloride ($\\text{C}_6\\text{H}_5\\text{SO}_2\\text{NHC}_6\\text{H}_5$) forms a precipitate that is soluble in $\\text{KOH}$."
+  },
+  {
+    "id": "anlr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "During direct nitration of aniline with $\\text{HNO}_3 / \\text{H}_2\\text{SO}_4$, what are the approximate percentages of para-, meta-, and ortho-nitroaniline formed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$80\\%$ para, $18\\%$ ortho, $2\\%$ meta"
+      },
+      {
+        "id": "B",
+        "text": "$51\\%$ para, $47\\%$ meta, $2\\%$ ortho"
+      },
+      {
+        "id": "C",
+        "text": "$47\\%$ para, $51\\%$ ortho, $2\\%$ meta"
+      },
+      {
+        "id": "D",
+        "text": "$90\\%$ meta, $8\\%$ para, $2\\%$ ortho"
+      }
+    ],
+    "answer": "B",
+    "solution": "In strong acid, aniline forms anilinium hydrogen sulphate ($\\text{C}_6\\text{H}_5\\text{NH}_3^+\\text{HSO}_4^-$), leading to $51\\%$ para-, $47\\%$ meta-, and $2\\%$ ortho-nitroaniline."
+  },
+  {
+    "id": "anlr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why is aniline first converted to acetanilide using $\\text{CH}_3\\text{COCl}$ before bromination with $\\text{Br}_2 / \\text{CH}_3\\text{COOH}$ to obtain monobromoaniline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To increase the $+M$ effect of nitrogen on the benzene ring"
+      },
+      {
+        "id": "B",
+        "text": "To convert the $-\\text{NH}_2$ group into a meta-directing group"
+      },
+      {
+        "id": "C",
+        "text": "To protect $-\\text{NH}_2$ and decrease ring reactivity due to a smaller $+M$ effect"
+      },
+      {
+        "id": "D",
+        "text": "To prevent the formation of anilinium sulphate at $180^\\circ\\text{C}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Direct bromination of aniline gives 2,4,6-tribromoaniline. Protecting $-\\text{NH}_2$ with an acetyl group forms acetanilide, which decreases ring reactivity due to a smaller $+M$ effect and allows monobromination followed by hydrolysis to $o$- and $p$-bromoaniline."
+  }
+]

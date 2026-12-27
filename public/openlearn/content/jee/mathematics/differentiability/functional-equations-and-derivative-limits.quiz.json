@@ -1,0 +1,158 @@
+[
+  {
+    "id": "fun-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Let $f$ be differentiable at $x = a$ with $f'(a) = 2$. What is the value of $\\lim_{h \\to 0} \\frac{f(a + 2h) - f(a - h)}{h}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2$"
+      },
+      {
+        "id": "B",
+        "text": "$4$"
+      },
+      {
+        "id": "C",
+        "text": "$6$"
+      },
+      {
+        "id": "D",
+        "text": "$3$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Add and subtract $f(a)$ in the numerator: $$\\lim_{h \\to 0} \\left[ 2 \\cdot \\frac{f(a + 2h) - f(a)}{2h} + \\frac{f(a - h) - f(a)}{-h} \\right] = 2f'(a) + f'(a) = 3f'(a) = 3(2) = 6.$$"
+  },
+  {
+    "id": "fun-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $x + 2|y| = 3y$, then $y = f(x)$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "discontinuous at $x = 0$"
+      },
+      {
+        "id": "B",
+        "text": "continuous everywhere and non-differentiable at $x = 0$"
+      },
+      {
+        "id": "C",
+        "text": "continuous and differentiable everywhere"
+      },
+      {
+        "id": "D",
+        "text": "non-differentiable at two points"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $y \\ge 0$, $x + 2y = 3y \\implies y = x$ ($x \\ge 0$). For $y < 0$, $x - 2y = 3y \\implies y = \\frac{x}{5}$ ($x < 0$). At $x = 0$, $\\text{LHL} = \\text{RHL} = f(0) = 0$, so $f$ is continuous everywhere. However, $\\text{LHD} = \\frac{1}{5}$ and $\\text{RHD} = 1$, so $f$ is non-differentiable at $x = 0$."
+  },
+  {
+    "id": "fun-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Suppose $f$ is differentiable at $x = 2$ and $\\lim_{x \\to 0} \\frac{f(2 - \\sin x) - f(2 + 3x)}{x} = 12$. What is $|f'(2)|$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3$"
+      },
+      {
+        "id": "B",
+        "text": "$4$"
+      },
+      {
+        "id": "C",
+        "text": "$6$"
+      },
+      {
+        "id": "D",
+        "text": "$12$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Rewrite the numerator by adding and subtracting $f(2)$: $$\\lim_{x \\to 0} \\left[ \\frac{f(2 - \\sin x) - f(2)}{-\\sin x}\\left(-\\frac{\\sin x}{x}\\right) - 3 \\cdot \\frac{f(2 + 3x) - f(2)}{3x} \\right] = -f'(2) - 3f'(2) = -4f'(2).$$ Setting $-4f'(2) = 12$ gives $f'(2) = -3$, so $|f'(2)| = 3$."
+  },
+  {
+    "id": "fun-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Let $f: \\mathbb{R} \\to \\mathbb{R}$ be a differentiable function such that $|f(x) - f(y)| \\le 5|x - y|^{3/2}$ for all $x, y \\in \\mathbb{R}$. If $f(4) = 7$, then $f(9)$ equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$5$"
+      },
+      {
+        "id": "C",
+        "text": "$7$"
+      },
+      {
+        "id": "D",
+        "text": "$12$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Substitute $x \\to x + h$ and $y \\to x$ ($h \\ne 0$) and divide by $|h|$: $$\\left|\\frac{f(x + h) - f(x)}{h}\\right| \\le 5|h|^{1/2}.$$ Taking $h \\to 0$ gives $|f'(x)| \\le 0 \\implies f'(x) = 0$ for all $x \\in \\mathbb{R}$. Hence $f$ is constant, so $f(9) = f(4) = 7$."
+  },
+  {
+    "id": "fun-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A derivable function $f: \\mathbb{R}^+ \\to \\mathbb{R}$ satisfies $f(x) - f(y) \\ge \\ln\\left(\\frac{x}{y}\\right) + 2(x - y)$ for all $x, y \\in \\mathbb{R}^+$. If $g = f'$, what is the value of $\\sum_{n=1}^{10} g\\left(\\frac{1}{n}\\right)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$55$"
+      },
+      {
+        "id": "B",
+        "text": "$65$"
+      },
+      {
+        "id": "C",
+        "text": "$75$"
+      },
+      {
+        "id": "D",
+        "text": "$85$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Setting $x = y + h$ ($h > 0$), dividing by $h$, and taking $h \\to 0^+$ gives $f'(y) \\ge \\frac{1}{y} + 2$. Setting $y = x + h$ ($h > 0$), multiplying by $-1$, dividing by $h$, and taking $h \\to 0^+$ gives $f'(x) \\le \\frac{1}{x} + 2$. Thus $g(x) = f'(x) = \\frac{1}{x} + 2$, so $g\\left(\\frac{1}{n}\\right) = n + 2$. The sum is $\\sum_{n=1}^{10}(n + 2) = \\frac{10 \\times 11}{2} + 20 = 55 + 20 = 75$."
+  },
+  {
+    "id": "fun-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $f(x)$ be a differentiable function satisfying $2f(x + y) + f(x - y) = 3f(x) + 3f(y) + 4xy$ for all $x, y \\in \\mathbb{R}$ and $f'(0) = 0$. What is the value of $f(5) + f'(5)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$45$"
+      },
+      {
+        "id": "B",
+        "text": "$60$"
+      },
+      {
+        "id": "C",
+        "text": "$70$"
+      },
+      {
+        "id": "D",
+        "text": "$90$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Put $x = y = 0$ to get $3f(0) = 6f(0) \\implies f(0) = 0$. Differentiating with respect to $y$ (keeping $x$ constant) gives $2f'(x + y) - f'(x - y) = 3f'(y) + 4x$. Setting $y = 0$ and using $f'(0) = 0$ yields $f'(x) = 4x$. Integrating gives $f(x) = 2x^2 + C$, and $f(0) = 0$ forces $C = 0$, so $f(x) = 2x^2$. Therefore $f(5) + f'(5) = 2(25) + 4(5) = 50 + 20 = 70$."
+  }
+]

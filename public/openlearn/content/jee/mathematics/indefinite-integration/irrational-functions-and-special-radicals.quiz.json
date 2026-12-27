@@ -1,0 +1,158 @@
+[
+  {
+    "id": "irr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "To evaluate $\\int \\frac{dx}{(x^2 + 3x + 5)\\sqrt{2x + 1}}$, which substitution rationalizes the integrand?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2x + 1 = t^2$"
+      },
+      {
+        "id": "B",
+        "text": "$x = \\frac{1}{t}$"
+      },
+      {
+        "id": "C",
+        "text": "$x^2 + 3x + 5 = t^2$"
+      },
+      {
+        "id": "D",
+        "text": "$2x + 1 = \\frac{1}{t}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For integrals of the form $\\int \\frac{dx}{(ax^2 + bx + c)\\sqrt{px + q}}$, the standard substitution is $px + q = t^2$. Here $px + q = 2x + 1$, so putting $2x + 1 = t^2$ removes the square root and converts the integrand into a rational function of $t$."
+  },
+  {
+    "id": "irr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is $\\int \\sqrt{x^2 + 2x + 5}\\,dx$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2}(x+1)\\sqrt{x^2+2x+5} - 2\\ln\\left|x+1+\\sqrt{x^2+2x+5}\\right| + C$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{2}(x+1)\\sqrt{x^2+2x+5} + 2\\ln\\left|x+1+\\sqrt{x^2+2x+5}\\right| + C$"
+      },
+      {
+        "id": "C",
+        "text": "$(x+1)\\sqrt{x^2+2x+5} + 4\\ln\\left|x+1+\\sqrt{x^2+2x+5}\\right| + C$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{2}(x+1)\\sqrt{x^2+2x+5} + 2\\sin^{-1}\\left(\\frac{x+1}{2}\\right) + C$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Complete the square: $x^2 + 2x + 5 = (x+1)^2 + 2^2$. Putting $y = x+1$ and applying $\\int \\sqrt{y^2 + a^2}\\,dy = \\frac{1}{2}y\\sqrt{y^2+a^2} + \\frac{a^2}{2}\\ln|y+\\sqrt{y^2+a^2}| + C$ with $a=2$ gives $\\frac{1}{2}(x+1)\\sqrt{x^2+2x+5} + 2\\ln\\left|x+1+\\sqrt{x^2+2x+5}\\right| + C$."
+  },
+  {
+    "id": "irr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Evaluate $\\int \\sqrt{3 - 2x - x^2}\\,dx$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2}(x+1)\\sqrt{3-2x-x^2} + 2\\sin^{-1}\\left(\\frac{x+1}{2}\\right) + C$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{2}(x+1)\\sqrt{3-2x-x^2} - 2\\sin^{-1}\\left(\\frac{x+1}{2}\\right) + C$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{2}(x-1)\\sqrt{3-2x-x^2} + 2\\sin^{-1}\\left(\\frac{x-1}{2}\\right) + C$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{2}(x+1)\\sqrt{3-2x-x^2} + 2\\ln\\left|x+1+\\sqrt{3-2x-x^2}\\right| + C$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Complete the square: $3 - 2x - x^2 = 4 - (x+1)^2$. Let $y = x+1$. Using $\\int \\sqrt{a^2 - y^2}\\,dy = \\frac{1}{2}y\\sqrt{a^2-y^2} + \\frac{a^2}{2}\\sin^{-1}\\left(\\frac{y}{a}\\right) + C$ with $a=2$ yields $\\frac{1}{2}(x+1)\\sqrt{3-2x-x^2} + 2\\sin^{-1}\\left(\\frac{x+1}{2}\\right) + C$."
+  },
+  {
+    "id": "irr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For $x > 1$, $\\int \\frac{dx}{(x-1)\\sqrt{x^2+x+1}}$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{\\sqrt{3}}\\ln\\left|\\left(\\frac{1}{x-1}+\\frac{1}{2}\\right)+\\sqrt{\\left(\\frac{1}{x-1}+\\frac{1}{2}\\right)^2+\\frac{1}{12}}\\right|+C$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\frac{1}{\\sqrt{3}}\\ln\\left|\\left(\\frac{1}{x-1}+\\frac{1}{2}\\right)+\\sqrt{\\left(\\frac{1}{x-1}+\\frac{1}{2}\\right)^2+\\frac{1}{12}}\\right|+C$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\frac{1}{\\sqrt{3}}\\tan^{-1}\\left(\\frac{\\frac{1}{x-1}+\\frac{1}{2}}{\\sqrt{12}}\\right)+C$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{1}{3}\\ln\\left|\\left(\\frac{1}{x-1}+\\frac{1}{2}\\right)+\\sqrt{\\left(\\frac{1}{x-1}+\\frac{1}{2}\\right)^2+\\frac{1}{12}}\\right|+C$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Put $x - 1 = \\frac{1}{t}$ ($t > 0$ for $x > 1$), so $dx = -\\frac{1}{t^2}\\,dt$. Then $x^2+x+1 = \\frac{3t^2+3t+1}{t^2}$, giving $I = -\\int \\frac{dt}{\\sqrt{3t^2+3t+1}} = -\\frac{1}{\\sqrt{3}}\\int \\frac{dt}{\\sqrt{(t+1/2)^2 + 1/12}} = -\\frac{1}{\\sqrt{3}}\\ln\\left|\\left(\\frac{1}{x-1}+\\frac{1}{2}\\right)+\\sqrt{\\left(\\frac{1}{x-1}+\\frac{1}{2}\\right)^2+\\frac{1}{12}}\\right|+C$."
+  },
+  {
+    "id": "irr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For $x > 0$, evaluate $\\int \\frac{x+2}{(x^2+3x+3)\\sqrt{x+1}}\\,dx$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{2}{\\sqrt{3}}\\tan^{-1}\\left(\\frac{x}{\\sqrt{3(x+1)}}\\right) + C$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{\\sqrt{3}}\\tan^{-1}\\left(\\frac{x}{\\sqrt{3(x+1)}}\\right) + C$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2}{\\sqrt{3}}\\tan^{-1}\\left(\\frac{x+1}{\\sqrt{3x}}\\right) + C$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2}{\\sqrt{3}}\\ln\\left|\\frac{x-\\sqrt{3(x+1)}}{x+\\sqrt{3(x+1)}}\\right| + C$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Put $x+1 = t^2$, so $dx = 2t\\,dt$ and $x = t^2 - 1$. The integral becomes $2\\int \\frac{t^2+1}{t^4+t^2+1}\\,dt = 2\\int \\frac{1+1/t^2}{(t-1/t)^2 + 3}\\,dt$. Setting $u = t - 1/t$ gives $\\frac{2}{\\sqrt{3}}\\tan^{-1}\\left(\\frac{u}{\\sqrt{3}}\\right) + C = \\frac{2}{\\sqrt{3}}\\tan^{-1}\\left(\\frac{t^2-1}{\\sqrt{3}t}\\right) + C = \\frac{2}{\\sqrt{3}}\\tan^{-1}\\left(\\frac{x}{\\sqrt{3(x+1)}}\\right) + C$."
+  },
+  {
+    "id": "irr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For $n > 1$ and $x > 0$, $\\int \\frac{dx}{x^n(1+x^n)^{1/n}}$ equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{n-1}\\left(1 + \\frac{1}{x^n}\\right)^{\\frac{n-1}{n}} + C$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\frac{1}{n-1}\\left(1 + \\frac{1}{x^n}\\right)^{\\frac{n-1}{n}} + C$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\frac{1}{n+1}\\left(1 + \\frac{1}{x^n}\\right)^{\\frac{n+1}{n}} + C$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{1}{n-1}\\left(1 + x^n\\right)^{\\frac{n-1}{n}} + C$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Factor $x^n$ out of $(1+x^n)^{1/n}$ to rewrite the integral as $\\int \\frac{dx}{x^{n+1}(1 + 1/x^n)^{1/n}}$. Substitute $1 + \\frac{1}{x^n} = t^n$, so $\\frac{dx}{x^{n+1}} = -t^{n-1}\\,dt$. Thus $I = -\\int \\frac{t^{n-1}\\,dt}{t} = -\\int t^{n-2}\\,dt = -\\frac{t^{n-1}}{n-1} + C = -\\frac{1}{n-1}\\left(1 + \\frac{1}{x^n}\\right)^{\\frac{n-1}{n}} + C$."
+  }
+]

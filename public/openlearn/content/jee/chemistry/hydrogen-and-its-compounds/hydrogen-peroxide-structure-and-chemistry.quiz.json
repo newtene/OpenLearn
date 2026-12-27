@@ -1,0 +1,158 @@
+[
+  {
+    "id": "hpo-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the gas phase, what are the dihedral angle and $\\text{O}-\\text{O}$ bond length of $\\text{H}_2\\text{O}_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dihedral angle $111.5^\\circ$, $\\text{O}-\\text{O}$ bond length $147.5\\text{ pm}$"
+      },
+      {
+        "id": "B",
+        "text": "Dihedral angle $90.2^\\circ$, $\\text{O}-\\text{O}$ bond length $145.8\\text{ pm}$"
+      },
+      {
+        "id": "C",
+        "text": "Dihedral angle $104.5^\\circ$, $\\text{O}-\\text{O}$ bond length $95.0\\text{ pm}$"
+      },
+      {
+        "id": "D",
+        "text": "Dihedral angle $180^\\circ$, $\\text{O}-\\text{O}$ bond length $148.0\\text{ pm}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In the gas phase, $\\text{H}_2\\text{O}_2$ has a non-planar open-book geometry with a dihedral angle of $111.5^\\circ$ and an $\\text{O}-\\text{O}$ bond length of $147.5\\text{ pm}$ ($90.2^\\circ$ and $145.8\\text{ pm}$ are the solid-phase values)."
+  },
+  {
+    "id": "hpo-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the concentration of Perhydrol?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10\\%\\text{ (w/v)}$ or $30\\text{V}$ solution of $\\text{H}_2\\text{O}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$30\\%\\text{ (w/v)}$ or $100\\text{V}$ solution of $\\text{H}_2\\text{O}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$50\\%\\text{ (w/v)}$ or $100\\text{V}$ solution of $\\text{H}_2\\text{O}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$100\\%\\text{ (w/v)}$ or $30\\text{V}$ solution of $\\text{H}_2\\text{O}_2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Perhydrol is a $30\\%\\text{ (w/v)}$ or $100\\text{V}$ solution of $\\text{H}_2\\text{O}_2$, used as an antiseptic and germicide for washing wounds and ears."
+  },
+  {
+    "id": "hpo-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is anhydrous $\\text{BaO}_2$ avoided in the Merck process when preparing $\\text{H}_2\\text{O}_2$ with $\\text{H}_2\\text{SO}_4$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Anhydrous $\\text{BaO}_2$ explodes on contact with dilute $\\text{H}_2\\text{SO}_4$"
+      },
+      {
+        "id": "B",
+        "text": "Anhydrous $\\text{BaO}_2$ reduces $\\text{H}_2\\text{O}_2$ immediately to $\\text{O}_2$"
+      },
+      {
+        "id": "C",
+        "text": "An insoluble coating of $\\text{BaSO}_4$ forms on its surface and halts further action of the acid"
+      },
+      {
+        "id": "D",
+        "text": "Anhydrous $\\text{BaO}_2$ is completely insoluble in water and acids"
+      }
+    ],
+    "answer": "C",
+    "solution": "Anhydrous $\\text{BaO}_2$ does not react readily with $\\text{H}_2\\text{SO}_4$ because a coating of insoluble barium sulphate ($\\text{BaSO}_4$) forms on its surface, stopping further action of the acid. Hydrated $\\text{BaO}_2\\cdot 8\\text{H}_2\\text{O}$ must be used instead."
+  },
+  {
+    "id": "hpo-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following is NOT used as a retarder (negative catalyst) to slow down the decomposition of $\\text{H}_2\\text{O}_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acetanilide"
+      },
+      {
+        "id": "B",
+        "text": "Glycerol"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{H}_3\\text{PO}_4$"
+      },
+      {
+        "id": "D",
+        "text": "Alkali oxides from rough glass"
+      }
+    ],
+    "answer": "D",
+    "solution": "Decomposition of $\\text{H}_2\\text{O}_2$ is retarded by $\\text{R}-\\text{OH}$, acetanilide, glycerol, and $\\text{H}_3\\text{PO}_4$. Alkali oxides present on the rough surface of simple glass bottles actually promote the decomposition of $\\text{H}_2\\text{O}_2$ when excited by light."
+  },
+  {
+    "id": "hpo-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the electrolytic preparation of $\\text{H}_2\\text{O}_2$ using $50\\%\\text{ H}_2\\text{SO}_4$, what is formed at the anode, and what intermediate is produced in its first hydrolysis step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Anode: $\\text{H}_2\\text{S}_2\\text{O}_8$ (Marshall's acid); first hydrolysis: $\\text{H}_2\\text{SO}_5$ (Caro's acid)"
+      },
+      {
+        "id": "B",
+        "text": "Anode: $\\text{H}_2\\text{SO}_5$ (Caro's acid); first hydrolysis: $\\text{H}_2\\text{S}_2\\text{O}_8$ (Marshall's acid)"
+      },
+      {
+        "id": "C",
+        "text": "Anode: $\\text{H}_2$ gas; first hydrolysis: $\\text{H}_2\\text{S}_2\\text{O}_8$ (Marshall's acid)"
+      },
+      {
+        "id": "D",
+        "text": "Anode: $\\text{O}_2$ gas; first hydrolysis: $\\text{H}_2\\text{SO}_5$ (Caro's acid)"
+      }
+    ],
+    "answer": "A",
+    "solution": "At the anode, $2\\text{HSO}_4^- \\rightarrow \\text{H}_2\\text{S}_2\\text{O}_8 + 2e^-$ forms Marshall's acid ($\\text{H}_2\\text{S}_2\\text{O}_8$). Its first hydrolysis step gives $\\text{H}_2\\text{SO}_4 + \\text{H}_2\\text{SO}_5$ (Caro's acid), which then hydrolyses further to $\\text{H}_2\\text{SO}_4 + \\text{H}_2\\text{O}_2$."
+  },
+  {
+    "id": "hpo-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which reaction demonstrates the reducing nature of $\\text{H}_2\\text{O}_2$ rather than its oxidising or acidic nature?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{PbS} + 4\\text{H}_2\\text{O}_2 \\rightarrow \\text{PbSO}_4 + 4\\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Na}_2\\text{CO}_3 + \\text{H}_2\\text{O}_2 \\rightarrow \\text{Na}_2\\text{O}_2 + 2\\text{H}_2\\text{O} + \\text{CO}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Ag}_2\\text{O} + \\text{H}_2\\text{O}_2 \\rightarrow 2\\text{Ag} + \\text{H}_2\\text{O} + \\text{O}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{NaNO}_2 + \\text{H}_2\\text{O}_2 \\rightarrow \\text{NaNO}_3 + \\text{H}_2\\text{O}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In $\\text{Ag}_2\\text{O} + \\text{H}_2\\text{O}_2 \\rightarrow 2\\text{Ag} + \\text{H}_2\\text{O} + \\text{O}_2$, $\\text{H}_2\\text{O}_2$ reduces $\\text{Ag}^+$ in $\\text{Ag}_2\\text{O}$ to metallic $\\text{Ag}$ while being oxidised to $\\text{O}_2$. Reactions A and D show oxidising nature, and B shows acidic nature."
+  }
+]

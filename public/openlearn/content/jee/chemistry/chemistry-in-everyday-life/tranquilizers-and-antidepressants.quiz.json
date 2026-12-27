@@ -1,0 +1,158 @@
+[
+  {
+    "id": "trq-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Tranquilizers are classified as neurologically active drugs because they primarily affect:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The secretion of hydrochloric acid in the stomach wall"
+      },
+      {
+        "id": "B",
+        "text": "The message transfer mechanism from nerve to receptor"
+      },
+      {
+        "id": "C",
+        "text": "The synthesis of prostaglandins in inflamed tissues"
+      },
+      {
+        "id": "D",
+        "text": "The destruction of bacterial cell walls"
+      }
+    ],
+    "answer": "B",
+    "solution": "Tranquilizers and analgesics are neurologically active drugs that affect the message transfer mechanism from nerve to receptor."
+  },
+  {
+    "id": "trq-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is a relatively mild tranquilizer suitable for relieving tension?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Iproniazid"
+      },
+      {
+        "id": "B",
+        "text": "Phenelzine"
+      },
+      {
+        "id": "C",
+        "text": "Chlordiazepoxide"
+      },
+      {
+        "id": "D",
+        "text": "Luminal"
+      }
+    ],
+    "answer": "C",
+    "solution": "Chlordiazepoxide and meprobamate are relatively mild tranquilizers suitable for relieving tension. Iproniazid and phenelzine are antidepressants, while luminal is a barbiturate."
+  },
+  {
+    "id": "trq-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Barbiturates such as veronal, amytal, nembutal, luminal, and seconal are chemically derivatives of barbituric acid and act primarily as:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Non-narcotic analgesics"
+      },
+      {
+        "id": "B",
+        "text": "Hypnotic (sleep-producing) agents"
+      },
+      {
+        "id": "C",
+        "text": "Antihistamines"
+      },
+      {
+        "id": "D",
+        "text": "Enzyme-inhibiting antidepressants"
+      }
+    ],
+    "answer": "B",
+    "solution": "Derivatives of barbituric acid (veronal, amytal, nembutal, luminal, and seconal) are called barbiturates and function as hypnotic, i.e., sleep-producing agents."
+  },
+  {
+    "id": "trq-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which tranquilizer is specifically used in controlling both depression and hypertension?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Equanil"
+      },
+      {
+        "id": "B",
+        "text": "Seconal"
+      },
+      {
+        "id": "C",
+        "text": "Serotonin"
+      },
+      {
+        "id": "D",
+        "text": "Nembutal"
+      }
+    ],
+    "answer": "A",
+    "solution": "Equanil is used in controlling depression and hypertension. Seconal and nembutal are hypnotic barbiturates, and serotonin is a tranquilizer/neurotransmitter."
+  },
+  {
+    "id": "trq-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "How do antidepressant drugs such as iproniazid and phenelzine (Nardil) counteract depression?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They block noradrenaline receptors to reduce overactive nerve signalling"
+      },
+      {
+        "id": "B",
+        "text": "They inhibit the enzymes that catalyse the degradation of noradrenaline, allowing it to activate its receptor for longer periods"
+      },
+      {
+        "id": "C",
+        "text": "They convert serotonin directly into barbituric acid derivatives in the central nervous system"
+      },
+      {
+        "id": "D",
+        "text": "They accelerate the metabolism of noradrenaline to prevent receptor fatigue"
+      }
+    ],
+    "answer": "B",
+    "solution": "When noradrenaline levels are low, signal-sending activity drops, causing depression. Iproniazid and phenelzine inhibit the enzymes that catalyse noradrenaline degradation, so noradrenaline is slowly metabolised and activates its receptor for longer periods."
+  },
+  {
+    "id": "trq-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Identify the incorrect match among the following drugs and their descriptions:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reserpine   Sedative that reduces nervous tension and promotes relaxation"
+      },
+      {
+        "id": "B",
+        "text": "Benzedrine (amphetamine sulfate)   Stimulant mood elevator"
+      },
+      {
+        "id": "C",
+        "text": "Valium and serotonin   Substances used as tranquilizers"
+      },
+      {
+        "id": "D",
+        "text": "Meprobamate   Barbituric acid derivative used as a hypnotic sleeping pill"
+      }
+    ],
+    "answer": "D",
+    "solution": "Meprobamate is a relatively mild tranquilizer suitable for relieving tension, NOT a barbituric acid derivative. The barbiturates are veronal, amytal, nembutal, luminal, and seconal."
+  }
+]

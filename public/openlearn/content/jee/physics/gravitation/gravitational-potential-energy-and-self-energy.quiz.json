@@ -1,0 +1,158 @@
+[
+  {
+    "id": "gpe-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why is the gravitational potential energy $U = -\\frac{GMm}{r}$ of a two-mass system negative at any finite separation $r$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gravity is repulsive at large distances, so the reference at infinity is positive."
+      },
+      {
+        "id": "B",
+        "text": "Potential energy is defined as zero at infinity, and an external agent does negative work while slowly bringing the mutually attracting masses together from infinity."
+      },
+      {
+        "id": "C",
+        "text": "Gravitational mass is always negative when compared with inertial mass."
+      },
+      {
+        "id": "D",
+        "text": "Kinetic energy is always negative in a gravitational field."
+      }
+    ],
+    "answer": "B",
+    "solution": "With $U(\\infty) = 0$ as the reference, gravity pulls the two masses inward, so an external agent must apply an outward force opposite to the displacement to assemble them slowly, doing negative work $U = -\\frac{GMm}{r}$."
+  },
+  {
+    "id": "gpe-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A mass $M_1$ is fixed in space and a small mass $m$ is released from rest at infinity. What is the speed of $m$ when the separation between them is $r$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sqrt{\\frac{GM_1}{r}}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sqrt{\\frac{2GM_1}{r}}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{GM_1}{r}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sqrt{\\frac{3GM_1}{2r}}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By energy conservation ($W_G + W_{\\text{ext}} = KE_f - KE_i$ with $W_{\\text{ext}} = 0$ and $KE_i = 0$): $U_i - U_f = KE_f \\implies 0 - \\left(-\\frac{GM_1 m}{r}\\right) = \\frac{1}{2}mv^2$, which gives $v = \\sqrt{\\frac{2GM_1}{r}}$."
+  },
+  {
+    "id": "gpe-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A particle is projected vertically upward from the surface of Earth (mass $M_e$, radius $R$) with speed $u_0$ and reaches a maximum height of $2R$ above the surface. What is $u_0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sqrt{\\frac{GM_e}{R}}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sqrt{\\frac{4GM_e}{3R}}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{\\frac{3GM_e}{2R}}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sqrt{\\frac{2GM_e}{3R}}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At maximum height $h = 2R$, the distance from Earth's centre is $r_f = R + 2R = 3R$ and $KE_f = 0$. Applying $U_i - U_f = -KE_i$ gives $-\\frac{GM_e m}{R} - \\left(-\\frac{GM_e m}{3R}\\right) = -\\frac{1}{2}m u_0^2 \\implies \\frac{2GM_e m}{3R} = \\frac{1}{2}m u_0^2 \\implies u_0 = \\sqrt{\\frac{4GM_e}{3R}}$."
+  },
+  {
+    "id": "gpe-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Five identical particles, each of mass $m$, are arranged so that every pair of particles is separated by the same average distance $d$. What is the gravitational self-energy of the system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-\\frac{5Gm^2}{d}$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\frac{10Gm^2}{d}$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\frac{20Gm^2}{d}$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{25Gm^2}{2d}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $n$ equal masses $m$ at average separation $d$, $U_s = -\\frac{1}{2} G n(n-1) \\frac{m^2}{d}$. Substituting $n = 5$ gives $U_s = -\\frac{1}{2} G (5)(4) \\frac{m^2}{d} = -\\frac{10Gm^2}{d}$."
+  },
+  {
+    "id": "gpe-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A uniform solid sphere of radius $R$ has gravitational self-energy $U_1$. A second uniform solid sphere made of the same material (same density $\\rho$) has radius $2R$. What is the gravitational self-energy $U_2$ of the second sphere in terms of $U_1$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4 U_1$"
+      },
+      {
+        "id": "B",
+        "text": "$8 U_1$"
+      },
+      {
+        "id": "C",
+        "text": "$16 U_1$"
+      },
+      {
+        "id": "D",
+        "text": "$32 U_1$"
+      }
+    ],
+    "answer": "D",
+    "solution": "For a uniform sphere, $U = -\\frac{3GM^2}{5R}$. Since $M = \\frac{4}{3}\\pi R^3 \\rho$, doubling the radius to $2R$ at constant density increases the mass by $2^3 = 8$ times ($M_2 = 8M_1$). Therefore, $U_2 = -\\frac{3G(8M_1)^2}{5(2R)} = \\frac{64}{2} U_1 = 32 U_1$."
+  },
+  {
+    "id": "gpe-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two stars of masses $M$ and $9M$ have their centres separated by a distance $8a$. At what distance $r$ from the smaller star $M$ is the net gravitational field zero, and what is the gravitational potential $V_P$ at that null point?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$r = 2a$, $V_P = -\\frac{2GM}{a}$"
+      },
+      {
+        "id": "B",
+        "text": "$r = 2a$, $V_P = -\\frac{5GM}{2a}$"
+      },
+      {
+        "id": "C",
+        "text": "$r = 4a$, $V_P = -\\frac{5GM}{2a}$"
+      },
+      {
+        "id": "D",
+        "text": "$r = a$, $V_P = -\\frac{16GM}{7a}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Setting the field magnitudes equal at distance $r$ from $M$: $\\frac{GM}{r^2} = \\frac{G(9M)}{(8a - r)^2} \\implies 8a - r = 3r \\implies r = 2a$. The potential at this point is $V_P = -\\frac{GM}{2a} - \\frac{G(9M)}{6a} = -\\frac{GM}{2a} - \\frac{3GM}{2a} = -\\frac{2GM}{a}$."
+  }
+]

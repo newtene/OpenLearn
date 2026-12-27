@@ -1,0 +1,158 @@
+[
+  {
+    "id": "trr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following decomposition reactions is NOT a redox reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\text{KClO}_3(s) \\xrightarrow{\\Delta} 2\\text{KCl}(s) + 3\\text{O}_2(g)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CaH}_2(s) \\xrightarrow{\\Delta} \\text{Ca}(s) + \\text{H}_2(g)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CaCO}_3(s) \\xrightarrow{\\Delta} \\text{CaO}(s) + \\text{CO}_2(g)$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\text{H}_2\\text{O}(l) \\xrightarrow{\\Delta} 2\\text{H}_2(g) + \\text{O}_2(g)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In $\\text{CaCO}_3(s) \\xrightarrow{\\Delta} \\text{CaO}(s) + \\text{CO}_2(g)$, the oxidation numbers of $\\text{Ca}$ ($+2$), $\\text{C}$ ($+4$), and $\\text{O}$ ($-2$) remain unchanged, and no elemental product is formed. All other options produce at least one element in the $0$ oxidation state."
+  },
+  {
+    "id": "trr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the combination reaction $\\text{CH}_4(g) + 2\\text{O}_2(g) \\xrightarrow{\\Delta} \\text{CO}_2(g) + 2\\text{H}_2\\text{O}(l)$, which element undergoes NO change in oxidation number?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carbon"
+      },
+      {
+        "id": "B",
+        "text": "Hydrogen"
+      },
+      {
+        "id": "C",
+        "text": "Oxygen"
+      },
+      {
+        "id": "D",
+        "text": "Both carbon and oxygen"
+      }
+    ],
+    "answer": "B",
+    "solution": "Carbon is oxidized from $-4$ in $\\text{CH}_4$ to $+4$ in $\\text{CO}_2$, and oxygen is reduced from $0$ in $\\text{O}_2$ to $-2$ in $\\text{CO}_2$ and $\\text{H}_2\\text{O}$. Hydrogen remains at $+1$ on both sides."
+  },
+  {
+    "id": "trr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why does fluorine ($\\text{F}_2$) NOT undergo disproportionation when treated with $\\text{NaOH}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fluorine is too unreactive to react with $\\text{NaOH}$"
+      },
+      {
+        "id": "B",
+        "text": "Fluorine is the most electronegative element and cannot exhibit a positive oxidation state"
+      },
+      {
+        "id": "C",
+        "text": "Fluorine only exists in the $+1$ and $-1$ oxidation states"
+      },
+      {
+        "id": "D",
+        "text": "Sodium hydroxide is too weak a base to oxidize fluorine"
+      }
+    ],
+    "answer": "B",
+    "solution": "Disproportionation requires an element to be simultaneously oxidized to a higher oxidation state and reduced to a lower oxidation state. Because $\\text{F}_2$ is the most electronegative element, it cannot show a positive oxidation state and can only be reduced to $\\text{F}^-$ ($-1$), forming $\\text{OF}_2$ (with dilute $\\text{NaOH}$) or $\\text{O}_2$ (with concentrated $\\text{NaOH}$)."
+  },
+  {
+    "id": "trr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following is an example of a non-metal displacement redox reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CuSO}_4(aq) + \\text{Zn}(s) \\xrightarrow{\\Delta} \\text{Cu}(s) + \\text{ZnSO}_4(aq)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Cr}_2\\text{O}_3(s) + 2\\text{Al}(s) \\xrightarrow{\\Delta} 2\\text{Cr}(s) + \\text{Al}_2\\text{O}_3(s)$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\text{Fe}(s) + 3\\text{H}_2\\text{O}(l) \\xrightarrow{\\Delta} \\text{Fe}_2\\text{O}_3(s) + 3\\text{H}_2(g)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{TiCl}_4(l) + 2\\text{Mg}(s) \\xrightarrow{\\Delta} \\text{Ti}(s) + 2\\text{MgCl}_2(s)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In $2\\text{Fe}(s) + 3\\text{H}_2\\text{O}(l) \\xrightarrow{\\Delta} \\text{Fe}_2\\text{O}_3(s) + 3\\text{H}_2(g)$, iron displaces hydrogen (a non-metal) from water, reducing $\\text{H}$ from $+1$ to $0$. Options A, B, and D are metal displacement reactions."
+  },
+  {
+    "id": "trr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly distinguishes $2\\text{KClO}_3 \\to 2\\text{KCl} + 3\\text{O}_2$ from $4\\text{KClO}_3 \\to 3\\text{KClO}_4 + \\text{KCl}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both are disproportionation reactions because $\\text{KClO}_3$ acts as both oxidant and reductant"
+      },
+      {
+        "id": "B",
+        "text": "Only $2\\text{KClO}_3 \\to 2\\text{KCl} + 3\\text{O}_2$ is disproportionation because $\\text{O}_2$ is released"
+      },
+      {
+        "id": "C",
+        "text": "Only $4\\text{KClO}_3 \\to 3\\text{KClO}_4 + \\text{KCl}$ is disproportionation because the same element ($\\text{Cl}$) is both oxidized and reduced"
+      },
+      {
+        "id": "D",
+        "text": "Neither is a disproportionation reaction because $\\text{K}$ stays in the $+1$ oxidation state"
+      }
+    ],
+    "answer": "C",
+    "solution": "In $4\\text{KClO}_3 \\to 3\\text{KClO}_4 + \\text{KCl}$, chlorine ($+5$) is simultaneously oxidized to $+7$ and reduced to $-1$, making it disproportionation. In $2\\text{KClO}_3 \\to 2\\text{KCl} + 3\\text{O}_2$, $\\text{Cl}$ is reduced ($+5 \\to -1$) while $\\text{O}$ is oxidized ($-2 \\to 0$), so two different elements change oxidation states it is not disproportionation."
+  },
+  {
+    "id": "trr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why is $\\text{NH}_4\\text{NO}_2 \\to \\text{N}_2 + 2\\text{H}_2\\text{O}$ classified as comproportionation rather than disproportionation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nitrogen starts in two different oxidation states ($-3$ and $+3$) and converts into a single oxidation state ($0$)"
+      },
+      {
+        "id": "B",
+        "text": "Nitrogen starts in a single definite oxidation state ($0$) and splits into $-3$ and $+3$"
+      },
+      {
+        "id": "C",
+        "text": "Hydrogen is oxidized from $+1$ to $+2$ while nitrogen is reduced"
+      },
+      {
+        "id": "D",
+        "text": "Oxygen is simultaneously oxidized and reduced"
+      }
+    ],
+    "answer": "A",
+    "solution": "In $\\text{NH}_4\\text{NO}_2$, nitrogen does not have a single definite oxidation state: $\\text{N}$ is $-3$ in $\\text{NH}_4^+$ and $+3$ in $\\text{NO}_2^-$. Both convert into a single oxidation state ($0$) in $\\text{N}_2$, which is the definition of a comproportionation reaction."
+  }
+]

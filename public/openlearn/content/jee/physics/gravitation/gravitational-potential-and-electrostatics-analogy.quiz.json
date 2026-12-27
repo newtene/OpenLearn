@@ -1,0 +1,158 @@
+[
+  {
+    "id": "gpot-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the SI unit and dimensional formula of gravitational potential?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{J kg}^{-1}$ and $[M^0 L^2 T^{-2}]$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{N kg}^{-1}$ and $[M^0 L T^{-2}]$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{J kg}$ and $[M^2 L^2 T^{-2}]$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{J m}^{-1}$ and $[M L T^{-2}]$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Gravitational potential is work done per unit mass, so its SI unit is $\\text{J kg}^{-1}$ and its dimensions are $[M L^2 T^{-2}] / [M] = [M^0 L^2 T^{-2}]$."
+  },
+  {
+    "id": "gpot-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A uniform circular ring has mass $M$ and radius $R$. What is the gravitational potential at a point on its axis at distance $x = R$ from the centre?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-\\frac{GM}{R}$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\frac{GM}{\\sqrt{2}R}$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\frac{GM}{2R}$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The potential on the axis of a uniform ring is $V = -\\frac{GM}{\\sqrt{R^2 + x^2}}$. Substituting $x = R$ gives $V = -\\frac{GM}{\\sqrt{R^2 + R^2}} = -\\frac{GM}{\\sqrt{2}R}$."
+  },
+  {
+    "id": "gpot-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If the gravitational potential in a region is $V = 2x^2 + 3y^2 + zx$, what is the gravitational field vector $\\vec{E}$ at $(x, y, z)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(4x + z)\\hat{i} + 6y\\hat{j} + x\\hat{k}$"
+      },
+      {
+        "id": "B",
+        "text": "$-[(4x + z)\\hat{i} + 6y\\hat{j} + x\\hat{k}]$"
+      },
+      {
+        "id": "C",
+        "text": "$-[4x\\hat{i} + 6y\\hat{j} + z\\hat{k}]$"
+      },
+      {
+        "id": "D",
+        "text": "$-[(4x + z)\\hat{i} + 6y\\hat{j} + z\\hat{k}]$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $\\vec{E} = -\\nabla V$: $E_x = -\\frac{\\partial V}{\\partial x} = -(4x + z)$, $E_y = -\\frac{\\partial V}{\\partial y} = -6y$, and $E_z = -\\frac{\\partial V}{\\partial z} = -x$. Thus $\\vec{E} = -[(4x + z)\\hat{i} + 6y\\hat{j} + x\\hat{k}]$."
+  },
+  {
+    "id": "gpot-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two point masses $M$ and $16M$ are separated by a distance $D$. What is the gravitational potential at the point between them where the net gravitational field is zero?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-\\frac{17GM}{D}$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\frac{20GM}{D}$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\frac{25GM}{D}$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{5GM}{D}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Setting $\\frac{GM}{x^2} = \\frac{G(16M)}{(D - x)^2}$ gives $\\frac{D - x}{x} = 4$, so $x = \\frac{D}{5}$ from $M$ and $\\frac{4D}{5}$ from $16M$. The potential there is $V_P = -\\frac{GM}{D/5} - \\frac{G(16M)}{4D/5} = -\\frac{5GM}{D} - \\frac{20GM}{D} = -\\frac{25GM}{D}$."
+  },
+  {
+    "id": "gpot-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A uniform solid sphere of radius $R$ and mass $M$ has a spherical cavity of radius $R/2$ touching its right edge. What is the gravitational field intensity at an external point $P$ on the line of centres at distance $2R$ from the centre of the main sphere (on the side of the cavity)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{7GM}{36R^2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{GM}{4R^2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{11GM}{36R^2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{5GM}{18R^2}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using negative-density superposition, the cavity corresponds to a sphere of mass $M' = -M\\left(\\frac{R/2}{R}\\right)^3 = -\\frac{M}{8}$ centred at $R/2$ from the main centre, so its distance to $P$ is $2R - \\frac{R}{2} = \\frac{3R}{2}$. Thus $E_P = \\frac{GM}{(2R)^2} - \\frac{G(M/8)}{(3R/2)^2} = \\frac{GM}{4R^2} - \\frac{GM}{18R^2} = \\frac{7GM}{36R^2}$."
+  },
+  {
+    "id": "gpot-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A smooth straight tunnel is dug along a chord of a uniform Earth of mass $M_e$ and radius $R$ (not passing through the centre). A particle is released from rest at one end of the tunnel. What is its time period of oscillation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\pi\\sqrt{\\frac{R^3}{GM_e}}$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\pi\\sqrt{\\frac{R^3}{GM_e}}$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\pi\\sqrt{\\frac{R^3}{2GM_e}}$"
+      },
+      {
+        "id": "D",
+        "text": "It depends on the length of the chord."
+      }
+    ],
+    "answer": "B",
+    "solution": "At displacement $x = r\\sin\\theta$ from the midpoint of the chord, the restoring force along the tunnel is $F_x = m\\left(\\frac{GM_e r}{R^3}\\right)\\sin\\theta = m\\left(\\frac{GM_e}{R^3}\\right)x$. Thus $\\omega^2 = \\frac{GM_e}{R^3}$ and $T = 2\\pi\\sqrt{\\frac{R^3}{GM_e}}$, independent of the chord's length."
+  }
+]

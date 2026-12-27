@@ -1,0 +1,158 @@
+[
+  {
+    "id": "rel-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following quantities is frame independent under non-relativistic circumstances?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Position of a particle"
+      },
+      {
+        "id": "B",
+        "text": "Velocity of a particle"
+      },
+      {
+        "id": "C",
+        "text": "Acceleration of a particle"
+      },
+      {
+        "id": "D",
+        "text": "Time duration between two events"
+      }
+    ],
+    "answer": "D",
+    "solution": "Position, velocity, and acceleration all depend on the chosen reference frame. However, the time duration for an event is frame independent in non-relativistic mechanics."
+  },
+  {
+    "id": "rel-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Car $A$ moves East at $80\\text{ km h}^{-1}$ and Car $B$ moves West at $60\\text{ km h}^{-1}$ along the same straight road. What is the velocity of Car $A$ relative to Car $B$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$20\\text{ km h}^{-1}$ East"
+      },
+      {
+        "id": "B",
+        "text": "$20\\text{ km h}^{-1}$ West"
+      },
+      {
+        "id": "C",
+        "text": "$140\\text{ km h}^{-1}$ East"
+      },
+      {
+        "id": "D",
+        "text": "$140\\text{ km h}^{-1}$ West"
+      }
+    ],
+    "answer": "C",
+    "solution": "Choosing East as positive ($+$), $v_A = +80\\text{ km h}^{-1}$ and $v_B = -60\\text{ km h}^{-1}$. Therefore, $v_{AB} = v_A - v_B = +80 - (-60) = +140\\text{ km h}^{-1}$, which is $140\\text{ km h}^{-1}$ East."
+  },
+  {
+    "id": "rel-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Object $A$ moves East at $10\\text{ m/s}$ and object $B$ moves North at $10\\text{ m/s}$ from the same starting point. What is the velocity of $A$ relative to $B$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10\\sqrt{2}\\text{ m/s}$ North-East"
+      },
+      {
+        "id": "B",
+        "text": "$10\\sqrt{2}\\text{ m/s}$ South-East"
+      },
+      {
+        "id": "C",
+        "text": "$10\\sqrt{2}\\text{ m/s}$ South-West"
+      },
+      {
+        "id": "D",
+        "text": "$20\\text{ m/s}$ South-East"
+      }
+    ],
+    "answer": "B",
+    "solution": "With East as $+\\hat{i}$ and North as $+\\hat{j}$, $\\vec{v}_A = 10\\hat{i}$ and $\\vec{v}_B = 10\\hat{j}$. Thus $\\vec{v}_{AB} = \\vec{v}_A - \\vec{v}_B = 10\\hat{i} - 10\\hat{j}\\text{ m/s}$, which has magnitude $\\sqrt{10^2 + (-10)^2} = 10\\sqrt{2}\\text{ m/s}$ and points $45^\\circ$ South of East (South-East)."
+  },
+  {
+    "id": "rel-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A ball is thrown downward at $20\\text{ m/s}$ from the top of a $150\\text{ m}$ building, and simultaneously a second ball is thrown upward at $30\\text{ m/s}$ from the foot of the building ($g = 10\\text{ m/s}^2$). Using relative motion, after how much time do they meet?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.5\\text{ s}$"
+      },
+      {
+        "id": "B",
+        "text": "$3\\text{ s}$"
+      },
+      {
+        "id": "C",
+        "text": "$5\\text{ s}$"
+      },
+      {
+        "id": "D",
+        "text": "$7.5\\text{ s}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Both balls experience the same downward acceleration $-g$, so $a_{BA} = (-g) - (-g) = 0$. Taking upward as positive, $v_{BA} = 30 - (-20) = 50\\text{ m/s}$. Thus $t = \\frac{150}{50} = 3\\text{ s}$."
+  },
+  {
+    "id": "rel-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two particles $P$ and $Q$, initially $75\\text{ m}$ apart, move toward each other along a straight line with $u_P = 15\\text{ m/s}$, $a_P = 2\\text{ m/s}^2$ and $u_Q = 25\\text{ m/s}$, $a_Q = 4\\text{ m/s}^2$ (each accelerating in its direction of motion). In the reference frame of $P$, what are the initial velocity $u_{QP}$ and acceleration $a_{QP}$ of $Q$ (taking $P$'s direction of motion as positive)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$u_{QP} = -10\\text{ m/s}$, $a_{QP} = -2\\text{ m/s}^2$"
+      },
+      {
+        "id": "B",
+        "text": "$u_{QP} = -40\\text{ m/s}$, $a_{QP} = -2\\text{ m/s}^2$"
+      },
+      {
+        "id": "C",
+        "text": "$u_{QP} = -40\\text{ m/s}$, $a_{QP} = -6\\text{ m/s}^2$"
+      },
+      {
+        "id": "D",
+        "text": "$u_{QP} = +40\\text{ m/s}$, $a_{QP} = +6\\text{ m/s}^2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "With $P$'s direction of motion as positive ($+$), $u_P = +15\\text{ m/s}$, $a_P = +2\\text{ m/s}^2$, $u_Q = -25\\text{ m/s}$, and $a_Q = -4\\text{ m/s}^2$. Therefore, $u_{QP} = u_Q - u_P = -25 - 15 = -40\\text{ m/s}$ and $a_{QP} = a_Q - a_P = -4 - 2 = -6\\text{ m/s}^2$."
+  },
+  {
+    "id": "rel-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If two particles are projected simultaneously in a uniform gravitational field (with no air resistance), what is the shape of the trajectory of one particle as seen from the reference frame of the other particle while both are in flight?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A parabola"
+      },
+      {
+        "id": "B",
+        "text": "A straight line"
+      },
+      {
+        "id": "C",
+        "text": "A circle"
+      },
+      {
+        "id": "D",
+        "text": "A hyperbola"
+      }
+    ],
+    "answer": "B",
+    "solution": "Both projectiles experience the exact same gravitational acceleration $\\vec{g}$ downward, so their relative acceleration is $\\vec{a}_{AB} = \\vec{g} - \\vec{g} = 0$. With zero relative acceleration, the relative velocity $\\vec{v}_{AB}$ is constant, so one particle moves in a straight line relative to the other."
+  }
+]

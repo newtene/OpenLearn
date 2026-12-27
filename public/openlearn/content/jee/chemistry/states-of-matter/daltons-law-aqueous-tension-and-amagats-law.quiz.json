@@ -1,0 +1,158 @@
+[
+  {
+    "id": "dal-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Dalton's law of partial pressures is strictly applicable to which type of gas mixture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Any mixture of gases regardless of chemical reaction"
+      },
+      {
+        "id": "B",
+        "text": "Only mixtures of non-reacting gases at a given temperature and volume"
+      },
+      {
+        "id": "C",
+        "text": "Only mixtures of gases that react completely to form solids"
+      },
+      {
+        "id": "D",
+        "text": "Only pure single-component gases at $100^\\circ\\text{C}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Dalton's law of partial pressures states that at a given temperature, the total pressure exerted by two or more non-reacting gases occupying a definite volume equals the sum of their partial pressures. It is applicable only to non-reacting gases."
+  },
+  {
+    "id": "dal-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A sample of nitrogen gas is collected over water at $27^\\circ\\text{C}$, and the total pressure of the moist gas is $755\\text{ mm Hg}$. If the aqueous tension at $27^\\circ\\text{C}$ is $25\\text{ mm Hg}$, what is the pressure of the dry nitrogen gas?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$780\\text{ mm Hg}$"
+      },
+      {
+        "id": "B",
+        "text": "$755\\text{ mm Hg}$"
+      },
+      {
+        "id": "C",
+        "text": "$730\\text{ mm Hg}$"
+      },
+      {
+        "id": "D",
+        "text": "$705\\text{ mm Hg}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For a moist gas collected over water, $$P_{\\text{dry gas}} = P_{\\text{moist gas}} - \\text{aqueous tension}$$. Substituting the values gives $$P_{\\text{N}_2} = 755 - 25 = 730\\text{ mm Hg}$$."
+  },
+  {
+    "id": "dal-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A rigid container holds $3\\text{ moles}$ of $\\text{N}_2$ and $2\\text{ moles}$ of $\\text{O}_2$ at a constant temperature, exerting a total pressure of $10\\text{ atm}$. What is the partial pressure of $\\text{O}_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\text{ atm}$"
+      },
+      {
+        "id": "B",
+        "text": "$4\\text{ atm}$"
+      },
+      {
+        "id": "C",
+        "text": "$6\\text{ atm}$"
+      },
+      {
+        "id": "D",
+        "text": "$5\\text{ atm}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The mole fraction of $\\text{O}_2$ is $$x_{\\text{O}_2} = \\frac{2}{3 + 2} = \\frac{2}{5} = 0.4$$. Using $$p_{\\text{O}_2} = x_{\\text{O}_2} P_{\\text{Total}}$$, we get $$p_{\\text{O}_2} = 0.4 \\times 10 = 4\\text{ atm}$$."
+  },
+  {
+    "id": "dal-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "At $25^\\circ\\text{C}$, the partial pressure of water vapour in air is $12\\text{ mm Hg}$, while the vapour pressure of water (aqueous tension) at $25^\\circ\\text{C}$ is $24\\text{ mm Hg}$. What is the relative humidity (RH) of the air?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.25$ ($25\\%$)"
+      },
+      {
+        "id": "B",
+        "text": "$0.50$ ($50\\%$)"
+      },
+      {
+        "id": "C",
+        "text": "$0.75$ ($75\\%$)"
+      },
+      {
+        "id": "D",
+        "text": "$2.00$ ($200\\%$)"
+      }
+    ],
+    "answer": "B",
+    "solution": "Relative humidity is defined as $$\\text{RH} = \\frac{\\text{Partial pressure of water in air}}{\\text{Vapour pressure of water (aqueous tension)}}$$. Substituting the given values: $$\\text{RH} = \\frac{12}{24} = 0.50$$ (or $50\\%$)."
+  },
+  {
+    "id": "dal-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A closed container holds $\\text{N}_2$ gas over liquid water at $27^\\circ\\text{C}$ and exerts a total pressure of $780\\text{ mm Hg}$. If the aqueous tension at $27^\\circ\\text{C}$ is $30\\text{ mm Hg}$ and the container volume is reduced to one-third at constant temperature (neglecting liquid water volume), what is the new total pressure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2340\\text{ mm Hg}$"
+      },
+      {
+        "id": "B",
+        "text": "$2250\\text{ mm Hg}$"
+      },
+      {
+        "id": "C",
+        "text": "$2280\\text{ mm Hg}$"
+      },
+      {
+        "id": "D",
+        "text": "$2310\\text{ mm Hg}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "First find the initial dry $\\text{N}_2$ pressure: $$P_{\\text{N}_2, \\text{initial}} = 780 - 30 = 750\\text{ mm Hg}$$. When the volume is reduced to $V/3$ at constant temperature, Boyle's law gives $$P_{\\text{N}_2, \\text{final}} = 750 \\times 3 = 2250\\text{ mm Hg}$$. Since aqueous tension remains $30\\text{ mm Hg}$ at constant temperature, $$P_{\\text{Total}} = 2250 + 30 = 2280\\text{ mm Hg}$$."
+  },
+  {
+    "id": "dal-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "$4\\text{ moles}$ of $\\text{NH}_3(g)$ and $2\\text{ moles}$ of $\\text{HCl}(g)$ are placed in an $8.21\\text{ L}$ rigid container at $300\\text{ K}$ ($R = 0.0821\\text{ L atm mol}^{-1}\\text{ K}^{-1}$), where they react completely to form solid $\\text{NH}_4\\text{Cl}(s)$. What is the final pressure in the container?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$18\\text{ atm}$"
+      },
+      {
+        "id": "B",
+        "text": "$12\\text{ atm}$"
+      },
+      {
+        "id": "C",
+        "text": "$6\\text{ atm}$"
+      },
+      {
+        "id": "D",
+        "text": "$3\\text{ atm}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The reaction is $$\\text{NH}_3(g) + \\text{HCl}(g) \\longrightarrow \\text{NH}_4\\text{Cl}(s)$$. Here, $2\\text{ moles}$ of $\\text{HCl}(g)$ is the limiting reagent and consumes $2\\text{ moles}$ of $\\text{NH}_3(g)$, leaving $4 - 2 = 2\\text{ moles}$ of $\\text{NH}_3(g)$. Neglecting pressure due to the solid, $$P = \\frac{nRT}{V} = \\frac{2 \\times 0.0821 \\times 300}{8.21} = 6\\text{ atm}$$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cmb-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Under ordinary conditions, why do most elements exist as molecules rather than independent atoms (unlike inert gases)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Molecules are more stable and have lower energy than individual atoms."
+      },
+      {
+        "id": "B",
+        "text": "Molecules have higher potential energy than individual atoms."
+      },
+      {
+        "id": "C",
+        "text": "Independent atoms cannot experience electrostatic attraction."
+      },
+      {
+        "id": "D",
+        "text": "Inert gases have higher energy than bonded molecules."
+      }
+    ],
+    "answer": "A",
+    "solution": "A molecule forms only if it is more stable and has a lower energy than the individual atoms. Bond formation decreases the system's energy, making molecules more stable than isolated atoms."
+  },
+  {
+    "id": "cmb-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which pair correctly matches a chemical bond category with its typical energy scale and an example?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Strong bond (intermolecular): $\\approx 200\\text{ kJ/mol}$, Hydrogen bond"
+      },
+      {
+        "id": "B",
+        "text": "Strong bond (interatomic): $\\approx 200\\text{ kJ/mol}$, Covalent bond"
+      },
+      {
+        "id": "C",
+        "text": "Weak bond (interatomic): $\\approx 2.42\\text{ kJ/mol}$, Co-ordinate bond"
+      },
+      {
+        "id": "D",
+        "text": "Weak bond (intermolecular): $\\approx 200\\text{ kJ/mol}$, Van der Waals bond"
+      }
+    ],
+    "answer": "B",
+    "solution": "Strong bonds are interatomic (Ionic, Covalent, Co-ordinate, Metallic) with energies $\\approx 200\\text{ kJ/mol}$. Weak bonds are intermolecular (Hydrogen bond, Van der Waals bond) with energies $\\approx 2.42\\text{ kJ/mol}$."
+  },
+  {
+    "id": "cmb-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When two atoms approach each other to form a chemical bond, which statement accurately describes the forces, energy, and enthalpy change ($\\Delta H$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Net repulsion dominates, total energy increases, and $\\Delta H > 0$."
+      },
+      {
+        "id": "B",
+        "text": "Net attraction dominates, total energy decreases, and $\\Delta H < 0$."
+      },
+      {
+        "id": "C",
+        "text": "Net attraction dominates, total energy increases, and $\\Delta H > 0$."
+      },
+      {
+        "id": "D",
+        "text": "Attractive and repulsive forces are both zero, so $\\Delta H = 0$."
+      }
+    ],
+    "answer": "B",
+    "solution": "When the net result of nucleus–electron attraction and nucleus–nucleus / electron–electron repulsion is attraction, the total energy of the system decreases ($\\text{Attraction} \\propto 1/\\text{Energy} \\propto \\text{Stability}$), and bond formation is an exothermic process ($\\Delta H = \\text{negative}$)."
+  },
+  {
+    "id": "cmb-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "On a potential energy vs. internuclear distance curve for two combining atoms, what does the minimum of the curve represent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The distance where nuclear repulsion is at its maximum."
+      },
+      {
+        "id": "B",
+        "text": "The distance where the two atoms are completely separated with zero interaction."
+      },
+      {
+        "id": "C",
+        "text": "The equilibrium internuclear distance where a stable bond forms and energy release equals the bond energy."
+      },
+      {
+        "id": "D",
+        "text": "The point where the process becomes endothermic ($\\Delta H > 0$)."
+      }
+    ],
+    "answer": "C",
+    "solution": "At the minimum of the potential energy curve, net attraction balances repulsion to give the lowest potential energy and highest stability. The energy drop from $0$ to this minimum corresponds to the bond energy."
+  },
+  {
+    "id": "cmb-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which compound contains all three of the following strong interatomic bonds: ionic, covalent, and co-ordinate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{NaCl}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{N}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{NH}_4\\text{Cl}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{HF}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "$\\text{NH}_4\\text{Cl}$ has an ionic bond between $\\text{NH}_4^+$ and $\\text{Cl}^-$, three covalent $\\text{N}-\\text{H}$ bonds, and one co-ordinate bond formed when $\\text{NH}_3$ donates a lone pair to $\\text{H}^+$."
+  },
+  {
+    "id": "cmb-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A co-ordinate (dative) bond forms between species $X$ and $Y$ ($X \\rightarrow Y$). Which pair of conditions is necessary for this bond to form, and how does the resulting energy decrease relate to bond strength?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$X$ has a complete octet with at least one lone pair and $Y$ has a vacant orbital; greater energy decrease means a stronger bond."
+      },
+      {
+        "id": "B",
+        "text": "$X$ has a vacant orbital and $Y$ has an incomplete octet; greater energy decrease means a weaker bond."
+      },
+      {
+        "id": "C",
+        "text": "Both $X$ and $Y$ transfer electrons completely to form ions; energy increases on bonding."
+      },
+      {
+        "id": "D",
+        "text": "$X$ and $Y$ must both be inert gas atoms; energy decrease is independent of bond strength."
+      }
+    ],
+    "answer": "A",
+    "solution": "For a co-ordinate bond, the donor ($X$, Lewis base) must have a complete octet and at least one lone pair of electrons, while the acceptor ($Y$, Lewis acid) must have a vacant orbital. Furthermore, $\\text{Decrease in energy} \\propto \\text{Strength of the bond}$."
+  }
+]

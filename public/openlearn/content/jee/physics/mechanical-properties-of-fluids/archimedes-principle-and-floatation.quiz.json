@@ -1,0 +1,158 @@
+[
+  {
+    "id": "apf-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A piece of ice of density $900\\text{ kg/m}^3$ floats in water of density $1000\\text{ kg/m}^3$. What fraction of the ice's volume lies outside the water?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.1$"
+      },
+      {
+        "id": "B",
+        "text": "$0.9$"
+      },
+      {
+        "id": "C",
+        "text": "$0.5$"
+      },
+      {
+        "id": "D",
+        "text": "$0.2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "By the Law of Floatation, the fraction of volume immersed is $\\frac{V_i}{V} = \\frac{\\rho_{\\text{ice}}}{\\rho_w} = \\frac{900}{1000} = 0.9$. Therefore, the fraction outside the water is $1 - 0.9 = 0.1$."
+  },
+  {
+    "id": "apf-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "An object of volume $V$ and density $\\rho_s$ is completely immersed in a liquid of density $\\rho_L$ (with $\\rho_s > \\rho_L$). What is its apparent weight?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$V g (\\rho_s + \\rho_L)$"
+      },
+      {
+        "id": "B",
+        "text": "$V g (\\rho_s - \\rho_L)$"
+      },
+      {
+        "id": "C",
+        "text": "$V g \\rho_L$"
+      },
+      {
+        "id": "D",
+        "text": "$V g \\frac{\\rho_s}{\\rho_L}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Apparent weight equals actual weight minus upthrust: $W_{\\text{app}} = V \\rho_s g - V \\rho_L g = V g (\\rho_s - \\rho_L)$."
+  },
+  {
+    "id": "apf-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An ornament weighs $50\\text{ g}$ in air and $46\\text{ g}$ in water. It is made of gold (specific gravity $20$) and copper (specific gravity $10$). What is the mass of copper in the ornament?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10\\text{ g}$"
+      },
+      {
+        "id": "B",
+        "text": "$20\\text{ g}$"
+      },
+      {
+        "id": "C",
+        "text": "$30\\text{ g}$"
+      },
+      {
+        "id": "D",
+        "text": "$40\\text{ g}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Let $m$ be the mass of copper and $(50 - m)$ be the mass of gold. Loss of weight in water equals upthrust: $(50 - 46)g = \\left(\\frac{m}{10} + \\frac{50 - m}{20}\\right)(1)g$. Thus $4 = \\frac{2m + 50 - m}{20}$, which gives $80 = 50 + m$, so $m = 30\\text{ g}$."
+  },
+  {
+    "id": "apf-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A solid block is held completely submerged below the surface of a denser liquid by a string tied to the bottom of a vessel. When the vessel is at rest, the tension in the string is $T_0$. If the vessel accelerates upward with acceleration $a$, what is the new tension $T$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$T_0 \\left(1 - \\frac{a}{g}\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$T_0 \\left(1 + \\frac{a}{g}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$T_0 \\frac{a}{g}$"
+      },
+      {
+        "id": "D",
+        "text": "$T_0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At rest, $F = T_0 + mg$. With upward acceleration $a$, $g_{\\text{eff}} = g + a$, so $F' = F\\left(\\frac{g+a}{g}\\right)$. From $F' - T - mg = ma$, substituting $F = T_0 + mg$ gives $T = T_0\\left(1 + \\frac{a}{g}\\right)$."
+  },
+  {
+    "id": "apf-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A uniform wooden plank of length $2l$ and specific gravity $0.5$ is hinged at one end to the bottom of a tank filled with water up to height $l$. What angle $\\theta$ (with $\\theta \\neq 0^\\circ$) does the plank make with the vertical in equilibrium?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$30^\\circ$"
+      },
+      {
+        "id": "B",
+        "text": "$45^\\circ$"
+      },
+      {
+        "id": "C",
+        "text": "$60^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "$53^\\circ$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Weight $mg = 2l\\lambda g$ acts at $OB = l$. The submerged length is $OC = \\frac{l}{\\cos\\theta}$, and the buoyant force $F = \\frac{2l\\lambda g}{\\cos\\theta}$ acts at $OA = \\frac{l}{2\\cos\\theta}$. Balancing torques about the hinge $O$, $mg(OB)\\sin\\theta = F(OA)\\sin\\theta$, gives $\\cos^2\\theta = \\frac{1}{2}$, so $\\theta = 45^\\circ$."
+  },
+  {
+    "id": "apf-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A large cubical ice block of height $l$ and density $\\rho_{\\text{ice}} = 0.9 \\rho_w$ has a vertical cylindrical hole along its axis and floats in a lake. What minimum length of rope is needed to reach the water surface through the hole?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{l}{9}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{9l}{10}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{l}{10}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{l}{5}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Let $A$ be the cross-sectional area excluding the hole and $h$ be the height of the ice above water. Equating weight to upthrust gives $A \\rho_{\\text{ice}} l g = A \\rho_w (l - h) g$. Substituting $\\rho_{\\text{ice}} = 0.9\\rho_w$ gives $0.9l = l - h$, so $h = \\frac{l}{10}$."
+  }
+]

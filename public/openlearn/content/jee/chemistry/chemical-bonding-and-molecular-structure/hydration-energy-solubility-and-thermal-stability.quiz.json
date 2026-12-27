@@ -1,0 +1,158 @@
+[
+  {
+    "id": "hyd-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following alkali metal ions has the largest hydrated radius in aqueous solution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Li}^+(\\text{aq})$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Na}^+(\\text{aq})$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{K}^+(\\text{aq})$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Cs}^+(\\text{aq})$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Because $\\text{Li}^+$ has the smallest bare ionic radius among the alkali metals, it has the highest charge density. It attracts the largest number of water molecules, giving $\\text{Li}^+(\\text{aq})$ the largest hydrated size: $\\text{Li}^+(\\text{aq}) > \\text{Na}^+(\\text{aq}) > \\text{K}^+(\\text{aq}) > \\text{Rb}^+(\\text{aq}) > \\text{Cs}^+(\\text{aq})$."
+  },
+  {
+    "id": "hyd-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the correct order of electrical conductivity in aqueous solution for the given alkali metal ions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Li}^+(\\text{aq}) > \\text{Na}^+(\\text{aq}) > \\text{K}^+(\\text{aq}) > \\text{Cs}^+(\\text{aq})$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Li}^+(\\text{aq}) < \\text{Na}^+(\\text{aq}) < \\text{K}^+(\\text{aq}) < \\text{Cs}^+(\\text{aq})$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Na}^+(\\text{aq}) < \\text{Li}^+(\\text{aq}) < \\text{K}^+(\\text{aq}) < \\text{Cs}^+(\\text{aq})$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{K}^+(\\text{aq}) < \\text{Na}^+(\\text{aq}) < \\text{Li}^+(\\text{aq}) < \\text{Cs}^+(\\text{aq})$"
+      }
+    ],
+    "answer": "B",
+    "solution": "As the hydrated size of an ion increases, its ionic mobility decreases, which lowers its conductivity. Since hydrated size decreases from $\\text{Li}^+(\\text{aq})$ to $\\text{Cs}^+(\\text{aq})$, both ionic mobility and conductivity increase down the group: $\\text{Li}^+(\\text{aq}) < \\text{Na}^+(\\text{aq}) < \\text{K}^+(\\text{aq}) < \\text{Rb}^+(\\text{aq}) < \\text{Cs}^+(\\text{aq})$."
+  },
+  {
+    "id": "hyd-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For an ionic compound $\\text{MX}(s)$ to dissolve favourably in water, which energetic condition must hold?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\Delta H_{\\text{hydration}} < \\Delta H_{\\text{lattice-energy}}$ and $\\Delta G^\\circ > 0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\Delta H_{\\text{hydration}} = \\Delta H_{\\text{lattice-energy}}$ and $\\Delta G^\\circ = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$\\Delta H_{\\text{hydration}} > \\Delta H_{\\text{lattice-energy}}$ and $\\Delta G^\\circ < 0$"
+      },
+      {
+        "id": "D",
+        "text": "$\\Delta H_{\\text{lattice-energy}} > \\Delta H_{\\text{hydration}}$ and $\\Delta G^\\circ < 0$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Spontaneous dissolution in water requires $\\Delta G^\\circ < 0$, and the favourable energetic condition is that the energy released on hydration exceeds the lattice energy needed to break the crystal: $\\Delta H_{\\text{hydration}} > \\Delta H_{\\text{lattice-energy}}$."
+  },
+  {
+    "id": "hyd-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following pairs correctly identifies the trend in water solubility down the group?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alkaline earth sulphates increase; alkali metal fluorides decrease"
+      },
+      {
+        "id": "B",
+        "text": "Alkaline earth chlorides decrease; alkali metal hydroxides increase"
+      },
+      {
+        "id": "C",
+        "text": "Alkaline earth hydroxides decrease; alkali metal carbonates increase"
+      },
+      {
+        "id": "D",
+        "text": "Alkaline earth oxides decrease; alkaline earth bicarbonates decrease"
+      }
+    ],
+    "answer": "B",
+    "solution": "Alkaline earth chlorides ($\\text{BeCl}_2 > \\text{MgCl}_2 > \\text{CaCl}_2 > \\text{SrCl}_2 > \\text{BaCl}_2$) decrease in solubility down the group, whereas alkali metal hydroxides ($\\text{LiOH} < \\text{NaOH} < \\text{KOH} < \\text{RbOH} < \\text{CsOH}$) increase in solubility down the group."
+  },
+  {
+    "id": "hyd-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following sets is arranged in the CORRECT order of thermal stability?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Li}_3\\text{N} < \\text{Na}_3\\text{N} < \\text{K}_3\\text{N}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{BeF}_2 < \\text{MgF}_2 < \\text{CaF}_2 < \\text{BaF}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{LiNO}_3 > \\text{NaNO}_3 > \\text{KNO}_3 > \\text{CsNO}_3$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Li}_2\\text{CO}_3 < \\text{Na}_2\\text{CO}_3 < \\text{K}_2\\text{CO}_3 < \\text{Cs}_2\\text{CO}_3$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Carbonate ($\\text{CO}_3^{2-}$) is a polyatomic anion, so thermal stability is governed by crystal packing and increases down the group ($\\text{Li}_2\\text{CO}_3 < \\text{Na}_2\\text{CO}_3 < \\text{K}_2\\text{CO}_3 < \\text{Rb}_2\\text{CO}_3 < \\text{Cs}_2\\text{CO}_3$). Nitrides ($\\text{N}^{3-}$) and fluorides ($\\text{F}^-$) have monoatomic anions, so their stability decreases down the group, while nitrates ($\\text{NO}_3^-$) increase down the group."
+  },
+  {
+    "id": "hyd-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why does thermal stability increase down the group for alkali metal superoxides and peroxides, whereas it decreases down the group for alkali metal oxides?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Superoxides and peroxides have polyatomic anions stabilized by crystal packing with larger cations, whereas oxides have monoatomic $\\text{O}^{2-}$ governed by inter-ionic distance and lattice energy."
+      },
+      {
+        "id": "B",
+        "text": "Oxides have higher hydration energy than peroxides and superoxides."
+      },
+      {
+        "id": "C",
+        "text": "Superoxides and peroxides have smaller inter-ionic distances down the group than oxides."
+      },
+      {
+        "id": "D",
+        "text": "Lattice energy increases down the group for polyatomic anions but decreases for monoatomic anions."
+      }
+    ],
+    "answer": "A",
+    "solution": "In oxides, $\\text{O}^{2-}$ is a monoatomic anion, so increasing inter-ionic distance down the group decreases lattice energy and thermal stability. In peroxides ($\\text{O}_2^{2-}$) and superoxides ($\\text{O}_2^-$), the anions are polyatomic, so crystal packing dominates: larger anions are better stabilized by larger cations, increasing thermal stability down the group."
+  }
+]

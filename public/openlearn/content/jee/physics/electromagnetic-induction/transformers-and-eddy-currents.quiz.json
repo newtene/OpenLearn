@@ -1,0 +1,158 @@
+[
+  {
+    "id": "tec-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A transformer works on the physical principle of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Self-induction in a single isolated coil"
+      },
+      {
+        "id": "B",
+        "text": "Mutual induction between primary and secondary windings"
+      },
+      {
+        "id": "C",
+        "text": "Electrostatic induction between insulated plates"
+      },
+      {
+        "id": "D",
+        "text": "Conversion of DC into AC using a commutator"
+      }
+    ],
+    "answer": "B",
+    "solution": "A transformer is a static device that transfers AC power from the primary winding to the secondary winding using the principle of mutual induction through a shared magnetic core."
+  },
+  {
+    "id": "tec-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In an ideal step-up transformer, which of the following relationships between the primary ($1$) and secondary ($2$) windings is always true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$N_2 < N_1$ and $V_2 < V_1$"
+      },
+      {
+        "id": "B",
+        "text": "$N_2 > N_1$ and $I_2 > I_1$"
+      },
+      {
+        "id": "C",
+        "text": "$N_2 > N_1$ and $V_2 > V_1$"
+      },
+      {
+        "id": "D",
+        "text": "$N_2 = N_1$ and $I_2 = I_1$"
+      }
+    ],
+    "answer": "C",
+    "solution": "From $\\frac{V_2}{V_1} = \\frac{N_2}{N_1}$, a step-up transformer has $N_2 > N_1$, which gives $V_2 > V_1$. By power conservation ($I_2 V_2 = I_1 V_1$), the secondary current is smaller ($I_2 < I_1$)."
+  },
+  {
+    "id": "tec-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An ideal transformer has $250$ primary turns and $1000$ secondary turns. If the primary is connected to a $120\\text{ V}$, $50\\text{ Hz}$ AC source and carries a current of $8\\text{ A}$, what are the secondary voltage $V_2$, secondary current $I_2$, and output frequency?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$V_2 = 480\\text{ V}$, $I_2 = 2\\text{ A}$, frequency $= 50\\text{ Hz}$"
+      },
+      {
+        "id": "B",
+        "text": "$V_2 = 480\\text{ V}$, $I_2 = 32\\text{ A}$, frequency $= 50\\text{ Hz}$"
+      },
+      {
+        "id": "C",
+        "text": "$V_2 = 30\\text{ V}$, $I_2 = 32\\text{ A}$, frequency $= 200\\text{ Hz}$"
+      },
+      {
+        "id": "D",
+        "text": "$V_2 = 480\\text{ V}$, $I_2 = 2\\text{ A}$, frequency $= 200\\text{ Hz}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $\\frac{V_2}{V_1} = \\frac{N_2}{N_1}$, we get $V_2 = 120 \\times \\frac{1000}{250} = 480\\text{ V}$. By power conservation, $\\frac{I_2}{I_1} = \\frac{N_1}{N_2}$, so $I_2 = 8 \\times \\frac{250}{1000} = 2\\text{ A}$. The frequency remains unchanged at $50\\text{ Hz}$."
+  },
+  {
+    "id": "tec-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which pairing correctly matches a cause of energy loss in a practical transformer with its method of rectification?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Flux leakage   using a soft iron core"
+      },
+      {
+        "id": "B",
+        "text": "Core hysteresis loss   winding primary and secondary one over the other"
+      },
+      {
+        "id": "C",
+        "text": "Core eddy current heating   using a laminated core"
+      },
+      {
+        "id": "D",
+        "text": "Winding $I^2 R$ loss   using thin high-resistance wire"
+      }
+    ],
+    "answer": "C",
+    "solution": "Core eddy current heating is reduced by using a laminated core. Flux leakage is rectified by winding primary and secondary one over the other, winding $I^2 R$ loss is minimized by using thick wire, and hysteresis loss is minimized by using a low-hysteresis material such as soft iron."
+  },
+  {
+    "id": "tec-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A thin metal loop and a solid metal sheet of identical outer dimensions are pulled out of a uniform inward magnetic field ($\\otimes B$) at the same speed. If $F_1$ is the opposing Lenz force on the loop and $F_2$ is the opposing eddy-current force on the sheet, which statement is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Induced currents are anticlockwise in both, and $F_1 = F_2$"
+      },
+      {
+        "id": "B",
+        "text": "Induced currents are clockwise in both, and $F_1 \\lll F_2$"
+      },
+      {
+        "id": "C",
+        "text": "Induced currents are clockwise in both, and $F_1 \\gg F_2$"
+      },
+      {
+        "id": "D",
+        "text": "No currents are induced in the solid sheet because it is not a closed wire loop"
+      }
+    ],
+    "answer": "B",
+    "solution": "As each conductor leaves the inward ($\\otimes$) magnetic field, the inward flux decreases. By Lenz's law, induced currents flow clockwise (CW) to oppose this decrease. Because the solid metal sheet supports strong circulating eddy currents (Foucault's currents) with much lower resistance than the thin loop, its damping force is vastly greater: $F_1 \\lll F_2$."
+  },
+  {
+    "id": "tec-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An ideal transformer has $N_1 = 300$ turns in the primary and $N_2 = 1200$ turns in the secondary, supplying a load resistor $R = 40\\ \\Omega$. At an instant when the magnetic flux per turn in the core is changing at $\\frac{d\\phi_B}{dt} = 0.05\\text{ Wb/s}$, what is the instantaneous current in the primary coil?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.5\\text{ A}$"
+      },
+      {
+        "id": "B",
+        "text": "$3.0\\text{ A}$"
+      },
+      {
+        "id": "C",
+        "text": "$6.0\\text{ A}$"
+      },
+      {
+        "id": "D",
+        "text": "$12.0\\text{ A}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The magnitude of the secondary EMF is $|E_2| = N_2 \\left|\\frac{d\\phi_B}{dt}\\right| = 1200 \\times 0.05 = 60\\text{ V}$. Since the transformer is ideal, $V_2 = 60\\text{ V}$, so the secondary current is $I_2 = \\frac{V_2}{R} = \\frac{60}{40} = 1.5\\text{ A}$. Using $\\frac{I_2}{I_1} = \\frac{N_1}{N_2}$, the primary current is $I_1 = I_2 \\times \\frac{N_2}{N_1} = 1.5 \\times \\frac{1200}{300} = 6.0\\text{ A}$."
+  }
+]

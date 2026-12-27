@@ -1,0 +1,158 @@
+[
+  {
+    "id": "usu-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is NOT one of the four basic properties of a standard unit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It must be well defined"
+      },
+      {
+        "id": "B",
+        "text": "It should be easily available and reproducible"
+      },
+      {
+        "id": "C",
+        "text": "It should change with temperature and location"
+      },
+      {
+        "id": "D",
+        "text": "It should be accepted by all"
+      }
+    ],
+    "answer": "C",
+    "solution": "A standard unit must be **invariable**, meaning it must not change with time, place, or person. The four basic properties are: well defined, easily available and reproducible, invariable, and accepted by all."
+  },
+  {
+    "id": "usu-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the SI system, which pair of quantities is measured using the two supplementary units?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Length and mass"
+      },
+      {
+        "id": "B",
+        "text": "Plane angle and solid angle"
+      },
+      {
+        "id": "C",
+        "text": "Temperature and electric current"
+      },
+      {
+        "id": "D",
+        "text": "Force and pressure"
+      }
+    ],
+    "answer": "B",
+    "solution": "The SI system includes seven fundamental (base) units and two supplementary units: **radian** for plane angle and **steradian** for solid angle."
+  },
+  {
+    "id": "usu-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which system of units is also known as the **Rationalised MKS system**?",
+    "options": [
+      {
+        "id": "A",
+        "text": "FPS System"
+      },
+      {
+        "id": "B",
+        "text": "CGS System"
+      },
+      {
+        "id": "C",
+        "text": "International System (SI) of Units"
+      },
+      {
+        "id": "D",
+        "text": "Gaussian System"
+      }
+    ],
+    "answer": "C",
+    "solution": "The **International System (SI) of Units** is a modification over the MKS system, so it is also known as the **Rationalised MKS system**."
+  },
+  {
+    "id": "usu-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following is the correct SI unit expression for **pressure** in terms of base units?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{kg m s}^{-2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{kg m}^{-1}\\text{s}^{-2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{kg m}^{-3}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{kg m}^{2}\\text{s}^{-2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Pressure is $\\frac{\\text{Force}}{\\text{Area}}$. Substituting the unit of force ($\\text{kg m s}^{-2}$) and area ($\\text{m}^2$) gives $\\frac{\\text{kg m s}^{-2}}{\\text{m}^2} = \\text{kg m}^{-1}\\text{s}^{-2}$."
+  },
+  {
+    "id": "usu-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If a physical quantity has magnitude $n_1 u_1$ in one unit and $n_2 u_2$ in another unit, and $u_1 > u_2$, which statement is always true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$n_1 > n_2$"
+      },
+      {
+        "id": "B",
+        "text": "$n_1 < n_2$"
+      },
+      {
+        "id": "C",
+        "text": "$n_1 = n_2$"
+      },
+      {
+        "id": "D",
+        "text": "$n_1 + n_2 = \\text{constant}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $n_1 u_1 = n_2 u_2 = \\text{constant}$, the numerical value $n$ is inversely proportional to the unit $u$ ($n \\propto \\frac{1}{u}$). Therefore, a larger unit $u_1$ corresponds to a smaller numerical value $n_1$, so $n_1 < n_2$."
+  },
+  {
+    "id": "usu-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following lists contains ONLY SI fundamental (base) units?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Metre, kilogram, second, Newton, Kelvin"
+      },
+      {
+        "id": "B",
+        "text": "Metre, gram, second, Ampere, mole"
+      },
+      {
+        "id": "C",
+        "text": "Kilogram, Kelvin, Ampere, candela, mole"
+      },
+      {
+        "id": "D",
+        "text": "Metre, kilogram, radian, candela, Hertz"
+      }
+    ],
+    "answer": "C",
+    "solution": "The seven SI base units are metre ($\\text{m}$), kilogram ($\\text{kg}$), second ($\\text{s}$), Kelvin ($\\text{K}$), Ampere ($\\text{A}$), candela ($\\text{cd}$), and mole ($\\text{mol}$). Newton and Hertz are derived units, gram is a CGS unit, and radian is a supplementary unit."
+  }
+]

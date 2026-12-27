@@ -1,0 +1,158 @@
+[
+  {
+    "id": "sulp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which allotrope of sulphur is most stable at room temperature (below $369\\text{ K}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rhombic sulphur ($\\alpha\\text{-S}$)"
+      },
+      {
+        "id": "B",
+        "text": "Monoclinic sulphur ($\\beta\\text{-S}$)"
+      },
+      {
+        "id": "C",
+        "text": "Plastic sulphur ($\\gamma\\text{-S}$)"
+      },
+      {
+        "id": "D",
+        "text": "Diatomic sulphur ($\\text{S}_2$)"
+      }
+    ],
+    "answer": "A",
+    "solution": "Rhombic sulphur ($\\alpha\\text{-S}$) is the most stable allotrope at room temperature (below the transition temperature of $369\\text{ K}$). Above $369\\text{ K}$, it converts to monoclinic sulphur ($\\beta\\text{-S}$)."
+  },
+  {
+    "id": "sulp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the $\\text{H–S}$ bond length and $\\text{H–S–H}$ bond angle in the V-shaped $\\text{H}_2\\text{S}$ molecule?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.35\\text{ \\AA}$ and $104.5^{\\circ}$"
+      },
+      {
+        "id": "B",
+        "text": "$1.35\\text{ \\AA}$ and $92.5^{\\circ}$"
+      },
+      {
+        "id": "C",
+        "text": "$2.04\\text{ \\AA}$ and $107^{\\circ}$"
+      },
+      {
+        "id": "D",
+        "text": "$2.057\\text{ \\AA}$ and $102.2^{\\circ}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Hydrogen sulphide ($\\text{H}_2\\text{S}$) has a V-shaped structure similar to water, with an $\\text{H–S}$ bond length of $1.35\\text{ \\AA}$ and an $\\text{H–S–H}$ bond angle of $92.5^{\\circ}$."
+  },
+  {
+    "id": "sulp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why does the viscosity of liquid sulphur increase sharply above $160^{\\circ}\\text{C}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Crown-shaped $\\text{S}_8$ rings crystallise into $\\beta$-sulphur."
+      },
+      {
+        "id": "B",
+        "text": "$\\text{S}_8$ rings slip and roll over one another more easily."
+      },
+      {
+        "id": "C",
+        "text": "$\\text{S}_8$ rings break open and polymerise into large-size chains."
+      },
+      {
+        "id": "D",
+        "text": "Liquid sulphur converts completely into paramagnetic $\\text{S}_2$ gas."
+      }
+    ],
+    "answer": "C",
+    "solution": "Between $112.8^{\\circ}\\text{C}$ and $160^{\\circ}\\text{C}$, viscosity decreases slowly as $\\text{S}_8$ rings roll past one another. Above $160^{\\circ}\\text{C}$, the $\\text{S}_8$ rings break into chains that polymerise into large-size chains, causing a sharp increase in viscosity."
+  },
+  {
+    "id": "sulp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which drying agent MUST NOT be used to dry $\\text{H}_2\\text{S}$ gas?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fused $\\text{CaCl}_2$"
+      },
+      {
+        "id": "B",
+        "text": "Dehydrated $\\text{Al}_2\\text{O}_3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{P}_2\\text{O}_5$"
+      },
+      {
+        "id": "D",
+        "text": "Concentrated $\\text{H}_2\\text{SO}_4$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Concentrated $\\text{H}_2\\text{SO}_4$ cannot be used because it oxidises $\\text{H}_2\\text{S}$ according to $\\text{H}_2\\text{SO}_4 + \\text{H}_2\\text{S} \\rightarrow 2\\text{H}_2\\text{O} + \\text{SO}_2 + \\text{S}$. Fused $\\text{CaCl}_2$, dehydrated $\\text{Al}_2\\text{O}_3$, and $\\text{P}_2\\text{O}_5$ are suitable."
+  },
+  {
+    "id": "sulp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the reaction of $\\text{SO}_2$ with acidified $\\text{KMnO}_4$ solution, how many moles of $\\text{SO}_2$ are required to reduce $2\\text{ mol}$ of $\\text{MnO}_4^-$ ions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\text{ mol}$"
+      },
+      {
+        "id": "B",
+        "text": "$3\\text{ mol}$"
+      },
+      {
+        "id": "C",
+        "text": "$5\\text{ mol}$"
+      },
+      {
+        "id": "D",
+        "text": "$10\\text{ mol}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "From the balanced ionic equation $5\\text{SO}_2 + 2\\text{MnO}_4^- + 2\\text{H}_2\\text{O} \\rightarrow 5\\text{SO}_4^{2-} + 4\\text{H}^+ + 2\\text{Mn}^{2+}$, $5\\text{ mol}$ of $\\text{SO}_2$ reduce $2\\text{ mol}$ of $\\text{MnO}_4^-$ ions."
+  },
+  {
+    "id": "sulp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly compares the $\\text{S}_8$ crown ring, the $\\text{cyclo-S}_6$ chair ring, and the $\\text{S}_2$ species at $\\sim 1000\\text{ K}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{S}_8$ has a shorter $\\text{S–S}$ bond ($204\\text{ pm}$) and larger bond angle ($107^{\\circ}$) than $\\text{cyclo-S}_6$ ($205.7\\text{ pm}$, $102.2^{\\circ}$), and $\\text{S}_2$ is paramagnetic."
+      },
+      {
+        "id": "B",
+        "text": "$\\text{cyclo-S}_6$ has a shorter $\\text{S–S}$ bond ($204\\text{ pm}$) than $\\text{S}_8$ ($205.7\\text{ pm}$), and $\\text{S}_2$ is diamagnetic."
+      },
+      {
+        "id": "C",
+        "text": "Both $\\text{S}_8$ and $\\text{cyclo-S}_6$ adopt a chair conformation with identical $107^{\\circ}$ bond angles."
+      },
+      {
+        "id": "D",
+        "text": "$\\text{S}_8$ is paramagnetic at room temperature, whereas $\\text{S}_2$ at $1000\\text{ K}$ is diamagnetic."
+      }
+    ],
+    "answer": "A",
+    "solution": "In the puckered crown $\\text{S}_8$ ring, the $\\text{S–S}$ bond length is $204\\text{ pm}$ and the bond angle is $107^{\\circ}$. In the chair $\\text{cyclo-S}_6$ ring, the bond length is $205.7\\text{ pm}$ and the bond angle is $102.2^{\\circ}$. At $\\sim 1000\\text{ K}$, $\\text{S}_2$ is the dominant species and is paramagnetic like $\\text{O}_2$."
+  }
+]

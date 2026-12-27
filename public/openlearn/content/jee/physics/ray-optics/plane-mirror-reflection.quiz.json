@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pmr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Under which condition does light propagate rectilinearly with negligible diffraction bending through an aperture of width $a$ to a screen at distance $D$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$a \\simeq \\lambda$"
+      },
+      {
+        "id": "B",
+        "text": "$a \\ll D\\lambda$"
+      },
+      {
+        "id": "C",
+        "text": "$a \\gg D\\lambda$"
+      },
+      {
+        "id": "D",
+        "text": "$D \\gg a\\lambda$"
+      }
+    ],
+    "answer": "C",
+    "solution": "From $\\sin\\theta = \\frac{\\lambda}{a}$ and $\\frac{b-a}{2D} \\approx \\frac{\\lambda}{a}$, bending is considerable when $a \\simeq \\lambda$ and negligible when $a \\gg D\\lambda$, which is the condition for rectilinear propagation in geometrical optics."
+  },
+  {
+    "id": "pmr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A ray of light is incident normally on a plane mirror. What is the angle of deviation $\\delta$ produced by the mirror?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0^\\circ$"
+      },
+      {
+        "id": "B",
+        "text": "$90^\\circ$"
+      },
+      {
+        "id": "C",
+        "text": "$180^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "$360^\\circ$"
+      }
+    ],
+    "answer": "C",
+    "solution": "At normal incidence, the angle of incidence is $i = 0^\\circ$. Using $\\delta = 180^\\circ - 2i$, we get $\\delta = 180^\\circ - 0^\\circ = 180^\\circ$, which is the maximum deviation a plane mirror can produce."
+  },
+  {
+    "id": "pmr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A light ray travels along the vector $2\\hat{i} - 3\\hat{j} + 6\\hat{k}$ and reflects off a plane mirror lying in the $x$-$y$ plane. Which vector is along the reflected ray?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-2\\hat{i} + 3\\hat{j} + 6\\hat{k}$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\hat{i} - 3\\hat{j} - 6\\hat{k}$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\hat{i} + 3\\hat{j} + 6\\hat{k}$"
+      },
+      {
+        "id": "D",
+        "text": "$-2\\hat{i} - 3\\hat{j} - 6\\hat{k}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For a mirror in the $x$-$y$ plane, the unit normal is $\\hat{n} = \\hat{k}$. Only the component along the normal ($z$-component) reverses sign upon reflection, while the $x$ and $y$ components remain unchanged. Hence, $2\\hat{i} - 3\\hat{j} + 6\\hat{k}$ becomes $2\\hat{i} - 3\\hat{j} - 6\\hat{k}$."
+  },
+  {
+    "id": "pmr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two plane mirrors are inclined at an angle $\\theta = 50^\\circ$ to each other. A ray undergoes one reflection from each mirror. What is the net angle of deviation $\\delta$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$100^\\circ$"
+      },
+      {
+        "id": "B",
+        "text": "$130^\\circ$"
+      },
+      {
+        "id": "C",
+        "text": "$260^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "$310^\\circ$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The total deviation produced by two plane mirrors inclined at angle $\\theta$ is $\\delta = 360^\\circ - 2\\theta$. Substituting $\\theta = 50^\\circ$ gives $\\delta = 360^\\circ - 2(50^\\circ) = 260^\\circ$."
+  },
+  {
+    "id": "pmr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An object moves with velocity $10\\text{ m/s}$ at $60^\\circ$ above the $+x$-axis, while a vertical plane mirror (normal along the $x$-axis) moves with velocity $5\\text{ m/s}$ at $30^\\circ$ above the $-x$-axis. What is the velocity of the image in the ground frame?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-5(1 + \\sqrt{3})\\hat{i} + 5\\sqrt{3}\\hat{j}\\text{ m/s}$"
+      },
+      {
+        "id": "B",
+        "text": "$-5(1 - \\sqrt{3})\\hat{i} + 5\\sqrt{3}\\hat{j}\\text{ m/s}$"
+      },
+      {
+        "id": "C",
+        "text": "$5(1 + \\sqrt{3})\\hat{i} - 5\\sqrt{3}\\hat{j}\\text{ m/s}$"
+      },
+      {
+        "id": "D",
+        "text": "$-5(1 + \\sqrt{3})\\hat{i} - 5\\sqrt{3}\\hat{j}\\text{ m/s}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Along the normal ($x$-axis), $v_{oG,x} = 10\\cos 60^\\circ = 5\\text{ m/s}$ and $v_{mG,x} = -5\\cos 30^\\circ = -\\frac{5\\sqrt{3}}{2}\\text{ m/s}$. Using $v_{iG,x} = 2v_{mG,x} - v_{oG,x}$, we get $v_{iG,x} = -5\\sqrt{3} - 5 = -5(1 + \\sqrt{3})\\text{ m/s}$. Along the $y$-axis (parallel to the mirror), $v_{iG,y} = v_{oG,y} = 10\\sin 60^\\circ = 5\\sqrt{3}\\text{ m/s}$. Thus, $\\vec{v}_{iG} = -5(1 + \\sqrt{3})\\hat{i} + 5\\sqrt{3}\\hat{j}\\text{ m/s}$."
+  },
+  {
+    "id": "pmr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A point object is placed at $A(2, 0)$ in front of a plane mirror $MN$ extending from $M(4, 2)$ to $N(4, 3)$. What is the length of the region on the $Y$-axis where reflected rays are present?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$ unit"
+      },
+      {
+        "id": "B",
+        "text": "$2$ units"
+      },
+      {
+        "id": "C",
+        "text": "$3$ units"
+      },
+      {
+        "id": "D",
+        "text": "$6$ units"
+      }
+    ],
+    "answer": "C",
+    "solution": "The mirror lies along $x = 4$, so the image of $A(2, 0)$ is at $A'(6, 0)$. The line from $A'(6, 0)$ through $M(4, 2)$ has slope $-1$ and meets the $Y$-axis at $M'(0, 6)$. The line from $A'(6, 0)$ through $N(4, 3)$ has slope $-\\frac{3}{2}$ and meets the $Y$-axis at $N'(0, 9)$. The length of the field of view $M'N'$ on the $Y$-axis is $9 - 6 = 3$ units."
+  }
+]

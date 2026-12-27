@@ -1,0 +1,158 @@
+[
+  {
+    "id": "vtp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is the correct expansion of $\\vec{a} \\times (\\vec{b} \\times \\vec{c})$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(\\vec{a} \\cdot \\vec{c})\\vec{b} - (\\vec{a} \\cdot \\vec{b})\\vec{c}$"
+      },
+      {
+        "id": "B",
+        "text": "$(\\vec{a} \\cdot \\vec{b})\\vec{c} - (\\vec{a} \\cdot \\vec{c})\\vec{b}$"
+      },
+      {
+        "id": "C",
+        "text": "$(\\vec{a} \\cdot \\vec{c})\\vec{b} - (\\vec{b} \\cdot \\vec{c})\\vec{a}$"
+      },
+      {
+        "id": "D",
+        "text": "$(\\vec{b} \\cdot \\vec{c})\\vec{a} - (\\vec{a} \\cdot \\vec{b})\\vec{c}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "By the vector triple product formula, $\\vec{a} \\times (\\vec{b} \\times \\vec{c}) = (\\vec{a} \\cdot \\vec{c})\\vec{b} - (\\vec{a} \\cdot \\vec{b})\\vec{c}$, which is a vector in the plane of $\\vec{b}$ and $\\vec{c}$ perpendicular to $\\vec{a}$."
+  },
+  {
+    "id": "vtp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Geometrically, the vector $\\vec{V} = (\\vec{a} \\times \\vec{b}) \\times (\\vec{c} \\times \\vec{d})$ is parallel to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "The normal to the plane of $\\vec{a}$ and $\\vec{b}$"
+      },
+      {
+        "id": "B",
+        "text": "The line of intersection of the plane containing $\\vec{a}, \\vec{b}$ and the plane containing $\\vec{c}, \\vec{d}$"
+      },
+      {
+        "id": "C",
+        "text": "The vector $\\vec{a} + \\vec{b} + \\vec{c} + \\vec{d}$"
+      },
+      {
+        "id": "D",
+        "text": "The normal to the plane of $\\vec{c}$ and $\\vec{d}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $\\vec{V}$ is perpendicular to $\\vec{a} \\times \\vec{b}$, it lies in the plane of $\\vec{a}$ and $\\vec{b}$. Since $\\vec{V}$ is also perpendicular to $\\vec{c} \\times \\vec{d}$, it lies in the plane of $\\vec{c}$ and $\\vec{d}$. Hence $\\vec{V}$ is parallel to the line of intersection of the two planes."
+  },
+  {
+    "id": "vtp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $\\vec{a}, \\vec{b}, \\vec{c}$ are unit vectors such that $\\vec{b}$ is not parallel to $\\vec{c}$ and $\\vec{a} \\times (2\\vec{b} \\times \\vec{c}) = \\vec{b}$, what are the angles that $\\vec{a}$ makes with $\\vec{b}$ and $\\vec{c}$ respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\pi}{3}$ and $\\frac{\\pi}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\pi}{2}$ and $\\frac{2\\pi}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\pi}{2}$ and $\\frac{\\pi}{3}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\pi}{3}$ and $\\frac{\\pi}{4}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Expanding gives $2((\\vec{a} \\cdot \\vec{c})\\vec{b} - (\\vec{a} \\cdot \\vec{b})\\vec{c}) = \\vec{b}$. Since $\\vec{b}$ and $\\vec{c}$ are non-parallel, $\\vec{a} \\cdot \\vec{c} = \\frac{1}{2}$ and $\\vec{a} \\cdot \\vec{b} = 0$. Because all three are unit vectors, the angle with $\\vec{b}$ is $\\frac{\\pi}{2}$ and with $\\vec{c}$ is $\\frac{\\pi}{3}$."
+  },
+  {
+    "id": "vtp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which vector $\\vec{x}$ satisfies $\\vec{A} \\cdot \\vec{x} = c$ and $\\vec{A} \\times \\vec{x} = \\vec{B}$ for $\\vec{A} \\neq \\vec{0}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{c\\vec{A} + (\\vec{A} \\times \\vec{B})}{|\\vec{A}|^2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{c\\vec{A} - (\\vec{A} \\times \\vec{B})}{|\\vec{A}|}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{c\\vec{A} - (\\vec{A} \\times \\vec{B})}{|\\vec{A}|^2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{c\\vec{A} - 2(\\vec{A} \\times \\vec{B})}{|\\vec{A}|^2}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Taking the cross product of $\\vec{A} \\times \\vec{x} = \\vec{B}$ with $\\vec{A}$ on the left gives $\\vec{A} \\times (\\vec{A} \\times \\vec{x}) = \\vec{A} \\times \\vec{B} \\implies (\\vec{A} \\cdot \\vec{x})\\vec{A} - |\\vec{A}|^2\\vec{x} = \\vec{A} \\times \\vec{B}$. Substituting $\\vec{A} \\cdot \\vec{x} = c$ yields $\\vec{x} = \\frac{c\\vec{A} - (\\vec{A} \\times \\vec{B})}{|\\vec{A}|^2}$."
+  },
+  {
+    "id": "vtp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $\\vec{a} = 2\\hat{i} + 3\\hat{j} + \\hat{k}$, $\\vec{b} = \\hat{i} - \\hat{j} + \\hat{k}$, $\\vec{c} = \\hat{i} + \\hat{j} + \\hat{k}$, and $\\vec{d}$ satisfies $\\vec{a} \\times \\vec{b} = \\vec{d} \\times \\vec{b}$ and $\\vec{d} \\cdot \\vec{c} = 8$, then $\\vec{d} \\cdot \\vec{b}$ equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6$"
+      },
+      {
+        "id": "B",
+        "text": "$-6$"
+      },
+      {
+        "id": "C",
+        "text": "$3$"
+      },
+      {
+        "id": "D",
+        "text": "$-3$"
+      }
+    ],
+    "answer": "A",
+    "solution": "From $(\\vec{a} - \\vec{d}) \\times \\vec{b} = \\vec{0}$, we get $\\vec{a} = \\vec{d} + \\lambda\\vec{b}$. Dotting with $\\vec{c}$ gives $\\vec{a} \\cdot \\vec{c} = \\vec{d} \\cdot \\vec{c} + \\lambda(\\vec{b} \\cdot \\vec{c})$, so $6 = 8 + \\lambda(1) \\implies \\lambda = -2$. Thus $\\vec{d} = \\vec{a} + 2\\vec{b} = 4\\hat{i} + \\hat{j} + 3\\hat{k}$, and $\\vec{d} \\cdot \\vec{b} = 4 - 1 + 3 = 6$."
+  },
+  {
+    "id": "vtp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $\\vec{b}$ and $\\vec{c}$ be non-collinear vectors satisfying $\\vec{a} \\times (\\vec{b} \\times \\vec{c}) + (\\vec{a} \\cdot \\vec{b})\\vec{b} = (4 - 2x - \\sin y)\\vec{b} + (x^2 - 1)\\vec{c}$ and $(\\vec{c} \\cdot \\vec{c})\\vec{a} = \\vec{c}$. Then $x$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$4$"
+      },
+      {
+        "id": "D",
+        "text": "$6$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Expanding gives $(\\vec{a} \\cdot \\vec{c})\\vec{b} - (\\vec{a} \\cdot \\vec{b})\\vec{c} + (\\vec{a} \\cdot \\vec{b})\\vec{b} = (4 - 2x - \\sin y)\\vec{b} + (x^2 - 1)\\vec{c}$. Equating coefficients gives $\\vec{a} \\cdot \\vec{b} = 1 - x^2$ and $\\vec{a} \\cdot \\vec{c} + \\vec{a} \\cdot \\vec{b} = 4 - 2x - \\sin y$. Dotting $(\\vec{c} \\cdot \\vec{c})\\vec{a} = \\vec{c}$ with $\\vec{c}$ yields $\\vec{a} \\cdot \\vec{c} = 1$. Substituting gives $1 + (1 - x^2) = 4 - 2x - \\sin y \\implies (x - 1)^2 = \\sin y - 1 \\leq 0$, forcing $x = 1$."
+  }
+]

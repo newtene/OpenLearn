@@ -1,0 +1,158 @@
+[
+  {
+    "id": "esc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Escape speed from a planet's surface is defined as the minimum speed required to send a body:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Into a circular orbit just above the atmosphere"
+      },
+      {
+        "id": "B",
+        "text": "To $r \\to \\infty$ out of the planet's gravitational field"
+      },
+      {
+        "id": "C",
+        "text": "To a height equal to the planet's radius $R$"
+      },
+      {
+        "id": "D",
+        "text": "Out of the Solar System completely"
+      }
+    ],
+    "answer": "B",
+    "solution": "By definition, escape speed is the minimum speed required to send a body out of a planet's gravitational field, i.e., to $r \\to \\infty$ where its velocity becomes zero."
+  },
+  {
+    "id": "esc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following does the escape speed from a planet's surface NOT depend on?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mass of the planet $M_e$"
+      },
+      {
+        "id": "B",
+        "text": "Radius of the planet $R$"
+      },
+      {
+        "id": "C",
+        "text": "Position from where the body is projected"
+      },
+      {
+        "id": "D",
+        "text": "Mass of the projected body $m_0$"
+      }
+    ],
+    "answer": "D",
+    "solution": "In the energy conservation equation $\\frac{1}{2}m_0 v^2 - \\frac{GM_e m_0}{R} = 0$, the mass $m_0$ of the projected body cancels out, leaving $v_e = \\sqrt{\\frac{2GM_e}{R}}$, which depends on $M_e$, $R$, and the launch position, but not on $m_0$ or the angle of projection."
+  },
+  {
+    "id": "esc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A body is projected from Earth's surface with a speed of $11.2\\text{ km/s}$ at an angle of $30^\\circ$ to the horizontal (neglecting air resistance). Which statement is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It falls back to Earth because it was not launched vertically"
+      },
+      {
+        "id": "B",
+        "text": "It escapes Earth's gravitational field and starts revolving around the Sun"
+      },
+      {
+        "id": "C",
+        "text": "It requires $\\sqrt{2}$ times $11.2\\text{ km/s}$ to escape at $30^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "It stops permanently at $r = 2R$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Escape speed is independent of the angle of projection. At $11.2\\text{ km/s}$, the body escapes Earth's gravitational field, never returns to Earth's surface, and starts revolving around the Sun."
+  },
+  {
+    "id": "esc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A particle of mass $m_0$ is placed in a very small groove inside Earth (mass $M_e$, radius $R$) at a distance $\\frac{R}{2}$ from the centre. What is its escape speed from that position?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sqrt{\\frac{2GM_e}{R}}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sqrt{\\frac{3GM_e}{R}}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{\\frac{11GM_e}{4R}}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sqrt{\\frac{11GM_e}{8R}}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Applying energy conservation $K_i + U_i = 0$ with $U_i = -\\frac{GM_e m_0}{2R^3}\\left(3R^2 - \\left(\\frac{R}{2}\\right)^2\\right) = -\\frac{11GM_e m_0}{8R}$ gives $\\frac{1}{2}m_0 v^2 = \\frac{11GM_e m_0}{8R}$, so $v_e = \\sqrt{\\frac{11GM_e}{4R}}$."
+  },
+  {
+    "id": "esc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A person can jump to a maximum height $h$ on Earth (radius $R_E$). What is the radius $R_p$ of a planet having the same density as Earth from which the person can escape by jumping?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sqrt{R_E h}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{R_E h}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{2R_E h}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{R_E^2}{h}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Equating the jump kinetic energy $\\frac{1}{2}mv^2 = m\\frac{GM_E}{R_E^2}h$ on Earth to the escape requirement $\\frac{GM_p m}{R_p}$ on the planet gives $\\frac{M_p}{R_p} = \\frac{M_E h}{R_E^2}$. Since density $\\rho$ is the same ($M = \\frac{4}{3}\\pi R^3 \\rho$), $R_p^2 = R_E h$, so $R_p = \\sqrt{R_E h}$."
+  },
+  {
+    "id": "esc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the ratio of the escape speed from a groove at distance $\\frac{R}{2}$ from Earth's centre to the escape speed from Earth's surface?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sqrt{\\frac{11}{4}}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sqrt{\\frac{11}{8}}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{11}{8}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sqrt{\\frac{3}{2}}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The escape speed at $r = \\frac{R}{2}$ is $\\sqrt{\\frac{11GM_e}{4R}}$, and at the surface is $\\sqrt{\\frac{2GM_e}{R}}$. Their ratio is $\\sqrt{\\frac{11/4}{2}} = \\sqrt{\\frac{11}{8}}$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pow-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A particle moves along a curved path under the action of a force $\\vec{F}$. At an instant when $\\vec{F}$ is perpendicular to the particle's instantaneous velocity $\\vec{v}$, what is the instantaneous power $P_F$ delivered by $\\vec{F}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$P_F > 0$"
+      },
+      {
+        "id": "B",
+        "text": "$P_F = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$P_F < 0$"
+      },
+      {
+        "id": "D",
+        "text": "$P_F = Fv$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Instantaneous power is $P_F = \\vec{F} \\cdot \\vec{v} = Fv\\cos\\theta$. When $\\vec{F}$ is perpendicular to $\\vec{v}$, $\\theta = 90^\\circ$ and $\\cos 90^\\circ = 0$, so $P_F = 0$."
+  },
+  {
+    "id": "pow-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A water pump has an efficiency of $50\\%$ and delivers water at a useful output power of $2000\\text{ W}$. What is the input power supplied to the pump?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1\\text{ kW}$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\text{ kW}$"
+      },
+      {
+        "id": "C",
+        "text": "$4\\text{ kW}$"
+      },
+      {
+        "id": "D",
+        "text": "$5\\text{ kW}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Efficiency is $\\eta = \\frac{\\text{Output power}}{\\text{Input power}}$. With $\\eta = 0.50$ and $\\text{Output power} = 2000\\text{ W}$, we get $\\text{Input power} = \\frac{2000}{0.50} = 4000\\text{ W} = 4\\text{ kW}$."
+  },
+  {
+    "id": "pow-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A pump delivers water at a steady rate through a pipe of fixed cross-sectional area. To obtain $n$ times as much water from the same pipe in the same time, by what factor must the power of the motor be increased?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$n$"
+      },
+      {
+        "id": "B",
+        "text": "$n^2$"
+      },
+      {
+        "id": "C",
+        "text": "$n^3$"
+      },
+      {
+        "id": "D",
+        "text": "$n^{3/2}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since $\\frac{dm}{dt} = \\rho A v$, obtaining $n$ times the mass per second through the same area $A$ requires $v' = nv$. Using $P = v^2 \\frac{dm}{dt}$, the new power is $P' = (nv)^2 \\left(n\\frac{dm}{dt}\\right) = n^3 P$."
+  },
+  {
+    "id": "pow-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A body of mass $m$ starts from rest and moves in a straight line under a constant power $P$ delivered by a variable force along the direction of motion. How does its displacement $x$ depend on time $t$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x \\propto t^{1/2}$"
+      },
+      {
+        "id": "B",
+        "text": "$x \\propto t$"
+      },
+      {
+        "id": "C",
+        "text": "$x \\propto t^{3/2}$"
+      },
+      {
+        "id": "D",
+        "text": "$x \\propto t^2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "From $P = mv\\frac{dv}{dt}$, integrating gives $v = \\sqrt{\\frac{2Pt}{m}}$. Integrating $v = \\frac{dx}{dt}$ with respect to $t$ yields $x = \\frac{2}{3}\\sqrt{\\frac{2P}{m}}\\,t^{3/2}$, so $x \\propto t^{3/2}$."
+  },
+  {
+    "id": "pow-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A vehicle of mass $m$ moves along a curvilinear path such that its speed $v$ varies with distance travelled $s$ as $v = k\\sqrt{s}$, where $k$ is a positive constant. What is the instantaneous power delivered by its engine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2} m k^3 \\sqrt{s}$"
+      },
+      {
+        "id": "B",
+        "text": "$m k^3 \\sqrt{s}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{2} m k^2 s$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{m k^3}{2\\sqrt{s}}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Only the tangential force $F_T = m a_T$ does work, so $P = m a_T v$. Here $a_T = v\\frac{dv}{ds} = (k\\sqrt{s})\\left(\\frac{k}{2\\sqrt{s}}\\right) = \\frac{k^2}{2}$. Thus $P = m\\left(\\frac{k^2}{2}\\right)(k\\sqrt{s}) = \\frac{1}{2} m k^3 \\sqrt{s}$."
+  },
+  {
+    "id": "pow-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A block of mass $m$ is projected on a rough horizontal surface with initial speed $v_0$. If the coefficient of kinetic friction is $\\mu_k$, what is the average power developed by the kinetic friction force over the entire time until the block stops?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-\\mu_k m g v_0$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\frac{1}{2} m v_0 \\mu_k g$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{2} m v_0 \\mu_k g$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{1}{2} m v_0^2 \\mu_k g$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The total work done by friction is $\\Delta K = -\\frac{1}{2} m v_0^2$. With constant retardation $\\mu_k g$, the stopping time is $t_0 = \\frac{v_0}{\\mu_k g}$. Therefore, $P_{\\text{av}} = \\frac{W_{\\text{total}}}{t_0} = \\frac{-\\frac{1}{2} m v_0^2}{v_0 / (\\mu_k g)} = -\\frac{1}{2} m v_0 \\mu_k g$."
+  }
+]

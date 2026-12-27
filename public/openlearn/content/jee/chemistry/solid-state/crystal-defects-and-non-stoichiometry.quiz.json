@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cdn-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement correctly describes the effect of vacancy and interstitial defects on the density of a non-ionic crystalline solid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vacancy defect decreases density, whereas interstitial defect increases density."
+      },
+      {
+        "id": "B",
+        "text": "Vacancy defect increases density, whereas interstitial defect decreases density."
+      },
+      {
+        "id": "C",
+        "text": "Both vacancy and interstitial defects decrease density."
+      },
+      {
+        "id": "D",
+        "text": "Neither vacancy nor interstitial defects change density."
+      }
+    ],
+    "answer": "A",
+    "solution": "In a vacancy defect, some lattice sites are empty, reducing mass per unit volume and decreasing density. In an interstitial defect, extra particles occupy interstitial sites, increasing mass per unit volume and increasing density."
+  },
+  {
+    "id": "cdn-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following ionic solids exhibits both Schottky and Frenkel defects?",
+    "options": [
+      {
+        "id": "A",
+        "text": "NaCl"
+      },
+      {
+        "id": "B",
+        "text": "ZnS"
+      },
+      {
+        "id": "C",
+        "text": "AgBr"
+      },
+      {
+        "id": "D",
+        "text": "CsCl"
+      }
+    ],
+    "answer": "C",
+    "solution": "AgBr shows both Schottky and Frenkel defects as an exception because its cation-to-anion radius ratio is neither too large nor too small. NaCl and CsCl show Schottky defects, whereas ZnS shows Frenkel defects."
+  },
+  {
+    "id": "cdn-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When crystals of LiCl are heated in an atmosphere of lithium vapour, they turn pink. This colour is caused by:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vacancy defects formed by equal loss of Li+ and Cl- ions"
+      },
+      {
+        "id": "B",
+        "text": "Excitation of unpaired electrons trapped in anionic sites (F-centres) absorbing visible light"
+      },
+      {
+        "id": "C",
+        "text": "Oxidation of Li+ ions to Li2+ ions in the lattice"
+      },
+      {
+        "id": "D",
+        "text": "Dislocation of Cl- ions into interstitial voids"
+      }
+    ],
+    "answer": "B",
+    "solution": "Heating LiCl in Li vapour creates anionic vacancies occupied by unpaired electrons (F-centres). When visible light falls on the crystal, these electrons absorb energy and get excited, imparting a pink colour to LiCl."
+  },
+  {
+    "id": "cdn-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement is true regarding the non-stoichiometric solid $\\text{Fe}_{0.9}\\text{O}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It shows a metal excess defect and behaves as an n-type semiconductor."
+      },
+      {
+        "id": "B",
+        "text": "It shows a metal deficiency defect where some $\\text{Fe}^{2+}$ ions are oxidised to $\\text{Fe}^{3+}$, resulting in p-type conduction."
+      },
+      {
+        "id": "C",
+        "text": "It shows a Frenkel defect because $\\text{Fe}^{2+}$ is much smaller than $\\text{O}^{2-}$, leaving conductivity unchanged."
+      },
+      {
+        "id": "D",
+        "text": "It contains extra $\\text{Fe}^{2+}$ ions in interstitial sites to maintain neutrality."
+      }
+    ],
+    "answer": "B",
+    "solution": "Solid $\\text{Fe}_{0.9}\\text{O}$ has a metal deficiency defect. Normal $\\text{FeO}$ is oxidised by $\\text{O}_2$, converting some $\\text{Fe}^{2+}$ ions to $\\text{Fe}^{3+}$ and creating cationic vacancies. This increases electrical conductance and gives a p-type semiconductor."
+  },
+  {
+    "id": "cdn-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An $\\text{NaCl}$-type ionic solid $\\text{AB}$ ($M_w = 80\\text{ g/mol}$) has a shortest distance between two nearest neighbours of $100\\text{ pm}$ and $25\\%$ Schottky defect. What is its density in $\\text{g/cm}^3$? (Take $N_A = 6 \\times 10^{23}\\text{ mol}^{-1}$.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$40\\text{ g/cm}^3$"
+      },
+      {
+        "id": "B",
+        "text": "$50\\text{ g/cm}^3$"
+      },
+      {
+        "id": "C",
+        "text": "$66.7\\text{ g/cm}^3$"
+      },
+      {
+        "id": "D",
+        "text": "$25\\text{ g/cm}^3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For an $\\text{NaCl}$-type unit cell, ideal $Z = 4$. With $25\\%$ Schottky defect, $Z_{\\text{eff}} = 4 \\times (1 - 0.25) = 3$. The shortest nearest-neighbour distance is $a/2 = 100\\text{ pm}$, so $a = 200\\text{ pm} = 2 \\times 10^{-8}\\text{ cm}$ and $a^3 = 8 \\times 10^{-24}\\text{ cm}^3$. Thus, $d = \\frac{Z_{\\text{eff}} \\times M_w}{N_A \\times a^3} = \\frac{3 \\times 80}{6 \\times 10^{23} \\times 8 \\times 10^{-24}} = \\frac{240}{4.8} = 50\\text{ g/cm}^3$."
+  },
+  {
+    "id": "cdn-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which combination of property changes is completely correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Frenkel defect: density decreases and dielectric constant increases"
+      },
+      {
+        "id": "B",
+        "text": "Schottky defect in NaCl: ~1 pair per $10^{16}$ ions at room temperature and density decreases"
+      },
+      {
+        "id": "C",
+        "text": "Heating ZnO: turns yellow due to metal deficiency defect and becomes p-type"
+      },
+      {
+        "id": "D",
+        "text": "F-centres in NaCl: decrease paramagnetism and decrease electrical conductance"
+      }
+    ],
+    "answer": "B",
+    "solution": "In NaCl at room temperature, there are ~$10^6$ Schottky pairs per $\\text{cm}^3$ out of ~$10^{22}$ ions, giving 1 Schottky defect per $10^{16}$ ions, and Schottky defects decrease density. Frenkel defects keep density unchanged, heating ZnO causes a metal excess defect (n-type), and F-centres increase both paramagnetism and electrical conductance."
+  }
+]

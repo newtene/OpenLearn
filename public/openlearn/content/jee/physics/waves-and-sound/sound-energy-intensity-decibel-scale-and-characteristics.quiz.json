@@ -1,0 +1,158 @@
+[
+  {
+    "id": "sed-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For a plane progressive sound wave in a given medium at fixed angular frequency $\\omega$, if the pressure amplitude $p_0$ is doubled, the sound intensity $I$ becomes:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2$ times the original intensity"
+      },
+      {
+        "id": "B",
+        "text": "$4$ times the original intensity"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{2}$ of the original intensity"
+      },
+      {
+        "id": "D",
+        "text": "$8$ times the original intensity"
+      }
+    ],
+    "answer": "B",
+    "solution": "The intensity of a sound wave in terms of pressure amplitude is $I = \\frac{p_0^2}{2\\rho v}$. For a given medium ($\\rho$ and $v$ constant), $I \\propto p_0^2$. Doubling $p_0$ increases $I$ by a factor of $2^2 = 4$."
+  },
+  {
+    "id": "sed-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which characteristic of sound distinguishes the note of a sitar from the same note played at the same loudness on a veena?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Loudness"
+      },
+      {
+        "id": "B",
+        "text": "Pitch"
+      },
+      {
+        "id": "C",
+        "text": "Quality (timbre)"
+      },
+      {
+        "id": "D",
+        "text": "Wave speed"
+      }
+    ],
+    "answer": "C",
+    "solution": "Two sounds of the same intensity (loudness) and fundamental frequency (pitch) sound different if their waveforms differ. This sensation due to waveform, which depends on the number and relative intensities of overtones (harmonics), is called quality or timbre."
+  },
+  {
+    "id": "sed-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An isotropic point source emits sound uniformly in all directions. At a distance $r$ from the source, the intensity is $I$ and the displacement amplitude is $A$. At a distance $2r$ from the source, the intensity and displacement amplitude are respectively:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{I}{2}$ and $\\frac{A}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{I}{4}$ and $\\frac{A}{4}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{I}{4}$ and $\\frac{A}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{I}{2}$ and $\\frac{A}{\\sqrt{2}}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For an isotropic point source of power $P$, $I = \\frac{P}{4\\pi r^2} \\propto \\frac{1}{r^2}$. At distance $2r$, the intensity becomes $\\frac{I}{4}$. Since $I \\propto A^2$, we have $A \\propto \\frac{1}{r}$, so the displacement amplitude becomes $\\frac{A}{2}$."
+  },
+  {
+    "id": "sed-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If the sound intensity of a source is increased by a factor of $2$, by approximately how much does the sound level increase?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\text{ dB}$"
+      },
+      {
+        "id": "B",
+        "text": "$3\\text{ dB}$"
+      },
+      {
+        "id": "C",
+        "text": "$10\\text{ dB}$"
+      },
+      {
+        "id": "D",
+        "text": "$20\\text{ dB}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using the relative sound level formula, $SL_2 - SL_1 = 10\\log_{10}\\left(\\frac{I_2}{I_1}\\right) = 10\\log_{10}(2) \\approx 10 \\times 0.301 \\approx 3\\text{ dB}$."
+  },
+  {
+    "id": "sed-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The sound level at a point is $70\\text{ dB}$ and at another point is $30\\text{ dB}$. If the threshold of hearing is $I_0 = 10^{-12}\\text{ W/m}^2$, what is the ratio of the intensities $\\frac{I_{70}}{I_{30}}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{7}{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$40$"
+      },
+      {
+        "id": "C",
+        "text": "$10^4$"
+      },
+      {
+        "id": "D",
+        "text": "$10^{40}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The difference in sound levels is $SL_1 - SL_2 = 10\\log_{10}\\left(\\frac{I_{70}}{I_{30}}\\right)$. Substituting the given values gives $70 - 30 = 10\\log_{10}\\left(\\frac{I_{70}}{I_{30}}\\right)$, so $4 = \\log_{10}\\left(\\frac{I_{70}}{I_{30}}\\right)$ and $\\frac{I_{70}}{I_{30}} = 10^4$."
+  },
+  {
+    "id": "sed-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A monochromatic point light source of power $1\\text{ kW}$ radiates uniformly in all directions. At a distance of $1\\text{ m}$ from the source, what is the approximate RMS electric field $E$? (Take $\\frac{\\mu_0}{4\\pi} = 10^{-7}\\text{ H/m}$ and $c = 3 \\times 10^8\\text{ m/s}$.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$173\\text{ V/m}$"
+      },
+      {
+        "id": "B",
+        "text": "$100\\text{ V/m}$"
+      },
+      {
+        "id": "C",
+        "text": "$300\\text{ V/m}$"
+      },
+      {
+        "id": "D",
+        "text": "$57.7\\text{ V/m}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The intensity at $r = 1\\text{ m}$ is $I = \\frac{P}{4\\pi r^2} = \\frac{10^3}{4\\pi}\\text{ W/m}^2$. Using $I = \\frac{EB}{\\mu_0}$ and $\\frac{E}{B} = c$, we get $E = \\sqrt{I\\mu_0 c} = \\sqrt{\\frac{10^3}{4\\pi} \\times 4\\pi \\times 10^{-7} \\times 3 \\times 10^8} = \\sqrt{3 \\times 10^4} = 100\\sqrt{3} \\approx 173\\text{ V/m}$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "sol-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which condition defines an ideal solenoid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its radius is much larger than its length ($R \\gg \\ell$)"
+      },
+      {
+        "id": "B",
+        "text": "Its length is much larger than its radius ($\\ell \\gg R$)"
+      },
+      {
+        "id": "C",
+        "text": "It has only a single turn of wire"
+      },
+      {
+        "id": "D",
+        "text": "Its turns are spaced far apart without insulation"
+      }
+    ],
+    "answer": "B",
+    "solution": "An ideal solenoid has a length very large compared to its radius ($\\ell \\gg R$), which ensures a uniform magnetic field $B = \\mu_0 n i$ in its central interior."
+  },
+  {
+    "id": "sol-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "At the end of an infinitely long (ideal) solenoid carrying current $i$ with $n$ turns per unit length, what is the magnitude of the axial magnetic field?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\mu_0 n i$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\mu_0 n i}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\mu_0 n i}{4}$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At the end of an ideal solenoid, $\\theta_1 \\to 0^\\circ$ and $\\theta_2 = 90^\\circ$. Substituting into $B = \\frac{\\mu_0 n i}{2}(\\cos\\theta_1 - \\cos\\theta_2)$ gives $B = \\frac{\\mu_0 n i}{2}(1 - 0) = \\frac{\\mu_0 n i}{2}$."
+  },
+  {
+    "id": "sol-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the derivation of the axial magnetic field of a solenoid, a thin slice of width $dx$ at distance $x$ from point $P$ is treated as a circular coil. What is the elemental field $dB$ due to this slice?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\mu_0 i R^2}{2(R^2 + x^2)^{3/2}} n\\,dx$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\mu_0 i R}{2(R^2 + x^2)} n\\,dx$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\mu_0 i x^2}{2(R^2 + x^2)^{3/2}} n\\,dx$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\mu_0 i R^2}{4\\pi(R^2 + x^2)^{3/2}} n\\,dx$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The slice has $dn = n\\,dx$ turns, each of radius $R$ carrying current $i$. The axial field of a circular coil with $dn$ turns is $dB = \\frac{\\mu_0 i R^2}{2(R^2 + x^2)^{3/2}} n\\,dx$."
+  },
+  {
+    "id": "sol-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A long solenoid has $500$ turns per metre and carries a current of $4.0\\text{ A}$. If its core is filled with a solid material of relative permeability $\\mu_r = 200$, what is the magnetic field at its midpoint?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.8\\pi \\times 10^{-3}\\text{ T}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.16\\pi\\text{ T}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.32\\pi\\text{ T}$"
+      },
+      {
+        "id": "D",
+        "text": "$0.08\\pi\\text{ T}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $B = \\mu_0 \\mu_r n i = (4\\pi \\times 10^{-7})(200)(500)(4.0) = 1.6\\pi \\times 10^{-1}\\text{ T} = 0.16\\pi\\text{ T}$."
+  },
+  {
+    "id": "sol-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A finite solenoid has length $\\ell = 2R$, where $R$ is its radius. What is the ratio of the magnetic field at its midpoint to the ideal solenoid field $B_0 = \\mu_0 n i$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{\\sqrt{2}}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{\\sqrt{5}}$"
+      },
+      {
+        "id": "D",
+        "text": "$1$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At the midpoint, $\\ell_1 = \\ell_2 = \\ell/2 = R$. Thus $\\cos\\theta_1 = \\frac{R}{\\sqrt{R^2 + R^2}} = \\frac{1}{\\sqrt{2}}$ and $\\cos\\theta_2 = -\\frac{1}{\\sqrt{2}}$. Then $B = \\frac{\\mu_0 n i}{2}\\left(\\frac{1}{\\sqrt{2}} - \\left(-\\frac{1}{\\sqrt{2}}\\right)\\right) = \\frac{\\mu_0 n i}{\\sqrt{2}} = \\frac{B_0}{\\sqrt{2}}$."
+  },
+  {
+    "id": "sol-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For a finite solenoid of length $0.4\\text{ m}$ and diameter $0.6\\text{ m}$, what is the ratio $\\frac{B_{\\text{end}}}{B_{\\text{mid}}}$ of the axial magnetic field at one end to the axial magnetic field at the midpoint?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.5$"
+      },
+      {
+        "id": "B",
+        "text": "$0.4\\sqrt{13}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.2\\sqrt{13}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{0.8}{\\sqrt{13}}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "From the exact finite solenoid formula, $B_{\\text{mid}} = \\frac{\\mu_0 n i}{2}\\left(\\frac{0.4}{\\sqrt{0.13}}\\right) = \\mu_0 n i \\frac{2}{\\sqrt{13}}$ and $B_{\\text{end}} = \\frac{\\mu_0 n i}{2}(0.8) = 0.4\\mu_0 n i$. Taking the ratio gives $\\frac{B_{\\text{end}}}{B_{\\text{mid}}} = \\frac{0.4}{2/\\sqrt{13}} = 0.2\\sqrt{13}$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "psd-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A radioactive nucleus can decay simultaneously by two different processes with half-lives $t_1 = 4\\text{ hours}$ and $t_2 = 12\\text{ hours}$. What is the effective half-life $t$ of the nucleus?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3\\text{ hours}$"
+      },
+      {
+        "id": "B",
+        "text": "$8\\text{ hours}$"
+      },
+      {
+        "id": "C",
+        "text": "$16\\text{ hours}$"
+      },
+      {
+        "id": "D",
+        "text": "$6\\text{ hours}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For parallel decay, $\\frac{1}{t} = \\frac{1}{t_1} + \\frac{1}{t_2} = \\frac{1}{4} + \\frac{1}{12} = \\frac{3 + 1}{12} = \\frac{4}{12} = \\frac{1}{3}\\text{ hour}^{-1}$, so $t = 3\\text{ hours}$."
+  },
+  {
+    "id": "psd-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A factory produces a radioactive substance $A$ at a constant rate $R$, and $A$ decays with decay constant $\\lambda$ into a stable substance $B$. Assuming production starts at $t = 0$, what is the maximum number of nuclei of $A$ present at any time?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$R\\lambda$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{R}{\\lambda}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\lambda}{R}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{R}{2\\lambda}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "From $N_A(t) = \\frac{R}{\\lambda}(1 - e^{-\\lambda t})$, as $t \\to \\infty$ (or when $\\frac{dN}{dt} = R - \\lambda N = 0$), the number of nuclei of $A$ approaches its maximum value $\\frac{R}{\\lambda}$."
+  },
+  {
+    "id": "psd-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the constant-rate production process $\\text{Factory} \\xrightarrow{R} A \\xrightarrow{\\lambda} B$ starting at $t = 0$ with $N_A(0) = 0$ and $N_B(0) = 0$, what is the number of nuclei of stable substance $B$ at any time $t$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{R}{\\lambda}(1 - e^{-\\lambda t})$"
+      },
+      {
+        "id": "B",
+        "text": "$Rt$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{R}{\\lambda}(\\lambda t - 1 + e^{-\\lambda t})$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{R}{\\lambda}(\\lambda t + 1 - e^{-\\lambda t})$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Total nuclei of $A$ produced in time $t$ is $Rt$. Subtracting the remaining active nuclei $N_A(t) = \\frac{R}{\\lambda}(1 - e^{-\\lambda t})$ gives $N_B(t) = Rt - \\frac{R}{\\lambda}(1 - e^{-\\lambda t}) = \\frac{R}{\\lambda}(\\lambda t - 1 + e^{-\\lambda t})$."
+  },
+  {
+    "id": "psd-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a successive radioactive decay, a parent nucleus with decay constant $\\lambda_p = 2 \\times 10^{-4}\\text{ s}^{-1}$ decays into a radioactive daughter with decay constant $\\lambda_d = 4 \\times 10^{-2}\\text{ s}^{-1}$. When the number of daughter nuclei becomes constant and $N_p = 10^{10}$, what is the number of daughter nuclei $N_d$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5 \\times 10^7$"
+      },
+      {
+        "id": "B",
+        "text": "$2 \\times 10^{12}$"
+      },
+      {
+        "id": "C",
+        "text": "$10^{10}$"
+      },
+      {
+        "id": "D",
+        "text": "$5 \\times 10^8$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The number of daughter nuclei is constant when $\\lambda_p N_p = \\lambda_d N_d$. Thus $N_d = \\frac{\\lambda_p}{\\lambda_d} N_p = \\frac{2 \\times 10^{-4}}{4 \\times 10^{-2}} \\times 10^{10} = 5 \\times 10^7$."
+  },
+  {
+    "id": "psd-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a successive decay $A \\xrightarrow{\\lambda_1} B \\xrightarrow{\\lambda_2} C$ starting with $N_0$ nuclei of $A$ at $t = 0$, if $\\lambda_1 \\ll \\lambda_2$, which expression gives the approximate number of nuclei $N_2(t)$ of $B$ at time $t$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$N_0 e^{-\\lambda_2 t}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\lambda_2}{\\lambda_1} N_0 e^{-\\lambda_1 t}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\lambda_1}{\\lambda_2} N_0 e^{-\\lambda_2 t}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\lambda_1}{\\lambda_2} N_0 e^{-\\lambda_1 t}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "When $\\lambda_1 \\ll \\lambda_2$, $B$ is highly unstable and its rate of formation is approximately equal to its rate of decay: $\\lambda_1 N_1 \\approx \\lambda_2 N_2$. Substituting $N_1 = N_0 e^{-\\lambda_1 t}$ gives $N_2(t) \\approx \\frac{\\lambda_1}{\\lambda_2} N_0 e^{-\\lambda_1 t}$."
+  },
+  {
+    "id": "psd-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a successive decay $A \\xrightarrow{\\lambda_1} B \\xrightarrow{\\lambda_2} C$ starting with $N_0$ nuclei of $A$ at $t = 0$, suppose $\\lambda_1 > \\lambda_2$ such that $A$ decays very fast into $B$ and $B$ decays slowly into $C$. Which statement best describes the populations $N_1$ and $N_2$ after a very short time?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$N_1$ vanishes rapidly and $N_2 \\approx N_0 e^{-\\lambda_2 t}$"
+      },
+      {
+        "id": "B",
+        "text": "$N_2$ vanishes rapidly and $N_1 \\approx N_0 e^{-\\lambda_1 t}$"
+      },
+      {
+        "id": "C",
+        "text": "$N_2 \\approx \\frac{\\lambda_1}{\\lambda_2} N_0 e^{-\\lambda_1 t}$"
+      },
+      {
+        "id": "D",
+        "text": "$N_1$ and $N_2$ remain equal at all times"
+      }
+    ],
+    "answer": "A",
+    "solution": "Because $\\lambda_1 > \\lambda_2$, $A$ decays very fast into $B$ so $N_1 = N_0 e^{-\\lambda_1 t}$ practically vanishes in a very short time, leaving $B$ with effectively $N_0$ initial nuclei that decay slowly as $N_2 \\approx N_0 e^{-\\lambda_2 t}$."
+  }
+]

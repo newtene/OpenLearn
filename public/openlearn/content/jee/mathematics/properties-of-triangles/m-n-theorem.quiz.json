@@ -1,0 +1,158 @@
+[
+  {
+    "id": "mnt-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In $\\triangle ABC$, point $D$ lies on $BC$ such that $BD = 2$ and $DC = 3$. If $\\angle BAD = 45^\\circ$, $\\angle CAD = 30^\\circ$, and $\\angle ADC = \\theta$, what is $\\cot\\theta$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{2 - 3\\sqrt{3}}{5}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{3\\sqrt{3} - 2}{5}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2\\sqrt{3} - 3}{5}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{3 - 2\\sqrt{3}}{5}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using Form 1 of the $m$-$n$ theorem with $m = 2$, $n = 3$, $\\alpha = 45^\\circ$, and $\\beta = 30^\\circ$:\n\n$$(2 + 3)\\cot\\theta = 2\\cot 45^\\circ - 3\\cot 30^\\circ$$\n\n$$5\\cot\\theta = 2(1) - 3\\sqrt{3} \\implies \\cot\\theta = \\frac{2 - 3\\sqrt{3}}{5}$$"
+  },
+  {
+    "id": "mnt-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In $\\triangle ABC$, $AD$ is the median to side $BC$ and $\\angle ADC = \\theta$. Which of the following equations holds?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\cot\\theta = \\cot B - \\cot C$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\cot\\theta = \\cot B - \\cot C$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\cot\\theta = \\cot C - \\cot B$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\cot\\theta = \\cot B + \\cot C$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $AD$ is a median, $BD = DC$, so $m = n$. Substituting $m = n$ into Form 2, $(m + n)\\cot\\theta = n\\cot B - m\\cot C$, gives:\n\n$$2m\\cot\\theta = m(\\cot B - \\cot C) \\implies 2\\cot\\theta = \\cot B - \\cot C$$"
+  },
+  {
+    "id": "mnt-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In $\\triangle ABC$, $D$ is a point on $BC$ such that $BD : DC = 3 : 2$. If $\\angle B = 60^\\circ$ and $\\angle C = 45^\\circ$, what is $\\cot(\\angle ADC)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{9 - 2\\sqrt{3}}{15}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{3\\sqrt{3} - 2}{5}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2\\sqrt{3} - 9}{15}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2 - 3\\sqrt{3}}{5}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using Form 2 with $m = 3$, $n = 2$, $B = 60^\\circ$, and $C = 45^\\circ$:\n\n$$(3 + 2)\\cot\\theta = 2\\cot 60^\\circ - 3\\cot 45^\\circ = \\frac{2}{\\sqrt{3}} - 3 = \\frac{2 - 3\\sqrt{3}}{\\sqrt{3}}$$\n\nDividing by $5$ and rationalizing:\n\n$$\\cot\\theta = \\frac{2 - 3\\sqrt{3}}{5\\sqrt{3}} = \\frac{2\\sqrt{3} - 9}{15}$$"
+  },
+  {
+    "id": "mnt-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In $\\triangle ABC$, the altitude $AD$ meets $BC$ at $D$ such that $BD = m$ and $DC = n$. Which expression equals $\\frac{m}{n}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\cot C}{\\cot B}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\cot B}{\\cot C}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\sin B}{\\sin C}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\cos B}{\\cos C}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $AD$ is an altitude, $\\theta = \\angle ADC = 90^\\circ$, so $\\cot\\theta = 0$. Substituting into Form 2:\n\n$$(m + n)(0) = n\\cot B - m\\cot C \\implies m\\cot C = n\\cot B \\implies \\frac{m}{n} = \\frac{\\cot B}{\\cot C}$$"
+  },
+  {
+    "id": "mnt-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In $\\triangle ABC$, $AB = 4$, $AC = 8$, and $\\angle A = 90^\\circ$. If $AD$ is the internal angle bisector of $\\angle A$ meeting $BC$ at $D$, what is $\\cot(\\angle ADC)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\frac{1}{\\sqrt{3}}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{1}{3}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "The internal angle bisector divides $BC$ in the ratio $BD : DC = AB : AC = 4 : 8 = 1 : 2$, so $m = 1$ and $n = 2$. Also, $\\alpha = \\beta = \\frac{90^\\circ}{2} = 45^\\circ$. Applying Form 1:\n\n$$(1 + 2)\\cot\\theta = 1\\cdot\\cot 45^\\circ - 2\\cdot\\cot 45^\\circ = 1 - 2 = -1 \\implies \\cot\\theta = -\\frac{1}{3}$$"
+  },
+  {
+    "id": "mnt-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In $\\triangle ABC$, $D$ is a point on $BC$ such that $BD : DC = 1 : 2$. If $\\angle B = 45^\\circ$ and $\\angle ADC = 60^\\circ$, what is $\\cot C$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2 - \\sqrt{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$2 + \\sqrt{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{3} - 2$"
+      },
+      {
+        "id": "D",
+        "text": "$1 - \\sqrt{3}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using Form 2 with $m = 1$, $n = 2$, $B = 45^\\circ$, and $\\theta = 60^\\circ$:\n\n$$(1 + 2)\\cot 60^\\circ = 2\\cot 45^\\circ - 1\\cdot\\cot C$$\n\n$$3\\left(\\frac{1}{\\sqrt{3}}\\right) = 2(1) - \\cot C \\implies \\sqrt{3} = 2 - \\cot C \\implies \\cot C = 2 - \\sqrt{3}$$"
+  }
+]

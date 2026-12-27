@@ -1,0 +1,158 @@
+[
+  {
+    "id": "intr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is the general formula of saturated acyclic carbonyl compounds (aldehydes and ketones)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{C}_n\\text{H}_{2n+2}\\text{O}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{C}_n\\text{H}_{2n}\\text{O}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{C}_n\\text{H}_{2n-2}\\text{O}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{C}_n\\text{H}_{2n}\\text{O}_2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Carbonyl compounds (aldehydes and ketones) have the general formula $\\text{C}_n\\text{H}_{2n}\\text{O}$ ($n = 1, 2, 3, \\dots$)."
+  },
+  {
+    "id": "intr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is a mixed (unsymmetrical) ketone?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2-Propanone (acetone)"
+      },
+      {
+        "id": "B",
+        "text": "Propanal"
+      },
+      {
+        "id": "C",
+        "text": "2-Butanone (ethyl methyl ketone)"
+      },
+      {
+        "id": "D",
+        "text": "Formaldehyde"
+      }
+    ],
+    "answer": "C",
+    "solution": "In 2-butanone ($\\text{CH}_3\\text{CH}_2\\text{-CO-CH}_3$), the bivalent ketonic group is attached to two different alkyl groups (ethyl and methyl), making it a mixed or unsymmetrical ketone. Acetone is a simple (symmetrical) ketone, while propanal and formaldehyde are aldehydes."
+  },
+  {
+    "id": "intr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why are carboxylic acids ($-\\text{COOH}$), acyl halides ($-\\text{COX}$), amides ($-\\text{CONH}_2$), and esters ($-\\text{COOR}$) not classified as carbonyl compounds?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Their carbonyl carbon is $sp^3$ hybridised"
+      },
+      {
+        "id": "B",
+        "text": "They cannot form hydrogen bonds with water"
+      },
+      {
+        "id": "C",
+        "text": "The lone pair on the adjacent heteroatom is in conjugation with $\\text{C=O}$, causing resonance"
+      },
+      {
+        "id": "D",
+        "text": "Their $\\text{C=O}$ bond is completely non-polar"
+      }
+    ],
+    "answer": "C",
+    "solution": "In $-\\text{COOH}$, $-\\text{COX}$, $-\\text{CONH}_2$, and $-\\text{COOR}$, the atom bonded to the carbonyl carbon carries a lone pair in conjugation with the $\\text{C=O}$ double bond, so the carbonyl group takes part in resonance."
+  },
+  {
+    "id": "intr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement correctly describes the bonding and geometry of the carbonyl carbon in an aldehyde or ketone?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$sp$ hybridised with $180^\\circ$ bond angles"
+      },
+      {
+        "id": "B",
+        "text": "$sp^2$ hybridised with $\\sim 120^\\circ$ $\\text{C-C-O}$ and $\\text{H-C-O}$ bond angles"
+      },
+      {
+        "id": "C",
+        "text": "$sp^3$ hybridised with $109.5^\\circ$ bond angles"
+      },
+      {
+        "id": "D",
+        "text": "$sp^2$ hybridised with two $\\pi$ bonds and one $\\sigma$ bond"
+      }
+    ],
+    "answer": "B",
+    "solution": "The carbonyl carbon is $sp^2$ hybridised, forming three $\\sigma$ bonds in a plane (with $\\text{C-C-O}$ and $\\text{H-C-O}$ angles of $\\sim 120^\\circ$) and one $\\pi$ bond via sideways overlap of its unhybridised $p$ orbital with a parallel $2p$ orbital of oxygen."
+  },
+  {
+    "id": "intr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following correctly explains why alcohols have higher boiling points than carbonyl compounds of comparable molecular weight, which in turn have higher boiling points than alkanes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carbonyl compounds have intermolecular H-bonding, while alcohols have stronger dipole-dipole forces"
+      },
+      {
+        "id": "B",
+        "text": "Alcohols have intermolecular H-bonding, carbonyl compounds have dipole-dipole van der Waals forces, and alkanes are non-polar"
+      },
+      {
+        "id": "C",
+        "text": "Alkanes have dipole-dipole forces, while carbonyl compounds are non-polar"
+      },
+      {
+        "id": "D",
+        "text": "Alcohols and carbonyl compounds both have intermolecular H-bonding, but carbonyls have lower density"
+      }
+    ],
+    "answer": "B",
+    "solution": "The boiling point order is $\\text{Alcohol} > \\text{Carbonyl compounds} > \\text{Alkane}$. Alcohols exhibit intermolecular H-bonding, whereas carbonyl compounds lack intermolecular H-bonding between their own molecules and instead interact via dipole-dipole van der Waals forces; alkanes are non-polar."
+  },
+  {
+    "id": "intr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following pairings of a carbonyl compound (or solution) with its physical property or use is INCORRECT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Formalin ($40\\%$ formaldehyde solution): preserving biological specimens and making bakelite"
+      },
+      {
+        "id": "B",
+        "text": "Acetaldehyde: gas at room temperature and used to manufacture acetic acid"
+      },
+      {
+        "id": "C",
+        "text": "Benzaldehyde: used in perfumery and dye industries"
+      },
+      {
+        "id": "D",
+        "text": "Acetone: freely soluble in water due to H-bonding and used as an industrial solvent"
+      }
+    ],
+    "answer": "B",
+    "solution": "Only formaldehyde is a gas at room temperature; all other carbonyl compounds up to $\\text{C}_{11}$ (including acetaldehyde) are liquids. Acetaldehyde is indeed used to manufacture acetic acid, ethyl acetate, vinyl acetate, polymers, and drugs."
+  }
+]

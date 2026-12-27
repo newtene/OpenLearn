@@ -1,0 +1,158 @@
+[
+  {
+    "id": "aac-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "The word 'protein' is derived from the Greek word 'proteios', which means:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Energy source"
+      },
+      {
+        "id": "B",
+        "text": "Primary or of prime importance"
+      },
+      {
+        "id": "C",
+        "text": "Two ions"
+      },
+      {
+        "id": "D",
+        "text": "Sweet substance"
+      }
+    ],
+    "answer": "B",
+    "solution": "The word protein is derived from the Greek word 'proteios', meaning primary or of prime importance, reflecting the essential structural and functional roles of proteins in living beings."
+  },
+  {
+    "id": "aac-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following standard $\\alpha$-amino acids is optically inactive?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alanine"
+      },
+      {
+        "id": "B",
+        "text": "Valine"
+      },
+      {
+        "id": "C",
+        "text": "Glycine"
+      },
+      {
+        "id": "D",
+        "text": "Leucine"
+      }
+    ],
+    "answer": "C",
+    "solution": "Glycine ($\\text{NH}_2-\\text{CH}_2-\\text{COOH}$) has two identical hydrogen atoms attached to its $\\alpha$-carbon, so it lacks a chiral center and does not show optical activity."
+  },
+  {
+    "id": "aac-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which pair consists ONLY of essential amino acids?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alanine and Glycine"
+      },
+      {
+        "id": "B",
+        "text": "Phenylalanine and Valine"
+      },
+      {
+        "id": "C",
+        "text": "Aspartic acid and Lysine"
+      },
+      {
+        "id": "D",
+        "text": "Serine and Tyrosine"
+      }
+    ],
+    "answer": "B",
+    "solution": "Phenylalanine (Phe) and Valine (Val) cannot be synthesized in the human body and must be supplied in the diet, making both essential. Alanine, Glycine, Aspartic acid, Serine, and Tyrosine are non-essential."
+  },
+  {
+    "id": "aac-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following correctly classifies Aspartic acid and Histidine based on chemical structure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aspartic acid is acidic; Histidine is basic"
+      },
+      {
+        "id": "B",
+        "text": "Aspartic acid is basic; Histidine is acidic"
+      },
+      {
+        "id": "C",
+        "text": "Both are neutral amino acids"
+      },
+      {
+        "id": "D",
+        "text": "Aspartic acid is neutral; Histidine is basic"
+      }
+    ],
+    "answer": "A",
+    "solution": "Aspartic acid has more carboxylic ($-\\text{COOH}$) groups than amino groups, making it acidic ($\\text{pI} = 2.8$). Histidine has more basic groups than carboxylic groups, making it basic ($\\text{pI} = 7.6$)."
+  },
+  {
+    "id": "aac-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Leucine has an isoelectric point ($\\text{pI}$) of $5.98$. If an aqueous solution of Leucine is adjusted to $\\text{pH} = 2.0$ and placed in an electric field, Leucine will:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Migrate toward the anode as a negative ion"
+      },
+      {
+        "id": "B",
+        "text": "Show no migration toward either electrode"
+      },
+      {
+        "id": "C",
+        "text": "Migrate toward the cathode as a positive ion"
+      },
+      {
+        "id": "D",
+        "text": "Precipitate immediately without ionizing"
+      }
+    ],
+    "answer": "C",
+    "solution": "At $\\text{pH} = 2.0$ (strongly acidic, $\\text{pH} < \\text{pI}$), the zwitterion accepts a proton to form a positively charged cation ($\\text{H}_3\\overset{+}{\\text{N}}-\\text{CH(R)}-\\text{COOH}$), which migrates toward the cathode."
+  },
+  {
+    "id": "aac-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following lists the four amino acids in strictly INCREASING order of their isoelectric points ($\\text{pI}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Valine < Glycine < Leucine < Alanine"
+      },
+      {
+        "id": "B",
+        "text": "Alanine < Leucine < Glycine < Valine"
+      },
+      {
+        "id": "C",
+        "text": "Glycine < Valine < Alanine < Leucine"
+      },
+      {
+        "id": "D",
+        "text": "Leucine < Alanine < Valine < Glycine"
+      }
+    ],
+    "answer": "A",
+    "solution": "From the amino acid table, the isoelectric points are: Valine ($5.96$) < Glycine ($5.97$) < Leucine ($5.98$) < Alanine ($6.0$)."
+  }
+]

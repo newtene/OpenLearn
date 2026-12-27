@@ -1,0 +1,158 @@
+[
+  {
+    "id": "nrm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the equation of the normal to the ellipse $\\frac{x^2}{16} + \\frac{y^2}{7} = 1$ at the point $P(2, \\frac{\\sqrt{21}}{2})$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$8x - \\frac{2\\sqrt{21}}{3}y = 9$"
+      },
+      {
+        "id": "B",
+        "text": "$8x + \\frac{2\\sqrt{21}}{3}y = 9$"
+      },
+      {
+        "id": "C",
+        "text": "$8x - \\frac{2\\sqrt{21}}{3}y = 23$"
+      },
+      {
+        "id": "D",
+        "text": "$4x - \\sqrt{21}y = 9$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using the point form $\\frac{a^2 x}{x_1} - \\frac{b^2 y}{y_1} = a^2 - b^2$ with $a^2 = 16$, $b^2 = 7$, $x_1 = 2$, and $y_1 = \\frac{\\sqrt{21}}{2}$:\\n$$\\frac{16x}{2} - \\frac{7y}{\\sqrt{21}/2} = 16 - 7$$\\nSimplifying gives $8x - \\frac{14y}{\\sqrt{21}} = 9$. Since $\\frac{14}{\\sqrt{21}} = \\frac{14\\sqrt{21}}{21} = \\frac{2\\sqrt{21}}{3}$, the normal is $8x - \\frac{2\\sqrt{21}}{3}y = 9$."
+  },
+  {
+    "id": "nrm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following are the equations of the normals of slope $m = 2$ to the ellipse $\\frac{x^2}{9} + \\frac{y^2}{4} = 1$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$y = 2x \\pm \\frac{10}{\\sqrt{13}}$"
+      },
+      {
+        "id": "B",
+        "text": "$y = 2x \\pm \\frac{10}{5}$"
+      },
+      {
+        "id": "C",
+        "text": "$y = 2x \\pm \\frac{26}{5}$"
+      },
+      {
+        "id": "D",
+        "text": "$y = 2x \\pm \\frac{5}{\\sqrt{13}}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using the slope form $y = mx \\pm \\frac{(a^2 - b^2)m}{\\sqrt{a^2 + b^2 m^2}}$ with $a^2 = 9$, $b^2 = 4$, and $m = 2$:\\n$$y = 2x \\pm \\frac{(9 - 4)(2)}{\\sqrt{9 + 4(2)^2}} = 2x \\pm \\frac{10}{\\sqrt{25}} = 2x \\pm \\frac{10}{5}$$"
+  },
+  {
+    "id": "nrm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If the normal at the point $P(\\theta)$ on the ellipse $\\frac{x^2}{14} + \\frac{y^2}{5} = 1$ intersects the curve again at $Q(2\\theta)$, then $\\cos\\theta$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{2}{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\frac{2}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{3}$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{1}{3}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The normal at $P(\\theta)$ is $\\frac{\\sqrt{14}x}{\\cos\\theta} - \\frac{\\sqrt{5}y}{\\sin\\theta} = 14 - 5 = 9$. Since it passes through $Q(\\sqrt{14}\\cos 2\\theta, \\sqrt{5}\\sin 2\\theta)$:\\n$$\\frac{14\\cos 2\\theta}{\\cos\\theta} - \\frac{5\\sin 2\\theta}{\\sin\\theta} = 9$$\\nUsing $\\sin 2\\theta = 2\\sin\\theta\\cos\\theta$ (for $\\sin\\theta \\neq 0$) and $\\cos 2\\theta = 2\\cos^2\\theta - 1$:\\n$$\\frac{14(2\\cos^2\\theta - 1)}{\\cos\\theta} - 10\\cos\\theta = 9 \\implies 18\\cos^2\\theta - 9\\cos\\theta - 14 = 0$$\\nFactoring gives $(6\\cos\\theta - 7)(3\\cos\\theta + 2) = 0$. Since $|\\cos\\theta| \\le 1$, we get $\\cos\\theta = -\\frac{2}{3}$."
+  },
+  {
+    "id": "nrm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The normal at an end of a latus rectum of the ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ ($a > b$) passes through an extremity of the minor axis. What is the value of $e^4 + e^2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\sqrt{5}-1}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\sqrt{5}+1}{2}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The normal at $P(ae, \\frac{b^2}{a})$ is $\\frac{ax}{e} - ay = a^2 - b^2$. Passing through $(0, -b)$ gives $ab = a^2 - b^2 = a^2 e^2$, so $b = ae^2$. Squaring gives $b^2 = a^2 e^4$. Using $b^2 = a^2(1 - e^2)$, we get $1 - e^2 = e^4 \\implies e^4 + e^2 = 1$."
+  },
+  {
+    "id": "nrm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the radius of the largest circle with centre $(1, 0)$ that can be inscribed in the ellipse $x^2 + 4y^2 = 16$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sqrt{\\frac{11}{3}}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{11}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$3$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2\\sqrt{2}}{3}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Writing the ellipse as $\\frac{x^2}{16} + \\frac{y^2}{4} = 1$, a point on it is $P(4\\cos\\theta, 2\\sin\\theta)$. The largest inscribed circle centred at $C(1, 0)$ is tangent to the ellipse at $P$, so the normal at $P$ passes through $(1, 0)$:\\n$$\\frac{4(1)}{\\cos\\theta} - \\frac{2(0)}{\\sin\\theta} = 16 - 4 = 12 \\implies \\cos\\theta = \\frac{1}{3}$$\\nThen $\\sin^2\\theta = \\frac{8}{9}$, and the radius is $r = CP = \\sqrt{(\\frac{4}{3} - 1)^2 + 4(\\frac{8}{9})} = \\sqrt{\\frac{1}{9} + \\frac{32}{9}} = \\sqrt{\\frac{11}{3}} < 3$."
+  },
+  {
+    "id": "nrm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Perpendicular tangents are drawn from the point $(3, 4)$ to the ellipse $\\frac{x^2}{16} + \\frac{y^2}{9} = 1$ touching it at $P$ and $Q$. The normals at $P$ and $Q$ intersect at $(h, k)$. Which relation must hold?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4h = 3k$"
+      },
+      {
+        "id": "B",
+        "text": "$3h = 4k$"
+      },
+      {
+        "id": "C",
+        "text": "$16h = 9k$"
+      },
+      {
+        "id": "D",
+        "text": "$9h = 16k$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Note that $(3, 4)$ lies on the director circle $x^2 + y^2 = 16 + 9 = 25$, so the tangents from $(x_1, y_1) = (3, 4)$ are indeed perpendicular. By the property of normals at points of contact of perpendicular tangents, their intersection $(h, k)$ lies on the line $\\frac{y}{y_1} = \\frac{x}{x_1}$, i.e., $\\frac{k}{4} = \\frac{h}{3} \\implies 4h = 3k$."
+  }
+]

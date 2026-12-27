@@ -1,0 +1,158 @@
+[
+  {
+    "id": "prp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following substances can form a colloidal solution directly upon dissolving in cold or warm water?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gold ($\\text{Au}$)"
+      },
+      {
+        "id": "B",
+        "text": "Gelatin"
+      },
+      {
+        "id": "C",
+        "text": "Arsenious sulphide ($\\text{As}_2\\text{S}_3$)"
+      },
+      {
+        "id": "D",
+        "text": "Ferric hydroxide ($\\text{Fe(OH)}_3$)"
+      }
+    ],
+    "answer": "B",
+    "solution": "Organic substances such as gelatin, starch, agar-agar, egg albumin, and glycogen are lyophilic colloids and dissolve readily in cold or warm water to form colloidal solutions directly. Gold, $\\text{As}_2\\text{S}_3$, and $\\text{Fe(OH)}_3$ form lyophobic sols requiring special preparation methods."
+  },
+  {
+    "id": "prp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In Bredig's arc method for preparing metal sols, what are the typical current and voltage employed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1\\text{ A}$ and $10\\text{--}30\\text{ V}$"
+      },
+      {
+        "id": "B",
+        "text": "$10\\text{ A}$ and $100\\text{--}300\\text{ V}$"
+      },
+      {
+        "id": "C",
+        "text": "$100\\text{ A}$ and $10\\text{--}30\\text{ V}$"
+      },
+      {
+        "id": "D",
+        "text": "$10\\text{ A}$ and $1000\\text{--}3000\\text{ V}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In Bredig's arc method, an electric arc is struck between two metallic rods under an ice-cooled dispersion medium using a current of $10\\text{ amperes}$ and a voltage of $100\\text{ to }300\\text{ volts}$."
+  },
+  {
+    "id": "prp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When a freshly prepared precipitate of $\\text{Fe(OH)}_3$ is treated with a small amount of $\\text{FeCl}_3$ solution, a positively charged sol is formed. What is this process called and what is the formula of the sol particle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Coagulation; $[\\text{Fe(OH)}_3]\\text{Cl}^-$"
+      },
+      {
+        "id": "B",
+        "text": "Dialysis; $[\\text{Fe(OH)}_3]\\text{Fe}^{3+}$"
+      },
+      {
+        "id": "C",
+        "text": "Peptization; $[\\text{Fe(OH)}_3]\\text{Fe}^{3+}$"
+      },
+      {
+        "id": "D",
+        "text": "Hydrolysis; $[\\text{Fe(OH)}_3]\\text{H}^+$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Converting a freshly prepared precipitate into a colloidal sol by adding an electrolyte is called peptization. The $\\text{Fe(OH)}_3$ particles preferentially adsorb $\\text{Fe}^{3+}$ ions from $\\text{FeCl}_3$, forming positively charged $[\\text{Fe(OH)}_3]\\text{Fe}^{3+}$ sol particles."
+  },
+  {
+    "id": "prp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which chemical method and reactants are used to prepare a colloidal sol of Prussian blue?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hydrolysis of ferric acetate in boiling water"
+      },
+      {
+        "id": "B",
+        "text": "Oxidation of $\\text{H}_2\\text{S}$ with bromine water"
+      },
+      {
+        "id": "C",
+        "text": "Double decomposition between very dilute $\\text{FeCl}_3$ and $\\text{K}_4[\\text{Fe(CN)}_6]$"
+      },
+      {
+        "id": "D",
+        "text": "Reduction of $\\text{HAuCl}_4$ with tannic acid"
+      }
+    ],
+    "answer": "C",
+    "solution": "Prussian blue sol ($\\text{Fe}_4[\\text{Fe(CN)}_6]_3$) is prepared by double decomposition upon mixing very dilute solutions of $\\text{FeCl}_3$ and $\\text{K}_4[\\text{Fe(CN)}_6]$: $3\\text{K}_4[\\text{Fe(CN)}_6] + 4\\text{FeCl}_3 \\rightarrow \\text{Fe}_4[\\text{Fe(CN)}_6]_3 + 12\\text{KCl}$."
+  },
+  {
+    "id": "prp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A colloidal sol of $\\text{Fe(OH)}_3$ is contaminated with both $\\text{KCl}$ and dissolved cane sugar. Which statement regarding its purification is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Electrodialysis will rapidly remove both $\\text{KCl}$ and cane sugar."
+      },
+      {
+        "id": "B",
+        "text": "Electrodialysis will remove $\\text{KCl}$, but it will not affect the non-conducting cane sugar."
+      },
+      {
+        "id": "C",
+        "text": "Continuous dialysis is recommended because it removes all trace electrolytes and maximizes stability."
+      },
+      {
+        "id": "D",
+        "text": "Ordinary filter paper retains the $\\text{Fe(OH)}_3$ particles while letting $\\text{KCl}$ and sugar pass through."
+      }
+    ],
+    "answer": "B",
+    "solution": "Electrodialysis accelerates the removal of electrolytic impurities ($\\text{KCl}$), but the electric field does not affect non-conducting impurities such as sugar or alcohol. Continuous dialysis removes trace electrolytes needed for stability and destabilizes the sol, while ordinary filter paper has pores too large to retain colloidal particles."
+  },
+  {
+    "id": "prp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following pairs of colloidal preparation methods and stabilizers is INCORRECT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Iodine sol from $\\text{HIO}_3 + 5\\text{HI}$   stabilised by gelatin"
+      },
+      {
+        "id": "B",
+        "text": "Hydrated $\\text{MnO}_2$ sol from $0.01\\text{ M KMnO}_4 + \\text{NH}_3$   stabilised by gelatin"
+      },
+      {
+        "id": "C",
+        "text": "Carey Lea's silver sol from $\\text{AgNO}_3$   stabilised by alkaline dextrin"
+      },
+      {
+        "id": "D",
+        "text": "Ferric hydroxide sol from boiling ferric acetate   stabilised by excess ferric acetate"
+      }
+    ],
+    "answer": "D",
+    "solution": "Excess ferric acetate renders the ferric hydroxide sol unstable and must be removed by electrodialysis. All other pairs (gelatin for $\\text{I}_2$ and hydrated $\\text{MnO}_2$ sols, and alkaline dextrin for Carey Lea's silver sol) are correct."
+  }
+]

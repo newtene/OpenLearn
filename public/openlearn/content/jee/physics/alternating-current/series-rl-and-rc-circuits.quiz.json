@@ -1,0 +1,158 @@
+[
+  {
+    "id": "rlrc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a series $R$-$L$ AC circuit, what is the phase relationship between the applied emf $E$ and the current $I$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$E$ leads $I$ by $\\phi = \\tan^{-1}\\left(\\frac{\\omega L}{R}\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$E$ lags behind $I$ by $\\phi = \\tan^{-1}\\left(\\frac{\\omega L}{R}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$E$ and $I$ are always in the same phase"
+      },
+      {
+        "id": "D",
+        "text": "$E$ leads $I$ by $90^\\circ$ regardless of $R$ and $L$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In a series $R$-$L$ circuit, $V_R$ is in phase with $I$ and $V_L$ leads $I$ by $90^\\circ$. Therefore, the resultant applied emf $E$ leads the current $I$ by $\\phi = \\tan^{-1}\\left(\\frac{X_L}{R}\\right) = \\tan^{-1}\\left(\\frac{\\omega L}{R}\\right)$."
+  },
+  {
+    "id": "rlrc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a series $R$-$C$ circuit, the rms voltage across the resistor is $V_R = 30\\text{ V}$ and across the capacitor is $V_C = 40\\text{ V}$. What is the rms applied emf $E$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$70\\text{ V}$"
+      },
+      {
+        "id": "B",
+        "text": "$10\\text{ V}$"
+      },
+      {
+        "id": "C",
+        "text": "$50\\text{ V}$"
+      },
+      {
+        "id": "D",
+        "text": "$35\\text{ V}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since $V_R$ is in phase with $I$ and $V_C$ lags $I$ by $90^\\circ$, they are mutually perpendicular. Thus, $$E = \\sqrt{V_R^2 + V_C^2} = \\sqrt{30^2 + 40^2} = \\sqrt{900 + 1600} = 50\\text{ V}.$$"
+  },
+  {
+    "id": "rlrc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A series $R$-$L$ circuit has $R = 30\\ \\Omega$ and inductive reactance $X_L = 40\\ \\Omega$. What is the admittance $Y_L$ of the circuit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$50\\text{ S}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.02\\text{ S}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.014\\text{ S}$"
+      },
+      {
+        "id": "D",
+        "text": "$70\\text{ S}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "First calculate the inductive impedance: $$Z_L = \\sqrt{R^2 + X_L^2} = \\sqrt{30^2 + 40^2} = 50\\ \\Omega.$$ Admittance is the reciprocal of impedance: $$Y_L = \\frac{1}{Z_L} = \\frac{1}{50} = 0.02\\text{ S}.$$"
+  },
+  {
+    "id": "rlrc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How does the capacitive impedance $Z_C$ of a series $R$-$C$ circuit change as the frequency $f$ of the AC source becomes very high?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$Z_C$ increases without bound"
+      },
+      {
+        "id": "B",
+        "text": "$Z_C$ decreases and approaches $R$"
+      },
+      {
+        "id": "C",
+        "text": "$Z_C$ decreases to zero"
+      },
+      {
+        "id": "D",
+        "text": "$Z_C$ remains constant at $\\sqrt{R^2 + X_C^2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For a series $R$-$C$ circuit, $Z_C = \\sqrt{R^2 + X_C^2}$ where $X_C = \\frac{1}{2\\pi f C}$. As $f$ increases, $X_C$ decreases toward $0$, so $Z_C$ decreases and approaches $R$ at very high frequencies."
+  },
+  {
+    "id": "rlrc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A coil draws $4\\text{ A}$ when connected to a $20\\text{ V}$ DC source, and $2.5\\text{ A}$ when connected to a $20\\text{ V}$, $50\\text{ Hz}$ AC source. What is the inductive reactance $X_L$ of the coil?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3\\ \\Omega$"
+      },
+      {
+        "id": "B",
+        "text": "$5\\ \\Omega$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{39}\\ \\Omega$"
+      },
+      {
+        "id": "D",
+        "text": "$8\\ \\Omega$"
+      }
+    ],
+    "answer": "C",
+    "solution": "From the DC measurement, the coil resistance is $R = \\frac{20}{4} = 5\\ \\Omega$. From the AC measurement, the impedance is $Z = \\frac{20}{2.5} = 8\\ \\Omega$. Since $Z = \\sqrt{R^2 + X_L^2}$, we get $$X_L = \\sqrt{Z^2 - R^2} = \\sqrt{8^2 - 5^2} = \\sqrt{64 - 25} = \\sqrt{39}\\ \\Omega.$$"
+  },
+  {
+    "id": "rlrc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A $60\\text{ W}$, $120\\text{ V}$ lamp is to be operated on a $240\\text{ V}$ AC main by connecting a capacitor in series with it. What capacitive reactance $X_C$ is required?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$240\\ \\Omega$"
+      },
+      {
+        "id": "B",
+        "text": "$240\\sqrt{3}\\ \\Omega$"
+      },
+      {
+        "id": "C",
+        "text": "$480\\ \\Omega$"
+      },
+      {
+        "id": "D",
+        "text": "$120\\sqrt{3}\\ \\Omega$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The lamp resistance is $R = \\frac{V^2}{P} = \\frac{120^2}{60} = 240\\ \\Omega$, and its rated current is $I = \\frac{120}{240} = 0.5\\text{ A}$. On a $240\\text{ V}$ main, the required series impedance is $Z = \\frac{240}{0.5} = 480\\ \\Omega$. Using $Z = \\sqrt{R^2 + X_C^2}$, we obtain $$X_C = \\sqrt{480^2 - 240^2} = 240\\sqrt{2^2 - 1^2} = 240\\sqrt{3}\\ \\Omega.$$"
+  }
+]

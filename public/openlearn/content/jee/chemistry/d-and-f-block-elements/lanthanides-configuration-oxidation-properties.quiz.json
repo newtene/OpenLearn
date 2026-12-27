@@ -1,0 +1,158 @@
+[
+  {
+    "id": "lnp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is the only synthetic radioactive lanthanide?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cerium ($\\text{Ce}$)"
+      },
+      {
+        "id": "B",
+        "text": "Promethium ($\\text{Pm}$)"
+      },
+      {
+        "id": "C",
+        "text": "Gadolinium ($\\text{Gd}$)"
+      },
+      {
+        "id": "D",
+        "text": "Lutetium ($\\text{Lu}$)"
+      }
+    ],
+    "answer": "B",
+    "solution": "Except promethium ($\\text{Pm}$, $Z = 61$), all lanthanides are non-radioactive and naturally occurring. $\\text{Pm}$ is the only synthetic radioactive lanthanide."
+  },
+  {
+    "id": "lnp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the most common and dominant oxidation state exhibited by all lanthanides?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$+2$"
+      },
+      {
+        "id": "B",
+        "text": "$+3$"
+      },
+      {
+        "id": "C",
+        "text": "$+4$"
+      },
+      {
+        "id": "D",
+        "text": "$+5$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Although lanthanides have two outermost $6s^2$ electrons, $+3$ is the common oxidation state for all lanthanides, formed by losing the two $6s$ electrons along with one $5d$ or $4f$ electron."
+  },
+  {
+    "id": "lnp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the outer electronic configuration of a neutral Gadolinium ($\\text{Gd}$, $Z = 64$) atom?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4f^8 \\, 6s^2$"
+      },
+      {
+        "id": "B",
+        "text": "$4f^7 \\, 5d^1 \\, 6s^2$"
+      },
+      {
+        "id": "C",
+        "text": "$4f^6 \\, 5d^2 \\, 6s^2$"
+      },
+      {
+        "id": "D",
+        "text": "$4f^7 \\, 6s^2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Because the $4f$ and $5d$ orbitals are at nearly the same potential energy, $\\text{Gd}$ ($Z = 64$) places one electron in $5d$ to retain a stable half-filled $4f^7$ subshell, giving $4f^7 \\, 5d^1 \\, 6s^2$."
+  },
+  {
+    "id": "lnp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which set contains ONLY diamagnetic ions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{La}^{3+}$, $\\text{Ce}^{4+}$, $\\text{Yb}^{2+}$, $\\text{Lu}^{3+}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{La}^{3+}$, $\\text{Eu}^{2+}$, $\\text{Gd}^{3+}$, $\\text{Lu}^{3+}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Ce}^{3+}$, $\\text{Ce}^{4+}$, $\\text{Yb}^{2+}$, $\\text{Lu}^{3+}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Pr}^{3+}$, $\\text{Nd}^{3+}$, $\\text{Tb}^{4+}$, $\\text{Yb}^{3+}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "$\\text{La}^{3+}$ and $\\text{Ce}^{4+}$ have $4f^0$ configurations, while $\\text{Yb}^{2+}$ and $\\text{Lu}^{3+}$ have $4f^{14}$ configurations. All four have zero unpaired electrons and are diamagnetic."
+  },
+  {
+    "id": "lnp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly explains why $\\text{Ce(IV)}$ is a good analytical reagent despite having $E^\\circ(\\text{Ce}^{4+}/\\text{Ce}^{3+}) = +1.74\\text{ V}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Ce}^{4+}$ has a half-filled $4f^7$ shell that prevents reduction."
+      },
+      {
+        "id": "B",
+        "text": "Its reduction potential is too low to oxidise water."
+      },
+      {
+        "id": "C",
+        "text": "Although it can oxidise water thermodynamically, the reaction rate is very slow."
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Ce}^{4+}$ forms a stable $\\text{MC}_2$ carbide in aqueous solution."
+      }
+    ],
+    "answer": "C",
+    "solution": "The high $E^\\circ$ value of $+1.74\\text{ V}$ for $\\text{Ce}^{4+}/\\text{Ce}^{3+}$ indicates it can oxidise water, but the reaction rate is very slow, allowing $\\text{Ce(IV)}$ to serve as a useful analytical oxidising reagent."
+  },
+  {
+    "id": "lnp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following statements about lanthanide properties is INCORRECT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Samarium ($\\text{Sm}$) is steel-hard and melts at $1623\\text{ K}$."
+      },
+      {
+        "id": "B",
+        "text": "$\\text{La(OH)}_3$ is more basic than $\\text{Lu(OH)}_3$."
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Gd}^{3+}$ is the most paramagnetic lanthanide."
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Eu}$ and $\\text{Yb}$ dissolve directly in high concentration in liquid $\\text{NH}_3$."
+      }
+    ],
+    "answer": "C",
+    "solution": "Although $\\text{Gd}^{3+}$ has the highest number of unpaired electrons ($7$), neodymium ($\\text{Nd}$) is noted as the most paramagnetic lanthanide. All other statements are true."
+  }
+]

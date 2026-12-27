@@ -1,0 +1,158 @@
+[
+  {
+    "id": "bssw-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the vector form of Biot-Savart's law, $d\\vec{B} = \\frac{\\mu_0}{4\\pi} \\frac{i(d\\vec{l} \\times \\vec{r})}{r^n}$, what is the value of $n$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$3$"
+      },
+      {
+        "id": "D",
+        "text": "$4$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In the vector form $d\\vec{B} = \\frac{\\mu_0}{4\\pi} \\frac{i(d\\vec{l} \\times \\vec{r})}{r^3}$, the cross product $d\\vec{l} \\times \\vec{r}$ has magnitude $dl \\cdot r \\sin\\theta$, which already includes one factor of $r$. Therefore, the denominator must be $r^3$ ($n = 3$) so that the magnitude reduces to $\\frac{\\mu_0}{4\\pi}\\frac{i\\,dl\\sin\\theta}{r^2}$."
+  },
+  {
+    "id": "bssw-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to the Right-Hand Thumb Rule, if a straight wire carries a steady current in the $+z$-direction, what is the direction of the magnetic field lines around the wire in cylindrical coordinates $(r, \\phi, z)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Radially outward ($+\\hat{r}$)"
+      },
+      {
+        "id": "B",
+        "text": "Radially inward ($-\\hat{r}$)"
+      },
+      {
+        "id": "C",
+        "text": "Along the azimuthal direction ($\\hat{\\phi}$)"
+      },
+      {
+        "id": "D",
+        "text": "Along the $+z$-direction ($+\\hat{z}$)"
+      }
+    ],
+    "answer": "C",
+    "solution": "By cylindrical symmetry and the Right-Hand Thumb Rule, pointing the right thumb along $+\\hat{z}$ causes the fingers to curl in the $+\\hat{\\phi}$-direction, forming concentric circular magnetic field lines around the wire."
+  },
+  {
+    "id": "bssw-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A semi-infinite straight wire carries current $I$. Point $P$ lies at a perpendicular distance $d$ from the line of the wire, directly opposite the finite end of the wire ($\\theta_1 = 0^\\circ, \\theta_2 = 90^\\circ$). What is the magnetic field magnitude at $P$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\mu_0 I}{2\\pi d}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\mu_0 I}{4\\pi d}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\mu_0 I}{8\\pi d}$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $B = \\frac{\\mu_0 I}{4\\pi d}(\\sin\\theta_1 + \\sin\\theta_2)$ with $\\theta_1 = 0^\\circ$ and $\\theta_2 = 90^\\circ$, we get $B = \\frac{\\mu_0 I}{4\\pi d}(\\sin 0^\\circ + \\sin 90^\\circ) = \\frac{\\mu_0 I}{4\\pi d}$."
+  },
+  {
+    "id": "bssw-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two long parallel wires separated by $10\\text{ m}$ carry currents of $2\\text{ A}$ (upwards) and $5\\text{ A}$ (downwards). What is the magnitude of the magnetic field at a point $P_2$ located between the wires at a distance of $2\\text{ m}$ from the $2\\text{ A}$ wire?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{3\\mu_0}{16\\pi}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{13\\mu_0}{16\\pi}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{7\\mu_0}{24\\pi}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{13\\mu_0}{30\\pi}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At $P_2$, the distance from the $2\\text{ A}$ wire is $2\\text{ m}$ and from the $5\\text{ A}$ wire is $10 - 2 = 8\\text{ m}$. Because the currents are in opposite directions, both fields at $P_2$ point into the page ($\\otimes$) and add: $B = \\frac{\\mu_0(2)}{2\\pi(2)} + \\frac{\\mu_0(5)}{2\\pi(8)} = \\frac{\\mu_0}{2\\pi}\\left(1 + \\frac{5}{8}\\right) = \\frac{13\\mu_0}{16\\pi}$."
+  },
+  {
+    "id": "bssw-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A rectangular loop $PQRS$ of sides $\\sqrt{3}a$ and $a$ carries a steady current $i$. What is the magnitude of the resultant magnetic field at the centre $C$ of the rectangle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{2\\mu_0 i}{\\sqrt{3}\\pi a}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{4\\mu_0 i}{\\sqrt{3}\\pi a}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2\\sqrt{3}\\mu_0 i}{\\pi a}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\mu_0 i}{\\sqrt{3}\\pi a}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For each side of length $\\sqrt{3}a$, $d_1 = a/2$ and $\\theta_1 = 60^\\circ$, giving $B_{PQ} = \\frac{\\mu_0 i}{4\\pi(a/2)}(2\\sin 60^\\circ) = \\frac{\\sqrt{3}\\mu_0 i}{2\\pi a}$. For each side of length $a$, $d_2 = \\sqrt{3}a/2$ and $\\theta_2 = 30^\\circ$, giving $B_{SP} = \\frac{\\mu_0 i}{4\\pi(\\sqrt{3}a/2)}(2\\sin 30^\\circ) = \\frac{\\mu_0 i}{2\\pi\\sqrt{3}a}$. All four sides contribute in the same direction, so $B_{\\text{res}} = 2(B_{PQ} + B_{SP}) = \\frac{4\\mu_0 i}{\\sqrt{3}\\pi a}$."
+  },
+  {
+    "id": "bssw-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A large metal sheet of width $w$ carries a uniformly distributed current $I$. What is the magnetic field at a point $P$ in the plane of the sheet at a distance $a$ from its near edge?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\mu_0 I}{2\\pi(a + w/2)}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\mu_0 I}{2\\pi w} \\ln\\left(\\frac{a + w}{a}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\mu_0 I}{4\\pi w} \\ln\\left(\\frac{a + w}{a}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\mu_0 I}{2\\pi w} \\left(\\frac{w}{a(a+w)}\\right)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Dividing the sheet into thin strips of width $dx$ at distance $x$ from $P$, each strip carries current $dI = \\frac{I}{w}dx$ and produces $dB = \\frac{\\mu_0 I\\,dx}{2\\pi w x}$ in the same direction. Integrating from $x = a$ to $x = a + w$ gives $B = \\frac{\\mu_0 I}{2\\pi w}\\int_a^{a+w} \\frac{dx}{x} = \\frac{\\mu_0 I}{2\\pi w}\\ln\\left(\\frac{a+w}{a}\\right)$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "noxi-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which pair of nitrogen oxides consists strictly of neutral oxides?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{N}_2\\text{O}$ and $\\text{NO}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{NO}$ and $\\text{NO}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{N}_2\\text{O}_3$ and $\\text{N}_2\\text{O}_4$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{NO}_2$ and $\\text{N}_2\\text{O}_5$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Both $\\text{N}_2\\text{O}$ (oxidation state $+1$) and $\\text{NO}$ (oxidation state $+2$) are neutral oxides that produce neutral solutions in water and do not react with $\\text{NaOH}$. The higher oxides ($\\text{N}_2\\text{O}_3, \\text{NO}_2, \\text{N}_2\\text{O}_4, \\text{N}_2\\text{O}_5$) are all acidic."
+  },
+  {
+    "id": "noxi-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the products when $\\text{HNO}_3$ is dehydrated with $\\text{P}_2\\text{O}_5$ ($\\text{P}_4\\text{O}_{10}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{N}_2\\text{O}_3$ and $\\text{H}_3\\text{PO}_4$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{N}_2\\text{O}_5$ and $\\text{HPO}_3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{NO}_2$ and $\\text{H}_3\\text{PO}_3$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{N}_2\\text{O}_5$ and $\\text{H}_3\\text{PO}_4$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Dehydration of nitric acid by $\\text{P}_2\\text{O}_5$ yields dinitrogen pentoxide and metaphosphoric acid: $2\\text{HNO}_3 + \\text{P}_2\\text{O}_5 \\rightarrow 2\\text{HPO}_3 + \\text{N}_2\\text{O}_5$."
+  },
+  {
+    "id": "noxi-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement correctly describes the reaction of $\\text{NO}_2$ with $\\text{KI}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It forms $\\text{I}_2$, $\\text{KNO}_3$, and $\\text{NO}$ gas"
+      },
+      {
+        "id": "B",
+        "text": "It forms $\\text{I}_2$ and $\\text{KNO}_2$, and $\\text{NO}$ is not formed"
+      },
+      {
+        "id": "C",
+        "text": "It forms $\\text{KIO}_3$ and $\\text{N}_2\\text{O}$"
+      },
+      {
+        "id": "D",
+        "text": "No reaction occurs because $\\text{NO}_2$ is a reducing agent"
+      }
+    ],
+    "answer": "B",
+    "solution": "When $\\text{NO}_2$ oxidizes $\\text{KI}$, the reaction is $2\\text{KI} + 2\\text{NO}_2 \\rightarrow \\text{I}_2 + 2\\text{KNO}_2$. Unlike reactions with $\\text{SO}_2$, $\\text{H}_2\\text{S}$, or $\\text{CO}$, $\\text{NO}$ is not formed."
+  },
+  {
+    "id": "noxi-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which oxide of nitrogen is an angular molecule with an $\\text{O}-\\text{N}-\\text{O}$ bond angle of $134^\\circ$ and an $\\text{N}-\\text{O}$ bond length of $120\\text{ pm}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{N}_2\\text{O}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{NO}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{N}_2\\text{O}_3$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{N}_2\\text{O}_4$"
+      }
+    ],
+    "answer": "B",
+    "solution": "$\\text{NO}_2$ is an angular (bent) odd-electron molecule with $\\text{N}-\\text{O} = 120\\text{ pm}$ and $\\angle\\text{O}-\\text{N}-\\text{O} = 134^\\circ$. $\\text{N}_2\\text{O}$ is linear, while $\\text{N}_2\\text{O}_3$ and $\\text{N}_2\\text{O}_4$ are planar."
+  },
+  {
+    "id": "noxi-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the reaction $\\text{I}_2 + 5\\text{N}_2\\text{O}_5 \\rightarrow \\text{I}_2\\text{O}_5 + 10\\text{NO}_2$, what is the product $\\text{I}_2\\text{O}_5$ used for analytically, and what happens when $\\text{N}_2\\text{O}_5$ reacts with $\\text{NaCl}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Estimation of $\\text{CO}$; $\\text{N}_2\\text{O}_5 + \\text{NaCl} \\rightarrow \\text{NaNO}_3 + \\text{NO}_2\\text{Cl}$"
+      },
+      {
+        "id": "B",
+        "text": "Estimation of $\\text{SO}_2$; $\\text{N}_2\\text{O}_5 + \\text{NaCl} \\rightarrow \\text{NaNO}_2 + \\text{NOCl}_2$"
+      },
+      {
+        "id": "C",
+        "text": "Estimation of $\\text{CO}$; $\\text{N}_2\\text{O}_5 + \\text{NaCl} \\rightarrow \\text{NaClO}_3 + 2\\text{NO}$"
+      },
+      {
+        "id": "D",
+        "text": "Estimation of $\\text{H}_2\\text{S}$; $\\text{N}_2\\text{O}_5 + \\text{NaCl} \\rightarrow \\text{NaNO}_3 + \\text{NOCl}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "$\\text{I}_2\\text{O}_5$ is used for the estimation of $\\text{CO}$ via $\\text{I}_2\\text{O}_5 + 5\\text{CO} \\rightarrow \\text{I}_2 + 5\\text{CO}_2$. Additionally, $\\text{N}_2\\text{O}_5 + \\text{NaCl} \\rightarrow \\text{NaNO}_3 + \\text{NO}_2\\text{Cl}$, which proves that $\\text{N}_2\\text{O}_5$ consists of an ion pair of $\\text{NO}_3^-$ and $\\text{NO}_2^+$."
+  },
+  {
+    "id": "noxi-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which sequence correctly matches the thermal decomposition products of $\\text{N}_2\\text{O}_3$ (at room temperature), $\\text{NO}_2$ (at $620^\\circ\\text{C}$), and $\\text{N}_2\\text{O}_5$ (at $40^\\circ\\text{C}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{N}_2\\text{O}_3 \\rightarrow \\text{N}_2 + \\text{O}_2$; $\\text{NO}_2 \\rightarrow \\text{N}_2 + \\text{O}_2$; $\\text{N}_2\\text{O}_5 \\rightarrow \\text{N}_2\\text{O}_3 + \\text{O}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{N}_2\\text{O}_3 \\rightarrow \\text{NO}_2 + \\text{NO}$; $\\text{NO}_2 \\rightarrow \\text{NO} + \\frac{1}{2}\\text{O}_2$; $\\text{N}_2\\text{O}_5 \\rightarrow 2\\text{NO}_2 + \\frac{1}{2}\\text{O}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{N}_2\\text{O}_3 \\rightarrow \\text{N}_2\\text{O} + \\text{O}_2$; $\\text{NO}_2 \\rightarrow \\text{N}_2\\text{O}_4$; $\\text{N}_2\\text{O}_5 \\rightarrow 2\\text{NO} + \\frac{3}{2}\\text{O}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{N}_2\\text{O}_3 \\rightarrow \\text{NO}_2 + \\text{NO}$; $\\text{NO}_2 \\rightarrow \\text{N}_2\\text{O} + \\text{O}_2$; $\\text{N}_2\\text{O}_5 \\rightarrow \\text{N}_2\\text{O}_4 + \\frac{1}{2}\\text{O}_2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At room temperature, $\\text{N}_2\\text{O}_3$ (blue liquid at $-30^\\circ\\text{C}$) dissociates into $\\text{NO}_2 + \\text{NO}$. At $620^\\circ\\text{C}$, $2\\text{NO}_2 \\rightarrow 2\\text{NO} + \\text{O}_2$. At $40^\\circ\\text{C}$, yellow liquid $\\text{N}_2\\text{O}_5$ decomposes into $2\\text{NO}_2 + \\frac{1}{2}\\text{O}_2$."
+  }
+]

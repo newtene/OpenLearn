@@ -1,0 +1,158 @@
+[
+  {
+    "id": "stn-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the SI unit and dimensional formula of strain?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{N m}^{-2}$ and $[M^1 L^{-1} T^{-2}]$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{m}$ and $[M^0 L^1 T^0]$"
+      },
+      {
+        "id": "C",
+        "text": "No unit and dimensionless $[M^0 L^0 T^0]$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Pa}^{-1}$ and $[M^{-1} L^1 T^2]$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Strain is defined as the ratio of the change in configuration to the original configuration. Because both numerator and denominator have the same physical dimensions, strain has no unit and is dimensionless."
+  },
+  {
+    "id": "stn-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A wire of original length $2.0\\text{ m}$ stretches by $1.0\\text{ mm}$ under a tensile load. What is the longitudinal strain in the wire?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5.0 \\times 10^{-4}$"
+      },
+      {
+        "id": "B",
+        "text": "$2.0 \\times 10^{-3}$"
+      },
+      {
+        "id": "C",
+        "text": "$5.0 \\times 10^{-3}$"
+      },
+      {
+        "id": "D",
+        "text": "$2.0 \\times 10^{3}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Convert the extension to meters: $\\Delta L = 1.0\\text{ mm} = 1.0 \\times 10^{-3}\\text{ m}$. Using $\\varepsilon_{\\ell} = \\frac{\\Delta L}{L} = \\frac{1.0 \\times 10^{-3}}{2.0} = 5.0 \\times 10^{-4}$."
+  },
+  {
+    "id": "stn-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A metal cube of side $10\\text{ cm}$ has its bottom face fixed, and a tangential force shifts the top face laterally by $2.0\\text{ mm}$. What is the shear strain?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.2\\text{ rad}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.02\\text{ rad}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.002\\text{ rad}$"
+      },
+      {
+        "id": "D",
+        "text": "$50\\text{ rad}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For small deformations, shear strain is $\\phi \\approx \\frac{x}{\\ell}$. With $x = 2.0\\text{ mm} = 2.0 \\times 10^{-3}\\text{ m}$ and $\\ell = 10\\text{ cm} = 0.10\\text{ m}$, we get $\\phi = \\frac{2.0 \\times 10^{-3}}{0.10} = 0.02\\text{ rad}$."
+  },
+  {
+    "id": "stn-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If both the length and the radius of a copper wire are doubled, its Young's modulus:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Becomes half of its original value"
+      },
+      {
+        "id": "B",
+        "text": "Becomes double its original value"
+      },
+      {
+        "id": "C",
+        "text": "Becomes four times its original value"
+      },
+      {
+        "id": "D",
+        "text": "Remains unchanged"
+      }
+    ],
+    "answer": "D",
+    "solution": "Modulus of elasticity depends solely on the nature of the material and is independent of the dimensions (length, radius, or volume) of the body."
+  },
+  {
+    "id": "stn-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A solid sphere of bulk modulus $B = 2.0 \\times 10^{10}\\text{ Pa}$ is submerged in a fluid where the pressure increases by $\\Delta P = 4.0 \\times 10^{6}\\text{ Pa}$. What is the fractional decrease in volume $\\frac{\\Delta V}{V}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2.0 \\times 10^{-4}$"
+      },
+      {
+        "id": "B",
+        "text": "$5.0 \\times 10^{-3}$"
+      },
+      {
+        "id": "C",
+        "text": "$2.0 \\times 10^{-5}$"
+      },
+      {
+        "id": "D",
+        "text": "$8.0 \\times 10^{-4}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "From the definition of bulk modulus, $B = \\frac{\\Delta P}{\\Delta V / V}$. Rearranging gives $\\frac{\\Delta V}{V} = \\frac{\\Delta P}{B} = \\frac{4.0 \\times 10^{6}}{2.0 \\times 10^{10}} = 2.0 \\times 10^{-4}$."
+  },
+  {
+    "id": "stn-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A rubber cube of side $5\\text{ cm}$ has one face fixed, while a tangential force of $1800\\text{ N}$ is applied to the opposite face. If the modulus of rigidity of rubber is $2.4 \\times 10^{6}\\text{ N m}^{-2}$, what is the lateral displacement of the strained face?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.3\\text{ cm}$"
+      },
+      {
+        "id": "B",
+        "text": "$1.5\\text{ cm}$"
+      },
+      {
+        "id": "C",
+        "text": "$3.0\\text{ cm}$"
+      },
+      {
+        "id": "D",
+        "text": "$0.15\\text{ cm}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The face area is $A = (5 \\times 10^{-2}\\text{ m})^2 = 25 \\times 10^{-4}\\text{ m}^2$. Shear strain is $\\phi = \\frac{F}{A \\eta} = \\frac{1800}{25 \\times 10^{-4} \\times 2.4 \\times 10^{6}} = 0.3\\text{ rad}$. Thus, lateral displacement is $x = \\phi \\ell = 0.3 \\times 5\\text{ cm} = 1.5\\text{ cm}$."
+  }
+]

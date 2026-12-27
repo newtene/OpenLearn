@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ver-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $N$ divisions of a Vernier scale coincide with $(N - 1)$ divisions of the main scale, what is the Vernier constant (least count)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1\\text{ ms}}{N}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{N - 1}{N}\\text{ ms}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{N}{N - 1}\\text{ ms}$"
+      },
+      {
+        "id": "D",
+        "text": "$(N - 1)\\text{ ms}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Since $N\\text{ (VS)} = (N - 1)\\text{ ms}$, we have $1\\text{ VS} = \\frac{N - 1}{N}\\text{ ms}$. The Vernier constant is $1\\text{ ms} - 1\\text{ vs} = \\left(1 - \\frac{N - 1}{N}\\right)\\text{ ms} = \\frac{1\\text{ ms}}{N}$."
+  },
+  {
+    "id": "ver-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which part of a Vernier Callipers is used to measure the depth of a small vessel?",
+    "options": [
+      {
+        "id": "A",
+        "text": "External jaws ($C, D$)"
+      },
+      {
+        "id": "B",
+        "text": "Internal jaws ($P, Q$)"
+      },
+      {
+        "id": "C",
+        "text": "Depth rod ($N$)"
+      },
+      {
+        "id": "D",
+        "text": "Locking screw ($S$)"
+      }
+    ],
+    "answer": "C",
+    "solution": "The depth rod ($N$) extends from the rear end of the main scale and is used to measure depths. External jaws ($C, D$) measure outer dimensions, internal jaws ($P, Q$) measure inner dimensions, and the locking screw ($S$) clamps the Vernier scale in place."
+  },
+  {
+    "id": "ver-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A Vernier Callipers has $10$ Vernier scale divisions equal to $9$ main scale divisions, where $1\\text{ ms} = 1\\text{ mm}$. With no zero error, the zeroth division of the Vernier scale lies just past $4.3\\text{ cm}$ on the main scale, and the $7\\text{th}$ Vernier division coincides with a main scale division. What is the measured length?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4.30\\text{ cm}$"
+      },
+      {
+        "id": "B",
+        "text": "$4.37\\text{ cm}$"
+      },
+      {
+        "id": "C",
+        "text": "$4.47\\text{ cm}$"
+      },
+      {
+        "id": "D",
+        "text": "$4.33\\text{ cm}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The least count is $\\frac{1\\text{ mm}}{10} = 0.1\\text{ mm} = 0.01\\text{ cm}$. Using $L = \\text{MSR} + \\text{L.C.} \\times (\\text{coinciding VSD})$, we get $L = 4.3\\text{ cm} + 0.01\\text{ cm} \\times 7 = 4.37\\text{ cm}$."
+  },
+  {
+    "id": "ver-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A Vernier Callipers has $10$ divisions on its Vernier scale and a least count of $0.01\\text{ cm}$. When the jaws are closed, the zero of the Vernier scale lies to the left of the zero of the main scale, and the $7\\text{th}$ Vernier division coincides with a main scale division. If the observed reading for a cylinder's diameter is $2.15\\text{ cm}$, what is the corrected diameter?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2.08\\text{ cm}$"
+      },
+      {
+        "id": "B",
+        "text": "$2.12\\text{ cm}$"
+      },
+      {
+        "id": "C",
+        "text": "$2.18\\text{ cm}$"
+      },
+      {
+        "id": "D",
+        "text": "$2.22\\text{ cm}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since the Vernier zero is to the left of the main scale zero, the zero error is negative: $\\text{Zero error} = - \\times 0.01\\text{ cm} = -0.03\\text{ cm}$. Subtracting the zero error from the observed reading gives $\\text{Corrected reading} = 2.15\\text{ cm} - (-0.03\\text{ cm}) = 2.18\\text{ cm}$."
+  },
+  {
+    "id": "ver-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a Vernier Callipers, $25$ Vernier scale divisions coincide with $24$ main scale divisions, and $1$ main scale division is $0.5\\text{ mm}$. When the jaws are closed, the Vernier zero lies to the right of the main scale zero with the $5\\text{th}$ Vernier division coinciding. When measuring a block, the main scale reading is $1.25\\text{ cm}$ and the $12\\text{th}$ Vernier division coincides. What is the corrected length of the block?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.264\\text{ cm}$"
+      },
+      {
+        "id": "B",
+        "text": "$1.274\\text{ cm}$"
+      },
+      {
+        "id": "C",
+        "text": "$1.284\\text{ cm}$"
+      },
+      {
+        "id": "D",
+        "text": "$1.250\\text{ cm}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "First, $\\text{L.C.} = \\frac{1\\text{ ms}}{N} = \\frac{0.5\\text{ mm}}{25} = 0.02\\text{ mm} = 0.002\\text{ cm}$. With the Vernier zero to the right of the main scale zero, the positive zero error is $+5 \\times 0.002\\text{ cm} = +0.010\\text{ cm}$. The observed reading is $1.25\\text{ cm} + 12 \\times 0.002\\text{ cm} = 1.274\\text{ cm}$. Thus, $\\text{Corrected reading} = 1.274\\text{ cm} - (+0.010\\text{ cm}) = 1.264\\text{ cm}$."
+  },
+  {
+    "id": "ver-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A student uses a standard Vernier Callipers ($\\text{L.C.} = 0.01\\text{ cm}$, no zero error) to measure a rod. The Vernier $0$ mark appears very close to the $3.20\\text{ cm}$ mark on the main scale, and the best-matching line is the $9\\text{th}$ Vernier division. What should the student record as the length?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3.29\\text{ cm}$"
+      },
+      {
+        "id": "B",
+        "text": "$3.20\\text{ cm}$"
+      },
+      {
+        "id": "C",
+        "text": "$3.19\\text{ cm}$"
+      },
+      {
+        "id": "D",
+        "text": "$3.21\\text{ cm}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "When the Vernier mark is near $9$, $0$, or $1$, the final result including the Vernier must round off to the value you would choose if there was no Vernier ($3.2\\text{ cm}$). Since the Vernier reading is $9$, the length must be $3.19\\text{ cm}$ (which rounds to $3.2\\text{ cm}$), rather than $3.29\\text{ cm}$ (which would round to $3.3\\text{ cm}$)."
+  }
+]

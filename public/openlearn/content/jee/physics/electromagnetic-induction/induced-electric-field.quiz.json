@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ief-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A conducting loop is placed at rest in a magnetic field that is constant until $t = 0$ and then begins to change. Why does an induced current start in the loop at $t = 0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The magnetic Lorentz force acts on the stationary free electrons."
+      },
+      {
+        "id": "B",
+        "text": "An induced electric field appears at $t = 0$ due to the changing magnetic field and pushes the electrons."
+      },
+      {
+        "id": "C",
+        "text": "Stationary charges accumulate on the loop according to Gauss's law."
+      },
+      {
+        "id": "D",
+        "text": "The scalar electric potential of the magnetic field increases with time."
+      }
+    ],
+    "answer": "B",
+    "solution": "A magnetic field cannot exert a force on electrons at rest ($\\vec{F}_m = -e(\\vec{v} \\times \\vec{B}) = 0$). Only an induced electric field appearing at $t = 0$ due to the changing magnetic field can accelerate the stationary electrons."
+  },
+  {
+    "id": "ief-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following statements is TRUE about an induced electric field produced by a changing magnetic field?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is conservative, so a scalar electric potential can always be defined."
+      },
+      {
+        "id": "B",
+        "text": "Its field lines start on positive charges and terminate on negative charges."
+      },
+      {
+        "id": "C",
+        "text": "It is non-conservative, and its field lines form closed curves with no starting or terminating points."
+      },
+      {
+        "id": "D",
+        "text": "It can only exist inside a conducting loop."
+      }
+    ],
+    "answer": "C",
+    "solution": "An induced electric field is non-electrostatic and non-conservative, so no scalar electric potential can be defined for it, and its field lines form closed loops without starting or terminating points."
+  },
+  {
+    "id": "ief-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A uniform magnetic field inside a cylindrical region of radius $R$ increases at a constant rate $\\frac{dB}{dt} = \\alpha$. What is the ratio of the magnitude of the induced electric field at $r = \\frac{R}{2}$ to that at $r = 2R$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1:1$"
+      },
+      {
+        "id": "B",
+        "text": "$1:2$"
+      },
+      {
+        "id": "C",
+        "text": "$2:1$"
+      },
+      {
+        "id": "D",
+        "text": "$1:4$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Inside ($r = R/2$), $E_1 = \\frac{r\\alpha}{2} = \\frac{R\\alpha}{4}$. Outside ($r = 2R$), $E_2 = \\frac{\\alpha R^2}{2r} = \\frac{\\alpha R^2}{2(2R)} = \\frac{R\\alpha}{4}$. Thus, $E_1 : E_2 = 1:1$."
+  },
+  {
+    "id": "ief-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Inside a long solenoid of radius $R$ with $n$ turns per unit length carrying an alternating current $I = I_0 \\sin(\\omega t)$, what is the maximum strength of the induced electric field inside the solenoid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\mu_0 n R \\omega I_0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{2}\\mu_0 n R \\omega I_0$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{4}\\mu_0 n R \\omega I_0$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{2}\\mu_0 n R I_0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Inside the solenoid, $E = \\frac{r}{2}\\frac{dB}{dt} = \\frac{r}{2}\\frac{d}{dt}(\\mu_0 n I_0 \\sin \\omega t) = \\frac{1}{2}\\mu_0 n r \\omega I_0 \\cos(\\omega t)$. The maximum value occurs at $r = R$ and $\\cos(\\omega t) = 1$, giving $E_{\\max} = \\frac{1}{2}\\mu_0 n R \\omega I_0$."
+  },
+  {
+    "id": "ief-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A uniform magnetic field perpendicular to the plane of the page varies with time as $B = kt$. A straight segment $PQ$ of length $\\ell$ is at a perpendicular distance $y$ from the center of symmetry $O$. What is the magnitude of $\\int_P^Q \\vec{E} \\cdot d\\vec{l}$ across $PQ$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$ky\\ell$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{ky\\ell}{4}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{ky\\ell}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{k\\ell^2}{2}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Closing the loop $OPQ$ with radial lines $OP$ and $QO$ (along which $\\vec{E} \\perp d\\vec{l}$, so $\\varepsilon_{OP} = \\varepsilon_{QO} = 0$), Faraday's law gives $\\varepsilon_{PQ} = \\frac{d\\phi_{OPQ}}{dt} = \\frac{d}{dt}\\left(kt \\cdot \\frac{1}{2}\\ell y\\right) = \\frac{ky\\ell}{2}$."
+  },
+  {
+    "id": "ief-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A non-conducting ring of mass $m$, radius $R$, and uniformly distributed charge $Q$ lies horizontally in a vertical magnetic field $B = kt$. What is the angular acceleration $\\alpha$ of the ring?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{kQ}{m}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{kQR}{2m}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{kQ}{2m}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{kQ}{2mR}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "At radius $R$, $E = \\frac{kR}{2}$. The torque on the ring is $\\tau = EQR = \\frac{kQR^2}{2}$. With moment of inertia $I = mR^2$, the angular acceleration is $\\alpha = \\frac{\\tau}{I} = \\frac{kQ}{2m}$."
+  }
+]

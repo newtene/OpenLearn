@@ -1,0 +1,158 @@
+[
+  {
+    "id": "swn-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the dimensional formula of Stefan-Boltzmann's constant $\\sigma$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[M^1 L^0 T^{-3} \\theta^{-4}]$"
+      },
+      {
+        "id": "B",
+        "text": "$[M^1 L^2 T^{-3} \\theta^{-4}]$"
+      },
+      {
+        "id": "C",
+        "text": "$[M^0 L^1 T^0 \\theta^1]$"
+      },
+      {
+        "id": "D",
+        "text": "$[M^1 L^0 T^{-2} \\theta^{-4}]$"
+      }
+    ],
+    "answer": "A",
+    "solution": "From $P = \\sigma A T^4$, we have $\\sigma = \\frac{P}{A T^4}$. Substituting dimensions $[P] = [M^1 L^2 T^{-3}]$, $[A] = [L^2]$, and $[T^4] = [\\theta^4]$ gives $[\\sigma] = [M^1 L^0 T^{-3} \\theta^{-4}]$."
+  },
+  {
+    "id": "swn-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to Wien's displacement law, if the peak emission wavelength of a blackbody shifts from $4000\\text{ \\AA}$ at $2000^\\circ\\text{C}$ to $2000\\text{ \\AA}$, what is the new temperature of the furnace in $^\\circ\\text{C}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4000^\\circ\\text{C}$"
+      },
+      {
+        "id": "B",
+        "text": "$4273^\\circ\\text{C}$"
+      },
+      {
+        "id": "C",
+        "text": "$4546^\\circ\\text{C}$"
+      },
+      {
+        "id": "D",
+        "text": "$1000^\\circ\\text{C}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Convert the initial temperature to Kelvin: $T_1 = 2000 + 273 = 2273\\text{ K}$. Using $\\lambda_{m1} T_1 = \\lambda_{m2} T_2$, we get $4000 \\times 2273 = 2000 \\times T_2 \\implies T_2 = 4546\\text{ K}$. In Celsius, $\\theta_2 = 4546 - 273 = 4273^\\circ\\text{C}$."
+  },
+  {
+    "id": "swn-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two spheres of the same material and same initial temperature are kept in identical surroundings. If the radius of the second sphere is $r_2 = 2 r_1$, what is the ratio of the rate of cooling of the first sphere to that of the second sphere?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1 : 2$"
+      },
+      {
+        "id": "B",
+        "text": "$2 : 1$"
+      },
+      {
+        "id": "C",
+        "text": "$4 : 1$"
+      },
+      {
+        "id": "D",
+        "text": "$1 : 4$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The rate of cooling is proportional to $\\frac{A}{m} = \\frac{4\\pi r^2}{\\rho \\frac{4}{3}\\pi r^3} \\propto \\frac{1}{r}$. Therefore, $\\frac{(\\text{Rate of cooling})_1}{(\\text{Rate of cooling})_2} = \\frac{r_2}{r_1} = \\frac{2 r_1}{r_1} = 2 : 1$."
+  },
+  {
+    "id": "swn-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A body of emissivity $e = \\frac{1}{3}$ and surface area $10\\text{ cm}^2$ at $127^\\circ\\text{C}$ is placed in a room at $27^\\circ\\text{C}$. Taking $\\sigma = 6 \\times 10^{-8}\\text{ W m}^{-2}\\text{K}^{-4}$, what is its initial rate of heat loss?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.15\\text{ W}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.35\\text{ W}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.70\\text{ W}$"
+      },
+      {
+        "id": "D",
+        "text": "$1.05\\text{ W}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Convert to SI units: $T_b = 400\\text{ K}$, $T_s = 300\\text{ K}$, $A = 10 \\times 10^{-4}\\text{ m}^2$. Using $\\frac{dQ}{dt} = e A \\sigma (T_b^4 - T_s^4) = \\frac{1}{3} \\times 10^{-3} \\times 6 \\times 10^{-8} \\times (400^4 - 300^4) = 2 \\times 10^{-11} \\times 10^8 (256 - 81) = 0.35\\text{ W}$."
+  },
+  {
+    "id": "swn-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A liquid cools from $80^\\circ\\text{C}$ to $70^\\circ\\text{C}$ in $30\\text{ s}$ and from $60^\\circ\\text{C}$ to $50^\\circ\\text{C}$ in $70\\text{ s}$. Using the approximate average-temperature method of Newton's law of cooling, what is the room temperature?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$25^\\circ\\text{C}$"
+      },
+      {
+        "id": "B",
+        "text": "$30^\\circ\\text{C}$"
+      },
+      {
+        "id": "C",
+        "text": "$40^\\circ\\text{C}$"
+      },
+      {
+        "id": "D",
+        "text": "$45^\\circ\\text{C}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "First interval: $\\frac{80 - 70}{30} = k(75 - \\theta_0) \\implies \\frac{1}{3} = k(75 - \\theta_0)$. Second interval: $\\frac{60 - 50}{70} = k(55 - \\theta_0) \\implies \\frac{1}{7} = k(55 - \\theta_0)$. Dividing gives $\\frac{7}{3} = \\frac{75 - \\theta_0}{55 - \\theta_0} \\implies 385 - 7\\theta_0 = 225 - 3\\theta_0 \\implies \\theta_0 = 40^\\circ\\text{C}$."
+  },
+  {
+    "id": "swn-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A $200\\text{ W}$ heater in $20^\\circ\\text{C}$ surroundings reaches a steady temperature of $40^\\circ\\text{C}$. Its heat capacity is $50\\text{ J/K}$. After reaching steady state, the heater is switched off. How long does it take to cool from $40^\\circ\\text{C}$ to $25^\\circ\\text{C}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5 \\ln 2\\text{ s}$"
+      },
+      {
+        "id": "B",
+        "text": "$5 \\ln 4\\text{ s}$"
+      },
+      {
+        "id": "C",
+        "text": "$10 \\ln 2\\text{ s}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{5}{19}\\text{ s}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At steady state, $200 = K(40 - 20) \\implies K = 10\\text{ W/}^\\circ\\text{C}$. With $ms = 50\\text{ J/K}$, the cooling equation is $T = T_s + (T_0 - T_s) e^{-Kt/(ms)}$. Substituting $T = 25^\\circ\\text{C}$, $T_s = 20^\\circ\\text{C}$, $T_0 = 40^\\circ\\text{C}$ gives $25 = 20 + 20 e^{-10t/50} \\implies \\frac{5}{20} = e^{-t/5} \\implies t = 5 \\ln 4\\text{ s}$."
+  }
+]

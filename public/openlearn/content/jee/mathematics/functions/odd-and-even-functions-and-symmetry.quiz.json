@@ -1,0 +1,158 @@
+[
+  {
+    "id": "oe-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following functions is an odd function on $\\mathbb{R}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$f(x) = x^2 \\sin x$"
+      },
+      {
+        "id": "B",
+        "text": "$f(x) = \\sin x - \\cos x$"
+      },
+      {
+        "id": "C",
+        "text": "$f(x) = \\frac{e^x + e^{-x}}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$f(x) = a^x + a^{-x} \\ (a > 0)$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For $f(x) = x^2 \\sin x$, $f(-x) = (-x)^2 \\sin(-x) = -x^2 \\sin x = -f(x)$, so it is odd. Option B is neither even nor odd, while options C and D are even."
+  },
+  {
+    "id": "oe-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement is ALWAYS true for a function $f$ whose domain is $\\mathbb{R}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "If $f(0) = 0$, then $f$ is an odd function."
+      },
+      {
+        "id": "B",
+        "text": "If $f$ is an even function, its inverse $f^{-1}$ is always defined on $\\mathbb{R}$."
+      },
+      {
+        "id": "C",
+        "text": "The only function that is both even and odd on $\\mathbb{R}$ is $f(x) = 0$."
+      },
+      {
+        "id": "D",
+        "text": "Every constant function $f(x) = c$ ($c \\neq 0$) is neither even nor odd."
+      }
+    ],
+    "answer": "C",
+    "solution": "If $f$ is both even and odd on $\\mathbb{R}$, then $f(-x) = f(x)$ and $f(-x) = -f(x)$, giving $2f(x) = 0 \\implies f(x) = 0$. Option A fails for $f(x) = x^2$, option B is false because even functions on $\\mathbb{R}$ are many-one, and option D is false because constant functions are even."
+  },
+  {
+    "id": "oe-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The function $f(x) = \\frac{x}{e^x - 1} + \\frac{x}{2} + 1$ ($x \\neq 0$) is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "An odd function"
+      },
+      {
+        "id": "B",
+        "text": "An even function"
+      },
+      {
+        "id": "C",
+        "text": "Neither even nor odd"
+      },
+      {
+        "id": "D",
+        "text": "Both even and odd"
+      }
+    ],
+    "answer": "B",
+    "solution": "Replacing $x$ with $-x$ gives $f(-x) = \\frac{-x}{e^{-x}-1} - \\frac{x}{2} + 1 = \\frac{x e^x}{e^x - 1} - \\frac{x}{2} + 1 = \\frac{x(e^x - 1 + 1)}{e^x - 1} - \\frac{x}{2} + 1 = x + \\frac{x}{e^x - 1} - \\frac{x}{2} + 1 = \\frac{x}{e^x - 1} + \\frac{x}{2} + 1 = f(x)$. Thus $f$ is even."
+  },
+  {
+    "id": "oe-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $f(x) = 2017^x + 2017^{-x}$ and $g(x) = x^2 - 1$, then $g(f(x))$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "An even function"
+      },
+      {
+        "id": "B",
+        "text": "An odd function"
+      },
+      {
+        "id": "C",
+        "text": "Neither even nor odd"
+      },
+      {
+        "id": "D",
+        "text": "A periodic function"
+      }
+    ],
+    "answer": "A",
+    "solution": "$g(f(x)) = (2017^x + 2017^{-x})^2 - 1 = 2017^{2x} + 2017^{-2x} + 1$, which satisfies $g(f(-x)) = g(f(x))$ and is therefore an even function."
+  },
+  {
+    "id": "oe-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $f: \\mathbb{R} \\to \\mathbb{R}$ defined by $f(x) = x^5 + \\sin^3 x + \\left[\\frac{5\\cos^2 x + 7}{p}\\right]$ (where $[\\cdot]$ denotes the greatest integer function) is an odd function, then $p$ lies in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[1, 2]$"
+      },
+      {
+        "id": "B",
+        "text": "$(12, \\infty)$"
+      },
+      {
+        "id": "C",
+        "text": "$(0, 12]$"
+      },
+      {
+        "id": "D",
+        "text": "$(-\\infty, \\infty)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $f(x)$ to be odd, $f(x) + f(-x) = 0 \\implies 2\\left[\\frac{5\\cos^2 x + 7}{p}\\right] = 0$, so $0 \\le \\frac{5\\cos^2 x + 7}{p} < 1$ for all $x \\in \\mathbb{R}$. Since the maximum value of $5\\cos^2 x + 7$ is $12$, we must have $p > 12$, i.e., $p \\in (12, \\infty)$."
+  },
+  {
+    "id": "oe-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $f(x) = ([a]^2 - 5[a] + 4)x^3 - (6\\{a\\}^2 - 5\\{a\\} + 1)x - (\\tan x)\\operatorname{sgn}(x)$ is an even function for all $x$ in its domain (where $[\\cdot]$ denotes the greatest integer function and $\\{\\cdot\\}$ denotes the fractional part function), then the sum of all possible values of $3a$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{35}{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$35$"
+      },
+      {
+        "id": "C",
+        "text": "$18$"
+      },
+      {
+        "id": "D",
+        "text": "$27$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $(\\tan x)\\operatorname{sgn}(x)$ is even, $f(x) - f(-x) = 0$ requires $[a]^2 - 5[a] + 4 = 0$ and $6\\{a\\}^2 - 5\\{a\\} + 1 = 0$. This gives $[a] \\in \\{1, 4\\}$ and $\\{a\\} \\in \\{\\frac{1}{2}, \\frac{1}{3}\\}$. The possible values of $a$ are $\\frac{3}{2}, \\frac{9}{2}, \\frac{4}{3}, \\frac{13}{3}$, whose sum is $\\frac{35}{3}$. Hence the sum of all possible values of $3a$ is $3 \\times \\frac{35}{3} = 35$."
+  }
+]

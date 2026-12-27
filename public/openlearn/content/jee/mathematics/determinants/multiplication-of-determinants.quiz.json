@@ -1,0 +1,158 @@
+[
+  {
+    "id": "mul-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $D_1$ is the determinant formed by replacing every element of a determinant $D$ of order $n$ by its corresponding cofactor, then $D_1$ equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$D^{n-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$D^n$"
+      },
+      {
+        "id": "C",
+        "text": "$D^{n+1}$"
+      },
+      {
+        "id": "D",
+        "text": "$nD$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Multiplying $D$ by its cofactor determinant $D_1$ row-by-row gives a diagonal determinant with $D$ on the main diagonal and $0$ elsewhere, so $D \\cdot D_1 = D^n$. Thus $D_1 = D^{n-1}$."
+  },
+  {
+    "id": "mul-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the determinant $\\begin{vmatrix} x & 3 & 3 \\\\ 3 & 3 & x \\\\ 2 & 3 & 3 \\end{vmatrix}$, if $C_{11} = C_{22}$ (where $C_{ij}$ is the cofactor of element $a_{ij}$), then $x$ equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2$"
+      },
+      {
+        "id": "B",
+        "text": "$-2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{5}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{9}{8}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "We have $C_{11} = (-1)^{1+1}\\begin{vmatrix} 3 & x \\\\ 3 & 3 \\end{vmatrix} = 9 - 3x$ and $C_{22} = (-1)^{2+2}\\begin{vmatrix} x & 3 \\\\ 2 & 3 \\end{vmatrix} = 3x - 6$. Setting $9 - 3x = 3x - 6$ gives $6x = 15$, so $x = \\frac{5}{2}$."
+  },
+  {
+    "id": "mul-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the value of $\\begin{vmatrix} 1 & 2 \\\\ -1 & 3 \\end{vmatrix} \\times \\begin{vmatrix} 3 & 0 \\\\ -1 & 4 \\end{vmatrix}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$12$"
+      },
+      {
+        "id": "B",
+        "text": "$48$"
+      },
+      {
+        "id": "C",
+        "text": "$60$"
+      },
+      {
+        "id": "D",
+        "text": "$-60$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Multiplying row-by-column gives $\\begin{vmatrix} 1(3) + 2(-1) & 1(0) + 2(4) \\\\ -1(3) + 3(-1) & -1(0) + 3(4) \\end{vmatrix} = \\begin{vmatrix} 1 & 8 \\\\ -6 & 12 \\end{vmatrix} = 12 - (-48) = 60$."
+  },
+  {
+    "id": "mul-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why does the determinant $\\begin{vmatrix} a_1 x_1 + b_1 y_1 & a_1 x_2 + b_1 y_2 & a_1 x_3 + b_1 y_3 \\\\ a_2 x_1 + b_2 y_1 & a_2 x_2 + b_2 y_2 & a_2 x_3 + b_2 y_3 \\\\ a_3 x_1 + b_3 y_1 & a_3 x_2 + b_3 y_2 & a_3 x_3 + b_3 y_3 \\end{vmatrix}$ equal $0$ for all values of $a_i, b_i, x_j, y_j$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "All its diagonal entries are zero"
+      },
+      {
+        "id": "B",
+        "text": "It factors into a product of two $3 \\times 3$ determinants, one of which has a row of zeros"
+      },
+      {
+        "id": "C",
+        "text": "Its first and third columns are always identical"
+      },
+      {
+        "id": "D",
+        "text": "It is a skew-symmetric determinant of odd order"
+      }
+    ],
+    "answer": "B",
+    "solution": "The determinant splits row-by-column into $\\begin{vmatrix} a_1 & b_1 & c_1 \\\\ a_2 & b_2 & c_2 \\\\ a_3 & b_3 & c_3 \\end{vmatrix} \\times \\begin{vmatrix} x_1 & x_2 & x_3 \\\\ y_1 & y_2 & y_3 \\\\ 0 & 0 & 0 \\end{vmatrix}$. Because the third row of the second determinant is all zeros, the product is $0$."
+  },
+  {
+    "id": "mul-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The product $\\begin{vmatrix} \\lambda^2 + a^2 & ab + \\lambda c & ca - \\lambda b \\\\ ab - \\lambda c & \\lambda^2 + b^2 & bc + \\lambda a \\\\ ac + \\lambda b & bc - \\lambda a & \\lambda^2 + c^2 \\end{vmatrix} \\times \\begin{vmatrix} \\lambda & c & -b \\\\ -c & \\lambda & a \\\\ b & -a & \\lambda \\end{vmatrix}$ equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\lambda^2(\\lambda^2 + a^2 + b^2 + c^2)^2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\lambda^3(\\lambda^2 + a^2 + b^2 + c^2)^3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\lambda(\\lambda^2 + a^2 + b^2 + c^2)^3$"
+      },
+      {
+        "id": "D",
+        "text": "$\\lambda^3(\\lambda^2 + a^2 + b^2 + c^2)^2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Every entry in the first determinant is the cofactor of the corresponding entry in the second determinant $D$. Hence the first determinant is $D_1 = D^{3-1} = D^2$, and the product is $D^3$. Expanding $D$ gives $D = \\lambda(\\lambda^2 + a^2 + b^2 + c^2)$, so $D^3 = \\lambda^3(\\lambda^2 + a^2 + b^2 + c^2)^3$."
+  },
+  {
+    "id": "mul-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $\\alpha$ and $\\beta$ be the roots of $ax^2 + bx + c = 0$ ($a \\neq 0$) and $S_n = \\alpha^n + \\beta^n$ for $n \\ge 1$. Then $\\begin{vmatrix} 3 & 1 + S_1 & 1 + S_2 \\\\ 1 + S_1 & 1 + S_2 & 1 + S_3 \\\\ 1 + S_2 & 1 + S_3 & 1 + S_4 \\end{vmatrix}$ equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{(b^2 - 4ac)(a + b + c)^2}{a^4}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{(b^2 - 4ac)(a - b + c)^2}{a^4}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{(b^2 + 4ac)(a + b + c)^2}{a^2}$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Splitting $3 = 1 + 1 + 1$ and $1 + S_k = 1 + \\alpha^k + \\beta^k$ factors the determinant into $\\begin{vmatrix} 1 & 1 & 1 \\\\ 1 & \\alpha & \\beta \\\\ 1 & \\alpha^2 & \\beta^2 \\end{vmatrix}^2 = (\\alpha - \\beta)^2(1 - (\\alpha + \\beta) + \\alpha\\beta)^2$. Substituting $\\alpha + \\beta = -\\frac{b}{a}$ and $\\alpha\\beta = \\frac{c}{a}$ yields $\\frac{b^2 - 4ac}{a^2} \\cdot \\frac{(a + b + c)^2}{a^2} = \\frac{(b^2 - 4ac)(a + b + c)^2}{a^4}$."
+  }
+]

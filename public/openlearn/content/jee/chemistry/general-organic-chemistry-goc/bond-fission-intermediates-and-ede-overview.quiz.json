@@ -1,0 +1,158 @@
+[
+  {
+    "id": "bfin-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is a temporary polarization effect that operates only under the influence of an attacking reagent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inductive effect ($I$-effect)"
+      },
+      {
+        "id": "B",
+        "text": "Hyperconjugation ($H$-effect)"
+      },
+      {
+        "id": "C",
+        "text": "Electromeric effect ($E$-effect)"
+      },
+      {
+        "id": "D",
+        "text": "Field effect ($F$-effect)"
+      }
+    ],
+    "answer": "C",
+    "solution": "Electronic displacement effects are divided into permanent effects ($I$, $R/M$, $H$, and $F$) and temporary effects ($E$ and $\\text{In}$). The electromeric effect ($E$-effect) is a temporary effect that operates only in the presence of a reagent and vanishes when the reagent is removed."
+  },
+  {
+    "id": "bfin-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which reaction conditions generally favor homolytic bond breaking over heterolytic bond breaking?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Aqueous solution at room temperature"
+      },
+      {
+        "id": "B",
+        "text": "Gas phase or non-polar solvent"
+      },
+      {
+        "id": "C",
+        "text": "Strongly polar protic solvent"
+      },
+      {
+        "id": "D",
+        "text": "Presence of excess water without light"
+      }
+    ],
+    "answer": "B",
+    "solution": "Homolytic bond breaking distributes bonding electrons equally to form electrically neutral free radicals and takes place in the gas phase or in a non-polar solvent, whereas heterolytic bond breaking takes place in a polar solvent."
+  },
+  {
+    "id": "bfin-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What are the magnetic moment ($\\mu = \\sqrt{n(n+2)}$) and spin multiplicity ($2|s|+1$) of a methyl free radical ($^\\bullet\\text{CH}_3$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\mu = 0$, spin multiplicity $= 1$"
+      },
+      {
+        "id": "B",
+        "text": "$\\mu = \\sqrt{3}$, spin multiplicity $= 1$"
+      },
+      {
+        "id": "C",
+        "text": "$\\mu = \\sqrt{3}$, spin multiplicity $= 2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\mu = \\sqrt{8}$, spin multiplicity $= 2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "A carbon free radical ($^\\bullet\\text{CH}_3$) has $n = 1$ unpaired electron. Thus, $\\mu = \\sqrt{1(1+2)} = \\sqrt{3}$ and spin multiplicity $= 2|s|+1 = 2(1/2)+1 = 2$."
+  },
+  {
+    "id": "bfin-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which intermediate has a complete octet ($8e^-$), $1$ lone pair, $sp^3$ hybridization, and a bond angle of $107^\\circ$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carbocation ($^+\\text{CH}_3$)"
+      },
+      {
+        "id": "B",
+        "text": "Carbanion ($^-\\text{CH}_3$)"
+      },
+      {
+        "id": "C",
+        "text": "Carbon free radical ($^\\bullet\\text{CH}_3$)"
+      },
+      {
+        "id": "D",
+        "text": "Both carbocation and carbon free radical"
+      }
+    ],
+    "answer": "B",
+    "solution": "The methyl carbanion ($^-\\text{CH}_3$) has a complete octet ($8e^-$), acts as a Lewis base, has $3$ bond pairs, $1$ lone pair, $0$ unpaired electrons, $sp^3$ hybridization, and a bond angle of $107^\\circ$."
+  },
+  {
+    "id": "bfin-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What happens when gaseous $\\text{HCl}$ is heated ($\\Delta$) and then subjected to prolonged heating?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It forms $\\text{H}^+$ and $\\text{Cl}^-$ immediately, then reverts to radicals"
+      },
+      {
+        "id": "B",
+        "text": "It undergoes no reaction under heating"
+      },
+      {
+        "id": "C",
+        "text": "It first forms $\\text{H}^\\bullet$ and $\\text{Cl}^\\bullet$ radicals, and on prolonged heating forms $\\text{H}^+$ and $\\text{Cl}^-$ ions"
+      },
+      {
+        "id": "D",
+        "text": "It forms $\\text{H}_2$ and $\\text{Cl}_2$ exclusively without forming ions"
+      }
+    ],
+    "answer": "C",
+    "solution": "In the gas phase, $\\text{H}-\\text{Cl}_{(\\text{g})} \\xrightarrow{\\Delta} \\text{H}^\\bullet_{(\\text{g})} + \\text{Cl}^\\bullet_{(\\text{g})}$ initially produces free radicals, and on prolonged heating ions ($\\text{H}^+$ and $\\text{Cl}^-$) are formed."
+  },
+  {
+    "id": "bfin-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly relates homolytic bond energy to free radical stability and compares the hybridization and bond angle of $^+\\text{CH}_3$ versus $^\\bullet\\text{CH}_3$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bond energy is directly proportional to free radical stability; $^+\\text{CH}_3$ is $sp^2$ ($120^\\circ$) and $^\\bullet\\text{CH}_3$ is $sp^3$ ($109.5^\\circ$)"
+      },
+      {
+        "id": "B",
+        "text": "Bond energy is inversely proportional to free radical stability; both $^+\\text{CH}_3$ and $^\\bullet\\text{CH}_3$ are $sp^2$ hybridized with bond angles $120^\\circ$ and $108^\\circ$, respectively"
+      },
+      {
+        "id": "C",
+        "text": "Bond energy is inversely proportional to free radical stability; $^+\\text{CH}_3$ is $sp^3$ ($107^\\circ$) and $^\\bullet\\text{CH}_3$ is $sp^2$ ($120^\\circ$)"
+      },
+      {
+        "id": "D",
+        "text": "Bond energy is independent of free radical stability; both are $sp^2$ with bond angle $120^\\circ$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Homolytic bond energy satisfies $\\text{Bond Energy} \\propto \\frac{1}{\\text{Stability of free radical obtained}}$. Both the methyl carbocation ($^+\\text{CH}_3$) and methyl free radical ($^\\bullet\\text{CH}_3$) are $sp^2$ hybridized, with bond angles of $120^\\circ$ and $108^\\circ$, respectively."
+  }
+]

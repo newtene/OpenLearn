@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pch-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the parametric equations of the shifted parabola $(y + 2)^2 = 12(x - 3)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x = 3 + 3t^2, \\; y = -2 + 6t$"
+      },
+      {
+        "id": "B",
+        "text": "$x = -3 + 3t^2, \\; y = 2 + 6t$"
+      },
+      {
+        "id": "C",
+        "text": "$x = 3 + 6t^2, \\; y = -2 + 12t$"
+      },
+      {
+        "id": "D",
+        "text": "$x = 3 + 6t, \\; y = -2 + 3t^2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Comparing $(y + 2)^2 = 12(x - 3)$ with $(y - \\beta)^2 = 4a(x - \\alpha)$ gives $\\alpha = 3$, $\\beta = -2$, and $4a = 12 \\implies a = 3$. Using $x = \\alpha + at^2$ and $y = \\beta + 2at$, we get $x = 3 + 3t^2$ and $y = -2 + 6t$."
+  },
+  {
+    "id": "pch-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "The parameter $t$ of the point $(8, -8)$ on the parabola $y^2 = 8x$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2$"
+      },
+      {
+        "id": "B",
+        "text": "$-2$"
+      },
+      {
+        "id": "C",
+        "text": "$-1$"
+      },
+      {
+        "id": "D",
+        "text": "$4$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $y^2 = 8x$, $4a = 8 \\implies a = 2$. Using $y = 2at$, we have $2(2)t = -8 \\implies 4t = -8 \\implies t = -2$. Checking $x = 2(-2)^2 = 8$ confirms $t = -2$."
+  },
+  {
+    "id": "pch-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If one end of a focal chord of the parabola $y^2 = 12x$ has parameter $t_1 = 3$, what are the coordinates of the other end?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\left(\\frac{1}{3}, -2\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\left(\\frac{1}{3}, 2\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$(27, -18)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\left(\\frac{1}{9}, -\\frac{2}{3}\\right)$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Here $4a = 12 \\implies a = 3$. For a focal chord, $t_1 t_2 = -1 \\implies t_2 = -\\frac{1}{3}$. The other endpoint is $(at_2^2, 2at_2) = \\left(3\\left(\\frac{1}{9}\\right), 6\\left(-\\frac{1}{3}\\right)\\right) = \\left(\\frac{1}{3}, -2\\right)$."
+  },
+  {
+    "id": "pch-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A chord of the parabola $y^2 = 16x$ subtends a right angle at the vertex. This chord always passes through the fixed point:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(4, 0)$"
+      },
+      {
+        "id": "B",
+        "text": "$(8, 0)$"
+      },
+      {
+        "id": "C",
+        "text": "$(16, 0)$"
+      },
+      {
+        "id": "D",
+        "text": "$(-16, 0)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For $y^2 = 16x$, $4a = 16 \\implies a = 4$. A chord subtending $90^\\circ$ at the vertex satisfies $t_1 t_2 = -4$ and always passes through $(4a, 0) = (16, 0)$."
+  },
+  {
+    "id": "pch-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Find the length of a focal chord of the parabola $y^2 = 16x$ that makes an angle of $30^\\circ$ with the positive $x$-axis.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$16$"
+      },
+      {
+        "id": "B",
+        "text": "$32$"
+      },
+      {
+        "id": "C",
+        "text": "$48$"
+      },
+      {
+        "id": "D",
+        "text": "$64$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Here $4a = 16 \\implies a = 4$ and $\\alpha = 30^\\circ$. The length of a focal chord making angle $\\alpha$ with the $x$-axis is $\\ell_f = 4a\\csc^2\\alpha = 4(4)\\csc^2 30^\\circ = 16(2)^2 = 64$."
+  },
+  {
+    "id": "pch-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The line $3(x - k) + cy = 0$ cuts the parabola $y^2 = 12x$ at $P(3t_1^2, 6t_1)$ and $Q(3t_2^2, 6t_2)$. If $k \\in [3, 4]$ and $c \\in \\mathbb{R}$, then $t_1 t_2$ belongs to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[-3, -1]$"
+      },
+      {
+        "id": "B",
+        "text": "$[-9, -3]$"
+      },
+      {
+        "id": "C",
+        "text": "$[3, 5]$"
+      },
+      {
+        "id": "D",
+        "text": "$[-2, -1]$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The line $3(x - k) + cy = 0$ always passes through $(k, 0)$ for all $c \\in \\mathbb{R}$. Since $y^2 = 12x$ has $a = 3$, the chord $PQ$ has equation $2x - y(t_1 + t_2) + 6t_1 t_2 = 0$. Passing through $(k, 0)$ gives $2k + 6t_1 t_2 = 0 \\implies t_1 t_2 = -\\frac{k}{3}$. For $k \\in [3, 4]$, $t_1 t_2 \\in [-3, -1]$."
+  }
+]

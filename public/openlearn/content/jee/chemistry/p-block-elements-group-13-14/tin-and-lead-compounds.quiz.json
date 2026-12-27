@@ -1,0 +1,158 @@
+[
+  {
+    "id": "snpb-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following compounds is known as Pink's salt and is used in calico printing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{SnCl}_4.5\\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "B",
+        "text": "$(\\text{NH}_4)_2\\text{SnCl}_6$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{SnS}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{H}_2\\text{Sn}_5\\text{O}_{11}.4\\text{H}_2\\text{O}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "$(\\text{NH}_4)_2\\text{SnCl}_6$ is a colourless crystalline compound known as Pink's salt, used in calico printing. $\\text{SnCl}_4.5\\text{H}_2\\text{O}$ is butter of tin, $\\text{SnS}_2$ is mosaic gold, and $\\text{H}_2\\text{Sn}_5\\text{O}_{11}.4\\text{H}_2\\text{O}$ is metastannic acid."
+  },
+  {
+    "id": "snpb-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why does $\\text{PbCl}_4$ exist at room temperature whereas $\\text{PbI}_4$ does not?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Pb}^{4+}$ is a strong reducing agent and reduces $\\text{I}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Cl}^-$ is a stronger reducing agent than $\\text{I}^-$"
+      },
+      {
+        "id": "C",
+        "text": "Due to the inert pair effect, $\\text{Pb}^{4+}$ is a strong oxidant that oxidises $\\text{I}^-$ to $\\text{I}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{PbI}_4$ is strictly ionic and insoluble in all solvents"
+      }
+    ],
+    "answer": "C",
+    "solution": "Due to the inert pair effect, $\\text{Pb}(+2)$ is more stable than $\\text{Pb}(+4)$, making $\\text{Pb}(+4)$ a strong oxidant. Since iodide ($\\text{I}^-$) is a much stronger reducing agent than chloride ($\\text{Cl}^-$), $\\text{Pb}^{4+}$ oxidises $\\text{I}^-$ and reduces to $\\text{Pb}^{2+}$, so $\\text{PbI}_4$ does not exist."
+  },
+  {
+    "id": "snpb-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What are the products when metallic tin ($ext{Sn}$) reacts with cold dilute $\\text{HNO}_3$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{H}_2\\text{Sn}_5\\text{O}_{11}.4\\text{H}_2\\text{O} + \\text{NO}_2 + \\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Sn(NO}_3)_2 + \\text{NH}_4\\text{NO}_3 + \\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Sn(NO}_3)_4 + \\text{NO} + \\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{SnO}_2 + \\text{N}_2\\text{O} + \\text{H}_2\\text{O}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "With cold dilute $\\text{HNO}_3$, tin forms stannous nitrate and ammonium nitrate: $$4\\text{Sn} + 10\\text{HNO}_3 \\to 4\\text{Sn(NO}_3)_2 + \\text{NH}_4\\text{NO}_3 + 3\\text{H}_2\\text{O}$$. Hot concentrated $\\text{HNO}_3$ gives metastannic acid ($\\text{H}_2\\text{Sn}_5\\text{O}_{11}.4\\text{H}_2\\text{O}$) and $\\text{NO}_2$."
+  },
+  {
+    "id": "snpb-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement correctly explains why anhydrous $\\text{SnCl}_2$ cannot be obtained by heating $\\text{SnCl}_2.2\\text{H}_2\\text{O}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It sublimes directly into $\\text{SnCl}_4$ and $\\text{Sn}$"
+      },
+      {
+        "id": "B",
+        "text": "It undergoes hydrolysis to $\\text{Sn(OH)Cl}$ (and $\\text{SnO}$) with evolution of $\\text{HCl}$ gas"
+      },
+      {
+        "id": "C",
+        "text": "It melts at $1500^\\circ\\text{C}$ and reacts with oxygen to form $\\text{SnO}_2$"
+      },
+      {
+        "id": "D",
+        "text": "It forms the stable complex $\\text{H}_2\\text{SnCl}_4$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Heating $\\text{SnCl}_2.2\\text{H}_2\\text{O}$ causes hydrolysis: $$\\text{SnCl}_2.2\\text{H}_2\\text{O} \\xrightarrow{\\Delta} \\text{Sn(OH)Cl} + \\text{HCl}\\uparrow + \\text{H}_2\\text{O}\\uparrow \\to \\text{SnO} + \\text{HCl}\\uparrow$$. Thus, anhydrous $\\text{SnCl}_2$ cannot be obtained by heating the hydrate."
+  },
+  {
+    "id": "snpb-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When $\\text{SnO}$ is treated with hot concentrated $\\text{KOH}$, which reaction occurs?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{SnO} + 2\\text{KOH} \\to \\text{K}_2\\text{SnO}_2 + \\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\text{SnO} + 2\\text{KOH} \\to \\text{K}_2\\text{SnO}_3 + \\text{Sn} + \\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{SnO} + 2\\text{KOH} + \\text{H}_2\\text{O} \\to \\text{K}_2\\text{SnO}_3 + 2\\text{H}_2\\uparrow$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{SnO}$ is insoluble in hot concentrated $\\text{KOH}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "While cold $\\text{KOH}$ gives potassium stannite ($\\text{K}_2\\text{SnO}_2$), hot concentrated alkali causes $\\text{SnO}$ to disproportionate into potassium stannate(IV) and metallic tin: $$2\\text{SnO} + 2\\text{KOH} \\to \\text{K}_2\\text{SnO}_3 + \\text{Sn} + \\text{H}_2\\text{O}$$."
+  },
+  {
+    "id": "snpb-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Treating $1\\text{ mol}$ of $\\text{Pb}_3\\text{O}_4$ with cold concentrated $\\text{HNO}_3$ produces:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3\\text{ mol}$ of $\\text{Pb(NO}_3)_2$ and $0.5\\text{ mol}$ of $\\text{O}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$1\\text{ mol}$ of $\\text{Pb(NO}_3)_2$ and $2\\text{ mol}$ of $\\text{PbO}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\text{ mol}$ of $\\text{Pb(NO}_3)_2$ and $1\\text{ mol}$ of $\\text{PbO}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$3\\text{ mol}$ of $\\text{PbO}_2$ and $4\\text{ mol}$ of $\\text{NO}_2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "$\\text{Pb}_3\\text{O}_4$ is a mixed oxide with formula $2\\text{PbO}.\\text{PbO}_2$. Since $\\text{PbO}_2$ does not react with $\\text{HNO}_3$, only the $2\\text{PbO}$ part dissolves: $$\\text{Pb}_3\\text{O}_4 + 4\\text{HNO}_3 \\to 2\\text{Pb(NO}_3)_2 + \\text{PbO}_2\\downarrow + 2\\text{H}_2\\text{O}$$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cnd-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A solid conductor carrying a net positive charge $+Q$ is in electrostatic equilibrium. Where does the excess charge reside, and what is the electric field inside the conducting material?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Uniformly throughout the volume; $E = \\frac{KQ}{R^2}$"
+      },
+      {
+        "id": "B",
+        "text": "Entirely on the outer surface; $E = 0$"
+      },
+      {
+        "id": "C",
+        "text": "At the geometric centre; $E = 0$"
+      },
+      {
+        "id": "D",
+        "text": "On the outer surface; $E = \\frac{\\sigma}{\\varepsilon_0}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In electrostatic equilibrium, the electric field inside a conductor is $E = 0$. Applying Gauss's law to any closed surface inside the conducting material gives $q_{\\text{in}} = 0$, so all excess charge resides on the outer surface."
+  },
+  {
+    "id": "cnd-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the magnitude of the electric field just outside the surface of a conductor in electrostatic equilibrium with local surface charge density $\\sigma$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\sigma}{2\\varepsilon_0}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\sigma}{\\varepsilon_0}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2\\sigma}{\\varepsilon_0}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\sigma^2}{2\\varepsilon_0}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using a small Gaussian pillbox of area $ds$ straddling the surface, the flux is $E\\,ds$ through the outer face and $0$ through the inner face and curved wall. Gauss's law gives $E\\,ds = \\frac{\\sigma\\,ds}{\\varepsilon_0}$, so $E = \\frac{\\sigma}{\\varepsilon_0}$."
+  },
+  {
+    "id": "cnd-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A conducting sphere of radius $R$ carries charge $Q$ and is connected by a long conducting wire to a distant uncharged conducting sphere of radius $2R$. What is the ratio of their final surface charge densities $\\frac{\\sigma_1}{\\sigma_2}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1 : 2$"
+      },
+      {
+        "id": "B",
+        "text": "$2 : 1$"
+      },
+      {
+        "id": "C",
+        "text": "$4 : 1$"
+      },
+      {
+        "id": "D",
+        "text": "$1 : 4$"
+      }
+    ],
+    "answer": "B",
+    "solution": "After connecting, both spheres reach the same potential: $\\frac{Kq_1}{R_1} = \\frac{Kq_2}{R_2} \\implies \\frac{q_1}{q_2} = \\frac{R_1}{R_2}$. Since $\\sigma = \\frac{q}{4\\pi R^2}$, the ratio of surface charge densities is $\\frac{\\sigma_1}{\\sigma_2} = \\frac{R_2}{R_1} = \\frac{2R}{R} = 2 : 1$."
+  },
+  {
+    "id": "cnd-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An isolated conducting sheet of area $A$ carrying total charge $Q$ is placed in a uniform electric field $E$ directed perpendicularly to the sheet (pointing right). What is the charge on the left surface of the sheet?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{Q}{2} + EA\\varepsilon_0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{Q}{2} - EA\\varepsilon_0$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{Q}{2} - 2EA\\varepsilon_0$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{Q}{2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Let $x$ be the charge on the left face and $Q - x$ on the right face. Setting the net electric field inside the sheet to zero gives $\\frac{x}{2A\\varepsilon_0} + E = \\frac{Q - x}{2A\\varepsilon_0}$, which simplifies to $x = \\frac{Q}{2} - EA\\varepsilon_0$."
+  },
+  {
+    "id": "cnd-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two concentric conducting hollow spherical shells of radii $R$ and $2R$ carry charges $-Q$ and $3Q$, respectively. If the inner shell is grounded, how much charge flows from the inner shell into the Earth?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{Q}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$Q$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3Q}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$2Q$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Let $x$ be the final charge on the grounded inner shell. Setting its potential to zero gives $\\frac{Kx}{R} + \\frac{K(3Q)}{2R} = 0 \\implies x = -\\frac{3Q}{2}$. The change in charge on the inner shell is $-\\frac{3Q}{2} - (-Q) = -\\frac{Q}{2}$, so $\\frac{Q}{2}$ flows into the Earth."
+  },
+  {
+    "id": "cnd-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An isolated conducting sphere of radius $R$ carrying charge $Q$ is connected to an identical uncharged sphere (kept at a large distance) by a high-resistance wire. What is the total heat lost after a long time?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{Q^2}{8\\pi\\varepsilon_0 R}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{Q^2}{16\\pi\\varepsilon_0 R}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{Q^2}{32\\pi\\varepsilon_0 R}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{Q^2}{4\\pi\\varepsilon_0 R}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At equilibrium, each sphere carries $\\frac{Q}{2}$. The initial energy is $U_i = \\frac{Q^2}{8\\pi\\varepsilon_0 R}$ and the final energy is $U_f = 2 \\times \\frac{(Q/2)^2}{8\\pi\\varepsilon_0 R} = \\frac{Q^2}{16\\pi\\varepsilon_0 R}$. Thus, the heat loss is $\\Delta H = U_i - U_f = \\frac{Q^2}{16\\pi\\varepsilon_0 R}$."
+  }
+]

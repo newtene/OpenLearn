@@ -1,0 +1,158 @@
+[
+  {
+    "id": "bpd-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following correctly orders the bond angles of $\\text{CH}_4$, $\\text{NH}_3$, and $\\text{H}_2\\text{O}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CH}_4 > \\text{NH}_3 > \\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{H}_2\\text{O} > \\text{NH}_3 > \\text{CH}_4$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{NH}_3 > \\text{CH}_4 > \\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{CH}_4 = \\text{NH}_3 = \\text{H}_2\\text{O}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "All three molecules have $sp^3$ hybridisation, so the bond angle is inversely proportional to the number of lone pairs: $\\text{CH}_4$ ($0$ lone pairs, $109^\\circ 28'$) $> \\text{NH}_3$ ($1$ lone pair, $107^\\circ$) $> \\text{H}_2\\text{O}$ ($2$ lone pairs, $104.5^\\circ$)."
+  },
+  {
+    "id": "bpd-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the correct decreasing order of bond dissociation energy among the halogens $\\text{F}_2$, $\\text{Cl}_2$, $\\text{Br}_2$, and $\\text{I}_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{F}_2 > \\text{Cl}_2 > \\text{Br}_2 > \\text{I}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Cl}_2 > \\text{Br}_2 > \\text{F}_2 > \\text{I}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Cl}_2 > \\text{F}_2 > \\text{Br}_2 > \\text{I}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{I}_2 > \\text{Br}_2 > \\text{Cl}_2 > \\text{F}_2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Because of the small size and high electron density of $\\text{F}$ atoms, repulsion between lone pairs on the two $\\text{F}$ atoms weakens the $\\text{F}-\\text{F}$ bond, giving the order $\\text{Cl}_2 > \\text{Br}_2 > \\text{F}_2 > \\text{I}_2$."
+  },
+  {
+    "id": "bpd-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "According to the Schomaker–Stevenson formula, what is the bond length $d_{A-B}$ when the electronegativity difference $(x_A - x_B)$ is non-zero?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$r_A + r_B + 0.09(x_A - x_B)$"
+      },
+      {
+        "id": "B",
+        "text": "$r_A + r_B - 0.09(x_A - x_B)$"
+      },
+      {
+        "id": "C",
+        "text": "$2r_A - 0.09(x_A + x_B)$"
+      },
+      {
+        "id": "D",
+        "text": "$r_A - r_B - 0.09(x_A - x_B)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "When $\\Delta \\text{EN} \\neq 0$, the Schomaker–Stevenson formula corrects the sum of covalent radii for polar attraction as $d_{A-B} = r_A + r_B - 0.09(x_A - x_B)$."
+  },
+  {
+    "id": "bpd-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In $\\text{PCl}_3\\text{F}_2$, which positions do the two fluorine atoms occupy according to Bent's rule?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both $\\text{F}$ atoms occupy equatorial positions"
+      },
+      {
+        "id": "B",
+        "text": "One $\\text{F}$ atom is axial and one is equatorial"
+      },
+      {
+        "id": "C",
+        "text": "Both $\\text{F}$ atoms occupy axial positions"
+      },
+      {
+        "id": "D",
+        "text": "All five bonds are equivalent in $s$-character"
+      }
+    ],
+    "answer": "C",
+    "solution": "In a trigonal bipyramidal $sp^3d$ structure, the axial positions have a smaller percentage of $s$-character than the equatorial positions. By Bent's rule, the more electronegative $\\text{F}$ atoms prefer the axial positions."
+  },
+  {
+    "id": "bpd-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which set of conditions defines Drago's generalisation, leading to almost pure orbital overlap and a bond angle near $90^\\circ$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Period 2 central atom, $0$ lone pairs, surrounding atom $\\text{EN} > 3.0$"
+      },
+      {
+        "id": "B",
+        "text": "Period 3 or lower central atom, $\\ge 1$ lone pair, surrounding atom $\\text{EN} \\le 2.5$"
+      },
+      {
+        "id": "C",
+        "text": "Period 3 or lower central atom, $0$ lone pairs, surrounding atom $\\text{EN} \\le 2.5$"
+      },
+      {
+        "id": "D",
+        "text": "Period 2 central atom, $\\ge 1$ lone pair, surrounding atom $\\text{EN} \\le 2.5$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Drago's generalisation applies when the central atom belongs to the 3rd or lower period, has at least one lone pair, and the surrounding atom has electronegativity $\\le 2.5$, resulting in negligible hybridisation and bond angles close to $90^\\circ$."
+  },
+  {
+    "id": "bpd-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly explains the existence or non-existence of the given compounds?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{SH}_6$ exists because hydrogen is small enough to avoid steric crowding"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{SCl}_6$ exists whereas $\\text{TeCl}_6$ does not due to $d$-orbital contraction"
+      },
+      {
+        "id": "C",
+        "text": "Solid $\\text{PI}_5$ exists as the ion pair $[\\text{PI}_4]^+[\\text{I}]^-$ to avoid steric crowding"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{OF}_6$ exists because oxygen uses $2d$ orbitals"
+      }
+    ],
+    "answer": "C",
+    "solution": "Vapour-phase $\\text{PI}_5$ and $\\text{SCl}_6$ do not exist due to steric crowding, whereas solid $\\text{PI}_5$ avoids crowding by forming $[\\text{PI}_4]^+[\\text{I}]^-$. $\\text{SH}_6$ does not exist because $\\text{H}$ cannot contract $d$ orbitals, and $\\text{OF}_6$ does not exist because $\\text{O}$ lacks $2d$ orbitals."
+  }
+]

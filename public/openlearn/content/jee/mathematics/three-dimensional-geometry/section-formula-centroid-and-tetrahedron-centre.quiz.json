@@ -1,0 +1,158 @@
+[
+  {
+    "id": "sec-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In what ratio does the $xy$-plane divide the line segment joining the points $(2, 4, 5)$ and $(-4, 3, -2)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3 : 5$ internally"
+      },
+      {
+        "id": "B",
+        "text": "$5 : 2$ internally"
+      },
+      {
+        "id": "C",
+        "text": "$5 : 2$ externally"
+      },
+      {
+        "id": "D",
+        "text": "$3 : 4$ internally"
+      }
+    ],
+    "answer": "B",
+    "solution": "Let the $xy$-plane ($z = 0$) divide the join of $(2, 4, 5)$ and $(-4, 3, -2)$ in the ratio $k : 1$. Setting the $z$-coordinate of the dividing point to zero gives $$\\frac{-2k + 5}{k + 1} = 0 \\implies k = \\frac{5}{2}.$$ Since $k > 0$, the division is internal in the ratio $5 : 2$."
+  },
+  {
+    "id": "sec-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If the points $(-1, 3, 2)$, $(-4, 2, -2)$, and $(5, 5, \\lambda)$ are collinear, what is the value of $\\lambda$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-10$"
+      },
+      {
+        "id": "B",
+        "text": "$5$"
+      },
+      {
+        "id": "C",
+        "text": "$-5$"
+      },
+      {
+        "id": "D",
+        "text": "$10$"
+      }
+    ],
+    "answer": "D",
+    "solution": "For collinearity, the ratios of corresponding coordinate differences are equal: $$\\frac{-4 - (-1)}{5 - (-4)} = \\frac{2 - 3}{5 - 2} = \\frac{-2 - 2}{\\lambda - (-2)} \\implies -\\frac{1}{3} = \\frac{-4}{\\lambda + 2}.$$ Cross-multiplying yields $\\lambda + 2 = 12$, so $\\lambda = 10$."
+  },
+  {
+    "id": "sec-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In what ratio does the plane $x - 2y + 3z = 17$ divide the line joining $(-2, 4, 7)$ and $(3, -5, 8)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3 : 10$ internally"
+      },
+      {
+        "id": "B",
+        "text": "$10 : 3$ internally"
+      },
+      {
+        "id": "C",
+        "text": "$3 : 10$ externally"
+      },
+      {
+        "id": "D",
+        "text": "$3 : 7$ internally"
+      }
+    ],
+    "answer": "A",
+    "solution": "Let the ratio be $k : 1$. The dividing point is $\\left(\\frac{3k - 2}{k + 1}, \\frac{-5k + 4}{k + 1}, \\frac{8k + 7}{k + 1}\\right)$. Substituting into $x - 2y + 3z - 17 = 0$ gives $$(3k - 2) - 2(-5k + 4) + 3(8k + 7) = 17(k + 1) \\implies 37k + 11 = 17k + 17 \\implies 20k = 6 \\implies k = \\frac{3}{10}.$$ Since $k > 0$, the ratio is $3 : 10$ internally."
+  },
+  {
+    "id": "sec-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If the centre of a tetrahedron $OABC$, where $A(a, 2, 3)$, $B(1, b, 2)$, and $C(2, 1, c)$ are its vertices along with the origin $O$, is $(1, 2, -1)$, then the distance of $P(a, b, c)$ from the origin is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sqrt{14}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sqrt{107}$"
+      },
+      {
+        "id": "C",
+        "text": "$107$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sqrt{93}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using the tetrahedron centre formula $\\left(\\frac{1}{4}\\sum x, \\frac{1}{4}\\sum y, \\frac{1}{4}\\sum z\\right) = (1, 2, -1)$ with $O(0, 0, 0)$: $$\\frac{a + 1 + 2 + 0}{4} = 1 \\implies a = 1, \\quad \\frac{2 + b + 1 + 0}{4} = 2 \\implies b = 5, \\quad \\frac{3 + 2 + c + 0}{4} = -1 \\implies c = -9.$$ Therefore, $OP = \\sqrt{1^2 + 5^2 + (-9)^2} = \\sqrt{1 + 25 + 81} = \\sqrt{107}$."
+  },
+  {
+    "id": "sec-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A plane meets the coordinate axes in $A, B, C$ such that the centroid of $\\triangle ABC$ is the point $(p, q, r)$ (where $p, q, r \\neq 0$). What is the equation of the plane?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{x}{p} + \\frac{y}{q} + \\frac{z}{r} = 1$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{x}{p} + \\frac{y}{q} + \\frac{z}{r} = 3$"
+      },
+      {
+        "id": "C",
+        "text": "$px + qy + rz = 3$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{x}{3p} + \\frac{y}{3q} + \\frac{z}{3r} = 3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Let the plane be $\\frac{x}{a} + \\frac{y}{b} + \\frac{z}{c} = 1$, so $A(a, 0, 0)$, $B(0, b, 0)$, and $C(0, 0, c)$. The centroid of $\\triangle ABC$ is $\\left(\\frac{a}{3}, \\frac{b}{3}, \\frac{c}{3}\\right) = (p, q, r)$, giving $a = 3p$, $b = 3q$, $c = 3r$. Substituting into the intercept form yields $$\\frac{x}{3p} + \\frac{y}{3q} + \\frac{z}{3r} = 1 \\implies \\frac{x}{p} + \\frac{y}{q} + \\frac{z}{r} = 3.$$"
+  },
+  {
+    "id": "sec-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A variable plane cuts the coordinate axes in $A, B$, and $C$ and is at a constant distance $p$ from the origin $O$. What is the locus of the centre of the tetrahedron $OABC$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x^{-2} + y^{-2} + z^{-2} = 9p^{-2}$"
+      },
+      {
+        "id": "B",
+        "text": "$x^{-2} + y^{-2} + z^{-2} = 4p^{-2}$"
+      },
+      {
+        "id": "C",
+        "text": "$x^{-2} + y^{-2} + z^{-2} = 16p^{-2}$"
+      },
+      {
+        "id": "D",
+        "text": "$x^2 + y^2 + z^2 = 16p^2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Let $A(a,0,0), B(0,b,0), C(0,0,c)$. The plane $\\frac{x}{a} + \\frac{y}{b} + \\frac{z}{c} = 1$ has distance $p$ from $O$, so $\\frac{1}{a^2} + \\frac{1}{b^2} + \\frac{1}{c^2} = \\frac{1}{p^2}$. If $G(\\alpha, \\beta, \\gamma)$ is the centre of tetrahedron $OABC$, then $\\alpha = \\frac{a}{4}, \\beta = \\frac{b}{4}, \\gamma = \\frac{c}{4}$, so $a = 4\\alpha, b = 4\\beta, c = 4\\gamma$. Substituting gives $$\\frac{1}{16\\alpha^2} + \\frac{1}{16\\beta^2} + \\frac{1}{16\\gamma^2} = \\frac{1}{p^2} \\implies x^{-2} + y^{-2} + z^{-2} = 16p^{-2}.$$"
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "lcs-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A converging lens of focal length $+20\\text{ cm}$ and a diverging lens of focal length $-20\\text{ cm}$ are placed in contact. How does the combination behave?",
+    "options": [
+      {
+        "id": "A",
+        "text": "As a plane glass plate with $f = \\infty$ and $P = 0$"
+      },
+      {
+        "id": "B",
+        "text": "As a converging lens of focal length $+10\\text{ cm}$"
+      },
+      {
+        "id": "C",
+        "text": "As a diverging lens of focal length $-10\\text{ cm}$"
+      },
+      {
+        "id": "D",
+        "text": "As a converging lens of focal length $+40\\text{ cm}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $\\frac{1}{f} = \\frac{1}{f_1} + \\frac{1}{f_2} = \\frac{1}{20} + \\frac{1}{-20} = 0$, we get $f = \\infty$ and power $P = 0$. Therefore, the combination behaves as a plane glass plate."
+  },
+  {
+    "id": "lcs-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "An equi-convex lens of focal length $15\\text{ cm}$ is cut into two equal halves by a vertical plane perpendicular to its principal axis. What is the focal length of each half?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$7.5\\text{ cm}$"
+      },
+      {
+        "id": "B",
+        "text": "$15\\text{ cm}$"
+      },
+      {
+        "id": "C",
+        "text": "$30\\text{ cm}$"
+      },
+      {
+        "id": "D",
+        "text": "$45\\text{ cm}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Cutting an equi-convex lens perpendicular to the principal axis produces two plano-convex halves, each with focal length $f' = 2f = 2 \\times 15\\text{ cm} = 30\\text{ cm}$."
+  },
+  {
+    "id": "lcs-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two converging lenses of focal lengths $15\\text{ cm}$ and $25\\text{ cm}$ are placed coaxially at a distance $d$ apart. If a parallel beam of light incident on the first lens emerges as a parallel beam from the second lens, what is $d$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10\\text{ cm}$"
+      },
+      {
+        "id": "B",
+        "text": "$20\\text{ cm}$"
+      },
+      {
+        "id": "C",
+        "text": "$40\\text{ cm}$"
+      },
+      {
+        "id": "D",
+        "text": "$37.5\\text{ cm}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For parallel incident rays to emerge parallel from the second lens, the second focus of the first lens must coincide with the first focus of the second lens. Thus, $d = f_1 + f_2 = 15 + 25 = 40\\text{ cm}$."
+  },
+  {
+    "id": "lcs-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a displacement method experiment, the object and screen are $D = 100\\text{ cm}$ apart, and the two positions of the converging lens that form sharp images on the screen are separated by $d = 20\\text{ cm}$. What is the focal length of the lens?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$20\\text{ cm}$"
+      },
+      {
+        "id": "B",
+        "text": "$24\\text{ cm}$"
+      },
+      {
+        "id": "C",
+        "text": "$25\\text{ cm}$"
+      },
+      {
+        "id": "D",
+        "text": "$48\\text{ cm}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using the displacement method formula $f = \\frac{D^2 - d^2}{4D} = \\frac{100^2 - 20^2}{4 \\times 100} = \\frac{10000 - 400}{400} = \\frac{9600}{400} = 24\\text{ cm}$."
+  },
+  {
+    "id": "lcs-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A plano-convex lens of refractive index $\\mu = 1.5$ and radius of curvature $R = 30\\text{ cm}$ has its convex surface silvered. What is the magnitude of the effective focal length $F$ of the combination?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10\\text{ cm}$"
+      },
+      {
+        "id": "B",
+        "text": "$15\\text{ cm}$"
+      },
+      {
+        "id": "C",
+        "text": "$20\\text{ cm}$"
+      },
+      {
+        "id": "D",
+        "text": "$30\\text{ cm}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "When the convex surface of a plano-convex lens is silvered, $\\frac{1}{F} = \\frac{2}{f} + \\frac{1}{f_m} = \\frac{2(\\mu - 1)}{R} + \\frac{2}{R} = \\frac{2\\mu}{R}$, which gives $F = \\frac{R}{2\\mu} = \\frac{30}{2 \\times 1.5} = 10\\text{ cm}$."
+  },
+  {
+    "id": "lcs-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An equi-convex lens of focal length $f = 20\\text{ cm}$ is cut into two equal halves along its principal axis, and the two halves are then placed coaxially in contact. What is the equivalent focal length of the recombined system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5\\text{ cm}$"
+      },
+      {
+        "id": "B",
+        "text": "$10\\text{ cm}$"
+      },
+      {
+        "id": "C",
+        "text": "$20\\text{ cm}$"
+      },
+      {
+        "id": "D",
+        "text": "$40\\text{ cm}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Cutting along the principal axis leaves the focal length of each half unchanged ($f' = f = 20\\text{ cm}$). When placed in contact, $\\frac{1}{F} = \\frac{1}{f} + \\frac{1}{f} = \\frac{2}{f}$, so $F = \\frac{f}{2} = \\frac{20}{2} = 10\\text{ cm}$."
+  }
+]

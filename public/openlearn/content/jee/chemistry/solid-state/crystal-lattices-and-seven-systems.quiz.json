@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cls-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a unit cell, the axial angles $\\alpha$, $\\beta$, and $\\gamma$ are defined as the angles between which pairs of edges, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$ab$, $bc$, and $ca$"
+      },
+      {
+        "id": "B",
+        "text": "$bc$, $ca$, and $ab$"
+      },
+      {
+        "id": "C",
+        "text": "$ca$, $ab$, and $bc$"
+      },
+      {
+        "id": "D",
+        "text": "$ac$, $bc$, and $ab$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By convention, $\\alpha$ is the angle between edges $b$ and $c$, $\\beta$ is between $c$ and $a$, and $\\gamma$ is between $a$ and $b$."
+  },
+  {
+    "id": "cls-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "End-centred (E) Bravais lattices are possible in which of the following pairs of crystal systems?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cubic and Tetragonal"
+      },
+      {
+        "id": "B",
+        "text": "Orthorhombic and Monoclinic"
+      },
+      {
+        "id": "C",
+        "text": "Hexagonal and Trigonal"
+      },
+      {
+        "id": "D",
+        "text": "Tetragonal and Triclinic"
+      }
+    ],
+    "answer": "B",
+    "solution": "Out of the 7 crystal systems, end-centred unit cells (particles at corners and any two opposite face centres) occur only in Orthorhombic and Monoclinic systems."
+  },
+  {
+    "id": "cls-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which crystal system is characterised by $a = b = c$ and $\\alpha = \\beta = \\gamma \\neq 90^{\\circ}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Monoclinic"
+      },
+      {
+        "id": "B",
+        "text": "Triclinic"
+      },
+      {
+        "id": "C",
+        "text": "Rhombohedral (Trigonal)"
+      },
+      {
+        "id": "D",
+        "text": "Tetragonal"
+      }
+    ],
+    "answer": "C",
+    "solution": "Rhombohedral (or Trigonal) crystals have all three edge lengths equal ($a = b = c$) and all three axial angles equal to each other, but not equal to $90^{\\circ}$ ($\\alpha = \\beta = \\gamma \\neq 90^{\\circ}$)."
+  },
+  {
+    "id": "cls-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the packing fraction of a body-centred cubic (BCC) unit cell?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\pi}{6} \\approx 0.52$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\sqrt{3}\\pi}{8} \\approx 0.68$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\pi}{3\\sqrt{2}} \\approx 0.74$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\pi}{4} \\approx 0.785$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In a BCC unit cell, $Z = 2$ and $r = \\frac{\\sqrt{3}a}{4}$. Thus, $\\text{P.F.} = \\frac{2 \\times \\frac{4}{3}\\pi \\left(\\frac{\\sqrt{3}a}{4}\\right)^3}{a^3} = \\frac{\\sqrt{3}\\pi}{8} \\approx 0.68$."
+  },
+  {
+    "id": "cls-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a body-centred cubic (BCC) lattice of edge length $a$, what are the distances and numbers of the 1st and 2nd nearest neighbours around any atom?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1st: $6$ at $a$; 2nd: $12$ at $\\sqrt{2}a$"
+      },
+      {
+        "id": "B",
+        "text": "1st: $8$ at $\\frac{\\sqrt{3}a}{2}$; 2nd: $6$ at $a$"
+      },
+      {
+        "id": "C",
+        "text": "1st: $12$ at $\\frac{a}{\\sqrt{2}}$; 2nd: $6$ at $a$"
+      },
+      {
+        "id": "D",
+        "text": "1st: $8$ at $\\sqrt{3}a$; 2nd: $12$ at $\\sqrt{2}a$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In a BCC unit cell, each atom has $8$ nearest neighbours along the half body-diagonal at distance $\\frac{\\sqrt{3}a}{2}$, and $6$ second-nearest neighbours along the cube edges at distance $a$."
+  },
+  {
+    "id": "cls-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A solid crystallises in a cubic unit cell where $X$ atoms occupy all corners and the body centre, and $Y$ atoms occupy all face centres. What is the simplest formula of the solid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$XY$"
+      },
+      {
+        "id": "B",
+        "text": "$X_2Y_3$"
+      },
+      {
+        "id": "C",
+        "text": "$X_3Y_2$"
+      },
+      {
+        "id": "D",
+        "text": "$XY_3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Number of $X$ atoms per unit cell $= \\left(8 \\times \\frac{1}{8}\\right) + 1 = 2$. Number of $Y$ atoms per unit cell $= 6 \\times \\frac{1}{2} = 3$. Therefore, the simplest formula is $X_2Y_3$."
+  }
+]

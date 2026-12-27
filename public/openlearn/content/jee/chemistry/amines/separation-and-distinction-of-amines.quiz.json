@@ -1,0 +1,158 @@
+[
+  {
+    "id": "sep-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When a mixture of $1^\\circ$, $2^\\circ$, and $3^\\circ$ amines along with a quaternary ammonium salt ($\\text{R}_4\\text{N}^+\\text{X}^-$) is subjected to distillation, what happens to $\\text{R}_4\\text{N}^+\\text{X}^-$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It distills over first because it is the most volatile"
+      },
+      {
+        "id": "B",
+        "text": "It does not undergo distillation and remains behind"
+      },
+      {
+        "id": "C",
+        "text": "It decomposes into a $1^\\circ$ amine before distilling"
+      },
+      {
+        "id": "D",
+        "text": "It distills over together with the $3^\\circ$ amine"
+      }
+    ],
+    "answer": "B",
+    "solution": "Quaternary ammonium salts ($\\text{R}_4\\text{N}^+\\text{X}^-$) do not undergo distillation. Thus, distilling the mixture separates the volatile $1^\\circ$, $2^\\circ$, and $3^\\circ$ amines from the non-distillable $\\text{R}_4\\text{N}^+\\text{X}^-$."
+  },
+  {
+    "id": "sep-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which method is used in industry to separate a mixture of $1^\\circ$, $2^\\circ$, and $3^\\circ$ amines?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hinsberg method"
+      },
+      {
+        "id": "B",
+        "text": "Hofmann method"
+      },
+      {
+        "id": "C",
+        "text": "Fractional distillation"
+      },
+      {
+        "id": "D",
+        "text": "Nitrous acid test"
+      }
+    ],
+    "answer": "C",
+    "solution": "Fractional distillation is used in industry to separate a mixture of $1^\\circ$, $2^\\circ$, and $3^\\circ$ amines because their boiling points are quite different."
+  },
+  {
+    "id": "sep-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An amine reacts with benzene sulphonyl chloride ($\\text{C}_6\\text{H}_5\\text{SO}_2\\text{Cl}$) to form a precipitate that is insoluble in $\\text{KOH}$. The amine is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A primary ($1^\\circ$) amine"
+      },
+      {
+        "id": "B",
+        "text": "A secondary ($2^\\circ$) amine"
+      },
+      {
+        "id": "C",
+        "text": "A tertiary ($3^\\circ$) amine"
+      },
+      {
+        "id": "D",
+        "text": "A quaternary ammonium salt"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the Hinsberg method, a $1^\\circ$ amine gives a precipitate soluble in $\\text{KOH}$, a $2^\\circ$ amine gives a precipitate insoluble in $\\text{KOH}$, and a $3^\\circ$ amine does not react with $\\text{C}_6\\text{H}_5\\text{SO}_2\\text{Cl}$."
+  },
+  {
+    "id": "sep-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the Hofmann method using ethyl oxalate, what are the products formed by $1^\\circ$, $2^\\circ$, and $3^\\circ$ amines respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Liquid product, solid product, no reaction"
+      },
+      {
+        "id": "B",
+        "text": "Solid product, no reaction, liquid product"
+      },
+      {
+        "id": "C",
+        "text": "Solid product, liquid product, no reaction"
+      },
+      {
+        "id": "D",
+        "text": "Gas, solid product, liquid product"
+      }
+    ],
+    "answer": "C",
+    "solution": "In the Hofmann method using ethyl oxalate, a $1^\\circ$ amine gives a solid product, a $2^\\circ$ amine gives a liquid product, and a $3^\\circ$ amine shows no reaction."
+  },
+  {
+    "id": "sep-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two isomeric amines $P$ and $Q$ are treated separately with nitrous acid ($\\text{HNO}_2$). Amine $P$ produces bubbles of $\\text{N}_2$ gas, whereas amine $Q$ forms a yellow oily layer. Which of the following statements is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$P$ is a $2^\\circ$ amine and $Q$ is a $3^\\circ$ amine"
+      },
+      {
+        "id": "B",
+        "text": "$P$ is a $1^\\circ$ aliphatic amine and $Q$ is a $2^\\circ$ amine forming a dialkylnitroso amine"
+      },
+      {
+        "id": "C",
+        "text": "$P$ is a $3^\\circ$ amine and $Q$ is a $1^\\circ$ amine"
+      },
+      {
+        "id": "D",
+        "text": "$P$ is a $1^\\circ$ aliphatic amine and $Q$ is a $3^\\circ$ amine forming a water-soluble salt"
+      }
+    ],
+    "answer": "B",
+    "solution": "Primary aliphatic amines react with $\\text{HNO}_2$ to evolve $\\text{N}_2$ gas bubbles ($\\text{R}-\\text{NH}_2 + \\text{HNO}_2 \\rightarrow \\text{R}-\\text{OH} + \\text{N}_2\\uparrow + \\text{H}_2\\text{O}$). Secondary amines react with $\\text{HNO}_2$ to form a dialkylnitroso amine ($\\text{R}_2\\text{N}-\\text{NO}$), which appears as a yellow oily layer."
+  },
+  {
+    "id": "sep-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A mixture of $1^\\circ$, $2^\\circ$, and $3^\\circ$ amines of comparable molecular weights is distilled, and separately tested with $\\text{C}_6\\text{H}_5\\text{SO}_2\\text{Cl}$. Which amine distills over at the lowest temperature, and how does it behave with $\\text{C}_6\\text{H}_5\\text{SO}_2\\text{Cl}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1^\\circ$ amine; forms a $\\text{KOH}$-soluble precipitate"
+      },
+      {
+        "id": "B",
+        "text": "$2^\\circ$ amine; forms a $\\text{KOH}$-insoluble precipitate"
+      },
+      {
+        "id": "C",
+        "text": "$3^\\circ$ amine; forms a $\\text{KOH}$-insoluble precipitate"
+      },
+      {
+        "id": "D",
+        "text": "$3^\\circ$ amine; does not react and forms no precipitate"
+      }
+    ],
+    "answer": "D",
+    "solution": "Because $3^\\circ$ amines lack intermolecular hydrogen bonding, their boiling point is lowest and their volatility is highest ($3^\\circ > 2^\\circ > 1^\\circ$), so the $3^\\circ$ amine distills over at the lowest temperature. With $\\text{C}_6\\text{H}_5\\text{SO}_2\\text{Cl}$ (Hinsberg's reagent), a $3^\\circ$ amine does not react and forms no precipitate."
+  }
+]

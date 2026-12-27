@@ -1,0 +1,158 @@
+[
+  {
+    "id": "nuc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A particle moves in a circular path with decreasing speed. Which statement correctly describes the directions of its tangential acceleration $\\vec{a}_t$ and centripetal acceleration $\\vec{a}_c$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\vec{a}_t$ is opposite to velocity $\\vec{v}$, and $\\vec{a}_c$ is directed toward the center of the circle."
+      },
+      {
+        "id": "B",
+        "text": "$\\vec{a}_t$ is in the same direction as velocity $\\vec{v}$, and $\\vec{a}_c$ is directed away from the center."
+      },
+      {
+        "id": "C",
+        "text": "Both $\\vec{a}_t$ and $\\vec{a}_c$ are directed toward the center of the circle."
+      },
+      {
+        "id": "D",
+        "text": "$\\vec{a}_t$ is zero, and $\\vec{a}_c$ is directed along the tangent."
+      }
+    ],
+    "answer": "A",
+    "solution": "When the speed of a particle decreases, the tangential acceleration $\\vec{a}_t$ is directed opposite (antiparallel) to the velocity $\\vec{v}$. Centripetal acceleration $\\vec{a}_c$ is always directed toward the center of the circular path."
+  },
+  {
+    "id": "nuc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "At a certain instant, a particle in non-uniform circular motion has a tangential acceleration of $3\\text{ m/s}^2$ and a radial acceleration of $4\\text{ m/s}^2$. What is the magnitude of its total acceleration at that instant?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1\\text{ m/s}^2$"
+      },
+      {
+        "id": "B",
+        "text": "$5\\text{ m/s}^2$"
+      },
+      {
+        "id": "C",
+        "text": "$7\\text{ m/s}^2$"
+      },
+      {
+        "id": "D",
+        "text": "$12\\text{ m/s}^2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since tangential and radial accelerations are perpendicular, the magnitude of total acceleration is $$a_{\\text{net}} = \\sqrt{a_t^2 + a_r^2} = \\sqrt{3^2 + 4^2} = \\sqrt{9 + 16} = 5\\text{ m/s}^2.$$"
+  },
+  {
+    "id": "nuc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For a particle moving in a circle with variable speed, how do $\\left|\\frac{d\\vec{v}}{dt}\\right|$ and $\\frac{d|\\vec{v}|}{dt}$ compare?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are always equal because both represent the rate of change of velocity."
+      },
+      {
+        "id": "B",
+        "text": "$\\left|\\frac{d\\vec{v}}{dt}\\right|$ is the tangential acceleration, while $\\frac{d|\\vec{v}|}{dt}$ is the centripetal acceleration."
+      },
+      {
+        "id": "C",
+        "text": "$\\left|\\frac{d\\vec{v}}{dt}\\right|$ is the magnitude of total acceleration, while $\\frac{d|\\vec{v}|}{dt}$ is the tangential acceleration."
+      },
+      {
+        "id": "D",
+        "text": "$\\left|\\frac{d\\vec{v}}{dt}\\right|$ is always zero, while $\\frac{d|\\vec{v}|}{dt}$ is non-zero."
+      }
+    ],
+    "answer": "C",
+    "solution": "Differentiating the velocity vector $\\vec{v}$ gives the total acceleration $\\vec{a} = \\frac{d\\vec{v}}{dt}$, so $\\left|\\frac{d\\vec{v}}{dt}\\right| = \\sqrt{a_t^2 + a_n^2}$. Differentiating the speed $|\\vec{v}|$ gives the rate of change of speed, which is the tangential acceleration $a_t = \\frac{d|\\vec{v}|}{dt}$."
+  },
+  {
+    "id": "nuc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A particle moves in a circle of radius $0.5\\text{ m}$ with speed $v = 3t$, where $v$ is in $\\text{m/s}$ and $t$ is in seconds. At $t = 1\\text{ s}$, what is $\\tan\\theta$, where $\\theta$ is the angle between the total acceleration vector and the normal (centripetal) acceleration vector?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{6}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$6$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{3}{2}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Tangential acceleration is $a_t = \\frac{dv}{dt} = 3\\text{ m/s}^2$. At $t = 1\\text{ s}$, $v = 3(1) = 3\\text{ m/s}$, so the normal acceleration is $a_n = \\frac{v^2}{r} = \\frac{3^2}{0.5} = 18\\text{ m/s}^2$. Therefore, $$\\tan\\theta = \\frac{a_t}{a_n} = \\frac{3}{18} = \\frac{1}{6}.$$"
+  },
+  {
+    "id": "nuc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A particle starts from rest and moves in a circle of radius $R$ with a constant tangential acceleration $a_t$. Through what angle $\\theta$ has it turned when the magnitude of its centripetal acceleration equals the magnitude of its tangential acceleration?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{4}\\text{ rad}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{2}\\text{ rad}$"
+      },
+      {
+        "id": "C",
+        "text": "$1\\text{ rad}$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\text{ rad}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Starting from rest ($\\omega_0 = 0$) with constant angular acceleration $\\alpha$, we have $\\omega^2 = 2\\alpha\\theta$. Thus $a_c = \\omega^2 R = 2(\\alpha R)\\theta = 2a_t\\theta$. Setting $a_c = a_t$ gives $2a_t\\theta = a_t$, so $\\theta = \\frac{1}{2}\\text{ rad}$."
+  },
+  {
+    "id": "nuc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A particle starts from rest on a circular track with a constant tangential acceleration of $0.8\\text{ m/s}^2$. It slips when its total acceleration reaches $1.0\\text{ m/s}^2$. What angle does it turn through before slipping?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{3}{8}\\text{ rad}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{3}{4}\\text{ rad}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{4}{3}\\text{ rad}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{5}{8}\\text{ rad}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $a_{\\text{net}}^2 = a_t^2 + a_c^2$, we get $(1.0)^2 = (0.8)^2 + a_c^2 \\implies a_c^2 = 1.0 - 0.64 = 0.36 \\implies a_c = 0.6\\text{ m/s}^2$. Since the particle starts from rest, $a_c = \\omega^2 R = 2\\alpha R\\theta = 2a_t\\theta$. Substituting $a_t = 0.8\\text{ m/s}^2$ and $a_c = 0.6\\text{ m/s}^2$: $$0.6 = 2(0.8)\\theta = 1.6\\theta \\implies \\theta = \\frac{0.6}{1.6} = \\frac{3}{8}\\text{ rad}.$$"
+  }
+]

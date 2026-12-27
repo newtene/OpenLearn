@@ -1,0 +1,158 @@
+[
+  {
+    "id": "flw-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to the IUPAC (chemistry) sign convention, which statement is correct for a gas expanding against an external pressure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$w > 0$ because work is done by the system."
+      },
+      {
+        "id": "B",
+        "text": "$w < 0$ because work is done by the system."
+      },
+      {
+        "id": "C",
+        "text": "$w = 0$ because pressure is external."
+      },
+      {
+        "id": "D",
+        "text": "$w > 0$ because volume increases."
+      }
+    ],
+    "answer": "B",
+    "solution": "In chemistry (IUPAC convention), work done on the system by an external agent is positive, while work done by the system during expansion ($\\Delta V > 0$) is negative ($w = -P_{\\text{ext}}\\Delta V < 0$)."
+  },
+  {
+    "id": "flw-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why is the heat measured in a bomb calorimeter equal to $\\Delta U$ ($\\Delta E$) rather than $\\Delta H$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The temperature remains constant throughout the combustion."
+      },
+      {
+        "id": "B",
+        "text": "The reaction takes place at constant pressure, so $P\\Delta V = 0$."
+      },
+      {
+        "id": "C",
+        "text": "The sealed steel vessel keeps volume constant, so $w = 0$ and $q_V = \\Delta U$."
+      },
+      {
+        "id": "D",
+        "text": "Gases behave ideally inside a bomb calorimeter."
+      }
+    ],
+    "answer": "C",
+    "solution": "A bomb calorimeter is a rigid, sealed vessel, so $\\Delta V = 0$. Therefore no $PV$ work is done ($w = 0$), and by the First Law $\\Delta U = q_V + 0 = q_V$."
+  },
+  {
+    "id": "flw-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For the reaction $\\text{N}_2(g) + 3\\text{H}_2(g) \\to 2\\text{NH}_3(g)$ at constant temperature $T$, how does $\\Delta H$ compare with $\\Delta U$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\Delta H = \\Delta U$"
+      },
+      {
+        "id": "B",
+        "text": "$\\Delta H > \\Delta U$"
+      },
+      {
+        "id": "C",
+        "text": "$\\Delta H < \\Delta U$"
+      },
+      {
+        "id": "D",
+        "text": "$\\Delta H = \\Delta U + 2RT$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Here $\\Delta n_g = 2 - (1 + 3) = -2$. Since $\\Delta H = \\Delta U + \\Delta n_g RT = \\Delta U - 2RT$, we have $\\Delta H < \\Delta U$."
+  },
+  {
+    "id": "flw-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two moles of an ideal gas expand isothermally into a vacuum (free expansion) from $5\\text{ L}$ to $25\\text{ L}$ at $300\\text{ K}$. What are $w$, $q$, and $\\Delta U$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$w = 0$, $q = 0$, $\\Delta U = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$w = -2RT\\ln 5$, $q = 2RT\\ln 5$, $\\Delta U = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$w = -20\\text{ L-atm}$, $q = 20\\text{ L-atm}$, $\\Delta U = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$w = 0$, $q = 2RT\\ln 5$, $\\Delta U = 2RT\\ln 5$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In free expansion into a vacuum, $P_{\\text{ext}} = 0$, so $w = 0$. Because the process is isothermal for an ideal gas, $\\Delta T = 0$ gives $\\Delta U = 0$, and thus $q = \\Delta U - w = 0$."
+  },
+  {
+    "id": "flw-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "One mole of an ideal diatomic gas ($C_{P,m} = \\frac{7}{2}R$) undergoes an isobaric expansion from $27^\\circ\\text{C}$ to $87^\\circ\\text{C}$. What are $q$, $\\Delta U$, and $w$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$q = 210R$, $\\Delta U = 150R$, $w = -60R$"
+      },
+      {
+        "id": "B",
+        "text": "$q = 150R$, $\\Delta U = 210R$, $w = -60R$"
+      },
+      {
+        "id": "C",
+        "text": "$q = 210R$, $\\Delta U = 210R$, $w = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$q = 60R$, $\\Delta U = 150R$, $w = -90R$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Here $\\Delta T = 87 - 27 = 60\\text{ K}$. For an isobaric process, $q = \\Delta H = n C_{P,m} \\Delta T = 1 \\times \\frac{7}{2}R \\times 60 = 210R$. Also $C_{V,m} = C_{P,m} - R = \\frac{5}{2}R$, so $\\Delta U = 1 \\times \\frac{5}{2}R \\times 60 = 150R$, and $w = -nR\\Delta T = -60R$."
+  },
+  {
+    "id": "flw-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly compares the magnitudes of work for isothermal processes between the same initial and final states?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both expansion and compression require more work reversibly than irreversibly."
+      },
+      {
+        "id": "B",
+        "text": "Reversible expansion gives maximum work magnitude, whereas reversible compression requires minimum work magnitude."
+      },
+      {
+        "id": "C",
+        "text": "Single-step irreversible expansion gives maximum work magnitude, and reversible compression requires maximum work magnitude."
+      },
+      {
+        "id": "D",
+        "text": "Work magnitudes are identical because $\\Delta U = 0$ for all isothermal paths."
+      }
+    ],
+    "answer": "B",
+    "solution": "Algebraically $w_{\\text{rev}} < w_{\\text{irr}}$ always. For expansion ($w < 0$), the magnitude $-w_{\\text{exp}}$ is largest for reversible ($\\text{Rev} > n\\text{-step} > \\dots > 1\\text{-step}$). For compression ($w > 0$), the magnitude $w_{\\text{comp}}$ is smallest for reversible ($\\text{Rev} < n\\text{-step} < \\dots < 1\\text{-step}$)."
+  }
+]

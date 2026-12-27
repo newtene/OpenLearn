@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pat-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following statements about polynomial functions is TRUE?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The zero polynomial $f(x) = 0$ has degree $0$."
+      },
+      {
+        "id": "B",
+        "text": "The range of an even-degree polynomial can be $\\mathbb{R}$."
+      },
+      {
+        "id": "C",
+        "text": "The range of an odd-degree polynomial is always $\\mathbb{R}$."
+      },
+      {
+        "id": "D",
+        "text": "A polynomial function is not an algebraic function."
+      }
+    ],
+    "answer": "C",
+    "solution": "Every odd-degree polynomial has range $\\mathbb{R}$, whereas an even-degree polynomial never has range $\\mathbb{R}$. The zero polynomial $f(x)=0$ has an undefined degree, and every polynomial is an algebraic function."
+  },
+  {
+    "id": "pat-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the domain and range of $f(x) = \\frac{1}{x^2}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Domain: $\\mathbb{R}$, Range: $[0, \\infty)$"
+      },
+      {
+        "id": "B",
+        "text": "Domain: $\\mathbb{R} - \\{0\\}$, Range: $\\mathbb{R} - \\{0\\}$"
+      },
+      {
+        "id": "C",
+        "text": "Domain: $\\mathbb{R} - \\{0\\}$, Range: $(0, \\infty)$"
+      },
+      {
+        "id": "D",
+        "text": "Domain: $(0, \\infty)$, Range: $(0, \\infty)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The denominator $x^2$ cannot be zero, so the domain is $\\mathbb{R} - \\{0\\}$. For all $x \\neq 0$, $x^2 > 0$, so $1/x^2$ takes all strictly positive real values $(0, \\infty)$."
+  },
+  {
+    "id": "pat-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the domain of the function $f(x) = \\frac{3}{4 - x^2} + \\log_{10}(x^3 - x)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(1, 2)$"
+      },
+      {
+        "id": "B",
+        "text": "$(-1, 0) \\cup (1, 2)$"
+      },
+      {
+        "id": "C",
+        "text": "$(1, 2) \\cup (2, \\infty)$"
+      },
+      {
+        "id": "D",
+        "text": "$(-1, 0) \\cup (1, 2) \\cup (2, \\infty)$"
+      }
+    ],
+    "answer": "D",
+    "solution": "We need $4 - x^2 \\neq 0 \\implies x \\neq \\pm 2$, and $x^3 - x = x(x - 1)(x + 1) > 0$. A sign chart gives $x \\in (-1, 0) \\cup (1, \\infty)$. Removing $x = 2$ yields $(-1, 0) \\cup (1, 2) \\cup (2, \\infty)$."
+  },
+  {
+    "id": "pat-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The functions $f(x) = \\log(x - 1) - \\log(x - 2)$ and $g(x) = \\log\\left(\\frac{x - 1}{x - 2}\\right)$ are identical when $x$ lies in which interval?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[1, 3]$"
+      },
+      {
+        "id": "B",
+        "text": "$[2, \\infty)$"
+      },
+      {
+        "id": "C",
+        "text": "$(2, \\infty)$"
+      },
+      {
+        "id": "D",
+        "text": "$(-\\infty, \\infty)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For $f(x)$, we require $x - 1 > 0$ and $x - 2 > 0$, giving $x \\in (2, \\infty)$. For $g(x)$, $\\frac{x-1}{x-2} > 0$ gives $(-\\infty, 1) \\cup (2, \\infty)$. Their common domain where both are defined and equal is $(2, \\infty)$."
+  },
+  {
+    "id": "pat-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the range of the rational function $f(x) = \\frac{x^2 + x + 1}{x^2 + x - 1}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(-\\infty, -\\frac{3}{5}] \\cup (1, \\infty)$"
+      },
+      {
+        "id": "B",
+        "text": "$(-\\infty, -\\frac{3}{5}] \\cup [1, \\infty)$"
+      },
+      {
+        "id": "C",
+        "text": "$[-\\frac{3}{5}, 1)$"
+      },
+      {
+        "id": "D",
+        "text": "$(1, \\frac{7}{3}] - \\{2\\}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Setting $y = \\frac{x^2 + x + 1}{x^2 + x - 1}$ gives $(y - 1)x^2 + (y - 1)x - (y + 1) = 0$. For $y = 1$, we get $-2 = 0$ (impossible). For $y \\neq 1$, $D \\ge 0$ gives $(y - 1)^2 - 4(y - 1)(-y - 1) \\ge 0 \\implies (y - 1)(5y + 3) \\ge 0$, so $y \\in (-\\infty, -\\frac{3}{5}] \\cup (1, \\infty)$."
+  },
+  {
+    "id": "pat-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What are the domain and range of $f(x) = 3^{1/x}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Domain: $\\mathbb{R}$, Range: $\\mathbb{R}^+$"
+      },
+      {
+        "id": "B",
+        "text": "Domain: $\\mathbb{R} - \\{0\\}$, Range: $\\mathbb{R}^+$"
+      },
+      {
+        "id": "C",
+        "text": "Domain: $\\mathbb{R} - \\{0\\}$, Range: $\\mathbb{R}^+ - \\{1\\}$"
+      },
+      {
+        "id": "D",
+        "text": "Domain: $\\mathbb{R}^+ - \\{1\\}$, Range: $\\mathbb{R} - \\{0\\}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since $1/x$ is defined for all $x \\neq 0$, the domain is $\\mathbb{R} - \\{0\\}$. Because $1/x$ takes all non-zero real values, $3^{1/x}$ takes all positive real values except $3^0 = 1$, giving range $\\mathbb{R}^+ - \\{1\\}$."
+  }
+]

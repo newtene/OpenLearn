@@ -1,0 +1,158 @@
+[
+  {
+    "id": "phas-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement correctly describes the sign of the enthalpy of atomisation ($\\Delta_a H$) for any substance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is always positive because energy is required to dissociate a substance into gaseous atoms."
+      },
+      {
+        "id": "B",
+        "text": "It is always negative because forming gaseous atoms releases energy."
+      },
+      {
+        "id": "C",
+        "text": "It is positive for solids and liquids, but negative for gases."
+      },
+      {
+        "id": "D",
+        "text": "It is zero for all elements in their standard reference states."
+      }
+    ],
+    "answer": "A",
+    "solution": "Enthalpy of atomisation ($\\Delta_a H$) is the enthalpy change when one mole of a substance is completely dissociated into gaseous atoms at constant temperature and pressure. Breaking bonds and separating atoms always requires energy input, so $\\Delta_a H$ is always positive."
+  },
+  {
+    "id": "phas-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which thermochemical equation represents the enthalpy of fusion ($\\Delta_{fus} H$) of water?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$H_2O(l) \\longrightarrow H_2O(g); \\quad \\Delta H = +40.79\\text{ kJ/mol}$"
+      },
+      {
+        "id": "B",
+        "text": "$H_2O(s) \\longrightarrow H_2O(l); \\quad \\Delta H = +6.00\\text{ kJ/mol}$"
+      },
+      {
+        "id": "C",
+        "text": "$H_2O(s) \\longrightarrow H_2O(g); \\quad \\Delta H = +46.79\\text{ kJ/mol}$"
+      },
+      {
+        "id": "D",
+        "text": "$H_2O(l) \\longrightarrow H_2O(s); \\quad \\Delta H = +6.00\\text{ kJ/mol}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Enthalpy of fusion is the enthalpy change accompanying the melting of one mole of a solid into a liquid at its melting point and constant pressure. For water, $H_2O(s) \\longrightarrow H_2O(l)$ has $\\Delta_{fus} H = +6.00\\text{ kJ/mol}$."
+  },
+  {
+    "id": "phas-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For methane, $CH_4(g) \\longrightarrow C(g) + 4H(g)$ has $\\Delta_a H = 1665\\text{ kJ/mol}$. What is the mean $C\\text{–}H$ bond enthalpy in methane?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1665\\text{ kJ/mol}$"
+      },
+      {
+        "id": "B",
+        "text": "$832.5\\text{ kJ/mol}$"
+      },
+      {
+        "id": "C",
+        "text": "$416.25\\text{ kJ/mol}$"
+      },
+      {
+        "id": "D",
+        "text": "$347\\text{ kJ/mol}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Methane has four $C\\text{–}H$ bonds, so the mean $C\\text{–}H$ bond enthalpy is $\\frac{1}{4}\\Delta_a H = \\frac{1665}{4} = 416.25\\text{ kJ/mol}$ (often rounded to $416\\text{ kJ/mol}$)."
+  },
+  {
+    "id": "phas-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How much heat is absorbed when $66.0\\text{ g}$ of solid dry ice, $CO_2(s)$, sublimes completely into $CO_2(g)$ at constant temperature and pressure? (Molar mass of $CO_2 = 44.0\\text{ g/mol}$; $\\Delta_{sub} H = +25.2\\text{ kJ/mol}$.)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$12.6\\text{ kJ}$"
+      },
+      {
+        "id": "B",
+        "text": "$25.2\\text{ kJ}$"
+      },
+      {
+        "id": "C",
+        "text": "$37.8\\text{ kJ}$"
+      },
+      {
+        "id": "D",
+        "text": "$50.4\\text{ kJ}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "First calculate moles of $CO_2$: $n = \\frac{66.0}{44.0} = 1.50\\text{ mol}$. Then multiply by $\\Delta_{sub} H$: $\\Delta H = 1.50 \\times 25.2 = +37.8\\text{ kJ}$."
+  },
+  {
+    "id": "phas-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Given the combustion enthalpies $C(\\text{graphite}) + O_2(g) \\longrightarrow CO_2(g)$ ($\\Delta H = -393.51\\text{ kJ/mol}$) and $C(\\text{diamond}) + O_2(g) \\longrightarrow CO_2(g)$ ($\\Delta H = -395.41\\text{ kJ/mol}$), what is the enthalpy change when $2.00\\text{ mol}$ of diamond converts into graphite at constant $T$ and $P$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$+1.90\\text{ kJ}$"
+      },
+      {
+        "id": "B",
+        "text": "$-1.90\\text{ kJ}$"
+      },
+      {
+        "id": "C",
+        "text": "$+3.80\\text{ kJ}$"
+      },
+      {
+        "id": "D",
+        "text": "$-3.80\\text{ kJ}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "For $C(\\text{diamond}) \\longrightarrow C(\\text{graphite})$, subtract the graphite combustion equation from the diamond combustion equation: $\\Delta_{trs} H = -395.41 - (-393.51) = -1.90\\text{ kJ/mol}$. For $2.00\\text{ mol}$, $\\Delta H = 2.00 \\times (-1.90) = -3.80\\text{ kJ}$."
+  },
+  {
+    "id": "phas-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $1.00\\text{ mol}$ of $H_2O(g)$ condenses to $H_2O(l)$ and then freezes to $H_2O(s)$ (neglecting temperature-change heat capacities between the two transitions, using $\\Delta_{vap} H = +40.79\\text{ kJ/mol}$ and $\\Delta_{fus} H = +6.00\\text{ kJ/mol}$), what is the total enthalpy change for these two phase changes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-46.79\\text{ kJ}$"
+      },
+      {
+        "id": "B",
+        "text": "$+46.79\\text{ kJ}$"
+      },
+      {
+        "id": "C",
+        "text": "$-34.79\\text{ kJ}$"
+      },
+      {
+        "id": "D",
+        "text": "$+34.79\\text{ kJ}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Both condensation and freezing are exothermic (reverse of vaporisation and fusion). Thus $\\Delta H = -\\Delta_{vap} H + (-\\Delta_{fus} H) = -40.79 + (-6.00) = -46.79\\text{ kJ}$."
+  }
+]

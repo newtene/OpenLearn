@@ -1,0 +1,158 @@
+[
+  {
+    "id": "riv-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A swimmer swims in a river with velocity $\\vec{v}_{MR}$ at an angle $\\theta$ with the river flow. Observer I stands on the ground, and Observer II floats on a raft moving with the river velocity $\\vec{v}_R$. At what angle with the river flow does the swimmer appear to move to Observer II?",
+    "options": [
+      {
+        "id": "A",
+        "text": "At angle $\\theta$ with the river flow"
+      },
+      {
+        "id": "B",
+        "text": "At angle $90^\\circ$ with the river flow"
+      },
+      {
+        "id": "C",
+        "text": "At angle $\\tan^{-1}\\left(\\frac{v_{MR}\\sin\\theta}{v_R + v_{MR}\\cos\\theta}\\right)$ with the river flow"
+      },
+      {
+        "id": "D",
+        "text": "Parallel to the river flow"
+      }
+    ],
+    "answer": "A",
+    "solution": "Because Observer II is on a raft floating with the river's velocity $\\vec{v}_R$, motion relative to Observer II is the same as motion relative to the river ($\\vec{v}_{MR}$). Therefore, the swimmer appears to move at the exact angle $\\theta$ with the river flow."
+  },
+  {
+    "id": "riv-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A $400\\text{ m}$ wide river flows at $2.0\\text{ m/s}$. A boat can move at $10\\text{ m/s}$ in still water. What is the shortest possible time in which the boat can cross the river?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$30\\text{ s}$"
+      },
+      {
+        "id": "B",
+        "text": "$40\\text{ s}$"
+      },
+      {
+        "id": "C",
+        "text": "$50\\text{ s}$"
+      },
+      {
+        "id": "D",
+        "text": "$200\\text{ s}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The crossing time is $t = \\frac{d}{v_{MR}\\sin\\theta}$, which is minimized when $\\theta = 90^\\circ$ (aiming perpendicular to the river). Thus, $t_{\\min} = \\frac{400}{10} = 40\\text{ s}$."
+  },
+  {
+    "id": "riv-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A swimmer can swim at $5\\text{ km/h}$ in still water across a $1\\text{ km}$ wide river flowing at $3\\text{ km/h}$. How much time will the swimmer take to reach the point directly opposite the starting point?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$12\\text{ min}$"
+      },
+      {
+        "id": "B",
+        "text": "$15\\text{ min}$"
+      },
+      {
+        "id": "C",
+        "text": "$20\\text{ min}$"
+      },
+      {
+        "id": "D",
+        "text": "$25\\text{ min}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For zero drift (directly opposite bank), the resultant speed perpendicular to the river is $v_m = \\sqrt{v_{MR}^2 - v_R^2} = \\sqrt{5^2 - 3^2} = 4\\text{ km/h}$. The crossing time is $t = \\frac{1\\text{ km}}{4\\text{ km/h}} = \\frac{1}{4}\\text{ h} = 15\\text{ min}$."
+  },
+  {
+    "id": "riv-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A $300\\text{ m}$ wide river flows at $4\\text{ m/s}$. A boat heads perpendicular to the river flow with a speed of $3\\text{ m/s}$ relative to the water. What is its downstream drift when it reaches the opposite bank?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$225\\text{ m}$"
+      },
+      {
+        "id": "B",
+        "text": "$300\\text{ m}$"
+      },
+      {
+        "id": "C",
+        "text": "$400\\text{ m}$"
+      },
+      {
+        "id": "D",
+        "text": "$500\\text{ m}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The crossing time is $t = \\frac{d}{v_y} = \\frac{300}{3} = 100\\text{ s}$. Since the boat heads perpendicular to the river, the horizontal velocity is $v_x = u = 4\\text{ m/s}$, giving a drift of $x = 4 \\times 100 = 400\\text{ m}$."
+  },
+  {
+    "id": "riv-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A boat moves relative to water with speed $v = \\frac{u}{n}$ (where $n > 1$), where $u$ is the river flow velocity. At what angle $\\alpha$ from the normal (perpendicular) direction upstream must the boat move to minimize its downstream drift?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\alpha = \\sin^{-1}\\left(\\frac{1}{n}\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\alpha = \\cos^{-1}\\left(\\frac{1}{n}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\alpha = \\tan^{-1}\\left(\\frac{1}{n}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\alpha = 0^\\circ$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Since $v < u$, zero drift is impossible. Writing drift as $x = \\frac{ud}{v}\\sec\\alpha - d\\tan\\alpha$ and setting $\\frac{dx}{d\\alpha} = 0$ gives $\\frac{u}{v}\\sin\\alpha = 1$, so $\\sin\\alpha = \\frac{v}{u} = \\frac{1}{n}$, or $\\alpha = \\sin^{-1}\\left(\\frac{1}{n}\\right)$."
+  },
+  {
+    "id": "riv-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An aeroplane with airspeed $v$ flies around a square of side $a$ while a steady wind blows with speed $u$ ($u < v$) parallel to one side of the square. What is the total time for the round trip around the square?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{4a}{v}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2a\\left(v + \\sqrt{v^2 - u^2}\\right)}{v^2 - u^2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2a\\left(v - \\sqrt{v^2 - u^2}\\right)}{v^2 - u^2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{4av}{v^2 - u^2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The times for the four sides are $\\frac{a}{v+u}$ (with wind), $\\frac{a}{\\sqrt{v^2-u^2}}$ (crosswind), $\\frac{a}{v-u}$ (against wind), and $\\frac{a}{\\sqrt{v^2-u^2}}$ (crosswind). Summing them gives $T = \\frac{2av}{v^2 - u^2} + \\frac{2a}{\\sqrt{v^2 - u^2}} = \\frac{2a\\left(v + \\sqrt{v^2 - u^2}\\right)}{v^2 - u^2}$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "fac-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For a given reaction, how does increasing the temperature affect the rate of an exothermic reaction versus an endothermic reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It increases the rate of both exothermic and endothermic reactions"
+      },
+      {
+        "id": "B",
+        "text": "It increases the rate of endothermic reactions but decreases the rate of exothermic reactions"
+      },
+      {
+        "id": "C",
+        "text": "It decreases the rate of both exothermic and endothermic reactions"
+      },
+      {
+        "id": "D",
+        "text": "It affects only endothermic reactions and has no effect on exothermic reactions"
+      }
+    ],
+    "answer": "A",
+    "solution": "Increasing temperature increases the average kinetic energy of molecules, the number of activated molecules, and the number of effective collisions. Therefore, the rate of reaction increases for both exothermic and endothermic reactions."
+  },
+  {
+    "id": "fac-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a heterogeneous reaction involving a solid reactant, how does grinding the solid into a finer powder affect the reaction rate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The rate decreases because particle size decreases"
+      },
+      {
+        "id": "B",
+        "text": "The rate increases because surface area increases"
+      },
+      {
+        "id": "C",
+        "text": "The rate remains unchanged because mass is constant"
+      },
+      {
+        "id": "D",
+        "text": "The rate becomes zero-order with respect to the solid"
+      }
+    ],
+    "answer": "B",
+    "solution": "In heterogeneous reactions, $\\text{Rate} \\propto \\frac{1}{\\text{Physical size}} \\propto \\text{Surface area}$. Decreasing particle size increases the exposed surface area and increases the reaction rate."
+  },
+  {
+    "id": "fac-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement correctly describes the effect of a positive catalyst on a reversible chemical reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It increases the activation energy and shifts equilibrium toward products"
+      },
+      {
+        "id": "B",
+        "text": "It lowers the activation energy and increases the equilibrium constant $K_{\\text{eq}}$"
+      },
+      {
+        "id": "C",
+        "text": "It lowers the activation energy and reduces the time needed to attain equilibrium without changing $K_{\\text{eq}}$"
+      },
+      {
+        "id": "D",
+        "text": "It is permanently consumed in the reaction to produce more product at equilibrium"
+      }
+    ],
+    "answer": "C",
+    "solution": "A positive catalyst provides an alternative pathway with lower activation energy ($E_a' < E_a$), speeding up the reaction and reducing the time needed to reach equilibrium without altering the position of equilibrium or $K_{\\text{eq}}$."
+  },
+  {
+    "id": "fac-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The rate law for a gaseous reaction $\\text{A}(g) + 2\\text{B}(g) \\rightarrow \\text{C}(g)$ is $r = k[\\text{A}][\\text{B}]^2$. If the volume of the container is reduced to $\\frac{1}{4}$ of its initial volume at constant temperature, the new rate $r'$ will be:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4r$"
+      },
+      {
+        "id": "B",
+        "text": "$16r$"
+      },
+      {
+        "id": "C",
+        "text": "$64r$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{r}{64}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Reducing the container volume to $\\frac{1}{4}$ increases the molar concentration of both $\\text{A}$ and $\\text{B}$ by a factor of $4$. Thus, $r' = k(4[\\text{A}])(4[\\text{B}])^2 = 4 \\times 16\\,k[\\text{A}][\\text{B}]^2 = 64r$."
+  },
+  {
+    "id": "fac-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For a reaction with a temperature coefficient $\\text{T.C.} = 2$ (assumed constant), what is the ratio of the rate constant at $40^\\circ\\text{C}$ to that at $25^\\circ\\text{C}$, $\\frac{k_{40^\\circ\\text{C}}}{k_{25^\\circ\\text{C}}}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\sqrt{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$4$"
+      },
+      {
+        "id": "D",
+        "text": "$8$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $\\frac{k_2}{k_1} = (\\text{T.C.})^{\\Delta T / 10}$ with $\\Delta T = 40 - 25 = 15^\\circ\\text{C}$ and $\\text{T.C.} = 2$: $$\\frac{k_{40^\\circ\\text{C}}}{k_{25^\\circ\\text{C}}} = 2^{15/10} = 2^{3/2} = 2\\sqrt{2}$$"
+  },
+  {
+    "id": "fac-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which combination of medium and external conditions best favors a fast ionic reaction and the conversion $[\\text{Fe(CN)}_6]^{4-} \\rightarrow [\\text{Fe(CN)}_6]^{3-}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Low dielectric constant medium and basic pH"
+      },
+      {
+        "id": "B",
+        "text": "High dielectric constant medium and basic pH"
+      },
+      {
+        "id": "C",
+        "text": "Low dielectric constant medium and acidic pH"
+      },
+      {
+        "id": "D",
+        "text": "High dielectric constant medium and acidic pH"
+      }
+    ],
+    "answer": "D",
+    "solution": "A higher dielectric constant of the medium increases the rate of ionic reactions, and the conversion $[\\text{Fe(CN)}_6]^{4-} \\rightarrow [\\text{Fe(CN)}_6]^{3-}$ occurs at an appreciable rate in acidic medium but does not take place in basic medium."
+  }
+]

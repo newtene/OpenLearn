@@ -1,0 +1,158 @@
+[
+  {
+    "id": "zer-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement correctly defines a zero order reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The rate of reaction is directly proportional to the reactant concentration."
+      },
+      {
+        "id": "B",
+        "text": "The rate of reaction is independent of the reactant concentration."
+      },
+      {
+        "id": "C",
+        "text": "The rate constant equals zero throughout the reaction."
+      },
+      {
+        "id": "D",
+        "text": "The half-life is independent of the initial concentration."
+      }
+    ],
+    "answer": "B",
+    "solution": "In a zero order reaction, the rate law is $r = k[A]^0 = k$, meaning the rate of reaction remains independent of the reactant concentration."
+  },
+  {
+    "id": "zer-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the unit of the rate constant $k$ for a zero order reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{s}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{mol}^{-1}\\text{ L s}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{mol L}^{-1}\\text{ s}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{L}^2\\text{ mol}^{-2}\\text{ s}^{-1}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using the general formula $\\text{Unit of } k = (\\text{mol L}^{-1})^{1-n}\\text{ s}^{-1}$ with $n = 0$ gives $\\text{mol L}^{-1}\\text{ s}^{-1}$, which is the same as the unit of reaction rate."
+  },
+  {
+    "id": "zer-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A zero order reaction $A \\rightarrow B$ has an initial concentration $[A]_0 = 0.2\\text{ M}$ and rate constant $k = 5 \\times 10^{-3}\\text{ mol L}^{-1}\\text{ s}^{-1}$. What are $t_{1/2}$ and $t_{100\\%}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$t_{1/2} = 20\\text{ s}$, $t_{100\\%} = 40\\text{ s}$"
+      },
+      {
+        "id": "B",
+        "text": "$t_{1/2} = 40\\text{ s}$, $t_{100\\%} = 80\\text{ s}$"
+      },
+      {
+        "id": "C",
+        "text": "$t_{1/2} = 10\\text{ s}$, $t_{100\\%} = 20\\text{ s}$"
+      },
+      {
+        "id": "D",
+        "text": "$t_{1/2} = 20\\text{ s}$, $t_{100\\%} = \\infty$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For a zero order reaction, $t_{1/2} = \\frac{C_0}{2k} = \\frac{0.2}{2 \\times 5 \\times 10^{-3}} = 20\\text{ s}$, and $t_{100\\%} = \\frac{C_0}{k} = \\frac{0.2}{5 \\times 10^{-3}} = 40\\text{ s}$."
+  },
+  {
+    "id": "zer-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For a zero order reaction $A \\rightarrow B$, which graph is a straight line passing through the origin $(0,0)$ with a positive slope?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[A]$ vs $t$"
+      },
+      {
+        "id": "B",
+        "text": "Rate vs $[A]$"
+      },
+      {
+        "id": "C",
+        "text": "$t_{1/2}$ vs $C_0$"
+      },
+      {
+        "id": "D",
+        "text": "Rate vs $t$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since $t_{1/2} = \\frac{C_0}{2k}$, plotting $t_{1/2}$ against initial concentration $C_0$ gives a straight line through the origin with positive slope $\\frac{1}{2k}$."
+  },
+  {
+    "id": "zer-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a zero order reaction, $80\\%$ of the reactant is consumed in $40\\text{ min}$. What is the half-life $t_{50\\%}$ of this reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$20\\text{ min}$"
+      },
+      {
+        "id": "B",
+        "text": "$25\\text{ min}$"
+      },
+      {
+        "id": "C",
+        "text": "$30\\text{ min}$"
+      },
+      {
+        "id": "D",
+        "text": "$16\\text{ min}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Let $C_0 = 100$. At $80\\%$ completion, $C_t = 20$ at $t = 40\\text{ min}$. Using $C_t = C_0 - kt$, we get $20 = 100 - 40k \\implies k = 2\\text{ min}^{-1}$. For $50\\%$ completion ($C_t = 50$), $50 = 100 - 2t_{50\\%} \\implies t_{50\\%} = 25\\text{ min}$."
+  },
+  {
+    "id": "zer-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The pressure of a gas decomposing on a solid catalyst is recorded as $4 \\times 10^3\\text{ Pa}$ at $t = 0\\text{ s}$, $3.5 \\times 10^3\\text{ Pa}$ at $t = 100\\text{ s}$, $3 \\times 10^3\\text{ Pa}$ at $t = 200\\text{ s}$, and $2.5 \\times 10^3\\text{ Pa}$ at $t = 300\\text{ s}$. What are the order and rate constant of this reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "First order, $k = 5\\text{ s}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "Zero order, $k = 5\\text{ Pa s}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "Zero order, $k = 500\\text{ Pa s}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "Second order, $k = 5\\text{ Pa}^{-1}\\text{ s}^{-1}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The pressure drops by a constant amount ($500\\text{ Pa}$) in every equal $100\\text{ s}$ interval, which means the rate is constant and independent of pressure (zero order). Thus, $k = \\frac{4000 - 3500}{100} = 5\\text{ Pa s}^{-1}$."
+  }
+]

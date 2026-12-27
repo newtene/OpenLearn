@@ -1,0 +1,158 @@
+[
+  {
+    "id": "prep-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In Hofmann's ammonolysis of an alkyl halide ($R-X$) with aqueous $NH_3$, which condition ensures that a primary ($1^\\circ$) amine is the main product?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Using excess alkyl halide ($R-X$)"
+      },
+      {
+        "id": "B",
+        "text": "Using excess ammonia ($NH_3$)"
+      },
+      {
+        "id": "C",
+        "text": "Passing the vapors over $Al_2O_3$ at $400^\\circ\\text{C}$"
+      },
+      {
+        "id": "D",
+        "text": "Adding moist $Ag_2O$ and heating"
+      }
+    ],
+    "answer": "B",
+    "solution": "When $NH_3$ is taken in excess, $R-X$ reacts predominantly with $NH_3$ rather than with the newly formed $RNH_2$, making the $1^\\circ$ amine the main product."
+  },
+  {
+    "id": "prep-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is the standard laboratory method for preparing primary amines from nitroalkanes ($RNO_2$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$Sn / HCl$"
+      },
+      {
+        "id": "B",
+        "text": "$Br_2 + 4KOH$"
+      },
+      {
+        "id": "C",
+        "text": "$Na / C_2H_5OH$"
+      },
+      {
+        "id": "D",
+        "text": "$N_3H / \\text{conc. } H_2SO_4$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Nitroalkanes are reduced to primary amines ($RNO_2 + 6[H] \\rightarrow RNH_2 + 2H_2O$) using $Sn/HCl$ (laboratory preparation method) or $Fe + HCl$."
+  },
+  {
+    "id": "prep-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Reduction of an alkyl isocyanide ($R-NC$) with $Na/C_2H_5OH$ yields:",
+    "options": [
+      {
+        "id": "A",
+        "text": "A primary amine, $RCH_2NH_2$"
+      },
+      {
+        "id": "B",
+        "text": "A primary amine, $RNH_2$, and $HCOOH$"
+      },
+      {
+        "id": "C",
+        "text": "A secondary amine, $RNHCH_3$"
+      },
+      {
+        "id": "D",
+        "text": "A tertiary amine, $RN(CH_3)_2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Unlike nitriles ($R-CN$, Mendius reaction), alkyl isocyanides ($R-NC$) have the alkyl group bonded to nitrogen; reduction with $Na/C_2H_5OH$ gives the secondary amine $RNHCH_3$."
+  },
+  {
+    "id": "prep-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement correctly distinguishes the ammonolysis of alcohols ($ROH + NH_3$ over $Al_2O_3$ or $ThO_2$ at $350^\\circ\\text{C}$–$400^\\circ\\text{C}$) from the ammonolysis of alkyl halides?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only $1^\\circ$ amine is formed from alcohols"
+      },
+      {
+        "id": "B",
+        "text": "Quaternary ammonium hydroxide is not formed from alcohols"
+      },
+      {
+        "id": "C",
+        "text": "Excess $NH_3$ gives $3^\\circ$ amine as the main product from alcohols"
+      },
+      {
+        "id": "D",
+        "text": "Alkenes are the major product from alcohols"
+      }
+    ],
+    "answer": "B",
+    "solution": "Ammonolysis of alcohols over $Al_2O_3$ or $ThO_2$ at $350^\\circ\\text{C}$–$400^\\circ\\text{C}$ yields $1^\\circ$, $2^\\circ$, and $3^\\circ$ amines (with $1^\\circ$ amine major when $NH_3$ is in excess), but quaternary ammonium hydroxide is not formed."
+  },
+  {
+    "id": "prep-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In Hofmann's bromamide reaction ($RCONH_2 + Br_2 + 4KOH$), the alkyl group $R$ migrates from carbon to nitrogen to form which key intermediate just before hydrolysis to $RNH_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acyl azide ($RCON_3$)"
+      },
+      {
+        "id": "B",
+        "text": "Alkyl isocyanide ($R-NC$)"
+      },
+      {
+        "id": "C",
+        "text": "Alkyl isocyanate ($O=C=N-R$)"
+      },
+      {
+        "id": "D",
+        "text": "N-alkyl phthalimide"
+      }
+    ],
+    "answer": "C",
+    "solution": "After deprotonation of the N-bromoamide intermediate ($RCONHBr$) to $RCON^-Br$, loss of $Br^-$ and migration of $R$ yields the alkyl isocyanate intermediate ($O=C=N-R$), which hydrolyzes to $RNH_2$ and $CO_2$ ($K_2CO_3$)."
+  },
+  {
+    "id": "prep-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following combinations of starting material and method will NOT produce aniline ($C_6H_5NH_2$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Benzamide + $Br_2 + 4KOH$"
+      },
+      {
+        "id": "B",
+        "text": "Benzoic acid + $N_3H$ in conc. $H_2SO_4$, followed by $H_2O$"
+      },
+      {
+        "id": "C",
+        "text": "Potassium phthalimide + iodobenzene, followed by hydrolysis"
+      },
+      {
+        "id": "D",
+        "text": "Phenyl magnesium bromide + $ClNH_2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Gabriel phthalimide synthesis is used for pure aliphatic primary amines; aniline is not formed by this reaction. The other three methods (Hofmann bromamide, Schmidt reaction, and Grignard + chloramine) can form aniline."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "elg-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is the correct order of electronegativity among the halogens on the Pauling scale?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{I} < \\text{Br} < \\text{F} < \\text{Cl}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{F} > \\text{Cl} > \\text{Br} > \\text{I}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{I} > \\text{Br} > \\text{F} > \\text{Cl}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{F} < \\text{Cl} < \\text{Br} < \\text{I}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Electronegativity decreases down Group 17 as atomic size increases: $\\text{F}\\ (4.0) > \\text{Cl}\\ (3.0) > \\text{Br}\\ (2.8) > \\text{I}\\ (2.5)$. Unlike electron affinity ($\\text{Cl} > \\text{F}$), electronegativity is highest for fluorine."
+  },
+  {
+    "id": "elg-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which pair of elements has nearly identical electronegativity values on the Pauling scale?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{C}$ and $\\text{N}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{B}$ and $\\text{Al}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{N}$ and $\\text{Cl}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{O}$ and $\\text{S}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "On the Pauling scale, $\\text{N} = \\text{Cl} = 3.0$. Other equal-EN pairs include $\\text{C} = \\text{S} = \\text{I} = 2.5$, $\\text{P} = \\text{H} = 2.1$, $\\text{Cs} = \\text{Fr} = 0.7$, and $\\text{Be} = \\text{Al} = 1.5$."
+  },
+  {
+    "id": "elg-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The electronegativities of $\\text{F}$ and $\\text{H}$ are $4.0$ and $2.1$, respectively. According to the Hannay-Smith formula, what is the percent ionic character in the $\\text{H}-\\text{F}$ bond?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$43\\%$"
+      },
+      {
+        "id": "B",
+        "text": "$34\\%$"
+      },
+      {
+        "id": "C",
+        "text": "$94\\%$"
+      },
+      {
+        "id": "D",
+        "text": "$39\\%$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using the Hannay-Smith formula with $\\Delta X = 4.0 - 2.1 = 1.9$: $\\text{Ionic \\%} = 16(1.9) + 3.5(1.9)^2 = 30.4 + 12.635 \\approx 43\\%$."
+  },
+  {
+    "id": "elg-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is the electronegativity of gallium ($\\text{Ga}$) greater than that of aluminum ($\\text{Al}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gallium has a half-filled $p$-subshell"
+      },
+      {
+        "id": "B",
+        "text": "Transition contraction increases $Z_{\\text{eff}}$ in gallium"
+      },
+      {
+        "id": "C",
+        "text": "Gallium has a larger atomic radius than aluminum"
+      },
+      {
+        "id": "D",
+        "text": "Lanthanide contraction occurs before gallium"
+      }
+    ],
+    "answer": "B",
+    "solution": "In Group 13 (IIIA), $\\text{EN}$ of $\\text{Ga}$ ($1.6$) is greater than $\\text{EN}$ of $\\text{Al}$ ($1.5$) because of transition contraction ($+18$ nuclear charge across the $3d$ series with poor $d$-electron shielding)."
+  },
+  {
+    "id": "elg-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If the ionization potential and electron affinity of an element are $11.2\\text{ eV}$ and $2.8\\text{ eV}$, respectively, what is its electronegativity on the Pauling scale using the approximate Mulliken relation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.5$"
+      },
+      {
+        "id": "B",
+        "text": "$2.5$"
+      },
+      {
+        "id": "C",
+        "text": "$3.0$"
+      },
+      {
+        "id": "D",
+        "text": "$5.0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "When $\\text{IP}$ and $\\text{EA}$ are in $\\text{eV}$, $X_p = \\frac{\\text{IP} + \\text{EA}}{5.6} = \\frac{11.2 + 2.8}{5.6} = \\frac{14.0}{5.6} = 2.5$."
+  },
+  {
+    "id": "elg-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following sets consists ONLY of neutral oxides?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CO}, \\text{NO}, \\text{NO}_2, \\text{N}_2\\text{O}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CO}, \\text{H}_2\\text{O}, \\text{NO}, \\text{N}_2\\text{O}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{ZnO}, \\text{BeO}, \\text{CO}, \\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{H}_2\\text{O}, \\text{NO}, \\text{MnO}_2, \\text{N}_2\\text{O}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The four neutral oxides are $\\text{CO}$, $\\text{H}_2\\text{O}$, $\\text{NO}$, and $\\text{N}_2\\text{O}$. $\\text{NO}_2$ is acidic, while $\\text{ZnO}$, $\\text{BeO}$, and $\\text{MnO}_2$ are amphoteric."
+  }
+]

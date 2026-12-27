@@ -1,0 +1,158 @@
+[
+  {
+    "id": "neut-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why is enthalpy of neutralisation defined for $1\\text{ gram equivalent}$ of acid and $1\\text{ gram equivalent}$ of base rather than $1\\text{ mole}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because $1\\text{ gram equivalent}$ of any acid always liberates $1\\text{ mol}$ of $\\text{H}^+$ ions on complete dissociation."
+      },
+      {
+        "id": "B",
+        "text": "Because $1\\text{ mole}$ of any acid always liberates $1\\text{ mol}$ of $\\text{H}^+$ ions."
+      },
+      {
+        "id": "C",
+        "text": "Because gram equivalents do not depend on whether the solution is aqueous."
+      },
+      {
+        "id": "D",
+        "text": "Because neutralisation reactions are endothermic when measured per mole."
+      }
+    ],
+    "answer": "A",
+    "solution": "One mole of a polybasic acid such as $\\text{H}_2\\text{SO}_4$ or $\\text{H}_3\\text{PO}_4$ gives $2\\text{ mol}$ or $3\\text{ mol}$ of $\\text{H}^+$ ions, respectively, whereas $1\\text{ gram equivalent}$ of any acid liberates exactly $1\\text{ mol}$ of $\\text{H}^+$ ions on complete dissociation."
+  },
+  {
+    "id": "neut-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the standard enthalpy of neutralisation of any strong acid with any strong base in dilute aqueous solution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-55.9\\text{ kJ/eq}$"
+      },
+      {
+        "id": "B",
+        "text": "$-57.1\\text{ kJ/eq}$ (or $-13.7\\text{ kcal/eq}$)"
+      },
+      {
+        "id": "C",
+        "text": "$+57.1\\text{ kJ/eq}$ (or $+13.7\\text{ kcal/eq}$)"
+      },
+      {
+        "id": "D",
+        "text": "$-27.4\\text{ kJ/eq}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Strong acids and strong bases are completely ionised in dilute aqueous solution, so neutralisation reduces to $\\text{H}^+\\text{(aq)} + \\text{OH}^-\\text{(aq)} \\rightarrow \\text{H}_2\\text{O(l)}$, which has $\\Delta_{\\text{neut}} H = -57.1\\text{ kJ/eq} = -13.7\\text{ kcal/eq}$."
+  },
+  {
+    "id": "neut-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The enthalpy of neutralisation of $\\text{CH}_3\\text{COOH(aq)}$ with $\\text{NaOH(aq)}$ is $-55.9\\text{ kJ/eq}$, while that of $\\text{HCl(aq)}$ with $\\text{NaOH(aq)}$ is $-57.1\\text{ kJ/eq}$. What is the enthalpy of ionisation of $\\text{CH}_3\\text{COOH(aq)}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-1.2\\text{ kJ/mol}$"
+      },
+      {
+        "id": "B",
+        "text": "$+1.2\\text{ kJ/mol}$"
+      },
+      {
+        "id": "C",
+        "text": "$+113.0\\text{ kJ/mol}$"
+      },
+      {
+        "id": "D",
+        "text": "$-113.0\\text{ kJ/mol}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $\\Delta H_{\\text{neut}}(\\text{NaOH}/\\text{CH}_3\\text{COOH}) = \\Delta H_{\\text{ion}}(\\text{CH}_3\\text{COOH}) + \\Delta H_{\\text{neut}}(\\text{H}^+/\\text{OH}^-)$: $-55.9 = \\Delta H_{\\text{ion}}(\\text{CH}_3\\text{COOH}) - 57.1$, which gives $\\Delta H_{\\text{ion}}(\\text{CH}_3\\text{COOH}) = +1.2\\text{ kJ/eq}$ (or $+1.2\\text{ kJ/mol}$ since $\\text{CH}_3\\text{COOH}$ is monobasic)."
+  },
+  {
+    "id": "neut-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Acids $\\text{HA}$, $\\text{HB}$, and $\\text{HC}$ are neutralised separately by $\\text{NaOH}$, giving $\\Delta_{\\text{neut}} H$ values of $-12.1$, $-3.9$, and $-7.2\\text{ kcal/eq}$, respectively. What is the increasing order of their acidic strength?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{HA} < \\text{HC} < \\text{HB}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{HB} < \\text{HC} < \\text{HA}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{HC} < \\text{HB} < \\text{HA}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{HB} < \\text{HA} < \\text{HC}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The enthalpy of ionisation for each acid is $\\Delta H_{\\text{ion}} = \\Delta_{\\text{neut}} H - (-13.7)$, giving $+1.6\\text{ kcal/eq}$ for $\\text{HA}$, $+9.8\\text{ kcal/eq}$ for $\\text{HB}$, and $+6.5\\text{ kcal/eq}$ for $\\text{HC}$. Smaller $\\Delta H_{\\text{ion}}$ means a stronger acid, so the increasing order is $\\text{HB} < \\text{HC} < \\text{HA}$."
+  },
+  {
+    "id": "neut-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The enthalpy of neutralisation of oxalic acid ($\\text{H}_2\\text{C}_2\\text{O}_4$) by $\\text{NaOH}$ is $-8.7\\text{ kcal/mol}$. What is the enthalpy of ionisation ($\\Delta_{\\text{ion}} H$) of oxalic acid in $\\text{kcal/mol}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$+5.0\\text{ kcal/mol}$"
+      },
+      {
+        "id": "B",
+        "text": "$+18.7\\text{ kcal/mol}$"
+      },
+      {
+        "id": "C",
+        "text": "$-18.7\\text{ kcal/mol}$"
+      },
+      {
+        "id": "D",
+        "text": "$+22.4\\text{ kcal/mol}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "One mole of $\\text{H}_2\\text{C}_2\\text{O}_4$ provides $2\\text{ equivalents}$ of $\\text{H}^+$, so complete neutralisation of $2\\text{ mol}$ of $\\text{H}^+$ with $\\text{OH}^-$ releases $2 \\times (-13.7) = -27.4\\text{ kcal/mol}$. Thus, $-27.4 + \\Delta_{\\text{ion}} H = -8.7$, giving $\\Delta_{\\text{ion}} H = +18.7\\text{ kcal/mol}$."
+  },
+  {
+    "id": "neut-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For the neutralisation of a weak acid $\\text{HA}$ with a weak base $\\text{BOH}$ in dilute aqueous solution, if $\\Delta H_{\\text{ion}}(\\text{HA}) = +4.2\\text{ kJ/eq}$ and $\\Delta H_{\\text{ion}}(\\text{BOH}) = +5.9\\text{ kJ/eq}$, what is $\\Delta H_{\\text{neut}}(\\text{BOH}/\\text{HA})$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-67.2\\text{ kJ/eq}$"
+      },
+      {
+        "id": "B",
+        "text": "$-47.0\\text{ kJ/eq}$"
+      },
+      {
+        "id": "C",
+        "text": "$-55.4\\text{ kJ/eq}$"
+      },
+      {
+        "id": "D",
+        "text": "$+47.0\\text{ kJ/eq}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using the general formula $\\Delta H_{\\text{neut}}(\\text{BOH}/\\text{HA}) = \\Delta H_{\\text{ion}}(\\text{HA}) + \\Delta H_{\\text{ion}}(\\text{BOH}) + \\Delta H_{\\text{neut}}(\\text{H}^+/\\text{OH}^-)$, we get $4.2 + 5.9 + (-57.1) = -47.0\\text{ kJ/eq}$."
+  }
+]

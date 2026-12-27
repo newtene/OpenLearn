@@ -1,0 +1,158 @@
+[
+  {
+    "id": "mot-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement correctly contrasts an atomic orbital (AO) with a molecular orbital (MO) according to Molecular Orbital Theory?",
+    "options": [
+      {
+        "id": "A",
+        "text": "An AO is polycentric whereas an MO is monocentric."
+      },
+      {
+        "id": "B",
+        "text": "An AO is monocentric whereas an MO is polycentric."
+      },
+      {
+        "id": "C",
+        "text": "Both AOs and MOs are influenced by only one nucleus."
+      },
+      {
+        "id": "D",
+        "text": "The number of MOs formed is always half the number of combining AOs."
+      }
+    ],
+    "answer": "B",
+    "solution": "In an atomic orbital, an electron is influenced by one nucleus (monocentric), whereas in a molecular orbital it is influenced by two or more nuclei (polycentric). The number of MOs formed equals the number of combining AOs."
+  },
+  {
+    "id": "mot-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $N_b$ is the number of electrons in bonding molecular orbitals and $N_a$ is the number of electrons in antibonding molecular orbitals, what is the bond order of $\\text{Be}_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$2$"
+      },
+      {
+        "id": "D",
+        "text": "$0.5$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The MO configuration of $\\text{Be}_2$ ($8$ electrons) is $(\\sigma_{1s})^2(\\sigma^*_{1s})^2(\\sigma_{2s})^2(\\sigma^*_{2s})^2$, giving $N_b = 4$ and $N_a = 4$. Thus, $\\text{B.O.} = \\frac{1}{2}(4 - 4) = 0$, so $\\text{Be}_2$ does not exist."
+  },
+  {
+    "id": "mot-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Taking the $z$-axis as the internuclear axis, which pair of atomic orbitals has zero net overlap and therefore cannot combine to form a molecular orbital?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2s$ and $2p_z$"
+      },
+      {
+        "id": "B",
+        "text": "$2p_z$ and $2p_z$"
+      },
+      {
+        "id": "C",
+        "text": "$2s$ and $2p_y$"
+      },
+      {
+        "id": "D",
+        "text": "$2p_x$ and $2p_x$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Along the $z$-axis, $2s$ and $2p_y$ have different symmetries: the positive and negative lobes of $2p_y$ overlap equally with the spherical $2s$ orbital, resulting in zero net overlap."
+  },
+  {
+    "id": "mot-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is the $\\text{B}_2$ molecule experimentally observed to be paramagnetic?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because $\\sigma_{2p_z}$ is lower in energy than $\\pi_{2p_x}$ and $\\pi_{2p_y}$, leaving two unpaired electrons in $\\sigma_{2p_z}$."
+      },
+      {
+        "id": "B",
+        "text": "Because $s$-$p$ mixing reverses the order so $\\pi_{2p_x} = \\pi_{2p_y} < \\sigma_{2p_z}$, placing one electron each in $\\pi_{2p_x}$ and $\\pi_{2p_y}$."
+      },
+      {
+        "id": "C",
+        "text": "Because $\\text{B}_2$ has $12$ electrons and two occupy $\\pi^*_{2p_x}$ and $\\pi^*_{2p_y}$."
+      },
+      {
+        "id": "D",
+        "text": "Because antibonding $\\sigma^*_{2s}$ contains only one electron."
+      }
+    ],
+    "answer": "B",
+    "solution": "In $\\text{B}_2$ ($10$ electrons), $s$-$p$ mixing places the degenerate $\\pi_{2p_x} = \\pi_{2p_y}$ orbitals below $\\sigma_{2p_z}$. By Hund's rule, the last two electrons enter $\\pi_{2p_x}^1$ and $\\pi_{2p_y}^1$ with parallel spins, making $\\text{B}_2$ paramagnetic."
+  },
+  {
+    "id": "mot-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which set of symmetry labels correctly describes $\\sigma_p$ (bonding), $\\sigma^*_p$ (antibonding), $\\pi$ (bonding), and $\\pi^*$ (antibonding) molecular orbitals, in that order?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$g, u, g, u$"
+      },
+      {
+        "id": "B",
+        "text": "$u, g, u, g$"
+      },
+      {
+        "id": "C",
+        "text": "$g, u, u, g$"
+      },
+      {
+        "id": "D",
+        "text": "$u, g, g, u$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Rotating about the internuclear axis and then a perpendicular axis keeps the lobe signs unchanged for $\\sigma_p$ ($g$) and $\\pi^*$ ($g$), while reversing the lobe signs for $\\sigma^*_p$ ($u$) and $\\pi$ ($u$)."
+  },
+  {
+    "id": "mot-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly explains both the trend in halogen colours ($\\text{F}_2$ to $\\text{I}_2$) and how ionisation energy of a molecule compares with that of its atom?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The HOMO–LUMO energy gap increases down Group $17$; a molecule has lower ionisation energy than its atom if its HOMO is higher in energy than the atomic orbital."
+      },
+      {
+        "id": "B",
+        "text": "The HOMO–LUMO energy gap decreases down Group $17$; a molecule has lower ionisation energy than its atom if its HOMO is higher in energy than the atomic orbital."
+      },
+      {
+        "id": "C",
+        "text": "The HOMO–LUMO energy gap decreases down Group $17$; a molecule has higher ionisation energy than its atom if its HOMO is higher in energy than the atomic orbital."
+      },
+      {
+        "id": "D",
+        "text": "Halogen colours arise from $d$-$d$ transitions; molecular ionisation energy is always equal to atomic ionisation energy."
+      }
+    ],
+    "answer": "B",
+    "solution": "Down Group $17$ ($\\text{F}_2$ to $\\text{I}_2$), the HOMO–LUMO gap decreases, producing colours from yellow ($\\text{F}_2$) to violet ($\\text{I}_2$). When a molecule's HOMO is higher in energy than the atomic orbital, electron removal is easier, giving a lower ionisation energy."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ald-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which aldehyde cannot be prepared by Rosenmund's reduction because its corresponding acyl chloride decomposes into $\\text{CO}$ and $\\text{HCl}$ at room temperature?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Formaldehyde ($\\text{HCHO}$)"
+      },
+      {
+        "id": "B",
+        "text": "Acetaldehyde ($\\text{CH}_3\\text{CHO}$)"
+      },
+      {
+        "id": "C",
+        "text": "Propanal ($\\text{C}_2\\text{H}_5\\text{CHO}$)"
+      },
+      {
+        "id": "D",
+        "text": "Benzaldehyde ($\\text{C}_6\\text{H}_5\\text{CHO}$)"
+      }
+    ],
+    "answer": "A",
+    "solution": "Formaldehyde ($\\text{HCHO}$) cannot be prepared by Rosenmund's reduction because formyl chloride ($\\text{HCOCl}$) is highly unstable at room temperature and decomposes into $\\text{CO} + \\text{HCl}$."
+  },
+  {
+    "id": "ald-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In Stephen's reduction, an alkyl cyanide ($\\text{R-CN}$) is converted into an aldehyde ($\\text{RCHO}$) using which set of reagents?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{H}_2$, $\\text{Pd/BaSO}_4$ poisoned with quinoline"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{SnCl}_2/\\text{HCl}$ followed by $\\text{H}_3\\text{O}^+$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CrO}_2\\text{Cl}_2$ in $\\text{CS}_2$ followed by $\\text{H}_3\\text{O}^+$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{CO}, \\text{HCl}$ with anhydrous $\\text{AlCl}_3/\\text{CuCl}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Stephen's reduction treats an alkyl cyanide with $\\text{SnCl}_2/\\text{HCl}$ to form an imine ($\\text{R-CH=NH}$), which on acid hydrolysis ($\\text{H}_3\\text{O}^+$) yields the aldehyde ($\\text{RCHO}$) and $\\text{NH}_3 \\uparrow$."
+  },
+  {
+    "id": "ald-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If propionyl chloride ($\\text{C}_2\\text{H}_5\\text{COCl}$) is treated with $\\text{H}_2$ over unpoisoned $\\text{Pd}$ (without $\\text{BaSO}_4$ and quinoline/sulphur), what is the final product?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{C}_2\\text{H}_5\\text{CHO}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{C}_2\\text{H}_5\\text{CH}_2\\text{OH}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{C}_2\\text{H}_5\\text{COOH}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{C}_3\\text{H}_8$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In Rosenmund's reduction, quinoline or sulphur poisons $\\text{Pd/BaSO}_4$ to stop the reaction at the aldehyde stage. When only unpoisoned $\\text{Pd}$ is used, further reduction of the aldehyde occurs to give the primary alcohol $\\text{C}_2\\text{H}_5\\text{CH}_2\\text{OH}$."
+  },
+  {
+    "id": "ald-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which reaction conditions convert an ester ($\\text{RCOOR}'$) or a nitrile ($\\text{RCN}$) cleanly into an aldehyde ($\\text{RCHO}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "(i) $\\text{DIBAL-H}$, hexane, $-78^\\circ\\text{C}$; (ii) $\\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{SnCl}_2/\\text{HCl}$ at room temperature for both esters and nitriles"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CHCl}_3$ + aq. $\\text{NaOH}$ at $60^\\circ\\text{C}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{CrO}_2\\text{Cl}_2$ in $\\text{CS}_2$ followed by $\\text{H}_3\\text{O}^+$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Both esters and nitriles are reduced to aldehydes by treating them with $\\text{DIBAL-H}$ in hexane at low temperature ($-78^\\circ\\text{C}$), followed by hydrolysis of the intermediate with $\\text{H}_2\\text{O}$."
+  },
+  {
+    "id": "ald-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Phenol is treated separately with: (X) liquid $\\text{HCN} + \\text{HCl}$ gas in the presence of anhydrous $\\text{AlCl}_3$ followed by $\\text{H}_2\\text{O}$, and (Y) $\\text{CHCl}_3 + \\text{aq. NaOH}$ at $60^\\circ\\text{C}$ followed by $\\text{H}^+/\\text{H}_2\\text{O}$. What are the major products of (X) and (Y)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "(X) Salicylaldehyde; (Y) $p$-hydroxybenzaldehyde"
+      },
+      {
+        "id": "B",
+        "text": "(X) $p$-hydroxybenzaldehyde; (Y) Salicylaldehyde"
+      },
+      {
+        "id": "C",
+        "text": "(X) Benzaldehyde; (Y) Salicylic acid"
+      },
+      {
+        "id": "D",
+        "text": "(X) $p$-hydroxybenzaldehyde; (Y) Salicylic acid"
+      }
+    ],
+    "answer": "B",
+    "solution": "(X) is the Gattermann aldehyde synthesis, which proceeds via $\\text{HN=CHCl}$ and yields mainly $p$-hydroxybenzaldehyde. (Y) is the Reimer-Tiemann reaction with $\\text{CHCl}_3$, which yields $o$-hydroxybenzaldehyde (salicylaldehyde)."
+  },
+  {
+    "id": "ald-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly contrasts the Etard reaction, the Gattermann-Koch reaction, and the Reimer-Tiemann reaction with $\\text{CCl}_4$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Etard reaction uses $\\text{CrO}_2\\text{Cl}_2$ on benzene; Gattermann-Koch uses $\\text{CO}, \\text{HCl}$ on toluene; Reimer-Tiemann with $\\text{CCl}_4$ gives salicylaldehyde."
+      },
+      {
+        "id": "B",
+        "text": "Etard reaction oxidizes toluene via $\\text{C}_6\\text{H}_5\\text{CH(OCrOHCl}_2)_2$ to benzaldehyde; Gattermann-Koch formylates benzene with $\\text{CO}, \\text{HCl}$ and anhy. $\\text{AlCl}_3/\\text{CuCl}$; Reimer-Tiemann with $\\text{CCl}_4$ gives salicylic acid."
+      },
+      {
+        "id": "C",
+        "text": "Etard reaction uses $\\text{LiAlH(t-BuO)}_3$; Gattermann-Koch uses $\\text{HCN}, \\text{HCl}$; Reimer-Tiemann with $\\text{CCl}_4$ gives $p$-hydroxybenzaldehyde."
+      },
+      {
+        "id": "D",
+        "text": "Etard reaction oxidizes phenol to salicylaldehyde; Gattermann-Koch converts benzoic acid to benzaldehyde; Reimer-Tiemann with $\\text{CCl}_4$ gives benzaldehyde."
+      }
+    ],
+    "answer": "B",
+    "solution": "In the Etard reaction, methylbenzene (toluene) reacts with $\\text{CrO}_2\\text{Cl}_2$ to form the chromium complex $\\text{C}_6\\text{H}_5\\text{CH(OCrOHCl}_2)_2$, which hydrolyzes to benzaldehyde. Gattermann-Koch converts benzene to benzaldehyde using $\\text{CO}, \\text{HCl}$ with anhydrous $\\text{AlCl}_3/\\text{CuCl}$. In the Reimer-Tiemann reaction, using $\\text{CCl}_4$ instead of $\\text{CHCl}_3$ on phenol yields salicylic acid."
+  }
+]

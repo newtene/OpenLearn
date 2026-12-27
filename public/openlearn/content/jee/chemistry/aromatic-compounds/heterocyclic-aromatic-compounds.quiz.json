@@ -1,0 +1,158 @@
+[
+  {
+    "id": "het-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is a benzenoid heteroaromatic compound?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pyrrole"
+      },
+      {
+        "id": "B",
+        "text": "Furan"
+      },
+      {
+        "id": "C",
+        "text": "Pyridine"
+      },
+      {
+        "id": "D",
+        "text": "Thiophene"
+      }
+    ],
+    "answer": "C",
+    "solution": "Pyridine preserves the six-membered ring and is classified as a benzenoid heteroaromatic compound, whereas pyrrole, furan, and thiophene are five-membered non-benzenoid heteroaromatic compounds."
+  },
+  {
+    "id": "het-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In non-benzenoid five-membered heteroaromatic compounds such as pyrrole, furan, and thiophene, what is the role of the heteroatom's formally non-bonding electron pair?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It remains completely separated from the aromatic $\\pi$-system."
+      },
+      {
+        "id": "B",
+        "text": "It becomes part of the $(4n + 2)\\pi$ aromatic $\\pi$-system."
+      },
+      {
+        "id": "C",
+        "text": "It is lost as a proton during electrophilic substitution."
+      },
+      {
+        "id": "D",
+        "text": "It converts the ring into an antiaromatic $4\\pi$ system."
+      }
+    ],
+    "answer": "B",
+    "solution": "A five-membered ring has only $4\\pi$ electrons from its two double bonds, so a formally non-bonding pair of electrons on the heteroatom ($\\text{N}$, $\\text{O}$, or $\\text{S}$) participates in the $(4n + 2)\\pi = 6\\pi$ aromatic $\\pi$-system."
+  },
+  {
+    "id": "het-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which set of compounds consists exclusively of benzenoid heteroaromatic compounds?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pyridine, quinoline, pyrimidine"
+      },
+      {
+        "id": "B",
+        "text": "Pyridine, pyrrole, pyrimidine"
+      },
+      {
+        "id": "C",
+        "text": "Quinoline, furan, thiophene"
+      },
+      {
+        "id": "D",
+        "text": "Pyrimidine, pyrrole, furan"
+      }
+    ],
+    "answer": "A",
+    "solution": "Pyridine, quinoline, and pyrimidine all preserve the six-membered benzenoid ring structure in which the nitrogen lone pairs are separated from the aromatic $\\pi$-system."
+  },
+  {
+    "id": "het-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Compared to benzene, the reactivity of pyridine toward electrophilic aromatic substitution is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Higher, because nitrogen donates its lone pair into the $\\pi$-system."
+      },
+      {
+        "id": "B",
+        "text": "Identical, because both have $6\\pi$ electrons."
+      },
+      {
+        "id": "C",
+        "text": "Lower, because of the electronegativity of the nitrogen atom."
+      },
+      {
+        "id": "D",
+        "text": "Higher, because position 4 stabilizes the arenium ion."
+      }
+    ],
+    "answer": "C",
+    "solution": "In pyridine, the non-bonding lone pair on nitrogen is separated from the aromatic $\\pi$-system, and the electronegativity of the nitrogen atom withdraws electron density, reducing pyridine's reactivity relative to benzene toward electrophiles."
+  },
+  {
+    "id": "het-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In electrophilic substitution of pyridine, why is attack at position 4 disfavored compared to attack at position 3?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Attack at position 4 forms only two resonance structures, whereas attack at position 3 forms four."
+      },
+      {
+        "id": "B",
+        "text": "Attack at position 4 produces a resonance contributor (4b) in which the valence of nitrogen is left unfilled."
+      },
+      {
+        "id": "C",
+        "text": "Position 4 is sterically blocked by the nitrogen lone pair."
+      },
+      {
+        "id": "D",
+        "text": "Attack at position 3 keeps all six ring atoms $sp^2$ hybridized in the intermediate."
+      }
+    ],
+    "answer": "B",
+    "solution": "Both position 3 (3a–3d) and position 4 (4a–4d) give four resonance structures, but contributor 4b from attack at position 4 leaves the valence of nitrogen unfilled an unfavourable situation not encountered in 3a–3d."
+  },
+  {
+    "id": "het-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly contrasts the rate-determining step of electrophilic aromatic substitution in pyridine at position 3 with that of benzene?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both form an arenium ion intermediate with an $sp^3$-hybridized carbon at the site of attack, but pyridine's intermediate is destabilized by nitrogen's electronegativity."
+      },
+      {
+        "id": "B",
+        "text": "Pyridine reacts faster than benzene because its intermediate is stabilized by nitrogen's lone pair."
+      },
+      {
+        "id": "C",
+        "text": "In pyridine, proton loss (Step 2) is the slow rate-determining step because nitrogen holds the proton tightly."
+      },
+      {
+        "id": "D",
+        "text": "Pyridine does not lose aromaticity in Step 1 because it is a benzenoid heterocycle."
+      }
+    ],
+    "answer": "A",
+    "solution": "In EAS, Step 1 is the slow, endothermic formation of an arenium ion where the attacked carbon becomes $sp^3$-hybridized. In pyridine, the electronegative nitrogen destabilizes this positively charged intermediate relative to benzene, slowing the reaction, while attack at position 3 avoids an unfilled-valence nitrogen contributor."
+  }
+]

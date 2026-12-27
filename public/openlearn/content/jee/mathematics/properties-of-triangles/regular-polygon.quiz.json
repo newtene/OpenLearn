@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pol-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A regular hexagon is inscribed in a circle of radius $r = 8\\text{ cm}$. What is its perimeter?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$24\\text{ cm}$"
+      },
+      {
+        "id": "B",
+        "text": "$48\\text{ cm}$"
+      },
+      {
+        "id": "C",
+        "text": "$48\\sqrt{3}\\text{ cm}$"
+      },
+      {
+        "id": "D",
+        "text": "$96\\text{ cm}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For an inscribed regular polygon of $n$ sides in a circle of radius $r$, the perimeter is $P = 2nr\\sin\\left(\\frac{\\pi}{n}\\right)$. Putting $n = 6$ and $r = 8$ gives $P = 2(6)(8)\\sin\\left(\\frac{\\pi}{6}\\right) = 96 \\times \\frac{1}{2} = 48\\text{ cm}$."
+  },
+  {
+    "id": "pol-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A regular square ($n = 4$) is circumscribed about a circle of radius $r = 5\\text{ cm}$. What is the area of the square?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$25\\text{ cm}^2$"
+      },
+      {
+        "id": "B",
+        "text": "$50\\text{ cm}^2$"
+      },
+      {
+        "id": "C",
+        "text": "$100\\text{ cm}^2$"
+      },
+      {
+        "id": "D",
+        "text": "$200\\text{ cm}^2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For a regular polygon of $n$ sides circumscribed about a circle of radius $r$, the area is $A = nr^2\\tan\\left(\\frac{\\pi}{n}\\right)$. Putting $n = 4$ and $r = 5$ gives $A = 4(5^2)\\tan\\left(\\frac{\\pi}{4}\\right) = 4(25)(1) = 100\\text{ cm}^2$."
+  },
+  {
+    "id": "pol-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A regular polygon inscribed in a circle has side length $a = 12\\text{ cm}$ and apothem $h = 6\\sqrt{3}\\text{ cm}$. How many sides does the polygon have?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4$"
+      },
+      {
+        "id": "B",
+        "text": "$6$"
+      },
+      {
+        "id": "C",
+        "text": "$8$"
+      },
+      {
+        "id": "D",
+        "text": "$12$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $a = 2h\\tan\\left(\\frac{\\pi}{n}\\right)$, we get $12 = 2(6\\sqrt{3})\\tan\\left(\\frac{\\pi}{n}\\right)$, so $\\tan\\left(\\frac{\\pi}{n}\\right) = \\frac{12}{12\\sqrt{3}} = \\frac{1}{\\sqrt{3}}$. Since $n \\ge 3$, $\\frac{\\pi}{n} = \\frac{\\pi}{6}$, which gives $n = 6$."
+  },
+  {
+    "id": "pol-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A regular polygon of $n$ sides has circumradius $R$ and inradius (apothem) $r$. What is the ratio $\\frac{r}{R}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sin\\left(\\frac{\\pi}{n}\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\cos\\left(\\frac{\\pi}{n}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\tan\\left(\\frac{\\pi}{n}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\cos\\left(\\frac{2\\pi}{n}\\right)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The side length satisfies both $a = 2R\\sin\\left(\\frac{\\pi}{n}\\right)$ and $a = 2r\\tan\\left(\\frac{\\pi}{n}\\right)$. Equating them gives $R\\sin\\left(\\frac{\\pi}{n}\\right) = r\\frac{\\sin(\\pi/n)}{\\cos(\\pi/n)}$. Since $\\sin\\left(\\frac{\\pi}{n}\\right) > 0$ for $n \\ge 3$, we get $\\frac{r}{R} = \\cos\\left(\\frac{\\pi}{n}\\right)$."
+  },
+  {
+    "id": "pol-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For a fixed circle of radius $r$, let $A_n$ be the area of an inscribed regular $n$-gon and $B_n$ be the area of a circumscribed regular $n$-gon. If $\\frac{A_n}{B_n} = \\frac{3}{4}$, what is the value of $n$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3$"
+      },
+      {
+        "id": "B",
+        "text": "$4$"
+      },
+      {
+        "id": "C",
+        "text": "$6$"
+      },
+      {
+        "id": "D",
+        "text": "$12$"
+      }
+    ],
+    "answer": "C",
+    "solution": "We have $A_n = \\frac{1}{2}nr^2\\sin\\left(\\frac{2\\pi}{n}\\right) = nr^2\\sin\\left(\\frac{\\pi}{n}\\right)\\cos\\left(\\frac{\\pi}{n}\\right)$ and $B_n = nr^2\\tan\\left(\\frac{\\pi}{n}\\right) = nr^2\\frac{\\sin(\\pi/n)}{\\cos(\\pi/n)}$. Thus $\\frac{A_n}{B_n} = \\cos^2\\left(\\frac{\\pi}{n}\\right) = \\frac{3}{4}$. Since $n \\ge 3$, $\\cos\\left(\\frac{\\pi}{n}\\right) = \\frac{\\sqrt{3}}{2}$, giving $\\frac{\\pi}{n} = \\frac{\\pi}{6}$ and $n = 6$."
+  },
+  {
+    "id": "pol-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A regular polygon of $n$ sides has side length $a$, circumradius $R$, and inradius $r$. Which expression equals $R + r$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{a}{2}\\tan\\left(\\frac{\\pi}{2n}\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{a}{2}\\cot\\left(\\frac{\\pi}{2n}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$a\\cot\\left(\\frac{\\pi}{n}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$a\\csc\\left(\\frac{\\pi}{n}\\right)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $R = \\frac{a}{2\\sin(\\pi/n)}$ and $r = \\frac{a}{2\\tan(\\pi/n)} = \\frac{a\\cos(\\pi/n)}{2\\sin(\\pi/n)}$, we have $R + r = \\frac{a}{2} \\cdot \\frac{1 + \\cos(\\pi/n)}{\\sin(\\pi/n)} = \\frac{a}{2} \\cdot \\frac{2\\cos^2(\\pi/2n)}{2\\sin(\\pi/2n)\\cos(\\pi/2n)} = \\frac{a}{2}\\cot\\left(\\frac{\\pi}{2n}\\right)$."
+  }
+]

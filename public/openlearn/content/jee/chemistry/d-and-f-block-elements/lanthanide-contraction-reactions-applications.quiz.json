@@ -1,0 +1,158 @@
+[
+  {
+    "id": "lnc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the primary cause of lanthanide contraction across the series from $\\text{La}^{3+}$ to $\\text{Lu}^{3+}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Strong shielding of $6s^2$ electrons by $(n-2)f$ electrons"
+      },
+      {
+        "id": "B",
+        "text": "Very poor shielding effect of $(n-2)f$ electrons combined with increasing nuclear charge"
+      },
+      {
+        "id": "C",
+        "text": "Complete removal of $5d$ electrons in every lanthanide atom"
+      },
+      {
+        "id": "D",
+        "text": "Decrease in effective nuclear charge from $\\text{Ce}$ to $\\text{Lu}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In lanthanides, added electrons enter deep-seated $(n-2)f$ ($4f$) orbitals. Because $4f$ electrons have a very poor shielding effect on the outermost $6s^2$ electrons, the increasing nuclear charge pulls the electron cloud inward, causing a steady contraction in atomic and ionic size."
+  },
+  {
+    "id": "lnc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which lanthanide compound has a melting point of $2000^\\circ\\text{C}$ and is used in the manufacture of special crucibles and refractories?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CeO}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{La}_2\\text{O}_3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CeS}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Nd}_2\\text{O}_3$"
+      }
+    ],
+    "answer": "C",
+    "solution": "$\\text{CeS}$ has a melting point of $2000^\\circ\\text{C}$ and is used for special crucibles and refractories, whereas $\\text{CeO}_2$, $\\text{La}_2\\text{O}_3$, and $\\text{Nd}_2\\text{O}_3$ are used as glass decolorizing agents."
+  },
+  {
+    "id": "lnc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why do Europium ($\\text{Eu}$) and Ytterbium ($\\text{Yb}$) exhibit unexpectedly large atomic volumes compared to other lanthanides?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They form $+4$ ions in the metallic lattice"
+      },
+      {
+        "id": "B",
+        "text": "They utilize only two electrons in metallic bonding, similar to Barium"
+      },
+      {
+        "id": "C",
+        "text": "They have stronger metallic bonding than Samarium"
+      },
+      {
+        "id": "D",
+        "text": "Their $4f$ orbitals are completely empty"
+      }
+    ],
+    "answer": "B",
+    "solution": "$\\text{Eu}$ ($4f^7 6s^2$) and $\\text{Yb}$ ($4f^{14} 6s^2$) have only two electrons outside stable half-filled ($f^7$) and completely filled ($f^{14}$) configurations. Like $\\text{Ba}$, they use only two electrons in metallic bonding, resulting in weaker bonding and larger atomic volumes."
+  },
+  {
+    "id": "lnc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement correctly describes the trends across the lanthanide series from $\\text{La}$ to $\\text{Lu}$ due to lanthanide contraction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Basic nature of $\\text{Ln(OH)}_3$ increases, while tendency for hydrolysis decreases"
+      },
+      {
+        "id": "B",
+        "text": "Basic and ionic nature decreases, while tendency for hydrolysis and complex salt formation increases"
+      },
+      {
+        "id": "C",
+        "text": "Thermal stability and solubility of salts increase steadily"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{La}^{3+}$ has the greatest tendency to form complex salts"
+      }
+    ],
+    "answer": "B",
+    "solution": "As size decreases from $\\text{La}$ to $\\text{Lu}$, ionization energy increases slightly, so basic and ionic nature decreases ($\\text{La(OH)}_3$ is most basic; $\\text{Lu(OH)}_3$ is least basic). Smaller size and higher charge density increase the tendency for hydrolysis and complex salt formation (greatest for $\\text{Lu}^{3+}$), while thermal stability and solubility of salts decrease."
+  },
+  {
+    "id": "lnc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which pair of observations is a direct consequence of lanthanide contraction on the post-lanthanide ($5d$) transition elements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$r(\\text{Hf}^{4+}) \\gg r(\\text{Zr}^{4+})$ and $5d$ elements have lower electronegativity than $4d$ elements"
+      },
+      {
+        "id": "B",
+        "text": "$r(\\text{Hf}^{4+}) \\approx r(\\text{Zr}^{4+})$ and $5d$ densities are nearly double those of $4d$ elements"
+      },
+      {
+        "id": "C",
+        "text": "$r(\\text{Zr}^{4+}) \\approx r(\\text{Ti}^{4+})$ and $5d$ elements have lower ionization potentials than $4d$ elements"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Hf}^{4+}$ is $9\\%$ larger than $\\text{Zr}^{4+}$ and $4d$ densities are double those of $5d$ elements"
+      }
+    ],
+    "answer": "B",
+    "solution": "Because of lanthanide contraction, $\\text{Hf}^{4+}$ has virtually the same ionic radius as $\\text{Zr}^{4+}$ (unlike $\\text{Zr}^{4+}$, which is $\\sim 9\\%$ larger than $\\text{Ti}^{4+}$). Compact atomic packing with much higher atomic mass makes $5d$ densities nearly double $4d$ densities, and $5d$ elements also show higher ionization potentials and electronegativities."
+  },
+  {
+    "id": "lnc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When a lanthanide metal ($\\text{Ln}$) is heated with carbon at $2773\\text{ K}$ and the resulting $\\text{LnC}_2$ carbide is hydrolyzed, and separately $\\text{Ln}$ is heated with nitrogen, what are the respective products?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CH}_4$ and $\\text{Ln}_3\\text{N}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{C}_2\\text{H}_2$ and $\\text{LnN}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{C}_2\\text{H}_4$ and $\\text{LnN}_3$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{CO}_2$ and $\\text{Ln(NO}_3)_3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Lanthanides react with carbon at $2773\\text{ K}$ to form $\\text{LnC}_2$ (as well as $\\text{Ln}_2\\text{C}_3$ and $\\text{Ln}_3\\text{C}$), and $\\text{MC}_2$-type carbides yield acetylene ($\\text{C}_2\\text{H}_2$) upon hydrolysis. Heated with nitrogen, lanthanides form the nitride $\\text{LnN}$."
+  }
+]

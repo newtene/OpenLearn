@@ -1,0 +1,158 @@
+[
+  {
+    "id": "stp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following expressions involving three non-zero vectors $\\vec{a}, \\vec{b}, \\vec{c}$ is meaningless?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(\\vec{a} \\cdot \\vec{b})\\vec{c}$"
+      },
+      {
+        "id": "B",
+        "text": "$(\\vec{a} \\times \\vec{b}) \\cdot \\vec{c}$"
+      },
+      {
+        "id": "C",
+        "text": "$(\\vec{a} \\cdot \\vec{b}) \\times \\vec{c}$"
+      },
+      {
+        "id": "D",
+        "text": "$(\\vec{a} \\times \\vec{b}) \\times \\vec{c}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Inside the parentheses, $\\vec{a} \\cdot \\vec{b}$ is a scalar. The cross product $\\times$ is only defined between two vectors, so $(\\vec{a} \\cdot \\vec{b}) \\times \\vec{c}$ is meaningless."
+  },
+  {
+    "id": "stp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Find the volume of the parallelepiped whose coterminous edges are $2\\hat{i} - 3\\hat{j} + 4\\hat{k}$, $\\hat{i} + 2\\hat{j} - 2\\hat{k}$, and $3\\hat{i} - \\hat{j} + \\hat{k}$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5$ cubic units"
+      },
+      {
+        "id": "B",
+        "text": "$6$ cubic units"
+      },
+      {
+        "id": "C",
+        "text": "$7$ cubic units"
+      },
+      {
+        "id": "D",
+        "text": "$8$ cubic units"
+      }
+    ],
+    "answer": "C",
+    "solution": "The volume is $V = |\\begin{vmatrix} 2 & -3 & 4 \\\\ 1 & 2 & -2 \\\\ 3 & -1 & 1 \\end{vmatrix}| = |2(2-2) + 3(1+6) + 4(-1-6)| = |0 + 21 - 28| = |-7| = 7$ cubic units."
+  },
+  {
+    "id": "stp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $\\vec{a}, \\vec{b}, \\vec{c}$ are non-coplanar vectors, then the vectors $\\vec{a} + 2\\vec{b} + 3\\vec{c}$, $\\lambda\\vec{b} + 4\\vec{c}$, and $(2\\lambda - 1)\\vec{c}$ are non-coplanar for:",
+    "options": [
+      {
+        "id": "A",
+        "text": "No value of $\\lambda$"
+      },
+      {
+        "id": "B",
+        "text": "All except one value of $\\lambda$"
+      },
+      {
+        "id": "C",
+        "text": "All except two values of $\\lambda$"
+      },
+      {
+        "id": "D",
+        "text": "All values of $\\lambda$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For coplanarity, the determinant of the coefficient matrix in the basis $\\{\\vec{a}, \\vec{b}, \\vec{c}\\}$ must be zero: $\\begin{vmatrix} 1 & 2 & 3 \\\\ 0 & \\lambda & 4 \\\\ 0 & 0 & 2\\lambda - 1 \\end{vmatrix} = \\lambda(2\\lambda - 1) = 0$, which gives $\\lambda = 0$ or $\\lambda = \\frac{1}{2}$. Thus they are non-coplanar for all real values except these two values."
+  },
+  {
+    "id": "stp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $[\\vec{a}\\ \\vec{b}\\ \\vec{c}] = 4$, then $[\\vec{a} \\times \\vec{b}\\ \\ \\vec{b} \\times \\vec{c}\\ \\ \\vec{c} \\times \\vec{a}]$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4$"
+      },
+      {
+        "id": "B",
+        "text": "$8$"
+      },
+      {
+        "id": "C",
+        "text": "$16$"
+      },
+      {
+        "id": "D",
+        "text": "$64$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using the identity $[\\vec{a} \\times \\vec{b}\\ \\ \\vec{b} \\times \\vec{c}\\ \\ \\vec{c} \\times \\vec{a}] = [\\vec{a}\\ \\vec{b}\\ \\vec{c}]^2$, we get $4^2 = 16$."
+  },
+  {
+    "id": "stp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $[\\vec{a} + 2\\vec{b} + 3\\vec{c}\\ \\ 2\\vec{a} + 3\\vec{b} + \\vec{c}\\ \\ 3\\vec{a} + \\vec{b} + 2\\vec{c}] = -18$ where $\\vec{a}, \\vec{b}, \\vec{c}$ are non-coplanar vectors, then the Gram determinant $\\begin{vmatrix} \\vec{a}\\cdot\\vec{a} & \\vec{a}\\cdot\\vec{b} & \\vec{a}\\cdot\\vec{c} \\\\ \\vec{b}\\cdot\\vec{a} & \\vec{b}\\cdot\\vec{b} & \\vec{b}\\cdot\\vec{c} \\\\ \\vec{c}\\cdot\\vec{a} & \\vec{c}\\cdot\\vec{b} & \\vec{c}\\cdot\\vec{c} \\end{vmatrix}$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$3$"
+      },
+      {
+        "id": "C",
+        "text": "$18$"
+      },
+      {
+        "id": "D",
+        "text": "$324$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The coefficient determinant is $\\begin{vmatrix} 1 & 2 & 3 \\\\ 2 & 3 & 1 \\\\ 3 & 1 & 2 \\end{vmatrix} = 1(6-1) - 2(4-3) + 3(2-9) = -18$. Hence $-18[\\vec{a}\\ \\vec{b}\\ \\vec{c}] = -18 \\implies [\\vec{a}\\ \\vec{b}\\ \\vec{c}] = 1$. The Gram determinant equals $[\\vec{a}\\ \\vec{b}\\ \\vec{c}]^2 = 1^2 = 1$."
+  },
+  {
+    "id": "stp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The volume of a parallelepiped with coterminous edges $\\vec{a}, \\vec{b}, \\vec{c}$ is $12$ cubic units. What is the volume of a tetrahedron with coterminous edges $\\vec{a} - \\vec{b}$, $\\vec{b} - \\vec{c}$, and $\\vec{a} + \\vec{b} - \\vec{c}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2$ cubic units"
+      },
+      {
+        "id": "B",
+        "text": "$3$ cubic units"
+      },
+      {
+        "id": "C",
+        "text": "$6$ cubic units"
+      },
+      {
+        "id": "D",
+        "text": "$12$ cubic units"
+      }
+    ],
+    "answer": "A",
+    "solution": "We have $|[\\vec{a}\\ \\vec{b}\\ \\vec{c}]| = 12$. The box product of the new edges is $\\begin{vmatrix} 1 & -1 & 0 \\\\ 0 & 1 & -1 \\\\ 1 & 1 & -1 \\end{vmatrix}[\\vec{a}\\ \\vec{b}\\ \\vec{c}] = 1 \\cdot [\\vec{a}\\ \\vec{b}\\ \\vec{c}]$. Thus the volume of the tetrahedron is $\\frac{1}{6}|[\\vec{a}\\ \\vec{b}\\ \\vec{c}]| = \\frac{12}{6} = 2$ cubic units."
+  }
+]

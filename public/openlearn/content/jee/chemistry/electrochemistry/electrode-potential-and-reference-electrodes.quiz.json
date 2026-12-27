@@ -1,0 +1,158 @@
+[
+  {
+    "id": "pot-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to the IUPAC convention, if an electrode potential value is given without specifying whether it is oxidation or reduction, how should it be treated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "As a reduction potential"
+      },
+      {
+        "id": "B",
+        "text": "As an oxidation potential"
+      },
+      {
+        "id": "C",
+        "text": "As the average of oxidation and reduction potentials"
+      },
+      {
+        "id": "D",
+        "text": "As zero unless measured against a calomel electrode"
+      }
+    ],
+    "answer": "A",
+    "solution": "By IUPAC convention, any given electrode potential value is regarded as a reduction potential unless it is specifically mentioned that it is an oxidation potential."
+  },
+  {
+    "id": "pot-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which set of conditions defines the standard electrode potential ($E^\\circ$) of an electrode?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.1\\text{ M}$ ion concentration, $0^\\circ\\text{C}$, $1\\text{ bar}$ pressure"
+      },
+      {
+        "id": "B",
+        "text": "$1\\text{ M}$ ion concentration, $25^\\circ\\text{C}$, $1\\text{ bar}$ pressure"
+      },
+      {
+        "id": "C",
+        "text": "$1\\text{ M}$ ion concentration, $100^\\circ\\text{C}$, $2\\text{ bar}$ pressure"
+      },
+      {
+        "id": "D",
+        "text": "Saturated solution, $25^\\circ\\text{C}$, $0\\text{ bar}$ pressure"
+      }
+    ],
+    "answer": "B",
+    "solution": "Standard electrode potential ($E^\\circ$) is measured under standard conditions: unity ($1\\text{ M}$) ion concentration, $25^\\circ\\text{C}$ ($298\\text{ K}$), and $1\\text{ bar}$ gas pressure."
+  },
+  {
+    "id": "pot-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When a standard zinc half-cell is connected as the anode to a Standard Hydrogen Electrode (SHE) as the cathode at $298\\text{ K}$, the measured cell EMF is $0.76\\text{ V}$. What is $E^\\circ(\\text{Zn}^{2+}/\\text{Zn})$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$+0.76\\text{ V}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.00\\text{ V}$"
+      },
+      {
+        "id": "C",
+        "text": "$-0.76\\text{ V}$"
+      },
+      {
+        "id": "D",
+        "text": "$-1.52\\text{ V}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using $E^\\circ_{\\text{cell}} = E^\\circ_{\\text{H}^+/\\text{H}_2} - E^\\circ_{\\text{Zn}^{2+}/\\text{Zn}}$ with $E^\\circ_{\\text{H}^+/\\text{H}_2} = 0\\text{ V}$, we get $0.76\\text{ V} = 0 - E^\\circ_{\\text{Zn}^{2+}/\\text{Zn}}$, so $E^\\circ_{\\text{Zn}^{2+}/\\text{Zn}} = -0.76\\text{ V}$."
+  },
+  {
+    "id": "pot-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following formulas correctly represents the cell EMF ($E_{\\text{cell}}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$E_{\\text{red}}(\\text{anode}) - E_{\\text{red}}(\\text{cathode})$"
+      },
+      {
+        "id": "B",
+        "text": "$E_{\\text{oxi}}(\\text{cathode}) - E_{\\text{oxi}}(\\text{anode})$"
+      },
+      {
+        "id": "C",
+        "text": "$E_{\\text{oxi}}(\\text{anode}) + E_{\\text{red}}(\\text{cathode})$"
+      },
+      {
+        "id": "D",
+        "text": "$E_{\\text{red}}(\\text{cathode}) + E_{\\text{red}}(\\text{anode})$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Cell EMF is given by $E_{\\text{cell}} = E_{\\text{red}}(\\text{cathode}) - E_{\\text{red}}(\\text{anode}) = E_{\\text{oxi}}(\\text{anode}) - E_{\\text{oxi}}(\\text{cathode}) = E_{\\text{oxi}}(\\text{anode}) + E_{\\text{red}}(\\text{cathode})$."
+  },
+  {
+    "id": "pot-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "At $298\\text{ K}$, a calomel electrode ($E^\\circ = +0.27\\text{ V}$) is prepared with $0.1\\text{ M}\\text{ KCl}$ solution. What is its reduction potential? (Use $0.059$ for $2.303RT/F$)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$+0.211\\text{ V}$"
+      },
+      {
+        "id": "B",
+        "text": "$+0.270\\text{ V}$"
+      },
+      {
+        "id": "C",
+        "text": "$+0.329\\text{ V}$"
+      },
+      {
+        "id": "D",
+        "text": "$+0.388\\text{ V}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For the calomel electrode, $E = E^\\circ - \\frac{0.059}{2}\\log[\\text{Cl}^-]^2$. With $[\\text{Cl}^-] = 0.1 = 10^{-1}$, $\\log(10^{-1})^2 = -2$. Thus $E = 0.27 - \\frac{0.059}{2}(-2) = 0.27 + 0.059 = +0.329\\text{ V}$."
+  },
+  {
+    "id": "pot-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For a non-standard hydrogen electrode where $[\\text{H}^+] = 10^{-3}\\text{ M}$ and $P_{\\text{H}_2} = 1\\text{ bar}$ at $298\\text{ K}$, which statement is true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$E_{\\text{H}^+/\\text{H}_2} = 0\\text{ V}$ because the potential of a hydrogen electrode is zero at all concentrations and temperatures"
+      },
+      {
+        "id": "B",
+        "text": "$E_{\\text{H}^+/\\text{H}_2} \\neq 0\\text{ V}$ because $E = 0\\text{ V}$ only holds when $[\\text{H}^+] = 1\\text{ M}$ and $P_{\\text{H}_2} = 1\\text{ bar}$"
+      },
+      {
+        "id": "C",
+        "text": "$E_{\\text{H}^+/\\text{H}_2}$ depends only on temperature, not on $[\\text{H}^+]$"
+      },
+      {
+        "id": "D",
+        "text": "$E_{\\text{H}_2/\\text{H}^+} = 0\\text{ V}$ at the anode, while $E_{\\text{H}^+/\\text{H}_2} \\neq 0\\text{ V}$ at the cathode"
+      }
+    ],
+    "answer": "B",
+    "solution": "By IUPAC convention, $E^\\circ = 0\\text{ V}$ at all temperatures ONLY under standard conditions ($1\\text{ M}\\text{ H}^+$ and $1\\text{ bar}\\text{ H}_2$). Under non-standard conditions ($[\\text{H}^+] = 10^{-3}\\text{ M}$), $E_{\\text{H}^+/\\text{H}_2} \\neq 0$ and $E_{\\text{H}_2/\\text{H}^+} \\neq 0$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "zen-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the Zener diode characteristic experiment, how must the Zener diode be connected in the circuit to observe Zener breakdown and voltage regulation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "In reverse bias"
+      },
+      {
+        "id": "B",
+        "text": "In forward bias"
+      },
+      {
+        "id": "C",
+        "text": "In series with the $10\\text{ V}$ battery without any resistor"
+      },
+      {
+        "id": "D",
+        "text": "Across the rheostat terminals in parallel with the key"
+      }
+    ],
+    "answer": "A",
+    "solution": "A Zener diode is always operated in the **reverse bias** region to achieve sharp reverse breakdown at $V_Z$ and regulate the output voltage."
+  },
+  {
+    "id": "zen-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement correctly describes the doping and depletion layer of a Zener diode?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lightly doped with a thick depletion layer and high breakdown voltage"
+      },
+      {
+        "id": "B",
+        "text": "Heavily doped with a very thin depletion layer and sharp, low breakdown voltage"
+      },
+      {
+        "id": "C",
+        "text": "Undoped intrinsic semiconductor with zero depletion layer"
+      },
+      {
+        "id": "D",
+        "text": "Heavily doped with a thick depletion layer that blocks all reverse current"
+      }
+    ],
+    "answer": "B",
+    "solution": "A Zener diode is a **heavily doped** $p\\text{-}n$ junction with a **very thin depletion layer**, which produces a low, sharp reverse breakdown voltage ($V_Z$)."
+  },
+  {
+    "id": "zen-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the Zener diode voltage regulator circuit, $R_i = 20\\,\\Omega$, $R_L = 120\\,\\Omega$, and $V_Z = 6.0\\text{ V}$. If the input voltage is $V_i = 8.0\\text{ V}$, what is the Zener diode current $I_Z$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$100\\text{ mA}$"
+      },
+      {
+        "id": "B",
+        "text": "$50\\text{ mA}$"
+      },
+      {
+        "id": "C",
+        "text": "$150\\text{ mA}$"
+      },
+      {
+        "id": "D",
+        "text": "$25\\text{ mA}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In breakdown, $V_0 = V_Z = 6.0\\text{ V}$. Thus, $$I_i = \\frac{V_i - V_0}{R_i} = \\frac{8.0 - 6.0}{20} = 0.10\\text{ A} = 100\\text{ mA}$$ and $$I_L = \\frac{V_0}{R_L} = \\frac{6.0}{120} = 0.05\\text{ A} = 50\\text{ mA}.$$ Therefore, $I_Z = I_i - I_L = 100\\text{ mA} - 50\\text{ mA} = 50\\text{ mA}$."
+  },
+  {
+    "id": "zen-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "On the output voltage ($V_0$) versus input voltage ($V_i$) graph of the `N758 A` Zener diode, what happens once $V_i$ exceeds the breakdown voltage?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$V_0$ drops rapidly to zero"
+      },
+      {
+        "id": "B",
+        "text": "$V_0$ continues to rise linearly at the same slope"
+      },
+      {
+        "id": "C",
+        "text": "$V_0$ remains constant at $V_Z$ while the extra input voltage drops across $R_i$"
+      },
+      {
+        "id": "D",
+        "text": "$I_i$ drops to zero so that $V_0 = V_i$"
+      }
+    ],
+    "answer": "C",
+    "solution": "At breakdown, $I_i$ increases by a large amount for any further increase in $V_i$. The extra input voltage drops across the series resistor $R_i$, keeping $V_0 = V_i - R_i I_i$ constant at $V_Z$."
+  },
+  {
+    "id": "zen-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the Zener circuit with $R_i = 20\\,\\Omega$, $R_L = 100\\,\\Omega$, and $V_Z = 6.0\\text{ V}$, the input voltage is set to $V_i = 5.0\\text{ V}$. What is the output voltage $V_0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6.00\\text{ V}$"
+      },
+      {
+        "id": "B",
+        "text": "$5.00\\text{ V}$"
+      },
+      {
+        "id": "C",
+        "text": "$4.17\\text{ V}$"
+      },
+      {
+        "id": "D",
+        "text": "$0.83\\text{ V}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since $V_i = 5.0\\text{ V} < V_Z = 6.0\\text{ V}$, the Zener diode is not in breakdown ($I_Z = 0$). All input current flows through $R_i$ and $R_L$ in series: $$I_i = \\frac{5.0}{20 + 100} = \\frac{5.0}{120}\\text{ A}.$$ Hence, $$V_0 = R_L I_L = 100 \\times \\frac{5.0}{120} = \\frac{500}{120} \\approx 4.17\\text{ V}.$$"
+  },
+  {
+    "id": "zen-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A Zener regulator with $R_i = 20\\,\\Omega$, $R_L = 150\\,\\Omega$, and $V_Z = 6.0\\text{ V}$ operates in breakdown as $V_i$ increases from $8.0\\text{ V}$ to $9.5\\text{ V}$. By how much does the Zener current $I_Z$ increase?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$40\\text{ mA}$"
+      },
+      {
+        "id": "B",
+        "text": "$75\\text{ mA}$"
+      },
+      {
+        "id": "C",
+        "text": "$100\\text{ mA}$"
+      },
+      {
+        "id": "D",
+        "text": "$135\\text{ mA}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the breakdown region, $V_0 = V_Z = 6.0\\text{ V}$ and $I_L = V_0 / R_L = 6.0 / 150 = 40\\text{ mA}$ remain constant. Since $I_Z = I_i - I_L$ and $I_L$ is constant, the change in $I_Z$ equals the change in $I_i$: $$\\Delta I_Z = \\Delta I_i = \\frac{\\Delta V_i}{R_i} = \\frac{9.5 - 8.0}{20} = \\frac{1.5}{20} = 0.075\\text{ A} = 75\\text{ mA}.$$"
+  }
+]

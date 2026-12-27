@@ -1,0 +1,158 @@
+[
+  {
+    "id": "spw-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A $5\\text{ kg}$ block hangs in vertical equilibrium from an ideal spring of spring constant $K = 100\\text{ N/m}$. Taking $g = 10\\text{ m/s}^2$, what is the elongation in the spring?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.2\\text{ m}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.5\\text{ m}$"
+      },
+      {
+        "id": "C",
+        "text": "$1.0\\text{ m}$"
+      },
+      {
+        "id": "D",
+        "text": "$2.0\\text{ m}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In vertical equilibrium, the upward spring force balances the downward weight: $Kx = mg$. Substituting $K = 100\\text{ N/m}$, $m = 5\\text{ kg}$, and $g = 10\\text{ m/s}^2$ gives $100x = 50$, so $x = \\frac{50}{100} = 0.5\\text{ m}$."
+  },
+  {
+    "id": "spw-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement correctly describes what a weighing machine and a spring balance directly measure?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both directly measure the true weight $mg$ of the object under all conditions."
+      },
+      {
+        "id": "B",
+        "text": "A spring balance measures normal force at its hook, while a weighing machine measures tension."
+      },
+      {
+        "id": "C",
+        "text": "A spring balance measures tensile force at its hook, while a weighing machine measures normal force on its upper surface."
+      },
+      {
+        "id": "D",
+        "text": "Both measure mass directly, independent of acceleration or external forces."
+      }
+    ],
+    "answer": "C",
+    "solution": "A spring balance measures the restoring spring force equal to the tensile force $T$ at its hook (which equals $mg$ only in equilibrium). A weighing machine measures the normal reaction $N$ exerted by the object on its upper surface."
+  },
+  {
+    "id": "spw-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A $2\\text{ kg}$ block on a smooth horizontal surface is connected between two springs of constants $K_1 = 20\\text{ N/m}$ (left) and $K_2 = 10\\text{ N/m}$ (right). If the block is displaced $1\\text{ m}$ to the right from the natural length position and released, what is its acceleration just after release?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5\\text{ m/s}^2$"
+      },
+      {
+        "id": "B",
+        "text": "$10\\text{ m/s}^2$"
+      },
+      {
+        "id": "C",
+        "text": "$15\\text{ m/s}^2$"
+      },
+      {
+        "id": "D",
+        "text": "$30\\text{ m/s}^2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Displacing the block $1\\text{ m}$ to the right stretches the left spring by $1\\text{ m}$ (pulling left with $20 \\times 1 = 20\\text{ N}$) and compresses the right spring by $1\\text{ m}$ (pushing left with $10 \\times 1 = 10\\text{ N}$). The net force is $20 + 10 = 30\\text{ N}$ to the left, so $a = \\frac{30}{2} = 15\\text{ m/s}^2$."
+  },
+  {
+    "id": "spw-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A uniform spring of natural length $l$ and spring constant $k$ is cut into two pieces of lengths $\\frac{l}{3}$ and $\\frac{2l}{3}$. What are the spring constants $k_1$ and $k_2$ of the two pieces respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3k$ and $\\frac{3k}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{k}{3}$ and $\\frac{2k}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$2k$ and $2k$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{3k}{2}$ and $3k$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For a uniform spring, $kl = \\text{constant}$. Thus $k_1(\\frac{l}{3}) = kl \\implies k_1 = 3k$, and $k_2(\\frac{2l}{3}) = kl \\implies k_2 = \\frac{3k}{2}$."
+  },
+  {
+    "id": "spw-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A $2\\text{ kg}$ block hangs from a vertical spring ($K = 10\\text{ N/m}$) attached to the ceiling, and a $3\\text{ kg}$ block hangs below the $2\\text{ kg}$ block via an ideal string. The system is in equilibrium ($g = 10\\text{ m/s}^2$). If the string is cut, what are the accelerations of the $2\\text{ kg}$ and $3\\text{ kg}$ blocks immediately after the cut?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10\\text{ m/s}^2$ upward and $10\\text{ m/s}^2$ downward"
+      },
+      {
+        "id": "B",
+        "text": "$15\\text{ m/s}^2$ upward and $10\\text{ m/s}^2$ downward"
+      },
+      {
+        "id": "C",
+        "text": "$0\\text{ m/s}^2$ and $10\\text{ m/s}^2$ downward"
+      },
+      {
+        "id": "D",
+        "text": "$15\\text{ m/s}^2$ downward and $15\\text{ m/s}^2$ upward"
+      }
+    ],
+    "answer": "B",
+    "solution": "In equilibrium before the cut, the spring force is $Kx = (2 + 3)g = 50\\text{ N}$. Immediately after the cut, the string tension becomes $0$, while the spring force remains $50\\text{ N}$ upward. For the $2\\text{ kg}$ block: $50 - 20 = 2a_1 \\implies a_1 = 15\\text{ m/s}^2$ upward. For the $3\\text{ kg}$ block: $3g = 3a_2 \\implies a_2 = 10\\text{ m/s}^2$ downward."
+  },
+  {
+    "id": "spw-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In equilibrium ($g = 10\\text{ m/s}^2$), a $10\\text{ kg}$ block rests on a smooth $30^\\circ$ inclined plane held by a spring balance anchored at the top of the incline (Case C), while in another setup a vertical spring balance supports a pulley with two $10\\text{ kg}$ blocks hanging on either side (Case B). What are the spring balance readings in Case C and Case B respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$100\\text{ N}$ and $100\\text{ N}$"
+      },
+      {
+        "id": "B",
+        "text": "$50\\text{ N}$ and $100\\text{ N}$"
+      },
+      {
+        "id": "C",
+        "text": "$50\\text{ N}$ and $200\\text{ N}$"
+      },
+      {
+        "id": "D",
+        "text": "$100\\text{ N}$ and $200\\text{ N}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In Case C, the spring balance balances the component of weight along the $30^\\circ$ incline: $T = mg\\sin 30^\\circ = 10 \\times 10 \\times \\frac{1}{2} = 50\\text{ N}$. In Case B, each hanging $10\\text{ kg}$ block gives string tension $T = 10g = 100\\text{ N}$, and the spring balance supports two string segments pulling the pulley down, so $T' = 2T = 200\\text{ N}$."
+  }
+]

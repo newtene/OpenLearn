@@ -1,0 +1,158 @@
+[
+  {
+    "id": "rad-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For a given element (non-metal or metal), what is the correct general order of its neutral-atom radii?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Covalent radius < Metallic radius < Van der Waals radius"
+      },
+      {
+        "id": "B",
+        "text": "Van der Waals radius < Metallic radius < Covalent radius"
+      },
+      {
+        "id": "C",
+        "text": "Metallic radius < Covalent radius < Van der Waals radius"
+      },
+      {
+        "id": "D",
+        "text": "Covalent radius < Van der Waals radius < Metallic radius"
+      }
+    ],
+    "answer": "A",
+    "solution": "Covalent bonds involve orbital overlap (shortest internuclear distance), metallic lattices have no orbital overlap, and Van der Waals contacts involve only weak non-bonded attractions (largest distance). Thus, $\\text{Covalent radius} < \\text{Metallic radius} < \\text{Van der Waals radius}$."
+  },
+  {
+    "id": "rad-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is the correct decreasing order of ionic radius for the given $18$-electron isoelectronic species?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Ca}^{2+} > \\text{K}^+ > \\text{Cl}^- > \\text{S}^{2-}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{S}^{2-} > \\text{Cl}^- > \\text{K}^+ > \\text{Ca}^{2+}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Cl}^- > \\text{S}^{2-} > \\text{Ca}^{2+} > \\text{K}^+$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{K}^+ > \\text{Ca}^{2+} > \\text{S}^{2-} > \\text{Cl}^-$"
+      }
+    ],
+    "answer": "B",
+    "solution": "All four species have $18$ electrons, while their nuclear charges increase in the order $\\text{S}^{2-} (16) < \\text{Cl}^- (17) < \\text{K}^+ (19) < \\text{Ca}^{2+} (20)$. For isoelectronic species, higher nuclear charge pulls electrons closer, so radius decreases: $\\text{S}^{2-} > \\text{Cl}^- > \\text{K}^+ > \\text{Ca}^{2+}$."
+  },
+  {
+    "id": "rad-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the $\\text{C–I}$ molecule, the internuclear distance is $2.13\\text{ \\AA}$, and the covalent radius of carbon is $0.77\\text{ \\AA}$. Since carbon and iodine have nearly equal electronegativities ($\\approx 2.5$), what is the covalent radius of iodine?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.07\\text{ \\AA}$"
+      },
+      {
+        "id": "B",
+        "text": "$1.36\\text{ \\AA}$"
+      },
+      {
+        "id": "C",
+        "text": "$1.54\\text{ \\AA}$"
+      },
+      {
+        "id": "D",
+        "text": "$2.90\\text{ \\AA}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "When the electronegativity difference is zero ($\\Delta\\text{EN} \\approx 0$), $d_{\\text{C–I}} = r_{\\text{C}} + r_{\\text{I}}$. Therefore, $r_{\\text{I}} = 2.13\\text{ \\AA} - 0.77\\text{ \\AA} = 1.36\\text{ \\AA}$."
+  },
+  {
+    "id": "rad-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is the atomic radius of gallium ($\\text{Ga}$, $1.35\\text{ \\AA}$) smaller than that of aluminium ($\\text{Al}$, $1.43\\text{ \\AA}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Lanthanide contraction due to poor shielding by $4f$ electrons"
+      },
+      {
+        "id": "B",
+        "text": "Addition of a new principal shell in $\\text{Al}$"
+      },
+      {
+        "id": "C",
+        "text": "Transition ($d$-) contraction due to poor shielding by $3d$ electrons in $\\text{Ga}$"
+      },
+      {
+        "id": "D",
+        "text": "Measurement of Van der Waals radius for $\\text{Al}$ and covalent radius for $\\text{Ga}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Before $\\text{Ga}$, $10$ electrons enter the $3d$ subshell. Because $d$-electrons provide poor shielding, $Z_{\\text{eff}}$ increases sharply, pulling the outer electrons inward ($d$-contraction or scandide contraction) and making $\\text{Ga} < \\text{Al}$."
+  },
+  {
+    "id": "rad-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Given the bond lengths $d_{\\text{F}_2} = 1.44\\text{ \\AA}$ and $d_{\\text{H}_2} = 0.74\\text{ \\AA}$, and electronegativities $\\chi_{\\text{F}} = 4.0$ and $\\chi_{\\text{H}} = 2.1$, what is the calculated bond length of $\\text{H–F}$ using the Schomaker and Stevenson law?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.090\\text{ \\AA}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.919\\text{ \\AA}$"
+      },
+      {
+        "id": "C",
+        "text": "$1.261\\text{ \\AA}$"
+      },
+      {
+        "id": "D",
+        "text": "$0.850\\text{ \\AA}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "First, $r_{\\text{F}} = 1.44 / 2 = 0.72\\text{ \\AA}$ and $r_{\\text{H}} = 0.74 / 2 = 0.37\\text{ \\AA}$. Applying Schomaker and Stevenson law: $d_{\\text{H–F}} = 0.72 + 0.37 - 0.09(4.0 - 2.1) = 1.09 - 0.171 = 0.919\\text{ \\AA}$."
+  },
+  {
+    "id": "rad-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement accurately describes the atomic radius trends in the transition elements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "In the $3d$ series, radius decreases continuously from ${}_{21}\\text{Sc}$ to ${}_{30}\\text{Zn}$"
+      },
+      {
+        "id": "B",
+        "text": "Down every transition group, $3d < 4d < 5d$"
+      },
+      {
+        "id": "C",
+        "text": "In the $3d$ series, $\\text{Fe} \\ge \\text{Co} \\approx \\text{Ni}$ and $\\text{Ni} < \\text{Cu} < \\text{Zn}$; down groups, $3d < 4d \\approx 5d$ except Group IIIB"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Zr}$ and $\\text{Hf}$ have nearly equal radii because of $d$-contraction"
+      }
+    ],
+    "answer": "C",
+    "solution": "In the $3d$ series, size decreases from $\\text{Sc}$ to $\\text{Fe}$, stays nearly constant from $\\text{Fe}$ to $\\text{Ni}$ (nuclear charge $\\approx$ screening), and increases from $\\text{Ni}$ to $\\text{Zn}$ (screening $>$ nuclear charge). Down transition groups, $3d < 4d \\approx 5d$ due to lanthanide contraction, except Group IIIB ($\\text{Sc} < \\text{Y} < \\text{La}$)."
+  }
+]

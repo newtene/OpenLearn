@@ -1,0 +1,158 @@
+[
+  {
+    "id": "anlp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which reagent pair is used for the laboratory preparation of aniline ($C_6H_5NH_2$) from nitrobenzene ($C_6H_5NO_2$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$Sn + HCl$"
+      },
+      {
+        "id": "B",
+        "text": "$Fe + HCl$"
+      },
+      {
+        "id": "C",
+        "text": "$ZnCl_2$ at $300^\\circ\\text{C}$"
+      },
+      {
+        "id": "D",
+        "text": "$Br_2 + 4KOH$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In the laboratory method, nitrobenzene is reduced to aniline using $Sn + HCl$: $C_6H_5NO_2 + 6[H] \\xrightarrow{Sn + HCl} C_6H_5NH_2 + 2H_2O$. ($Fe + HCl$ is used for the industrial method.)"
+  },
+  {
+    "id": "anlp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which set of physical properties accurately describes freshly prepared aniline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dark brown solid, lighter than water, boiling point $100^\\circ\\text{C}$"
+      },
+      {
+        "id": "B",
+        "text": "Colourless oily liquid, heavier than water, boiling point $183^\\circ\\text{C}$"
+      },
+      {
+        "id": "C",
+        "text": "Light yellow liquid, lighter than water, smell of bitter almonds"
+      },
+      {
+        "id": "D",
+        "text": "Colourless gas, heavier than air, pleasant fruity odour"
+      }
+    ],
+    "answer": "B",
+    "solution": "Freshly prepared aniline is a colourless oily liquid with a boiling point of $183^\\circ\\text{C}$, is heavier than water, has a characteristic unpleasant odour, and is toxic. It turns dark brown only on standing in air and light."
+  },
+  {
+    "id": "anlp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When phenol ($C_6H_5OH$) is converted to aniline ($C_6H_5NH_2$) by reaction with ammonia ($NH_3$), what catalyst and temperature are required?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Concentrated $H_2SO_4$ at $0\\text{--}5^\\circ\\text{C}$"
+      },
+      {
+        "id": "B",
+        "text": "$Fe$ at room temperature"
+      },
+      {
+        "id": "C",
+        "text": "$ZnCl_2$ at $300^\\circ\\text{C}$"
+      },
+      {
+        "id": "D",
+        "text": "$KOH$ at $50\\text{--}60^\\circ\\text{C}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Phenol reacts with ammonia in the presence of $ZnCl_2$ at $300^\\circ\\text{C}$ to form aniline and water: $C_6H_5OH + NH_3 \\xrightarrow{ZnCl_2,\\ 300^\\circ\\text{C}} C_6H_5NH_2 + H_2O$."
+  },
+  {
+    "id": "anlp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What are the products formed when phenyl isocyanide ($C_6H_5NC$) undergoes acid-catalyzed hydrolysis with $2H_2O$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$C_6H_5COOH + NH_3$"
+      },
+      {
+        "id": "B",
+        "text": "$C_6H_5NH_2 + CO_2$"
+      },
+      {
+        "id": "C",
+        "text": "$C_6H_5NH_2 + HCOOH$"
+      },
+      {
+        "id": "D",
+        "text": "$C_6H_5OH + HCN$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Hydrolysis of phenyl isocyanide with mineral acid and $2H_2O$ yields aniline and formic acid: $C_6H_5NC + 2H_2O \\xrightarrow{HCl} C_6H_5NH_2 + HCOOH$."
+  },
+  {
+    "id": "anlp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In Hofmann's bromamide reaction of benzamide ($C_6H_5CONH_2$) with $Br_2$ and $4KOH$, which intermediate is formed immediately after the migration of the phenyl group to nitrogen?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phenyl isocyanate ($O=C=N-C_6H_5$)"
+      },
+      {
+        "id": "B",
+        "text": "Phenyl isocyanide ($C_6H_5NC$)"
+      },
+      {
+        "id": "C",
+        "text": "Benzene diazonium chloride ($C_6H_5N_2Cl$)"
+      },
+      {
+        "id": "D",
+        "text": "Phenyl hydroxylamine ($C_6H_5NHOH$)"
+      }
+    ],
+    "answer": "A",
+    "solution": "In the mechanism of Hofmann's bromamide reaction, loss of $Br^-$ from the $N$-bromoamide anion is accompanied by migration of the phenyl group to nitrogen to form the isocyanate ($O=C=N-C_6H_5$), which is then hydrolyzed to $C_6H_5NH_2$ and $K_2CO_3$."
+  },
+  {
+    "id": "anlp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which pair of reactions both prepare aniline ($C_6H_5NH_2$) by decreasing the carbon count of the starting organic compound by one carbon atom?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reduction of nitrobenzene with $Sn/HCl$ and reaction of $C_6H_5MgBr$ with $ClNH_2$"
+      },
+      {
+        "id": "B",
+        "text": "Hofmann's bromamide reaction of benzamide and Schmidt reaction of benzoic acid"
+      },
+      {
+        "id": "C",
+        "text": "Ammonolysis of phenol with $NH_3/ZnCl_2$ and industrial reduction with $Fe/HCl$"
+      },
+      {
+        "id": "D",
+        "text": "Reaction of $C_6H_5MgBr$ with $ClNH_2$ and ammonolysis of phenol with $NH_3/ZnCl_2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Both Hofmann's bromamide reaction ($C_6H_5CONH_2 + Br_2 + 4KOH \\rightarrow C_6H_5NH_2 + K_2CO_3 + 2KBr + 2H_2O$) and the Schmidt reaction ($C_6H_5COOH + N_3H \\xrightarrow{\\text{Conc. } H_2SO_4} C_6H_5NH_2 + N_2 + CO_2$) convert a $7$-carbon aromatic compound into $6$-carbon aniline."
+  }
+]

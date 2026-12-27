@@ -1,0 +1,158 @@
+[
+  {
+    "id": "epc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why is the excess pressure inside a spherical soap bubble of radius $r$ equal to $\\frac{4T}{r}$ instead of $\\frac{2T}{r}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Soap solution has twice the density of pure water"
+      },
+      {
+        "id": "B",
+        "text": "A soap bubble has two free surfaces (inner and outer) in contact with air"
+      },
+      {
+        "id": "C",
+        "text": "The contact angle of soap solution with air is $180^\\circ$"
+      },
+      {
+        "id": "D",
+        "text": "Atmospheric pressure acts only on the inner surface of the bubble"
+      }
+    ],
+    "answer": "B",
+    "solution": "A soap bubble is a thin liquid film with air both inside and outside, so it has two free surfaces. Balancing the excess pressure force $(p - p_a)\\pi r^2$ against twice the circumference force $T \\times 2(2\\pi r)$ gives $p - p_a = \\frac{4T}{r}$."
+  },
+  {
+    "id": "epc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For a liquid in contact with a solid wall where the contact angle is $\\theta_C = 90^\\circ$ (such as water in a silver vessel), which statement is true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The liquid forms a deep concave meniscus and wets the wall"
+      },
+      {
+        "id": "B",
+        "text": "The liquid forms a convex meniscus and dips in a capillary"
+      },
+      {
+        "id": "C",
+        "text": "The meniscus is flat near the wall and there is no capillary rise or dip"
+      },
+      {
+        "id": "D",
+        "text": "Adhesive forces are much greater than cohesive forces ($F_a \\gg F_c$)"
+      }
+    ],
+    "answer": "C",
+    "solution": "At $\\theta_C = 90^\\circ$, the tangent to the liquid surface is horizontal, producing a flat meniscus. Since $\\cos 90^\\circ = 0$, the capillary rise $h = \\frac{2T\\cos\\theta_C}{r\\rho g} = 0$."
+  },
+  {
+    "id": "epc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An air bubble of radius $0.1\\text{ mm}$ is located $10\\text{ cm}$ below the surface of water ($T = 73 \\times 10^{-3}\\text{ N/m}$, $\\rho = 10^3\\text{ kg/m}^3$, $g = 9.8\\text{ m/s}^2$, $P_{\\text{atm}} = 1.013 \\times 10^5\\text{ Pa}$). What is the total pressure inside the bubble?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.023 \\times 10^5\\text{ Pa}$"
+      },
+      {
+        "id": "B",
+        "text": "$1.037 \\times 10^5\\text{ Pa}$"
+      },
+      {
+        "id": "C",
+        "text": "$1.052 \\times 10^5\\text{ Pa}$"
+      },
+      {
+        "id": "D",
+        "text": "$1.013 \\times 10^5\\text{ Pa}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "An air bubble in water has one free surface, so $P_{\\text{excess}} = \\frac{2T}{r} = \\frac{2 \\times 73 \\times 10^{-3}}{0.1 \\times 10^{-3}} = 1460\\text{ Pa}$. The hydrostatic term is $h\\rho g = 0.1 \\times 10^3 \\times 9.8 = 980\\text{ Pa}$. Thus, $P_{\\text{in}} = 101300 + 980 + 1460 = 103740\\text{ Pa} \\approx 1.037 \\times 10^5\\text{ Pa}$."
+  },
+  {
+    "id": "epc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Water rises to a height of $20\\text{ mm}$ in a capillary tube. If the radius of the capillary tube is reduced to one-third of its original value, what is the new height of water rise?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6.7\\text{ mm}$"
+      },
+      {
+        "id": "B",
+        "text": "$20\\text{ mm}$"
+      },
+      {
+        "id": "C",
+        "text": "$60\\text{ mm}$"
+      },
+      {
+        "id": "D",
+        "text": "$180\\text{ mm}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "By Jurin's relation, $h_1 r_1 = h_2 r_2$. Since $r_2 = \\frac{r_1}{3}$, we get $h_2 = h_1 \\frac{r_1}{r_2} = 20 \\times 3 = 60\\text{ mm}$."
+  },
+  {
+    "id": "epc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two soap bubbles of radii $r_1$ and $r_2$ ($r_1 < r_2$) are in contact and share a common film. What is the radius of curvature $r$ of the common surface?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{r_1 r_2}{r_1 + r_2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{r_1 r_2}{r_2 - r_1}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{r_2 - r_1}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sqrt{r_1 r_2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The pressure difference across the common film is $P_1 - P_2 = \\frac{4T}{r_1} - \\frac{4T}{r_2} = \\frac{4T}{r}$. Dividing by $4T$ gives $\\frac{1}{r} = \\frac{1}{r_1} - \\frac{1}{r_2}$, so $r = \\frac{r_1 r_2}{r_2 - r_1}$."
+  },
+  {
+    "id": "epc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A thick soap bubble has inner radius $R_1$, outer radius $R_2$, and surface tension $S$. If the outside atmospheric pressure is $P_0$, what is the pressure $P_1$ inside the bubble?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$P_0 + \\frac{4S}{R_1} + \\frac{4S}{R_2}$"
+      },
+      {
+        "id": "B",
+        "text": "$P_0 + \\frac{2S}{R_1} - \\frac{2S}{R_2}$"
+      },
+      {
+        "id": "C",
+        "text": "$P_0 + \\frac{2S}{R_1} + \\frac{2S}{R_2}$"
+      },
+      {
+        "id": "D",
+        "text": "$P_0 + \\frac{4S}{R_2 - R_1}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Crossing from outside air ($P_0$) across the outer surface of radius $R_2$ into the soap film increases pressure by $\\frac{2S}{R_2}$. Crossing the inner surface of radius $R_1$ into the inner air increases pressure by another $\\frac{2S}{R_1}$, giving $P_1 = P_0 + \\frac{2S}{R_1} + \\frac{2S}{R_2}$."
+  }
+]

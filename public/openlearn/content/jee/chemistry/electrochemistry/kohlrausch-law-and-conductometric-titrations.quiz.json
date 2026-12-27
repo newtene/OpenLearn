@@ -1,0 +1,158 @@
+[
+  {
+    "id": "koh-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to Kohlrausch's law, which combination of strong electrolytes gives the limiting molar conductance $\\Lambda_m^{\\circ}$ of $\\text{BaSO}_4$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\Lambda_m^{\\circ}(\\text{BaCl}_2) + \\Lambda_m^{\\circ}(\\text{Na}_2\\text{SO}_4) - \\Lambda_m^{\\circ}(\\text{NaCl})$"
+      },
+      {
+        "id": "B",
+        "text": "$\\Lambda_m^{\\circ}(\\text{BaCl}_2) + \\Lambda_m^{\\circ}(\\text{Na}_2\\text{SO}_4) - 2\\Lambda_m^{\\circ}(\\text{NaCl})$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\Lambda_m^{\\circ}(\\text{BaCl}_2) + \\Lambda_m^{\\circ}(\\text{Na}_2\\text{SO}_4) - 2\\Lambda_m^{\\circ}(\\text{NaCl})$"
+      },
+      {
+        "id": "D",
+        "text": "$\\Lambda_m^{\\circ}(\\text{BaCl}_2) - \\Lambda_m^{\\circ}(\\text{Na}_2\\text{SO}_4) + 2\\Lambda_m^{\\circ}(\\text{NaCl})$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Expanding into ionic contributions: $\\Lambda_m^{\\circ}(\\text{BaCl}_2) + \\Lambda_m^{\\circ}(\\text{Na}_2\\text{SO}_4) - 2\\Lambda_m^{\\circ}(\\text{NaCl}) = [\\lambda_m^{\\circ}(\\text{Ba}^{2+}) + 2\\lambda_m^{\\circ}(\\text{Cl}^-)] + [2\\lambda_m^{\\circ}(\\text{Na}^+) + \\lambda_m^{\\circ}(\\text{SO}_4^{2-})] - 2[\\lambda_m^{\\circ}(\\text{Na}^+) + \\lambda_m^{\\circ}(\\text{Cl}^-)] = \\lambda_m^{\\circ}(\\text{Ba}^{2+}) + \\lambda_m^{\\circ}(\\text{SO}_4^{2-}) = \\Lambda_m^{\\circ}(\\text{BaSO}_4)$."
+  },
+  {
+    "id": "koh-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why does $\\text{H}^+$ ($ext{H}_3\\text{O}^+$) exhibit abnormally high ionic conductance in aqueous solution compared to other univalent cations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It has the smallest hydrated radius and does not interact with water molecules."
+      },
+      {
+        "id": "B",
+        "text": "It transfers a proton ($\\text{H}^+$) rapidly from an $\\text{H}_3\\text{O}^+$ ion to an adjacent $\\text{H}_2\\text{O}$ molecule."
+      },
+      {
+        "id": "C",
+        "text": "It carries a higher effective charge than $+1$ in water."
+      },
+      {
+        "id": "D",
+        "text": "It forms covalent bonds with the electrodes during conduction."
+      }
+    ],
+    "answer": "B",
+    "solution": "In addition to normal ionic drift, $\\text{H}_3\\text{O}^+$ rapidly transfers a proton ($\\text{H}^+$) to an adjacent $\\text{H}_2\\text{O}$ molecule, creating a new $\\text{H}_3\\text{O}^+$ ion that repeats the relay. This transfers positive charge over a considerable distance in a very short time."
+  },
+  {
+    "id": "koh-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Given $\\Lambda^{\\infty}$ for $\\text{Ba(OH)}_2$, $\\text{BaCl}_2$, and $\\text{NH}_4\\text{Cl}$ as $523.28$, $280.00$, and $129.80\\text{ }\\Omega^{-1}\\text{ cm}^2\\text{ mol}^{-1}$, respectively, what is $\\Lambda_m^{\\infty}$ for $\\text{NH}_4\\text{OH}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$373.08\\text{ }\\Omega^{-1}\\text{ cm}^2\\text{ mol}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$251.44\\text{ }\\Omega^{-1}\\text{ cm}^2\\text{ mol}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$502.88\\text{ }\\Omega^{-1}\\text{ cm}^2\\text{ mol}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$121.64\\text{ }\\Omega^{-1}\\text{ cm}^2\\text{ mol}^{-1}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "$\\Lambda_m^{\\infty}(\\text{NH}_4\\text{OH}) = \\Lambda_m^{\\infty}(\\text{NH}_4\\text{Cl}) + \\frac{1}{2}\\Lambda_m^{\\infty}(\\text{Ba(OH)}_2) - \\frac{1}{2}\\Lambda_m^{\\infty}(\\text{BaCl}_2) = 129.80 + \\frac{523.28}{2} - \\frac{280.00}{2} = 129.80 + 261.64 - 140.00 = 251.44\\text{ }\\Omega^{-1}\\text{ cm}^2\\text{ mol}^{-1}$."
+  },
+  {
+    "id": "koh-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a conductometric titration of a strong acid ($ext{H}_2\\text{SO}_4$) with a weak base (dilute $\\text{NH}_3$), how does the conductance behave after the equivalence point?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It rises sharply due to excess $\\text{OH}^-$ ions."
+      },
+      {
+        "id": "B",
+        "text": "It continues to decrease linearly."
+      },
+      {
+        "id": "C",
+        "text": "It becomes almost horizontal because excess $\\text{NH}_3$ is feebly ionized in the presence of $(\\text{NH}_4)_2\\text{SO}_4$."
+      },
+      {
+        "id": "D",
+        "text": "It drops suddenly to zero at the equivalence point."
+      }
+    ],
+    "answer": "C",
+    "solution": "Before the equivalence point, conductance falls as fast-moving $\\text{H}^+$ is replaced. After the equivalence point, excess aqueous $\\text{NH}_3$ is not appreciably ionized in the presence of the common ion $\\text{NH}_4^+$ from $(\\text{NH}_4)_2\\text{SO}_4$, so the curve becomes almost horizontal."
+  },
+  {
+    "id": "koh-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The specific conductance of a $10^{-4}\\text{ M}$ aqueous solution of $n$-butyric acid is $1.9 \\times 10^{-3}\\text{ S m}^{-1}$. If its molar conductance at infinite dilution is $380 \\times 10^{-4}\\text{ S m}^2\\text{ mol}^{-1}$, what is the dissociation constant $K_a$ of $n$-butyric acid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2.5 \\times 10^{-5}\\text{ M}$"
+      },
+      {
+        "id": "B",
+        "text": "$5.0 \\times 10^{-5}\\text{ M}$"
+      },
+      {
+        "id": "C",
+        "text": "$1.0 \\times 10^{-4}\\text{ M}$"
+      },
+      {
+        "id": "D",
+        "text": "$5.0 \\times 10^{-6}\\text{ M}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In SI units, $\\Lambda_m^c = \\frac{\\kappa}{1000 \\times C} = \\frac{1.9 \\times 10^{-3}}{1000 \\times 10^{-4}} = 1.9 \\times 10^{-2}\\text{ S m}^2\\text{ mol}^{-1}$. Then $\\alpha = \\frac{1.9 \\times 10^{-2}}{380 \\times 10^{-4}} = 0.5$. Using $K_a = \\frac{C\\alpha^2}{1 - \\alpha} = \\frac{10^{-4} \\times (0.5)^2}{1 - 0.5} = 5 \\times 10^{-5}\\text{ M}$."
+  },
+  {
+    "id": "koh-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "$20\\text{ mL}$ of $\\text{KOH}$ solution was titrated conductometrically with $0.2\\text{ M}$ $\\text{H}_2\\text{SO}_4$ solution, and the minimum conductance (equivalence point) occurred at $15\\text{ mL}$ of acid added. What was the molarity of the $\\text{KOH}$ solution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.15\\text{ M}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.30\\text{ M}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.12\\text{ M}$"
+      },
+      {
+        "id": "D",
+        "text": "$0.075\\text{ M}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At the equivalence point, equivalents of $\\text{KOH}$ equal equivalents of $\\text{H}_2\\text{SO}_4$: $M_{\\text{KOH}} \\times V_{\\text{KOH}} = n_{\\text{H}_2\\text{SO}_4} \\times M_{\\text{H}_2\\text{SO}_4} \\times V_{\\text{H}_2\\text{SO}_4}$. Thus $M_{\\text{KOH}} \\times 20 = 2 \\times 0.2 \\times 15 = 6$, giving $M_{\\text{KOH}} = 0.30\\text{ M}$."
+  }
+]

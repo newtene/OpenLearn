@@ -1,0 +1,158 @@
+[
+  {
+    "id": "dif-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A parallel-plate capacitor is charged to a potential $V$ and then disconnected from the battery. A dielectric slab of dielectric constant $k$ is inserted to completely fill the space between the plates. What are the new electric field $E'$ and stored energy $U'$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$E' = \\frac{E}{k}$ and $U' = \\frac{U}{k}$"
+      },
+      {
+        "id": "B",
+        "text": "$E' = E$ and $U' = kU$"
+      },
+      {
+        "id": "C",
+        "text": "$E' = kE$ and $U' = \\frac{U}{k}$"
+      },
+      {
+        "id": "D",
+        "text": "$E' = \\frac{E}{k}$ and $U' = kU$"
+      }
+    ],
+    "answer": "A",
+    "solution": "When the battery is disconnected, the charge $Q$ on the plates remains constant. Inserting the dielectric increases the capacitance to $C' = kC$. Consequently, $V' = \\frac{Q}{C'} = \\frac{V}{k}$, $E' = \\frac{V'}{d} = \\frac{E}{k}$, and $U' = \\frac{Q^2}{2C'} = \\frac{U}{k}$."
+  },
+  {
+    "id": "dif-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A parallel-plate capacitor remains connected to a battery of constant voltage $V$ while a dielectric slab of dielectric constant $K$ is inserted to completely fill the space between the plates. How do the free surface charge density $\\sigma$ and electric field $E$ change?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sigma' = \\sigma$ and $E' = \\frac{E}{K}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sigma' = K\\sigma$ and $E' = E$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sigma' = K\\sigma$ and $E' = KE$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sigma' = \\frac{\\sigma}{K}$ and $E' = E$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Because the battery remains connected, the potential difference $V$ across the plate separation $d$ is unchanged, so $E' = \\frac{V}{d} = E$. Equating the electric field before and after insertion gives $\\frac{\\sigma}{\\varepsilon_0} = \\frac{\\sigma'}{K\\varepsilon_0}$, which yields $\\sigma' = K\\sigma$."
+  },
+  {
+    "id": "dif-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A capacitor of capacitance $C$ is connected to a battery of constant emf $V$. A dielectric slab of dielectric constant $K$ is inserted slowly to fill the entire space between the plates. Assuming negligible circuit resistance, what is the work done by the external agent $W_{\\text{ext}}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2}CV^2(K - 1)$"
+      },
+      {
+        "id": "B",
+        "text": "$CV^2(K - 1)$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\frac{1}{2}CV^2(K - 1)$"
+      },
+      {
+        "id": "D",
+        "text": "$-CV^2(K - 1)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For slow insertion with negligible resistance, $\\text{Heat} \\approx 0$. From the energy balance $W_{\\text{batt}} + W_{\\text{ext}} = \\Delta U + \\text{Heat}$, with $W_{\\text{batt}} = CV^2(K - 1)$ and $\\Delta U = \\frac{1}{2}CV^2(K - 1)$, we get $W_{\\text{ext}} = \\frac{1}{2}CV^2(K - 1) - CV^2(K - 1) = -\\frac{1}{2}CV^2(K - 1)$."
+  },
+  {
+    "id": "dif-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A dielectric slab of dielectric constant $K > 1$ is placed completely inside a charged parallel-plate capacitor. What is the net electrostatic force acting on the dielectric slab?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Zero"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\varepsilon_0 b(K - 1)V^2}{2d}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\varepsilon_0 b(K - 1)Q^2}{2dC^2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{2}KCV^2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "When a dielectric slab is completely inside the capacitor, the capacitance no longer changes with small displacements ($\\frac{dC}{dx} = 0$), so the net electrostatic force acting on the dielectric slab is zero."
+  },
+  {
+    "id": "dif-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A dielectric slab of dielectric constant $K$ is partially inserted by a distance $x$ into a parallel-plate capacitor of plate width $b$ and separation $d$. Which statement correctly compares the electrostatic pulling force $F$ under constant voltage $V$ versus constant charge $Q$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Under constant $V$, $F$ depends on $x$; under constant $Q$, $F$ is independent of $x$."
+      },
+      {
+        "id": "B",
+        "text": "Under constant $V$, $F = \\frac{\\varepsilon_0 b(K - 1)V^2}{2d}$ is independent of $x$; under constant $Q$, $F = \\frac{\\varepsilon_0 b(K - 1)Q^2}{2dC^2}$ depends on $x$."
+      },
+      {
+        "id": "C",
+        "text": "In both cases, $F$ is independent of $x$ as long as the slab is partially inside."
+      },
+      {
+        "id": "D",
+        "text": "In both cases, $F$ is inversely proportional to $x$."
+      }
+    ],
+    "answer": "B",
+    "solution": "Under constant $V$, $F = \\frac{V^2}{2}\\frac{dC}{dx} = \\frac{\\varepsilon_0 b(K - 1)V^2}{2d}$, which does not depend on $x$. Under constant $Q$, $F = \\frac{Q^2}{2C^2}\\frac{dC}{dx} = \\frac{\\varepsilon_0 b(K - 1)Q^2}{2dC^2}$, which depends on $x$ because the capacitance $C = \\frac{\\varepsilon_0 b}{d}[Kx + \\ell - x]$ varies with $x$."
+  },
+  {
+    "id": "dif-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A parallel-plate capacitor with rigidly clamped plates of width $b$ and separation $d$ is connected to a battery of emf $V$. A dielectric slab of dielectric constant $K = 3$ is partially inside the capacitor and attached to a non-conducting spring of spring constant $K_s$ on a frictionless surface. What is the equilibrium extension $x$ of the spring?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\varepsilon_0 b V^2}{2 d K_s}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\varepsilon_0 b V^2}{d K_s}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3\\varepsilon_0 b V^2}{2 d K_s}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2\\varepsilon_0 b V^2}{d K_s}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At equilibrium, the spring restoring force balances the constant-voltage electrostatic force: $K_s x = \\frac{\\varepsilon_0 b V^2 (K - 1)}{2d}$. Substituting $K = 3$ gives $K_s x = \\frac{\\varepsilon_0 b V^2 (3 - 1)}{2d} = \\frac{\\varepsilon_0 b V^2}{d}$, so $x = \\frac{\\varepsilon_0 b V^2}{d K_s}$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "fop-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the equation of the plane passing through the line of intersection of the planes $x + y + z - 1 = 0$ and $2x + 3y - z + 4 = 0$ and passing through the origin $(0, 0, 0)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6x + 7y + 3z = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$4x + 5y + 3z = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$6x + 7y - 3z = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$2x + 3y - z = 0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The family of planes is $(x + y + z - 1) + \\lambda(2x + 3y - z + 4) = 0$. Since it passes through $(0, 0, 0)$, we get $-1 + 4\\lambda = 0 \\implies \\lambda = \\frac{1}{4}$. Substituting $\\lambda = \\frac{1}{4}$ and multiplying by $4$ gives $4(x + y + z - 1) + (2x + 3y - z + 4) = 0 \\implies 6x + 7y + 3z = 0$."
+  },
+  {
+    "id": "fop-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A point moves so that its distances from $(1, 2, 3)$ and $(-1, 0, 1)$ are equal. The locus of the point is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x + y + z - 3 = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$x - y + z - 1 = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$x + y + z + 3 = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$2x + 2y + 2z - 3 = 0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Equating squared distances: $(x - 1)^2 + (y - 2)^2 + (z - 3)^2 = (x + 1)^2 + y^2 + (z - 1)^2$. Expanding and cancelling $x^2 + y^2 + z^2$ gives $-2x - 4y - 6z + 14 = 2x - 2z + 2 \\implies 4x + 4y + 4z - 12 = 0 \\implies x + y + z - 3 = 0$."
+  },
+  {
+    "id": "fop-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The equation of the plane containing the line of intersection of $x - y + 2z = 0$ and $3x + y - z + 1 = 0$ and perpendicular to the plane $x + y + z - 5 = 0$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3x + 5y - 8z + 2 = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$3x - 5y + 8z + 2 = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$5x + 3y - 8z + 2 = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$3x + 5y - 8z - 2 = 0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Let the plane be $(x - y + 2z) + \\lambda(3x + y - z + 1) = 0$, i.e., $(1 + 3\\lambda)x + (-1 + \\lambda)y + (2 - \\lambda)z + \\lambda = 0$. Since it is perpendicular to $x + y + z - 5 = 0$, we have $(1 + 3\\lambda)(1) + (-1 + \\lambda)(1) + (2 - \\lambda)(1) = 0 \\implies 3\\lambda + 2 = 0 \\implies \\lambda = -\\frac{2}{3}$. Substituting gives $3(x - y + 2z) - 2(3x + y - z + 1) = 0 \\implies -3x - 5y + 8z - 2 = 0$, or $3x + 5y - 8z + 2 = 0$."
+  },
+  {
+    "id": "fop-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The equation of the plane through the line of intersection of $2x + 3y - z + 4 = 0$ and $x - y + 2z - 3 = 0$ and parallel to the $y$-axis is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x + z - 1 = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$x - z + 1 = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$5x + 5z + 1 = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$x + y - 1 = 0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The family of planes is $(2 + \\lambda)x + (3 - \\lambda)y + (-1 + 2\\lambda)z + (4 - 3\\lambda) = 0$. Since the plane is parallel to the $y$-axis (direction ratios $(0, 1, 0)$), the coefficient of $y$ must be $0$: $3 - \\lambda = 0 \\implies \\lambda = 3$. Substituting $\\lambda = 3$ gives $5x + 5z - 5 = 0 \\implies x + z - 1 = 0$."
+  },
+  {
+    "id": "fop-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A variable plane is at a constant distance $p$ from the origin $O$ and meets the coordinate axes in $A, B,$ and $C$. The locus of the centroid of $\\triangle ABC$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x^{-2} + y^{-2} + z^{-2} = 9p^{-2}$"
+      },
+      {
+        "id": "B",
+        "text": "$x^{-2} + y^{-2} + z^{-2} = 16p^{-2}$"
+      },
+      {
+        "id": "C",
+        "text": "$x^{-2} + y^{-2} + z^{-2} = p^{-2}$"
+      },
+      {
+        "id": "D",
+        "text": "$x^2 + y^2 + z^2 = 9p^2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Let the plane be $\\frac{x}{a} + \\frac{y}{b} + \\frac{z}{c} = 1$. Its distance from the origin is $p$, so $\\frac{1}{a^2} + \\frac{1}{b^2} + \\frac{1}{c^2} = \\frac{1}{p^2}$. The centroid of $\\triangle ABC$ (with $A(a,0,0), B(0,b,0), C(0,0,c)$) is $(\\alpha, \\beta, \\gamma) = \\left(\\frac{a}{3}, \\frac{b}{3}, \\frac{c}{3}\\right)$, so $a = 3\\alpha, b = 3\\beta, c = 3\\gamma$. Substituting gives $\\frac{1}{9\\alpha^2} + \\frac{1}{9\\beta^2} + \\frac{1}{9\\gamma^2} = \\frac{1}{p^2} \\implies x^{-2} + y^{-2} + z^{-2} = 9p^{-2}$."
+  },
+  {
+    "id": "fop-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The plane $2x - y + z - 3 = 0$ is rotated about the line $\\frac{x - 1}{1} = \\frac{y + 1}{2} = \\frac{z}{0}$ until it passes through the point $(2, 0, 1)$. The equation of the plane in its new position is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2x - y - z - 3 = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$2x - y + z - 5 = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$x + 2y - z - 1 = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$2x + y - z - 3 = 0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The line passes through $(1, -1, 0)$ with direction ratios $(1, 2, 0)$ and lies in $2x - y + z - 3 = 0$. Let the rotated plane be $a(x - 1) + b(y + 1) + cz = 0$. Since the line lies in it, $a(1) + b(2) + c(0) = 0 \\implies a = -2b$. Since it passes through $(2, 0, 1)$, $a(2 - 1) + b(0 + 1) + c(1) = 0 \\implies a + b + c = 0 \\implies -2b + b + c = 0 \\implies c = b$. Taking $b = 1$ gives $a = -2, c = 1$, so $-2(x - 1) + (y + 1) + z = 0 \\implies 2x - y - z - 3 = 0$."
+  }
+]

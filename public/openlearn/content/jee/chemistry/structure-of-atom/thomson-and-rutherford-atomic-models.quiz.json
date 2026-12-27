@@ -1,0 +1,158 @@
+[
+  {
+    "id": "rth-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following features was assumed in J. J. Thomson's 1898 model of the atom?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Positive charge and mass are uniformly distributed throughout a sphere of radius $\\approx 10^{-10}\\text{ m}$"
+      },
+      {
+        "id": "B",
+        "text": "All positive charge is concentrated in a tiny nucleus of radius $\\approx 10^{-15}\\text{ m}$"
+      },
+      {
+        "id": "C",
+        "text": "Electrons revolve around the center in high-speed circular orbits"
+      },
+      {
+        "id": "D",
+        "text": "Most of the volume of the atom is empty space"
+      }
+    ],
+    "answer": "A",
+    "solution": "In Thomson's 1898 model (plum pudding, raisin pudding, or watermelon model), the atom is a sphere of radius approximately $10^{-10}\\text{ m}$ with uniformly distributed positive charge and mass, and electrons embedded in it."
+  },
+  {
+    "id": "rth-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In Rutherford's $\\alpha$-particle scattering experiment, approximately what fraction of $\\alpha$-particles bounced back (deflected by nearly $180^\\circ$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "About $1$ in $10$"
+      },
+      {
+        "id": "B",
+        "text": "About $1$ in $100$"
+      },
+      {
+        "id": "C",
+        "text": "About $1$ in $20{,}000$"
+      },
+      {
+        "id": "D",
+        "text": "Nearly half of all $\\alpha$-particles"
+      }
+    ],
+    "answer": "C",
+    "solution": "Most $\\alpha$-particles passed undeflected through the gold foil, a small fraction was deflected by small angles, and only a very few (about $1$ in $20{,}000$) bounced back by nearly $180^\\circ$."
+  },
+  {
+    "id": "rth-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An $\\alpha$-particle is projected with the same kinetic energy toward nuclei of $\\text{Na}$ ($Z = 11$), $\\text{Ca}$ ($Z = 20$), $\\text{Ag}$ ($Z = 47$), and $\\text{Au}$ ($Z = 79$). For which nucleus is the distance of closest approach maximum?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Na}$ ($Z = 11$)"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Ca}$ ($Z = 20$)"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Ag}$ ($Z = 47$)"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Au}$ ($Z = 79$)"
+      }
+    ],
+    "answer": "D",
+    "solution": "From $r = \\frac{2Ze^2}{4\\pi\\varepsilon_0 (\\text{K.E.})}$, at constant kinetic energy we have $r \\propto Z$. Since $\\text{Na} < \\text{Ca} < \\text{Ag} < \\text{Au}$ in atomic number, the distance of closest approach is maximum for $\\text{Au}$ ($Z = 79$)."
+  },
+  {
+    "id": "rth-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "According to Maxwell's electromagnetic theory, what should happen to an electron revolving in a circular orbit in Rutherford's model?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It should remain in a stable orbit indefinitely without losing energy"
+      },
+      {
+        "id": "B",
+        "text": "It should emit radiation and spiral into the nucleus in about $10^{-8}\\text{ s}$"
+      },
+      {
+        "id": "C",
+        "text": "It should escape the atom immediately due to centrifugal force"
+      },
+      {
+        "id": "D",
+        "text": "It should emit discrete line spectra only when jumping between fixed shells"
+      }
+    ],
+    "answer": "B",
+    "solution": "Maxwell's electromagnetic theory states that an accelerated charged particle emits electromagnetic radiation. An orbiting electron loses energy continuously and should spiral into the nucleus in about $10^{-8}\\text{ s}$."
+  },
+  {
+    "id": "rth-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An $\\alpha$-particle of kinetic energy $5.4\\text{ MeV}$ is projected head-on toward a gold nucleus ($Z = 79$). What is the distance of closest approach? ($1\\text{ eV} = 1.6 \\times 10^{-19}\\text{ J}$, $\\frac{1}{4\\pi\\varepsilon_0} = 9 \\times 10^9\\text{ N m}^2\\text{ C}^{-2}$)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4.21 \\times 10^{-14}\\text{ m}$"
+      },
+      {
+        "id": "B",
+        "text": "$2.11 \\times 10^{-14}\\text{ m}$"
+      },
+      {
+        "id": "C",
+        "text": "$3.00 \\times 10^{-14}\\text{ m}$"
+      },
+      {
+        "id": "D",
+        "text": "$4.21 \\times 10^{-10}\\text{ m}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $\\text{K.E.} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{(2e)(Ze)}{r}$, we have $5.4 \\times 10^6 \\times 1.6 \\times 10^{-19} = 9 \\times 10^9 \\times \\frac{(2 \\times 1.6 \\times 10^{-19})(79 \\times 1.6 \\times 10^{-19})}{r}$, which gives $r = 4.21 \\times 10^{-14}\\text{ m}$."
+  },
+  {
+    "id": "rth-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An $\\alpha$-particle, a proton, a deuteron, and a neutron are projected toward the same target nucleus with the same kinetic energy in separate experiments. Which particle has the minimum distance of closest approach?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\alpha$-particle"
+      },
+      {
+        "id": "B",
+        "text": "Proton"
+      },
+      {
+        "id": "C",
+        "text": "Deuteron"
+      },
+      {
+        "id": "D",
+        "text": "Neutron"
+      }
+    ],
+    "answer": "D",
+    "solution": "At fixed kinetic energy and for the same target nucleus, the distance of closest approach satisfies $r \\propto q_1$, where $q_1$ is the charge on the projectile. Since a neutron has zero charge ($q_1 = 0$), it experiences no electrostatic repulsion and has the minimum distance of closest approach."
+  }
+]

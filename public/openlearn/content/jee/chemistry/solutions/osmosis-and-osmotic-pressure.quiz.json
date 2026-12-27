@@ -1,0 +1,158 @@
+[
+  {
+    "id": "osm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "During osmosis across an ideal semi-permeable membrane separating a solid-in-liquid solution from pure solvent, which particles move across the membrane?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only solute particles move from solution to pure solvent"
+      },
+      {
+        "id": "B",
+        "text": "Only solvent molecules move spontaneously from pure solvent to solution"
+      },
+      {
+        "id": "C",
+        "text": "Both solute and solvent molecules move freely in both directions"
+      },
+      {
+        "id": "D",
+        "text": "Neither solute nor solvent molecules can pass through the membrane"
+      }
+    ],
+    "answer": "B",
+    "solution": "An ideal semi-permeable membrane contains submicroscopic pores that allow small solvent molecules to pass freely while blocking larger solute particles. Osmosis is the spontaneous flow of solvent molecules from pure solvent to the solution."
+  },
+  {
+    "id": "osm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which aqueous sodium chloride solution is isotonic with the fluid inside human red blood cells (normal saline)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.9\\%$ (w/v) $\\text{NaCl}$"
+      },
+      {
+        "id": "B",
+        "text": "$9.0\\%$ (w/v) $\\text{NaCl}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.09\\%$ (w/v) $\\text{NaCl}$"
+      },
+      {
+        "id": "D",
+        "text": "$1.8\\%$ (w/v) $\\text{NaCl}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The osmotic pressure of the fluid inside red blood cells is equivalent to that of a $0.9\\%$ (mass/volume) $\\text{NaCl}$ solution, known as normal saline, which is safe for intravenous injection."
+  },
+  {
+    "id": "osm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A dilute aqueous solution of a non-electrolyte has an osmotic pressure of $4.926\\text{ atm}$ at $300\\text{ K}$. What is its molar concentration? ($R = 0.0821\\text{ L}\\cdot\\text{atm}\\cdot\\text{K}^{-1}\\cdot\\text{mol}^{-1}$)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.1\\text{ M}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.2\\text{ M}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.4\\text{ M}$"
+      },
+      {
+        "id": "D",
+        "text": "$0.5\\text{ M}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $\\pi = CRT$, we solve for $C$: $$C = \\frac{\\pi}{RT} = \\frac{4.926}{0.0821 \\times 300} = \\frac{4.926}{24.63} = 0.2\\text{ M}$$"
+  },
+  {
+    "id": "osm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What happens when an external pressure greater than the osmotic pressure ($\\pi$) is applied to the solution side separated from pure solvent by a semi-permeable membrane?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Solvent flows faster from pure solvent into the solution"
+      },
+      {
+        "id": "B",
+        "text": "Solute particles are forced into the pure solvent"
+      },
+      {
+        "id": "C",
+        "text": "Solvent flows from the solution toward the pure solvent (reverse osmosis)"
+      },
+      {
+        "id": "D",
+        "text": "The system remains in static equilibrium with zero flow"
+      }
+    ],
+    "answer": "C",
+    "solution": "When external pressure exceeds $\\pi$, solvent molecules are forced to flow in the reverse direction from the solution through the SPM toward the pure solvent. This process is reverse osmosis, used to desalinate sea water."
+  },
+  {
+    "id": "osm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A $6\\%$ (w/v) aqueous solution of urea (molar mass $= 60\\text{ g/mol}$) is isotonic at the same temperature with a solution containing $15\\text{ g}$ of an unknown non-volatile organic solute per $100\\text{ mL}$. What is the molar mass of the unknown solute?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$75\\text{ g/mol}$"
+      },
+      {
+        "id": "B",
+        "text": "$120\\text{ g/mol}$"
+      },
+      {
+        "id": "C",
+        "text": "$150\\text{ g/mol}$"
+      },
+      {
+        "id": "D",
+        "text": "$180\\text{ g/mol}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For isotonic solutions at the same temperature, $\\pi_1 = \\pi_2$, so their molarities are equal: $$\\frac{w_1}{m_1 V_1} = \\frac{w_2}{m_2 V_2}$$ Substituting $w_1 = 6\\text{ g}$, $m_1 = 60\\text{ g/mol}$, $V_1 = 100\\text{ mL}$, $w_2 = 15\\text{ g}$, and $V_2 = 100\\text{ mL}$: $$\\frac{6}{60 \\times 100} = \\frac{15}{m_2 \\times 100} \\implies m_2 = \\frac{15 \\times 60}{6} = 150\\text{ g/mol}$$"
+  },
+  {
+    "id": "osm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Calculate the osmotic pressure of a $6.84\\%$ (w/v) aqueous solution of cane sugar (molar mass $= 342\\text{ g/mol}$) at $27^\\circ\\text{C}$. ($R = 0.0821\\text{ L}\\cdot\\text{atm}\\cdot\\text{K}^{-1}\\cdot\\text{mol}^{-1}$)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2.463\\text{ atm}$"
+      },
+      {
+        "id": "B",
+        "text": "$4.926\\text{ atm}$"
+      },
+      {
+        "id": "C",
+        "text": "$6.840\\text{ atm}$"
+      },
+      {
+        "id": "D",
+        "text": "$8.350\\text{ atm}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "First convert temperature to Kelvin: $T = 27 + 273 = 300\\text{ K}$. A $6.84\\%$ (w/v) solution contains $6.84\\text{ g}$ in $100\\text{ mL}$ ($0.1\\text{ L}$), so its molarity is: $$C = \\frac{6.84 / 342}{0.1} = \\frac{0.02}{0.1} = 0.2\\text{ M}$$ Using $\\pi = CRT$: $$\\pi = 0.2 \\times 0.0821 \\times 300 = 4.926\\text{ atm}$$"
+  }
+]

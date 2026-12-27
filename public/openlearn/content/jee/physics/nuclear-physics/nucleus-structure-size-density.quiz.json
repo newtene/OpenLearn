@@ -1,0 +1,158 @@
+[
+  {
+    "id": "nsd-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Who discovered the neutron, and in which year was this discovery made?",
+    "options": [
+      {
+        "id": "A",
+        "text": "J. Chadwick in 1932"
+      },
+      {
+        "id": "B",
+        "text": "Ernest Rutherford in 1911"
+      },
+      {
+        "id": "C",
+        "text": "Goldstein in 1932"
+      },
+      {
+        "id": "D",
+        "text": "J.J. Thomson in 1920"
+      }
+    ],
+    "answer": "A",
+    "solution": "The neutron, a neutral constituent of the nucleus with mass $m_n = 1.6749286 \\times 10^{-27}\\text{ kg}$, was discovered by J. Chadwick in 1932."
+  },
+  {
+    "id": "nsd-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "How is $1\\text{ a.m.u.}$ defined, and what is its energy equivalent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mass of one ${}_1^1\\text{H}$ atom; $931.478\\text{ keV}/c^2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{12}$ of the mass of one ${}_6^{12}\\text{C}$ atom at rest and in ground state; $931.478\\text{ MeV}/c^2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{16}$ of the mass of one ${}_8^{16}\\text{O}$ atom at rest; $931.478\\text{ MeV}/c^2$"
+      },
+      {
+        "id": "D",
+        "text": "Exact mass of one neutron; $1.6603 \\times 10^{-27}\\text{ kg}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "One atomic mass unit ($1\\text{ a.m.u.}$) is defined as $\\frac{1}{12}$ of the mass of one ${}_6^{12}\\text{C}$ atom at rest and in its ground state, which equals $1.6603 \\times 10^{-27}\\text{ kg}$ or $931.478\\text{ MeV}/c^2$."
+  },
+  {
+    "id": "nsd-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement correctly distinguishes isotopes, isotones, and isobars?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Isotopes have the same $A$; isotones have the same $Z$; isobars have the same $N$."
+      },
+      {
+        "id": "B",
+        "text": "Isotopes have the same $Z$; isotones have the same $A$; isobars have the same $N$."
+      },
+      {
+        "id": "C",
+        "text": "Isotopes have the same $Z$; isotones have the same $N$; isobars have the same $A$."
+      },
+      {
+        "id": "D",
+        "text": "Isotopes have the same $N$; isotones have the same $Z$; isobars have the same $A$."
+      }
+    ],
+    "answer": "C",
+    "solution": "Isotopes have the same atomic number $Z$ (protons) but different neutron numbers $N$. Isotones have the same neutron number $N$ but different $Z$. Isobars have the same mass number $A$ but different $Z$."
+  },
+  {
+    "id": "nsd-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Using the empirical nuclear radius formula $R = R_0 A^{1/3}$ with $R_0 = 1.1\\text{ fm}$, what is the radius of a nucleus with mass number $A = 125$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3.3\\text{ fm}$"
+      },
+      {
+        "id": "B",
+        "text": "$4.53\\text{ fm}$"
+      },
+      {
+        "id": "C",
+        "text": "$5.5\\text{ fm}$"
+      },
+      {
+        "id": "D",
+        "text": "$11.0\\text{ fm}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Substitute $A = 125$ and $R_0 = 1.1\\text{ fm}$ into $R = R_0 A^{1/3}$:\n\n$$R = (1.1\\text{ fm})(125)^{1/3} = (1.1\\text{ fm})(5) = 5.5\\text{ fm}$$"
+  },
+  {
+    "id": "nsd-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the approximate ratio of the nuclear density of ${}_6^{12}\\text{C}$ to that of ${}_{26}^{56}\\text{Fe}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1 : 1$"
+      },
+      {
+        "id": "B",
+        "text": "$12 : 56$"
+      },
+      {
+        "id": "C",
+        "text": "$(12)^{1/3} : (56)^{1/3}$"
+      },
+      {
+        "id": "D",
+        "text": "$6 : 26$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Nuclear density is given by:\n\n$$\\rho = \\frac{A m_p}{\\frac{4}{3}\\pi (R_0 A^{1/3})^3} = \\frac{3 m_p}{4\\pi R_0^3} \\approx 3 \\times 10^{17}\\text{ kg/m}^3$$\n\nBecause $\\rho$ is independent of both $A$ and $Z$, nuclei of almost all atoms have the same density, giving a ratio of $1 : 1$."
+  },
+  {
+    "id": "nsd-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two ${}_6^{12}\\text{C}$ nuclei approach each other until they touch at their surfaces. Given $R_0 = 1.1\\text{ fm}$ and $\\frac{1}{4\\pi\\varepsilon_0} = 9 \\times 10^9\\text{ N-m}^2/\\text{C}^2$, what is the electric potential energy of interaction between them?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5.1\\text{ MeV}$"
+      },
+      {
+        "id": "B",
+        "text": "$10.2\\text{ MeV}$"
+      },
+      {
+        "id": "C",
+        "text": "$20.4\\text{ MeV}$"
+      },
+      {
+        "id": "D",
+        "text": "$1.64\\text{ MeV}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The radius of one ${}^{12}\\text{C}$ nucleus is $R = (1.1\\text{ fm})(12)^{1/3} = 2.52\\text{ fm}$. When they touch, the center-to-center distance is $r = 2R = 5.04\\text{ fm} = 5.04 \\times 10^{-15}\\text{ m}$. Each nucleus has charge $q = 6 \\times 1.6 \\times 10^{-19}\\text{ C}$. Therefore:\n\n$$U = \\frac{(9 \\times 10^9)(6 \\times 1.6 \\times 10^{-19})^2}{5.04 \\times 10^{-15}} = 1.64 \\times 10^{-12}\\text{ J} = 10.2\\text{ MeV}$$"
+  }
+]

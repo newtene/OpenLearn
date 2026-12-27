@@ -1,0 +1,158 @@
+[
+  {
+    "id": "typ-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which type of force holds gas molecules to a solid surface during physical adsorption (physisorption)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Weak van der Waals forces"
+      },
+      {
+        "id": "B",
+        "text": "Strong covalent bonds"
+      },
+      {
+        "id": "C",
+        "text": "Ionic bonds"
+      },
+      {
+        "id": "D",
+        "text": "Metallic bonds"
+      }
+    ],
+    "answer": "A",
+    "solution": "In physical adsorption (physisorption), gas molecules accumulate on the solid surface due to weak van der Waals forces, with no chemical bond formation."
+  },
+  {
+    "id": "typ-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "The enthalpy of adsorption for chemical adsorption (chemisorption) typically lies in the range of:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1\\text{--}10\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$20\\text{--}40\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$80\\text{--}240\\text{ kJ mol}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$400\\text{--}600\\text{ kJ mol}^{-1}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Because chemisorption involves forming strong covalent or ionic chemical bonds, its enthalpy of adsorption is high and lies in the range of $80\\text{--}240\\text{ kJ mol}^{-1}$ (compared to $20\\text{--}40\\text{ kJ mol}^{-1}$ for physisorption)."
+  },
+  {
+    "id": "typ-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What happens when $\\text{H}_2$ gas is adsorbed on a nickel ($\\text{Ni}$) surface at low temperature and the temperature is subsequently increased?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{H}_2$ remains physisorbed as intact molecules at all temperatures"
+      },
+      {
+        "id": "B",
+        "text": "Physisorbed $\\text{H}_2$ molecules dissociate into $\\text{H}$ atoms that become chemisorbed on $\\text{Ni}$"
+      },
+      {
+        "id": "C",
+        "text": "Nickel atoms evaporate into the gas phase"
+      },
+      {
+        "id": "D",
+        "text": "Chemisorbed $\\text{H}$ atoms convert back into physisorbed $\\text{H}_2$ molecules"
+      }
+    ],
+    "answer": "B",
+    "solution": "Physical adsorption at low temperature can pass into chemisorption as temperature increases. Hydrogen is first adsorbed on nickel by weak van der Waals forces; as temperature rises, $\\text{H}_2$ molecules dissociate and hydrogen atoms are held on the surface by chemisorption."
+  },
+  {
+    "id": "typ-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following statements correctly distinguishes chemisorption from physisorption?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Chemisorption forms multilayers under high pressure, whereas physisorption forms a unimolecular layer"
+      },
+      {
+        "id": "B",
+        "text": "Chemisorption is reversible upon decreasing pressure, whereas physisorption is irreversible"
+      },
+      {
+        "id": "C",
+        "text": "Chemisorption is highly specific and forms a unimolecular layer, whereas physisorption is non-specific and can form multilayers"
+      },
+      {
+        "id": "D",
+        "text": "Chemisorption involves no appreciable activation energy, whereas physisorption requires high activation energy"
+      }
+    ],
+    "answer": "C",
+    "solution": "Chemisorption requires chemical bond formation, making it highly specific and limited to a unimolecular layer (monolayer). Physisorption is non-specific, reversible, involves no appreciable activation energy, and forms multilayers under high pressure."
+  },
+  {
+    "id": "typ-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "On a plot of adsorption isobars ($\\frac{x}{m}$ vs. $T$) for physical adsorption at three constant pressures $P_1, P_2, P_3$, the curve for $P_3$ lies above $P_2$, which lies above $P_1$. Which relationship is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$P_1 > P_2 > P_3$, and $\\frac{x}{m}$ increases with $T$"
+      },
+      {
+        "id": "B",
+        "text": "$P_1 < P_2 < P_3$, and $\\frac{x}{m}$ decreases with $T$"
+      },
+      {
+        "id": "C",
+        "text": "$P_1 < P_2 < P_3$, and $\\frac{x}{m}$ increases with $T$"
+      },
+      {
+        "id": "D",
+        "text": "$P_1 > P_2 > P_3$, and $\\frac{x}{m}$ decreases with $T$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For physical adsorption, $\\frac{x}{m}$ decreases as temperature $T$ increases. At any given temperature, higher pressure increases the extent of adsorption; since the $P_3$ curve has the highest $\\frac{x}{m}$ and $P_1$ has the lowest, $P_1 < P_2 < P_3$."
+  },
+  {
+    "id": "typ-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why do colloids act as effective adsorbents, and which property of a gas makes it adsorb to a greater extent on such adsorbents via physisorption?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Colloids have low surface area per unit mass; gases with the lowest $T_c$ adsorb most"
+      },
+      {
+        "id": "B",
+        "text": "Colloids have high surface area per unit mass due to small size; gases with the highest $T_c$ adsorb most"
+      },
+      {
+        "id": "C",
+        "text": "Colloids form ionic bonds with all gases; gases with the highest critical pressure adsorb most"
+      },
+      {
+        "id": "D",
+        "text": "Colloids have high activation energy; non-polar gases with the lowest $T_c$ adsorb most"
+      }
+    ],
+    "answer": "B",
+    "solution": "Colloids possess a high surface area per unit mass because of their small particle size, making them good adsorbents. In physisorption, easily liquefiable gases those having the highest critical temperature ($T_c$) are adsorbed to a greater extent."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "met-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A straight conducting rod $PQ$ moves translationally with velocity $\\vec{v}$ in a uniform magnetic field $\\vec{B}$. When the free electrons inside the rod reach electrostatic equilibrium, what is the electric field $\\vec{E}$ established inside the rod?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\vec{E} = \\vec{v} \\times \\vec{B}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\vec{E} = -(\\vec{v} \\times \\vec{B})$"
+      },
+      {
+        "id": "C",
+        "text": "$\\vec{E} = e(\\vec{v} \\times \\vec{B})$"
+      },
+      {
+        "id": "D",
+        "text": "$\\vec{E} = \\vec{0}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At equilibrium, the magnetic Lorentz force on a free electron $\\vec{F}_m = -e(\\vec{v} \\times \\vec{B})$ balances the electrostatic force $\\vec{F}_e = -e\\vec{E}$. Setting $\\vec{F}_m + \\vec{F}_e = \\vec{0}$ gives $-e(\\vec{v} \\times \\vec{B}) - e\\vec{E} = \\vec{0}$, so $\\vec{E} = -(\\vec{v} \\times \\vec{B})$."
+  },
+  {
+    "id": "met-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "An irregular conducting wire with endpoints $A$ and $B$ separated by a straight-line distance $l$ moves translationally at speed $v$ in a uniform magnetic field $B$ directed perpendicular to the plane of motion. If $\\vec{v}$ makes an angle $\\theta$ with the line segment $AB$, what is the magnitude of the motional EMF between $A$ and $B$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$B v l \\cos\\theta$"
+      },
+      {
+        "id": "B",
+        "text": "$B v l \\sin\\theta$"
+      },
+      {
+        "id": "C",
+        "text": "$B v l \\tan\\theta$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In a uniform magnetic field, the motional EMF across any irregular wire moving translationally equals the EMF across a straight imaginary rod joining its endpoints $A$ and $B$: $\\mathcal{E} = (\\vec{v} \\times \\vec{B}) \\cdot \\vec{l}_{AB} = B v l \\sin\\theta$."
+  },
+  {
+    "id": "met-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A conducting rod of length $l$ is kept parallel to an infinitely long straight wire carrying a constant current $i$. If the rod moves directly away from the wire at speed $v$, what is the motional EMF induced in the rod when its distance from the wire is $x$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\mu_0 i l v}{2\\pi x}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\mu_0 i v}{2\\pi} \\ln\\left(\\frac{x+l}{x}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\mu_0 i l v}{4\\pi x^2}$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "At distance $x$ from the long wire, the magnetic field is uniform along the entire length of the parallel rod and equals $B = \\frac{\\mu_0 i}{2\\pi x}$. Since $\\vec{B} \\perp \\vec{v} \\perp \\vec{l}$, the induced EMF is $\\mathcal{E} = B l v = \\frac{\\mu_0 i l v}{2\\pi x}$."
+  },
+  {
+    "id": "met-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A conducting rod $PQ$ of length $l$ and resistance $r$ slides at speed $v$ on two fixed, smooth, resistance-less parallel rails that are closed on the left by a resistor $R_1$ and on the right by a resistor $R_2$ in a uniform perpendicular magnetic field $B$. What is the current in the rod $PQ$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{B l v}{r + R_1 + R_2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{B l v}{R_1 + R_2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{B l v}{r + \\frac{R_1 R_2}{R_1 + R_2}}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{B l v (R_1 + R_2)}{r R_1 R_2}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The moving rod acts as a cell of EMF $B l v$ and internal resistance $r$. Because $R_1$ and $R_2$ are both connected between the same two rails, they are in parallel with each other, giving an equivalent external resistance $\\frac{R_1 R_2}{R_1 + R_2}$. Thus, the current in the rod is $i = \\frac{B l v}{r + \\frac{R_1 R_2}{R_1 + R_2}}$."
+  },
+  {
+    "id": "met-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A rod of mass $m$, length $l$, and resistance $r$ starts from rest on smooth, resistance-less parallel rails closed by a resistor $R$ in a uniform perpendicular magnetic field $B$, and is pulled by a constant force $F$. What is the velocity $v(t)$ of the rod as a function of time, where $K = \\frac{B^2 l^2}{R + r}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$v(t) = \\frac{F}{K} e^{-Kt/m}$"
+      },
+      {
+        "id": "B",
+        "text": "$v(t) = \\frac{F}{K} \\left(1 - e^{-Kt/m}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$v(t) = \\frac{F}{m} \\left(1 - e^{-Kt/m}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$v(t) = \\frac{F t}{m} e^{-Kt/m}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By Newton's second law, $m\\frac{dv}{dt} = F - i B l = F - \\frac{B^2 l^2}{R+r} v = F - K v$. Integrating from $v = 0$ at $t = 0$ gives $\\int_0^v \\frac{dv}{F - Kv} = \\int_0^t \\frac{dt}{m}$, which yields $\\ln\\left(\\frac{F - Kv}{F}\\right) = -\\frac{Kt}{m}$ and therefore $v(t) = \\frac{F}{K}\\left(1 - e^{-Kt/m}\\right)$."
+  },
+  {
+    "id": "met-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two parallel, resistance-less rails $0.2\\text{ m}$ apart are connected by a central $4\\ \\Omega$ resistor. Two rods of resistances $r_1 = 2\\ \\Omega$ (left of the resistor) and $r_2 = 2\\ \\Omega$ (right of the resistor) are pulled away from the resistor at $3\\text{ m/s}$ to the left and $1\\text{ m/s}$ to the right, respectively, in a uniform perpendicular magnetic field $B = 0.5\\text{ T}$. What is the current in the $4\\ \\Omega$ resistor?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.02\\text{ A}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.04\\text{ A}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.05\\text{ A}$"
+      },
+      {
+        "id": "D",
+        "text": "$0.08\\text{ A}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The induced EMFs are $e_1 = B l v_1 = (0.5)(0.2)(3) = 0.3\\text{ V}$ and $e_2 = B l v_2 = (0.5)(0.2)(1) = 0.1\\text{ V}$. Since the rods move in opposite directions, their cells have opposite polarities in parallel across the $4\\ \\Omega$ resistor. Thus, $E_{\\text{eq}} = \\frac{e_1 r_2 - e_2 r_1}{r_1 + r_2} = \\frac{(0.3)(2) - (0.1)(2)}{2 + 2} = 0.1\\text{ V}$ and $r_{\\text{eq}} = \\frac{2 \\times 2}{2 + 2} = 1\\ \\Omega$. The current in the $4\\ \\Omega$ resistor is $I = \\frac{E_{\\text{eq}}}{r_{\\text{eq}} + R} = \\frac{0.1}{1 + 4} = 0.02\\text{ A}$."
+  }
+]

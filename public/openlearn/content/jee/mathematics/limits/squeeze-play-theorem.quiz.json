@@ -1,0 +1,158 @@
+[
+  {
+    "id": "sqz-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Suppose $f(x) \\le g(x) \\le h(x)$ for all $x$ in a neighbourhood of $x = a$, and $\\lim_{x \\to a} f(x) = \\lim_{x \\to a} h(x) = 5$. What is $\\lim_{x \\to a} g(x)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5$"
+      },
+      {
+        "id": "B",
+        "text": "$0$"
+      },
+      {
+        "id": "C",
+        "text": "$10$"
+      },
+      {
+        "id": "D",
+        "text": "Cannot be determined without knowing $g(a)$"
+      }
+    ],
+    "answer": "A",
+    "solution": "By the Squeeze Play Theorem (Sandwich Theorem), if $f(x) \\le g(x) \\le h(x)$ in a neighbourhood of $x = a$ and $\\lim_{x \\to a} f(x) = l = \\lim_{x \\to a} h(x)$, then $\\lim_{x \\to a} g(x) = l$. Here $l = 5$, and the value $g(a)$ does not affect the limit."
+  },
+  {
+    "id": "sqz-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the value of $\\lim_{x \\to 0} x^2 \\sin\\left(\\frac{1}{x}\\right)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$-1$"
+      },
+      {
+        "id": "C",
+        "text": "$0$"
+      },
+      {
+        "id": "D",
+        "text": "Does not exist"
+      }
+    ],
+    "answer": "C",
+    "solution": "For $x \\neq 0$, $-1 \\le \\sin\\left(\\frac{1}{x}\\right) \\le 1$. Multiplying by $x^2 > 0$ gives $-x^2 \\le x^2 \\sin\\left(\\frac{1}{x}\\right) \\le x^2$. Since $\\lim_{x \\to 0} (-x^2) = 0$ and $\\lim_{x \\to 0} x^2 = 0$, the Squeeze Play Theorem gives $\\lim_{x \\to 0} x^2 \\sin\\left(\\frac{1}{x}\\right) = 0$."
+  },
+  {
+    "id": "sqz-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "To evaluate $\\lim_{x \\to 0} x \\sin\\left(\\frac{1}{x}\\right)$ using the Squeeze Play Theorem for all $x \\neq 0$ (both $x > 0$ and $x < 0$), which pair of bounding functions traps $y = x \\sin\\left(\\frac{1}{x}\\right)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$y = -1$ and $y = 1$"
+      },
+      {
+        "id": "B",
+        "text": "$y = -|x|$ and $y = |x|$"
+      },
+      {
+        "id": "C",
+        "text": "$y = 0$ and $y = x^2$"
+      },
+      {
+        "id": "D",
+        "text": "$y = -x^2$ and $y = x^2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $-1 \\le \\sin\\left(\\frac{1}{x}\\right) \\le 1$ for $x \\neq 0$, multiplying by $x > 0$ gives $-x \\le x \\sin\\left(\\frac{1}{x}\\right) \\le x$, while multiplying by $x < 0$ reverses the inequality to $x \\le x \\sin\\left(\\frac{1}{x}\\right) \\le -x$. Together, $-|x| \\le x \\sin\\left(\\frac{1}{x}\\right) \\le |x|$, and both $-|x|$ and $|x|$ approach $0$ as $x \\to 0$."
+  },
+  {
+    "id": "sqz-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Using the greatest integer inequality $x - 1 < [x] \\le x$, what is $\\lim_{n \\to \\infty} \\frac{[4] + [5] + [6] + \\dots + [4n]}{n^2}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$1$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By the Squeeze Play Theorem result $\\lim_{n \\to \\infty} \\frac{[x] + [2x] + \\dots + [nx]}{n^2} = \\frac{x}{2}$, substituting $x = 4$ gives $\\frac{4}{2} = 2$."
+  },
+  {
+    "id": "sqz-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why is it invalid to evaluate $\\lim_{x \\to 0} x^2 \\sin\\left(\\frac{1}{x}\\right)$ by writing $\\lim_{x \\to 0} x^2 \\cdot \\lim_{x \\to 0} \\sin\\left(\\frac{1}{x}\\right)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because $x^2$ is not defined at $x = 0$"
+      },
+      {
+        "id": "B",
+        "text": "Because $\\lim_{x \\to 0} \\sin\\left(\\frac{1}{x}\\right)$ does not exist, and the Product Rule requires both limits to exist finitely"
+      },
+      {
+        "id": "C",
+        "text": "Because $\\sin\\left(\\frac{1}{x}\\right)$ approaches $\\infty$ as $x \\to 0$"
+      },
+      {
+        "id": "D",
+        "text": "Because $x^2 \\sin\\left(\\frac{1}{x}\\right)$ is always negative near $x = 0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The Product Rule $\\lim_{x \\to a} [f(x)g(x)] = \\lim_{x \\to a} f(x) \\cdot \\lim_{x \\to a} g(x)$ applies only when both $\\lim_{x \\to a} f(x)$ and $\\lim_{x \\to a} g(x)$ exist finitely. As $x \\to 0$, $\\sin\\left(\\frac{1}{x}\\right)$ oscillates infinitely between $-1$ and $1$ and has no limit, so the Squeeze Play Theorem must be used instead."
+  },
+  {
+    "id": "sqz-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Where $[\\cdot]$ denotes the greatest integer function, what is $\\lim_{n \\to \\infty} \\frac{[3x] + [6x] + [9x] + \\dots + [3nx]}{n^2}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{x}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{3x}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$3x$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{x}{6}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For each $r = 1, 2, \\dots, n$, we have $3rx - 1 < [3rx] \\le 3rx$. Summing from $r = 1$ to $n$ gives $\\frac{3xn(n+1)}{2} - n < \\sum_{r=1}^{n} [3rx] \\le \\frac{3xn(n+1)}{2}$. Dividing by $n^2$ yields $\\frac{3x}{2}\\left(1 + \\frac{1}{n}\\right) - \\frac{1}{n} < \\frac{1}{n^2}\\sum_{r=1}^{n} [3rx] \\le \\frac{3x}{2}\\left(1 + \\frac{1}{n}\\right)$. Taking $n \\to \\infty$, both bounds converge to $\\frac{3x}{2}$, so by the Squeeze Play Theorem the limit is $\\frac{3x}{2}$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "maro-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following groups exhibits a negative mesomeric ($-M$) effect?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-\\text{OH}$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\text{NH}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\text{NO}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\text{OR}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "$-\\text{NO}_2$ is a $-M$ group because it withdraws $\\pi$ electrons from a conjugated system. $-\\text{OH}$, $-\\text{NH}_2$, and $-\\text{OR}$ have lone pairs and donate non-bonding electrons, so they show a $+M$ effect."
+  },
+  {
+    "id": "maro-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to Huckel's Rule, an aromatic molecule or ion must be cyclic, planar, completely conjugated, and contain how many delocalized $\\pi$ electrons?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4n$ $\\pi$ electrons"
+      },
+      {
+        "id": "B",
+        "text": "$(4n + 2)$ $\\pi$ electrons"
+      },
+      {
+        "id": "C",
+        "text": "$(2n + 1)$ $\\pi$ electrons"
+      },
+      {
+        "id": "D",
+        "text": "$2n$ $\\pi$ electrons"
+      }
+    ],
+    "answer": "B",
+    "solution": "Huckel's Rule states that a cyclic, planar, completely conjugated system with $(4n + 2)$ $\\pi$ electrons (where $n$ is an integer: $2, 6, 10, 14\\dots$) is aromatic and extra stable. A $4n$ $\\pi$-electron system under the same geometric conditions is anti-aromatic."
+  },
+  {
+    "id": "maro-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How does attaching a $+M$ group to a conjugated system affect its reactivity toward electrophiles and nucleophiles?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increases reactivity toward electrophiles and decreases toward nucleophiles"
+      },
+      {
+        "id": "B",
+        "text": "Decreases reactivity toward electrophiles and increases toward nucleophiles"
+      },
+      {
+        "id": "C",
+        "text": "Increases reactivity toward both electrophiles and nucleophiles"
+      },
+      {
+        "id": "D",
+        "text": "Decreases reactivity toward both electrophiles and nucleophiles"
+      }
+    ],
+    "answer": "A",
+    "solution": "A $+M$ group transfers non-bonding electrons into the conjugated system, increasing electron density and placing negative charge over the system. This makes it more attractive to electron-poor electrophiles and less reactive toward electron-rich nucleophiles."
+  },
+  {
+    "id": "maro-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following species is non-aromatic despite having $6\\pi$ electrons?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Benzene"
+      },
+      {
+        "id": "B",
+        "text": "Cyclopentadienyl anion"
+      },
+      {
+        "id": "C",
+        "text": "Cycloheptatrienyl (tropylium) cation"
+      },
+      {
+        "id": "D",
+        "text": "1,3,5-Cycloheptatriene"
+      }
+    ],
+    "answer": "D",
+    "solution": "1,3,5-Cycloheptatriene has three double bonds ($6\\pi$ electrons), but it contains an $sp^3$-hybridized $\\text{CH}_2$ carbon that breaks planarity and complete conjugation, making it non-aromatic. Benzene, cyclopentadienyl anion, and tropylium cation are all cyclic, planar, conjugated $6\\pi$-electron aromatic species."
+  },
+  {
+    "id": "maro-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the correct decreasing order of stability for the following three cyclic species: Cyclobutadiene (I), Cyclobutadiene dication (II), and Cyclopropene (III)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{I} > \\text{II} > \\text{III}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{II} > \\text{III} > \\text{I}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{II} > \\text{I} > \\text{III}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{III} > \\text{II} > \\text{I}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Cyclobutadiene dication (II) is cyclic, planar, conjugated with $2\\pi$ electrons, so it is Aromatic. Cyclopropene (III) is non-planar/non-conjugated with $2\\pi$ electrons, so it is Non-Aromatic. Cyclobutadiene (I) is cyclic, planar, conjugated with $4\\pi$ electrons, so it is Anti-Aromatic. Using the prototype stability order $\\text{Aromatic} > \\text{Non-Aromatic} > \\text{Anti-Aromatic}$, the order is $\\text{II} > \\text{III} > \\text{I}$."
+  },
+  {
+    "id": "maro-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following pairs consists of one $+M$ group and one $-M$ group, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-\\text{CN}$ and $-\\text{CONH}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\text{NHCOR}$ and $-\\text{Cl}$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\text{OCOR}$ and $-\\text{SO}_3\\text{H}$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\text{COOR}$ and $-\\text{COR}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "$-\\text{OCOR}$ has lone pairs on the oxygen attached to the conjugated system, so it shows a $+M$ effect, whereas $-\\text{SO}_3\\text{H}$ withdraws $\\pi$ electrons and shows a $-M$ effect. In (A) and (D), both groups are $-M$; in (B), both $-\\text{NHCOR}$ and $-\\text{Cl}$ are $+M$."
+  }
+]

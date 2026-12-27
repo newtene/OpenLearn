@@ -1,0 +1,158 @@
+[
+  {
+    "id": "lgbc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the value of $\\log_2 3 \\times \\log_3 4 \\times \\log_4 5 \\times \\log_5 8$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2$"
+      },
+      {
+        "id": "B",
+        "text": "$3$"
+      },
+      {
+        "id": "C",
+        "text": "$4$"
+      },
+      {
+        "id": "D",
+        "text": "$8$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using the Base Changing Theorem to a common base: $\\frac{\\log 3}{\\log 2} \\times \\frac{\\log 4}{\\log 3} \\times \\frac{\\log 5}{\\log 4} \\times \\frac{\\log 8}{\\log 5} = \\frac{\\log 8}{\\log 2} = \\log_2 8 = \\log_2(2^3) = 3$."
+  },
+  {
+    "id": "lgbc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $\\log_{10} 2 \\approx 0.3010$, which of the following is closest to $\\log_e 2$ using the standard base conversion formula?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.1306$"
+      },
+      {
+        "id": "B",
+        "text": "$0.4340$"
+      },
+      {
+        "id": "C",
+        "text": "$0.6932$"
+      },
+      {
+        "id": "D",
+        "text": "$2.3030$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using $\\log_e a = 2.303 \\times \\log_{10} a$, we get $\\log_e 2 \\approx 2.303 \\times 0.3010 \\approx 0.6932$."
+  },
+  {
+    "id": "lgbc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the value of $16^{\\log_4 5} + 9^{1/\\log_7 3}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$54$"
+      },
+      {
+        "id": "B",
+        "text": "$64$"
+      },
+      {
+        "id": "C",
+        "text": "$74$"
+      },
+      {
+        "id": "D",
+        "text": "$84$"
+      }
+    ],
+    "answer": "C",
+    "solution": "First term: $16^{\\log_4 5} = (4^2)^{\\log_4 5} = 4^{\\log_4 25} = 25$. Second term: $9^{1/\\log_7 3} = 9^{\\log_3 7} = (3^2)^{\\log_3 7} = 3^{\\log_3 49} = 49$. Adding them gives $25 + 49 = 74$."
+  },
+  {
+    "id": "lgbc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $\\log_3 2 = a$ and $\\log_5 3 = b$, then $\\log_{15} 18$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{b(a+2)}{b+1}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{a+2}{b+1}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{b(a+1)}{b+2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{a+b}{ab+1}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Change the base to $3$: $\\log_{15} 18 = \\frac{\\log_3 18}{\\log_3 15} = \\frac{\\log_3(2 \\times 3^2)}{\\log_3(3 \\times 5)} = \\frac{\\log_3 2 + 2}{1 + \\log_3 5}$. Since $\\log_3 2 = a$ and $\\log_3 5 = \\frac{1}{\\log_5 3} = \\frac{1}{b}$, we get $\\frac{a + 2}{1 + \\frac{1}{b}} = \\frac{b(a+2)}{b+1}$."
+  },
+  {
+    "id": "lgbc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $a, b, c$ are distinct positive real numbers different from $1$ such that $(\\log_b a \\times \\log_c a - \\log_a a) + (\\log_a b \\times \\log_c b - \\log_b b) + (\\log_a c \\times \\log_b c - \\log_c c) = 0$, what is the value of $(abc)^2 + 1$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$e^2 + 1$"
+      },
+      {
+        "id": "D",
+        "text": "$10$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Rewriting $\\log_a a = \\log_b b = \\log_c c = 1$ and converting to a common base gives $\\frac{(\\log a)^3 + (\\log b)^3 + (\\log c)^3}{\\log a \\log b \\log c} = 3$, so $(\\log a)^3 + (\\log b)^3 + (\\log c)^3 = 3\\log a \\log b \\log c$. Since $a, b, c$ are distinct, $\\log a + \\log b + \\log c = 0 \\implies \\log(abc) = 0 \\implies abc = 1$. Therefore, $(abc)^2 + 1 = 1^2 + 1 = 2$."
+  },
+  {
+    "id": "lgbc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a right-angled triangle with legs $a, b$ and hypotenuse $c$ (where $c - b \\neq 1$ and $c + b \\neq 1$), if $\\log_{c+b} a = 3$, what is the value of $\\log_{c-b} a$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3}{5}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{5}{3}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "From the right-triangle identity $\\log_{c+b} a + \\log_{c-b} a = 2\\log_{c+b} a \\times \\log_{c-b} a$, substitute $\\log_{c+b} a = 3$ and let $y = \\log_{c-b} a$: $3 + y = 2(3)y \\implies 3 + y = 6y \\implies 5y = 3 \\implies y = \\frac{3}{5}$."
+  }
+]

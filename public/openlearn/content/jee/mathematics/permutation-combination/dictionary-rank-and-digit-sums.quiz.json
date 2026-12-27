@@ -1,0 +1,158 @@
+[
+  {
+    "id": "rnk-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the total number of 5-letter words (with or without meaning) that can be formed using all the letters of the word `TOUGH` without repetition?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$24$"
+      },
+      {
+        "id": "B",
+        "text": "$60$"
+      },
+      {
+        "id": "C",
+        "text": "$120$"
+      },
+      {
+        "id": "D",
+        "text": "$720$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The word `TOUGH` has $5$ distinct letters (`G`, `H`, `O`, `T`, `U`). The total number of 5-letter arrangements without repetition is $5! = 5 \\times 4 \\times 3 \\times 2 \\times 1 = 120$."
+  },
+  {
+    "id": "rnk-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If all possible words formed using all the letters of `CAB` are arranged in alphabetical order as in a dictionary, what is the rank of the word `CAB`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3$"
+      },
+      {
+        "id": "B",
+        "text": "$4$"
+      },
+      {
+        "id": "C",
+        "text": "$5$"
+      },
+      {
+        "id": "D",
+        "text": "$6$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The alphabetical order of the letters is `A`, `B`, `C`. Words starting with `A` = $2! = 2$. Words starting with `B` = $2! = 2$. The next word is `CAB` ($1$). Thus, the rank is $2 + 2 + 1 = 5$."
+  },
+  {
+    "id": "rnk-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If all the letters of the word `BIHAR` are arranged in all possible orders as in a dictionary, what is the rank of the word `BIHAR`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$37$"
+      },
+      {
+        "id": "B",
+        "text": "$38$"
+      },
+      {
+        "id": "C",
+        "text": "$39$"
+      },
+      {
+        "id": "D",
+        "text": "$41$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Alphabetical order of letters: `A`, `B`, `H`, `I`, `R`. Words starting with `A` = $4! = 24$; with `BA` = $3! = 6$; with `BH` = $3! = 6$; with `BIA` = $2! = 2$. The next word is `BIHAR` ($1$). Rank $= 24 + 6 + 6 + 2 + 1 = 39$."
+  },
+  {
+    "id": "rnk-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Find the sum of all 5-digit numbers that can be formed using the digits $3, 4, 5, 6, 7$ without using any digit more than once.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6666600$"
+      },
+      {
+        "id": "B",
+        "text": "$6666000$"
+      },
+      {
+        "id": "C",
+        "text": "$5555500$"
+      },
+      {
+        "id": "D",
+        "text": "$3333300$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Each of the $5$ digits appears $4! = 24$ times at each of the $5$ places. The required sum is $24 \\times (3 + 4 + 5 + 6 + 7) \\times (1 + 10 + 10^2 + 10^3 + 10^4) = 24 \\times 25 \\times 11111 = 600 \\times 11111 = 6666600$."
+  },
+  {
+    "id": "rnk-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If all the letters of the word `TOUGH` are arranged in all possible orders and written out as in a dictionary, what is the rank of `TOUGH`?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$87$"
+      },
+      {
+        "id": "B",
+        "text": "$88$"
+      },
+      {
+        "id": "C",
+        "text": "$89$"
+      },
+      {
+        "id": "D",
+        "text": "$91$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Alphabetical order: `G`, `H`, `O`, `T`, `U`. Words starting with `G`, `H`, or `O` = $3 \\times 4! = 72$. Words starting with `TG` or `TH` = $2 \\times 3! = 12$. Words starting with `TOG` or `TOH` = $2 \\times 2! = 4$. The next word is `TOUGH` ($1$). Rank $= 72 + 12 + 4 + 1 = 89$."
+  },
+  {
+    "id": "rnk-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the sum of all numbers greater than $10000$ formed by the digits $0, 1, 2, 4, 5$ with no digit being repeated?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3199968$"
+      },
+      {
+        "id": "B",
+        "text": "$3119976$"
+      },
+      {
+        "id": "C",
+        "text": "$3120000$"
+      },
+      {
+        "id": "D",
+        "text": "$3039984$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Sum of all 5-place arrangements $= 24(0 + 1 + 2 + 4 + 5)(1 + 10 + 10^2 + 10^3 + 10^4) = 24 \\times 12 \\times 11111 = 3199968$. Subtracting the invalid 4-digit cases where $0$ is at the first place: $6(1 + 2 + 4 + 5)(1 + 10 + 10^2 + 10^3) = 6 \\times 12 \\times 1111 = 79992$. Required sum $= 3199968 - 79992 = 3119976$."
+  }
+]

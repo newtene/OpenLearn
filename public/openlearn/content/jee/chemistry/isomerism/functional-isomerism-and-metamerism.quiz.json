@@ -1,0 +1,158 @@
+[
+  {
+    "id": "fun-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which pair of compounds represents functional isomers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CH}_3\\text{ CH}_2\\text{ OH}$ and $\\text{CH}_3\\text{ O CH}_3$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CH}_3\\text{ CH}_2\\text{ CH}_2\\text{ OH}$ and $\\text{CH}_3\\text{ CH(OH) CH}_3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CH}_2\\text{=CH CH}_2\\text{ CH}_3$ and $\\text{CH}_3\\text{ CH=CH CH}_3$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{CH}_3\\text{ CH}_2\\text{ CH}_2\\text{ CH}_3$ and $\\text{CH}_3\\text{ CH(CH}_3\\text{) CH}_3$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Ethanol ($\\text{CH}_3\\text{ CH}_2\\text{ OH}$) and dimethyl ether ($\\text{CH}_3\\text{ O CH}_3$) have the same molecular formula $\\text{C}_2\\text{H}_6\\text{O}$ but different functional groups (alcohol vs. ether), making them functional isomers."
+  },
+  {
+    "id": "fun-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following functional groups can exhibit metamerism?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alcohol ($-\\text{OH}$)"
+      },
+      {
+        "id": "B",
+        "text": "Aldehyde ($-\\text{CHO}$)"
+      },
+      {
+        "id": "C",
+        "text": "Ether ($-\\text{O}-$)"
+      },
+      {
+        "id": "D",
+        "text": "Carboxylic acid ($-\\text{COOH}$)"
+      }
+    ],
+    "answer": "C",
+    "solution": "Metamerism requires a polyvalent functional group (more than one valency) with different alkyl groups on either side. Among the choices, only the ether group ($-\\text{O}-$) is polyvalent; $-\\text{OH}$, $-\\text{CHO}$, and $-\\text{COOH}$ are monovalent."
+  },
+  {
+    "id": "fun-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How are $1^\\circ$, $2^\\circ$, and $3^\\circ$ amines classified relative to $1^\\circ$, $2^\\circ$, and $3^\\circ$ alcohols?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both $1^\\circ, 2^\\circ, 3^\\circ$ amines and $1^\\circ, 2^\\circ, 3^\\circ$ alcohols are treated as different functional groups."
+      },
+      {
+        "id": "B",
+        "text": "$1^\\circ, 2^\\circ, 3^\\circ$ amines are treated as different functional groups, whereas $1^\\circ, 2^\\circ, 3^\\circ$ alcohols are treated as the same functional group."
+      },
+      {
+        "id": "C",
+        "text": "$1^\\circ, 2^\\circ, 3^\\circ$ amines are treated as the same functional group, whereas $1^\\circ, 2^\\circ, 3^\\circ$ alcohols are treated as different functional groups."
+      },
+      {
+        "id": "D",
+        "text": "Both $1^\\circ, 2^\\circ, 3^\\circ$ amines and $1^\\circ, 2^\\circ, 3^\\circ$ alcohols are treated as metamers."
+      }
+    ],
+    "answer": "B",
+    "solution": "In structural isomerism, $1^\\circ$, $2^\\circ$, and $3^\\circ$ amines are considered different functional groups (functional isomers), whereas $1^\\circ$, $2^\\circ$, and $3^\\circ$ alcohols all share the same $-\\text{OH}$ functional group."
+  },
+  {
+    "id": "fun-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the relationship between $N$-ethylethanamine ($\\text{CH}_3\\text{ CH}_2\\text{ NH CH}_2\\text{ CH}_3$) and $N$-methylpropanamine ($\\text{CH}_3\\text{ NH CH}_2\\text{ CH}_2\\text{ CH}_3$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Functional isomers"
+      },
+      {
+        "id": "B",
+        "text": "Chain isomers only"
+      },
+      {
+        "id": "C",
+        "text": "Metamers only"
+      },
+      {
+        "id": "D",
+        "text": "Tautomers"
+      }
+    ],
+    "answer": "C",
+    "solution": "Both compounds have the molecular formula $\\text{C}_4\\text{H}_{11}\\text{N}$ and the same $2^\\circ$ amine functional group ($-\\text{NH}-$), but different alkyl groups on either side (two ethyl groups vs. methyl and propyl). Therefore, they are metamers only, not chain isomers."
+  },
+  {
+    "id": "fun-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Propyl ethanoate and methyl-2-methylpropanoate have the same molecular formula $\\text{C}_5\\text{H}_{10}\\text{O}_2$. Which type of structural isomerism do they exhibit?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Metamerism"
+      },
+      {
+        "id": "B",
+        "text": "Functional isomerism"
+      },
+      {
+        "id": "C",
+        "text": "Ring-chain isomerism"
+      },
+      {
+        "id": "D",
+        "text": "Tautomerism"
+      }
+    ],
+    "answer": "A",
+    "solution": "Both compounds contain the same polyvalent ester functional group ($-\\text{COO}-$). Propyl ethanoate has a methyl group on the carbonyl side and a propyl group on the oxygen side, whereas methyl-2-methylpropanoate has an isopropyl group on the carbonyl side and a methyl group on the oxygen side. Thus, they are metamers."
+  },
+  {
+    "id": "fun-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement accurately describes the relationship between 2-hexanone and 3-hexanone?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are functional isomers because the ketone position changes."
+      },
+      {
+        "id": "B",
+        "text": "They are chain isomers only."
+      },
+      {
+        "id": "C",
+        "text": "They are both metamers and position isomers."
+      },
+      {
+        "id": "D",
+        "text": "They are position isomers only, because ketones cannot show metamerism."
+      }
+    ],
+    "answer": "C",
+    "solution": "Both 2-hexanone and 3-hexanone share the same 6-carbon parent chain and ketone group, differing only in the locant of the carbonyl group (position isomers). At the same time, the alkyl groups on either side of the polyvalent $-\\text{CO}-$ group differ (methyl/butyl vs. ethyl/propyl), so they are also metamers."
+  }
+]

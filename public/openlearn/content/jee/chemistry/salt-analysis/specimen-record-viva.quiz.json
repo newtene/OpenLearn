@@ -1,0 +1,158 @@
+[
+  {
+    "id": "srv-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the 17-step Specimen Record of Salt Analysis, which anion and cation are confirmed in the given white water-soluble salt?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{SO}_4^{2-}$ and $\\text{Mg}^{2+}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CO}_3^{2-}$ and $\\text{Ca}^{2+}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{SO}_3^{2-}$ and $\\text{Zn}^{2+}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Cl}^-$ and $\\text{NH}_4^+$"
+      }
+    ],
+    "answer": "A",
+    "solution": "In Step 9, the acidified water extract gives a white precipitate with $\\text{BaCl}_2$ insoluble in conc. $\\text{HCl}$ and conc. $\\text{HNO}_3$, confirming $\\text{SO}_4^{2-}$. In Step 17, after Groups I–V are absent, $\\text{NH}_4\\text{OH}$ and $\\text{Na}_2\\text{HPO}_4$ give a white precipitate of $\\text{Mg}(\\text{NH}_4)\\text{PO}_4$, confirming $\\text{Mg}^{2+}$."
+  },
+  {
+    "id": "srv-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the composition of the dark brown ring formed at the junction of the two layers in the confirmatory test for nitrate ($\\text{NO}_3^-$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Fe}_2(\\text{SO}_4)_3$"
+      },
+      {
+        "id": "B",
+        "text": "$[\\text{Fe}(\\text{H}_2\\text{O})_5(\\text{NO})]\\text{SO}_4$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Na}_2[\\text{Fe}(\\text{CN})_5\\text{NOS}]$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{HgO}\\cdot\\text{Hg}(\\text{NH}_2)\\text{I}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Nitric oxide ($\\text{NO}$) generated from $\\text{HNO}_3$ and $\\text{FeSO}_4$ coordinates with unreacted $\\text{FeSO}_4$ to form nitroso ferrous sulphate, $[\\text{Fe}(\\text{H}_2\\text{O})_5(\\text{NO})]\\text{SO}_4$, at the junction of the two layers."
+  },
+  {
+    "id": "srv-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why do bromides ($\\text{Br}^-$) and iodides ($\\text{I}^-$) fail to give a positive chromyl chloride test?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They form insoluble precipitates with conc. $\\text{H}_2\\text{SO}_4$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CrO}_2\\text{Br}_2$ and $\\text{CrO}_2\\text{I}_2$ are basic and do not react with $\\text{NaOH}$"
+      },
+      {
+        "id": "C",
+        "text": "They are oxidised to $\\text{Br}_2$ and $\\text{I}_2$ vapours by $\\text{K}_2\\text{Cr}_2\\text{O}_7$ and conc. $\\text{H}_2\\text{SO}_4$"
+      },
+      {
+        "id": "D",
+        "text": "They require dilute $\\text{HCl}$ instead of conc. $\\text{H}_2\\text{SO}_4$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Bromides and iodides are stronger reducing agents than chloride, so $\\text{K}_2\\text{Cr}_2\\text{O}_7$ in conc. $\\text{H}_2\\text{SO}_4$ oxidises them directly to $\\text{Br}_2$ and $\\text{I}_2$ vapours rather than forming volatile chromyl halides."
+  },
+  {
+    "id": "srv-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is dilute $\\text{HCl}$ used instead of concentrated $\\text{HCl}$ as the group reagent for Group I cations?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Conc. $\\text{HCl}$ oxidises $\\text{Pb}^{2+}$ to $\\text{Pb}^{4+}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{PbCl}_2$ dissolves in excess conc. $\\text{HCl}$ by forming soluble $[\\text{PbCl}_4]^{2-}$"
+      },
+      {
+        "id": "C",
+        "text": "Conc. $\\text{HCl}$ precipitates Group V cations immediately"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{PbCl}_2$ is only insoluble in basic medium"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the presence of excess chloride ions from concentrated $\\text{HCl}$, $\\text{PbCl}_2$ forms the soluble complex $[\\text{PbCl}_4]^{2-}$, preventing its precipitation in Group I."
+  },
+  {
+    "id": "srv-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why can ammonium sulphate, $(\\text{NH}_4)_2\\text{SO}_4$, NOT be used in place of $\\text{NH}_4\\text{Cl}$ as the common-ion reagent in Group III?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{SO}_4^{2-}$ ions would prematurely precipitate Group V cations ($\\text{Ba}^{2+}, \\text{Sr}^{2+}, \\text{Ca}^{2+}$) as insoluble sulphates"
+      },
+      {
+        "id": "B",
+        "text": "$(\\text{NH}_4)_2\\text{SO}_4$ does not dissociate completely in water"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{SO}_4^{2-}$ reduces $\\text{Fe}^{3+}$ to $\\text{Fe}^{2+}$"
+      },
+      {
+        "id": "D",
+        "text": "$(\\text{NH}_4)_2\\text{SO}_4$ forms a soluble complex with $\\text{Al}^{3+}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Although $(\\text{NH}_4)_2\\text{SO}_4$ provides $\\text{NH}_4^+$ ions, the accompanying $\\text{SO}_4^{2-}$ ions would precipitate Group V cations ($\\text{Ba}^{2+}, \\text{Sr}^{2+}, \\text{Ca}^{2+}$) as insoluble sulphates during Group III analysis."
+  },
+  {
+    "id": "srv-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why must Group V cations be tested in the strict order $\\text{Ba}^{2+} \\rightarrow \\text{Sr}^{2+} \\rightarrow \\text{Ca}^{2+}$ after dissolving the carbonate precipitate in acetic acid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{K}_2\\text{CrO}_4$ precipitates all three ions, while ammonium oxalate precipitates only $\\text{Ca}^{2+}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{K}_2\\text{CrO}_4$ precipitates only $\\text{Ba}^{2+}$, $(\\text{NH}_4)_2\\text{SO}_4$ precipitates both $\\text{Ba}^{2+}$ and $\\text{Sr}^{2+}$, and $(\\text{NH}_4)_2\\text{C}_2\\text{O}_4$ precipitates all three"
+      },
+      {
+        "id": "C",
+        "text": "Calcium carbonate does not dissolve in acetic acid"
+      },
+      {
+        "id": "D",
+        "text": "Barium oxalate is soluble in water whereas calcium oxalate is not"
+      }
+    ],
+    "answer": "B",
+    "solution": "Because $(\\text{NH}_4)_2\\text{SO}_4$ precipitates both $\\text{Ba}^{2+}$ and $\\text{Sr}^{2+}$ and $(\\text{NH}_4)_2\\text{C}_2\\text{O}_4$ precipitates all three Group V cations, $\\text{Ba}^{2+}$ must be tested first with $\\text{K}_2\\text{CrO}_4$ (specific to $\\text{Ba}^{2+}$ in acetic acid), followed by $\\text{Sr}^{2+}$, and finally $\\text{Ca}^{2+}$."
+  }
+]

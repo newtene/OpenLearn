@@ -1,0 +1,158 @@
+[
+  {
+    "id": "sgc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is a non-biodegradable industrial waste produced by thermal power plants?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fly ash"
+      },
+      {
+        "id": "B",
+        "text": "Cotton mill waste"
+      },
+      {
+        "id": "C",
+        "text": "Paper pulp waste"
+      },
+      {
+        "id": "D",
+        "text": "Food processing waste"
+      }
+    ],
+    "answer": "A",
+    "solution": "Thermal power plants generate fly ash, which is a non-biodegradable solid waste. Cotton mills, paper mills, and food processing units generate biodegradable wastes."
+  },
+  {
+    "id": "sgc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In green chemistry, which substance is used to replace chlorine gas for bleaching paper?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tetrachloroethene ($\\text{Cl}_2\\text{C}=\\text{CCl}_2$)"
+      },
+      {
+        "id": "B",
+        "text": "Hydrogen peroxide ($\\text{H}_2\\text{O}_2$) with a suitable catalyst"
+      },
+      {
+        "id": "C",
+        "text": "Liquid carbon dioxide ($\\text{CO}_2$)"
+      },
+      {
+        "id": "D",
+        "text": "Ethanal ($\\text{CH}_3\\text{CHO}$)"
+      }
+    ],
+    "answer": "B",
+    "solution": "Chlorine gas was used earlier for bleaching paper. Nowadays, hydrogen peroxide ($\\text{H}_2\\text{O}_2$) with a suitable catalyst is used as a greener alternative."
+  },
+  {
+    "id": "sgc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why was tetrachloroethene ($\\text{Cl}_2\\text{C}=\\text{CCl}_2$) replaced by liquid $\\text{CO}_2$ in the dry cleaning of clothes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tetrachloroethene is biodegradable and breaks down too quickly"
+      },
+      {
+        "id": "B",
+        "text": "Tetrachloroethene contaminates groundwater and is a suspected carcinogen"
+      },
+      {
+        "id": "C",
+        "text": "Liquid $\\text{CO}_2$ reacts with $\\text{Pd(II)}/\\text{Cu(II)}$ to bleach fabrics"
+      },
+      {
+        "id": "D",
+        "text": "Tetrachloroethene is only produced as blast furnace slag"
+      }
+    ],
+    "answer": "B",
+    "solution": "Tetrachloroethene ($\\text{Cl}_2\\text{C}=\\text{CCl}_2$) contaminates groundwater and is a suspected carcinogen. Replacing this halogenated solvent with liquid $\\text{CO}_2$ causes less harm to groundwater."
+  },
+  {
+    "id": "sgc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement correctly describes the reuse of non-biodegradable wastes from the iron and steel industry and thermal power plants?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Blast furnace slag, steel melting slag, and fly ash are utilised by the cement industry"
+      },
+      {
+        "id": "B",
+        "text": "Fly ash and steel melting slag are converted into pesticides"
+      },
+      {
+        "id": "C",
+        "text": "Blast furnace slag is collected in domestic small bins by municipal workers"
+      },
+      {
+        "id": "D",
+        "text": "Fly ash is used as a catalyst for the oxidation of ethene to ethanal"
+      }
+    ],
+    "answer": "A",
+    "solution": "Thermal power plants produce fly ash, and integrated iron and steel plants produce blast furnace slag and steel melting slag. Nowadays, fly ash and slag from the steel industry are utilised by the cement industry."
+  },
+  {
+    "id": "sgc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the commercial green synthesis of ethanal from ethene, $$\\text{CH}_2=\\text{CH}_2 + \\text{O}_2 \\rightarrow \\text{CH}_3\\text{CHO}$$, which combination of catalyst, medium, and yield is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Pd(II)}/\\text{Cu(II)}$ ionic catalyst, aqueous medium (water), $90\\%$ yield"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{H}_2\\text{O}_2$ catalyst, liquid $\\text{CO}_2$ medium, $90\\%$ yield"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Pd(II)}/\\text{Cu(II)}$ ionic catalyst, tetrachloroethene medium, $50\\%$ yield"
+      },
+      {
+        "id": "D",
+        "text": "Chlorine gas catalyst, aqueous medium, $100\\%$ yield"
+      }
+    ],
+    "answer": "A",
+    "solution": "Ethanal ($\\text{CH}_3\\text{CHO}$) is commercially prepared by a one-step oxidation of ethene ($\\text{CH}_2=\\text{CH}_2$) in the presence of a $\\text{Pd(II)}/\\text{Cu(II)}$ ionic catalyst in aqueous medium (water) with a yield of $90\\%$."
+  },
+  {
+    "id": "sgc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement best captures why unused byproducts make a chemical process incompatible with green chemistry?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Unused byproducts add to environmental pollution, and both waste generation and disposal are cost-ineffective and economically unsound"
+      },
+      {
+        "id": "B",
+        "text": "Unused byproducts always turn into biodegradable cotton mill waste"
+      },
+      {
+        "id": "C",
+        "text": "Green chemistry forbids all developmental activities in order to eliminate byproducts"
+      },
+      {
+        "id": "D",
+        "text": "Unused byproducts can only be handled by transferring them from small bins to community bins"
+      }
+    ],
+    "answer": "A",
+    "solution": "In green chemistry, byproducts not used gainfully add to environmental pollution, making the process environmentally unfriendly and cost-ineffective because both waste generation and disposal are economically unsound. Its foundation is using existing knowledge to reduce chemical hazards alongside developmental activities."
+  }
+]

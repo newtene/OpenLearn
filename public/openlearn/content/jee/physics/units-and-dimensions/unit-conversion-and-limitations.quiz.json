@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ucl-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If a physical quantity is measured in two different systems of units as $n_1 u_1$ and $n_2 u_2$, which of the following statements is always true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$n_1 u_1 = n_2 u_2$, and the numerical value increases when the unit becomes smaller."
+      },
+      {
+        "id": "B",
+        "text": "$n_1 / u_1 = n_2 / u_2$, and the numerical value decreases when the unit becomes smaller."
+      },
+      {
+        "id": "C",
+        "text": "$n_1 u_1 = n_2 u_2$, and the numerical value decreases when the unit becomes smaller."
+      },
+      {
+        "id": "D",
+        "text": "$n_1 + u_1 = n_2 + u_2$, because magnitude depends on the unit chosen."
+      }
+    ],
+    "answer": "A",
+    "solution": "The magnitude of a physical quantity remains constant regardless of the unit used, so $n u = \\text{constant}$, giving $n_1 u_1 = n_2 u_2$. Since $n \\propto 1/u$, making the unit smaller increases the numerical value (for example, $1\\text{ m} = 100\\text{ cm} = 1000\\text{ mm}$)."
+  },
+  {
+    "id": "ucl-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the value of $1\\text{ Joule}$ of energy in the CGS system?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10^5\\text{ Erg}$"
+      },
+      {
+        "id": "B",
+        "text": "$10^6\\text{ Erg}$"
+      },
+      {
+        "id": "C",
+        "text": "$10^7\\text{ Erg}$"
+      },
+      {
+        "id": "D",
+        "text": "$10^9\\text{ Erg}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Energy has dimensional formula $[M^1 L^2 T^{-2}]$. Using $n_2 = n_1 (\\frac{1\\text{ kg}}{1\\text{ g}})^1 (\\frac{1\\text{ m}}{1\\text{ cm}})^2 (\\frac{1\\text{ s}}{1\\text{ s}})^{-2} = 10^3 \\times (100)^2 \\times 1 = 10^3 \\times 10^4 = 10^7$. Thus, $1\\text{ Joule} = 10^7\\text{ Erg}$."
+  },
+  {
+    "id": "ucl-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The universal gravitational constant in SI units is $G = 6.67 \\times 10^{-11}\\text{ m}^3 / (\\text{kg s}^2)$. What is its value in CGS units?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6.67 \\times 10^{-5}\\text{ cm}^3 / (\\text{g s}^2)$"
+      },
+      {
+        "id": "B",
+        "text": "$6.67 \\times 10^{-8}\\text{ cm}^3 / (\\text{g s}^2)$"
+      },
+      {
+        "id": "C",
+        "text": "$6.67 \\times 10^{-14}\\text{ cm}^3 / (\\text{g s}^2)$"
+      },
+      {
+        "id": "D",
+        "text": "$6.67 \\times 10^{-17}\\text{ cm}^3 / (\\text{g s}^2)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Substituting $1\\text{ m} = 100\\text{ cm}$ and $1\\text{ kg} = 1000\\text{ g}$ into $G = 6.67 \\times 10^{-11}\\text{ m}^3 / (\\text{kg s}^2)$ gives $$G = 6.67 \\times 10^{-11} \\times \\frac{(100\\text{ cm})^3}{1000\\text{ g} \\times (1\\text{ s})^2} = 6.67 \\times 10^{-11} \\times \\frac{10^6}{10^3}\\text{ cm}^3 / (\\text{g s}^2) = 6.67 \\times 10^{-8}\\text{ cm}^3 / (\\text{g s}^2).$$"
+  },
+  {
+    "id": "ucl-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following formulas CANNOT be derived using dimensional analysis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$T = 2\\pi\\sqrt{\\ell/g}$ (up to the constant $2\\pi$)"
+      },
+      {
+        "id": "B",
+        "text": "$F = 6\\pi\\eta r v$ (up to the constant $6\\pi$)"
+      },
+      {
+        "id": "C",
+        "text": "$S = ut + \\frac{1}{2}at^2$"
+      },
+      {
+        "id": "D",
+        "text": "$T = 2\\pi\\sqrt{R^3/(GM)}$ (up to the constant $2\\pi$)"
+      }
+    ],
+    "answer": "C",
+    "solution": "Dimensional analysis works only for multiplication and power relations of the form $f = x^a y^b z^c$. It fails when a physical quantity depends on a sum or difference of terms, such as $S = ut + \\frac{1}{2}at^2$."
+  },
+  {
+    "id": "ucl-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a hypothetical system of units, the units of length, mass, and time are chosen to be $10\\text{ cm}$, $10\\text{ g}$, and $0.1\\text{ s}$ respectively. The unit of force in this system is equivalent to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{10}\\text{ N}$"
+      },
+      {
+        "id": "B",
+        "text": "$1\\text{ N}$"
+      },
+      {
+        "id": "C",
+        "text": "$10\\text{ N}$"
+      },
+      {
+        "id": "D",
+        "text": "$100\\text{ N}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $[F] = [MLT^{-2}]$, $1\\text{ dyne} = (1\\text{ g})(1\\text{ cm})(1\\text{ s})^{-2}$ and $1\\text{ }x = (10\\text{ g})(10\\text{ cm})(0.1\\text{ s})^{-2}$. Taking the ratio: $$\\frac{1\\text{ dyne}}{1\\text{ }x} = \\left(\\frac{1\\text{ g}}{10\\text{ g}}\\right)\\left(\\frac{1\\text{ cm}}{10\\text{ cm}}\\right)\\left(\\frac{1\\text{ s}}{0.1\\text{ s}}\\right)^{-2} = \\frac{1}{10} \\times \\frac{1}{10} \\times \\frac{1}{100} = \\frac{1}{10,000}$$ Thus $1\\text{ }x = 10^4\\text{ dyne}$. Since $1\\text{ N} = 10^5\\text{ dyne}$, we get $10\\text{ }x = 1\\text{ N}$, so $x = \\frac{1}{10}\\text{ N}$."
+  },
+  {
+    "id": "ucl-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If the units of length and force are each increased four times, then the unit of energy will:",
+    "options": [
+      {
+        "id": "A",
+        "text": "increase $4$ times"
+      },
+      {
+        "id": "B",
+        "text": "increase $8$ times"
+      },
+      {
+        "id": "C",
+        "text": "increase $16$ times"
+      },
+      {
+        "id": "D",
+        "text": "decrease $16$ times"
+      }
+    ],
+    "answer": "C",
+    "solution": "The dimensional formula of energy is $[E] = [ML^2T^{-2}] = [MLT^{-2}][L] = [F][L]$. Increasing both force and length by a factor of $4$ gives $E' = (4[MLT^{-2}])(4L) = 16[ML^2T^{-2}]$, so the unit of energy increases $16$ times."
+  }
+]

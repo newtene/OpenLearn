@@ -1,0 +1,158 @@
+[
+  {
+    "id": "fth-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $\\lim_{x \\to a} f(x) = 3$ and $\\lim_{x \\to a} g(x) = -2$, what is $\\lim_{x \\to a} \\frac{2f(x) - g(x)}{[f(x)]^2 + g(x)}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{8}{7}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{4}{7}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{8}{11}$"
+      },
+      {
+        "id": "D",
+        "text": "Does not exist"
+      }
+    ],
+    "answer": "A",
+    "solution": "Both limits exist finitely. By the Constant Multiple, Difference, Power, and Sum Rules, the numerator approaches $2(3) - (-2) = 8$ and the denominator approaches $3^2 + (-2) = 7 \\neq 0$. By the Quotient Rule, the limit is $\\frac{8}{7}$."
+  },
+  {
+    "id": "fth-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is NOT one of the seven indeterminate forms?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1^\\infty$"
+      },
+      {
+        "id": "B",
+        "text": "$0^\\infty$"
+      },
+      {
+        "id": "C",
+        "text": "$\\infty - \\infty$"
+      },
+      {
+        "id": "D",
+        "text": "$0 \\times \\infty$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The seven indeterminate forms are $\\frac{0}{0}, \\frac{\\infty}{\\infty}, \\infty - \\infty, 0 \\times \\infty, 1^\\infty, 0^0, \\infty^0$. In contrast, $0^\\infty$ is a determinate form that approaches $0$."
+  },
+  {
+    "id": "fth-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Evaluate $\\lim_{x \\to 1} (\\log_3 3x)^{\\log_x 3}$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$3$"
+      },
+      {
+        "id": "C",
+        "text": "$e$"
+      },
+      {
+        "id": "D",
+        "text": "$e^3$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Write $\\log_3(3x) = 1 + \\log_3 x$ and $\\log_x 3 = \\frac{1}{\\log_3 x}$. Setting $t = \\log_3 x$, as $x \\to 1$, $t \\to 0$, giving $\\lim_{t \\to 0} (1 + t)^{1/t} = e$."
+  },
+  {
+    "id": "fth-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Evaluate $\\lim_{x \\to \\infty} \\left(\\frac{7x^2 + 1}{5x^2 - 1}\\right)^{\\frac{x^5}{1 - x^3}}$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$e^{7/5}$"
+      },
+      {
+        "id": "B",
+        "text": "$1$"
+      },
+      {
+        "id": "C",
+        "text": "$0$"
+      },
+      {
+        "id": "D",
+        "text": "$\\infty$"
+      }
+    ],
+    "answer": "C",
+    "solution": "As $x \\to \\infty$, the base approaches $\\frac{7}{5} > 1$ (not $1$, so it is NOT a $1^\\infty$ form) and the exponent $\\frac{x^5}{1 - x^3} = \\frac{x^2}{1/x^3 - 1} \\to -\\infty$. Therefore, the limit is $\\left(\\frac{7}{5}\\right)^{-\\infty} = 0$."
+  },
+  {
+    "id": "fth-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $\\lim_{x \\to \\infty} \\left(\\frac{x^3 + 1}{x^2 + 1} - (ax + b)\\right) = 2$, then the values of $a$ and $b$ are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$a = 1, b = 1$"
+      },
+      {
+        "id": "B",
+        "text": "$a = 1, b = 2$"
+      },
+      {
+        "id": "C",
+        "text": "$a = 1, b = -2$"
+      },
+      {
+        "id": "D",
+        "text": "$a = -1, b = 2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Combining terms gives $\\lim_{x \\to \\infty} \\frac{x^3(1 - a) - bx^2 - ax + (1 - b)}{x^2 + 1} = 2$. Dividing numerator and denominator by $x^2$ gives $\\lim_{x \\to \\infty} \\frac{x(1-a) - b - a/x + (1-b)/x^2}{1 + 1/x^2} = 2$. For this limit to be finite, $1 - a = 0 \\implies a = 1$, and $-b = 2 \\implies b = -2$."
+  },
+  {
+    "id": "fth-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $\\lim_{x \\to \\infty} \\left(1 + \\frac{a}{x} + \\frac{b}{x^2}\\right)^{2x} = e^2$, then $a$ and $b$ satisfy:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$a = 1, b = 2$"
+      },
+      {
+        "id": "B",
+        "text": "$a = 1, b \\in \\mathbb{R}$"
+      },
+      {
+        "id": "C",
+        "text": "$a \\in \\mathbb{R}, b = 2$"
+      },
+      {
+        "id": "D",
+        "text": "$a \\in \\mathbb{R}, b \\in \\mathbb{R}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since the base approaches $1$ and the exponent $2x \\to \\infty$, this is a $1^\\infty$ form. Using the exponential rule, the limit is $e^{\\lim_{x \\to \\infty} 2x\\left(\\frac{a}{x} + \\frac{b}{x^2}\\right)} = e^{\\lim_{x \\to \\infty} \\left(2a + \\frac{2b}{x}\\right)} = e^{2a}$. Setting $e^{2a} = e^2$ gives $a = 1$, while $b$ can be any real number."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "eqp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "According to the Law of Equipartition of Energy, what is the average energy associated with each degree of freedom of a gas molecule at absolute temperature $T$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2}KT$"
+      },
+      {
+        "id": "B",
+        "text": "$KT$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3}{2}KT$"
+      },
+      {
+        "id": "D",
+        "text": "$2KT$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The Law of Equipartition of Energy states that, on average, an energy of $\\frac{1}{2}KT$ is associated with each independent degree of freedom at absolute temperature $T$."
+  },
+  {
+    "id": "eqp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "How many degrees of freedom ($f$) does a monoatomic gas molecule (such as $\\text{He}$ or $\\text{Ne}$) possess?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2$"
+      },
+      {
+        "id": "B",
+        "text": "$3$"
+      },
+      {
+        "id": "C",
+        "text": "$5$"
+      },
+      {
+        "id": "D",
+        "text": "$6$"
+      }
+    ],
+    "answer": "B",
+    "solution": "A monoatomic gas molecule has only $3$ translational degrees of freedom along the $X$, $Y$, and $Z$ axes, so $f = 3$."
+  },
+  {
+    "id": "eqp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "At ordinary temperature, a diatomic or linear polyatomic gas has $f = 5$ degrees of freedom ($3$ translational and $2$ rotational). Why is the third rotational mode not counted?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Translational motion cancels one rotational mode"
+      },
+      {
+        "id": "B",
+        "text": "Rotation along the bond axis is neglected"
+      },
+      {
+        "id": "C",
+        "text": "One rotational mode is converted into vibrational motion"
+      },
+      {
+        "id": "D",
+        "text": "A linear molecule can only rotate in a single plane"
+      }
+    ],
+    "answer": "B",
+    "solution": "In a diatomic or linear polyatomic molecule, all atoms lie along the bond axis, so the moment of inertia about the bond axis is negligible and rotation along the bond axis is neglected, leaving $2$ rotational degrees of freedom."
+  },
+  {
+    "id": "eqp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the total number of degrees of freedom ($f$) for a non-linear polyatomic gas at (i) low/ordinary temperature and (ii) high temperature?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5$ and $7$"
+      },
+      {
+        "id": "B",
+        "text": "$6$ and $7$"
+      },
+      {
+        "id": "C",
+        "text": "$6$ and $8$"
+      },
+      {
+        "id": "D",
+        "text": "$3$ and $6$"
+      }
+    ],
+    "answer": "C",
+    "solution": "A non-linear polyatomic gas has $3$ translational and $3$ rotational degrees of freedom, giving $f = 6$ at low/ordinary temperature. At high temperature, vibrational motion contributes $2$ additional degrees of freedom, giving $f = 3 + 3 + 2 = 8$."
+  },
+  {
+    "id": "eqp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two containers at the same high temperature $T$ hold equal moles of a linear polyatomic gas and a non-linear polyatomic gas (vibrational motion active in both). What is the ratio of the average energy per molecule of the linear gas to that of the non-linear gas?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5 : 6$"
+      },
+      {
+        "id": "B",
+        "text": "$7 : 8$"
+      },
+      {
+        "id": "C",
+        "text": "$6 : 7$"
+      },
+      {
+        "id": "D",
+        "text": "$7 : 6$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At high temperature, a linear polyatomic gas has $f_1 = 3 + 2 + 2 = 7$, while a non-linear polyatomic gas has $f_2 = 3 + 3 + 2 = 8$. Since $U_{\\text{molecule}} = \\frac{f}{2}KT$ and both gases are at the same temperature $T$, the ratio is $\\frac{f_1}{f_2} = \\frac{7}{8}$."
+  },
+  {
+    "id": "eqp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A gas mixture at ordinary temperature consists of $2\\text{ mol}$ of a monoatomic gas and $1\\text{ mol}$ of a diatomic gas. What is the effective number of degrees of freedom ($f_{\\text{eff}}$) of the mixture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{11}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{13}{3}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{8}{3}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Total internal energy of the mixture is $U = \\frac{n_1 f_1 + n_2 f_2}{2}RT = \\frac{f_{\\text{eff}}}{2}(n_1 + n_2)RT$. Substituting $n_1 = 2, f_1 = 3$ and $n_2 = 1, f_2 = 5$ gives $f_{\\text{eff}} = \\frac{2(3) + 1(5)}{2 + 1} = \\frac{11}{3}$."
+  }
+]

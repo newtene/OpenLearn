@@ -1,0 +1,158 @@
+[
+  {
+    "id": "exp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "How many terms are there in the expansion of $(3x - 2y)^{12}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$11$"
+      },
+      {
+        "id": "B",
+        "text": "$12$"
+      },
+      {
+        "id": "C",
+        "text": "$13$"
+      },
+      {
+        "id": "D",
+        "text": "$24$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For a binomial $(x + y)^n$ with $n \\in \\mathbb{N}$, the total number of terms is $n + 1$. Here $n = 12$, so there are $12 + 1 = 13$ terms."
+  },
+  {
+    "id": "exp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the general term $T_{r+1}$ in the expansion of $(x - 3)^5$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "${}^5C_r x^{5-r} 3^r$"
+      },
+      {
+        "id": "B",
+        "text": "$(-1)^r {}^5C_r x^{5-r} 3^r$"
+      },
+      {
+        "id": "C",
+        "text": "$(-1)^{r+1} {}^5C_r x^{5-r} 3^r$"
+      },
+      {
+        "id": "D",
+        "text": "${}^5C_r x^r (-3)^{5-r}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $T_{r+1} = {}^nC_r (\\text{I})^{n-r}(\\text{II})^r$ with $\\text{I} = x$, $\\text{II} = -3$, and $n = 5$, we get $T_{r+1} = {}^5C_r x^{5-r}(-3)^r = (-1)^r {}^5C_r x^{5-r} 3^r$."
+  },
+  {
+    "id": "exp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the coefficient of $x^4$ in the expansion of $\\left(1 - \\frac{3x^2}{2}\\right)^4$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-6$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{27}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\frac{27}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{81}{16}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The general term is $T_{r+1} = {}^4C_r \\left(-\\frac{3x^2}{2}\\right)^r$. For $x^4$, we need $2r = 4 \\implies r = 2$. Thus $T_3 = {}^4C_2 \\left(-\\frac{3x^2}{2}\\right)^2 = 6 \\cdot \\frac{9}{4}x^4 = \\frac{27}{2}x^4$."
+  },
+  {
+    "id": "exp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the number of dissimilar terms in the expansion of $(1 - 3x + 3x^2 - x^3)^{20}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$21$"
+      },
+      {
+        "id": "B",
+        "text": "$31$"
+      },
+      {
+        "id": "C",
+        "text": "$41$"
+      },
+      {
+        "id": "D",
+        "text": "$61$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Since $1 - 3x + 3x^2 - x^3 = (1 - x)^3$, the expression simplifies to $\\left[(1 - x)^3\\right]^{20} = (1 - x)^{60}$. A binomial raised to the $60$th power has $60 + 1 = 61$ dissimilar terms."
+  },
+  {
+    "id": "exp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the value of $\\sum_{r=0}^{20} {}^{20}C_r (2)^{21-r} (3)^r$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3(5)^{20}$"
+      },
+      {
+        "id": "B",
+        "text": "$2(5)^{20}$"
+      },
+      {
+        "id": "C",
+        "text": "$5^{21}$"
+      },
+      {
+        "id": "D",
+        "text": "$2(-1)^{20}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Factor out $2^1$: $\\sum_{r=0}^{20} {}^{20}C_r (2)^{21-r} (3)^r = 2 \\sum_{r=0}^{20} {}^{20}C_r (2)^{20-r} (3)^r = 2(2 + 3)^{20} = 2(5)^{20}$."
+  },
+  {
+    "id": "exp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If the 6th, 7th, and 8th terms in the expansion of $(x + y)^n$ are $112$, $7$, and $\\frac{1}{4}$ respectively (with $x, y > 0$), what is the value of $n$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$7$"
+      },
+      {
+        "id": "B",
+        "text": "$8$"
+      },
+      {
+        "id": "C",
+        "text": "$9$"
+      },
+      {
+        "id": "D",
+        "text": "$10$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Dividing $T_6$ by $T_7$ gives $\\frac{{}^nC_5}{{}^nC_6} \\frac{x}{y} = 16$, and dividing $T_7$ by $T_8$ gives $\\frac{{}^nC_6}{{}^nC_7} \\frac{x}{y} = 28$. Dividing these two equations yields $\\frac{{}^nC_5 \\cdot {}^nC_7}{({}^nC_6)^2} = \\frac{16}{28} = \\frac{4}{7}$, which simplifies to $\\frac{6(n-6)}{7(n-5)} = \\frac{4}{7} \\implies 6(n-6) = 4(n-5) \\implies n = 8$."
+  }
+]

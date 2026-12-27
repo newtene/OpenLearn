@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ztl-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A thermodynamic system is said to be in complete thermodynamical equilibrium when it is simultaneously in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Thermal and mechanical equilibrium only"
+      },
+      {
+        "id": "B",
+        "text": "Thermal, mechanical, and chemical equilibrium"
+      },
+      {
+        "id": "C",
+        "text": "Mechanical and chemical equilibrium only"
+      },
+      {
+        "id": "D",
+        "text": "Thermal and cyclic equilibrium"
+      }
+    ],
+    "answer": "B",
+    "solution": "By definition, a system is in thermodynamical equilibrium only when it is in a state of thermal, mechanical, and chemical equilibrium simultaneously."
+  },
+  {
+    "id": "ztl-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which fundamental physical quantity is directly defined by the Zeroth Law of Thermodynamics?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Internal energy"
+      },
+      {
+        "id": "B",
+        "text": "Heat"
+      },
+      {
+        "id": "C",
+        "text": "Temperature"
+      },
+      {
+        "id": "D",
+        "text": "Work"
+      }
+    ],
+    "answer": "C",
+    "solution": "The Zeroth Law of Thermodynamics defines temperature as the property of a system that equals that of another system when the two systems are in thermal equilibrium."
+  },
+  {
+    "id": "ztl-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two gases in separate rigid containers at different pressures, temperatures, and volumes are placed in thermal contact for a sufficiently long time to reach thermal equilibrium. Which of the following statements is always true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Their pressures become equal, while their temperatures may differ"
+      },
+      {
+        "id": "B",
+        "text": "Their temperatures become equal, while their pressures and volumes need not be equal"
+      },
+      {
+        "id": "C",
+        "text": "Their temperatures, pressures, and volumes all become equal"
+      },
+      {
+        "id": "D",
+        "text": "Their volumes become equal, while their pressures remain different"
+      }
+    ],
+    "answer": "B",
+    "solution": "When two gases in different containers are put in thermal contact until thermal equilibrium is reached, their temperatures always equalize ($T_1 = T_2$), whereas their pressures and volumes in general do not become equal."
+  },
+  {
+    "id": "ztl-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A gas undergoes a thermodynamic process where it returns to its exact initial state after passing through several intermediate states. Which of the following is true for this process?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It is a cyclic process with $T_i = T_f$ and $u_i = u_f$"
+      },
+      {
+        "id": "B",
+        "text": "It must be a reversible process"
+      },
+      {
+        "id": "C",
+        "text": "Its $P$-$V$ graph must be an open curve"
+      },
+      {
+        "id": "D",
+        "text": "None of its thermodynamical variables change during any step"
+      }
+    ],
+    "answer": "A",
+    "solution": "When a system returns to its initial state after a series of changes, the process is a cyclic process. Its initial and final temperatures and internal energies are equal ($T_i = T_f$ and $u_i = u_f$), and it forms a closed loop on a $P$-$V$ diagram. A cyclic process does not have to be reversible."
+  },
+  {
+    "id": "ztl-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Container 1 has $3\\text{ mol}$ of an ideal gas in volume $V_0$, and Container 2 has $1\\text{ mol}$ of an ideal gas in volume $2V_0$. Both rigid containers are placed in thermal contact until they reach thermal equilibrium. What is the ratio of their final pressures $\\frac{P_1}{P_2}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{3}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$6$"
+      },
+      {
+        "id": "D",
+        "text": "$1$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In thermal equilibrium, both gases have the same temperature $T$. Using the equation of state $PV = nRT$, we get $P_1 = \\frac{3RT}{V_0}$ and $P_2 = \\frac{1RT}{2V_0}$. Taking the ratio gives $\\frac{P_1}{P_2} = \\frac{3 / V_0}{1 / (2V_0)} = 6$."
+  },
+  {
+    "id": "ztl-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement accurately describes a reversible process in thermodynamics?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Any process that can return the system to its initial state, even if heat is lost to friction in the surroundings"
+      },
+      {
+        "id": "B",
+        "text": "A process that is both quasi-static and non-dissipative, leaving no changes behind in the system or surroundings when reversed"
+      },
+      {
+        "id": "C",
+        "text": "A rapid expansion of a gas into a vacuum so that no heat is exchanged with the surroundings"
+      },
+      {
+        "id": "D",
+        "text": "A real-world process that is commonly achieved in laboratory piston-cylinder setups"
+      }
+    ],
+    "answer": "B",
+    "solution": "A reversible process must be both quasi-static (carried out infinitely slowly so the system remains in almost thermodynamic equilibrium) and non-dissipative (no heat dissipation), leaving no changes behind when reversed. It is an ideal concept that cannot be realized in practice."
+  }
+]

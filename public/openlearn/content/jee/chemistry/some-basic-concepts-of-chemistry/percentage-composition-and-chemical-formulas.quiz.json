@@ -1,0 +1,158 @@
+[
+  {
+    "id": "efm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the mass percentage of nitrogen in ammonia ($\\text{NH}_3$)? (Atomic masses: $\\text{N} = 14$, $\\text{H} = 1$)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$17.65\\%$"
+      },
+      {
+        "id": "B",
+        "text": "$82.35\\%$"
+      },
+      {
+        "id": "C",
+        "text": "$50.00\\%$"
+      },
+      {
+        "id": "D",
+        "text": "$77.78\\%$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The molar mass of $\\text{NH}_3$ is $14 + 3(1) = 17\\text{ g mol}^{-1}$. Thus, $\\text{Mass \\% of N} = \\frac{14}{17} \\times 100 = 82.35\\%$."
+  },
+  {
+    "id": "efm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which pair of compounds shares the same empirical formula?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{C}_2\\text{H}_2$ and $\\text{C}_2\\text{H}_4$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{C}_2\\text{H}_4$ and $\\text{C}_2\\text{H}_6$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{C}_2\\text{H}_2$ and $\\text{C}_6\\text{H}_6$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{C}_2\\text{H}_6$ and $\\text{C}_6\\text{H}_6$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Reducing subscripts to their simplest whole-number ratio gives $\\text{CH}$ for both $\\text{C}_2\\text{H}_2$ ($2:2 \\to 1:1$) and $\\text{C}_6\\text{H}_6$ ($6:6 \\to 1:1$). Meanwhile, $\\text{C}_2\\text{H}_4$ has empirical formula $\\text{CH}_2$ and $\\text{C}_2\\text{H}_6$ has $\\text{CH}_3$."
+  },
+  {
+    "id": "efm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An oxide of iron contains $70\\%$ $\\text{Fe}$ and $30\\%$ $\\text{O}$ by mass. What is its empirical formula? (Atomic masses: $\\text{Fe} = 56$, $\\text{O} = 16$)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{FeO}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Fe}_2\\text{O}_3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Fe}_3\\text{O}_4$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{FeO}_2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The atomic ratio is $\\text{Fe}:\\text{O} = \\frac{70}{56} : \\frac{30}{16} = 1.25 : 1.875$. Dividing by $1.25$ gives $1 : 1.5$. Multiplying by $2$ yields $2 : 3$, so the empirical formula is $\\text{Fe}_2\\text{O}_3$."
+  },
+  {
+    "id": "efm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If the mass percentage of oxygen in a monovalent metal carbonate $\\text{M}_2\\text{CO}_3$ is $48\\%$, what is the atomic mass of metal $\\text{M}$? (Atomic masses: $\\text{C} = 12$, $\\text{O} = 16$)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$20$"
+      },
+      {
+        "id": "B",
+        "text": "$23$"
+      },
+      {
+        "id": "C",
+        "text": "$39$"
+      },
+      {
+        "id": "D",
+        "text": "$40$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Let $A$ be the atomic mass of $\\text{M}$. Then $\\frac{3 \\times 16}{2A + 12 + 3(16)} \\times 100 = 48 \\Rightarrow \\frac{48}{2A + 60} \\times 100 = 48 \\Rightarrow 2A + 60 = 100 \\Rightarrow A = 20$."
+  },
+  {
+    "id": "efm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A sample of $\\text{MgSO}_4$ contains $6.022 \\times 10^{20}$ oxygen atoms. What is the mass of magnesium ($ext{Mg}$) in this sample? (Atomic masses: $\\text{Mg} = 24$, $\\text{O} = 16$, $N_A = 6.022 \\times 10^{23}$)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3 \\times 10^{-3}\\text{ g}$"
+      },
+      {
+        "id": "B",
+        "text": "$6 \\times 10^{-3}\\text{ g}$"
+      },
+      {
+        "id": "C",
+        "text": "$16 \\times 10^{-3}\\text{ g}$"
+      },
+      {
+        "id": "D",
+        "text": "$24 \\times 10^{-3}\\text{ g}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In $\\text{MgSO}_4$, $\\frac{\\text{mass of O}}{\\text{mass of Mg}} = \\frac{4 \\times 16}{24} = \\frac{8}{3}$. The mass of $6.022 \\times 10^{20}$ $\\text{O}$ atoms is $\\frac{6.022 \\times 10^{20}}{6.022 \\times 10^{23}} \\times 16 = 16 \\times 10^{-3}\\text{ g}$. Thus, $\\frac{8}{3} = \\frac{16 \\times 10^{-3}}{\\text{mass of Mg}} \\Rightarrow \\text{mass of Mg} = 6 \\times 10^{-3}\\text{ g}$."
+  },
+  {
+    "id": "efm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An organic compound contains $49.3\\%$ carbon and $6.84\\%$ hydrogen, and has a vapour density of $73$. What is its molecular formula? (Atomic masses: $\\text{C} = 12$, $\\text{H} = 1$, $\\text{O} = 16$)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{C}_3\\text{H}_5\\text{O}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{C}_6\\text{H}_{10}\\text{O}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{C}_6\\text{H}_{10}\\text{O}_4$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{C}_4\\text{H}_8\\text{O}_4$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Molar mass $M = 2 \\times \\text{V.D.} = 2 \\times 73 = 146\\text{ g mol}^{-1}$. In $1\\text{ mol}$ ($146\\text{ g}$): $\\text{C} = 146 \\times 0.493 = 71.978\\text{ g} \\approx 6\\text{ mol}$, $\\text{H} = 146 \\times 0.0684 = 9.9864\\text{ g} \\approx 10\\text{ mol}$, and $\\text{O} = 146 \\times (1 - 0.493 - 0.0684) = 64.04\\text{ g} \\approx 4\\text{ mol}$. Hence the molecular formula is $\\text{C}_6\\text{H}_{10}\\text{O}_4$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ora-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement accurately describes an oxidising agent (oxidant) in a redox reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It oxidises others, reduces itself, and its oxidation number decreases."
+      },
+      {
+        "id": "B",
+        "text": "It reduces others, oxidises itself, and its oxidation number increases."
+      },
+      {
+        "id": "C",
+        "text": "It loses electrons and increases its positive valency."
+      },
+      {
+        "id": "D",
+        "text": "It undergoes neither oxidation nor reduction."
+      }
+    ],
+    "answer": "A",
+    "solution": "An oxidising agent (oxidant) oxidises other substances and reduces itself during a chemical reaction. Consequently, it gains electrons and its oxidation number decreases."
+  },
+  {
+    "id": "ora-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is a non-redox reaction (neither oxidation nor reduction occurs)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Zn} + 2\\text{HCl} \\rightarrow \\text{ZnCl}_2 + \\text{H}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{H}_2\\text{SO}_4 + 2\\text{NaOH} \\rightarrow \\text{Na}_2\\text{SO}_4 + 2\\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\text{Mg} + \\text{O}_2 \\rightarrow 2\\text{MgO}$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\text{FeCl}_3 + \\text{SnCl}_2 \\rightarrow 2\\text{FeCl}_2 + \\text{SnCl}_4$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In $\\text{H}_2\\text{SO}_4 + 2\\text{NaOH} \\rightarrow \\text{Na}_2\\text{SO}_4 + 2\\text{H}_2\\text{O}$, every element retains the exact same oxidation state on both sides ($\\text{H}: +1$, $\\text{S}: +6$, $\\text{O}: -2$, $\\text{Na}: +1$), so neither oxidation nor reduction takes place."
+  },
+  {
+    "id": "ora-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the reaction $\\text{PbS} + 4\\text{H}_2\\text{O}_2 \\rightarrow \\text{PbSO}_4 + 4\\text{H}_2\\text{O}$, what are the oxidant and reductant, respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oxidant: $\\text{S}$ in $\\text{PbS}$ ($-2 \\rightarrow +6$); Reductant: $\\text{O}$ in $\\text{H}_2\\text{O}_2$ ($-1 \\rightarrow -2$)"
+      },
+      {
+        "id": "B",
+        "text": "Oxidant: $\\text{Pb}$ in $\\text{PbS}$ ($+2 \\rightarrow +4$); Reductant: $\\text{H}$ in $\\text{H}_2\\text{O}_2$ ($+1 \\rightarrow 0$)"
+      },
+      {
+        "id": "C",
+        "text": "Oxidant: $\\text{O}$ in $\\text{H}_2\\text{O}_2$ ($-1 \\rightarrow -2$); Reductant: $\\text{S}$ in $\\text{PbS}$ ($-2 \\rightarrow +6$)"
+      },
+      {
+        "id": "D",
+        "text": "Oxidant: $\\text{H}$ in $\\text{H}_2\\text{O}_2$ ($+1 \\rightarrow -1$); Reductant: $\\text{Pb}$ in $\\text{PbS}$ ($+2 \\rightarrow 0$)"
+      }
+    ],
+    "answer": "C",
+    "solution": "Oxygen in $\\text{H}_2\\text{O}_2$ decreases in oxidation number from $-1$ to $-2$ in $\\text{H}_2\\text{O}$, so $\\text{H}_2\\text{O}_2$ is the oxidant. Sulphur in $\\text{PbS}$ increases in oxidation number from $-2$ to $+6$ in $\\text{PbSO}_4$, so $\\text{PbS}$ is the reductant."
+  },
+  {
+    "id": "ora-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why can $\\text{NO}_2^-$ act as both an oxidising agent and a reducing agent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nitrogen is at its maximum oxidation state ($+5$)."
+      },
+      {
+        "id": "B",
+        "text": "Nitrogen is at its minimum oxidation state ($-3$)."
+      },
+      {
+        "id": "C",
+        "text": "Nitrogen is at an intermediate oxidation state ($+3$) between its minimum and maximum values."
+      },
+      {
+        "id": "D",
+        "text": "Oxygen in $\\text{NO}_2^-$ has a fractional oxidation state."
+      }
+    ],
+    "answer": "C",
+    "solution": "In $\\text{NO}_2^-$, nitrogen has an oxidation state of $+3$, which lies between its minimum ($-3$) and maximum ($+5$) oxidation states. Because its oxidation state can both increase and decrease, it can act as both a reducing and an oxidising agent."
+  },
+  {
+    "id": "ora-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the reaction $\\text{H}_2\\text{O}_2 + \\text{Ag}_2\\text{O} \\rightarrow 2\\text{Ag} + \\text{H}_2\\text{O} + \\text{O}_2$, how does $\\text{H}_2\\text{O}_2$ behave and what are the oxidation number changes?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{H}_2\\text{O}_2$ acts as a reductant ($\\text{O}: -1 \\rightarrow 0$) while $\\text{Ag}$ is reduced ($+1 \\rightarrow 0$)."
+      },
+      {
+        "id": "B",
+        "text": "$\\text{H}_2\\text{O}_2$ acts as an oxidant ($\\text{O}: -1 \\rightarrow -2$) while $\\text{Ag}$ is oxidised ($+1 \\rightarrow +2$)."
+      },
+      {
+        "id": "C",
+        "text": "$\\text{H}_2\\text{O}_2$ acts as both oxidant and reductant via disproportionation."
+      },
+      {
+        "id": "D",
+        "text": "$\\text{H}_2\\text{O}_2$ acts as an oxidant ($\\text{H}: +1 \\rightarrow 0$) while $\\text{Ag}_2\\text{O}$ acts as a reductant."
+      }
+    ],
+    "answer": "A",
+    "solution": "In $\\text{H}_2\\text{O}_2 + \\text{Ag}_2\\text{O} \\rightarrow 2\\text{Ag} + \\text{H}_2\\text{O} + \\text{O}_2$, $\\text{Ag}$ in $\\text{Ag}_2\\text{O}$ is reduced from $+1$ to $0$ (oxidant), while oxygen of $\\text{H}_2\\text{O}_2$ is oxidised from $-1$ to $0$ in $\\text{O}_2$ (reductant)."
+  },
+  {
+    "id": "ora-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly distinguishes $\\text{Cl}_2 + \\text{NaOH} \\rightarrow \\text{NaCl} + \\text{NaClO}_3 + \\text{H}_2\\text{O}$ from $2\\text{KClO}_3 \\rightarrow 2\\text{KCl} + 3\\text{O}_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both are disproportionation reactions because each forms two products containing chlorine or oxygen."
+      },
+      {
+        "id": "B",
+        "text": "The $\\text{Cl}_2$ reaction is disproportionation ($\\text{Cl}: 0 \\rightarrow -1$ and $0 \\rightarrow +5$), whereas in $2\\text{KClO}_3 \\rightarrow 2\\text{KCl} + 3\\text{O}_2$, $\\text{Cl}$ is reduced and $\\text{O}$ is oxidised, so it is not disproportionation."
+      },
+      {
+        "id": "C",
+        "text": "The $\\text{KClO}_3$ reaction is disproportionation, whereas the $\\text{Cl}_2$ reaction is a non-redox neutralisation."
+      },
+      {
+        "id": "D",
+        "text": "Neither reaction involves a change in the oxidation state of chlorine."
+      }
+    ],
+    "answer": "B",
+    "solution": "Disproportionation requires the same element in a single reactant to be simultaneously oxidised and reduced. In $\\text{Cl}_2 + \\text{NaOH} \\rightarrow \\text{NaCl} + \\text{NaClO}_3 + \\text{H}_2\\text{O}$, $\\text{Cl}$ goes from $0$ to $-1$ and $+5$. In $2\\text{KClO}_3 \\rightarrow 2\\text{KCl} + 3\\text{O}_2$, $\\text{Cl}$ is reduced ($+5 \\rightarrow -1$) and $\\text{O}$ is oxidised ($-2 \\rightarrow 0$), so different elements change oxidation states."
+  }
+]

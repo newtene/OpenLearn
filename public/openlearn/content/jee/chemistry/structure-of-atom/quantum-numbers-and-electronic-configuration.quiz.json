@@ -1,0 +1,158 @@
+[
+  {
+    "id": "qnc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the total number of orbitals and maximum number of electrons present in the $M$ shell ($n = 3$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3$ orbitals and $6$ electrons"
+      },
+      {
+        "id": "B",
+        "text": "$6$ orbitals and $12$ electrons"
+      },
+      {
+        "id": "C",
+        "text": "$9$ orbitals and $18$ electrons"
+      },
+      {
+        "id": "D",
+        "text": "$16$ orbitals and $32$ electrons"
+      }
+    ],
+    "answer": "C",
+    "solution": "For the $M$ shell, $n = 3$. The total number of orbitals is $n^2 = 3^2 = 9$, and the maximum number of electrons is $2n^2 = 2(3)^2 = 18$."
+  },
+  {
+    "id": "qnc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which azimuthal quantum number value ($l$) corresponds to a double-dumbbell-shaped subshell, and how many orbitals does it contain?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$l = 1$, $3$ orbitals"
+      },
+      {
+        "id": "B",
+        "text": "$l = 2$, $5$ orbitals"
+      },
+      {
+        "id": "C",
+        "text": "$l = 2$, $7$ orbitals"
+      },
+      {
+        "id": "D",
+        "text": "$l = 3$, $7$ orbitals"
+      }
+    ],
+    "answer": "B",
+    "solution": "The $d$ subshell ($l = 2$) has a double-dumbbell shape. The number of orbitals in a subshell is $2l + 1 = 2(2) + 1 = 5$."
+  },
+  {
+    "id": "qnc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a multi-electron atom, what is the correct increasing order of energy for the orbitals $3p$, $4s$, $3d$, and $4p$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3p < 3d < 4s < 4p$"
+      },
+      {
+        "id": "B",
+        "text": "$3p < 4s < 3d < 4p$"
+      },
+      {
+        "id": "C",
+        "text": "$4s < 3p < 3d < 4p$"
+      },
+      {
+        "id": "D",
+        "text": "$3p < 4s < 4p < 3d$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using the $(n + l)$ rule: $3p$ has $3 + 1 = 4$, $4s$ has $4 + 0 = 4$, $3d$ has $3 + 2 = 5$, and $4p$ has $4 + 1 = 5$. Among ties, lower $n$ has lower energy, so $3p < 4s$ and $3d < 4p$. Thus, $3p < 4s < 3d < 4p$."
+  },
+  {
+    "id": "qnc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following statements is true for the energy of orbitals in a single-electron species like $\\text{He}^+$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3s < 3p < 3d < 4s$"
+      },
+      {
+        "id": "B",
+        "text": "$3s = 3p = 3d < 4s$"
+      },
+      {
+        "id": "C",
+        "text": "$3p < 4s < 3d$"
+      },
+      {
+        "id": "D",
+        "text": "$4s < 3d < 3p$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For single-electron or hydrogenic systems ($\\text{H}, \\text{He}^+, \\text{Li}^{2+}$), orbital energy depends only on $n$, so $1s < 2s = 2p < 3s = 3p = 3d < 4s = 4p = 4d = 4f$."
+  },
+  {
+    "id": "qnc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "How many exchange pairs are possible for the $3d$ electrons in a ground-state $\\text{Cr}$ atom ($Z = 24$, $[\\text{Ar}]\\,4s^1\\,3d^5$), and what is the spin multiplicity of its $3d^5$ subshell?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$6$ exchange pairs, multiplicity $= 5$"
+      },
+      {
+        "id": "B",
+        "text": "$10$ exchange pairs, multiplicity $= 6$"
+      },
+      {
+        "id": "C",
+        "text": "$10$ exchange pairs, multiplicity $= 5$"
+      },
+      {
+        "id": "D",
+        "text": "$15$ exchange pairs, multiplicity $= 6$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $n = 5$ parallel-spin electrons in $3d^5$, the number of exchange pairs is $\\frac{n(n - 1)}{2} = \\frac{5(4)}{2} = 10$. The total spin is $S = 5 \\times \\frac{1}{2} = \\frac{5}{2}$, so $\\text{Multiplicity} = 2|S| + 1 = 2\\left(\\frac{5}{2}\\right) + 1 = 6$."
+  },
+  {
+    "id": "qnc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A vanadium ion in a compound exhibits a spin-only magnetic moment of $1.73\\text{ B.M.}$ Given $Z = 23$ for vanadium, what is the electronic configuration of this ion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1s^2\\,2s^2\\,2p^6\\,3s^2\\,3p^6\\,4s^2\\,3d^1$"
+      },
+      {
+        "id": "B",
+        "text": "$1s^2\\,2s^2\\,2p^6\\,3s^2\\,3p^6\\,4s^0\\,3d^1$"
+      },
+      {
+        "id": "C",
+        "text": "$1s^2\\,2s^2\\,2p^6\\,3s^2\\,3p^6\\,4s^1\\,3d^0$"
+      },
+      {
+        "id": "D",
+        "text": "$1s^2\\,2s^2\\,2p^6\\,3s^2\\,3p^6\\,4s^0\\,3d^3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $\\mu = \\sqrt{n(n + 2)} = 1.73 \\approx \\sqrt{3}$, we get $n(n + 2) = 3 \\implies n = 1$ unpaired electron. Neutral vanadium ($Z = 23$) has configuration $1s^2\\,2s^2\\,2p^6\\,3s^2\\,3p^6\\,4s^2\\,3d^3$. Removing $4$ electrons (first $2$ from the outermost $4s$ orbital) leaves $1$ unpaired electron in $3d$: $\\text{V}^{4+}$ is $1s^2\\,2s^2\\,2p^6\\,3s^2\\,3p^6\\,4s^0\\,3d^1$."
+  }
+]

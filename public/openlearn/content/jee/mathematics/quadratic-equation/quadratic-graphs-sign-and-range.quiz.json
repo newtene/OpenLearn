@@ -1,0 +1,158 @@
+[
+  {
+    "id": "qgr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the coordinates of the vertex of the parabola $y = ax^2 + bx + c$ ($a \\neq 0$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\left(-\\frac{b}{2a}, -\\frac{D}{4a}\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\left(\\frac{b}{2a}, \\frac{D}{4a}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\left(-\\frac{b}{a}, -\\frac{D}{2a}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\left(-\\frac{b}{2a}, \\frac{D}{4a}\\right)$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Completing the square on $y = ax^2 + bx + c$ gives $\\left(y + \\frac{D}{4a}\\right) = a\\left(x + \\frac{b}{2a}\\right)^2$, where $D = b^2 - 4ac$. The squared term vanishes at $x = -\\frac{b}{2a}$, giving $y = -\\frac{D}{4a}$."
+  },
+  {
+    "id": "qgr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which set of conditions guarantees that $f(x) = ax^2 + bx + c < 0$ for all $x \\in \\mathbb{R}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$a > 0$ and $D < 0$"
+      },
+      {
+        "id": "B",
+        "text": "$a < 0$ and $D < 0$"
+      },
+      {
+        "id": "C",
+        "text": "$a < 0$ and $D > 0$"
+      },
+      {
+        "id": "D",
+        "text": "$a < 0$ and $D = 0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $f(x) < 0$ for all $x \\in \\mathbb{R}$, the parabola must open downward ($a < 0$) and never touch or cross the $x$-axis ($D < 0$, imaginary roots)."
+  },
+  {
+    "id": "qgr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $a < 0$ and $ax^2 + bx + c = 0$ has no real roots, which of the following must be true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$a - b + c > 0$"
+      },
+      {
+        "id": "B",
+        "text": "$9a + 3b + c > 0$"
+      },
+      {
+        "id": "C",
+        "text": "$a - b + c < 0$ and $9a + 3b + c < 0$"
+      },
+      {
+        "id": "D",
+        "text": "$c > 0$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since $a < 0$ and $D < 0$, $f(x) = ax^2 + bx + c < 0$ for all $x \\in \\mathbb{R}$. Evaluating at $x = -1$ gives $f(-1) = a - b + c < 0$, and evaluating at $x = 3$ gives $f(3) = 9a + 3b + c < 0$."
+  },
+  {
+    "id": "qgr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the range of $y = \\frac{x^2 + x + 1}{x^2 + 1}$ for $x \\in \\mathbb{R}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\left[\\frac{1}{2}, \\frac{3}{2}\\right]$"
+      },
+      {
+        "id": "B",
+        "text": "$\\left[\\frac{1}{2}, \\frac{3}{2}\\right] - \\{1\\}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\left(\\frac{1}{2}, \\frac{3}{2}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$[1, \\infty)$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Cross-multiplying gives $(y - 1)x^2 - x + (y - 1) = 0$. For $y \\neq 1$, $D \\ge 0$ gives $1 - 4(y - 1)^2 \\ge 0 \\implies y \\in \\left[\\frac{1}{2}, \\frac{3}{2}\\right] - \\{1\\}$. For $y = 1$, $-x = 0 \\implies x = 0 \\in \\mathbb{R}$, so $y = 1$ is also attained. Hence the range is $\\left[\\frac{1}{2}, \\frac{3}{2}\\right]$."
+  },
+  {
+    "id": "qgr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For how many integral values of $m$ does the inequality $\\left|\\frac{x^2 + mx + 1}{x^2 + x + 1}\\right| < 3$ hold for all $x \\in \\mathbb{R}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4$"
+      },
+      {
+        "id": "B",
+        "text": "$5$"
+      },
+      {
+        "id": "C",
+        "text": "$6$"
+      },
+      {
+        "id": "D",
+        "text": "$7$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $x^2 + x + 1 > 0$ for all $x \\in \\mathbb{R}$, the upper bound gives $2x^2 - (m - 3)x + 2 > 0 \\implies (m - 3)^2 - 16 < 0 \\implies m \\in (-1, 7)$, and the lower bound gives $4x^2 + (m + 3)x + 4 > 0 \\implies (m + 3)^2 - 64 < 0 \\implies m \\in (-11, 5)$. The intersection is $m \\in (-1, 5)$, which contains $5$ integers: $0, 1, 2, 3, 4$."
+  },
+  {
+    "id": "qgr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Find the set of all real values of $a$ for which $\\frac{ax^2 + 3x - 4}{3x - 4x^2 + a}$ assumes all real values for real $x$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[1, 2]$"
+      },
+      {
+        "id": "B",
+        "text": "$(1, 7]$"
+      },
+      {
+        "id": "C",
+        "text": "$[1, 7)$"
+      },
+      {
+        "id": "D",
+        "text": "$(1, 7)$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Setting $y = \\frac{ax^2 + 3x - 4}{3x - 4x^2 + a}$ and requiring $D_x \\ge 0$ for all $y \\in \\mathbb{R}$ yields $(9 + 16a)y^2 + (4a^2 + 46)y + (9 + 16a) \\ge 0$. Requiring $9 + 16a > 0$ and $D_y \\le 0$ gives $a \\in [1, 2]$. Checking the boundaries: at $a = 1$, $(x - 1)$ cancels and $y \\neq -1$; at $a = 7$, $(x + 1)$ cancels and $y \\neq -1$. Thus $a \\in (1, 7)$."
+  }
+]

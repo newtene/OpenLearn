@@ -1,0 +1,158 @@
+[
+  {
+    "id": "trn-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the common-emitter transistor characteristic experiment, how are the emitter-base and collector-base junctions biased?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both junctions are forward biased"
+      },
+      {
+        "id": "B",
+        "text": "Emitter-base is forward biased and collector-base is reverse biased"
+      },
+      {
+        "id": "C",
+        "text": "Emitter-base is reverse biased and collector-base is forward biased"
+      },
+      {
+        "id": "D",
+        "text": "Both junctions are reverse biased"
+      }
+    ],
+    "answer": "B",
+    "solution": "In a common-emitter circuit, the input emitter-base junction is forward biased (offering low input resistance $R_i$) and the output collector-base junction is reverse biased (offering high output resistance $R_0$)."
+  },
+  {
+    "id": "trn-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which set of meters is used to measure the base current $I_b$ and collector current $I_c$ in the common-emitter n-p-n transistor experiment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0\\text{--}500\\ \\mu\\text{A}$ microammeter for $I_b$ and $0\\text{--}50\\text{ mA}$ milliammeter for $I_c$"
+      },
+      {
+        "id": "B",
+        "text": "$0\\text{--}50\\text{ mA}$ milliammeter for $I_b$ and $0\\text{--}500\\ \\mu\\text{A}$ microammeter for $I_c$"
+      },
+      {
+        "id": "C",
+        "text": "$0\\text{--}3\\text{ V}$ voltmeter for $I_b$ and $0\\text{--}30\\text{ V}$ voltmeter for $I_c$"
+      },
+      {
+        "id": "D",
+        "text": "Two $0\\text{--}50\\text{ mA}$ milliammeters for both $I_b$ and $I_c$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The base current $I_b$ is very small (microampere range, $0\\text{--}500\\ \\mu\\text{A}$), whereas the collector current $I_c$ is much larger (milliampere range, $0\\text{--}50\\text{ mA}$)."
+  },
+  {
+    "id": "trn-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "On the input characteristic graph ($I_b$ on the $y$-axis vs $V_b$ on the $x$-axis), $I_b$ changes by $200\\ \\mu\\text{A}$ when $V_b$ changes by $0.20\\text{ V}$ at constant $V_c$. What is the input resistance $R_i$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$100\\ \\Omega$"
+      },
+      {
+        "id": "B",
+        "text": "$400\\ \\Omega$"
+      },
+      {
+        "id": "C",
+        "text": "$1000\\ \\Omega$"
+      },
+      {
+        "id": "D",
+        "text": "$4000\\ \\Omega$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Converting $\\Delta I_b = 200\\ \\mu\\text{A} = 200 \\times 10^{-6}\\text{ A}$, we get $R_i = \\frac{\\Delta V_b}{\\Delta I_b} = \\frac{0.20}{200 \\times 10^{-6}} = 1000\\ \\Omega$."
+  },
+  {
+    "id": "trn-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a common-emitter transistor, increasing the base current from $100\\ \\mu\\text{A}$ to $300\\ \\mu\\text{A}$ causes the collector current to increase from $5\\text{ mA}$ to $15\\text{ mA}$ at constant $V_c$. What is the current gain $\\beta$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.05$"
+      },
+      {
+        "id": "B",
+        "text": "$25$"
+      },
+      {
+        "id": "C",
+        "text": "$50$"
+      },
+      {
+        "id": "D",
+        "text": "$75$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Here $\\Delta I_c = 15\\text{ mA} - 5\\text{ mA} = 10\\text{ mA} = 10 \\times 10^{-3}\\text{ A}$ and $\\Delta I_b = 300\\ \\mu\\text{A} - 100\\ \\mu\\text{A} = 200\\ \\mu\\text{A} = 200 \\times 10^{-6}\\text{ A}$. Therefore, $\\beta = \\frac{\\Delta I_c}{\\Delta I_b} = \\frac{10 \\times 10^{-3}}{200 \\times 10^{-6}} = 50$."
+  },
+  {
+    "id": "trn-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "From the output characteristic curve at $I_b = 200\\ \\mu\\text{A}$, a change of $\\Delta V_c = 10\\text{ V}$ produces a change of $\\Delta I_c = 0.25\\text{ mA}$. If the input resistance is $R_i = 1\\text{ k}\\Omega$ and the current gain is $\\beta = 60$, what is the voltage gain $A_v$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$240$"
+      },
+      {
+        "id": "B",
+        "text": "$1200$"
+      },
+      {
+        "id": "C",
+        "text": "$2400$"
+      },
+      {
+        "id": "D",
+        "text": "$4000$"
+      }
+    ],
+    "answer": "C",
+    "solution": "First calculate the output resistance: $R_0 = \\frac{\\Delta V_c}{\\Delta I_c} = \\frac{10}{0.25 \\times 10^{-3}} = 40000\\ \\Omega$. Next, find the resistance gain: $\\frac{R_0}{R_i} = \\frac{40000}{1000} = 40$. Finally, $A_v = \\beta \\times \\frac{R_0}{R_i} = 60 \\times 40 = 2400$."
+  },
+  {
+    "id": "trn-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A student plots the output characteristics ($I_c$ on the $y$-axis vs $V_c$ on the $x$-axis) and measures the slope in the active region as $2.5 \\times 10^{-5}\\ \\Omega^{-1}$. If $R_i = 800\\ \\Omega$ and the voltage gain is $A_v = 2000$, what is the current gain $\\beta$ of the transistor?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$25$"
+      },
+      {
+        "id": "B",
+        "text": "$40$"
+      },
+      {
+        "id": "C",
+        "text": "$50$"
+      },
+      {
+        "id": "D",
+        "text": "$80$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The reciprocal of the $I_c$ vs $V_c$ slope gives the output resistance: $R_0 = \\frac{1}{2.5 \\times 10^{-5}} = 40000\\ \\Omega$. The resistance gain is $\\frac{R_0}{R_i} = \\frac{40000}{800} = 50$. Using $A_v = \\beta \\times \\frac{R_0}{R_i}$, we get $\\beta = \\frac{2000}{50} = 40$."
+  }
+]

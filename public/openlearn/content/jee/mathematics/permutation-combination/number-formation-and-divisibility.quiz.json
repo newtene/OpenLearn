@@ -1,0 +1,158 @@
+[
+  {
+    "id": "num-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "How many 3-digit numbers can be formed using the digits $1, 2, 3, 4, 5$ without repetition?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$60$"
+      },
+      {
+        "id": "B",
+        "text": "$125$"
+      },
+      {
+        "id": "C",
+        "text": "$24$"
+      },
+      {
+        "id": "D",
+        "text": "$120$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The hundreds place can be filled in $5$ ways, the tens place in $4$ ways, and the units place in $3$ ways. By the Multiplication Principle, the total is $5 \\times 4 \\times 3 = 60$."
+  },
+  {
+    "id": "num-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "How many 4-digit numbers can be formed using the digits $0, 1, 3, 4, 7, 9$ if repetition of digits is allowed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1296$"
+      },
+      {
+        "id": "B",
+        "text": "$1080$"
+      },
+      {
+        "id": "C",
+        "text": "$300$"
+      },
+      {
+        "id": "D",
+        "text": "$720$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The thousands place cannot be $0$, so it has $5$ choices ($1, 3, 4, 7, 9$). Each of the remaining three places has $6$ choices. Thus, the total is $5 \\times 6 \\times 6 \\times 6 = 1080$."
+  },
+  {
+    "id": "num-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Using the digits $0, 1, 3, 4, 7, 9$ with repetition allowed, how many 4-digit even numbers can be formed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$180$"
+      },
+      {
+        "id": "B",
+        "text": "$360$"
+      },
+      {
+        "id": "C",
+        "text": "$720$"
+      },
+      {
+        "id": "D",
+        "text": "$540$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For an even number, the units place must be $0$ or $4$ ($2$ ways). The thousands place cannot be $0$ ($5$ ways), and the hundreds and tens places each have $6$ ways. Total $= 5 \\times 6 \\times 6 \\times 2 = 360$."
+  },
+  {
+    "id": "num-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How many 5-digit numbers divisible by $25$ can be formed using the digits $0, 1, 2, 3, 4, 5$ taken five at a time (without repetition)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$24$"
+      },
+      {
+        "id": "B",
+        "text": "$32$"
+      },
+      {
+        "id": "C",
+        "text": "$42$"
+      },
+      {
+        "id": "D",
+        "text": "$52$"
+      }
+    ],
+    "answer": "C",
+    "solution": "A number divisible by $25$ formed from these digits without repetition must end in $25$ or $50$. If it ends in $25$, the remaining digits are $\\{0, 1, 3, 4\\}$, giving $3 \\times 3 \\times 2 = 18$ numbers (since $0$ cannot be first). If it ends in $50$, the remaining digits are $\\{1, 2, 3, 4\\}$, giving $4 \\times 3 \\times 2 = 24$ numbers. Total $= 18 + 24 = 42$."
+  },
+  {
+    "id": "num-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "How many 6-digit odd numbers greater than $6,00,000$ can be formed from the digits $5, 6, 7, 8, 9, 0$ if repetition of digits is allowed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$15552$"
+      },
+      {
+        "id": "B",
+        "text": "$11664$"
+      },
+      {
+        "id": "C",
+        "text": "$19440$"
+      },
+      {
+        "id": "D",
+        "text": "$7776$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The first digit must be $6, 7, 8,$ or $9$ ($4$ ways), and the last digit must be odd ($5, 7,$ or $9$, so $3$ ways). Each of the four middle digits can be chosen in $6$ ways. Total $= 4 \\times 6^4 \\times 3 = 15552$."
+  },
+  {
+    "id": "num-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "How many $n$-digit positive integers formed using the digits $1, 2,$ and $3$ contain all three digits $1, 2,$ and $3$ at least once?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3(n - 1)$"
+      },
+      {
+        "id": "B",
+        "text": "$3^n - 2 \\cdot 2^n + 3$"
+      },
+      {
+        "id": "C",
+        "text": "$3^n - 3 \\cdot 2^n - 3$"
+      },
+      {
+        "id": "D",
+        "text": "$3^n - 3 \\cdot 2^n + 3$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Total $n$-digit numbers using $1, 2, 3$ is $3^n$. Numbers using only one digit is $3$, and numbers using exactly two digits is $\\binom{3}{2} \\cdot 2^n - 6 = 3 \\cdot 2^n - 6$. Subtracting both from $3^n$ gives $3^n - (3 \\cdot 2^n - 6) - 3 = 3^n - 3 \\cdot 2^n + 3$."
+  }
+]

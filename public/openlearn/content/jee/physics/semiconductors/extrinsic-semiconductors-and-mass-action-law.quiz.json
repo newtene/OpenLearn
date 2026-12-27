@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ext-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which set of impurities can be used to convert pure silicon into a P-type semiconductor?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phosphorus, Arsenic, Antimony"
+      },
+      {
+        "id": "B",
+        "text": "Boron, Aluminium, Indium, Gallium"
+      },
+      {
+        "id": "C",
+        "text": "Bismuth, Arsenic, Boron"
+      },
+      {
+        "id": "D",
+        "text": "Phosphorus, Indium, Gallium"
+      }
+    ],
+    "answer": "B",
+    "solution": "A P-type semiconductor is formed by doping pure $\\text{Si}$ or $\\text{Ge}$ with trivalent acceptor impurities: Boron ($\\text{B}$), Aluminium ($\\text{Al}$), Indium ($\\text{In}$), or Gallium ($\\text{Ga}$). Pentavalent elements like $\\text{P}$, $\\text{As}$, $\\text{Sb}$, and $\\text{Bi}$ form N-type semiconductors."
+  },
+  {
+    "id": "ext-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the net electrical charge of an N-type semiconductor crystal?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Negatively charged because $n_e \\gg n_h$"
+      },
+      {
+        "id": "B",
+        "text": "Positively charged because of donor ions"
+      },
+      {
+        "id": "C",
+        "text": "Electrically neutral"
+      },
+      {
+        "id": "D",
+        "text": "Depends on the doping concentration $N_D$"
+      }
+    ],
+    "answer": "C",
+    "solution": "An N-type semiconductor is entirely electrically neutral. Each free electron donated by a pentavalent impurity atom is balanced by an immobile positive donor ion left behind in the lattice."
+  },
+  {
+    "id": "ext-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the energy band diagram of an extrinsic semiconductor, where are the donor and acceptor impurity energy levels located?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Donor level just above VB; acceptor level just below CB"
+      },
+      {
+        "id": "B",
+        "text": "Donor level just below CB; acceptor level just above VB"
+      },
+      {
+        "id": "C",
+        "text": "Both donor and acceptor levels lie at the middle of the energy gap"
+      },
+      {
+        "id": "D",
+        "text": "Donor level inside CB; acceptor level inside VB"
+      }
+    ],
+    "answer": "B",
+    "solution": "In an N-type semiconductor, the donor impurity energy level lies just below the conduction band (CB) so donor electrons can easily enter the CB. In a P-type semiconductor, the acceptor impurity energy level lies just above the valence band (VB) so valence electrons can easily move into it, creating holes in the VB."
+  },
+  {
+    "id": "ext-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Pure silicon with $n_i = 1.5 \\times 10^{16}\\text{ m}^{-3}$ is doped with arsenic to a concentration of $N_D = 3.0 \\times 10^{22}\\text{ m}^{-3}$. What is the minority hole concentration at thermal equilibrium?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$7.5 \\times 10^{9}\\text{ m}^{-3}$"
+      },
+      {
+        "id": "B",
+        "text": "$4.5 \\times 10^{10}\\text{ m}^{-3}$"
+      },
+      {
+        "id": "C",
+        "text": "$1.5 \\times 10^{16}\\text{ m}^{-3}$"
+      },
+      {
+        "id": "D",
+        "text": "$3.0 \\times 10^{22}\\text{ m}^{-3}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Arsenic is a pentavalent donor impurity, so $n_e \\approx N_D = 3.0 \\times 10^{22}\\text{ m}^{-3}$. By the Mass Action Law, $$n_h = \\frac{n_i^2}{n_e} = \\frac{(1.5 \\times 10^{16})^2}{3.0 \\times 10^{22}} = \\frac{2.25 \\times 10^{32}}{3.0 \\times 10^{22}} = 7.5 \\times 10^{9}\\text{ m}^{-3}.$$"
+  },
+  {
+    "id": "ext-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "According to the derivation of the Mass Action Law, why does $n_e n_h = n_i^2$ hold even after doping a semiconductor?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Doping increases the recombination coefficient $R$ by the same factor as $N_D$"
+      },
+      {
+        "id": "B",
+        "text": "At thermal equilibrium, the recombination rate $R n_e n_h$ equals the intrinsic thermal generation rate $R n_i^2$"
+      },
+      {
+        "id": "C",
+        "text": "Dopant atoms stop electron-hole recombination completely"
+      },
+      {
+        "id": "D",
+        "text": "Doping changes the crystalline lattice structure so $n_e$ and $n_h$ remain equal"
+      }
+    ],
+    "answer": "B",
+    "solution": "At thermal equilibrium, the rate of recombination is $R n_e n_h$, where the recombination coefficient $R$ is constant for a given crystal lattice. Because thermal generation depends on temperature and the host crystal ($R n_i^2$), equating generation and recombination gives $R n_e n_h = R n_i^2$, yielding $n_e n_h = n_i^2$ independent of doping."
+  },
+  {
+    "id": "ext-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A germanium sample ($n_i = 2.0 \\times 10^{19}\\text{ m}^{-3}$) is doped with gallium to $N_A = 4.0 \\times 10^{22}\\text{ m}^{-3}$. If $\\mu_e = 0.36\\text{ m}^2\\text{ V}^{-1}\\text{ s}^{-1}$ and $\\mu_h = 0.18\\text{ m}^2\\text{ V}^{-1}\\text{ s}^{-1}$, what is the approximate ratio of hole conductivity to electron conductivity $\\frac{\\sigma_h}{\\sigma_e}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2.0 \\times 10^{6}$"
+      },
+      {
+        "id": "B",
+        "text": "$4.0 \\times 10^{6}$"
+      },
+      {
+        "id": "C",
+        "text": "$8.0 \\times 10^{6}$"
+      },
+      {
+        "id": "D",
+        "text": "$1.0 \\times 10^{6}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Gallium is a trivalent acceptor, so $n_h \\approx N_A = 4.0 \\times 10^{22}\\text{ m}^{-3}$. By the Mass Action Law, $$n_e = \\frac{n_i^2}{n_h} = \\frac{(2.0 \\times 10^{19})^2}{4.0 \\times 10^{22}} = 1.0 \\times 10^{16}\\text{ m}^{-3}.$$ Then $$\\frac{\\sigma_h}{\\sigma_e} = \\frac{n_h \\mu_h}{n_e \\mu_e} = \\frac{4.0 \\times 10^{22} \\times 0.18}{1.0 \\times 10^{16} \\times 0.36} = 4.0 \\times 10^{6} \\times 0.5 = 2.0 \\times 10^{6}.$$"
+  }
+]

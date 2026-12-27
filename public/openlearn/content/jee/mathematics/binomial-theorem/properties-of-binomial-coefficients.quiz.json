@@ -1,0 +1,158 @@
+[
+  {
+    "id": "prp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If ${}^nP_r = 840$ and ${}^nC_r = 35$, what is the value of $r$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3$"
+      },
+      {
+        "id": "B",
+        "text": "$4$"
+      },
+      {
+        "id": "C",
+        "text": "$5$"
+      },
+      {
+        "id": "D",
+        "text": "$6$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using Property 1, ${}^nC_r \\cdot r! = {}^nP_r$. Substituting the given values gives $35 \\cdot r! = 840$, so $r! = \\frac{840}{35} = 24$. Since $4! = 24$, we get $r = 4$."
+  },
+  {
+    "id": "prp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If ${}^{18}C_r = {}^{18}C_{r+2}$, what is the value of ${}^rC_5$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$56$"
+      },
+      {
+        "id": "B",
+        "text": "$126$"
+      },
+      {
+        "id": "C",
+        "text": "$252$"
+      },
+      {
+        "id": "D",
+        "text": "$792$"
+      }
+    ],
+    "answer": "A",
+    "solution": "By Property 2, ${}^{18}C_r = {}^{18}C_{r+2}$ implies either $r = r + 2$ (impossible) or $r + (r + 2) = 18 \\implies 2r = 16 \\implies r = 8$. Therefore, ${}^8C_5 = {}^8C_3 = \\frac{8 \\times 7 \\times 6}{3 \\times 2 \\times 1} = 56$."
+  },
+  {
+    "id": "prp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the value of $\\sum_{r=0}^{11} {}^{23}C_r$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2^{21}$"
+      },
+      {
+        "id": "B",
+        "text": "$2^{22}$"
+      },
+      {
+        "id": "C",
+        "text": "$2^{23} - 1$"
+      },
+      {
+        "id": "D",
+        "text": "$2^{22} - 1$"
+      }
+    ],
+    "answer": "B",
+    "solution": "From $(1+x)^{23}$ at $x = 1$, $\\sum_{r=0}^{23} {}^{23}C_r = 2^{23}$. By symmetry (${}^{23}C_r = {}^{23}C_{23-r}$), the first $12$ terms ($r = 0$ to $11$) equal the last $12$ terms ($r = 12$ to $23$). Hence $2 \\sum_{r=0}^{11} {}^{23}C_r = 2^{23} \\implies \\sum_{r=0}^{11} {}^{23}C_r = 2^{22}$."
+  },
+  {
+    "id": "prp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Using Pascal's identity, the sum ${}^{10}C_{10} + {}^{11}C_{10} + {}^{12}C_{10} + \\dots + {}^{20}C_{10}$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "${}^{20}C_{11}$"
+      },
+      {
+        "id": "B",
+        "text": "${}^{21}C_{10}$"
+      },
+      {
+        "id": "C",
+        "text": "${}^{21}C_{11}$"
+      },
+      {
+        "id": "D",
+        "text": "${}^{22}C_{11}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Replace ${}^{10}C_{10} = 1$ with ${}^{11}C_{11} = 1$. Repeatedly applying Pascal's identity ${}^kC_{11} + {}^kC_{10} = {}^{k+1}C_{11}$ collapses the sum step by step: ${}^{11}C_{11} + {}^{11}C_{10} = {}^{12}C_{11}$, and continuing up to ${}^{20}C_{11} + {}^{20}C_{10}$ gives ${}^{21}C_{11}$."
+  },
+  {
+    "id": "prp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $\\sum_{k=1}^{19} \\frac{(-2)^k}{k!(19-k)!} = \\frac{-\\lambda}{19!}$, then $\\lambda$ equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$19$"
+      },
+      {
+        "id": "D",
+        "text": "$2^{19}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Multiply and divide by $19!$ to rewrite the sum as $\\frac{1}{19!} \\sum_{k=1}^{19} {}^{19}C_k (-2)^k = \\frac{1}{19!}\\left[(1 - 2)^{19} - {}^{19}C_0\\right] = \\frac{-1 - 1}{19!} = \\frac{-2}{19!}$. Comparing with $\\frac{-\\lambda}{19!}$ gives $\\lambda = 2$."
+  },
+  {
+    "id": "prp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $\\sum_{r=0}^{n} \\frac{2r+3}{r+1} {}^nC_r = \\frac{(n+k)2^{n+1} - 1}{n+1}$, then what is the value of $k$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$3$"
+      },
+      {
+        "id": "D",
+        "text": "$4$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Split $\\frac{2r+3}{r+1} = 2 + \\frac{1}{r+1}$. Then $\\sum_{r=0}^{n} \\left(2 + \\frac{1}{r+1}\\right){}^nC_r = 2\\sum_{r=0}^{n} {}^nC_r + \\frac{1}{n+1}\\sum_{r=0}^{n} {}^{n+1}C_{r+1} = 2^{n+1} + \\frac{2^{n+1} - 1}{n+1} = \\frac{(n+2)2^{n+1} - 1}{n+1}$. Thus, $k = 2$."
+  }
+]

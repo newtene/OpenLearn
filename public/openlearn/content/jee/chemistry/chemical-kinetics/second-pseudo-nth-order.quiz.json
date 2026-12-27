@@ -1,0 +1,158 @@
+[
+  {
+    "id": "snd-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the units of the rate constant $k$ for a second-order reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{mol L}^{-1}\\text{ s}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{s}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{L mol}^{-1}\\text{ s}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{L}^2\\text{ mol}^{-2}\\text{ s}^{-1}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For an $n$th-order reaction, the units of $k$ are $(\\text{mol L}^{-1})^{1-n}\\text{ time}^{-1}$. Setting $n = 2$ gives $(\\text{mol L}^{-1})^{-1}\\text{ s}^{-1} = \\text{L mol}^{-1}\\text{ s}^{-1}$."
+  },
+  {
+    "id": "snd-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For a second-order reaction $A \\to B$ (Case I), which of the following plots gives a straight line with a positive intercept on the $y$-axis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{[A]}$ vs $t$"
+      },
+      {
+        "id": "B",
+        "text": "$[A]$ vs $t$"
+      },
+      {
+        "id": "C",
+        "text": "$t_{1/2}$ vs $\\frac{1}{[A]_0}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Rate}$ vs $[A]^2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "From the integrated rate law $\\frac{1}{[A]} = kt + \\frac{1}{C_0}$, plotting $\\frac{1}{[A]}$ against $t$ yields a straight line with slope $k$ and a positive $y$-intercept equal to $\\frac{1}{C_0}$. The plots of $t_{1/2}$ vs $\\frac{1}{C_0}$ and $\\text{Rate}$ vs $[A]^2$ pass through the origin."
+  },
+  {
+    "id": "snd-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The half-life of a second-order reaction $A \\to B$ is $40\\text{ s}$ when the initial concentration is $C_0 = 0.50\\text{ mol L}^{-1}$. What will be the half-life when the initial concentration is $C_0 = 0.25\\text{ mol L}^{-1}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$20\\text{ s}$"
+      },
+      {
+        "id": "B",
+        "text": "$40\\text{ s}$"
+      },
+      {
+        "id": "C",
+        "text": "$80\\text{ s}$"
+      },
+      {
+        "id": "D",
+        "text": "$160\\text{ s}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For a second-order reaction, $t_{1/2} = \\frac{1}{k C_0}$, so $t_{1/2} \\propto \\frac{1}{C_0}$. Halving the initial concentration from $0.50\\text{ mol L}^{-1}$ to $0.25\\text{ mol L}^{-1}$ doubles the half-life: $40\\text{ s} \\times 2 = 80\\text{ s}$."
+  },
+  {
+    "id": "snd-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For the reaction $A + B \\to \\text{Products}$ with rate law $\\text{Rate} = k[A][B]$, reactant $B$ is taken in large excess at $[B] = 2.0\\text{ mol L}^{-1}$. If the observed pseudo first order rate constant is $k' = 6.0 \\times 10^{-4}\\text{ s}^{-1}$, what is the true second-order rate constant $k$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.2 \\times 10^{-3}\\text{ L mol}^{-1}\\text{ s}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$3.0 \\times 10^{-4}\\text{ L mol}^{-1}\\text{ s}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$3.0 \\times 10^{-4}\\text{ s}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$6.0 \\times 10^{-4}\\text{ L mol}^{-1}\\text{ s}^{-1}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In a pseudo first order reaction, $k' = k b$, where $b = [B]$. Therefore, $k = \\frac{k'}{b} = \\frac{6.0 \\times 10^{-4}\\text{ s}^{-1}}{2.0\\text{ mol L}^{-1}} = 3.0 \\times 10^{-4}\\text{ L mol}^{-1}\\text{ s}^{-1}$."
+  },
+  {
+    "id": "snd-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For a second-order reaction in which both reactants have equal initial concentrations, $50\\%$ of the reaction is completed in $100\\text{ s}$. How much time is required for $75\\%$ completion?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$150\\text{ s}$"
+      },
+      {
+        "id": "B",
+        "text": "$200\\text{ s}$"
+      },
+      {
+        "id": "C",
+        "text": "$300\\text{ s}$"
+      },
+      {
+        "id": "D",
+        "text": "$400\\text{ s}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using $k_2 = \\frac{1}{t} \\cdot \\frac{x}{a(a - x)}$ with $a = 1$: at $50\\%$ completion ($x = 0.50$, $t = 100\\text{ s}$), $k_2 = \\frac{1}{100} \\cdot \\frac{0.50}{0.50} = \\frac{1}{100}$. For $75\\%$ completion ($x = 0.75$), $t = \\frac{1}{k_2} \\cdot \\frac{0.75}{1 - 0.75} = 100 \\times 3 = 300\\text{ s}$."
+  },
+  {
+    "id": "snd-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For an $n$th-order reaction ($n \\neq 1$), doubling the initial concentration $C_0$ causes the half-life $t_{1/2}$ to become $\\frac{1}{8}$ of its original value. What is the order $n$ of the reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2$"
+      },
+      {
+        "id": "B",
+        "text": "$3$"
+      },
+      {
+        "id": "C",
+        "text": "$4$"
+      },
+      {
+        "id": "D",
+        "text": "$8$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For an $n$th-order reaction ($n \\neq 1$), $t_{1/2} \\propto \\frac{1}{C_0^{n - 1}}$. Comparing the two states: $\\frac{(t_{1/2})_2}{(t_{1/2})_1} = \\left(\\frac{C_0}{2C_0}\\right)^{n - 1} = \\left(\\frac{1}{2}\\right)^{n - 1} = \\frac{1}{8} = \\left(\\frac{1}{2}\\right)^3$. Thus $n - 1 = 3$, giving $n = 4$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ohm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Under which condition does Ohm's law ($V = IR$) hold for a metallic conductor?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only when the current is kept constant"
+      },
+      {
+        "id": "B",
+        "text": "Under constant physical conditions such as temperature and pressure"
+      },
+      {
+        "id": "C",
+        "text": "Only when the wire length is $1\\text{ m}$"
+      },
+      {
+        "id": "D",
+        "text": "Only when the rheostat is set to zero resistance"
+      }
+    ],
+    "answer": "B",
+    "solution": "According to Ohm's law, the ratio of potential difference $V$ across a conductor to the current $I$ flowing through it is constant ($V = IR$) only under constant physical conditions such as temperature and pressure."
+  },
+  {
+    "id": "ohm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why should the plug key $K$ be inserted only while taking observations in the Ohm's law experiment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To avoid zero error in the ammeter"
+      },
+      {
+        "id": "B",
+        "text": "To prevent unnecessary heating of the wires, which changes their resistance"
+      },
+      {
+        "id": "C",
+        "text": "To increase the resistance of the thick copper connecting wires"
+      },
+      {
+        "id": "D",
+        "text": "To make the rheostat resistance infinite"
+      }
+    ],
+    "answer": "B",
+    "solution": "Passing current continuously causes unnecessary heating of the wires. Since the resistance of metals increases with temperature ($R_{\\theta} = R_0(1 + \\alpha\\theta)$), heating would alter the resistance during the experiment."
+  },
+  {
+    "id": "ohm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the Ohm's law experiment, the best-fit straight line on a $V$ (vertical axis) versus $I$ (horizontal axis) graph passes through $(0.25\\text{ A}, 1.5\\text{ V})$ and $(0.75\\text{ A}, 4.5\\text{ V})$. What is the resistance of the wire?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3.0\\ \\Omega$"
+      },
+      {
+        "id": "B",
+        "text": "$4.5\\ \\Omega$"
+      },
+      {
+        "id": "C",
+        "text": "$6.0\\ \\Omega$"
+      },
+      {
+        "id": "D",
+        "text": "$0.17\\ \\Omega$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The resistance equals the slope of the $V$-$I$ graph: $$R = \\frac{\\Delta V}{\\Delta I} = \\frac{4.5 - 1.5}{0.75 - 0.25} = \\frac{3.0}{0.50} = 6.0\\ \\Omega$$"
+  },
+  {
+    "id": "ohm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following is a valid source of error in the Ohm's law experiment?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Using thick copper connecting wires"
+      },
+      {
+        "id": "B",
+        "text": "Sliding the rheostat contact to the extreme right initially"
+      },
+      {
+        "id": "C",
+        "text": "The unknown resistance being too low compared to the internal resistance of the battery"
+      },
+      {
+        "id": "D",
+        "text": "Noting the least count of the voltmeter and ammeter"
+      }
+    ],
+    "answer": "C",
+    "solution": "The sources of error listed for the Ohm's law experiment are loose connections, very high rheostat resistance, too low unknown resistance, and unavailability of thick connecting wires."
+  },
+  {
+    "id": "ohm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In an Ohm's law experiment, the voltmeter (least count $0.05\\text{ V}$) reads $2.00\\text{ V}$ and the ammeter (least count $0.01\\text{ A}$) reads $0.50\\text{ A}$. What is the maximum percentage error in the calculated resistance $R$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2.5\\%$"
+      },
+      {
+        "id": "B",
+        "text": "$4.5\\%$"
+      },
+      {
+        "id": "C",
+        "text": "$0.5\\%$"
+      },
+      {
+        "id": "D",
+        "text": "$5.0\\%$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using the error relation: $$\\frac{\\delta R}{R} = \\frac{\\delta V}{V} + \\frac{\\delta i}{i} = \\frac{0.05}{2.00} + \\frac{0.01}{0.50} = 0.025 + 0.020 = 0.045$$ Multiplying by $100\\%$ gives a maximum percentage error of $4.5\\%$."
+  },
+  {
+    "id": "ohm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A voltmeter has a positive zero error of $+0.10\\text{ V}$ and a least count of $0.05\\text{ V}$. An ammeter has no zero error and a least count of $0.02\\text{ A}$. If the observed voltmeter reading is $3.10\\text{ V}$ and the ammeter reading is $1.00\\text{ A}$, what is the corrected resistance $R$ and its maximum fractional error $\\frac{\\delta R}{R}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$R = 3.00\\ \\Omega$, $\\frac{\\delta R}{R} = 0.0367$"
+      },
+      {
+        "id": "B",
+        "text": "$R = 3.10\\ \\Omega$, $\\frac{\\delta R}{R} = 0.0361$"
+      },
+      {
+        "id": "C",
+        "text": "$R = 3.20\\ \\Omega$, $\\frac{\\delta R}{R} = 0.0356$"
+      },
+      {
+        "id": "D",
+        "text": "$R = 3.00\\ \\Omega$, $\\frac{\\delta R}{R} = 0.0200$"
+      }
+    ],
+    "answer": "A",
+    "solution": "First subtract the zero error from the voltmeter reading: $V = 3.10 - 0.10 = 3.00\\text{ V}$. Then $R = \\frac{3.00}{1.00} = 3.00\\ \\Omega$. The maximum fractional error is $$\\frac{\\delta R}{R} = \\frac{0.05}{3.00} + \\frac{0.02}{1.00} \\approx 0.0167 + 0.0200 = 0.0367$$"
+  }
+]

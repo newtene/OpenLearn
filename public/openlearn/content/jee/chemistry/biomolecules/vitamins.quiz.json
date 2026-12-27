@@ -1,0 +1,158 @@
+[
+  {
+    "id": "vit-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following vitamins is neither soluble in water nor in fats?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin $B_{12}$ (Cyanocobalamin)"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin H (Biotin)"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin K (Phylloquinone)"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin C (Ascorbic acid)"
+      }
+    ],
+    "answer": "B",
+    "solution": "Vitamins are broadly divided into water-soluble ($B$-complex and $C$) and fat-soluble ($A, D, E, K$). **Biotin (Vitamin H)** is the exception that is neither soluble in water nor in fats."
+  },
+  {
+    "id": "vit-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which set of vitamins is stored in the liver and adipose (fat-storing) tissues?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamins $B_1, B_2, B_6, C$"
+      },
+      {
+        "id": "B",
+        "text": "Vitamins $A, B_{12}, C, H$"
+      },
+      {
+        "id": "C",
+        "text": "Vitamins $A, D, E, K$"
+      },
+      {
+        "id": "D",
+        "text": "Vitamins $C, D, E, H$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Fat-soluble vitamins (**A, D, E, and K**) are oily substances stored in the liver and adipose tissues, whereas water-soluble vitamins ($B$-complex and $C$) must be supplied regularly in the diet."
+  },
+  {
+    "id": "vit-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Deficiency of Vitamin $B_2$ (Riboflavin) is specifically associated with which of the following conditions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cheilosis and darkened tongue"
+      },
+      {
+        "id": "B",
+        "text": "Xerophthalmia and night blindness"
+      },
+      {
+        "id": "C",
+        "text": "Scurvy and bleeding gums"
+      },
+      {
+        "id": "D",
+        "text": "Rickets and osteomalacia"
+      }
+    ],
+    "answer": "A",
+    "solution": "Deficiency of **Vitamin $B_2$ (Riboflavin or lactoflavin)** retards growth and causes **darkened tongue** (inflammation of tongue), dermatitis, and **cheilosis** (cracking at the corners of the mouth and lips)."
+  },
+  {
+    "id": "vit-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Vitamin D (Ergocalciferol) can be produced in the human skin by the action of ultraviolet (UV) light on which compound?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tocopherol"
+      },
+      {
+        "id": "B",
+        "text": "Ergosterol"
+      },
+      {
+        "id": "C",
+        "text": "Retinal"
+      },
+      {
+        "id": "D",
+        "text": "Phylloquinone"
+      }
+    ],
+    "answer": "B",
+    "solution": "Vitamin D may be supplied in food or produced in the skin by the irradiation of **ergosterol** (a sterol present in the body) with ultraviolet light: $$\\text{Ergosterol} \\xrightarrow{\\text{UV light}} \\text{Vitamin D}$$"
+  },
+  {
+    "id": "vit-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A vitamin is water-soluble and destroyed by heat above $313\\text{ K}$. Another vitamin is fat-soluble and sensitive to both light and alkali. Identify this pair of vitamins respectively.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Vitamin $B_1$ and Vitamin K"
+      },
+      {
+        "id": "B",
+        "text": "Vitamin $B_2$ and Vitamin E"
+      },
+      {
+        "id": "C",
+        "text": "Vitamin C and Vitamin D"
+      },
+      {
+        "id": "D",
+        "text": "Vitamin $B_{12}$ and Vitamin A"
+      }
+    ],
+    "answer": "A",
+    "solution": "**Vitamin $B_1$ (Thiamine)** is water-soluble and destroyed by heat above $313\\text{ K}$. **Vitamin K (Phylloquinone)** is soluble in oils and fats, stable to heat, and **sensitive to light and alkali**."
+  },
+  {
+    "id": "vit-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Using the daily dosage values for Vitamin C ($75\\text{ mg}$) and Vitamin E ($5\\text{ mg}$), how many times greater is the daily requirement of Vitamin C compared to Vitamin E, and which deficiency diseases do they prevent respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$15$ times; scurvy and sterility"
+      },
+      {
+        "id": "B",
+        "text": "$15$ times; beriberi and rickets"
+      },
+      {
+        "id": "C",
+        "text": "$3000$ times; scurvy and osteomalacia"
+      },
+      {
+        "id": "D",
+        "text": "$25$ times; xerosis and haemorrhage"
+      }
+    ],
+    "answer": "A",
+    "solution": "The ratio of daily dosages is $$\\frac{75\\text{ mg}}{5\\text{ mg}} = 15$$. **Vitamin C** prevents **scurvy** (bleeding gums and teeth), while **Vitamin E** prevents **sterility** (loss of sexual power of reproduction) and muscular weakness."
+  }
+]

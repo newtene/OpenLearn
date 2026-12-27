@@ -1,0 +1,158 @@
+[
+  {
+    "id": "rfl-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What are the coordinates of the image of the point $P(-5, 7)$ when reflected in the line $y = x$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(5, -7)$"
+      },
+      {
+        "id": "B",
+        "text": "$(7, -5)$"
+      },
+      {
+        "id": "C",
+        "text": "$(-7, 5)$"
+      },
+      {
+        "id": "D",
+        "text": "$(-5, -7)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Reflecting a point $(x, y)$ across the line $y = x$ swaps its coordinates to $(y, x)$. Therefore, the image of $(-5, 7)$ is $(7, -5)$."
+  },
+  {
+    "id": "rfl-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following points lies in the solution region of the system of linear inequalities $2x + y \\ge 6$ and $x - y \\le 2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(0, 0)$"
+      },
+      {
+        "id": "B",
+        "text": "$(4, 1)$"
+      },
+      {
+        "id": "C",
+        "text": "$(3, 3)$"
+      },
+      {
+        "id": "D",
+        "text": "$(5, 0)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Test $(3, 3)$ in both inequalities: $2(3) + 3 = 9 \\ge 6$ (true) and $3 - 3 = 0 \\le 2$ (true). For $(0, 0)$, $0 \\not\\ge 6$; for $(4, 1)$, $4 - 1 = 3 \\not\\le 2$; for $(5, 0)$, $5 - 0 = 5 \\not\\le 2$."
+  },
+  {
+    "id": "rfl-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the foot of the perpendicular drawn from the point $P(2, -1)$ onto the line $3x - 4y + 5 = 0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(2, 1)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\left(\\frac{2}{5}, \\frac{11}{5}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\left(\\frac{1}{5}, \\frac{7}{5}\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$(-1, 3)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using $\\frac{\\alpha - x_1}{a} = \\frac{\\beta - y_1}{b} = -\\frac{ax_1 + by_1 + c}{a^2 + b^2}$ with $(x_1, y_1) = (2, -1)$ and $a = 3, b = -4, c = 5$: $$\\frac{\\alpha - 2}{3} = \\frac{\\beta + 1}{-4} = -\\frac{3(2) - 4(-1) + 5}{3^2 + (-4)^2} = -\\frac{15}{25} = -\\frac{3}{5}$$ Solving gives $\\alpha = 2 - \\frac{9}{5} = \\frac{1}{5}$ and $\\beta = -1 + \\frac{12}{5} = \\frac{7}{5}$."
+  },
+  {
+    "id": "rfl-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A triangle is formed by the lines $y = 2x$, $y = 5x - 3$, and $y = x + 1$. Which statement correctly describes its internal angles?",
+    "options": [
+      {
+        "id": "A",
+        "text": "All three internal angles are acute."
+      },
+      {
+        "id": "B",
+        "text": "It is a right-angled triangle."
+      },
+      {
+        "id": "C",
+        "text": "The angle between $y = 5x - 3$ and $y = x + 1$ is obtuse."
+      },
+      {
+        "id": "D",
+        "text": "The angle between $y = 2x$ and $y = x + 1$ is obtuse."
+      }
+    ],
+    "answer": "C",
+    "solution": "Arrange the slopes in decreasing order: $m_1 = 5 > m_2 = 2 > m_3 = 1$. Compute the tangents of the internal angles: $$\\tan A = \\frac{5 - 2}{1 + 10} = \\frac{3}{11} > 0, \\quad \\tan B = \\frac{2 - 1}{1 + 2} = \\frac{1}{3} > 0, \\quad \\tan C = \\frac{1 - 5}{1 + 5} = -\\frac{4}{6} = -\\frac{2}{3} < 0$$ Since $\\tan C < 0$, the angle between the lines with slopes $m_1 = 5$ ($y = 5x - 3$) and $m_3 = 1$ ($y = x + 1$) is obtuse."
+  },
+  {
+    "id": "rfl-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If the image of the point $P(1, 3)$ in the line mirror $2x + y - k = 0$ is $Q(5, 5)$, what is the value of $k$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$8$"
+      },
+      {
+        "id": "B",
+        "text": "$10$"
+      },
+      {
+        "id": "C",
+        "text": "$12$"
+      },
+      {
+        "id": "D",
+        "text": "$14$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The midpoint $M$ of $PQ$ is $\\left(\\frac{1 + 5}{2}, \\frac{3 + 5}{2}\\right) = (3, 4)$. Because $Q$ is the reflection of $P$ in the line $2x + y - k = 0$, the midpoint $M(3, 4)$ must lie on the mirror line: $$2(3) + 4 - k = 0 \\implies 10 - k = 0 \\implies k = 10$$ (As a check, the slope of $PQ$ is $\\frac{5-3}{5-1} = \\frac{1}{2}$, which is perpendicular to the mirror line of slope $-2$.)"
+  },
+  {
+    "id": "rfl-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the area of the bounded region in the first quadrant defined by $x + 2y \\le 8$, $2x + y \\le 8$, $x \\ge 0$, and $y \\ge 0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{16}{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{32}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$12$"
+      },
+      {
+        "id": "D",
+        "text": "$16$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The corner points of the feasible quadrilateral in the first quadrant are $O(0, 0)$, $A(4, 0)$ (from $2x + y = 8$), $C(0, 4)$ (from $x + 2y = 8$), and the intersection $B$ of $x + 2y = 8$ and $2x + y = 8$, which is $B\\left(\\frac{8}{3}, \\frac{8}{3}\\right)$. Split the quadrilateral along $OB$ into $\\triangle OAB$ and $\\triangle OCB$: $$\\text{Area}(\\triangle OAB) = \\frac{1}{2} \\times 4 \\times \\frac{8}{3} = \\frac{16}{3}, \\qquad \\text{Area}(\\triangle OCB) = \\frac{1}{2} \\times 4 \\times \\frac{8}{3} = \\frac{16}{3}$$ Total area $= \\frac{16}{3} + \\frac{16}{3} = \\frac{32}{3}$."
+  }
+]

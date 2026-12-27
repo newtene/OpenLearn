@@ -1,0 +1,158 @@
+[
+  {
+    "id": "feq-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $2f(x) - 3f\\left(\\frac{1}{x}\\right) = x^2$ for all $x \\neq 0$, what is the value of $f(2)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-\\frac{7}{4}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{7}{4}$"
+      },
+      {
+        "id": "C",
+        "text": "$-\\frac{5}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{1}{5}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Replacing $x$ by $\\frac{1}{x}$ gives $2f\\left(\\frac{1}{x}\\right) - 3f(x) = \\frac{1}{x^2}$. Multiplying the original equation by $2$, the new equation by $3$, and adding gives $-5f(x) = 2x^2 + \\frac{3}{x^2}$, so $f(x) = -\\frac{1}{5}\\left(2x^2 + \\frac{3}{x^2}\\right)$. Substituting $x = 2$ yields $f(2) = -\\frac{1}{5}\\left(8 + \\frac{3}{4}\\right) = -\\frac{7}{4}$."
+  },
+  {
+    "id": "feq-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If a function satisfies $f(x+y) = f(x) + f(y)$ for all $x, y \\in \\mathbb{R}$, which of the following statements is always true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$f$ is an even function with $f(0) = 1$"
+      },
+      {
+        "id": "B",
+        "text": "$f$ is an odd function with $f(0) = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$f$ is neither even nor odd"
+      },
+      {
+        "id": "D",
+        "text": "$f(x) = 2$ for all $x \\in \\mathbb{R}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Setting $x = y = 0$ gives $f(0) = 2f(0)$, so $f(0) = 0$. Setting $y = -x$ gives $f(0) = f(x) + f(-x)$, which implies $f(-x) = -f(x)$. Therefore, $f$ is an odd function."
+  },
+  {
+    "id": "feq-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Given $f(x) + 2f\\left(\\frac{2002}{x}\\right) = 3x$ for all $x > 0$, find $f(2)$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1001$"
+      },
+      {
+        "id": "B",
+        "text": "$2000$"
+      },
+      {
+        "id": "C",
+        "text": "$2002$"
+      },
+      {
+        "id": "D",
+        "text": "$4004$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Replacing $x$ by $\\frac{2002}{x}$ gives $f\\left(\\frac{2002}{x}\\right) + 2f(x) = \\frac{3 \\times 2002}{x}$. Multiplying this by $2$ and subtracting the original equation gives $3f(x) = \\frac{6 \\times 2002}{x} - 3x$, so $f(x) = \\frac{1}{3}\\left(\\frac{12012}{x} - 3x\\right)$. At $x = 2$, $f(2) = \\frac{1}{3}(6006 - 6) = 2000$."
+  },
+  {
+    "id": "feq-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "For $x \\in \\mathbb{R} - \\{0, 1\\}$, when the substitution $x \\to \\frac{1}{1-x}$ is applied twice to $f(x)$, what is the simplified argument of $f$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x$"
+      },
+      {
+        "id": "B",
+        "text": "$1 - \\frac{1}{x}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{x}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{x}{x-1}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Substituting $x \\to \\frac{1}{1-x}$ into $\\frac{1}{1-x}$ gives $\\frac{1}{1 - \\frac{1}{1-x}} = \\frac{1-x}{(1-x)-1} = \\frac{1-x}{-x} = 1 - \\frac{1}{x}$."
+  },
+  {
+    "id": "feq-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which function $f(x)$ satisfies $f(x) + f\\left(\\frac{1}{1-x}\\right) = \\frac{2(1-2x)}{x(1-x)}$ for all $x \\in \\mathbb{R} - \\{0, 1\\}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{x-1}{x+1}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{x+1}{x-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2x+1}{x-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1-x}{1+x}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using the 3-cycle $x \\to \\frac{1}{1-x} \\to 1 - \\frac{1}{x} \\to x$, we obtain three equations: $f(x) + f\\left(\\frac{1}{1-x}\\right) = \\frac{2}{x} - \\frac{2}{1-x}$, $f\\left(\\frac{1}{1-x}\\right) + f\\left(1 - \\frac{1}{x}\\right) = -2x + \\frac{2}{x}$, and $f\\left(1 - \\frac{1}{x}\\right) + f(x) = \\frac{2x}{x-1} - 2x$. Subtracting the second from the first gives $f(x) - f\\left(1 - \\frac{1}{x}\\right) = 2x - \\frac{2}{1-x}$. Adding this to the third equation gives $2f(x) = \\frac{2x}{x-1} - \\frac{2}{1-x} = \\frac{2(x+1)}{x-1}$, so $f(x) = \\frac{x+1}{x-1}$."
+  },
+  {
+    "id": "feq-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following polynomial functions does NOT satisfy the functional relation $f(x) \\cdot f\\left(\\frac{1}{x}\\right) = f(x) + f\\left(\\frac{1}{x}\\right)$ (where $n$ is a positive integer)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$f(x) = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$f(x) = 2$"
+      },
+      {
+        "id": "C",
+        "text": "$f(x) = 1 - x^n$"
+      },
+      {
+        "id": "D",
+        "text": "$f(x) = x^n - 1$"
+      }
+    ],
+    "answer": "D",
+    "solution": "The four polynomial functions satisfying $f(x) \\cdot f\\left(\\frac{1}{x}\\right) = f(x) + f\\left(\\frac{1}{x}\\right)$ are $f(x) = 0$, $f(x) = 2$, $f(x) = x^n + 1$, and $f(x) = 1 - x^n$. For $f(x) = x^n - 1$, $(f(x)-1)\\left(f\\left(\\frac{1}{x}\\right)-1\\right) = (x^n - 2)(x^{-n} - 2) \\neq 1$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "inth-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why does fluorine form only one oxoacid ($\\text{HOF}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because of its high electronegativity and small size"
+      },
+      {
+        "id": "B",
+        "text": "Because $\\text{F}_2$ has the highest bond dissociation enthalpy"
+      },
+      {
+        "id": "C",
+        "text": "Because fluorine is a solid at room temperature"
+      },
+      {
+        "id": "D",
+        "text": "Because fluorine forms ionic bonds with oxygen"
+      }
+    ],
+    "answer": "A",
+    "solution": "Due to its high electronegativity and small size, fluorine forms only one oxoacid, $\\text{HOF}$ (fluoric(I) acid or hypofluorous acid)."
+  },
+  {
+    "id": "inth-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the VSEPR molecular shape of $\\text{IF}_7$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Square pyramidal"
+      },
+      {
+        "id": "B",
+        "text": "Bent T-shaped"
+      },
+      {
+        "id": "C",
+        "text": "Pentagonal bipyramidal"
+      },
+      {
+        "id": "D",
+        "text": "Octahedral"
+      }
+    ],
+    "answer": "C",
+    "solution": "$\\text{IF}_7$ is an $\\text{XX}'_7$ type interhalogen with $7$ bond pairs and $0$ lone pairs around iodine, giving a pentagonal bipyramidal structure."
+  },
+  {
+    "id": "inth-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following halic(III) acids exists in the standard table of oxoacids of halogens?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{HOFO}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{HOClO}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{HOBrO}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{HOIO}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Among the halogens, only chlorine forms a halic(III) (halous) acid, $\\text{HOClO}$ (chlorous acid)."
+  },
+  {
+    "id": "inth-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why are interhalogen compounds generally more reactive than pure halogens (except $\\text{F}_2$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are paramagnetic"
+      },
+      {
+        "id": "B",
+        "text": "They are always ionic solids"
+      },
+      {
+        "id": "C",
+        "text": "The $\\text{X}-\\text{X}'$ bond in interhalogens is weaker than the $\\text{X}-\\text{X}$ bond in halogens (except $\\text{F}-\\text{F}$)"
+      },
+      {
+        "id": "D",
+        "text": "They have higher molar masses than pure halogens"
+      }
+    ],
+    "answer": "C",
+    "solution": "Interhalogen compounds are more reactive than halogens (except $\\text{F}_2$) because the heteronuclear $\\text{X}-\\text{X}'$ bond is weaker than the homonuclear $\\text{X}-\\text{X}$ bond (except the weak $\\text{F}-\\text{F}$ bond)."
+  },
+  {
+    "id": "inth-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When $\\text{ClF}_3$ undergoes complete hydrolysis with water, what are the products formed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{HCl}$ and $\\text{HOF}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{HF}$ and halite ($\\text{ClO}_2^-$ / $\\text{HClO}_2$)"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{HF}$ and perhalate ($\\text{ClO}_4^-$ / $\\text{HClO}_4$)"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{HCl}$ and halate ($\\text{FO}_3^-$)"
+      }
+    ],
+    "answer": "B",
+    "solution": "On hydrolysis, an interhalogen $\\text{XX}'_3$ gives $\\text{HX}'$ from the smaller halogen ($\\text{HF}$) and a halite anion ($\\text{XO}_2^-$) from the larger halogen ($\\text{ClO}_2^-$ / $\\text{HClO}_2$)."
+  },
+  {
+    "id": "inth-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which reaction correctly represents the use of $\\text{ClF}_3$ in the enrichment of $^{235}\\text{U}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{U}(s) + 3\\text{ClF}_3(l) \\rightarrow \\text{UF}_6(g) + 3\\text{ClF}(g)$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{U}(s) + 2\\text{ClF}_3(l) \\rightarrow \\text{UF}_6(g) + \\text{Cl}_2(g)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{U}(s) + 3\\text{ClF}(g) \\rightarrow \\text{UF}_3(s) + \\text{Cl}_3(g)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{UO}_2(s) + \\text{ClF}_3(l) \\rightarrow \\text{UF}_4(s) + \\text{ClO}_2(g)$"
+      }
+    ],
+    "answer": "A",
+    "solution": "$\\text{ClF}_3$ and $\\text{BrF}_3$ are used to produce $\\text{UF}_6$ for $^{235}\\text{U}$ enrichment via $\\text{U}(s) + 3\\text{ClF}_3(l) \\rightarrow \\text{UF}_6(g) + 3\\text{ClF}(g)$."
+  }
+]

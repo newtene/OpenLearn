@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cat-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the thermal decomposition of potassium chlorate, $2\\text{KClO}_3 + [\\text{MnO}_2] \\rightarrow 2\\text{KCl} + 3\\text{O}_2 + [\\text{MnO}_2]$, what is the role of $\\text{MnO}_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It acts as a catalyst and is recovered with the same composition and mass."
+      },
+      {
+        "id": "B",
+        "text": "It acts as an inhibitor that slows down oxygen release."
+      },
+      {
+        "id": "C",
+        "text": "It is consumed as a reactant to form $\\text{KCl}$."
+      },
+      {
+        "id": "D",
+        "text": "It is an autocatalyst formed as a product of the reaction."
+      }
+    ],
+    "answer": "A",
+    "solution": "$\\text{MnO}_2$ accelerates the thermal decomposition of $\\text{KClO}_3$ without being consumed, so it is a catalyst and can be recovered in the same composition and mass at the end of the reaction."
+  },
+  {
+    "id": "cat-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is a substance called when it is added to a reaction mixture and reduces the rate of the reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Autocatalyst"
+      },
+      {
+        "id": "B",
+        "text": "Inhibitor"
+      },
+      {
+        "id": "C",
+        "text": "Activated complex"
+      },
+      {
+        "id": "D",
+        "text": "Positive catalyst"
+      }
+    ],
+    "answer": "B",
+    "solution": "The term catalyst should not be used when an added substance reduces the rate of reaction; such a substance is called an inhibitor (or negative catalyst), and it increases the activation energy."
+  },
+  {
+    "id": "cat-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "During the permanganate titration of oxalic acid in acidic medium, the discharge of the permanganate color is initially slow and later becomes faster. Which species is responsible for this autocatalysis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{K}_2\\text{SO}_4$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CO}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{MnSO}_4$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{H}_2\\text{SO}_4$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In the reaction $2\\text{KMnO}_4 + 3\\text{H}_2\\text{SO}_4 + 5\\text{H}_2\\text{C}_2\\text{O}_4 \\rightarrow \\text{K}_2\\text{SO}_4 + 8\\text{H}_2\\text{O} + 10\\text{CO}_2 + \\text{MnSO}_4$, the product $\\text{MnSO}_4$ acts as an autocatalyst and speeds up the reaction once formed."
+  },
+  {
+    "id": "cat-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A reversible reaction without a catalyst reaches $75\\%$ completion at equilibrium in $20\\text{ minutes}$. If a catalyst is added at the same temperature, which statement is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The reaction reaches more than $75\\%$ completion in $20\\text{ minutes}$."
+      },
+      {
+        "id": "B",
+        "text": "The equilibrium constant $K_{\\text{eq}}$ increases, shifting equilibrium toward products."
+      },
+      {
+        "id": "C",
+        "text": "The reaction still reaches $75\\%$ completion at equilibrium, but in less than $20\\text{ minutes}$."
+      },
+      {
+        "id": "D",
+        "text": "The enthalpy change $\\Delta H$ becomes more negative."
+      }
+    ],
+    "answer": "C",
+    "solution": "A catalyst does not alter the position of equilibrium, the equilibrium constant $K_{\\text{eq}}$, or $\\Delta H$. It only reduces the time needed to reach equilibrium, so the reaction still reaches $75\\%$ completion in less than $20\\text{ minutes}$."
+  },
+  {
+    "id": "cat-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "At temperature $T$, a catalyst lowers the activation energy of a reaction by $E_a - E'_a = 2.303 RT$. What is the ratio of the catalyzed rate constant to the uncatalyzed rate constant, $\\frac{k_{\\text{cat}}}{k}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2.303$"
+      },
+      {
+        "id": "B",
+        "text": "$10$"
+      },
+      {
+        "id": "C",
+        "text": "$e$"
+      },
+      {
+        "id": "D",
+        "text": "$100$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $\\frac{k_{\\text{cat}}}{k} = e^{(E_a - E'_a)/RT}$, substituting $E_a - E'_a = 2.303 RT$ gives $\\frac{k_{\\text{cat}}}{k} = e^{2.303} = 10$."
+  },
+  {
+    "id": "cat-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A catalyzed reaction has an activation energy $E'_a = 60\\text{ kJ mol}^{-1}$ at $300\\text{ K}$. If the uncatalyzed reaction has an activation energy $E_a = 80\\text{ kJ mol}^{-1}$, at what temperature will the uncatalyzed reaction have the same rate constant as the catalyzed reaction at $300\\text{ K}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$225\\text{ K}$"
+      },
+      {
+        "id": "B",
+        "text": "$360\\text{ K}$"
+      },
+      {
+        "id": "C",
+        "text": "$400\\text{ K}$"
+      },
+      {
+        "id": "D",
+        "text": "$450\\text{ K}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For equal rate constants, $\\frac{E'_a}{T_1} = \\frac{E_a}{T_2}$. Substituting $E'_a = 60\\text{ kJ mol}^{-1}$, $T_1 = 300\\text{ K}$, and $E_a = 80\\text{ kJ mol}^{-1}$ gives $T_2 = \\frac{80 \\times 300}{60} = 400\\text{ K}$."
+  }
+]

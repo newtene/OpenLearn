@@ -1,0 +1,158 @@
+[
+  {
+    "id": "crt-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the derivation of total kinetic energy $KE = \\frac{1}{2} I_{CM}\\omega^2 + \\frac{1}{2} M v_{CM}^2$ for a rigid body in combined rotational and translational motion, why does the cross-term $\\left(\\sum_i m_i \\vec{v}_{i/CM}\\right) \\cdot \\vec{v}_{CM}$ vanish?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because $\\vec{v}_{CM}$ is always perpendicular to $\\vec{v}_{i/CM}$ for every particle"
+      },
+      {
+        "id": "B",
+        "text": "Because $\\sum_i m_i \\vec{v}_{i/CM} = \\vec{0}$ in the centre-of-mass frame"
+      },
+      {
+        "id": "C",
+        "text": "Because the angular velocity $\\omega$ of every particle is zero in the CM frame"
+      },
+      {
+        "id": "D",
+        "text": "Because $\\sum_i m_i r_{i/CM}^2 = 0$ about the centre of mass"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the centre-of-mass frame, the total linear momentum $\\sum_i m_i \\vec{v}_{i/CM}$ is identically zero by definition of the centre of mass, so the cross-term vanishes."
+  },
+  {
+    "id": "crt-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For a rigid body in general plane motion, which statement about the Instantaneous Centre of zero velocity (IC) is ALWAYS true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The acceleration of the IC is always zero"
+      },
+      {
+        "id": "B",
+        "text": "The IC always coincides with the centre of mass"
+      },
+      {
+        "id": "C",
+        "text": "The position vector from the IC to any point $P$ is perpendicular to $\\vec{v}_P$"
+      },
+      {
+        "id": "D",
+        "text": "The IC remains at a fixed point on the rigid body throughout the motion"
+      }
+    ],
+    "answer": "C",
+    "solution": "At any instant, $\\vec{v}_P = \\vec{\\omega} \\times \\vec{r}_{P/IC}$, so $\\vec{r}_{P/IC}$ is always perpendicular to $\\vec{v}_P$. The IC has zero velocity (not necessarily zero acceleration) and continuously changes its location."
+  },
+  {
+    "id": "crt-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A $100\\text{ cm}$ rod $AB$ parallel to the $x$-axis has end velocities $\\vec{v}_A = -20\\hat{j}\\text{ cm/s}$ and $\\vec{v}_B = 30\\hat{j}\\text{ cm/s}$. What are its angular speed $\\omega$ and the distance of the instantaneous centre $P$ from end $A$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\omega = 0.1\\text{ rad/s}$, $AP = 60\\text{ cm}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\omega = 0.5\\text{ rad/s}$, $AP = 40\\text{ cm}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\omega = 0.5\\text{ rad/s}$, $AP = 60\\text{ cm}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\omega = 0.1\\text{ rad/s}$, $AP = 40\\text{ cm}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since the velocities are antiparallel, $\\omega = \\frac{|30 - (-20)|}{100} = 0.5\\text{ rad/s}$, and the IC lies between $A$ and $B$ at $AP = \\frac{v_A}{\\omega} = \\frac{20}{0.5} = 40\\text{ cm}$."
+  },
+  {
+    "id": "crt-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A disc of radius $R$ performs CRTM with CM acceleration $a\\hat{i}$, clockwise angular velocity $\\omega$, and clockwise angular acceleration $\\alpha$. What is the acceleration of the bottommost point (at $\\vec{r} = -R\\hat{j}$ relative to the CM)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(a - \\alpha R)\\hat{i} + \\omega^2 R\\hat{j}$"
+      },
+      {
+        "id": "B",
+        "text": "$(a + \\alpha R)\\hat{i} - \\omega^2 R\\hat{j}$"
+      },
+      {
+        "id": "C",
+        "text": "$(a - \\omega^2 R)\\hat{i} - \\alpha R\\hat{j}$"
+      },
+      {
+        "id": "D",
+        "text": "$(a + \\omega^2 R)\\hat{i} + \\alpha R\\hat{j}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $\\vec{a}_2 = \\vec{a}_{CM} + \\vec{\\alpha} \\times \\vec{r}_2 - \\omega^2 \\vec{r}_2$ with $\\vec{a}_{CM} = a\\hat{i}$, $\\vec{\\alpha} = -\\alpha\\hat{k}$, and $\\vec{r}_2 = -R\\hat{j}$: $\\vec{\\alpha} \\times \\vec{r}_2 = (-\\alpha\\hat{k}) \\times (-R\\hat{j}) = -\\alpha R\\hat{i}$ and $-\\omega^2 \\vec{r}_2 = +\\omega^2 R\\hat{j}$, giving $(a - \\alpha R)\\hat{i} + \\omega^2 R\\hat{j}$."
+  },
+  {
+    "id": "crt-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A $50\\text{ cm}$ rod $AB$ lies along the $x$-axis with $A$ at $(0, 0)$ and $B$ at $(50\\text{ cm}, 0)$. At an instant, $v_{Ay} = -10\\text{ cm/s}$, $v_{Bx} = 6.0\\text{ cm/s}$, and $\\vec{\\omega} = 0.4\\hat{k}\\text{ rad/s}$. What are the $(x, y)$ coordinates of the instantaneous centre of rotation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(15\\text{ cm}, 25\\text{ cm})$"
+      },
+      {
+        "id": "B",
+        "text": "$(25\\text{ cm}, 15\\text{ cm})$"
+      },
+      {
+        "id": "C",
+        "text": "$(25\\text{ cm}, -15\\text{ cm})$"
+      },
+      {
+        "id": "D",
+        "text": "$(15\\text{ cm}, -25\\text{ cm})$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By the rigid-body constraint, $v_{Ax} = v_{Bx} = 6.0\\text{ cm/s}$, so $\\vec{v}_A = 6.0\\hat{i} - 10\\hat{j}\\text{ cm/s}$. Setting $\\vec{v}_P = \\vec{v}_A + \\vec{\\omega} \\times (x\\hat{i} + y\\hat{j}) = \\vec{0}$ gives $(6.0 - 0.4y)\\hat{i} + (-10 + 0.4x)\\hat{j} = \\vec{0}$, so $x = 25\\text{ cm}$ and $y = 15\\text{ cm}$."
+  },
+  {
+    "id": "crt-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Why can the rotational dynamics equation $\\sum \\vec{\\tau}_{\\text{ext}} = I \\vec{\\alpha}$ be applied directly (without pseudo-force torques) to a rigid body in general motion only about an axis through the centre of mass?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because the moment of inertia $I_{CM}$ is always zero"
+      },
+      {
+        "id": "B",
+        "text": "Because for any other point $A$, $\\frac{d\\vec{L}_A}{dt} = I_A \\frac{d\\vec{\\omega}}{dt}$ only holds if $A$ is at rest, whereas the pseudo force at the CM produces zero torque about the CM"
+      },
+      {
+        "id": "C",
+        "text": "Because external forces never produce torque about the centre of mass"
+      },
+      {
+        "id": "D",
+        "text": "Because angular momentum $\\vec{L}_A$ is always equal to $\\vec{L}_{CM}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "About an arbitrary point $A$, $\\vec{L}_A = I_{CM}\\vec{\\omega} + \\vec{r}_{CM} \\times M\\vec{v}_{CM}$, so $\\frac{d\\vec{L}_A}{dt} \\neq I_A \\frac{d\\vec{\\omega}}{dt}$ in general. When using an accelerating point, a pseudo force $-M\\vec{a}_A$ acts at the CM; choosing the CM itself makes the torque of the pseudo force zero."
+  }
+]

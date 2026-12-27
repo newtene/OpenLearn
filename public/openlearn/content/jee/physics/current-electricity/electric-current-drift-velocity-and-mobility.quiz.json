@@ -1,0 +1,158 @@
+[
+  {
+    "id": "curr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why is electric current classified as a scalar quantity despite having a specified direction in circuits?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Because it only flows along straight wires"
+      },
+      {
+        "id": "B",
+        "text": "Because it does not obey the laws of vector addition"
+      },
+      {
+        "id": "C",
+        "text": "Because electrons have negligible mass"
+      },
+      {
+        "id": "D",
+        "text": "Because its SI unit is ampere instead of coulomb"
+      }
+    ],
+    "answer": "B",
+    "solution": "Electric current is a scalar quantity because it does not obey the laws of vector addition; currents meeting at a junction add algebraically regardless of the angle between the wires."
+  },
+  {
+    "id": "curr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following gives the correct SI unit and dimensions of current density $\\vec{J}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{A/m}^2$ and $[\\text{L}^{-2}\\text{A}]$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{A/m}$ and $[\\text{L}^{-1}\\text{A}]$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{C/s}$ and $[\\text{T}^{-1}\\text{A}]$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{m}^2/\\text{V-s}$ and $[\\text{L}^{2}\\text{A}]$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Current density is defined as current per unit normal area ($J = dI/dA$), so its SI unit is $\\text{A/m}^2$ and its dimensions are $[\\text{L}^{-2}\\text{A}]$."
+  },
+  {
+    "id": "curr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The current through a wire decreases uniformly from $6\\text{ A}$ to $0\\text{ A}$ in $8\\text{ s}$. What is the total charge that flows through the wire during this time interval?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$12\\text{ C}$"
+      },
+      {
+        "id": "B",
+        "text": "$24\\text{ C}$"
+      },
+      {
+        "id": "C",
+        "text": "$48\\text{ C}$"
+      },
+      {
+        "id": "D",
+        "text": "$6\\text{ C}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since the current decreases uniformly, the average current is $I_{\\text{av}} = \\frac{6 + 0}{2} = 3\\text{ A}$. The total charge flown is $$\\Delta q = I_{\\text{av}} \\times \\Delta t = 3 \\times 8 = 24\\text{ C}.$$"
+  },
+  {
+    "id": "curr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two wires of the same cross-sectional radius $r$ but made of different materials are connected in series. If the densities of free charge carriers in the two wires are in the ratio $1 : 4$, what is the ratio of their drift velocities $v_{d1} : v_{d2}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1 : 4$"
+      },
+      {
+        "id": "B",
+        "text": "$1 : 2$"
+      },
+      {
+        "id": "C",
+        "text": "$4 : 1$"
+      },
+      {
+        "id": "D",
+        "text": "$2 : 1$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In series, both wires carry the same current $I$, and they have the same cross-sectional area $A = \\pi r^2$. From $I = neAv_d$, we have $v_d \\propto \\frac{1}{n}$. Thus, $$\\frac{v_{d1}}{v_{d2}} = \\frac{n_2}{n_1} = \\frac{4}{1}.$$"
+  },
+  {
+    "id": "curr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The current density across a cylindrical conductor of radius $R$ varies with distance $r$ from the central axis as $J = J_0\\left(1 - \\frac{r}{R}\\right)$. What is the total current through the conductor in terms of $J_0$ and cross-sectional area $A = \\pi R^2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{J_0 A}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{J_0 A}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{J_0 A}{4}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2 J_0 A}{3}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using concentric circular rings of area $dA = 2\\pi r\\,dr$, the total current is $$I = \\int_0^R J_0\\left(1 - \\frac{r}{R}\\right)(2\\pi r\\,dr) = 2\\pi J_0 \\left[\\frac{r^2}{2} - \\frac{r^3}{3R}\\right]_0^R = 2\\pi J_0 \\left(\\frac{R^2}{6}\\right) = \\frac{\\pi R^2 J_0}{3} = \\frac{J_0 A}{3}.$$"
+  },
+  {
+    "id": "curr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The current in a wire varies with time as $i = i_0 + \\alpha \\sin(\\pi t)$, where $i_0 = 10\\text{ A}$ and $\\alpha = \\frac{\\pi}{2}\\text{ A}$. What is the average current through a section of the wire during the interval $t = 0$ to $t = 3\\text{ s}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10\\text{ A}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{31}{3}\\text{ A}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{32}{3}\\text{ A}$"
+      },
+      {
+        "id": "D",
+        "text": "$31\\text{ A}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Total charge crossed in $3\\text{ s}$ is $$q = \\int_0^3 (i_0 + \\alpha \\sin \\pi t)\\,dt = \\left[i_0 t - \\frac{\\alpha}{\\pi}\\cos(\\pi t)\\right]_0^3 = 3i_0 + \\frac{2\\alpha}{\\pi}.$$ Substituting $i_0 = 10\\text{ A}$ and $\\alpha = \\frac{\\pi}{2}\\text{ A}$ gives $q = 30 + 1 = 31\\text{ C}$. Therefore, $$I_{\\text{av}} = \\frac{q}{\\Delta t} = \\frac{31}{3}\\text{ A}.$$"
+  }
+]

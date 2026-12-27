@@ -1,0 +1,158 @@
+[
+  {
+    "id": "bri-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a right-angled triangle, if $\\tan\\theta = \\frac{8}{15}$ for an acute angle $\\theta$, what is the value of $\\sin\\theta + \\cos\\theta$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{23}{17}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{17}{23}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{7}{17}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{23}{15}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Let $p = 8k$ and $b = 15k$ ($k > 0$). By the Pythagorean theorem, $h = \\sqrt{(8k)^2 + (15k)^2} = \\sqrt{64k^2 + 225k^2} = 17k$. Thus $\\sin\\theta = \\frac{8}{17}$ and $\\cos\\theta = \\frac{15}{17}$, giving $\\sin\\theta + \\cos\\theta = \\frac{23}{17}$."
+  },
+  {
+    "id": "bri-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is equal to $\\operatorname{cosec}^2\\theta - \\cot^2\\theta$ wherever both functions are defined?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$-1$"
+      },
+      {
+        "id": "C",
+        "text": "$1$"
+      },
+      {
+        "id": "D",
+        "text": "$2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "By the third Pythagorean identity, $\\operatorname{cosec}^2\\theta - \\cot^2\\theta = 1$ for all $\\theta \\neq n\\pi$ ($n \\in \\mathbb{Z}$)."
+  },
+  {
+    "id": "bri-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $\\cos x = -\\frac{3}{5}$ and $x$ lies in the third quadrant, what is the value of $\\tan x + \\operatorname{cosec} x$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{12}$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\frac{1}{12}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{31}{12}$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{31}{12}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "From $\\sin^2 x = 1 - \\cos^2 x = 1 - \\frac{9}{25} = \\frac{16}{25}$ and $x$ in Quadrant III, we have $\\sin x = -\\frac{4}{5}$, so $\\operatorname{cosec} x = -\\frac{5}{4}$ and $\\tan x = \\frac{\\sin x}{\\cos x} = \\frac{4}{3}$. Therefore, $\\tan x + \\operatorname{cosec} x = \\frac{4}{3} - \\frac{5}{4} = \\frac{16 - 15}{12} = \\frac{1}{12}$."
+  },
+  {
+    "id": "bri-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $\\cot x = -\\frac{5}{12}$ and $x$ lies in the second quadrant, what is $\\sec x$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{13}{5}$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\frac{13}{5}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{13}{12}$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{13}{12}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $\\cot x = -\\frac{5}{12}$, we have $\\tan x = -\\frac{12}{5}$. Then $\\sec^2 x = 1 + \\tan^2 x = 1 + \\frac{144}{25} = \\frac{169}{25}$, so $\\sec x = \\pm\\frac{13}{5}$. In Quadrant II, $\\sec x$ is negative, hence $\\sec x = -\\frac{13}{5}$."
+  },
+  {
+    "id": "bri-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The expression $\\frac{\\tan\\theta + \\sec\\theta - 1}{\\tan\\theta - \\sec\\theta + 1}$ (where defined) simplifies to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1 - \\sin\\theta}{\\cos\\theta}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1 - \\cos\\theta}{\\sin\\theta}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1 + \\sin\\theta}{\\cos\\theta}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1 + \\cos\\theta}{\\sin\\theta}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Replace $1$ in the numerator with $\\sec^2\\theta - \\tan^2\\theta$: $$\\frac{(\\tan\\theta + \\sec\\theta) - (\\sec^2\\theta - \\tan^2\\theta)}{\\tan\\theta - \\sec\\theta + 1} = \\frac{(\\sec\\theta + \\tan\\theta)(1 - \\sec\\theta + \\tan\\theta)}{\\tan\\theta - \\sec\\theta + 1} = \\sec\\theta + \\tan\\theta = \\frac{1 + \\sin\\theta}{\\cos\\theta}.$$"
+  },
+  {
+    "id": "bri-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $\\operatorname{cosec}\\theta + \\cot\\theta = 5$, what is the value of $\\cos\\theta$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{12}{13}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{5}{13}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{24}{26}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{13}{12}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using the conjugate identity, $\\operatorname{cosec}\\theta - \\cot\\theta = \\frac{1}{5}$. Adding to $\\operatorname{cosec}\\theta + \\cot\\theta = 5$ gives $2\\operatorname{cosec}\\theta = \\frac{26}{5}$, so $\\operatorname{cosec}\\theta = \\frac{13}{5}$ and $\\sin\\theta = \\frac{5}{13}$. Subtracting gives $2\\cot\\theta = \\frac{24}{5}$, so $\\cot\\theta = \\frac{12}{5}$. Hence $\\cos\\theta = \\cot\\theta \\sin\\theta = \\frac{12}{5} \\times \\frac{5}{13} = \\frac{12}{13}$."
+  }
+]

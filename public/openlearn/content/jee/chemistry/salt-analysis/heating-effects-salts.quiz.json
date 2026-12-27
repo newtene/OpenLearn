@@ -1,0 +1,158 @@
+[
+  {
+    "id": "hes-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following metal carbonates melts at high temperature without decomposing into an oxide and $\\text{CO}_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Li}_2\\text{CO}_3$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{K}_2\\text{CO}_3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{MgCO}_3$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{PbCO}_3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Carbonates of $\\text{Na}, \\text{K}, \\text{Rb}$, and $\\text{Cs}$ do not decompose on heating; they melt at high temperature. In contrast, $\\text{Li}_2\\text{CO}_3$, $\\text{MgCO}_3$, and $\\text{PbCO}_3$ decompose to their respective oxides and $\\text{CO}_2$."
+  },
+  {
+    "id": "hes-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Heating orange ammonium dichromate, $(\\text{NH}_4)_2\\text{Cr}_2\\text{O}_7$, produces the 'artificial volcano' effect. What are the products formed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{NH}_3 + \\text{CrO}_3 + \\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{N}_2\\text{O} + \\text{Cr}_2\\text{O}_3 + 4\\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{N}_2 + \\text{Cr}_2\\text{O}_3 \\text{ (green)} + 4\\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{NO}_2 + \\text{Cr}_2\\text{O}_3 + 4\\text{H}_2\\text{O}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Because $\\text{Cr}_2\\text{O}_7^{2-}$ is an oxidising anion, heating $(\\text{NH}_4)_2\\text{Cr}_2\\text{O}_7$ yields nitrogen gas, green $\\text{Cr}_2\\text{O}_3$, and water: $$(\\text{NH}_4)_2\\text{Cr}_2\\text{O}_7 \\xrightarrow{\\Delta} \\text{N}_2 + \\text{Cr}_2\\text{O}_3 + 4\\text{H}_2\\text{O}$$"
+  },
+  {
+    "id": "hes-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When white lead, $\\text{Pb(OH)}_2.2\\text{PbCO}_3$, is heated at $350^\\circ\\text{C}$ versus $700\\text{--}800^\\circ\\text{C}$, what are the respective solid residues?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{PbO}$ at $350^\\circ\\text{C}$ and $\\text{Pb}_3\\text{O}_4$ at $700\\text{--}800^\\circ\\text{C}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Pb}_3\\text{O}_4$ at $350^\\circ\\text{C}$ and $\\text{PbO}$ at $700\\text{--}800^\\text{C}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{PbO}_2$ at $350^\\circ\\text{C}$ and $\\text{Pb}$ at $700\\text{--}800^\\circ\\text{C}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{PbO}$ at both temperatures"
+      }
+    ],
+    "answer": "B",
+    "solution": "At $350^\\circ\\text{C}$, $\\text{Pb(OH)}_2.2\\text{PbCO}_3 \\xrightarrow{350^\\circ\\text{C}} \\text{Pb}_3\\text{O}_4 + \\text{CO}\\uparrow + \\text{CO}_2\\uparrow + \\text{H}_2\\text{O}\\uparrow$. At Bunsen burner temperature ($700\\text{--}800^\\circ\\text{C}$), it gives $3\\text{PbO} + 2\\text{CO}_2\\uparrow + \\text{H}_2\\text{O}\\uparrow$."
+  },
+  {
+    "id": "hes-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the correct colour sequence observed during the stepwise thermal dehydration of $\\text{CoCl}_2.6\\text{H}_2\\text{O}$ to anhydrous $\\text{CoCl}_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pink $\\rightarrow$ Blue $\\rightarrow$ Red violet $\\rightarrow$ Blue"
+      },
+      {
+        "id": "B",
+        "text": "Blue $\\rightarrow$ Pink $\\rightarrow$ Red violet $\\rightarrow$ White"
+      },
+      {
+        "id": "C",
+        "text": "Pink $\\rightarrow$ Red violet $\\rightarrow$ Green $\\rightarrow$ Blue"
+      },
+      {
+        "id": "D",
+        "text": "Scarlet red $\\rightarrow$ Yellow $\\rightarrow$ Blue"
+      }
+    ],
+    "answer": "A",
+    "solution": "The dehydration of $\\text{CoCl}_2.6\\text{H}_2\\text{O}$ follows: $\\text{CoCl}_2.6\\text{H}_2\\text{O}$ (Pink) $\\xrightarrow{50^\\circ\\text{C}} \\text{CoCl}_2.4\\text{H}_2\\text{O}$ (Blue) $\\xrightarrow{58^\\circ\\text{C}} \\text{CoCl}_2.2\\text{H}_2\\text{O}$ (Red violet) $\\xrightarrow{140^\\circ\\text{C}} \\text{CoCl}_2$ (Blue)."
+  },
+  {
+    "id": "hes-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When $\\text{BeCl}_2$ is treated with $\\text{N}_2\\text{O}_4$, warmed to $50^\\circ\\text{C}$ under vacuum, and then heated to $125^\\circ\\text{C}$, which basic beryllium nitrate is formed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{BeO}.\\text{Be(NO}_3)_2$"
+      },
+      {
+        "id": "B",
+        "text": "$[\\text{Be}_4\\text{O(NO}_3)_6]$"
+      },
+      {
+        "id": "C",
+        "text": "$[\\text{Be}_2\\text{O(NO}_3)_2]$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Be(OH)NO}_3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "$\\text{BeCl}_2 \\xrightarrow{\\text{N}_2\\text{O}_4} \\text{Be(NO}_3)_2.2\\text{N}_2\\text{O}_4 \\xrightarrow{50^\\circ\\text{C, vacuum}} \\text{Be(NO}_3)_2 \\xrightarrow{125^\\circ\\text{C}} [\\text{Be}_4\\text{O(NO}_3)_6]$, which decomposes at $700\\text{--}800^\\circ\\text{C}$ to $\\text{BeO} + 2\\text{NO}_2 + \\frac{1}{2}\\text{O}_2$."
+  },
+  {
+    "id": "hes-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following heating reactions of organic acid salts is INCORRECT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Pb(OAc)}_2 \\xrightarrow{\\Delta} \\text{PbO} + \\text{CO}_2 + \\text{CH}_3\\text{COCH}_3$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Ca(OAc)}_2 \\xrightarrow{\\Delta} \\text{CaCO}_3 + \\text{CH}_3\\text{COCH}_3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Ag}_2\\text{C}_2\\text{O}_4 \\xrightarrow{\\Delta} \\text{Ag}_2\\text{O} + \\text{CO} + \\text{CO}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\text{HCO}_2\\text{Na} \\xrightarrow{350^\\circ\\text{C}} \\text{Na}_2\\text{C}_2\\text{O}_4 + \\text{H}_2\\uparrow$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Silver oxalate decomposes to metallic silver and carbon dioxide ($\\text{Ag}_2\\text{C}_2\\text{O}_4 \\xrightarrow{\\Delta} 2\\text{Ag} + 2\\text{CO}_2$), not $\\text{Ag}_2\\text{O} + \\text{CO} + \\text{CO}_2$. The other three equations are correct."
+  }
+]

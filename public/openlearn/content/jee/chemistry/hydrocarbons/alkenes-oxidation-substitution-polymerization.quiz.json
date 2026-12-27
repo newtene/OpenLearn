@@ -1,0 +1,158 @@
+[
+  {
+    "id": "aleo-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which reagent is used to locate the exact position of a double bond in an alkene rather than merely testing for its presence?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bromine water ($\\text{Br}_2/\\text{H}_2\\text{O}$)"
+      },
+      {
+        "id": "B",
+        "text": "Baeyer's reagent ($1\\%$ cold alkaline $\\text{KMnO}_4$)"
+      },
+      {
+        "id": "C",
+        "text": "Ozonolysis ($\\text{O}_3$ followed by $\\text{Zn}/\\text{H}_2\\text{O}$)"
+      },
+      {
+        "id": "D",
+        "text": "$5\\%\\ \\text{Br}_2$ in $\\text{CCl}_4$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Bromine water, $5\\%\\ \\text{Br}_2$ in $\\text{CCl}_4$, and Baeyer's reagent detect the presence of unsaturation (double or triple bond). Ozonolysis cleaves the $\\text{C}=\\text{C}$ bond into carbonyl compounds, which helps locate the exact position of the double bond."
+  },
+  {
+    "id": "aleo-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When propene reacts with chlorine ($\\text{Cl}_2$) at $500^\\circ\\text{C}$, what is the major organic product?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1,2-Dichloropropane"
+      },
+      {
+        "id": "B",
+        "text": "Allyl chloride ($3$-chloro-$1$-propene)"
+      },
+      {
+        "id": "C",
+        "text": "2-Chloropropene"
+      },
+      {
+        "id": "D",
+        "text": "1-Chloropropene"
+      }
+    ],
+    "answer": "B",
+    "solution": "At $500^\\circ\\text{C}$, propene undergoes allylic substitution with $\\text{Cl}_2$ at the $-\\text{CH}_3$ group rather than addition across the double bond, forming allyl chloride ($\\text{ClCH}_2-\\text{CH}=\\text{CH}_2$) and $\\text{HCl}$."
+  },
+  {
+    "id": "aleo-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which combination of alkene geometry and hydroxylation reagent yields a racemic mixture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "\\textit{cis}-But-2-ene with Baeyer's reagent"
+      },
+      {
+        "id": "B",
+        "text": "\\textit{cis}-But-2-ene with $\\text{OsO}_4/\\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "C",
+        "text": "\\textit{trans}-But-2-ene with $\\text{OsO}_4/\\text{H}_2\\text{O}$"
+      },
+      {
+        "id": "D",
+        "text": "\\textit{trans}-But-2-ene with $\\text{C}_6\\text{H}_5\\text{COOOH}/\\text{H}_2\\text{O}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "$\\text{OsO}_4/\\text{H}_2\\text{O}$ and Baeyer's reagent perform \\textit{syn} addition. \\textit{trans}-Alkene + \\textit{syn} addition gives a racemic mixture, whereas \\textit{cis}-alkene + \\textit{syn} addition or \\textit{trans}-alkene + \\textit{anti} addition ($\\text{C}_6\\text{H}_5\\text{COOOH}/\\text{H}_2\\text{O}$) gives a \\textit{meso} compound."
+  },
+  {
+    "id": "aleo-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the product when the ozonide of but-2-ene is reduced with $\\text{LiAlH}_4$ or $\\text{NaBH}_4$ instead of $\\text{Zn}/\\text{H}_2\\text{O}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ethanal"
+      },
+      {
+        "id": "B",
+        "text": "Ethanol"
+      },
+      {
+        "id": "C",
+        "text": "Ethanoic acid"
+      },
+      {
+        "id": "D",
+        "text": "Butan-2-ol"
+      }
+    ],
+    "answer": "B",
+    "solution": "Reduction of an ozonide by $\\text{LiAlH}_4$ or $\\text{NaBH}_4$ cleaves the ozonide and reduces the fragments directly to the corresponding alcohols. But-2-ene gives two molecules of ethanol ($\\text{CH}_3\\text{CH}_2\\text{OH}$)."
+  },
+  {
+    "id": "aleo-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement regarding allylic substitution and epoxidation of alkenes is INCORRECT?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ethene does not undergo allylic substitution with NBS."
+      },
+      {
+        "id": "B",
+        "text": "In methylcyclohexene with a tertiary ($3^\\circ$) allylic $\\text{C}-\\text{H}$, NBS brominates at the $3^\\circ$ allylic position because the $3^\\circ$ allylic radical is more stable."
+      },
+      {
+        "id": "C",
+        "text": "Ethene reacts with $\\frac{1}{2}\\text{O}_2$ over $\\text{Ag}$ at $250^\\circ\\text{--}400^\\circ\\text{C}$ to form an epoxide, which gives a glycol via \\textit{syn} addition of $\\text{H}_2\\text{O}$."
+      },
+      {
+        "id": "D",
+        "text": "Peroxytrifluoroacetic acid ($\\text{CF}_3\\text{COOOH}$, Emmons reagent) is an effective reagent for both epoxidation and hydroxylation."
+      }
+    ],
+    "answer": "C",
+    "solution": "When the epoxide formed from ethene ($\\text{CH}_2=\\text{CH}_2 + \\frac{1}{2}\\text{O}_2$ over $\\text{Ag}$) is treated with $\\text{H}_2\\text{O}$, ring opening occurs via \\textit{anti} addition, not \\textit{syn} addition. All other statements are correct."
+  },
+  {
+    "id": "aleo-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An alkene $\\text{Y}$ on reductive ozonolysis ($\\text{O}_3$, $\\text{Zn}/\\text{H}_2\\text{O}$) gives only propanone. Which statement is true about $\\text{Y}$ and addition polymerization?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Y}$ is 2,3-dimethylbut-2-ene, and addition polymers have a molecular weight equal to a simple multiple of their monomer."
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Y}$ is 2-methylbut-2-ene, and ionic polymerization uses Ziegler-Natta catalysts ($\\text{R}_3\\text{Al} + \\text{TiCl}_4$)."
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Y}$ is 2,3-dimethylbut-2-ene, and Teflon is made from monomer $\\text{CH}_2=\\text{CH}-\\text{CN}$."
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Y}$ is but-2-ene, and free-radical polymerization is inhibited by $\\text{O}_2$."
+      }
+    ],
+    "answer": "A",
+    "solution": "Joining two propanone molecules ($\\text{CH}_3\\text{COCH}_3$) at their carbonyl carbons gives $(\\text{CH}_3)_2\\text{C}=\\text{C}(\\text{CH}_3)_2$ (2,3-dimethylbut-2-ene). In addition polymerization, the polymer's molecular weight is a simple multiple of the monomer's molecular weight, and $\\text{O}_2$ initiates (not inhibits) the free-radical mechanism. Teflon's monomer is $\\text{F}_2\\text{C}=\\text{CF}_2$, while $\\text{CH}_2=\\text{CH}-\\text{CN}$ (acrylonitrile) forms Orlon."
+  }
+]

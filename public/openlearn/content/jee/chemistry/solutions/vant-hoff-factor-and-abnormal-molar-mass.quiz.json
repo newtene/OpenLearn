@@ -1,0 +1,158 @@
+[
+  {
+    "id": "vhf-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When a solute undergoes association in a solvent, which of the following statements is true regarding the Van't Hoff factor ($i$) and the observed molecular mass ($M_{\\text{obs}}$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$i < 1$ and $M_{\\text{obs}} > M_{\\text{normal}}$"
+      },
+      {
+        "id": "B",
+        "text": "$i > 1$ and $M_{\\text{obs}} < M_{\\text{normal}}$"
+      },
+      {
+        "id": "C",
+        "text": "$i < 1$ and $M_{\\text{obs}} < M_{\\text{normal}}$"
+      },
+      {
+        "id": "D",
+        "text": "$i = 1$ and $M_{\\text{obs}} = M_{\\text{normal}}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "During association, multiple solute molecules combine into fewer particles, so $i < 1$. Because $i = \\frac{M_{\\text{normal}}}{M_{\\text{obs}}}$, $i < 1$ implies $M_{\\text{obs}} > M_{\\text{normal}}$."
+  },
+  {
+    "id": "vhf-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Assuming complete dissociation in water, what is the Van't Hoff factor ($i$) for the complex salt $\\text{K}_4[\\text{Fe(CN)}_6]$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2$"
+      },
+      {
+        "id": "B",
+        "text": "$4$"
+      },
+      {
+        "id": "C",
+        "text": "$5$"
+      },
+      {
+        "id": "D",
+        "text": "$11$"
+      }
+    ],
+    "answer": "C",
+    "solution": "$\\text{K}_4[\\text{Fe(CN)}_6]$ dissociates into $4\\text{K}^+$ ions and $1$ $[\\text{Fe(CN)}_6]^{4-}$ complex ion, giving $n = 4 + 1 = 5$ ions. For complete dissociation, $i = n = 5$."
+  },
+  {
+    "id": "vhf-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following aqueous solutions will exhibit the highest boiling point (assuming complete dissociation of electrolytes)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.015\\text{ M}$ urea"
+      },
+      {
+        "id": "B",
+        "text": "$0.015\\text{ M}$ glucose"
+      },
+      {
+        "id": "C",
+        "text": "$0.01\\text{ M}$ $\\text{KNO}_3$"
+      },
+      {
+        "id": "D",
+        "text": "$0.01\\text{ M}$ $\\text{Na}_2\\text{SO}_4$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Boiling point elevation $\\Delta T_b = i K_b m$ depends on $i \\times m$. For urea and glucose, $i \\times C = 1 \\times 0.015 = 0.015$; for $\\text{KNO}_3$, $2 \\times 0.01 = 0.02$; and for $\\text{Na}_2\\text{SO}_4$, $3 \\times 0.01 = 0.03$, which is the highest."
+  },
+  {
+    "id": "vhf-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A $0.004\\text{ M}$ solution of $\\text{Na}_2\\text{SO}_4$ is isotonic with a $0.010\\text{ M}$ solution of glucose at the same temperature. What is the apparent degree of dissociation of $\\text{Na}_2\\text{SO}_4$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$25\\%$"
+      },
+      {
+        "id": "B",
+        "text": "$50\\%$"
+      },
+      {
+        "id": "C",
+        "text": "$75\\%$"
+      },
+      {
+        "id": "D",
+        "text": "$85\\%$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For isotonic solutions at the same temperature, $i_{\\text{Na}_2\\text{SO}_4} \\times 0.004 = 1 \\times 0.010$, which gives $i = 2.5$. Since $\\text{Na}_2\\text{SO}_4$ gives $n = 3$ ions, $i = 1 + 2\\alpha \\implies 2.5 = 1 + 2\\alpha \\implies \\alpha = 0.75$ or $75\\%$."
+  },
+  {
+    "id": "vhf-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A substance $A$ tetramerises in water to the extent of $80\\%$. A solution of $2.5\\text{ g}$ of $A$ in $100\\text{ g}$ of water lowers the freezing point by $0.3^\\circ\\text{C}$ ($K_f = 1.86\\text{ K kg mol}^{-1}$). What is the molar mass of $A$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$122\\text{ g mol}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$31\\text{ g mol}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$244\\text{ g mol}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$62\\text{ g mol}^{-1}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "For tetramerisation ($n = 4$) with $\\alpha = 0.8$, $i = 1 + 0.8(\\frac{1}{4} - 1) = 0.4$. Using $\\Delta T_f = i K_f \\frac{w_B \\times 1000}{m_B \\times w_A}$, we get $0.3 = 0.4 \\times 1.86 \\times \\frac{2.5 \\times 1000}{m_B \\times 100}$, which solves to $m_B = 62\\text{ g mol}^{-1}$."
+  },
+  {
+    "id": "vhf-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The freezing point depression of a $0.001\\text{ m}$ aqueous solution of $\\text{K}_x[\\text{Fe(CN)}_6]$ is $7.10 \\times 10^{-3}\\text{ K}$ ($K_f = 1.86\\text{ K kg mol}^{-1}$). Assuming complete dissociation, what is the value of $x$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$3$"
+      },
+      {
+        "id": "D",
+        "text": "$4$"
+      }
+    ],
+    "answer": "C",
+    "solution": "From $\\Delta T_f = i K_f m$, we obtain $i = \\frac{7.10 \\times 10^{-3}}{1.86 \\times 0.001} = 3.817$. Assuming complete dissociation ($\\alpha = 1$), $i \\approx n = x + 1$, giving $x = 3.817 - 1 = 2.817 \\approx 3$."
+  }
+]

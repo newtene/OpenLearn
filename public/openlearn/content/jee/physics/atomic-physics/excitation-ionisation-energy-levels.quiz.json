@@ -1,0 +1,158 @@
+[
+  {
+    "id": "exc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the ground state energy and ionisation potential of a doubly ionised lithium ion ($\\text{Li}^{++}$, $Z = 3$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-122.4\\text{ eV}$ and $122.4\\text{ V}$"
+      },
+      {
+        "id": "B",
+        "text": "$-54.4\\text{ eV}$ and $54.4\\text{ V}$"
+      },
+      {
+        "id": "C",
+        "text": "$-40.8\\text{ eV}$ and $40.8\\text{ V}$"
+      },
+      {
+        "id": "D",
+        "text": "$-13.6\\text{ eV}$ and $13.6\\text{ V}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For a single-electron system, $E_1 = -13.6\\,Z^2\\text{ eV}$. For $\\text{Li}^{++}$ ($Z = 3$), $E_1 = -13.6 \\times 3^2 = -122.4\\text{ eV}$. The ionisation energy is $122.4\\text{ eV}$, so the ionisation potential is $122.4\\text{ V}$."
+  },
+  {
+    "id": "exc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a single-electron atom, which principal quantum number $n$ corresponds to the third excited state?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$n = 2$"
+      },
+      {
+        "id": "B",
+        "text": "$n = 3$"
+      },
+      {
+        "id": "C",
+        "text": "$n = 4$"
+      },
+      {
+        "id": "D",
+        "text": "$n = 5$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The ground state is $n = 1$, and the $n_0$-th excited state corresponds to $n = n_0 + 1$. Thus, the third excited state ($n_0 = 3$) has principal quantum number $n = 3 + 1 = 4$."
+  },
+  {
+    "id": "exc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If the first excitation potential of a hypothetical hydrogen-like atom is $15\\text{ V}$, what is its third excitation potential?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{45}{4}\\text{ V}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{75}{4}\\text{ V}$"
+      },
+      {
+        "id": "C",
+        "text": "$20\\text{ V}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{60}{4}\\text{ V}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Let ground state energy be $E_0$. First excitation energy is $E_2 - E_1 = \\frac{E_0}{4} - E_0 = -\\frac{3E_0}{4} = 15\\text{ eV}$, giving $E_0 = -20\\text{ eV}$. The third excited state is $n = 4$, so the third excitation energy is $E_4 - E_1 = \\frac{E_0}{16} - E_0 = -\\frac{15}{16}(-20) = \\frac{75}{4}\\text{ eV}$. Hence the third excitation potential is $\\frac{75}{4}\\text{ V}$."
+  },
+  {
+    "id": "exc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A hypothetical one-electron atom has $E_1 = -15.6\\text{ eV}$ and $E_2 = -5.30\\text{ eV}$. An electron with initial kinetic energy $11\\text{ eV}$ collides with this atom in its ground state. What is the minimum kinetic energy the electron can have after the interaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0\\text{ eV}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.7\\text{ eV}$"
+      },
+      {
+        "id": "C",
+        "text": "$5.7\\text{ eV}$"
+      },
+      {
+        "id": "D",
+        "text": "$11\\text{ eV}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The first excitation energy is $E_2 - E_1 = -5.30 - (-15.6) = 10.3\\text{ eV}$. Since $11\\text{ eV} > 10.3\\text{ eV}$, the electron can excite the atom to $n = 2$, leaving a minimum kinetic energy of $K_{\\min} = 11 - 10.3 = 0.7\\text{ eV}$."
+  },
+  {
+    "id": "exc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For a hypothetical one-electron atom with $E_1 = -15.6\\text{ eV}$ and $E_3 = -3.08\\text{ eV}$, what is the wave number of the photon emitted during the transition $n = 3 \\to n = 1$? (Take $hc = 12400\\text{ eV}\\cdot\\text{\\AA}$)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.01 \\times 10^5\\text{ m}^{-1}$"
+      },
+      {
+        "id": "B",
+        "text": "$1.01 \\times 10^6\\text{ m}^{-1}$"
+      },
+      {
+        "id": "C",
+        "text": "$1.01 \\times 10^7\\text{ m}^{-1}$"
+      },
+      {
+        "id": "D",
+        "text": "$1.01 \\times 10^8\\text{ m}^{-1}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The energy difference is $\\Delta E_{31} = -3.08 - (-15.6) = 12.52\\text{ eV}$. The wave number is $\\frac{1}{\\lambda_{31}} = \\frac{\\Delta E_{31}}{12400}\\text{ \\AA}^{-1} = \\frac{12.52}{12400}\\text{ \\AA}^{-1} \\approx 1.01 \\times 10^{-3}\\text{ \\AA}^{-1} = 1.01 \\times 10^7\\text{ m}^{-1}$."
+  },
+  {
+    "id": "exc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A hydrogen atom in its ground state moving with kinetic energy $K$ collides head-on with a $\\text{He}^+$ ion in its ground state kept at rest but free to move. What is the minimum value of $K$ required so that both particles can excite to their first excited states?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$51.0\\text{ eV}$"
+      },
+      {
+        "id": "B",
+        "text": "$63.75\\text{ eV}$"
+      },
+      {
+        "id": "C",
+        "text": "$40.8\\text{ eV}$"
+      },
+      {
+        "id": "D",
+        "text": "$102.0\\text{ eV}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In a perfectly inelastic head-on collision between mass $m$ ($\\text{H}$) and mass $4m$ ($\\text{He}^+$), momentum conservation gives $v_f = \\frac{v_0}{5}$, so the maximum energy available for excitation is $\\frac{4K}{5}$. Total energy required for both to reach $n = 2$ is $10.2\\text{ eV} + 40.8\\text{ eV} = 51.0\\text{ eV}$. Thus, $\\frac{4K}{5} = 51.0\\text{ eV} \\implies K = 63.75\\text{ eV}$."
+  }
+]

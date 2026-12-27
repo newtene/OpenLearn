@@ -1,0 +1,158 @@
+[
+  {
+    "id": "brdg-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a Wheatstone bridge, the arms have resistances $R_1 = 10\\text{ }\\Omega$, $R_2 = 20\\text{ }\\Omega$, and $R_3 = 15\\text{ }\\Omega$. What value of $R_4$ will give zero deflection in the galvanometer?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$7.5\\text{ }\\Omega$"
+      },
+      {
+        "id": "B",
+        "text": "$25\\text{ }\\Omega$"
+      },
+      {
+        "id": "C",
+        "text": "$30\\text{ }\\Omega$"
+      },
+      {
+        "id": "D",
+        "text": "$45\\text{ }\\Omega$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For a balanced Wheatstone bridge, products of opposite arms are equal: $R_1 R_4 = R_2 R_3$. Substituting the given values gives $10 \\times R_4 = 20 \\times 15 = 300$, so $R_4 = 30\\text{ }\\Omega$."
+  },
+  {
+    "id": "brdg-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "While using a Post Office Box, in what order should the keys be switched on?",
+    "options": [
+      {
+        "id": "A",
+        "text": "First the galvanometer key and then the cell key."
+      },
+      {
+        "id": "B",
+        "text": "First the cell key and then the galvanometer key."
+      },
+      {
+        "id": "C",
+        "text": "Both keys must be pressed simultaneously."
+      },
+      {
+        "id": "D",
+        "text": "Either key may be pressed first without any difference."
+      }
+    ],
+    "answer": "B",
+    "solution": "In a Post Office Box, the cell key ($K_1$) is always pressed first, followed by the galvanometer key ($K_2$)."
+  },
+  {
+    "id": "brdg-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a Wheatstone bridge with battery connected across $A$ and $B$ ($V_A > V_B$), the arm resistances are $R_1 = 10\\text{ }\\Omega$ ($AC$), $R_2 = 30\\text{ }\\Omega$ ($CB$), $R_3 = 20\\text{ }\\Omega$ ($AD$), and $R_4 = 40\\text{ }\\Omega$ ($DB$). Which statement is correct about the galvanometer connected between $C$ and $D$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$V_C = V_D$ and zero current flows."
+      },
+      {
+        "id": "B",
+        "text": "$V_C > V_D$ and current flows from $C$ to $D$."
+      },
+      {
+        "id": "C",
+        "text": "$V_C < V_D$ and current flows from $D$ to $C$."
+      },
+      {
+        "id": "D",
+        "text": "$V_C > V_D$ and current flows from $D$ to $C$."
+      }
+    ],
+    "answer": "B",
+    "solution": "Here $\\frac{R_1}{R_2} = \\frac{10}{30} = \\frac{1}{3}$ and $\\frac{R_3}{R_4} = \\frac{20}{40} = \\frac{1}{2}$. Since $\\frac{R_1}{R_2} < \\frac{R_3}{R_4}$, we have $V_C > V_D$, and current flows from $C$ to $D$."
+  },
+  {
+    "id": "brdg-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a meter bridge, a known resistance $R = 12\\text{ }\\Omega$ is connected in the left gap and an unknown resistance $X$ is connected in the right gap. If the null point is obtained at $l = 40\\text{ cm}$ from the left end, what is the value of $X$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$8\\text{ }\\Omega$"
+      },
+      {
+        "id": "B",
+        "text": "$12\\text{ }\\Omega$"
+      },
+      {
+        "id": "C",
+        "text": "$18\\text{ }\\Omega$"
+      },
+      {
+        "id": "D",
+        "text": "$24\\text{ }\\Omega$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using the meter bridge balance formula $X = \\left(\\frac{100 - l}{l}\\right) R$, we get $X = \\left(\\frac{100 - 40}{40}\\right) \\times 12 = \\frac{60}{40} \\times 12 = 18\\text{ }\\Omega$."
+  },
+  {
+    "id": "brdg-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a Post Office Box, the ratio arms are set to $P = 1000\\text{ }\\Omega$ (arm $AB$) and $Q = 10\\text{ }\\Omega$ (arm $BC$). Zero deflection is obtained when the resistance in arm $AD$ is $R = 347\\text{ }\\Omega$. What is the unknown resistance $X$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$34.7\\text{ }\\Omega$"
+      },
+      {
+        "id": "B",
+        "text": "$3.47\\text{ }\\Omega$"
+      },
+      {
+        "id": "C",
+        "text": "$0.347\\text{ }\\Omega$"
+      },
+      {
+        "id": "D",
+        "text": "$34700\\text{ }\\Omega$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At balance in a Post Office Box, $X = R \\frac{Q}{P}$. Substituting $R = 347\\text{ }\\Omega$, $Q = 10\\text{ }\\Omega$, and $P = 1000\\text{ }\\Omega$ gives $X = 347 \\times \\frac{10}{1000} = 3.47\\text{ }\\Omega$."
+  },
+  {
+    "id": "brdg-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a meter bridge experiment, resistances $R_1 = 10\\text{ }\\Omega$ and $R_2 = 20\\text{ }\\Omega$ are placed in the left and right gaps, giving a null point at $l_1 = 33.0\\text{ cm}$. When $R_1$ and $R_2$ are interchanged, the null point shifts to $l_2 = 67.0\\text{ cm}$. What are the end corrections $\\alpha$ and $\\beta$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\alpha = 1\\text{ cm}, \\beta = 1\\text{ cm}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\alpha = 2\\text{ cm}, \\beta = 1\\text{ cm}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\alpha = 1\\text{ cm}, \\beta = 2\\text{ cm}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\alpha = 0.5\\text{ cm}, \\beta = 0.5\\text{ cm}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $\\alpha = \\frac{R_2 l_1 - R_1 l_2}{R_1 - R_2} = \\frac{20(33) - 10(67)}{10 - 20} = \\frac{660 - 670}{-10} = 1\\text{ cm}$, and $\\beta = \\frac{R_1 l_1 - R_2 l_2}{R_1 - R_2} - 100 = \\frac{10(33) - 20(67)}{10 - 20} - 100 = \\frac{330 - 1340}{-10} - 100 = 101 - 100 = 1\\text{ cm}$."
+  }
+]

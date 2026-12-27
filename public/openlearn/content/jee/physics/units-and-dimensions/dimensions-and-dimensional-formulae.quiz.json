@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ddf-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is the correct dimensional formula for force?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[M L T^{-2}]$"
+      },
+      {
+        "id": "B",
+        "text": "$[M L^2 T^{-2}]$"
+      },
+      {
+        "id": "C",
+        "text": "$[M L^{-1} T^{-2}]$"
+      },
+      {
+        "id": "D",
+        "text": "$[M L T^{-1}]$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Force is given by $\\text{Mass} \\times \\text{Acceleration} = \\text{Mass} \\times \\frac{\\text{Length}}{(\\text{Time})^2} = [M L T^{-2}]$."
+  },
+  {
+    "id": "ddf-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which physical quantity has a unit without having any dimensions?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Strain"
+      },
+      {
+        "id": "B",
+        "text": "Plane angle"
+      },
+      {
+        "id": "C",
+        "text": "Density"
+      },
+      {
+        "id": "D",
+        "text": "Surface tension"
+      }
+    ],
+    "answer": "B",
+    "solution": "Plane angle is defined as $\\theta = \\frac{s}{r}$, so its dimensions are $\\frac{[L]}{[L]} = [M^0 L^0 T^0]$ (dimensionless), yet it has the unit radian. Strain has neither unit nor dimensions."
+  },
+  {
+    "id": "ddf-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Using Stokes' formula $F_v = 6\\pi \\eta r v$, what is the dimensional formula of the coefficient of viscosity $\\eta$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[M L^{-1} T^{-2}]$"
+      },
+      {
+        "id": "B",
+        "text": "$[M L^0 T^{-2}]$"
+      },
+      {
+        "id": "C",
+        "text": "$[M L^{-1} T^{-1}]$"
+      },
+      {
+        "id": "D",
+        "text": "$[M L^2 T^{-1}]$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Rearranging $F_v = 6\\pi \\eta r v$ gives $\\eta = \\frac{F_v}{6\\pi r v}$. Ignoring the dimensionless constant $6\\pi$, we obtain $[\\eta] = \\frac{[M L T^{-2}]}{[L][L T^{-1}]} = [M L^{-1} T^{-1}]$."
+  },
+  {
+    "id": "ddf-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which pair of physical quantities shares the exact same dimensional formula $[M^1 L^2 T^{-2}]$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Power and Torque"
+      },
+      {
+        "id": "B",
+        "text": "Angular momentum and Torque"
+      },
+      {
+        "id": "C",
+        "text": "Torque and Work"
+      },
+      {
+        "id": "D",
+        "text": "Pressure and Surface tension"
+      }
+    ],
+    "answer": "C",
+    "solution": "Both Torque ($\\tau = \\text{Force} \\times \\text{Distance}$) and Work ($W = \\text{Force} \\times \\text{Displacement}$) have the dimensional formula $[M^1 L^2 T^{-2}]$. Power is $[M^1 L^2 T^{-3}]$ and angular momentum is $[M^1 L^2 T^{-1}]$."
+  },
+  {
+    "id": "ddf-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "From the relation $g = \\frac{GM}{r^2}$, what are the dimensional formula and SI base unit of the universal gravitational constant $G$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[M^{-1} L^3 T^{-2}]$ and $\\text{kg}^{-1}\\text{ m}^3\\text{ s}^{-2}$"
+      },
+      {
+        "id": "B",
+        "text": "$[M^1 L^3 T^{-2}]$ and $\\text{kg m}^3\\text{ s}^{-2}$"
+      },
+      {
+        "id": "C",
+        "text": "$[M^{-1} L^2 T^{-2}]$ and $\\text{kg}^{-1}\\text{ m}^2\\text{ s}^{-2}$"
+      },
+      {
+        "id": "D",
+        "text": "$[M^{-1} L^3 T^{-1}]$ and $\\text{kg}^{-1}\\text{ m}^3\\text{ s}^{-1}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Rearranging gives $G = \\frac{g r^2}{M}$. Substituting units gives $\\frac{(\\text{m s}^{-2})(\\text{m}^2)}{\\text{kg}} = \\text{kg}^{-1}\\text{ m}^3\\text{ s}^{-2}$, which corresponds to $[M^{-1} L^3 T^{-2}]$."
+  },
+  {
+    "id": "ddf-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If velocity ($V$), time ($T$), and force ($F$) are chosen as fundamental quantities, what is the dimensional formula of mass?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[F T V]$"
+      },
+      {
+        "id": "B",
+        "text": "$[F T V^{-1}]$"
+      },
+      {
+        "id": "C",
+        "text": "$[F T^{-1} V^{-1}]$"
+      },
+      {
+        "id": "D",
+        "text": "$[F^{-1} T V]$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Dimensionally, $\\text{Force} = \\text{Mass} \\times \\text{Acceleration} = \\text{Mass} \\times \\frac{\\text{Velocity}}{\\text{Time}}$. Solving for mass gives $\\text{Mass} = \\frac{\\text{Force} \\times \\text{Time}}{\\text{Velocity}}$, so $[\\text{Mass}] = [F T V^{-1}]$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "dyn-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A block of mass $m$ moves with speed $v$ inside a smooth vertical circular groove of radius $r$ on a smooth horizontal floor. What is the normal reaction exerted by the vertical wall on the block?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$mg$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{mv^2}{r}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{(mg)^2 + \\left(\\frac{mv^2}{r}\\right)^2}$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The floor balances the weight ($N_F = mg$), while the smooth vertical wall provides the inward horizontal normal reaction $N_W$ that acts as the centripetal force, so $N_W = \\frac{mv^2}{r}$."
+  },
+  {
+    "id": "dyn-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A conical pendulum of string length $L$ revolves in a horizontal circle such that the string makes an angle $\\theta$ with the vertical. What is the time period of revolution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2\\pi \\sqrt{\\frac{L}{g}}$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\pi \\sqrt{\\frac{L \\sin\\theta}{g}}$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\pi \\sqrt{\\frac{L \\cos\\theta}{g}}$"
+      },
+      {
+        "id": "D",
+        "text": "$2\\pi \\sqrt{\\frac{L}{g \\cos\\theta}}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For a conical pendulum, $T\\sin\\theta = m\\omega^2 (L\\sin\\theta)$ gives $\\omega = \\sqrt{\\frac{g}{L\\cos\\theta}}$ after using $T\\cos\\theta = mg$. Thus, the time period is $T_{\\text{period}} = \\frac{2\\pi}{\\omega} = 2\\pi\\sqrt{\\frac{L\\cos\\theta}{g}}$."
+  },
+  {
+    "id": "dyn-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A block of mass $m$ is tied to a spring of stiffness $k$ and natural length $\\ell$, with the other end fixed at the center $O$. If it rotates in a horizontal circle on a smooth surface at constant angular speed $\\omega$ (with $k > m\\omega^2$), what is the tension in the spring?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$m\\omega^2 \\ell$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{m\\omega^2 \\ell}{k - m\\omega^2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{km\\omega^2 \\ell}{k - m\\omega^2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{km\\omega^2 \\ell}{k + m\\omega^2}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "If the spring extends by $x$, the radius of the circle is $\\ell + x$. Equating the spring force to the centripetal force gives $kx = m\\omega^2(\\ell + x)$, so $x = \\frac{m\\omega^2 \\ell}{k - m\\omega^2}$. Therefore, the tension is $T = kx = \\frac{km\\omega^2 \\ell}{k - m\\omega^2}$."
+  },
+  {
+    "id": "dyn-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A small ball rotates without slipping inside a smooth hemispherical bowl of radius $R$ spinning about its vertical axis of symmetry at angular speed $\\omega$. If the radius to the ball makes an angle $\\alpha$ with the vertical, what is $\\omega$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sqrt{\\frac{g}{R\\sin\\alpha}}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sqrt{\\frac{g}{R\\cos\\alpha}}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{\\frac{g\\cos\\alpha}{R}}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sqrt{\\frac{g\\tan\\alpha}{R}}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The ball moves in a horizontal circle of radius $r = R\\sin\\alpha$. Radial equation: $N\\sin\\alpha = m(R\\sin\\alpha)\\omega^2 \\implies N = mR\\omega^2$. Vertical equilibrium: $N\\cos\\alpha = mg$. Substituting $N$ gives $mR\\omega^2\\cos\\alpha = mg$, hence $\\omega = \\sqrt{\\frac{g}{R\\cos\\alpha}}$."
+  },
+  {
+    "id": "dyn-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A block of mass $m$ is tied to a string and moves in a horizontal circle of radius $R$ on a rough table with coefficient of friction $\\mu$ at speed $v = \\sqrt{2\\mu g R}$. What is the tension in the string?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\mu m g$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\mu m g$"
+      },
+      {
+        "id": "D",
+        "text": "$3\\mu m g$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The required centripetal force is $\\frac{mv^2}{R} = \\frac{m(2\\mu g R)}{R} = 2\\mu mg$. Since this exceeds the limiting friction $f_{\\max} = \\mu mg$, both friction and tension act inward: $T + \\mu mg = 2\\mu mg$, which gives $T = \\mu mg$."
+  },
+  {
+    "id": "dyn-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A particle of mass $m$ starts from rest at $t = 0$ and moves in a horizontal circle of radius $R$ with a tangential acceleration of constant magnitude $a$. What is the magnitude of the net force $F_{\\text{net}}$ on the particle as a function of time $t$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$ma$"
+      },
+      {
+        "id": "B",
+        "text": "$ma\\sqrt{1 + \\frac{a^2 t^2}{R^2}}$"
+      },
+      {
+        "id": "C",
+        "text": "$ma\\sqrt{1 + \\frac{a^2 t^4}{R^2}}$"
+      },
+      {
+        "id": "D",
+        "text": "$m\\left(a + \\frac{a^2 t^2}{R}\\right)$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since the particle starts from rest with constant tangential acceleration $a$, its speed at time $t$ is $v = at$. The centripetal acceleration is $a_c = \\frac{v^2}{R} = \\frac{a^2 t^2}{R}$. Combining the perpendicular components gives $F_{\\text{net}} = m\\sqrt{a_t^2 + a_c^2} = ma\\sqrt{1 + \\frac{a^2 t^4}{R^2}}$."
+  }
+]

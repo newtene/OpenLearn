@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cmf-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is a homopolymer?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nylon-6,6"
+      },
+      {
+        "id": "B",
+        "text": "Buna-S"
+      },
+      {
+        "id": "C",
+        "text": "Nylon-6"
+      },
+      {
+        "id": "D",
+        "text": "Terylene"
+      }
+    ],
+    "answer": "C",
+    "solution": "Nylon-6 is a homopolymer formed from a single monomer, caprolactam. Nylon-6,6 (hexamethylenediamine + adipic acid), Buna-S (styrene + butadiene), and Terylene (terephthalic acid + ethylene glycol) are all copolymers."
+  },
+  {
+    "id": "cmf-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following polymers is biodegradable?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Polyvinyl chloride (PVC)"
+      },
+      {
+        "id": "B",
+        "text": "PHBV"
+      },
+      {
+        "id": "C",
+        "text": "Polystyrene"
+      },
+      {
+        "id": "D",
+        "text": "Polypropylene"
+      }
+    ],
+    "answer": "B",
+    "solution": "PHBV (Poly $\\beta$-hydroxybutyrate-co-$\\beta$-hydroxyvalerate) is an aliphatic polyester that is biodegradable via enzyme-catalysed reactions by microorganisms. PVC, polystyrene, and polypropylene are non-biodegradable plastics."
+  },
+  {
+    "id": "cmf-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which set correctly matches the polymer with its monomer(s)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inulin   Glucose"
+      },
+      {
+        "id": "B",
+        "text": "Orlon (Acrilan)   Methyl methacrylate"
+      },
+      {
+        "id": "C",
+        "text": "Butyl rubber   Isobutylene and Isoprene"
+      },
+      {
+        "id": "D",
+        "text": "Saran   Styrene and Acrylonitrile"
+      }
+    ],
+    "answer": "C",
+    "solution": "Butyl rubber is a copolymer of isobutylene and isoprene. Inulin is a homopolymer of fructose, Orlon (Acrilan) is made from acrylonitrile, and Saran is a copolymer of vinyl chloride and vinylidene chloride (SAN is styrene + acrylonitrile)."
+  },
+  {
+    "id": "cmf-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the correct order of increasing intermolecular forces among the following polymers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Neoprene < Polythene < Terylene"
+      },
+      {
+        "id": "B",
+        "text": "Polythene < Neoprene < Terylene"
+      },
+      {
+        "id": "C",
+        "text": "Terylene < Polythene < Neoprene"
+      },
+      {
+        "id": "D",
+        "text": "Neoprene < Terylene < Polythene"
+      }
+    ],
+    "answer": "A",
+    "solution": "Neoprene is an elastomer (weakest intermolecular forces), Polythene is a thermoplastic (intermediate intermolecular forces), and Terylene is a fibre (strongest intermolecular forces due to dipole-dipole interactions between polar carbonyl groups). Thus, Neoprene < Polythene < Terylene."
+  },
+  {
+    "id": "cmf-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement about intermolecular forces in fibres is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Terylene chains are held together primarily by hydrogen bonding."
+      },
+      {
+        "id": "B",
+        "text": "Nylon-6,6 chains are held together by dipole-dipole interactions between cyano groups."
+      },
+      {
+        "id": "C",
+        "text": "Orlon (polyacrylonitrile) chains exhibit dipole-dipole interactions between carbonyl and cyano ($-\\text{C}\\equiv\\text{N}$) groups."
+      },
+      {
+        "id": "D",
+        "text": "All fibres have weaker intermolecular forces than thermoplastics."
+      }
+    ],
+    "answer": "C",
+    "solution": "Fibres have the strongest intermolecular forces. In polyamides (Nylon-6,6), the forces are due to H-bonding; in polyesters (Terylene, Dacron) and polyacrylonitrile (Orlon, Acrilan), they are due to dipole-dipole interactions between polar carbonyl ($\\text{C=O}$) groups and between carbonyl and cyano ($-\\text{C}\\equiv\\text{N}$) groups, respectively."
+  },
+  {
+    "id": "cmf-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Nylon-2-nylon-6 is a biodegradable polyamide copolymer synthesized from which pair of monomers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "3-Hydroxybutanoic acid and 3-hydroxypentanoic acid"
+      },
+      {
+        "id": "B",
+        "text": "Glycine ($\\text{H}_2\\text{N CH}_2\\text{ COOH}$) and 6-aminohexanoic acid ($\\text{H}_2\\text{N (CH}_2)_5\\text{ COOH}$)"
+      },
+      {
+        "id": "C",
+        "text": "Hexamethylenediamine and adipic acid"
+      },
+      {
+        "id": "D",
+        "text": "Caprolactam and ethylene glycol"
+      }
+    ],
+    "answer": "B",
+    "solution": "Nylon-2-nylon-6 is an alternating polyamide copolymer of glycine ($\\text{H}_2\\text{N CH}_2\\text{ COOH}$) and 6-aminohexanoic acid ($\\text{H}_2\\text{N (CH}_2)_5\\text{ COOH}$). Option A gives PHBV, and Option C gives Nylon-6,6."
+  }
+]

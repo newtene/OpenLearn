@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cpo-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A fair coin is tossed successively three times. What is the probability of getting either exactly one head or exactly two heads?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{4}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3}{4}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{7}{8}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The sample space has $n(S) = 2^3 = 8$ equally likely outcomes. Only $HHH$ (3 heads) and $TTT$ (0 heads) do not have 1 or 2 heads, leaving $8 - 2 = 6$ favourable outcomes. Thus $P(E) = \\frac{6}{8} = \\frac{3}{4}$."
+  },
+  {
+    "id": "cpo-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If the probability of an event $A$ is $P(A) = \\frac{5}{13}$, what are the odds in favour of $A$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5 : 13$"
+      },
+      {
+        "id": "B",
+        "text": "$5 : 8$"
+      },
+      {
+        "id": "C",
+        "text": "$8 : 5$"
+      },
+      {
+        "id": "D",
+        "text": "$8 : 13$"
+      }
+    ],
+    "answer": "B",
+    "solution": "When $P(A) = \\frac{a}{b} = \\frac{5}{13}$, the odds in favour of $A$ are $a : (b - a) = 5 : (13 - 5) = 5 : 8$."
+  },
+  {
+    "id": "cpo-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Words are formed using all the letters of the word PEACE. What is the probability that the two E's come together?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{5}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2}{5}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3}{5}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Total distinct arrangements of PEACE are $\\frac{5!}{2!} = 60$. Treating the two E's as one unit gives $4! = 24$ favourable arrangements. Thus $P = \\frac{24}{60} = \\frac{2}{5}$."
+  },
+  {
+    "id": "cpo-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A pair of fair dice is rolled once. What is the probability that at least one of the dice shows the face $1$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{11}{36}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{25}{36}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{6}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using the complement rule, the number of outcomes where neither die shows $1$ is $5 \\times 5 = 25$ out of $36$. Therefore, $P(\\text{at least one } 1) = 1 - \\frac{25}{36} = \\frac{11}{36}$."
+  },
+  {
+    "id": "cpo-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "From a group of $10$ persons consisting of $5$ lawyers, $3$ doctors, and $2$ engineers, four persons are selected at random. What is the probability that the selection contains at least one person from each category?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2}{3}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{5}{12}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Total selections $n(S) = {}^{10}C_4 = 210$. Favourable cases are $(2L, 1D, 1E)$, $(1L, 2D, 1E)$, and $(1L, 1D, 2E)$: $({}^5C_2 \\times {}^3C_1 \\times {}^2C_1) + ({}^5C_1 \\times {}^3C_2 \\times {}^2C_1) + ({}^5C_1 \\times {}^3C_1 \\times {}^2C_2) = 60 + 30 + 15 = 105$. Thus $P = \\frac{105}{210} = \\frac{1}{2}$."
+  },
+  {
+    "id": "cpo-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two natural numbers are randomly selected from the first $20$ natural numbers. What is the probability that the selected pair is a twin prime?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{95}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2}{95}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{3}{95}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{4}{95}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Total ways to select 2 numbers from 20 is ${}^{20}C_2 = 190$. The twin prime pairs in $\\{1, 2, \\dots, 20\\}$ are $(3, 5), (5, 7), (11, 13),$ and $(17, 19)$, giving $4$ favourable pairs. Hence $P = \\frac{4}{190} = \\frac{2}{95}$."
+  }
+]

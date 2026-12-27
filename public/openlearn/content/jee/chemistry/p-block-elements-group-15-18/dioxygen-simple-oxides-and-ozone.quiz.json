@@ -1,0 +1,158 @@
+[
+  {
+    "id": "diox-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is a neutral oxide?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{SO}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Al}_2\\text{O}_3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{NO}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Mn}_2\\text{O}_7$"
+      }
+    ],
+    "answer": "C",
+    "solution": "$\\text{CO}$, $\\text{NO}$, and $\\text{N}_2\\text{O}$ are neutral oxides (neither acidic nor basic). $\\text{SO}_2$ and $\\text{Mn}_2\\text{O}_7$ are acidic oxides, while $\\text{Al}_2\\text{O}_3$ is amphoteric."
+  },
+  {
+    "id": "diox-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the approximate $\\text{O}-\\text{O}-\\text{O}$ bond angle and the $\\text{O}-\\text{O}$ bond length in the ozone ($\\text{O}_3$) molecule?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$117^\\circ$ and $128\\text{ pm}$"
+      },
+      {
+        "id": "B",
+        "text": "$109.5^\\circ$ and $148\\text{ pm}$"
+      },
+      {
+        "id": "C",
+        "text": "$120^\\circ$ and $121\\text{ pm}$"
+      },
+      {
+        "id": "D",
+        "text": "$180^\\circ$ and $128\\text{ pm}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Ozone is an angular resonance hybrid with two identical $\\text{O}-\\text{O}$ bond lengths of $128\\text{ pm}$ and a bond angle of about $117^\\circ$."
+  },
+  {
+    "id": "diox-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why is ozone thermodynamically unstable with respect to dioxygen?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its decomposition has $\\Delta H > 0$ and $\\Delta S < 0$."
+      },
+      {
+        "id": "B",
+        "text": "Its decomposition has $\\Delta H < 0$ and $\\Delta S > 0$, giving a large negative $\\Delta G$."
+      },
+      {
+        "id": "C",
+        "text": "Its decomposition has $\\Delta H < 0$ and $\\Delta S < 0$, making $\\Delta G$ positive at all temperatures."
+      },
+      {
+        "id": "D",
+        "text": "Its formation from $\\text{O}_2$ is strongly exothermic."
+      }
+    ],
+    "answer": "B",
+    "solution": "Decomposition of $\\text{O}_3$ into $\\text{O}_2$ liberates heat ($\\Delta H < 0$) and increases the number of gas moles ($\\Delta S > 0$). Both effects reinforce each other in $\\Delta G = \\Delta H - T\\Delta S$, resulting in a large negative $\\Delta G$."
+  },
+  {
+    "id": "diox-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When dry iodine ($\\text{I}_2$) reacts with ozone ($\\text{O}_3$), what is the yellow product formed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{HIO}_3$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{I}_2\\text{O}_5$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{I}_4\\text{O}_9$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{IO}_2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Moist $\\text{I}_2$ is oxidised by $\\text{O}_3$ to $\\text{HIO}_3$, whereas dry $\\text{I}_2$ forms yellow $\\text{I}_4\\text{O}_9$ according to $2\\text{I}_2 + 9\\text{O}_3 \\rightarrow \\text{I}_4\\text{O}_9 + 9\\text{O}_2$."
+  },
+  {
+    "id": "diox-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In which of the following reactions does ozone consume all three of its oxygen atoms without liberating $\\text{O}_2$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oxidation of $\\text{PbS}$ to $\\text{PbSO}_4$"
+      },
+      {
+        "id": "B",
+        "text": "Oxidation of $\\text{NaNO}_2$ to $\\text{NaNO}_3$"
+      },
+      {
+        "id": "C",
+        "text": "Oxidation of $\\text{SO}_2$ to $\\text{SO}_3$"
+      },
+      {
+        "id": "D",
+        "text": "Oxidation of $\\text{K}_2\\text{MnO}_4$ to $\\text{KMnO}_4$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In $3\\text{SO}_2 + \\text{O}_3 \\rightarrow 3\\text{SO}_3$ (and $3\\text{SnCl}_2 + 6\\text{HCl} + \\text{O}_3 \\rightarrow 3\\text{SnCl}_4 + 3\\text{H}_2\\text{O}$), all three oxygen atoms of $\\text{O}_3$ are consumed without releasing $\\text{O}_2$."
+  },
+  {
+    "id": "diox-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the quantitative estimation of ozone, $\\text{O}_3$ is passed into excess $\\text{KI}$ solution buffered with borate buffer at $\\text{pH } 9.2$, and the liberated $\\text{I}_2$ is titrated with $\\text{Na}_2\\text{S}_2\\text{O}_3$. How many moles of $\\text{S}_2\\text{O}_3^{2-}$ are required per mole of $\\text{O}_3$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1\\text{ mol}$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\text{ mol}$"
+      },
+      {
+        "id": "C",
+        "text": "$4\\text{ mol}$"
+      },
+      {
+        "id": "D",
+        "text": "$6\\text{ mol}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "From $2\\text{KI} + \\text{O}_3 + \\text{H}_2\\text{O} \\rightarrow \\text{I}_2 + 2\\text{KOH} + \\text{O}_2$, $1\\text{ mol}$ of $\\text{O}_3$ liberates $1\\text{ mol}$ of $\\text{I}_2$. From $\\text{I}_2 + 2\\text{S}_2\\text{O}_3^{2-} \\rightarrow \\text{S}_4\\text{O}_6^{2-} + 2\\text{I}^-$, $1\\text{ mol}$ of $\\text{I}_2$ reacts with $2\\text{ mol}$ of $\\text{S}_2\\text{O}_3^{2-}$."
+  }
+]

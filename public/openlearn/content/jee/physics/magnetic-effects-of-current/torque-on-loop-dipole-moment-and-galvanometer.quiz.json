@@ -1,0 +1,158 @@
+[
+  {
+    "id": "tdg-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A rectangular current-carrying coil is placed in a uniform magnetic field $\\vec{B}$ such that the plane of the coil is perpendicular to $\\vec{B}$. What is the torque on the coil?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Zero (minimum)"
+      },
+      {
+        "id": "B",
+        "text": "$B I N A$ (maximum)"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{2} B I N A$"
+      },
+      {
+        "id": "D",
+        "text": "$2 B I N A$"
+      }
+    ],
+    "answer": "A",
+    "solution": "When the plane of the coil is perpendicular to $\\vec{B}$, the normal to the coil (and dipole moment $\\vec{M}$) is parallel or antiparallel to $\\vec{B}$ ($\\theta = 0^\\circ$ or $180^\\circ$). Since $\\tau = B I N A \\sin\\theta$ and $\\sin 0^\\circ = \\sin 180^\\circ = 0$, the torque is zero."
+  },
+  {
+    "id": "tdg-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a moving coil galvanometer, what is the primary purpose of using cylindrical pole pieces and a soft-iron cylindrical core?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To increase the resistance of the coil"
+      },
+      {
+        "id": "B",
+        "text": "To produce a radial magnetic field so that $\\theta = 90^\\circ$ at all deflections"
+      },
+      {
+        "id": "C",
+        "text": "To eliminate the restoring torque of the suspension fibre"
+      },
+      {
+        "id": "D",
+        "text": "To make the net magnetic force on the coil non-zero"
+      }
+    ],
+    "answer": "B",
+    "solution": "Cylindrical pole pieces together with a soft-iron core create a radial magnetic field. In a radial field, the plane of the coil always remains parallel to the magnetic field ($\\theta = 90^\\circ$), keeping the deflecting torque $\\tau_{\\text{def}} = N B i A$ at its maximum value and proportional to current $i$."
+  },
+  {
+    "id": "tdg-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A circular coil of radius $R$ carrying current $I$ is free to rotate about a fixed diameter. Initially its plane lies along a uniform magnetic field $B$. What is its kinetic energy when it rotates through $90^\\circ$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2} \\pi R^2 B I$"
+      },
+      {
+        "id": "B",
+        "text": "$\\pi R^2 B I$"
+      },
+      {
+        "id": "C",
+        "text": "$2 \\pi R^2 B I$"
+      },
+      {
+        "id": "D",
+        "text": "Zero"
+      }
+    ],
+    "answer": "B",
+    "solution": "The magnetic dipole moment is $M = I (\\pi R^2)$. By conservation of energy, the gain in kinetic energy equals the loss in magnetic potential energy between $90^\\circ$ and $0^\\circ$: $KE = (-M B \\cos 90^\\circ) - (-M B \\cos 0^\\circ) = M B = \\pi R^2 B I$."
+  },
+  {
+    "id": "tdg-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which statement correctly describes the equilibrium state of a magnetic dipole $\\vec{M}$ in a uniform magnetic field $\\vec{B}$ at $\\theta = 180^\\circ$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stable equilibrium with $U = -MB$ and $\\tau = 0$"
+      },
+      {
+        "id": "B",
+        "text": "No equilibrium with $U = 0$ and $\\tau = MB$"
+      },
+      {
+        "id": "C",
+        "text": "Unstable equilibrium with $U = +MB$ and $\\tau = 0$"
+      },
+      {
+        "id": "D",
+        "text": "Unstable equilibrium with $U = -MB$ and $\\tau = MB$"
+      }
+    ],
+    "answer": "C",
+    "solution": "At $\\theta = 180^\\circ$, $\\vec{M}$ is antiparallel to $\\vec{B}$. Thus $\\tau = M B \\sin 180^\\circ = 0$ and $U = -M B \\cos 180^\\circ = +M B$ (maximum potential energy), which corresponds to unstable equilibrium."
+  },
+  {
+    "id": "tdg-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A conducting ring of mass $m = 2\\text{ kg}$ and radius $R = 0.5\\text{ m}$ lies on a smooth horizontal plane with its plane vertical, carrying current $I = \\frac{1}{\\pi}\\text{ A}$. A uniform horizontal magnetic field $B = 12\\text{ T}$ is switched on along the plane of the ring. What is the initial angular acceleration $\\alpha$ of the ring?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3\\text{ rad/s}^2$"
+      },
+      {
+        "id": "B",
+        "text": "$6\\text{ rad/s}^2$"
+      },
+      {
+        "id": "C",
+        "text": "$12\\text{ rad/s}^2$"
+      },
+      {
+        "id": "D",
+        "text": "$24\\text{ rad/s}^2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Initially $\\vec{M}$ is perpendicular to $\\vec{B}$, so $\\tau = (I \\pi R^2) B$. Equating this to $I_{y\\text{-axis}} \\alpha = \\frac{1}{2} m R^2 \\alpha$ gives $(I \\pi R^2) B = \\frac{1}{2} m R^2 \\alpha$. Canceling $R^2$ and substituting $I = \\frac{1}{\\pi}\\text{ A}$, $B = 12\\text{ T}$, and $m = 2\\text{ kg}$ yields $\\alpha = 12\\text{ rad/s}^2$."
+  },
+  {
+    "id": "tdg-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A ring of mass $m = \\frac{2}{3}\\text{ kg}$, radius $R = 1\\text{ m}$, $N = 10$ turns, and current $I = \\frac{2}{\\pi}\\text{ A}$ is free to rotate about a tangential vertical axis. A uniform field $B = 1\\text{ T}$ is initially perpendicular to its plane ($\\theta = 0^\\circ$). What minimum angular velocity $\\omega$ is needed for the ring to rotate $270^\\circ$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sqrt{20}\\text{ rad/s}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sqrt{40}\\text{ rad/s}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{80}\\text{ rad/s}$"
+      },
+      {
+        "id": "D",
+        "text": "$10\\text{ rad/s}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "To reach $270^\\circ$, the ring must cross the potential energy barrier at $\\theta = 180^\\circ$. Here $I_{\\text{tangent}} = \\frac{3}{2} m R^2 = \\frac{3}{2}\\left(\\frac{2}{3}\\right)(1)^2 = 1\\text{ kg}\\cdot\\text{m}^2$ and $M = N I \\pi R^2 = 10 \\left(\\frac{2}{\\pi}\\right)\\pi(1)^2 = 20\\text{ A}\\cdot\\text{m}^2$. Energy conservation from $0^\\circ$ to $180^\\circ$ gives $\\frac{1}{2}(1)\\omega^2 - 20 = 0 + 20 \\implies \\omega^2 = 80 \\implies \\omega = \\sqrt{80}\\text{ rad/s}$."
+  }
+]

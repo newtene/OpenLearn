@@ -1,0 +1,158 @@
+[
+  {
+    "id": "lgpr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is equal to $\\log_a(m^x)$ for $m > 0$, $a > 0$, $a \\neq 1$, and any real number $x$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x \\log_a m$"
+      },
+      {
+        "id": "B",
+        "text": "$(\\log_a m)^x$"
+      },
+      {
+        "id": "C",
+        "text": "$\\log_a m + \\log_a x$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\log_a m}{x}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "By the Power Rule of logarithms, for $m > 0$, $a > 0$, $a \\neq 1$, and $x \\in \\mathbb{R}$, $\\log_a(m^x) = x \\log_a m$."
+  },
+  {
+    "id": "lgpr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the value of $2\\log\\left(\\frac{2}{5}\\right) + 3\\log\\left(\\frac{25}{8}\\right) - \\log\\left(\\frac{625}{128}\\right)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$0$"
+      },
+      {
+        "id": "C",
+        "text": "$\\log 2$"
+      },
+      {
+        "id": "D",
+        "text": "$-1$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using the Power Rule and Product/Quotient Rules, the expression becomes $\\log\\left(\\frac{2^2}{5^2} \\times \\frac{5^6}{2^9} \\times \\frac{2^7}{5^4}\\right) = \\log\\left(\\frac{2^9}{2^9} \\times \\frac{5^6}{5^6}\\right) = \\log 1 = 0$."
+  },
+  {
+    "id": "lgpr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $\\log_e x - \\log_e y = a$, $\\log_e y - \\log_e z = b$, and $\\log_e z - \\log_e x = c$, what is the value of $\\left(\\frac{x}{y}\\right)^{b-c} \\times \\left(\\frac{y}{z}\\right)^{c-a} \\times \\left(\\frac{z}{x}\\right)^{a-b}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$e$"
+      },
+      {
+        "id": "C",
+        "text": "$1$"
+      },
+      {
+        "id": "D",
+        "text": "$e^{a+b+c}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "By the Quotient Rule, $\\frac{x}{y} = e^a$, $\\frac{y}{z} = e^b$, and $\\frac{z}{x} = e^c$. Substituting gives $e^{a(b-c) + b(c-a) + c(a-b)} = e^0 = 1$."
+  },
+  {
+    "id": "lgpr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $a^2 + b^2 = 23ab$ where $a, b > 0$, then $\\log\\left(\\frac{a+b}{5}\\right)$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\log a + \\log b$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{2}(\\log a + \\log b)$"
+      },
+      {
+        "id": "C",
+        "text": "$2(\\log a + \\log b)$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{2}(\\log a - \\log b)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Adding $2ab$ to both sides gives $(a+b)^2 = 25ab$. Since $a, b > 0$, $a + b = 5\\sqrt{ab}$, so $\\log\\left(\\frac{a+b}{5}\\right) = \\log((ab)^{1/2}) = \\frac{1}{2}(\\log a + \\log b)$."
+  },
+  {
+    "id": "lgpr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $\\log_a x = p$ and $\\log_b(x^2) = q$ (where $a, b, x \\in \\mathbb{R}^+ - \\{1\\}$), then $\\log_x \\sqrt{ab}$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{p} + \\frac{1}{q}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{p} + \\frac{1}{2q}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{2p} + \\frac{1}{2q}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{2p} + \\frac{1}{q}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "From $\\log_a x = p$, $a = x^{1/p}$. From $\\log_b(x^2) = q$, $b = x^{2/q}$. Thus $\\sqrt{ab} = (x^{1/p} x^{2/q})^{1/2} = x^{\\frac{1}{2p} + \\frac{1}{q}}$, so $\\log_x \\sqrt{ab} = \\frac{1}{2p} + \\frac{1}{q}$."
+  },
+  {
+    "id": "lgpr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For which values of real $x$ is the identity $\\log_2(x^2) = 2\\log_2 x$ valid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "All $x \\in \\mathbb{R}$"
+      },
+      {
+        "id": "B",
+        "text": "All $x \\neq 0$"
+      },
+      {
+        "id": "C",
+        "text": "Only $x > 0$"
+      },
+      {
+        "id": "D",
+        "text": "Only $x \\geq 1$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The Power Rule $\\log_a(m^k) = k\\log_a m$ requires the argument $m > 0$. While $\\log_2(x^2)$ is defined for all $x \\neq 0$, the right-hand side $2\\log_2 x$ is defined only when $x > 0$."
+  }
+]

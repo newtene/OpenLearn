@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cir-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In how many ways can 6 distinct objects be arranged around a circle if clockwise and anticlockwise arrangements are considered different?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$720$"
+      },
+      {
+        "id": "B",
+        "text": "$120$"
+      },
+      {
+        "id": "C",
+        "text": "$60$"
+      },
+      {
+        "id": "D",
+        "text": "$360$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By Theorem 1, the number of circular permutations of $n$ distinct objects when clockwise and anticlockwise orders are distinct is $(n - 1)!$. For $n = 6$, this is $(6 - 1)! = 5! = 120$."
+  },
+  {
+    "id": "cir-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In how many ways can 8 children sit on a merry-go-round relative to one another?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$8!$"
+      },
+      {
+        "id": "B",
+        "text": "$7!$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{7!}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{8!}{2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "On a merry-go-round, clockwise and anticlockwise arrangements are distinct because flipping is not possible. Thus, the number of ways is $(8 - 1)! = 7!$."
+  },
+  {
+    "id": "cir-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How many distinct garlands can be formed using 4 flowers selected from 6 different flowers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$90$"
+      },
+      {
+        "id": "B",
+        "text": "$45$"
+      },
+      {
+        "id": "C",
+        "text": "$180$"
+      },
+      {
+        "id": "D",
+        "text": "$360$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For a garland, clockwise and anticlockwise arrangements are identical. With $n = 6$ and $r = 4 \\ge 3$, the number of garlands is $$\\frac{{}^6C_4 \\times (4 - 1)!}{2} = \\frac{15 \\times 6}{2} = 45.$$"
+  },
+  {
+    "id": "cir-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In how many ways can 7 people be seated around a round table so that all shall not have the same neighbours in any two arrangements?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$720$"
+      },
+      {
+        "id": "B",
+        "text": "$360$"
+      },
+      {
+        "id": "C",
+        "text": "$5040$"
+      },
+      {
+        "id": "D",
+        "text": "$2520$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For the same-neighbour condition, clockwise and anticlockwise arrangements are considered the same because reversing the order preserves every person's two neighbours. For $n = 7$, the number of ways is $$\\frac{(7 - 1)!}{2} = \\frac{6!}{2} = \\frac{720}{2} = 360.$$"
+  },
+  {
+    "id": "cir-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $X$ be the number of circular permutations of $r$ objects chosen from $n$ distinct objects when clockwise $\\neq$ anticlockwise ($r \\ge 3$), and $Y$ be the number of necklaces formed from $r$ objects chosen from the same $n$ distinct objects. What is $\\frac{X}{Y}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1$"
+      },
+      {
+        "id": "B",
+        "text": "$2$"
+      },
+      {
+        "id": "C",
+        "text": "$r$"
+      },
+      {
+        "id": "D",
+        "text": "$2r$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By Theorem 1, $X = {}^nC_r \\times (r - 1)!$. By Theorem 2 (since $r \\ge 3$ and clockwise $=$ anticlockwise for a necklace), $Y = \\frac{{}^nC_r \\times (r - 1)!}{2}$. Therefore, $\\frac{X}{Y} = 2$."
+  },
+  {
+    "id": "cir-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If the number of ways to seat $n$ people ($n \\ge 3$) around a round table so that no two arrangements have the same neighbours is $60$, what is the number of ways to seat those same $n$ people on a merry-go-round?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$60$"
+      },
+      {
+        "id": "B",
+        "text": "$120$"
+      },
+      {
+        "id": "C",
+        "text": "$360$"
+      },
+      {
+        "id": "D",
+        "text": "$720$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Under the same-neighbour condition, $\\frac{(n - 1)!}{2} = 60 \\implies (n - 1)! = 120$. On a merry-go-round, clockwise and anticlockwise arrangements are distinct, so the number of ways is $(n - 1)! = 120$ (which corresponds to $n = 6$)."
+  }
+]

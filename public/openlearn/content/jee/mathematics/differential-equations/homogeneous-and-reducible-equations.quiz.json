@@ -1,0 +1,158 @@
+[
+  {
+    "id": "hom-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the degree of homogeneity of the function $f(x, y) = \\frac{x^{3/2} + y^{3/2}}{x + y}$ (for $x, y > 0$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{3}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$1$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Replacing $x$ with $\\lambda x$ and $y$ with $\\lambda y$ ($\\lambda > 0$) gives $f(\\lambda x, \\lambda y) = \\frac{\\lambda^{3/2}(x^{3/2} + y^{3/2})}{\\lambda(x + y)} = \\lambda^{1/2} f(x, y)$. Hence the degree of homogeneity is $\\frac{1}{2}$."
+  },
+  {
+    "id": "hom-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following functions is NOT homogeneous?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$f(x, y) = x^2 - xy$"
+      },
+      {
+        "id": "B",
+        "text": "$f(x, y) = \\sin\\left(\\frac{x}{y}\\right)$"
+      },
+      {
+        "id": "C",
+        "text": "$f(x, y) = \\frac{xy}{x + y^2}$"
+      },
+      {
+        "id": "D",
+        "text": "$f(x, y) = \\frac{x^2 + y^2}{x + y}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "For $f(x, y) = \\frac{xy}{x + y^2}$, we get $f(\\lambda x, \\lambda y) = \\frac{\\lambda^2 xy}{\\lambda x + \\lambda^2 y^2} = \\frac{\\lambda xy}{x + \\lambda y^2} \\neq \\lambda^n f(x, y)$, so it is not homogeneous."
+  },
+  {
+    "id": "hom-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the general solution of the differential equation $\\left(1 + 2e^{x/y}\\right)dx + 2e^{x/y}\\left(1 - \\frac{x}{y}\\right)dy = 0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x + 2ye^{x/y} = c$"
+      },
+      {
+        "id": "B",
+        "text": "$y + 2xe^{x/y} = c$"
+      },
+      {
+        "id": "C",
+        "text": "$x - 2ye^{x/y} = c$"
+      },
+      {
+        "id": "D",
+        "text": "$x + 2ye^{y/x} = c$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Put $x = vy$ so $dx = v\\,dy + y\\,dv$. The equation becomes $(v + 2e^v)\\,dy + y(1 + 2e^v)\\,dv = 0$, which separates to $\\frac{dy}{y} + \\frac{1 + 2e^v}{v + 2e^v}\\,dv = 0$. Integrating gives $\\ln|y| + \\ln|v + 2e^v| = \\ln|c|$, so $y(v + 2e^v) = c$, or $x + 2ye^{x/y} = c$."
+  },
+  {
+    "id": "hom-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "To reduce $\\frac{dy}{dx} = \\frac{x + 2y + 3}{2x + 3y + 4}$ to homogeneous form using $x = X + h$ and $y = Y + k$, what must $(h, k)$ be?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(1, -2)$"
+      },
+      {
+        "id": "B",
+        "text": "$(-1, 2)$"
+      },
+      {
+        "id": "C",
+        "text": "$(2, -1)$"
+      },
+      {
+        "id": "D",
+        "text": "$(-2, 1)$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Setting the constant terms to zero gives $h + 2k + 3 = 0$ and $2h + 3k + 4 = 0$. Multiplying the first by $2$ and subtracting the second gives $k + 2 = 0 \\implies k = -2$, and then $h = -3 - 2(-2) = 1$."
+  },
+  {
+    "id": "hom-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "The solution of the differential equation $\\frac{dy}{dx} = \\frac{\\sin y + x}{\\sin 2y - x\\cos y}$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sin^2 y = x\\sin y + \\frac{x^2}{2} + c$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sin^2 y = x\\sin y - \\frac{x^2}{2} + c$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sin^2 y = x + \\sin y + \\frac{x^2}{2} + c$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sin^2 y = x - \\sin y + \\frac{x^2}{2} + c$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Rewrite as $\\cos y\\frac{dy}{dx} = \\frac{\\sin y + x}{2\\sin y - x}$ and substitute $t = \\sin y$ to get $\\frac{dt}{dx} = \\frac{t + x}{2t - x}$. Putting $t = vx$ yields $\\frac{2v - 1}{-2v^2 + 2v + 1}\\,dv = \\frac{dx}{x}$. Integrating gives $-\\frac{1}{2}\\ln|2v^2 - 2v - 1| = \\ln|x| + C_1$, so $x^2(2v^2 - 2v - 1) = k$, which becomes $\\sin^2 y = x\\sin y + \\frac{x^2}{2} + c$."
+  },
+  {
+    "id": "hom-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When does the origin-shifting substitution $x = u + h$, $y = v + k$ fail for $\\frac{dy}{dx} = \\frac{a_1 x + b_1 y + c_1}{a_2 x + b_2 y + c_2}$, and what substitution should be used instead?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It fails when $\\frac{a_1}{a_2} = \\frac{b_1}{b_2}$; substitute $t = a_2 x + b_2 y$."
+      },
+      {
+        "id": "B",
+        "text": "It fails when $a_2 + b_1 = 0$; substitute $y = vx$."
+      },
+      {
+        "id": "C",
+        "text": "It fails when $c_1 = c_2$; substitute $x = vy$."
+      },
+      {
+        "id": "D",
+        "text": "It fails when $\\frac{a_1}{a_2} \\neq \\frac{b_1}{b_2}$; substitute $t = a_1 x + b_1 y$."
+      }
+    ],
+    "answer": "A",
+    "solution": "When $\\frac{a_1}{a_2} = \\frac{b_1}{b_2}$, the two lines $a_1 x + b_1 y + c_1 = 0$ and $a_2 x + b_2 y + c_2 = 0$ are parallel and do not intersect at a unique point $(h, k)$. Instead, substituting $t = a_2 x + b_2 y$ reduces the equation directly to variable-separable form."
+  }
+]

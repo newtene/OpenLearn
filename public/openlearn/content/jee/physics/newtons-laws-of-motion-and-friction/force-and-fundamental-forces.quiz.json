@@ -1,0 +1,158 @@
+[
+  {
+    "id": "frc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the dimensional formula of force?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[MLT^{-1}]$"
+      },
+      {
+        "id": "B",
+        "text": "$[MLT^{-2}]$"
+      },
+      {
+        "id": "C",
+        "text": "$[ML^{2}T^{-2}]$"
+      },
+      {
+        "id": "D",
+        "text": "$[M^{2}LT^{-2}]$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the MKS system, force has units of $\\text{kg}\\cdot\\text{m/s}^2$, which corresponds to mass $M$, length $L$, and time $T^{-2}$, giving the dimensional formula $[MLT^{-2}]$."
+  },
+  {
+    "id": "frc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following statements about gravitational force is true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It can be both attractive and repulsive."
+      },
+      {
+        "id": "B",
+        "text": "It depends on the nature of the medium between the particles."
+      },
+      {
+        "id": "C",
+        "text": "It is always attractive and independent of the medium."
+      },
+      {
+        "id": "D",
+        "text": "It is a short-range force acting only near Earth's surface."
+      }
+    ],
+    "answer": "C",
+    "solution": "Gravitational force is the weakest fundamental force, is always attractive, has a long range across the universe, and is independent of the nature of the medium between the particles."
+  },
+  {
+    "id": "frc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A block experiences a force of $29.4\\text{ N}$. What is the magnitude of this force in $\\text{kgf}$ and in dynes? (Take $g = 9.8\\text{ m/s}^2$)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3\\text{ kgf}$ and $2.94 \\times 10^6\\text{ dyne}$"
+      },
+      {
+        "id": "B",
+        "text": "$3\\text{ kgf}$ and $2.94 \\times 10^5\\text{ dyne}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.3\\text{ kgf}$ and $2.94 \\times 10^6\\text{ dyne}$"
+      },
+      {
+        "id": "D",
+        "text": "$29.4\\text{ kgf}$ and $2.94 \\times 10^5\\text{ dyne}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Using $\\text{kgf} = \\frac{\\text{Force in N}}{g} = \\frac{29.4}{9.8} = 3\\text{ kgf}$. Since $1\\text{ N} = 10^5\\text{ dyne}$, $29.4\\text{ N} = 29.4 \\times 10^5\\text{ dyne} = 2.94 \\times 10^6\\text{ dyne}$."
+  },
+  {
+    "id": "frc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which fundamental interaction is responsible for macroscopic contact forces such as normal reaction, tension in a rope, and friction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gravitational force"
+      },
+      {
+        "id": "B",
+        "text": "Weak force"
+      },
+      {
+        "id": "C",
+        "text": "Nuclear force"
+      },
+      {
+        "id": "D",
+        "text": "Electromagnetic force"
+      }
+    ],
+    "answer": "D",
+    "solution": "All macroscopic forces (except gravitational) experienced as a push, pull, or contact such as tension, friction, normal reaction, muscular force, and spring force are manifestations of electromagnetic attractions and repulsions between atoms and molecules."
+  },
+  {
+    "id": "frc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two protons are separated by a distance of $1\\text{ Fermi}$. What is the ratio of the weak force ($F_W$) to the gravitational force ($F_G$) between them?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10^5$"
+      },
+      {
+        "id": "B",
+        "text": "$10^{31}$"
+      },
+      {
+        "id": "C",
+        "text": "$10^{36}$"
+      },
+      {
+        "id": "D",
+        "text": "$10^{38}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For two protons at $1\\text{ Fermi}$, $F_N : F_{EM} : F_W : F_G = 1 : 10^{-2} : 10^{-7} : 10^{-38}$. Therefore, $\\frac{F_W}{F_G} = \\frac{10^{-7}}{10^{-38}} = 10^{31}$."
+  },
+  {
+    "id": "frc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A uniform massive rod rests with its bottom end on a horizontal floor and leans against the top corner of a vertical wall. What are the directions of the normal forces at the floor ($N_1$) and at the wall corner ($N_2$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$N_1$ is vertically upward; $N_2$ is horizontal to the left."
+      },
+      {
+        "id": "B",
+        "text": "$N_1$ is perpendicular to the rod; $N_2$ is horizontal to the left."
+      },
+      {
+        "id": "C",
+        "text": "$N_1$ is vertically upward; $N_2$ is perpendicular to the rod."
+      },
+      {
+        "id": "D",
+        "text": "$N_1$ is perpendicular to the rod; $N_2$ is vertically upward."
+      }
+    ],
+    "answer": "C",
+    "solution": "Normal force always acts perpendicular to the extended surface at the point of contact. At the floor, the extended surface is horizontal, so $N_1$ is vertically upward. At the wall corner, the extended surface is the rod itself, so $N_2$ acts perpendicular to the rod."
+  }
+]

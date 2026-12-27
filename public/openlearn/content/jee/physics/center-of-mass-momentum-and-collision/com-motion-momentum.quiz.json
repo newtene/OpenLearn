@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cmm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why do internal forces not affect the acceleration of the center of mass of a system of particles?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Internal forces are always smaller in magnitude than external forces."
+      },
+      {
+        "id": "B",
+        "text": "Action and reaction of every internal force act within the system and cancel in vector summation."
+      },
+      {
+        "id": "C",
+        "text": "Internal forces only act perpendicular to the velocity of the center of mass."
+      },
+      {
+        "id": "D",
+        "text": "Internal forces cannot do any work on the particles of the system."
+      }
+    ],
+    "answer": "B",
+    "solution": "For every internal force, both the action and the reaction act on particles inside the system. By Newton's third law, they are equal and opposite, so their vector sum is zero, leaving $M\\vec{a}_{\\text{cm}} = \\vec{F}_{\\text{ext}}$."
+  },
+  {
+    "id": "cmm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "An axe is thrown into the air at an angle $\\theta$ with the horizontal and rotates as it flies. Ignoring air resistance, what is the path of its center of mass?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A straight line tangent to the initial velocity"
+      },
+      {
+        "id": "B",
+        "text": "A spiral curve caused by the rotation of the axe"
+      },
+      {
+        "id": "C",
+        "text": "A parabolic trajectory under the effect of gravity"
+      },
+      {
+        "id": "D",
+        "text": "A vertical line straight downward"
+      }
+    ],
+    "answer": "C",
+    "solution": "Gravity is the only external force acting on the axe, and internal forces cannot alter the motion of the center of mass. Therefore, the COM follows a parabolic projectile trajectory despite the axe's rotation."
+  },
+  {
+    "id": "cmm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A man of mass $m_1$ walks a distance $l$ from one end $A$ to the other end $B$ of a plank of mass $m_2$ resting on a smooth horizontal surface. What is the displacement $S_2$ of the plank (taking the man's walking direction as positive)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$S_2 = -\\frac{m_1 l}{m_1 + m_2}$"
+      },
+      {
+        "id": "B",
+        "text": "$S_2 = -\\frac{m_2 l}{m_1 + m_2}$"
+      },
+      {
+        "id": "C",
+        "text": "$S_2 = -\\frac{m_1 l}{m_2}$"
+      },
+      {
+        "id": "D",
+        "text": "$S_2 = \\frac{m_1 l}{m_1 + m_2}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "With no external horizontal force and initial velocity zero, $\\Delta x_{\\text{cm}} = 0$. If the plank shifts opposite to the man by distance $x$, the man's ground displacement is $l - x$, so $m_1(l - x) - m_2 x = 0 \\implies x = \\frac{m_1 l}{m_1 + m_2}$, giving $S_2 = -\\frac{m_1 l}{m_1 + m_2}$."
+  },
+  {
+    "id": "cmm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A flat car of mass $M$ carrying a child of mass $m$ moves at velocity $v_1$ on a frictionless surface. The child jumps forward (in the direction of motion) with velocity $u$ relative to the car. What is the velocity $v_2$ of the car after the jump?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{(M + m)v_1 + m u}{M + m}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{(M + m)v_1 - m u}{M + m}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{(M + m)v_1 - m u}{M}$"
+      },
+      {
+        "id": "D",
+        "text": "$v_1 - \\frac{M u}{M + m}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "In the ground frame, the child's final velocity is $u + v_2$. Conserving horizontal momentum gives $(M + m)v_1 = M v_2 + m(u + v_2) = (M + m)v_2 + m u$, so $v_2 = \\frac{(M + m)v_1 - m u}{M + m}$."
+  },
+  {
+    "id": "cmm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A projectile is fired at $100\\text{ m/s}$ at $37^\\circ$ above the horizontal ($g = 10\\text{ m/s}^2$, $\\sin 37^\\circ = 3/5$, $\\cos 37^\\circ = 4/5$). At its highest point, it breaks into two pieces of mass ratio $1 : 3$, and the lighter piece comes to rest. At what horizontal distance from the launch point does the heavier piece land?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$960\\text{ m}$"
+      },
+      {
+        "id": "B",
+        "text": "$1040\\text{ m}$"
+      },
+      {
+        "id": "C",
+        "text": "$1120\\text{ m}$"
+      },
+      {
+        "id": "D",
+        "text": "$1440\\text{ m}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The COM lands at the original range $x_{\\text{COM}} = \\frac{2u^2\\sin\\theta\\cos\\theta}{g} = \\frac{2(10^4)(3/5)(4/5)}{10} = 960\\text{ m}$. The lighter mass $m$ stops at the highest point and falls vertically to $x_1 = 480\\text{ m}$. Using $960 = \\frac{m(480) + 3m(x_2)}{4m}$ gives $x_2 = 1120\\text{ m}$."
+  },
+  {
+    "id": "cmm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two blocks of mass $1\\text{ kg}$ each lie on a frictionless horizontal surface. The rear block moves at $2\\text{ m/s}$ toward the front block at rest, which has a light spring of constant $k = 50\\text{ N/m}$ attached to it. What is the maximum compression of the spring?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.1\\text{ m}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.2\\text{ m}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.4\\text{ m}$"
+      },
+      {
+        "id": "D",
+        "text": "$0.2\\sqrt{2}\\text{ m}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At maximum compression, both blocks move with a common speed $V$. Momentum conservation gives $(1)(2) = (1 + 1)V \\implies V = 1\\text{ m/s}$. Initial $KE = \\frac{1}{2}(1)(2)^2 = 2\\text{ J}$, final $KE = \\frac{1}{2}(2)(1)^2 = 1\\text{ J}$. The $1\\text{ J}$ difference is stored in the spring: $\\frac{1}{2}(50)x^2 = 1 \\implies x = 0.2\\text{ m}$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "rigb-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the formula for modulus of rigidity $\\eta = \\frac{F_{\\text{tangential}}}{A\\phi}$, what unit must be used for the angle of shear $\\phi$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Degrees"
+      },
+      {
+        "id": "B",
+        "text": "Radians"
+      },
+      {
+        "id": "C",
+        "text": "Steradians"
+      },
+      {
+        "id": "D",
+        "text": "Revolutions"
+      }
+    ],
+    "answer": "B",
+    "solution": "Shearing strain $\\phi$ is a dimensionless ratio ($x/\\ell$) and must always be expressed in radians when computing the modulus of rigidity $\\eta = \\frac{F_{\\text{tangential}}}{A\\phi}$."
+  },
+  {
+    "id": "rigb-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the SI unit of compressibility, and what does the negative sign in $B = -\\frac{pV}{\\Delta V}$ signify?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Pa}$; an increase in pressure increases volume"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Pa}^{-1}$; an increase in pressure decreases volume"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{N m}^{-2}$; bulk modulus is always negative"
+      },
+      {
+        "id": "D",
+        "text": "Dimensionless; volume strain is independent of pressure"
+      }
+    ],
+    "answer": "B",
+    "solution": "Compressibility is $\\frac{1}{B}$, so its SI unit is $\\text{N}^{-1}\\text{ m}^2$ or $\\text{Pa}^{-1}$. The negative sign in $B = -\\frac{pV}{\\Delta V}$ indicates that an increase in pressure $p$ causes a decrease in volume ($\\Delta V < 0$), keeping $B$ positive."
+  },
+  {
+    "id": "rigb-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A cube of side $10\\text{ cm}$ has its bottom face fixed and experiences a tangential force of $500\\text{ N}$ on its top face. If its modulus of rigidity is $2.5 \\times 10^6\\text{ N/m}^2$, what is the lateral displacement of the top face?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.02\\text{ cm}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.2\\text{ cm}$"
+      },
+      {
+        "id": "C",
+        "text": "$2.0\\text{ cm}$"
+      },
+      {
+        "id": "D",
+        "text": "$0.5\\text{ cm}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Here $L = 0.1\\text{ m}$ and $A = (0.1\\text{ m})^2 = 10^{-2}\\text{ m}^2$. The shearing strain is $\\phi = \\frac{F}{A\\eta} = \\frac{500}{10^{-2} \\times 2.5 \\times 10^6} = 0.02\\text{ rad}$. Thus, the lateral displacement is $x = L\\phi = 10\\text{ cm} \\times 0.02 = 0.2\\text{ cm}$."
+  },
+  {
+    "id": "rigb-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following correctly compares the bulk moduli of solids, liquids, and gases?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$B_{\\text{solids}} > B_{\\text{liquids}} > B_{\\text{gases}}$, with $B_{\\text{solids}} \\approx 50\\,B_{\\text{liquids}}$ and $B_{\\text{gases}} \\approx 10^{-8}\\,B_{\\text{solids}}$"
+      },
+      {
+        "id": "B",
+        "text": "$B_{\\text{gases}} > B_{\\text{liquids}} > B_{\\text{solids}}$, because gases compress most easily"
+      },
+      {
+        "id": "C",
+        "text": "$B_{\\text{solids}} > B_{\\text{gases}} > B_{\\text{liquids}}$, with $B_{\\text{solids}} \\approx 10^8\\,B_{\\text{liquids}}$"
+      },
+      {
+        "id": "D",
+        "text": "$B_{\\text{liquids}} > B_{\\text{solids}} > B_{\\text{gases}}$, because fluids have volume elasticity"
+      }
+    ],
+    "answer": "A",
+    "solution": "All matter possesses volume elasticity, and solids are the least compressible: $B_{\\text{solids}} > B_{\\text{liquids}} > B_{\\text{gases}}$, with $B_{\\text{solids}}$ about $50$ times $B_{\\text{liquids}}$ and $B_{\\text{gases}}$ about $10^{-8}$ times $B_{\\text{solids}}$."
+  },
+  {
+    "id": "rigb-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A gas at pressure $P = 2.0 \\times 10^5\\text{ Pa}$ has an adiabatic bulk modulus of $2.8 \\times 10^5\\text{ Pa}$. What are its isothermal bulk modulus and its ratio of specific heats $\\gamma = C_p / C_v$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2.8 \\times 10^5\\text{ Pa}$ and $1.0$"
+      },
+      {
+        "id": "B",
+        "text": "$2.0 \\times 10^5\\text{ Pa}$ and $1.4$"
+      },
+      {
+        "id": "C",
+        "text": "$1.4 \\times 10^5\\text{ Pa}$ and $1.4$"
+      },
+      {
+        "id": "D",
+        "text": "$2.0 \\times 10^5\\text{ Pa}$ and $0.71$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The isothermal bulk modulus of a gas equals its pressure, so $B_{\\text{isothermal}} = P = 2.0 \\times 10^5\\text{ Pa}$. Since $B_{\\text{adiabatic}} = \\gamma P$, we have $\\gamma = \\frac{2.8 \\times 10^5}{2.0 \\times 10^5} = 1.4$."
+  },
+  {
+    "id": "rigb-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A fluid of volume $V$ and bulk modulus $B$ is contained in a cylinder beneath a frictionless piston of area $A$ and mass $M$. What is the fractional decrease in volume $\\frac{\\Delta V}{V}$ due to the weight of the piston?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{MgB}{A}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{AB}{Mg}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{Mg}{AB}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{MgV}{AB}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The piston applies an excess pressure $\\Delta P = \\frac{Mg}{A}$. From $B = \\frac{\\Delta P}{\\Delta V / V}$, the fractional decrease in volume is $\\frac{\\Delta V}{V} = \\frac{\\Delta P}{B} = \\frac{Mg}{AB}$."
+  }
+]

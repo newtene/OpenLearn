@@ -1,0 +1,158 @@
+[
+  {
+    "id": "acbs-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In the reaction $Cl_3Al + NH_3 \\rightarrow Cl_3Al^-\\text{--}NH_3^+$, which species acts as the Lewis acid?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$AlCl_3$, because it accepts an electron pair from $NH_3$"
+      },
+      {
+        "id": "B",
+        "text": "$NH_3$, because it donates an electron pair to $AlCl_3$"
+      },
+      {
+        "id": "C",
+        "text": "$AlCl_3$, because it donates a proton to $NH_3$"
+      },
+      {
+        "id": "D",
+        "text": "$NH_3$, because it accepts a proton from $AlCl_3$"
+      }
+    ],
+    "answer": "A",
+    "solution": "By the Lewis concept, a Lewis acid is an electron-pair acceptor and a Lewis base is an electron-pair donor. In $Cl_3Al + NH_3 \\rightarrow Cl_3Al^-\\text{--}NH_3^+$, $AlCl_3$ accepts the lone pair from $NH_3$, so $AlCl_3$ is the Lewis acid and $NH_3$ is the Lewis base."
+  },
+  {
+    "id": "acbs-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following is the correct acidic strength order for cresols and phenol?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$o\\text{-cresol} > p\\text{-cresol} > m\\text{-cresol} > \\text{phenol}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{phenol} > m\\text{-cresol} > p\\text{-cresol} > o\\text{-cresol}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{phenol} > o\\text{-cresol} > m\\text{-cresol} > p\\text{-cresol}$"
+      },
+      {
+        "id": "D",
+        "text": "$m\\text{-cresol} > \\text{phenol} > p\\text{-cresol} > o\\text{-cresol}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The $-CH_3$ group is electron-releasing ($+I$ and $+H$), so all cresols are less acidic than phenol. At the *meta* position, only $+I$ operates (no hyperconjugation), so *m*-cresol is more acidic than *p*-cresol and *o*-cresol. At the *ortho* position, both $+H$ and a strong proximity-based $+I$ effect destabilize the phenoxide ion, making *o*-cresol the least acidic."
+  },
+  {
+    "id": "acbs-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the correct order of basic strength for methylamines in aqueous solution?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$Me_3N > Me_2NH > MeNH_2 > NH_3$"
+      },
+      {
+        "id": "B",
+        "text": "$MeNH_2 > Me_2NH > Me_3N > NH_3$"
+      },
+      {
+        "id": "C",
+        "text": "$Me_2NH > MeNH_2 > Me_3N > NH_3$"
+      },
+      {
+        "id": "D",
+        "text": "$Me_2NH > Me_3N > MeNH_2 > NH_3$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In aqueous solution, the $+I$ effect (which favors $3^\\circ > 2^\\circ > 1^\\circ$) opposes cation solvation via hydrogen bonding (which favors $1^\\circ > 2^\\circ > 3^\\circ$). For methylamines, this balance produces the order $Me_2NH > MeNH_2 > Me_3N > NH_3$."
+  },
+  {
+    "id": "acbs-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following is the correct $K_a$ (acidic strength) order for methoxy-substituted benzoic acids?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$o\\text{-methoxy} > p\\text{-methoxy} > m\\text{-methoxy} > \\text{benzoic acid}$"
+      },
+      {
+        "id": "B",
+        "text": "$o\\text{-methoxy} > m\\text{-methoxy} > \\text{benzoic acid} > p\\text{-methoxy}$"
+      },
+      {
+        "id": "C",
+        "text": "$p\\text{-methoxy} > o\\text{-methoxy} > m\\text{-methoxy} > \\text{benzoic acid}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{benzoic acid} > m\\text{-methoxy} > p\\text{-methoxy} > o\\text{-methoxy}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The $-OCH_3$ group has $+M > -I$. The *ortho* isomer is strongest due to the ortho effect. At the *meta* position, only $-I$ operates, making it more acidic than benzoic acid. At the *para* position, $+M$ dominates over $-I$, destabilizing the carboxylate ion and making *p*-methoxybenzoic acid weaker than benzoic acid."
+  },
+  {
+    "id": "acbs-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which of the following reagents will react feasibly with a terminal alkyne ($R\\text{--}C\\equiv CH$) to form $R\\text{--}C\\equiv C^-Na^+$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "aq. $NaOH$ and aq. $NaHCO_3$"
+      },
+      {
+        "id": "B",
+        "text": "$NaNH_2$ and $NaH$"
+      },
+      {
+        "id": "C",
+        "text": "$KOH$ and $NaNH_2$"
+      },
+      {
+        "id": "D",
+        "text": "$NaH$ and aq. $NaHCO_3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "From the master acid strength order, $H_2CO_3 > H_2O > R\\text{--}C\\equiv CH > NH_3 > H_2$. A terminal alkyne is a stronger acid than $NH_3$ and $H_2$, so it reacts feasibly with $NaNH_2$ (liberating $NH_3$) and $NaH$ (liberating $\\frac{1}{2}H_2$), but not with $NaOH$, $KOH$, or $NaHCO_3$."
+  },
+  {
+    "id": "acbs-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An ether ($Et_2O$) solution contains phenol, benzoic acid, aniline, and toluene. If the mixture is shaken first with aq. $NaHCO_3$, which compound moves into the aqueous layer?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Phenol, as $Ph\\text{--}ONa$"
+      },
+      {
+        "id": "B",
+        "text": "Benzoic acid, as $Ph\\text{--}COONa$"
+      },
+      {
+        "id": "C",
+        "text": "Aniline, as $Ph\\text{--}NH_3^+Cl^-$"
+      },
+      {
+        "id": "D",
+        "text": "Both phenol and benzoic acid"
+      }
+    ],
+    "answer": "B",
+    "solution": "Among the four components, only benzoic acid is stronger than $H_2CO_3$, so it reacts with aq. $NaHCO_3$ to form water-soluble $Ph\\text{--}COONa$. Phenol is weaker than $H_2CO_3$ and remains in the ether layer until extracted with a stronger base like aq. $NaOH$."
+  }
+]

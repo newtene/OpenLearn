@@ -1,0 +1,158 @@
+[
+  {
+    "id": "gsl-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A flat surface of area $S$ is placed in a uniform electric field $\\vec{E}$ such that the field lines are parallel (grazing) to the surface. What is the electric flux through the surface?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$ES$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{ES}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$0$"
+      },
+      {
+        "id": "D",
+        "text": "$-ES$"
+      }
+    ],
+    "answer": "C",
+    "solution": "When the electric field is parallel to the surface, it makes an angle $\\theta = 90^\\circ$ with the normal to the surface. Therefore, $\\phi = ES\\cos 90^\\circ = 0$."
+  },
+  {
+    "id": "gsl-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A closed Gaussian surface encloses charges $+2\\ \\mu\\text{C}$, $-3\\ \\mu\\text{C}$, and $+4\\ \\mu\\text{C}$, while charges $-6\\ \\mu\\text{C}$ and $+3\\ \\mu\\text{C}$ lie outside the surface. What is the net electric flux through the Gaussian surface?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{3 \\times 10^{-6}}{\\varepsilon_0}\\text{ N m}^2/\\text{C}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{6 \\times 10^{-6}}{\\varepsilon_0}\\text{ N m}^2/\\text{C}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{-3 \\times 10^{-6}}{\\varepsilon_0}\\text{ N m}^2/\\text{C}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By Gauss's law, only the enclosed charges contribute to the net flux: $Q_{\\text{in}} = 2 - 3 + 4 = 3\\ \\mu\\text{C} = 3 \\times 10^{-6}\\text{ C}$. Thus, $\\phi = \\frac{Q_{\\text{in}}}{\\varepsilon_0} = \\frac{3 \\times 10^{-6}}{\\varepsilon_0}\\text{ N m}^2/\\text{C}$."
+  },
+  {
+    "id": "gsl-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A hemispherical surface of radius $R$ is placed in a uniform electric field $\\vec{E}$ directed perpendicular to its circular base. What is the magnitude of the electric flux passing through the curved hemispherical surface?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$E\\pi R^2$"
+      },
+      {
+        "id": "B",
+        "text": "$2E\\pi R^2$"
+      },
+      {
+        "id": "C",
+        "text": "$4E\\pi R^2$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For a uniform electric field, $\\phi = \\int E\\,dS\\cos\\theta = E \\int dS\\cos\\theta$, where $\\int dS\\cos\\theta$ is the projected area on the flat circular base, which equals $\\pi R^2$. Hence, $\\phi = E\\pi R^2$."
+  },
+  {
+    "id": "gsl-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following statements about a closed Gaussian surface is ALWAYS true?",
+    "options": [
+      {
+        "id": "A",
+        "text": "If $\\phi = 0$, then $E = 0$ at every point on the surface."
+      },
+      {
+        "id": "B",
+        "text": "The electric field $\\vec{E}$ on the surface depends only on the charges enclosed inside."
+      },
+      {
+        "id": "C",
+        "text": "If $E = 0$ at every point on the surface, then $\\phi = 0$."
+      },
+      {
+        "id": "D",
+        "text": "Moving a charge inside the surface changes the total flux through the surface."
+      }
+    ],
+    "answer": "C",
+    "solution": "If $E = 0$ at every point on the surface, then $\\phi = \\oint \\vec{E}\\cdot d\\vec{S} = 0$. However, $\\phi = 0$ does not imply $E = 0$ everywhere, $\\vec{E}$ on the surface depends on both interior and exterior charges, and total flux is independent of the position of interior charges."
+  },
+  {
+    "id": "gsl-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A point charge $+q$ is placed at the center of curvature of an open hemispherical surface, and another point charge $+q_0$ is placed outside the hemisphere. What is the net electric flux through the hemispherical surface?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{q + q_0}{2\\varepsilon_0}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{q}{\\varepsilon_0}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{q}{2\\varepsilon_0}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{q_0}{2\\varepsilon_0}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Completing the sphere around $+q$ gives a total flux of $\\frac{q}{\\varepsilon_0}$, so by symmetry half of this flux ($\\frac{q}{2\\varepsilon_0}$) passes through the lower hemisphere. For the external charge $+q_0$, every field line entering the hemisphere also leaves it, contributing zero net flux. Thus, the total flux is $\\frac{q}{2\\varepsilon_0}$."
+  },
+  {
+    "id": "gsl-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A point charge $Q$ is placed at a distance $\\frac{a}{2}$ directly above the center of a horizontal square surface of edge $a$. Meanwhile, for a separate closed surface, outgoing fluxes are $20$, $30$, and $10$ (in SI units) and the incoming flux is $15$ (in SI units). What are (i) the flux through the square surface and (ii) the charge enclosed by the closed surface?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{Q}{6\\varepsilon_0}$ and $45\\varepsilon_0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{Q}{6\\varepsilon_0}$ and $75\\varepsilon_0$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{Q}{4\\varepsilon_0}$ and $45\\varepsilon_0$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{Q}{\\varepsilon_0}$ and $15\\varepsilon_0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For the square surface, placing $Q$ at distance $\\frac{a}{2}$ above its center puts $Q$ at the center of an imaginary cube of side $a$, so by symmetry the flux through one face is $\\frac{Q}{6\\varepsilon_0}$. For the closed surface, outgoing flux is positive and incoming flux is negative, giving $\\phi_{\\text{net}} = 20 + 30 + 10 - 15 = 45\\text{ N m}^2/\\text{C}$, so $q_{\\text{in}} = 45\\varepsilon_0$."
+  }
+]

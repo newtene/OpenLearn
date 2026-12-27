@@ -1,0 +1,158 @@
+[
+  {
+    "id": "coh-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why do two independent conventional light sources fail to produce a stationary interference pattern visible to the human eye?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Their atomic emission pulses last about $1\\text{ ns}$, whereas the human eye can only notice changes lasting at least $0.1\\text{ s}$"
+      },
+      {
+        "id": "B",
+        "text": "Light waves from independent sources travel at different speeds in vacuum"
+      },
+      {
+        "id": "C",
+        "text": "The principle of superposition does not apply to electromagnetic waves from separate lamps"
+      },
+      {
+        "id": "D",
+        "text": "Individual atoms emit continuous waves that always undergo destructive interference"
+      }
+    ],
+    "answer": "A",
+    "solution": "Each atom in a conventional light source emits a pulse lasting about $1\\text{ ns}$ with random initial phase. Because the interference pattern shifts every billionth of a second and the human eye can only resolve changes lasting at least $0.1\\text{ s}$, we see a uniform intensity $I = I_1 + I_2$."
+  },
+  {
+    "id": "coh-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following setups produces real coherent sources by the method of division of amplitude?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fresnel's biprism"
+      },
+      {
+        "id": "B",
+        "text": "Lloyd's mirror"
+      },
+      {
+        "id": "C",
+        "text": "Young's double slit"
+      },
+      {
+        "id": "D",
+        "text": "Michelson's interferometer"
+      }
+    ],
+    "answer": "D",
+    "solution": "Michelson's interferometer (along with Newton's rings and colours in thin films) uses partial reflection and partial transmission to divide the amplitude of a wave from an extended source, producing real coherent sources. Fresnel's biprism, Lloyd's mirror, and Young's double slit use division of wavefront and produce imaginary coherent sources."
+  },
+  {
+    "id": "coh-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Two coherent waves represented by $y_1 = 4\\sin(\\omega t)$ and $y_2 = 3\\sin\\left(\\omega t + \\frac{\\pi}{3}\\right)$ interfere at a point. The resultant amplitude is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5$"
+      },
+      {
+        "id": "B",
+        "text": "$\\sqrt{37}$"
+      },
+      {
+        "id": "C",
+        "text": "$7$"
+      },
+      {
+        "id": "D",
+        "text": "$\\sqrt{13}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $A = \\sqrt{a_1^2 + a_2^2 + 2 a_1 a_2 \\cos\\phi}$ with $a_1 = 4$, $a_2 = 3$, and $\\phi = \\frac{\\pi}{3}$:\n\n$$A = \\sqrt{4^2 + 3^2 + 2(4)(3)\\cos\\left(\\frac{\\pi}{3}\\right)} = \\sqrt{16 + 9 + 12} = \\sqrt{37}$$"
+  },
+  {
+    "id": "coh-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What are the maximum resultant intensity for $n$ identical coherent waves and the resultant intensity for $n$ identical incoherent waves (each of intensity $I_0$), respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$n I_0$ and $n^2 I_0$"
+      },
+      {
+        "id": "B",
+        "text": "$n^2 I_0$ and $n I_0$"
+      },
+      {
+        "id": "C",
+        "text": "$n I_0$ and $I_0$"
+      },
+      {
+        "id": "D",
+        "text": "$n^2 I_0$ and $(n - 1)I_0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For $n$ identical coherent waves at maximum ($\\cos\\phi = 1$), $(I_{\\max})_{\\text{co}} = (n\\sqrt{I_0})^2 = n^2 I_0$. For $n$ identical incoherent waves, $(\\cos\\phi)_{\\text{av}} = 0$, so $(I_R)_{\\text{inco}} = I_0 + I_0 + \\dots = n I_0$."
+  },
+  {
+    "id": "coh-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two coherent beams of light have intensities $I_1 = \\frac{I}{4}$ and $I_2 = \\frac{9I}{64}$. What is the ratio $I_{\\max} / I_{\\min}$ when they interfere?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$4 : 1$"
+      },
+      {
+        "id": "B",
+        "text": "$9 : 1$"
+      },
+      {
+        "id": "C",
+        "text": "$16 : 9$"
+      },
+      {
+        "id": "D",
+        "text": "$49 : 1$"
+      }
+    ],
+    "answer": "D",
+    "solution": "First compute the ratio $\\frac{I_2}{I_1} = \\frac{9I/64}{I/4} = \\frac{9}{16}$, so $\\sqrt{\\frac{I_2}{I_1}} = \\frac{3}{4}$. Then:\n\n$$\\frac{I_{\\max}}{I_{\\min}} = \\left(\\frac{\\sqrt{I_2/I_1} + 1}{\\sqrt{I_2/I_1} - 1}\\right)^2 = \\left(\\frac{\\frac{3}{4} + 1}{\\frac{3}{4} - 1}\\right)^2 = \\left(\\frac{7/4}{-1/4}\\right)^2 = 49 : 1$$"
+  },
+  {
+    "id": "coh-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two progressive waves $y_1 = a\\sin(\\omega t - k x_1 + \\theta_1)$ and $y_2 = a\\sin(\\omega t - k x_2 + \\theta_2)$ of wavelength $\\lambda = 4\\text{ m}$ and equal individual intensity $I_0$ meet at a point with path difference $\\Delta x = x_2 - x_1 = 2\\text{ m}$ and initial phase difference $\\Delta\\theta = \\theta_2 - \\theta_1 = \\frac{\\pi}{2}$. What is the resultant intensity at that point?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$I_0$"
+      },
+      {
+        "id": "C",
+        "text": "$2 I_0$"
+      },
+      {
+        "id": "D",
+        "text": "$4 I_0$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The total phase difference is:\n\n$$\\Delta\\phi = k\\Delta x - \\Delta\\theta = \\frac{2\\pi}{4}(2) - \\frac{\\pi}{2} = \\pi - \\frac{\\pi}{2} = \\frac{\\pi}{2}$$\n\nUsing $I = I_1 + I_2 + 2\\sqrt{I_1 I_2}\\cos\\Delta\\phi$ with $I_1 = I_2 = I_0$:\n\n$$I = I_0 + I_0 + 2 I_0 \\cos\\left(\\frac{\\pi}{2}\\right) = 2 I_0$$"
+  }
+]

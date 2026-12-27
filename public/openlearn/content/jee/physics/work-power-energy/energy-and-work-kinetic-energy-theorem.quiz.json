@@ -1,0 +1,158 @@
+[
+  {
+    "id": "wke-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which of the following gives the correct dimensions of energy and its conversion from kilowatt-hour to joules?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[ML^2T^{-2}]$ and $1\\text{ kWh} = 3.6 \\times 10^6\\text{ J}$"
+      },
+      {
+        "id": "B",
+        "text": "$[ML^2T^{-3}]$ and $1\\text{ kWh} = 3.6 \\times 10^6\\text{ J}$"
+      },
+      {
+        "id": "C",
+        "text": "$[ML^2T^{-2}]$ and $1\\text{ kWh} = 1.6 \\times 10^{-19}\\text{ J}$"
+      },
+      {
+        "id": "D",
+        "text": "$[MLT^{-2}]$ and $1\\text{ kWh} = 10^7\\text{ J}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Energy has the same dimensions as work, $[M^1L^2T^{-2}]$, and $1\\text{ kWh} = 3.6 \\times 10^6\\text{ J}$."
+  },
+  {
+    "id": "wke-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A $5\\text{ kg}$ ball falls freely from rest through a height of $20\\text{ m}$ and acquires a speed of $10\\text{ m/s}$ ($g = 10\\text{ m/s}^2$). What is the work done by air resistance?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$+750\\text{ J}$"
+      },
+      {
+        "id": "B",
+        "text": "$-750\\text{ J}$"
+      },
+      {
+        "id": "C",
+        "text": "$-250\\text{ J}$"
+      },
+      {
+        "id": "D",
+        "text": "$-1000\\text{ J}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By the Work-Kinetic Energy Theorem, $W_g + W_R = K_2 - K_1$. Here $W_g = mgh = 5 \\times 10 \\times 20 = 1000\\text{ J}$, $K_1 = 0$, and $K_2 = \\frac{1}{2}(5)(10)^2 = 250\\text{ J}$. Thus $W_R = 250 - 1000 = -750\\text{ J}$."
+  },
+  {
+    "id": "wke-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A block of mass $m$ is attached to an unstretched vertical spring of spring constant $k$ and held at rest. If the support is removed suddenly, what is the maximum downward displacement $x_m$ of the block?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{mg}{k}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{mg}{2k}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2mg}{k}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{4mg}{k}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "At both the initial position ($x=0$) and the lowest point ($x=x_m$), the block is at rest ($\\Delta KE = 0$). Applying the Work-Kinetic Energy Theorem gives $mgx_m - \\frac{1}{2}kx_m^2 = 0$, so $x_m = \\frac{2mg}{k}$."
+  },
+  {
+    "id": "wke-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The displacement $x$ of a $1\\text{ kg}$ body on a smooth horizontal surface is given by $x = \\frac{t^3}{3}$. What is the work done by the external agent in the first $1\\text{ s}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.25\\text{ J}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.5\\text{ J}$"
+      },
+      {
+        "id": "C",
+        "text": "$1.0\\text{ J}$"
+      },
+      {
+        "id": "D",
+        "text": "$1.5\\text{ J}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Differentiating $x = \\frac{t^3}{3}$ gives $v = \\frac{dx}{dt} = t^2$. At $t = 0$, $u = 0$, and at $t = 1\\text{ s}$, $v = 1\\text{ m/s}$. By the Work-Kinetic Energy Theorem, $W = \\frac{1}{2}mv^2 - \\frac{1}{2}mu^2 = \\frac{1}{2}(1)(1)^2 = 0.5\\text{ J}$."
+  },
+  {
+    "id": "wke-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Two blocks of masses $m$ and $4m$ hang in equilibrium from a vertical spring of stiffness $k$. If the $4m$ block suddenly falls away, how much will block $m$ rise from its initial position?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{3mg}{k}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{4mg}{k}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{5mg}{k}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{8mg}{k}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "Initially the spring is stretched by $\\frac{5mg}{k}$. Let the block $m$ rise to a compression $x$ above the natural length. By the Work-Kinetic Energy Theorem, $-mg\\left(\\frac{5mg}{k} + x\\right) + \\frac{1}{2}k\\left(\\frac{5mg}{k}\\right)^2 - \\frac{1}{2}kx^2 = 0$, which simplifies to $\\frac{1}{2}kx^2 + mgx - \\frac{15m^2g^2}{2k} = 0$, giving $x = \\frac{3mg}{k}$. The total rise from the initial position is $\\frac{5mg}{k} + \\frac{3mg}{k} = \\frac{8mg}{k}$."
+  },
+  {
+    "id": "wke-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A block of mass $m$ slides down a smooth wedge of mass $M$ resting on a smooth horizontal floor, starting from rest. During the interval the block descends vertically by $h$, which statement is true about the work done by the normal reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Work done on the block is positive and work done on the wedge is negative."
+      },
+      {
+        "id": "B",
+        "text": "Work done on the block is negative, work done on the wedge is positive, and their sum is zero."
+      },
+      {
+        "id": "C",
+        "text": "Work done on both the block and the wedge is zero."
+      },
+      {
+        "id": "D",
+        "text": "Net work done by all forces on the block is greater than $mgh$."
+      }
+    ],
+    "answer": "B",
+    "solution": "The normal reaction pushes the wedge horizontally from rest, doing positive work on the wedge. Since normal reaction is an internal force with zero relative displacement along the normal, the sum of work done on the block and wedge is zero, meaning the work done by normal reaction on the block is negative."
+  }
+]

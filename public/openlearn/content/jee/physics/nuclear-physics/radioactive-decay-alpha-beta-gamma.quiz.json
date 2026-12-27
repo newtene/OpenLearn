@@ -1,0 +1,158 @@
+[
+  {
+    "id": "abg-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which atomic number range corresponds to elements whose nuclei generally show natural radioactivity?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$Z = 1$ to $83$"
+      },
+      {
+        "id": "B",
+        "text": "$Z = 84$ to $112$"
+      },
+      {
+        "id": "C",
+        "text": "$Z = 50$ to $83$"
+      },
+      {
+        "id": "D",
+        "text": "$Z = 1$ to $26$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Nuclei with atomic numbers $Z = 84$ to $112$ show radioactivity, whereas nuclei with $Z = 1$ to $83$ are generally stable (with only a few exceptions)."
+  },
+  {
+    "id": "abg-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which pair of particles are antiparticles of each other?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Proton and neutron"
+      },
+      {
+        "id": "B",
+        "text": "Alpha particle and gamma photon"
+      },
+      {
+        "id": "C",
+        "text": "Neutrino ($\\nu$) and antineutrino ($\\bar{\\nu}$)"
+      },
+      {
+        "id": "D",
+        "text": "Electron and proton"
+      }
+    ],
+    "answer": "C",
+    "solution": "Antiparticles annihilate upon collision and convert into energy. The two antiparticle pairs highlighted are electron ($-e, m_e$) with positron ($+e, m_e$), and neutrino ($\\nu$) with antineutrino ($\\bar{\\nu}$)."
+  },
+  {
+    "id": "abg-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A stationary parent nucleus of mass number $A$ undergoes $\\alpha$-decay directly to the daughter ground state with energy release $Q$. What fraction of $Q$ is carried by the $\\alpha$-particle as kinetic energy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{4}{A}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{A - 4}{A}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{A}{A - 4}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{2}{A}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "By conservation of momentum, $m_\\alpha T_\\alpha = m_Y T_Y$, and $T_\\alpha + T_Y = Q$. Thus $T_\\alpha = \\frac{m_Y}{m_\\alpha + m_Y}Q = \\frac{A - 4}{A}Q$."
+  },
+  {
+    "id": "abg-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In K-capture by an atom $_{Z}^{A}X$, what is emitted in addition to the daughter atom $_{Z-1}^{A}Y$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "An antineutrino and a positron"
+      },
+      {
+        "id": "B",
+        "text": "A neutrino and characteristic X-rays of $Y$"
+      },
+      {
+        "id": "C",
+        "text": "An alpha particle and a gamma ray"
+      },
+      {
+        "id": "D",
+        "text": "An electron and an antineutrino"
+      }
+    ],
+    "answer": "B",
+    "solution": "In K-capture, a nuclear proton captures a $K$-shell electron ($p + e^- \\rightarrow n + \\nu$), emitting a neutrino ($\\nu$). As outer electrons fill the $K$-shell vacancy in the daughter atom $Y$, characteristic X-rays of $Y$ are emitted."
+  },
+  {
+    "id": "abg-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Given atomic masses $M_X$ for $_{Z}^{A}X$ and $M_Y$ for $_{Z-1}^{A}Y$, what is the correct $Q$-value for $\\beta^{+}$ decay?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[M_X - M_Y]c^2$"
+      },
+      {
+        "id": "B",
+        "text": "$[M_X - M_Y - m_e]c^2$"
+      },
+      {
+        "id": "C",
+        "text": "$[M_X - M_Y - 2m_e]c^2$"
+      },
+      {
+        "id": "D",
+        "text": "$[M_X - M_Y + 2m_e]c^2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Subtracting orbital electron masses from the neutral atomic masses gives $Q = [(M_X - Z m_e) - \\{(M_Y - (Z - 1)m_e) + m_e\\}]c^2 = [M_X - M_Y - 2m_e]c^2$."
+  },
+  {
+    "id": "abg-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When $\\alpha$-particles from a radioactive source pass through a uniform perpendicular magnetic field, they trace multiple circular paths with discrete radii. Why?",
+    "options": [
+      {
+        "id": "A",
+        "text": "An antineutrino shares energy randomly with each $\\alpha$-particle"
+      },
+      {
+        "id": "B",
+        "text": "The $\\alpha$-particles lose continuous energy by colliding with magnetic field lines"
+      },
+      {
+        "id": "C",
+        "text": "Some daughter nuclei are formed in quantized excited states and emit $\\gamma$-photons, leaving discrete kinetic energies $T_\\alpha$"
+      },
+      {
+        "id": "D",
+        "text": "The charge of an $\\alpha$-particle varies between $+e$ and $+2e$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Some daughter nuclei are produced in excited states $Y^*$ and emit $\\gamma$-photons of discrete energy $E_\\gamma$ to reach the ground state. Since $T_\\alpha = \\frac{m_Y}{m_\\alpha + m_Y}(Q - E_\\gamma)$, the $\\alpha$-particles have quantized kinetic energies and therefore trace discrete circular radii $r = \\frac{\\sqrt{2Km}}{2eB}$."
+  }
+]

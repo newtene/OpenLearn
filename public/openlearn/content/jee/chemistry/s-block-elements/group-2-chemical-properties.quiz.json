@@ -1,0 +1,158 @@
+[
+  {
+    "id": "g2c-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why are beryllium and magnesium kinetically inert to oxygen and water at room temperature?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They have completely filled $d$-orbitals"
+      },
+      {
+        "id": "B",
+        "text": "An impervious oxide film forms on their surface"
+      },
+      {
+        "id": "C",
+        "text": "Their standard reduction potentials are positive"
+      },
+      {
+        "id": "D",
+        "text": "They do not react with nitrogen or oxygen even when heated"
+      }
+    ],
+    "answer": "B",
+    "solution": "Beryllium and magnesium form a thin, protective oxide film on their surface, making them kinetically inert to oxygen and water at room temperature."
+  },
+  {
+    "id": "g2c-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which Group 2 hydroxide is amphoteric in nature?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Be(OH)}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Mg(OH)}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Ca(OH)}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Ba(OH)}_2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Unlike the other Group 2 hydroxides which are basic, $\\text{Be(OH)}_2$ is amphoteric and reacts with both acids and alkalis such as $\\text{NaOH}$ to form $[\\text{Be(OH)}_4]^{2-}$."
+  },
+  {
+    "id": "g2c-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which of the following reactions correctly represents the preparation of beryllium hydride ($\\text{BeH}_2$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Be} + \\text{H}_2 \\xrightarrow{\\Delta} \\text{BeH}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{BeO} + \\text{H}_2 \\xrightarrow{\\Delta} \\text{BeH}_2 + \\text{O}_2$"
+      },
+      {
+        "id": "C",
+        "text": "$2\\text{BeCl}_2 + \\text{LiAlH}_4 \\rightarrow 2\\text{BeH}_2 + \\text{LiCl} + \\text{AlCl}_3$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Be} + 2\\text{H}_2\\text{O} \\rightarrow \\text{BeH}_2 + \\text{O}_2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "All Group 2 elements except beryllium combine directly with hydrogen on heating. Beryllium hydride is prepared indirectly by reacting $\\text{BeCl}_2$ with $\\text{LiAlH}_4$: $2\\text{BeCl}_2 + \\text{LiAlH}_4 \\rightarrow 2\\text{BeH}_2 + \\text{LiCl} + \\text{AlCl}_3$."
+  },
+  {
+    "id": "g2c-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which pair of alkaline earth metals is used to remove air from vacuum tubes due to their reactivity with both oxygen and nitrogen at elevated temperatures?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{Be}$ and $\\text{Mg}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Ca}$ and $\\text{Ba}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Mg}$ and $\\text{Sr}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{Be}$ and $\\text{Ra}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Calcium and barium metals react readily with oxygen and nitrogen at elevated temperatures and are therefore used to remove air from vacuum tubes."
+  },
+  {
+    "id": "g2c-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What are the products formed when $\\text{BeO}$ is heated with carbon and chlorine gas at $600\\text{–}800\\text{ K}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{BeCl}_2 + \\text{CO}_2$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{BeCl}_2 + \\text{CO}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{Be}_2\\text{C} + \\text{Cl}_2\\text{O}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{BeCl}_4 + \\text{CO}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Beryllium chloride is conveniently prepared from beryllium oxide via the reaction $\\text{BeO} + \\text{C} + \\text{Cl}_2 \\xrightarrow{600\\text{–}800\\text{ K}} \\text{BeCl}_2 + \\text{CO}$."
+  },
+  {
+    "id": "g2c-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "When an alkaline earth metal $\\text{M}$ dissolves in liquid ammonia, a deep blue-black solution is formed. Which species are present in this solution, and what ammoniate can be recovered from it?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[\\text{M(NH}_3)_x]^+$ and $[e(\\text{NH}_3)_y]^-$; recovers $[\\text{M(NH}_3)_4]^{2+}$"
+      },
+      {
+        "id": "B",
+        "text": "$[\\text{M(NH}_3)_x]^{2+}$ and $2[e(\\text{NH}_3)_y]^-$; recovers $[\\text{M(NH}_3)_6]^{2+}$"
+      },
+      {
+        "id": "C",
+        "text": "$[\\text{M(NH}_2)_2]$ and $\\text{H}_2$; recovers $\\text{M}_3\\text{N}_2$"
+      },
+      {
+        "id": "D",
+        "text": "$[\\text{M(NH}_3)_6]^{2+}$ and $\\text{NH}_4^+$; recovers $\\text{M(NH}_2)_2$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Alkaline earth metals dissolve in liquid ammonia according to $\\text{M} + (x + y)\\text{NH}_3 \\rightarrow [\\text{M(NH}_3)_x]^{2+} + 2[e(\\text{NH}_3)_y]^-$, giving deep blue-black solutions from which ammoniates $[\\text{M(NH}_3)_6]^{2+}$ can be recovered."
+  }
+]

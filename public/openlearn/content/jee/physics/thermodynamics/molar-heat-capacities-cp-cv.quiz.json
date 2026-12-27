@@ -1,0 +1,158 @@
+[
+  {
+    "id": "mhc-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For an ideal gas undergoing an isobaric (constant-pressure) process, which expression correctly gives the change in internal energy $dU$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$dU = nC_V\\,dT$"
+      },
+      {
+        "id": "B",
+        "text": "$dU = nC_P\\,dT$"
+      },
+      {
+        "id": "C",
+        "text": "$dU = n(C_P + C_V)\\,dT$"
+      },
+      {
+        "id": "D",
+        "text": "$dU = 0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Internal energy $U$ of an ideal gas depends only on temperature, so $dU = nC_V\\,dT$ is applicable for all processes, including isobaric, isothermal, and adiabatic processes."
+  },
+  {
+    "id": "mhc-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If the molar heat capacities $C_P$ and $C_V$ of an ideal gas are expressed in $\\text{cal/mol/K}$ and $J$ is the mechanical equivalent of heat ($4.18\\text{ J/cal}$), what is the relation between $C_P$ and $C_V$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$C_P - C_V = R$"
+      },
+      {
+        "id": "B",
+        "text": "$C_P - C_V = RJ$"
+      },
+      {
+        "id": "C",
+        "text": "$C_P - C_V = \\frac{R}{J}$"
+      },
+      {
+        "id": "D",
+        "text": "$C_P + C_V = \\frac{R}{J}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "By Mayer's relation in SI units, $C_P - C_V = R$. When $C_P$ and $C_V$ are in calories, dividing $R$ by the mechanical equivalent of heat $J = 4.18\\text{ J/cal}$ gives $C_P - C_V = \\frac{R}{J}$."
+  },
+  {
+    "id": "mhc-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An ideal gas has an adiabatic exponent $\\gamma = \\frac{7}{5}$. What is its molar heat capacity at constant pressure $C_P$ in terms of the universal gas constant $R$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{3R}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{5R}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{7R}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{7R}{5}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using $C_P = \\frac{\\gamma R}{\\gamma - 1}$ with $\\gamma = \\frac{7}{5}$, we get $C_P = \\frac{(7/5)R}{(7/5) - 1} = \\frac{(7/5)R}{2/5} = \\frac{7R}{2}$."
+  },
+  {
+    "id": "mhc-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "An ideal gas goes from an initial state $i$ to a final state $f$ ($T_f > T_i$) via two paths on a $P$-$V$ diagram. Path 1 lies entirely above Path 2. How do the molar heat capacities $C_1$ and $C_2$ compare?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$C_1 < C_2$"
+      },
+      {
+        "id": "B",
+        "text": "$C_1 = C_2$"
+      },
+      {
+        "id": "C",
+        "text": "$C_1 > C_2$"
+      },
+      {
+        "id": "D",
+        "text": "Cannot be determined without knowing the gas atomicity"
+      }
+    ],
+    "answer": "C",
+    "solution": "Both paths share states $i$ and $f$, so $\\Delta U_1 = \\Delta U_2$ and $\\Delta T$ is the same. Since Path 1 lies above Path 2 on the $P$-$V$ diagram, the area under Path 1 is greater, meaning $W_1 > W_2$. By the First Law ($\\Delta Q = \\Delta U + W$), $\\Delta Q_1 > \\Delta Q_2$, and since $\\Delta Q = nC\\Delta T$ with $\\Delta T > 0$, $C_1 > C_2$."
+  },
+  {
+    "id": "mhc-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A gas mixture consists of $2\\text{ mol}$ of a monoatomic gas ($\\gamma_1 = \\frac{5}{3}$) and $3\\text{ mol}$ of a diatomic gas at ordinary temperature ($\\gamma_2 = \\frac{7}{5}$). What is the adiabatic exponent $\\gamma_{\\text{mix}}$ of the mixture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{15}{11}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{21}{15}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{31}{21}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{11}{7}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using $\\frac{n_1 + n_2}{\\gamma_{\\text{mix}} - 1} = \\frac{n_1}{\\gamma_1 - 1} + \\frac{n_2}{\\gamma_2 - 1}$: $\\frac{5}{\\gamma_{\\text{mix}} - 1} = \\frac{2}{(5/3) - 1} + \\frac{3}{(7/5) - 1} = 3 + \\frac{15}{2} = \\frac{21}{2}$. Thus $\\gamma_{\\text{mix}} - 1 = \\frac{10}{21}$, giving $\\gamma_{\\text{mix}} = 1 + \\frac{10}{21} = \\frac{31}{21}$."
+  },
+  {
+    "id": "mhc-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In a mixture of $1\\text{ mol}$ of $\\text{N}_2$ and $1\\text{ mol}$ of $\\text{O}_2$, $50\\%$ of the $\\text{O}_2$ dissociates into monoatomic oxygen atoms $\\text{O}$. What is $(C_V)_{\\text{mix}}$ of the resulting mixture?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1.8R$"
+      },
+      {
+        "id": "B",
+        "text": "$2.1R$"
+      },
+      {
+        "id": "C",
+        "text": "$2.5R$"
+      },
+      {
+        "id": "D",
+        "text": "$3.1R$"
+      }
+    ],
+    "answer": "B",
+    "solution": "After $50\\%$ dissociation of $1\\text{ mol}$ $\\text{O}_2$, there are $1\\text{ mol}$ of $\\text{O}$ atoms (monoatomic, $C_{V1} = \\frac{3R}{2}$) and $1 + 0.5 = 1.5\\text{ mol}$ of diatomic molecules ($\\text{N}_2$ and remaining $\\text{O}_2$, $C_{V2} = \\frac{5R}{2}$). Therefore, $(C_V)_{\\text{mix}} = \\frac{1(3R/2) + 1.5(5R/2)}{1 + 1.5} = \\frac{5.25R}{2.5} = 2.1R$."
+  }
+]

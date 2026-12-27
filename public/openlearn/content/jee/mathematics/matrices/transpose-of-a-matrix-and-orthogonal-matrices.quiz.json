@@ -1,0 +1,158 @@
+[
+  {
+    "id": "matt-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $A = [a_{ij}]$ is a matrix of order $3 \\times 5$, what is the order of $A^T$ and which element of $A$ appears at the $(4, 2)$ position of $A^T$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Order $5 \\times 3$, element $a_{24}$"
+      },
+      {
+        "id": "B",
+        "text": "Order $5 \\times 3$, element $a_{42}$"
+      },
+      {
+        "id": "C",
+        "text": "Order $3 \\times 5$, element $a_{24}$"
+      },
+      {
+        "id": "D",
+        "text": "Order $3 \\times 5$, element $a_{42}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For any matrix $A = [a_{ij}]_{m \\times n}$, its transpose $A^T = [a_{ji}]_{n \\times m}$ swaps the number of rows and columns, giving order $5 \\times 3$. The $(4, 2)$ element of $A^T$ is $a_{24}$."
+  },
+  {
+    "id": "matt-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $A$ is an orthogonal matrix, then $\\det(A)$ can take which of the following values?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$ only"
+      },
+      {
+        "id": "B",
+        "text": "$1$ only"
+      },
+      {
+        "id": "C",
+        "text": "$1$ or $-1$"
+      },
+      {
+        "id": "D",
+        "text": "Any non-zero real number"
+      }
+    ],
+    "answer": "C",
+    "solution": "Since $A$ is orthogonal, $AA^T = I$. Taking determinants gives $\\det(A)\\det(A^T) = 1$. Since $\\det(A^T) = \\det(A)$, we get $(\\det(A))^2 = 1$, so $\\det(A) = 1$ or $-1$."
+  },
+  {
+    "id": "matt-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "If $A$ and $B$ are matrices of order $m \\times n$ and $n \\times m$ respectively (with $m \\ne n$), then the order of the matrix $B^T (A^T)^T$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$m \\times n$"
+      },
+      {
+        "id": "B",
+        "text": "$m \\times m$"
+      },
+      {
+        "id": "C",
+        "text": "$n \\times n$"
+      },
+      {
+        "id": "D",
+        "text": "Not defined"
+      }
+    ],
+    "answer": "D",
+    "solution": "Since $B$ has order $n \\times m$, $B^T$ has order $m \\times n$. Also $(A^T)^T = A$, which has order $m \\times n$. In the product $B^T (A^T)^T$, the number of columns of the pre-factor ($n$) does not equal the number of rows of the post-factor ($m$), so the product is not defined."
+  },
+  {
+    "id": "matt-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Let $A = \\begin{bmatrix} 2 & -1 \\\\ -7 & 4 \\end{bmatrix}$ and $B = \\begin{bmatrix} 4 & 1 \\\\ 7 & 2 \\end{bmatrix}$. Then $B^T A^T$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "a null matrix"
+      },
+      {
+        "id": "B",
+        "text": "an identity matrix"
+      },
+      {
+        "id": "C",
+        "text": "a scalar matrix, but not an identity matrix"
+      },
+      {
+        "id": "D",
+        "text": "such that $\\text{Tr}(B^T A^T) = 4$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Taking transposes gives $A^T = \\begin{bmatrix} 2 & -7 \\\\ -1 & 4 \\end{bmatrix}$ and $B^T = \\begin{bmatrix} 4 & 7 \\\\ 1 & 2 \\end{bmatrix}$. Multiplying them: $B^T A^T = \\begin{bmatrix} 8-7 & -28+28 \\\\ 2-2 & -7+8 \\end{bmatrix} = \\begin{bmatrix} 1 & 0 \\\\ 0 & 1 \\end{bmatrix}$, which is an identity matrix."
+  },
+  {
+    "id": "matt-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $A = \\begin{bmatrix} 0 & 2q & r \\\\ p & q & -r \\\\ p & -q & r \\end{bmatrix}$. If $AA^T = I_3$, then $|p|$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{\\sqrt{2}}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{\\sqrt{5}}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{\\sqrt{6}}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{\\sqrt{3}}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Since $AA^T = I_3$, $A$ is an orthogonal matrix, so its columns are unit vectors ($A^T A = I_3$). For the first column, $0^2 + p^2 + p^2 = 1 \\implies 2p^2 = 1 \\implies p^2 = \\frac{1}{2} \\implies |p| = \\frac{1}{\\sqrt{2}}$."
+  },
+  {
+    "id": "matt-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $P = \\begin{bmatrix} \\frac{\\sqrt{3}}{2} & \\frac{1}{2} \\\\ -\\frac{1}{2} & \\frac{\\sqrt{3}}{2} \\end{bmatrix}$, $A = \\begin{bmatrix} 1 & 1 \\\\ 0 & 1 \\end{bmatrix}$, $Q = P A P^T$, and $x = P^T Q^{2005} P$, then $x$ equals:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\begin{bmatrix} 1 & 2005 \\\\ 0 & 1 \\end{bmatrix}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\begin{bmatrix} 4 + 2005\\sqrt{3} & 6015 \\\\ 2005 & 4 - 2005\\sqrt{3} \\end{bmatrix}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{4}\\begin{bmatrix} 2 + \\sqrt{3} & 1 \\\\ -1 & 2 - \\sqrt{3} \\end{bmatrix}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{4}\\begin{bmatrix} 2005 & 2 - \\sqrt{3} \\\\ 2 + \\sqrt{3} & 2005 \\end{bmatrix}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "First, $P P^T = I_2$, so $P$ is orthogonal and $P^T P = I_2$. Thus $Q^2 = P A P^T P A P^T = P A^2 P^T$, and by induction $Q^{2005} = P A^{2005} P^T$. Therefore $x = P^T (P A^{2005} P^T) P = A^{2005} = \\begin{bmatrix} 1 & 2005 \\\\ 0 & 1 \\end{bmatrix}$."
+  }
+]

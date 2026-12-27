@@ -1,0 +1,158 @@
+[
+  {
+    "id": "ggs-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Six married couples are sitting in a room. In how many ways can $4$ people be selected so that no married couple is formed?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$240$"
+      },
+      {
+        "id": "B",
+        "text": "$280$"
+      },
+      {
+        "id": "C",
+        "text": "$255$"
+      },
+      {
+        "id": "D",
+        "text": "$480$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Select $4$ distinct couples out of $6$ in ${}^6C_4 = 15$ ways, then choose $1$ person from each selected couple in ${}^2C_1 = 2$ ways. Total ways $= 15 \\times 2^4 = 15 \\times 16 = 240$."
+  },
+  {
+    "id": "ggs-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "An ant travels along grid lines parallel to the coordinate axes from $(1, 1)$ to $(4, 5)$. How many shortest paths are possible?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$18$"
+      },
+      {
+        "id": "B",
+        "text": "$35$"
+      },
+      {
+        "id": "C",
+        "text": "$70$"
+      },
+      {
+        "id": "D",
+        "text": "$126$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The ant must take $4 - 1 = 3$ horizontal ($H$) steps and $5 - 1 = 4$ vertical ($V$) steps, for a total of $7$ steps. The number of shortest paths is $\\frac{7!}{3!4!} = {}^7C_3 = 35$."
+  },
+  {
+    "id": "ggs-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Given six line segments of lengths $2, 3, 4, 5, 6, 7$ units, how many triangles can be formed using these segments?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$13$"
+      },
+      {
+        "id": "B",
+        "text": "$14$"
+      },
+      {
+        "id": "C",
+        "text": "$15$"
+      },
+      {
+        "id": "D",
+        "text": "$16$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Total ways to choose $3$ segments is ${}^6C_3 = 20$. The $7$ triples that fail the triangle inequality ($a + b > c$) are $(2,3,5)$, $(2,3,6)$, $(2,3,7)$, $(2,4,6)$, $(2,4,7)$, $(2,5,7)$, and $(3,4,7)$. Thus, valid triangles $= 20 - 7 = 13$."
+  },
+  {
+    "id": "ggs-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Let $X = \\{1, 2, 3, \\dots, 10\\}$. Find the number of pairs $\\{A, B\\}$ such that $A \\subseteq X$, $B \\subseteq X$, $A \\neq B$, and $A \\cap B = \\{5, 7, 8\\}$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$3^7$"
+      },
+      {
+        "id": "B",
+        "text": "$3^7 - 1$"
+      },
+      {
+        "id": "C",
+        "text": "$3^{10} - 1$"
+      },
+      {
+        "id": "D",
+        "text": "$2^7 - 1$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Fix $A \\cap B = \\{5, 7, 8\\}$. Each of the remaining $7$ elements can be placed in $A \\setminus B$, $B \\setminus A$, or $X \\setminus (A \\cup B)$ in $3^7$ ways. Subtracting the $1$ case where all $7$ elements go to $X \\setminus (A \\cup B)$ (which gives $A = B = \\{5, 7, 8\\}$) yields $3^7 - 1$."
+  },
+  {
+    "id": "ggs-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "There are $n$ intermediate stations on a railway line ($n \\ge 5$). In how many ways can a train stop at $3$ of these intermediate stations such that no two of the chosen stations are consecutive?",
+    "options": [
+      {
+        "id": "A",
+        "text": "${}^nC_3 - (n-2)$"
+      },
+      {
+        "id": "B",
+        "text": "$(n-2)^2$"
+      },
+      {
+        "id": "C",
+        "text": "${}^{n-2}C_3$"
+      },
+      {
+        "id": "D",
+        "text": "${}^{n-1}C_3$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Unrestricted stops $= {}^nC_3$. Stops with at least two consecutive stations $= (n-1)(n-2) - (n-2) = (n-2)^2$. Subtracting gives ${}^nC_3 - (n-2)^2 = \\frac{(n-2)(n-3)(n-4)}{6} = {}^{n-2}C_3$."
+  },
+  {
+    "id": "ggs-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Let $X = \\{1, 2, 3, \\dots, 2017\\}$. How many unordered pairs of subsets $A$ and $B$ of $X$ satisfy $A \\cup B \\subset X$ (proper subset of $X$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{4^{2017} - 3^{2017} + 2^{2017} - 1}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{4^{2017} - 3^{2017}}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{4^{2017} - 3^{2017} + 2^{2017}}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$4^{2017} - 3^{2017} - 1$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Ordered pairs with $A \\cup B \\subset X$ equal $4^{2017} - 3^{2017}$. Among these, $2^{2017} - 1$ pairs satisfy $A = B \\subset X$ and are not duplicated. Thus, the number of unordered pairs is $\\frac{(4^{2017} - 3^{2017}) - (2^{2017} - 1)}{2} + (2^{2017} - 1) = \\frac{4^{2017} - 3^{2017} + 2^{2017} - 1}{2}$."
+  }
+]

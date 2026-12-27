@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cpr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which pair of monomers undergoes condensation polymerisation to form Nylon-6,6?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Caprolactam and ethylene glycol"
+      },
+      {
+        "id": "B",
+        "text": "Adipic acid and hexamethylene diamine"
+      },
+      {
+        "id": "C",
+        "text": "Terephthalic acid and ethylene glycol"
+      },
+      {
+        "id": "D",
+        "text": "Phenol and excess formaldehyde"
+      }
+    ],
+    "answer": "B",
+    "solution": "Nylon-6,6 is a polyamide copolymer formed by heating adipic acid ($\\text{HOOC}-(\\text{CH}_2)_4-\\text{COOH}$) and hexamethylene diamine ($\\text{H}_2\\text{N}-(\\text{CH}_2)_6-\\text{NH}_2$), eliminating water."
+  },
+  {
+    "id": "cpr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which polymer is specifically used for making unbreakable crockery?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Novolac"
+      },
+      {
+        "id": "B",
+        "text": "Glyptal"
+      },
+      {
+        "id": "C",
+        "text": "Melamine-formaldehyde resin"
+      },
+      {
+        "id": "D",
+        "text": "Nylon-6"
+      }
+    ],
+    "answer": "C",
+    "solution": "Melamine-formaldehyde resin, formed from melamine and formaldehyde ($\\text{HCHO}$), is used for making unbreakable crockery."
+  },
+  {
+    "id": "cpr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How do the monomers of Dacron (Terylene) and Glyptal differ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dacron uses adipic acid, whereas Glyptal uses phthalic acid"
+      },
+      {
+        "id": "B",
+        "text": "Dacron uses terephthalic acid, whereas Glyptal uses phthalic acid"
+      },
+      {
+        "id": "C",
+        "text": "Dacron uses hexamethylene diamine, whereas Glyptal uses ethylene glycol"
+      },
+      {
+        "id": "D",
+        "text": "Dacron uses formaldehyde, whereas Glyptal uses terephthalic acid"
+      }
+    ],
+    "answer": "B",
+    "solution": "Both Dacron and Glyptal use ethylene glycol ($\\text{HO}-\\text{CH}_2\\text{CH}_2-\\text{OH}$), but Dacron uses terephthalic acid (para-isomer) while Glyptal uses phthalic acid (ortho-isomer)."
+  },
+  {
+    "id": "cpr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the preparation of urea-formaldehyde resin, what is the intermediate formed when $\\text{H}_2\\text{N}-\\text{CO}-\\text{NH}_2$ reacts with $\\text{HCHO}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{H}_2\\text{N}-\\text{CO}-\\text{NH}-\\text{CH}_2-\\text{OH}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{HO}-\\text{CH}_2-\\text{CH}_2-\\text{OH}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{H}_2\\text{N}-(\\text{CH}_2)_5-\\text{COOH}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{HOOC}-(\\text{CH}_2)_8-\\text{COOH}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Urea ($\\text{H}_2\\text{N}-\\text{CO}-\\text{NH}_2$) reacts with formaldehyde ($\\text{HCHO}$) to form the methylolurea intermediate $\\text{H}_2\\text{N}-\\text{CO}-\\text{NH}-\\text{CH}_2-\\text{OH}$, which then condenses into $(-\\text{NH}-\\text{CO}-\\text{NH}-\\text{CH}_2-)_n$."
+  },
+  {
+    "id": "cpr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which statement correctly contrasts Novolac with Bakelite and Nylon-6,6?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Novolac is a cross-linked polymer used in electrical switches, whereas Bakelite is linear"
+      },
+      {
+        "id": "B",
+        "text": "Novolac is a linear phenol-formaldehyde polymer used in paints, whereas Bakelite is a cross-linked network formed with excess formaldehyde"
+      },
+      {
+        "id": "C",
+        "text": "Both Novolac and Nylon-6,6 are three-dimensional network polymers held together by hydrogen bonds"
+      },
+      {
+        "id": "D",
+        "text": "Novolac is formed by addition polymerisation, whereas Bakelite is formed by condensation polymerisation"
+      }
+    ],
+    "answer": "B",
+    "solution": "Novolac is the linear polymer obtained from phenol and formaldehyde (used in paints), whereas reacting phenol with excess formaldehyde yields Bakelite, a 3D cross-linked polymer used for electrical switches, combs, utensil handles, computer discs, and bowling balls."
+  },
+  {
+    "id": "cpr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which set of monomers and intermolecular forces correctly describes Nylon-6,10 and Dacron respectively?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nylon-6,10: $\\text{HOOC}-(\\text{CH}_2)_8-\\text{COOH} + \\text{H}_2\\text{N}-(\\text{CH}_2)_6-\\text{NH}_2$ (H-bonding); Dacron: ethylene glycol + terephthalic acid (dipole-dipole interactions)"
+      },
+      {
+        "id": "B",
+        "text": "Nylon-6,10: $\\text{HOOC}-(\\text{CH}_2)_4-\\text{COOH} + \\text{H}_2\\text{N}-(\\text{CH}_2)_6-\\text{NH}_2$ (dipole-dipole); Dacron: ethylene glycol + phthalic acid (H-bonding)"
+      },
+      {
+        "id": "C",
+        "text": "Nylon-6,10: caprolactam (H-bonding); Dacron: ethylene glycol + terephthalic acid (weakest van der Waals forces)"
+      },
+      {
+        "id": "D",
+        "text": "Nylon-6,10: $\\text{HOOC}-(\\text{CH}_2)_8-\\text{COOH} + \\text{H}_2\\text{N}-(\\text{CH}_2)_6-\\text{NH}_2$ (dipole-dipole); Dacron: ethylene glycol + terephthalic acid (H-bonding)"
+      }
+    ],
+    "answer": "A",
+    "solution": "Nylon-6,10 is a polyamide from $\\text{HOOC}-(\\text{CH}_2)_8-\\text{COOH}$ and $\\text{H}_2\\text{N}-(\\text{CH}_2)_6-\\text{NH}_2$ with intermolecular hydrogen bonding, whereas Dacron is a polyester from ethylene glycol and terephthalic acid with dipole-dipole interactions between polar $\\text{C}=\\text{O}$ groups."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "par-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the equation of the tangent to the circle $x^2 + y^2 - 3x + 10y = 15$ at the point $(4, -11)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$5x - 12y - 152 = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$5x + 12y + 112 = 0$"
+      },
+      {
+        "id": "C",
+        "text": "$12x + 5y + 7 = 0$"
+      },
+      {
+        "id": "D",
+        "text": "$5x - 12y + 152 = 0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Rewrite the circle as $S \\equiv x^2 + y^2 - 3x + 10y - 15 = 0$. Applying $T = 0$ at $(x_1, y_1) = (4, -11)$ gives $4x - 11y - \\frac{3}{2}(x + 4) + 5(y - 11) - 15 = 0$. Simplifying: $\\frac{5}{2}x - 6y - 76 = 0 \\implies 5x - 12y - 152 = 0$."
+  },
+  {
+    "id": "par-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "The slope of the tangent to the curve $x = 3t^2 + 1$, $y = t^3 - 1$ at $x = 1$ is:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\infty$"
+      },
+      {
+        "id": "D",
+        "text": "$-2$"
+      }
+    ],
+    "answer": "A",
+    "solution": "We have $\\frac{dx}{dt} = 6t$ and $\\frac{dy}{dt} = 3t^2$, so $\\frac{dy}{dx} = \\frac{3t^2}{6t} = \\frac{t}{2}$. At $x = 1$, $3t^2 + 1 = 1 \\implies t = 0$. Thus, the slope at $t = 0$ is $\\frac{0}{2} = 0$."
+  },
+  {
+    "id": "par-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Using $T = 0$, what is the equation of the tangent to the second-degree curve $x^2 + xy + y^2 - 3 = 0$ at the point $(1, 1)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x - y = 0$"
+      },
+      {
+        "id": "B",
+        "text": "$x + y = 2$"
+      },
+      {
+        "id": "C",
+        "text": "$2x + y = 3$"
+      },
+      {
+        "id": "D",
+        "text": "$x + 2y = 3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At $(1, 1)$, $1^2 + (1)(1) + 1^2 - 3 = 0$, so the point lies on the curve. Applying $T = 0$: $xx_1 + \\frac{xy_1 + yx_1}{2} + yy_1 - 3 = 0$. Substituting $(x_1, y_1) = (1, 1)$ gives $x + \\frac{x + y}{2} + y - 3 = 0 \\implies \\frac{3}{2}(x + y) = 3 \\implies x + y = 2$."
+  },
+  {
+    "id": "par-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The normal to the curve $x^2 + 2xy - 3y^2 = 0$ at $(1, 1)$:",
+    "options": [
+      {
+        "id": "A",
+        "text": "meets the curve again in the third quadrant"
+      },
+      {
+        "id": "B",
+        "text": "meets the curve again in the fourth quadrant"
+      },
+      {
+        "id": "C",
+        "text": "does not meet the curve again"
+      },
+      {
+        "id": "D",
+        "text": "meets the curve again in the second quadrant"
+      }
+    ],
+    "answer": "B",
+    "solution": "Factorizing $x^2 + 2xy - 3y^2 = 0$ gives $(x - y)(x + 3y) = 0$. The point $(1, 1)$ lies on $x - y = 0$, whose normal at $(1, 1)$ is $x + y = 2$. Solving $x + y = 2$ with the other line $x + 3y = 0$ yields $2y = -2 \\implies y = -1$ and $x = 3$. The intersection $(3, -1)$ lies in the fourth quadrant."
+  },
+  {
+    "id": "par-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If the tangent at a point $P$, with parameter $t$, on the curve $x = 4t^2 + 3$, $y = 8t^3 - 1$ ($t \\in \\mathbb{R}$), meets the curve again at a point $Q$, then the coordinates of $Q$ are:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(t^2 + 3, t^3 - 1)$"
+      },
+      {
+        "id": "B",
+        "text": "$(t^2 + 3, -t^3 - 1)$"
+      },
+      {
+        "id": "C",
+        "text": "$(16t^2 + 3, -64t^3 - 1)$"
+      },
+      {
+        "id": "D",
+        "text": "$(4t^2 + 3, -8t^3 - 1)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At parameter $t_1$, $\\frac{dy}{dx} = \\frac{24t_1^2}{8t_1} = 3t_1$. Equating this to the chord slope between $P(t_1)$ and $Q(t_2)$ gives $\\frac{8(t_1^3 - t_2^3)}{4(t_1^2 - t_2^2)} = 3t_1 \\implies \\frac{2(t_1^2 + t_1t_2 + t_2^2)}{t_1 + t_2} = 3t_1 \\implies t_1^2 + t_1t_2 - 2t_2^2 = 0$. Since $t_2 \\neq t_1$, we get $t_2 = -\\frac{t_1}{2}$. Substituting $t_2 = -\\frac{t}{2}$ gives $Q = (t^2 + 3, -t^3 - 1)$."
+  },
+  {
+    "id": "par-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "What is the equation of the normal to the curve $x = \\frac{2at^2}{1 + t^2}$, $y = \\frac{2at^3}{1 + t^2}$ at the point $t = \\frac{1}{2}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$13x - 16y = 2a$"
+      },
+      {
+        "id": "B",
+        "text": "$16x + 13y = 9a$"
+      },
+      {
+        "id": "C",
+        "text": "$16x - 13y = 9a$"
+      },
+      {
+        "id": "D",
+        "text": "$13x + 16y = 2a$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At $t = \\frac{1}{2}$, $x = \\frac{2a}{5}$ and $y = \\frac{a}{5}$. Differentiating w.r.t. $t$ gives $\\frac{dx}{dt} = \\frac{4at}{(1 + t^2)^2}$ and $\\frac{dy}{dt} = \\frac{2at^2(3 + t^2)}{(1 + t^2)^2}$, so $\\frac{dy}{dx} = \\frac{1}{2}t(3 + t^2)$. At $t = \\frac{1}{2}$, $\\frac{dy}{dx} = \\frac{13}{16}$. The normal has equation $\\left(y - \\frac{a}{5}\\right)\\left(\\frac{13}{16}\\right) + \\left(x - \\frac{2a}{5}\\right) = 0 \\implies 16x + 13y = 9a$."
+  }
+]

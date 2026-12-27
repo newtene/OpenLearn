@@ -1,0 +1,158 @@
+[
+  {
+    "id": "esph-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Esters ($RCOOR$) are derivatives of carboxylic acids in which the $-OH$ group is replaced by which group?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$-OR$ (where $R$ may be an alkyl or aryl group)"
+      },
+      {
+        "id": "B",
+        "text": "$-NH_2$"
+      },
+      {
+        "id": "C",
+        "text": "$-Cl$"
+      },
+      {
+        "id": "D",
+        "text": "$-OCOR$"
+      }
+    ],
+    "answer": "A",
+    "solution": "An ester is a carboxylic acid derivative in which the hydroxyl ($-OH$) part of the carboxylic group is replaced by an $-OR$ group, where $R$ may be an alkyl or aryl group."
+  },
+  {
+    "id": "esph-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which reagent reacts with a carboxylic acid $RCOOH$ in ether to form a methyl ester ($RCOOCH_3$) with the evolution of $N_2$ gas?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$C_2H_5OH$ in conc. $H_2SO_4$"
+      },
+      {
+        "id": "B",
+        "text": "$CH_2N_2$ (diazomethane)"
+      },
+      {
+        "id": "C",
+        "text": "$C_5H_5N$ (pyridine)"
+      },
+      {
+        "id": "D",
+        "text": "Aqueous $NaOH$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Carboxylic acids react with diazomethane ($CH_2N_2$) in the presence of ether to give methyl esters ($RCOOCH_3$) and nitrogen gas ($N_2$): $RCOOH + CH_2N_2 \\xrightarrow{\\text{ether}} RCOOCH_3 + N_2$."
+  },
+  {
+    "id": "esph-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Why are esters less reactive toward nucleophilic hydrolysis than acid chlorides?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The carbonyl oxygen in esters cannot be protonated"
+      },
+      {
+        "id": "B",
+        "text": "Esters have a larger $+\\delta$ charge on the carbonyl carbon"
+      },
+      {
+        "id": "C",
+        "text": "Esters have a smaller $+\\delta$ charge on the carbonyl carbon"
+      },
+      {
+        "id": "D",
+        "text": "Esters form dimers through hydrogen bonding"
+      }
+    ],
+    "answer": "C",
+    "solution": "Esters are less reactive than acid chlorides because the magnitude of the $+\\delta$ charge on the carbonyl carbon is smaller in esters, so hydrolysis requires acidic or basic conditions."
+  },
+  {
+    "id": "esph-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When an acid anhydride $(RCO)_2O$ reacts with ethanol ($C_2H_5OH$) in the presence of pyridine ($C_5H_5N$), what are the products?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$RCOOC_2H_5 + HCl$"
+      },
+      {
+        "id": "B",
+        "text": "$RCOOC_2H_5 + H_2O$"
+      },
+      {
+        "id": "C",
+        "text": "$RCOOC_2H_5 + RCOOH$"
+      },
+      {
+        "id": "D",
+        "text": "$RCOOCH_3 + N_2$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Reacting an acid anhydride $(RCO)_2O$ with $C_2H_5OH$ in pyridine ($C_5H_5N$) produces the ethyl ester $RCOOC_2H_5$ and one equivalent of the carboxylic acid $RCOOH$."
+  },
+  {
+    "id": "esph-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the acid-catalyzed Fischer esterification mechanism ($RCOOH + R'OH$ in conc. $H_2SO_4$), what is the correct sequence of steps after protonation of the carbonyl oxygen?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Water elimination $\\rightarrow$ alcohol addition $\\rightarrow$ proton transfer $\\rightarrow$ deprotonation"
+      },
+      {
+        "id": "B",
+        "text": "Alcohol addition $\\rightarrow$ proton transfer $\\rightarrow$ water elimination $\\rightarrow$ deprotonation"
+      },
+      {
+        "id": "C",
+        "text": "Deprotonation $\\rightarrow$ alcohol addition $\\rightarrow$ water elimination $\\rightarrow$ proton transfer"
+      },
+      {
+        "id": "D",
+        "text": "Alcohol addition $\\rightarrow$ water elimination $\\rightarrow$ deprotonation $\\rightarrow$ proton transfer"
+      }
+    ],
+    "answer": "B",
+    "solution": "After protonation of the carbonyl oxygen, the mechanism proceeds via nucleophilic addition of the alcohol ($R'OH$), proton transfer to form $-OH_2^+$, elimination of water ($H_2O$), and final deprotonation to yield the ester."
+  },
+  {
+    "id": "esph-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which step in the basic hydrolysis (saponification) of an ester ($RCOOR'$) makes the overall reaction irreversible?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Nucleophilic attack of $OH^-$ on the carbonyl carbon"
+      },
+      {
+        "id": "B",
+        "text": "Protonation of the carbonyl oxygen by water"
+      },
+      {
+        "id": "C",
+        "text": "Elimination of the alkoxy group ($R'O^-$) from the tetrahedral intermediate"
+      },
+      {
+        "id": "D",
+        "text": "Deprotonation of the carboxylic acid ($RCOOH$) by the alkoxide ion ($R'O^-$) to form a carboxylate ion ($RCOO^-$)"
+      }
+    ],
+    "answer": "D",
+    "solution": "In basic hydrolysis, after $OH^-$ attacks and $R'O^-$ is eliminated to give $RCOOH + R'O^-$, the alkoxide ion irreversibly deprotonates the carboxylic acid to form the carboxylate ion ($RCOO^-$) and alcohol ($R'OH$)."
+  }
+]

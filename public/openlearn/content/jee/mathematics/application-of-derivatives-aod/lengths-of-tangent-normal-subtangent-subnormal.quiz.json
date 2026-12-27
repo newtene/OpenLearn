@@ -1,0 +1,158 @@
+[
+  {
+    "id": "len-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Let $P(h, k)$ be a point on the curve $y = f(x)$ where the slope of the tangent is $m \\neq 0$. What are the coordinates of the point $T$ where the tangent at $P$ meets the $x$-axis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\left(h - \\frac{k}{m}, 0\\right)$"
+      },
+      {
+        "id": "B",
+        "text": "$(h + mk, 0)$"
+      },
+      {
+        "id": "C",
+        "text": "$\\left(h + \\frac{k}{m}, 0\\right)$"
+      },
+      {
+        "id": "D",
+        "text": "$(h - mk, 0)$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The equation of the tangent at $P(h, k)$ is $y - k = m(x - h)$. Putting $y = 0$ gives $-k = m(x - h)$, so $x = h - \\frac{k}{m}$. Thus $T = \\left(h - \\frac{k}{m}, 0\\right)$."
+  },
+  {
+    "id": "len-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "At a point $P(3, -4)$ on a curve $y = f(x)$, the slope of the tangent is $m = 2$. What is the length of the subnormal at $P$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2$"
+      },
+      {
+        "id": "B",
+        "text": "$6$"
+      },
+      {
+        "id": "C",
+        "text": "$8$"
+      },
+      {
+        "id": "D",
+        "text": "$4\\sqrt{5}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The length of the subnormal is $MN = |km|$. Substituting $k = -4$ and $m = 2$ gives $MN = |(-4)(2)| = |-8| = 8$."
+  },
+  {
+    "id": "len-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "At any point on a curve $y = f(x)$ (with $y \\neq 0$ and $\\frac{dy}{dx} \\neq 0$), the ratio $\\frac{\\text{Length of subnormal}}{\\text{Length of subtangent}}$ is equal to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "the abscissa of that point"
+      },
+      {
+        "id": "B",
+        "text": "the ordinate of that point"
+      },
+      {
+        "id": "C",
+        "text": "the square of the slope of the tangent at that point"
+      },
+      {
+        "id": "D",
+        "text": "the slope of the normal at that point"
+      }
+    ],
+    "answer": "C",
+    "solution": "Length of subnormal is $|y \\frac{dy}{dx}|$ and length of subtangent is $\\left|\\frac{y}{dy/dx}\\right|$. Dividing gives $\\frac{|y \\frac{dy}{dx}|}{|y / (dy/dx)|} = \\left(\\frac{dy}{dx}\\right)^2$, which is the square of the slope of the tangent."
+  },
+  {
+    "id": "len-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the length of the tangent to the curve $x = a(\\theta + \\sin\\theta)$, $y = a(1 - \\cos\\theta)$ at the point with parameter $\\theta$ (for $a > 0$ and $0 < \\theta < 2\\pi$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2a\\sin\\frac{\\theta}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$a\\sin\\theta$"
+      },
+      {
+        "id": "C",
+        "text": "$2a\\sin\\theta$"
+      },
+      {
+        "id": "D",
+        "text": "$a\\cos\\theta$"
+      }
+    ],
+    "answer": "A",
+    "solution": "We have $\\frac{dx}{d\\theta} = a(1 + \\cos\\theta)$ and $\\frac{dy}{d\\theta} = a\\sin\\theta$, so $\\frac{dy}{dx} = \\frac{\\sin\\theta}{1 + \\cos\\theta} = \\tan\\frac{\\theta}{2}$. Then $PT = |y|\\sqrt{1 + \\cot^2\\frac{\\theta}{2}} = 2a\\sin^2\\frac{\\theta}{2} \\cdot \\csc\\frac{\\theta}{2} = 2a\\sin\\frac{\\theta}{2}$."
+  },
+  {
+    "id": "len-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For the curve $y = a \\ln(x^2 - a^2)$ (with $a > 0$ and $x_1 > a$), what is the sum of the lengths of the tangent and subtangent at the point $(x_1, y_1)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\left|\\frac{x_1 y_1}{a}\\right|$"
+      },
+      {
+        "id": "B",
+        "text": "$\\left|\\frac{x_1^2 y_1}{a^2}\\right|$"
+      },
+      {
+        "id": "C",
+        "text": "$\\left|\\frac{a y_1}{x_1}\\right|$"
+      },
+      {
+        "id": "D",
+        "text": "$\\left|\\frac{2 x_1 y_1}{a}\\right|$"
+      }
+    ],
+    "answer": "A",
+    "solution": "At $(x_1, y_1)$, $m = \\frac{2ax_1}{x_1^2 - a^2}$. Then $PT + TM = |y_1|\\sqrt{1 + \\frac{(x_1^2 - a^2)^2}{4a^2 x_1^2}} + \\left|\\frac{y_1(x_1^2 - a^2)}{2ax_1}\\right| = |y_1|\\frac{x_1^2 + a^2}{2ax_1} + |y_1|\\frac{x_1^2 - a^2}{2ax_1} = \\frac{|y_1|(2x_1^2)}{2ax_1} = \\left|\\frac{x_1 y_1}{a}\\right|$."
+  },
+  {
+    "id": "len-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If the initial ordinate of the tangent to a curve $y = f(x)$ at $P(x, y)$ is equal to $2y$, what is the slope $\\frac{dy}{dx}$ at $P$ (for $x \\neq 0$)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{y}{x}$"
+      },
+      {
+        "id": "B",
+        "text": "$-\\frac{y}{x}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2y}{x}$"
+      },
+      {
+        "id": "D",
+        "text": "$-\\frac{2y}{x}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The initial ordinate is the $y$-intercept of the tangent at $P(x, y)$, given by $OA = y - x\\frac{dy}{dx}$. Setting $y - x\\frac{dy}{dx} = 2y$ gives $-x\\frac{dy}{dx} = y$, so $\\frac{dy}{dx} = -\\frac{y}{x}$."
+  }
+]

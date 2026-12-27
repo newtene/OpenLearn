@@ -1,0 +1,158 @@
+[
+  {
+    "id": "haf-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a $\\triangle ABC$ with sides $a = 5$, $b = 6$, and $c = 7$, what is the value of $\\sin\\frac{A}{2}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{\\sqrt{7}}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2}{\\sqrt{7}}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\sqrt{\\frac{6}{7}}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{7}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The semi-perimeter is $s = \\frac{5 + 6 + 7}{2} = 9$. Then $s - b = 9 - 6 = 3$ and $s - c = 9 - 7 = 2$. Using $\\sin\\frac{A}{2} = \\sqrt{\\frac{(s - b)(s - c)}{bc}}$, we get $\\sin\\frac{A}{2} = \\sqrt{\\frac{3 \\times 2}{6 \\times 7}} = \\sqrt{\\frac{6}{42}} = \\frac{1}{\\sqrt{7}}$."
+  },
+  {
+    "id": "haf-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a $\\triangle ABC$ with sides $a = 4$, $b = 5$, and $c = 6$, what is the value of $\\cos\\frac{B}{2}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{5}{8}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{5}{4\\sqrt{2}}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{\\sqrt{7}}{4\\sqrt{2}}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{3}{4\\sqrt{2}}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "We have $s = \\frac{4 + 5 + 6}{2} = \\frac{15}{2}$ and $s - b = \\frac{15}{2} - 5 = \\frac{5}{2}$. Using $\\cos\\frac{B}{2} = \\sqrt{\\frac{s(s - b)}{ca}}$, we get $\\cos\\frac{B}{2} = \\sqrt{\\frac{(15/2)(5/2)}{6 \\times 4}} = \\sqrt{\\frac{75}{96}} = \\sqrt{\\frac{25}{32}} = \\frac{5}{4\\sqrt{2}}$."
+  },
+  {
+    "id": "haf-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In a $\\triangle ABC$, if $c\\cos^2\\frac{A}{2} + a\\cos^2\\frac{C}{2} = \\frac{3b}{2}$, then the sides $a, b, c$ are in:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arithmetic Progression (A.P.)"
+      },
+      {
+        "id": "B",
+        "text": "Geometric Progression (G.P.)"
+      },
+      {
+        "id": "C",
+        "text": "Harmonic Progression (H.P.)"
+      },
+      {
+        "id": "D",
+        "text": "None of these"
+      }
+    ],
+    "answer": "A",
+    "solution": "Rewriting $\\cos^2\\frac{A}{2} = \\frac{1 + \\cos A}{2}$ and $\\cos^2\\frac{C}{2} = \\frac{1 + \\cos C}{2}$, the equation becomes $\\frac{c}{2}(1 + \\cos A) + \\frac{a}{2}(1 + \\cos C) = \\frac{3b}{2}$, so $a + c + (c\\cos A + a\\cos C) = 3b$. By the Projection Formula, $c\\cos A + a\\cos C = b$, which gives $a + c + b = 3b \\implies a + c = 2b$. Hence $a, b, c$ are in A.P."
+  },
+  {
+    "id": "haf-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In $\\triangle ABC$, $CD$ is the internal angle bisector of $\\angle ACB$. If $a = 6$, $b = 3$, and $C = 60^\\circ$, what is the length of $CD$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sqrt{3}$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\sqrt{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$3\\sqrt{3}$"
+      },
+      {
+        "id": "D",
+        "text": "$4$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using the angle bisector formula $CD = \\frac{2ab\\cos(C/2)}{a + b}$ with $a = 6$, $b = 3$, and $C/2 = 30^\\circ$, we get $CD = \\frac{2 \\times 6 \\times 3 \\times \\cos 30^\\circ}{6 + 3} = \\frac{36 \\times (\\sqrt{3}/2)}{9} = 2\\sqrt{3}$."
+  },
+  {
+    "id": "haf-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $\\Delta$ is the area of a triangle with semi-perimeter $s = 6\\sqrt{3}$, what is the maximum possible value of $\\Delta$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$12$"
+      },
+      {
+        "id": "B",
+        "text": "$12\\sqrt{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$18\\sqrt{3}$"
+      },
+      {
+        "id": "D",
+        "text": "$36$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Applying $\\text{AM} \\ge \\text{GM}$ to $(s - a), (s - b), (s - c) > 0$ gives $\\frac{s}{3} \\ge \\left(\\frac{\\Delta^2}{s}\\right)^{1/3}$, which simplifies to $\\Delta \\le \\frac{s^2}{3\\sqrt{3}}$. Substituting $s = 6\\sqrt{3}$ yields $\\Delta \\le \\frac{(6\\sqrt{3})^2}{3\\sqrt{3}} = \\frac{108}{3\\sqrt{3}} = \\frac{36}{\\sqrt{3}} = 12\\sqrt{3}$."
+  },
+  {
+    "id": "haf-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In $\\triangle ABC$, if $\\tan\\frac{A}{2} = \\frac{1}{2}$ and $\\tan\\frac{B}{2} = \\frac{1}{3}$, what is the value of $\\frac{a + b}{c}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{5}{6}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{6}{5}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{7}{5}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{5}{7}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Using $\\tan\\frac{A}{2} = \\frac{\\Delta}{s(s - a)}$ and $\\tan\\frac{B}{2} = \\frac{\\Delta}{s(s - b)}$, we have $\\tan\\frac{A}{2}\\tan\\frac{B}{2} = \\frac{\\Delta^2}{s^2(s - a)(s - b)} = \\frac{s(s - a)(s - b)(s - c)}{s^2(s - a)(s - b)} = \\frac{s - c}{s}$. Thus $\\frac{1}{2} \\cdot \\frac{1}{3} = \\frac{1}{6} = 1 - \\frac{c}{s}$, so $\\frac{c}{s} = \\frac{5}{6}$. Substituting $s = \\frac{a + b + c}{2}$ gives $\\frac{2c}{a + b + c} = \\frac{5}{6} \\implies 12c = 5a + 5b + 5c \\implies 7c = 5(a + b)$, hence $\\frac{a + b}{c} = \\frac{7}{5}$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "temp-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement best defines a temporary electronic displacement effect?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It operates permanently in the ground state of a molecule."
+      },
+      {
+        "id": "B",
+        "text": "It operates only under the influence of an attacking reagent and vanishes when the reagent is removed."
+      },
+      {
+        "id": "C",
+        "text": "It occurs only in aromatic rings with conjugated double bonds."
+      },
+      {
+        "id": "D",
+        "text": "It is weaker than the inductive effect and persists after the reagent leaves."
+      }
+    ],
+    "answer": "B",
+    "solution": "Temporary polarization effects (electromeric and inductomeric effects) operate only under the influence of an attacking reagent and vanish as soon as the reagent is removed."
+  },
+  {
+    "id": "temp-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which electrons are completely shifted during the electromeric effect ($E$-effect)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\sigma$ electrons"
+      },
+      {
+        "id": "B",
+        "text": "$\\pi$ electrons"
+      },
+      {
+        "id": "C",
+        "text": "Core inner-shell electrons"
+      },
+      {
+        "id": "D",
+        "text": "Non-bonding $d$-orbital electrons"
+      }
+    ],
+    "answer": "B",
+    "solution": "The electromeric effect ($E$-effect) is defined as the complete shift of $\\pi$ electrons under the influence of an attacking reagent."
+  },
+  {
+    "id": "temp-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When $\\text{Br}-\\text{Br}$ approaches a $\\text{C}=\\text{C}$ double bond, it becomes polarized into $^{\\delta+}\\text{Br}-\\text{Br}^{\\delta-}$. Which effect is responsible for this temporary polarization?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inductive effect ($I$-effect)"
+      },
+      {
+        "id": "B",
+        "text": "Mesomeric effect ($M$-effect)"
+      },
+      {
+        "id": "C",
+        "text": "Inductomeric effect ($In$-effect)"
+      },
+      {
+        "id": "D",
+        "text": "Hyperconjugation ($H$-effect)"
+      }
+    ],
+    "answer": "C",
+    "solution": "The inductomeric effect ($In$-effect) is the temporary complete shift of $\\sigma$ electrons under the influence of a reagent, which polarizes $\\text{Br}-\\text{Br}$ into $^{\\delta+}\\text{Br}-\\text{Br}^{\\delta-}$ near a $\\text{C}=\\text{C}$ bond."
+  },
+  {
+    "id": "temp-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which intermediate is formed when $\\text{CH}_2=\\text{CH}_2$ undergoes an electromeric shift in the presence of $\\text{H}^+$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\text{CH}_2^+-\\text{CH}_2^-$"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{CH}_2^+-\\text{CH}_3$"
+      },
+      {
+        "id": "C",
+        "text": "$\\text{CH}_3-\\text{CH}_3$"
+      },
+      {
+        "id": "D",
+        "text": "$\\text{CH}_2^--\\text{CH}_3$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Under the influence of $\\text{H}^+$, the $\\pi$ electrons of $\\text{CH}_2=\\text{CH}_2$ shift completely to one carbon, which bonds to $\\text{H}^+$ to form $\\text{CH}_2^+-\\text{CH}_3$. Writing $\\text{CH}_2^+-\\text{CH}_2^-$ without $\\text{H}^+$ is incorrect."
+  },
+  {
+    "id": "temp-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "During the attack of $\\text{CN}^-$ on a $\\text{C}=\\text{O}$ group, how do the $\\pi$ electrons shift?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They shift completely onto the carbon atom, giving $\\text{C}^--\\text{O}-\\text{CN}$."
+      },
+      {
+        "id": "B",
+        "text": "They shift completely onto the oxygen atom, giving $\\text{NC}-\\text{C}-\\text{O}^-$."
+      },
+      {
+        "id": "C",
+        "text": "They remain equally shared between carbon and oxygen while $\\text{CN}^-$ bonds to oxygen."
+      },
+      {
+        "id": "D",
+        "text": "They shift permanently into the $\\text{C}-\\text{C}$ $\\sigma$ framework via hyperconjugation."
+      }
+    ],
+    "answer": "B",
+    "solution": "When $\\text{CN}^-$ attacks the carbonyl carbon, the $\\pi$-electron pair of $\\text{C}=\\text{O}$ shifts completely onto the more electronegative oxygen atom, forming $\\text{NC}-\\text{C}-\\text{O}^-$."
+  },
+  {
+    "id": "temp-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which pair consists strictly of temporary electronic displacement effects?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Inductive effect and Electromeric effect"
+      },
+      {
+        "id": "B",
+        "text": "Resonance effect and Inductomeric effect"
+      },
+      {
+        "id": "C",
+        "text": "Electromeric effect and Inductomeric effect"
+      },
+      {
+        "id": "D",
+        "text": "Hyperconjugation and Inductive effect"
+      }
+    ],
+    "answer": "C",
+    "solution": "Inductive, Resonance/Mesomeric, and Hyperconjugation effects are permanent polarization effects, whereas the Electromeric ($E$-effect) and Inductomeric ($In$-effect) effects are temporary polarization effects."
+  }
+]

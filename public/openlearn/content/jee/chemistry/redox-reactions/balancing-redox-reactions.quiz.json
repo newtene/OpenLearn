@@ -1,0 +1,158 @@
+[
+  {
+    "id": "brr-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which two fundamental criteria must every balanced redox equation satisfy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Atom balance (mass balance) and charge balance"
+      },
+      {
+        "id": "B",
+        "text": "Volume balance and temperature balance"
+      },
+      {
+        "id": "C",
+        "text": "Equal number of molecules and equal oxidation states on both sides"
+      },
+      {
+        "id": "D",
+        "text": "Equal number of $\\text{H}^+$ and $\\text{OH}^-$ ions on both sides"
+      }
+    ],
+    "answer": "A",
+    "solution": "Every balanced redox equation must have the same number of atoms of each element on both sides (atom/mass balance) and the same sum of actual charges on both sides (charge balance)."
+  },
+  {
+    "id": "brr-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "When balancing a redox half-reaction in **basic medium**, how are hydrogen atoms balanced?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Add $\\text{H}^+$ ions to the hydrogen-deficient side"
+      },
+      {
+        "id": "B",
+        "text": "Add $\\text{H}_2\\text{O}$ to the hydrogen-deficient side and an equal number of $\\text{OH}^-$ ions to the opposite side"
+      },
+      {
+        "id": "C",
+        "text": "Add $\\text{OH}^-$ ions to the hydrogen-deficient side only"
+      },
+      {
+        "id": "D",
+        "text": "Add $\\text{H}_2$ gas to the hydrogen-deficient side"
+      }
+    ],
+    "answer": "B",
+    "solution": "In basic medium, hydrogen atoms are balanced by adding $\\text{H}_2\\text{O}$ molecules to the side deficient in $\\text{H}$ and an equal number of $\\text{OH}^-$ ions to the opposite side, which preserves the oxygen balance."
+  },
+  {
+    "id": "brr-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "In the balanced ionic equation for permanganate oxidizing oxalate in acidic medium, $a\\text{MnO}_4^- + b\\text{C}_2\\text{O}_4^{2-} + c\\text{H}^+ \\rightarrow d\\text{CO}_2 + e\\text{Mn}^{2+} + f\\text{H}_2\\text{O}$, what are the values of $a$, $b$, and $c$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$a = 1, b = 5, c = 8$"
+      },
+      {
+        "id": "B",
+        "text": "$a = 2, b = 5, c = 16$"
+      },
+      {
+        "id": "C",
+        "text": "$a = 2, b = 3, c = 16$"
+      },
+      {
+        "id": "D",
+        "text": "$a = 5, b = 2, c = 16$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The oxidation half-reaction is $\\text{C}_2\\text{O}_4^{2-} \\rightarrow 2\\text{CO}_2 + 2\\text{e}^-$ (multiplied by $5$) and the reduction half-reaction is $\\text{MnO}_4^- + 5\\text{e}^- + 8\\text{H}^+ \\rightarrow \\text{Mn}^{2+} + 4\\text{H}_2\\text{O}$ (multiplied by $2$). Adding them gives $2\\text{MnO}_4^- + 5\\text{C}_2\\text{O}_4^{2-} + 16\\text{H}^+ \\rightarrow 10\\text{CO}_2 + 2\\text{Mn}^{2+} + 8\\text{H}_2\\text{O}$, so $a = 2, b = 5, c = 16$."
+  },
+  {
+    "id": "brr-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When balancing $4\\text{Mg} + 2\\text{NO}_3^- + x\\text{H}^+ \\rightarrow 4\\text{Mg}^{2+} + \\text{N}_2\\text{O} + y\\text{H}_2\\text{O}$ in acidic medium, what are the values of $x$ and $y$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x = 5, y = 5$"
+      },
+      {
+        "id": "B",
+        "text": "$x = 8, y = 4$"
+      },
+      {
+        "id": "C",
+        "text": "$x = 10, y = 5$"
+      },
+      {
+        "id": "D",
+        "text": "$x = 10, y = 6$"
+      }
+    ],
+    "answer": "C",
+    "solution": "On the left side, $2\\text{NO}_3^-$ provides $6$ oxygen atoms, while $\\text{N}_2\\text{O}$ accounts for $1$ oxygen atom on the right. Thus $y = 5$ $\\text{H}_2\\text{O}$ molecules are needed on the right ($1 + 5 = 6\\text{ O}$). To balance the $10$ hydrogen atoms in $5\\text{H}_2\\text{O}$, $x = 10$ $\\text{H}^+$ ions are required on the left."
+  },
+  {
+    "id": "brr-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "For the disproportionation of chlorine in basic medium, $a\\text{Cl}_2 + b\\text{OH}^- \\rightarrow c\\text{ClO}_3^- + d\\text{Cl}^- + e\\text{H}_2\\text{O}$ (in simplest whole-number coefficients), what is the ratio $c : d$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1 : 1$"
+      },
+      {
+        "id": "B",
+        "text": "$1 : 3$"
+      },
+      {
+        "id": "C",
+        "text": "$1 : 5$"
+      },
+      {
+        "id": "D",
+        "text": "$5 : 1$"
+      }
+    ],
+    "answer": "C",
+    "solution": "In the oxidation half-reaction $\\text{Cl}_2 + 12\\text{OH}^- \\rightarrow 2\\text{ClO}_3^- + 6\\text{H}_2\\text{O} + 10\\text{e}^-$, $10\\text{e}^-$ are lost. In the reduction half-reaction $\\text{Cl}_2 + 2\\text{e}^- \\rightarrow 2\\text{Cl}^-$, multiplying by $5$ gives $10\\text{e}^-$ gained and $10\\text{Cl}^-$ formed. Adding and dividing by $2$ yields $3\\text{Cl}_2 + 6\\text{OH}^- \\rightarrow \\text{ClO}_3^- + 5\\text{Cl}^- + 3\\text{H}_2\\text{O}$, so $c : d = 1 : 5$."
+  },
+  {
+    "id": "brr-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In the balanced molecular equation $10\\text{FeSO}_4 + 2\\text{KMnO}_4 + 8\\text{H}_2\\text{SO}_4 \\rightarrow 5\\text{Fe}_2(\\text{SO}_4)_3 + 2\\text{MnSO}_4 + 8\\text{H}_2\\text{O} + \\text{K}_2\\text{SO}_4$, how many moles of $\\text{H}_2\\text{SO}_4$ are consumed per mole of $\\text{KMnO}_4$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$2$"
+      },
+      {
+        "id": "B",
+        "text": "$4$"
+      },
+      {
+        "id": "C",
+        "text": "$5$"
+      },
+      {
+        "id": "D",
+        "text": "$8$"
+      }
+    ],
+    "answer": "B",
+    "solution": "From the balanced equation, $8$ moles of $\\text{H}_2\\text{SO}_4$ react with $2$ moles of $\\text{KMnO}_4$. Dividing by $2$, $4$ moles of $\\text{H}_2\\text{SO}_4$ are consumed per mole of $\\text{KMnO}_4$ (which matches the $8\\text{H}^+$ needed per $\\text{MnO}_4^-$ in the ionic equation)."
+  }
+]

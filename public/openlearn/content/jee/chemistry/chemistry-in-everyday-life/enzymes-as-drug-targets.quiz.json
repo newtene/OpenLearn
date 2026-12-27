@@ -1,0 +1,158 @@
+[
+  {
+    "id": "enz-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which class of biomolecules do enzymes belong to, and what is their primary role in the body?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Carbohydrates that store energy"
+      },
+      {
+        "id": "B",
+        "text": "Proteins that act as biological catalysts"
+      },
+      {
+        "id": "C",
+        "text": "Lipids that form cell membranes"
+      },
+      {
+        "id": "D",
+        "text": "Nucleic acids that carry genetic information"
+      }
+    ],
+    "answer": "B",
+    "solution": "Enzymes are proteins that perform the role of biological catalysts in the body."
+  },
+  {
+    "id": "enz-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the most common role of drugs when they target enzymes in the body?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Converting enzymes into carbohydrates"
+      },
+      {
+        "id": "B",
+        "text": "Inhibiting the catalytic activity of enzymes"
+      },
+      {
+        "id": "C",
+        "text": "Breaking down all proteins in the stomach"
+      },
+      {
+        "id": "D",
+        "text": "Replacing the substrate as the final product"
+      }
+    ],
+    "answer": "B",
+    "solution": "The main role of drugs is to either increase or decrease the rate of enzyme-catalysed reactions, and inhibition of enzymes is a common role of drug action."
+  },
+  {
+    "id": "enz-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Which pair accurately describes the two main functions of an enzyme during catalysis?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Holding the substrate at the active site in a suitable position, and providing functional groups to attack the substrate"
+      },
+      {
+        "id": "B",
+        "text": "Degrading the inhibitor complex, and synthesizing new proteins"
+      },
+      {
+        "id": "C",
+        "text": "Binding to the allosteric site, and changing the shape of the substrate"
+      },
+      {
+        "id": "D",
+        "text": "Competing with drugs for receptors, and blocking nerve signals"
+      }
+    ],
+    "answer": "A",
+    "solution": "An enzyme's first function is to hold the substrate at the active site in a suitable position for effective attack by the reagent, and its second function is to provide functional groups that attack the substrate and carry out the chemical reaction."
+  },
+  {
+    "id": "enz-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "How does a competitive inhibitor prevent an enzyme-catalysed reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It binds to the allosteric site and alters the shape of the active site"
+      },
+      {
+        "id": "B",
+        "text": "It competes with the natural substrate for attachment on the active site"
+      },
+      {
+        "id": "C",
+        "text": "It destroys the substrate molecule before it reaches the enzyme"
+      },
+      {
+        "id": "D",
+        "text": "It causes the body to immediately synthesize new enzyme molecules"
+      }
+    ],
+    "answer": "B",
+    "solution": "Competitive inhibitors are drugs that compete directly with the natural substrate for attachment on the active sites of enzymes, blocking the active site."
+  },
+  {
+    "id": "enz-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A drug binds to an enzyme at a location other than the active site, making the active site unrecognisable to the natural substrate. Which terms correctly describe the drug and its binding site?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Competitive inhibitor; active site"
+      },
+      {
+        "id": "B",
+        "text": "Competitive inhibitor; allosteric site"
+      },
+      {
+        "id": "C",
+        "text": "Non-competitive inhibitor; allosteric site"
+      },
+      {
+        "id": "D",
+        "text": "Non-competitive inhibitor; active site"
+      }
+    ],
+    "answer": "C",
+    "solution": "Non-competitive inhibitors do not bind to the active site; instead, they bind to a different site called the allosteric site, changing the shape of the active site so the substrate cannot recognise it."
+  },
+  {
+    "id": "enz-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If an inhibitor forms a strong covalent bond with an enzyme that cannot be broken easily, what happens to the enzyme-inhibitor complex?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The inhibitor detaches quickly once more substrate is added"
+      },
+      {
+        "id": "B",
+        "text": "The enzyme is blocked permanently, so the body degrades the complex and synthesizes new enzyme"
+      },
+      {
+        "id": "C",
+        "text": "The active site reverses its shape and converts the inhibitor into a product"
+      },
+      {
+        "id": "D",
+        "text": "The enzyme becomes a competitive inhibitor for neighbouring enzymes"
+      }
+    ],
+    "answer": "B",
+    "solution": "When the bond formed between an enzyme and an inhibitor is a strong covalent bond that cannot be broken easily, the enzyme is blocked permanently; the body then degrades the enzyme-inhibitor complex and synthesizes new enzyme."
+  }
+]

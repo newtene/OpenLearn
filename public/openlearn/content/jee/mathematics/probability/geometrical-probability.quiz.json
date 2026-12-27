@@ -1,0 +1,158 @@
+[
+  {
+    "id": "geo-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A point is chosen uniformly at random on a line segment of length $L$. What is the probability that it lies on a sub-segment of length $l$ contained within it?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{l}{L}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{l^2}{L^2}$"
+      },
+      {
+        "id": "C",
+        "text": "$1 - \\frac{l}{L}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{L}{l}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For one-dimensional geometrical probability, the probability is the ratio of the favourable length to the total length: $P = \\frac{\\text{favourable length}}{\\text{total length}} = \\frac{l}{L}$."
+  },
+  {
+    "id": "geo-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A point is taken at random inside a circle of radius $r$. What is the probability that the point is closer to the centre than to the circumference?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{4}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{3}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{3}{4}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Let $d$ be the distance from the centre. Closer to the centre than the circumference means $d < r - d \\implies d < \\frac{r}{2}$. The favourable region is a concentric circle of radius $\\frac{r}{2}$, so $P = \\frac{\\pi(r/2)^2}{\\pi r^2} = \\frac{1}{4}$."
+  },
+  {
+    "id": "geo-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A point is selected at random inside an equilateral triangle of side length $3$. What is the probability that its distance from any corner is greater than $1$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1 - \\frac{2\\pi}{9\\sqrt{3}}$"
+      },
+      {
+        "id": "B",
+        "text": "$1 - \\frac{\\pi}{9\\sqrt{3}}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2\\pi}{9\\sqrt{3}}$"
+      },
+      {
+        "id": "D",
+        "text": "$1 - \\frac{4\\pi}{9\\sqrt{3}}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The total area of the triangle is $A = \\frac{\\sqrt{3}}{4}(3)^2 = \\frac{9\\sqrt{3}}{4}$. Each corner excludes a sector of radius $1$ and angle $\\frac{\\pi}{3}$, giving total excluded area $3 \\times \\frac{1}{2}(1)^2\\left(\\frac{\\pi}{3}\\right) = \\frac{\\pi}{2}$. Thus $P = \\frac{\\frac{9\\sqrt{3}}{4} - \\frac{\\pi}{2}}{\\frac{9\\sqrt{3}}{4}} = 1 - \\frac{2\\pi}{9\\sqrt{3}}$."
+  },
+  {
+    "id": "geo-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A sphere of radius $r$ is circumscribed about a cube. What is the probability that a point chosen at random inside the sphere lies outside the cube?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1 - \\frac{2}{\\sqrt{3}\\pi}$"
+      },
+      {
+        "id": "B",
+        "text": "$1 - \\frac{2}{3\\pi}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{2}{\\sqrt{3}\\pi}$"
+      },
+      {
+        "id": "D",
+        "text": "$1 - \\frac{4}{\\sqrt{3}\\pi}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "The space diagonal of the cube equals the sphere's diameter: $a\\sqrt{3} = 2r \\implies a = \\frac{2r}{\\sqrt{3}}$. The sphere's volume is $\\frac{4}{3}\\pi r^3$ and the cube's volume is $\\left(\\frac{2r}{\\sqrt{3}}\\right)^3 = \\frac{8r^3}{3\\sqrt{3}}$. Hence $P = \\frac{\\frac{4}{3}\\pi r^3 - \\frac{8r^3}{3\\sqrt{3}}}{\\frac{4}{3}\\pi r^3} = 1 - \\frac{2}{\\sqrt{3}\\pi}$."
+  },
+  {
+    "id": "geo-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A stick of length $l$ is broken into three parts of lengths $x$, $y$, and $l - (x + y)$. Which system of inequalities defines the favourable region in the $xy$-plane for the three parts to form a triangle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$x + y > \\frac{l}{2},\\; x < \\frac{l}{2},\\; y < \\frac{l}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$x + y < \\frac{l}{2},\\; x > 0,\\; y > 0$"
+      },
+      {
+        "id": "C",
+        "text": "$x + y > l,\\; x < \\frac{l}{2},\\; y < \\frac{l}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$x > \\frac{l}{2},\\; y > \\frac{l}{2},\\; x + y < l$"
+      }
+    ],
+    "answer": "A",
+    "solution": "By the triangle inequality: $x + y > l - (x + y) \\implies x + y > \\frac{l}{2}$; $x + l - (x + y) > y \\implies y < \\frac{l}{2}$; and $y + l - (x + y) > x \\implies x < \\frac{l}{2}$."
+  },
+  {
+    "id": "geo-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "A stick of length $l$ is broken into three parts at random. What is the probability that these three parts form a triangle?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{1}{2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{1}{3}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{1}{4}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{1}{8}$"
+      }
+    ],
+    "answer": "C",
+    "solution": "The sample space $\\{x > 0,\\; y > 0,\\; x + y < l\\}$ is a triangle of area $\\frac{l^2}{2}$. The favourable region $\\{x + y > \\frac{l}{2},\\; x < \\frac{l}{2},\\; y < \\frac{l}{2}\\}$ is a triangle of base $\\frac{l}{2}$ and height $\\frac{l}{2}$, with area $\\frac{l^2}{8}$. Therefore, $P = \\frac{l^2/8}{l^2/2} = \\frac{1}{4}$."
+  }
+]

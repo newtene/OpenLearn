@@ -1,0 +1,158 @@
+[
+  {
+    "id": "thm-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For a cell reaction to be spontaneous under standard-state conditions, what must be true about $\\Delta G^\\circ$, $K$, and $E^\\circ_{\\text{cell}}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\Delta G^\\circ < 0$, $K > 1$, $E^\\circ_{\\text{cell}} > 0$"
+      },
+      {
+        "id": "B",
+        "text": "$\\Delta G^\\circ > 0$, $K < 1$, $E^\\circ_{\\text{cell}} > 0$"
+      },
+      {
+        "id": "C",
+        "text": "$\\Delta G^\\circ < 0$, $K < 1$, $E^\\circ_{\\text{cell}} < 0$"
+      },
+      {
+        "id": "D",
+        "text": "$\\Delta G^\\circ = 0$, $K = 1$, $E^\\circ_{\\text{cell}} = 0$"
+      }
+    ],
+    "answer": "A",
+    "solution": "For a spontaneous reaction under standard-state conditions, $\\Delta G^\\circ < 0$. Since $\\Delta G^\\circ = -nFE^\\circ_{\\text{cell}}$, this requires $E^\\circ_{\\text{cell}} > 0$, and since $E^\\circ_{\\text{cell}} = \\frac{RT}{nF}\\ln K$, $E^\\circ_{\\text{cell}} > 0$ corresponds to $K > 1$."
+  },
+  {
+    "id": "thm-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "For the hydrogen electrode concentration cell $\\text{Pt}(s) \\mid \\text{H}_2(p_1) \\mid \\text{H}^+(C) \\mid \\text{H}_2(p_2) \\mid \\text{Pt}(s)$, under what condition is the cell reaction spontaneous?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$p_1 < p_2$"
+      },
+      {
+        "id": "B",
+        "text": "$p_1 > p_2$"
+      },
+      {
+        "id": "C",
+        "text": "$p_1 = p_2$"
+      },
+      {
+        "id": "D",
+        "text": "$C > p_1$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The cell EMF is $E = \\frac{2.303RT}{2F}\\log\\left(\\frac{p_1}{p_2}\\right)$. For the cell reaction to be spontaneous, $E > 0$, which requires $\\log(p_1 / p_2) > 0$, or $p_1 > p_2$."
+  },
+  {
+    "id": "thm-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "At $298\\text{ K}$, a galvanic cell involving $n = 2$ electrons has $E^\\circ_{\\text{cell}} = 0.2955\\text{ V}$. What is the equilibrium constant $K_{\\text{eq}}$ for the cell reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10^5$"
+      },
+      {
+        "id": "B",
+        "text": "$10^{10}$"
+      },
+      {
+        "id": "C",
+        "text": "$10^{15}$"
+      },
+      {
+        "id": "D",
+        "text": "$10^{20}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "At $298\\text{ K}$, $\\log K_{\\text{eq}} = \\frac{nE^\\circ_{\\text{cell}}}{0.0591} = \\frac{2 \\times 0.2955}{0.0591} = \\frac{0.591}{0.0591} = 10$. Therefore, $K_{\\text{eq}} = 10^{10}$."
+  },
+  {
+    "id": "thm-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "What is the EMF at $25^\\circ\\text{C}$ of the electrolyte concentration cell $\\text{Zn}(s) \\mid \\text{ZnSO}_4(0.001\\text{ M}) \\parallel \\text{ZnSO}_4(0.1\\text{ M}) \\mid \\text{Zn}(s)$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.0295\\text{ V}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.059\\text{ V}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.118\\text{ V}$"
+      },
+      {
+        "id": "D",
+        "text": "$-0.059\\text{ V}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For an electrolyte concentration cell with $\\text{Zn}^{2+}$ ($n = 2$) at $25^\\circ\\text{C}$, $E = \\frac{0.059}{2}\\log\\left(\\frac{C_2}{C_1}\\right) = \\frac{0.059}{2}\\log\\left(\\frac{0.1}{0.001}\\right) = \\frac{0.059}{2}\\log(100) = \\frac{0.059}{2} \\times 2 = 0.059\\text{ V}$."
+  },
+  {
+    "id": "thm-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An electrochemical cell with $n = 2$ has an EMF of $1.0\\text{ V}$ at $300\\text{ K}$ and a temperature coefficient $\\left(\\frac{dE}{dT}\\right)_P = +1.0 \\times 10^{-4}\\text{ V K}^{-1}$. Using $F = 96500\\text{ C mol}^{-1}$, what are $\\Delta S$ and $\\Delta H$ for the cell reaction?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\Delta S = +19.3\\text{ J K}^{-1}$, $\\Delta H = -187.21\\text{ kJ}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\Delta S = -19.3\\text{ J K}^{-1}$, $\\Delta H = -198.79\\text{ kJ}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\Delta S = +9.65\\text{ J K}^{-1}$, $\\Delta H = -190.10\\text{ kJ}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\Delta S = +19.3\\text{ J K}^{-1}$, $\\Delta H = -193.00\\text{ kJ}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "First, $\\Delta S = nF\\left(\\frac{dE}{dT}\\right)_P = 2 \\times 96500 \\times (1.0 \\times 10^{-4}) = +19.3\\text{ J K}^{-1}$. Next, using the Gibbs-Helmholtz equation, $\\Delta H = -nFE + nFT\\left(\\frac{dE}{dT}\\right)_P = -(2 \\times 96500 \\times 1.0) + (300 \\times 19.3) = -193000 + 5790 = -187210\\text{ J} = -187.21\\text{ kJ}$."
+  },
+  {
+    "id": "thm-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Calculate the EMF at $25^\\circ\\text{C}$ of the electrode concentration cell $\\text{Pt}(s) \\mid \\text{H}_2(4\\text{ atm}) \\mid \\text{H}^+(1\\text{ M}) \\mid \\text{H}_2(1\\text{ atm}) \\mid \\text{Pt}(s)$. (Given $\\log 2 = 0.30$ and $\\frac{2.303RT}{F} = 0.059\\text{ V}$)",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0.0354\\text{ V}$"
+      },
+      {
+        "id": "B",
+        "text": "$0.0177\\text{ V}$"
+      },
+      {
+        "id": "C",
+        "text": "$0.0089\\text{ V}$"
+      },
+      {
+        "id": "D",
+        "text": "$0.0590\\text{ V}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "For the hydrogen electrode concentration cell at $25^\\circ\\text{C}$, $E = \\frac{0.059}{2}\\log\\left(\\frac{p_1}{p_2}\\right) = \\frac{0.059}{2}\\log\\left(\\frac{4}{1}\\right) = 0.0295 \\times 2\\log 2 = 0.0295 \\times 0.60 = 0.0177\\text{ V}$."
+  }
+]

@@ -1,0 +1,158 @@
+[
+  {
+    "id": "per-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "If $f(x)$ satisfies $f(2a - x) = -f(x)$ for all $x \\in [0, a]$, what is the value of $\\int_0^{2a} f(x)\\,dx$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$0$"
+      },
+      {
+        "id": "B",
+        "text": "$2\\int_0^a f(x)\\,dx$"
+      },
+      {
+        "id": "C",
+        "text": "$-2\\int_0^a f(x)\\,dx$"
+      },
+      {
+        "id": "D",
+        "text": "$\\int_0^a f(x)\\,dx$"
+      }
+    ],
+    "answer": "A",
+    "solution": "By the Queen Property, $\\int_0^{2a} f(x)\\,dx = \\int_0^a \\bigl(f(x) + f(2a - x)\\bigr)\\,dx$. Substituting $f(2a - x) = -f(x)$ gives $\\int_0^a 0\\,dx = 0$."
+  },
+  {
+    "id": "per-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "What is the value of $\\int_{-3}^{5} e^{\\{x\\}}\\,dx$, where $\\{\\cdot\\}$ denotes the fractional part function?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$8e$"
+      },
+      {
+        "id": "B",
+        "text": "$8(e - 1)$"
+      },
+      {
+        "id": "C",
+        "text": "$2(e - 1)$"
+      },
+      {
+        "id": "D",
+        "text": "$5(e - 1)$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $e^{\\{x\\}}$ is periodic with period $T = 1$, $\\int_{-3}^5 e^{\\{x\\}}\\,dx = (5 - (-3))\\int_0^1 e^{\\{x\\}}\\,dx = 8\\int_0^1 e^x\\,dx = 8(e - 1)$."
+  },
+  {
+    "id": "per-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Evaluate $\\int_0^{\\pi} \\frac{dx}{1 + 3\\cos^2 x}$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{\\pi}{4}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{\\pi}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\pi$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\pi}{\\sqrt{3}}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Let $f(x) = \\frac{1}{1 + 3\\cos^2 x}$. Since $f(\\pi - x) = f(x)$, the Queen Property gives $2\\int_0^{\\pi/2} \\frac{dx}{1 + 3\\cos^2 x} = 2\\int_0^{\\pi/2} \\frac{\\sec^2 x\\,dx}{4 + \\tan^2 x} = \\left[\\tan^{-1}\\left(\\frac{\\tan x}{2}\\right)\\right]_0^{\\pi/2} = \\frac{\\pi}{2}$."
+  },
+  {
+    "id": "per-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "Evaluate $\\int_0^{16\\pi/3} |\\sin x|\\,dx$.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$10$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{19}{2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{21}{2}$"
+      },
+      {
+        "id": "D",
+        "text": "$11$"
+      }
+    ],
+    "answer": "C",
+    "solution": "$|\\sin x|$ has period $\\pi$. Splitting $\\frac{16\\pi}{3} = 5\\pi + \\frac{\\pi}{3}$ gives $5\\int_0^{\\pi} |\\sin x|\\,dx + \\int_0^{\\pi/3} |\\sin x|\\,dx = 5\\left[-\\cos x\\right]_0^{\\pi} + \\left[-\\cos x\\right]_0^{\\pi/3} = 5(2) + \\left(1 - \\frac{1}{2}\\right) = \\frac{21}{2}$."
+  },
+  {
+    "id": "per-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Evaluate $\\int_0^{2n\\pi} [\\sin x + \\cos x]\\,dx$ for $n \\in \\mathbb{I}$, where $[\\cdot]$ is the greatest integer function.",
+    "options": [
+      {
+        "id": "A",
+        "text": "$n\\pi$"
+      },
+      {
+        "id": "B",
+        "text": "$-n\\pi$"
+      },
+      {
+        "id": "C",
+        "text": "$-2n\\pi$"
+      },
+      {
+        "id": "D",
+        "text": "$0$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Since $[\\sin x + \\cos x]$ has period $2\\pi$, the integral equals $n\\int_0^{2\\pi} [\\sin x + \\cos x]\\,dx$. Splitting $[0, 2\\pi]$ at $\\frac{\\pi}{2}, \\frac{3\\pi}{4}, \\pi, \\frac{3\\pi}{2}, \\frac{7\\pi}{4}$ gives $1\\cdot\\frac{\\pi}{2} + 0 + (-1)\\cdot\\frac{\\pi}{4} + (-2)\\cdot\\frac{\\pi}{2} + (-1)\\cdot\\frac{\\pi}{4} + 0 = -\\pi$, so the total is $-n\\pi$."
+  },
+  {
+    "id": "per-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "If $f(x)$ is periodic with period $T$ and $m, n \\in \\mathbb{I}$, which of the following is NOT necessarily equal to $\\int_{mT}^{nT} f(x)\\,dx$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$(n - m)\\int_0^T f(x)\\,dx$"
+      },
+      {
+        "id": "B",
+        "text": "$(n - m)\\int_a^{a+T} f(x)\\,dx$ for any $a \\in \\mathbb{R}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\int_{a + mT}^{a + nT} f(x)\\,dx$ for any $a \\in \\mathbb{R}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\int_{0}^{(n-m)T} f(x + a)\\,dx$ only when $a = 0$"
+      }
+    ],
+    "answer": "D",
+    "solution": "By Identity 5, $\\int_{mT}^{nT} f(x)\\,dx = (n - m)\\int_0^T f(x)\\,dx$. By shift invariance (Identities 2 and 3), $\\int_a^{a+T} f(x)\\,dx = \\int_0^T f(x)\\,dx$ and $\\int_{a+mT}^{a+nT} f(x)\\,dx = (n-m)\\int_0^T f(x)\\,dx$ hold for ALL $a \\in \\mathbb{R}$, not just $a = 0$."
+  }
+]

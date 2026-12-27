@@ -1,0 +1,158 @@
+[
+  {
+    "id": "cfch-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "A particle of charge $q$ moves with velocity $\\vec{v}$ through a region containing both an electric field $\\vec{E}$ and a magnetic field $\\vec{B}$. Which statement about the forces acting on it is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only the electric force can change the particle's speed, because the magnetic force is always perpendicular to $\\vec{v}$."
+      },
+      {
+        "id": "B",
+        "text": "Both the electric and magnetic forces do positive work when $\\vec{v}$ is perpendicular to $\\vec{B}$."
+      },
+      {
+        "id": "C",
+        "text": "The magnetic force is zero whenever $\\vec{v}$ is perpendicular to $\\vec{B}$."
+      },
+      {
+        "id": "D",
+        "text": "The total Lorentz force is $\\vec{F} = q(\\vec{E} + \\vec{B} \\times \\vec{v})$."
+      }
+    ],
+    "answer": "A",
+    "solution": "The Lorentz force is $\\vec{F} = q(\\vec{E} + \\vec{v} \\times \\vec{B})$. Because $\\vec{F}_m = q(\\vec{v} \\times \\vec{B})$ is always perpendicular to $\\vec{v}$, the power $P = \\vec{F}_m \\cdot \\vec{v} = 0$, so the magnetic force does zero work and cannot change the particle's speed."
+  },
+  {
+    "id": "cfch-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "In a cyclotron, as a positively charged ion spirals outward to larger radii with increasing speed, how do its semi-circular transit time $t$ and cyclotron frequency $\\nu$ change?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$t$ increases and $\\nu$ decreases."
+      },
+      {
+        "id": "B",
+        "text": "$t$ decreases and $\\nu$ increases."
+      },
+      {
+        "id": "C",
+        "text": "Both $t$ and $\\nu$ remain constant, independent of speed and radius."
+      },
+      {
+        "id": "D",
+        "text": "$t$ remains constant, but $\\nu$ increases proportionally to speed."
+      }
+    ],
+    "answer": "C",
+    "solution": "The semi-circular transit time is $t = \\frac{\\pi m}{qB}$ and the cyclotron frequency is $\\nu = \\frac{Bq}{2\\pi m}$. Neither depends on the speed $v$ or orbit radius $r$."
+  },
+  {
+    "id": "cfch-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A particle of charge $q$ and mass $m$ starts from the origin with velocity $\\vec{v} = v_0\\hat{j}$ in uniform fields $\\vec{E} = E_0\\hat{i}$ and $\\vec{B} = B_0\\hat{i}$. After what time $t$ will the speed of the particle become $2v_0$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$t = \\frac{2mv_0}{qE_0}$"
+      },
+      {
+        "id": "B",
+        "text": "$t = \\frac{2B_0 q}{mv_0}$"
+      },
+      {
+        "id": "C",
+        "text": "$t = \\frac{\\sqrt{3}\\,mv_0}{B_0 q}$"
+      },
+      {
+        "id": "D",
+        "text": "$t = \\frac{\\sqrt{3}\\,mv_0}{qE_0}$"
+      }
+    ],
+    "answer": "D",
+    "solution": "The magnetic field along $\\hat{i}$ keeps the $yz$-plane speed constant at $v_0$, while the electric field accelerates the particle along $\\hat{i}$ so $v_x = \\frac{qE_0}{m}t$. Setting $\\sqrt{v_x^2 + v_0^2} = 2v_0$ gives $v_x = \\sqrt{3}\\,v_0$, hence $t = \\frac{\\sqrt{3}\\,mv_0}{qE_0}$."
+  },
+  {
+    "id": "cfch-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "A cyclotron accelerates protons (charge $e$, mass $m_p$) and deuterons (charge $e$, mass $2m_p$) in the same magnetic field $B$ up to the same maximum dee radius $r_0$. What is the ratio of their maximum kinetic energies $E_{\\max,\\text{proton}} : E_{\\max,\\text{deuteron}}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$1 : 2$"
+      },
+      {
+        "id": "B",
+        "text": "$2 : 1$"
+      },
+      {
+        "id": "C",
+        "text": "$1 : 1$"
+      },
+      {
+        "id": "D",
+        "text": "$4 : 1$"
+      }
+    ],
+    "answer": "B",
+    "solution": "Using $E_{\\max} = \\frac{q^2 B^2}{2m}r_0^2$ with the same $q = e$, $B$, and $r_0$, we have $E_{\\max} \\propto \\frac{1}{m}$. Therefore, $\\frac{E_{\\max,\\text{proton}}}{E_{\\max,\\text{deuteron}}} = \\frac{2m_p}{m_p} = 2 : 1$."
+  },
+  {
+    "id": "cfch-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "An electron (charge $-e$, mass $m$) is released from rest at the origin in uniform crossed fields $\\vec{E} = -E\\hat{j}$ and $\\vec{B} = -B\\hat{k}$. What is its displacement along the $y$-axis when its velocity first becomes perpendicular to $\\vec{E}$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$\\frac{Em}{eB^2}$"
+      },
+      {
+        "id": "B",
+        "text": "$\\frac{2Em}{eB^2}$"
+      },
+      {
+        "id": "C",
+        "text": "$\\frac{E}{B\\omega}$"
+      },
+      {
+        "id": "D",
+        "text": "$\\frac{\\pi Em}{eB^2}$"
+      }
+    ],
+    "answer": "B",
+    "solution": "The $y$-displacement is $y(t) = \\frac{E}{B\\omega}(1 - \\cos\\omega t)$ with $\\omega = \\frac{eB}{m}$ and $u_y = \\frac{E}{B}\\sin\\omega t$. The velocity is first perpendicular to $\\vec{E}$ when $u_y = 0$ at $\\omega t = \\pi$, giving $y = \\frac{2E}{B\\omega} = \\frac{2Em}{eB^2}$."
+  },
+  {
+    "id": "cfch-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "In J.J. Thomson's $e/m$ apparatus, electrons are accelerated from rest through a potential difference $\\Delta V$ and then pass undeflected through crossed fields $E$ and $B$. If $\\Delta V$ is quadrupled and $E$ is doubled, by what factor must $B$ change so the electrons still pass undeflected?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$B$ must remain unchanged."
+      },
+      {
+        "id": "B",
+        "text": "$B$ must be doubled."
+      },
+      {
+        "id": "C",
+        "text": "$B$ must be halved."
+      },
+      {
+        "id": "D",
+        "text": "$B$ must be quadrupled."
+      }
+    ],
+    "answer": "A",
+    "solution": "From Thomson's relation $\\frac{e}{m} = \\frac{E^2}{2(\\Delta V)B^2}$, we have $B = \\frac{E}{\\sqrt{2(e/m)\\Delta V}}$. When $E \\to 2E$ and $\\Delta V \\to 4\\Delta V$, the factor is $\\frac{2}{\\sqrt{4}} = 1$, so $B$ remains unchanged."
+  }
+]

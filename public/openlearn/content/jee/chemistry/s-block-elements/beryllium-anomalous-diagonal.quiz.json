@@ -1,0 +1,158 @@
+[
+  {
+    "id": "bad-1",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Why does beryllium not exhibit a coordination number greater than $4$ in its compounds?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Its valence shell contains only four orbitals ($2s$ and three $2p$) and lacks $d$-orbitals"
+      },
+      {
+        "id": "B",
+        "text": "It has the lowest ionization enthalpy in Group 2"
+      },
+      {
+        "id": "C",
+        "text": "It forms only ionic rock-salt structures"
+      },
+      {
+        "id": "D",
+        "text": "Its $2s$ orbital can hold up to four electrons"
+      }
+    ],
+    "answer": "A",
+    "solution": "Beryllium ($1s^2 2s^2$) has only four orbitals in its $n = 2$ valence shell (one $2s$ and three $2p$ orbitals), so it cannot expand its coordination number beyond $4$. Heavier Group 2 members can reach a coordination number of $6$ by using vacant $d$-orbitals."
+  },
+  {
+    "id": "bad-2",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question": "Which statement correctly describes the acid-base nature of $\\text{BeO}$ and $\\text{Be(OH)}_2$ compared to other Group 2 oxides and hydroxides?",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are strongly basic and more soluble than $\\text{Ba(OH)}_2$"
+      },
+      {
+        "id": "B",
+        "text": "They are amphoteric, whereas the others are basic"
+      },
+      {
+        "id": "C",
+        "text": "They are purely acidic and do not react with $\\text{HCl}$"
+      },
+      {
+        "id": "D",
+        "text": "They are completely inert toward both acids and alkalis"
+      }
+    ],
+    "answer": "B",
+    "solution": "Unlike the oxides and hydroxides of $\\text{Mg}$, $\\text{Ca}$, $\\text{Sr}$, and $\\text{Ba}$ (which are basic), $\\text{BeO}$ and $\\text{Be(OH)}_2$ are amphoteric and react with both acids (forming $\\text{BeCl}_2$) and alkalis (forming $[\\text{Be(OH)}_4]^{2-}$)."
+  },
+  {
+    "id": "bad-3",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "The diagonal relationship between beryllium and aluminium is primarily due to:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Identical atomic masses and melting points"
+      },
+      {
+        "id": "B",
+        "text": "The same number of valence electrons in their ground states"
+      },
+      {
+        "id": "C",
+        "text": "Nearly identical charge-to-radius ratios of $\\text{Be}^{2+}$ (ionic radius $31\\text{ pm}$) and $\\text{Al}^{3+}$"
+      },
+      {
+        "id": "D",
+        "text": "Both elements belonging to the $p$-block of the periodic table"
+      }
+    ],
+    "answer": "C",
+    "solution": "The ionic radius of $\\text{Be}^{2+}$ is estimated to be $31\\text{ pm}$, giving it a charge-to-radius ratio nearly the same as that of $\\text{Al}^{3+}$. This similarity in polarising power causes beryllium and aluminium to share many chemical properties."
+  },
+  {
+    "id": "bad-4",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question": "When $\\text{Be(OH)}_2$ and $\\text{Al(OH)}_3$ are treated separately with excess $\\text{NaOH}$, the soluble complex ions formed are, respectively:",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[\\text{Be(OH)}_4]^{2-}$ and $[\\text{Al(OH)}_4]^-$"
+      },
+      {
+        "id": "B",
+        "text": "$[\\text{Be(OH)}_6]^{4-}$ and $[\\text{Al(OH)}_6]^{3-}$"
+      },
+      {
+        "id": "C",
+        "text": "$[\\text{Be(OH)}_2]^+$ and $[\\text{Al(OH)}_2]^+$"
+      },
+      {
+        "id": "D",
+        "text": "Neither hydroxide dissolves in excess $\\text{NaOH}$"
+      }
+    ],
+    "answer": "A",
+    "solution": "Both hydroxides are amphoteric and dissolve in excess alkali: $\\text{Be(OH)}_2 + 2\\text{OH}^- \\rightarrow [\\text{Be(OH)}_4]^{2-}$ (beryllate ion) and $\\text{Al(OH)}_3 + \\text{OH}^- \\rightarrow [\\text{Al(OH)}_4]^-$ (aluminate ion)."
+  },
+  {
+    "id": "bad-5",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which set of properties is shared by BOTH anhydrous $\\text{BeCl}_2$ and anhydrous $\\text{AlCl}_3$?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ionic rock-salt lattice in solid state, insoluble in organic solvents, and strong Lewis bases"
+      },
+      {
+        "id": "B",
+        "text": "$\\text{Cl}^-$ bridged structure in the vapour phase, soluble in organic solvents, and strong Lewis acids used as Friedel-Crafts catalysts"
+      },
+      {
+        "id": "C",
+        "text": "Monomeric linear structure at room temperature, insoluble in organic solvents, and non-hydrolysable"
+      },
+      {
+        "id": "D",
+        "text": "High electrical conductivity in molten state and inability to form fluoro complexes"
+      }
+    ],
+    "answer": "B",
+    "solution": "Both $\\text{BeCl}_2$ and $\\text{AlCl}_3$ are covalent chlorides that form $\\text{Cl}^-$ bridged structures in the vapour phase, dissolve in organic solvents, and act as strong Lewis acids (used as Friedel-Crafts catalysts)."
+  },
+  {
+    "id": "bad-6",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question": "Which pair correctly represents the stable fluoro complexes formed by $\\text{Be}^{2+}$ and $\\text{Al}^{3+}$, reflecting their respective maximum coordination numbers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "$[\\text{BeF}_6]^{4-}$ and $[\\text{AlF}_4]^-$"
+      },
+      {
+        "id": "B",
+        "text": "$[\\text{BeF}_2]^+$ and $[\\text{AlF}_3]$"
+      },
+      {
+        "id": "C",
+        "text": "$[\\text{BeF}_4]^{2-}$ and $[\\text{AlF}_6]^{3-}$"
+      },
+      {
+        "id": "D",
+        "text": "$[\\text{BeF}_4]^{2-}$ and $[\\text{AlF}_4]^-$ only, because neither can exceed coordination number $4$"
+      }
+    ],
+    "answer": "C",
+    "solution": "Both $\\text{Be}^{2+}$ and $\\text{Al}^{3+}$ have a strong tendency to form fluoro complexes. Beryllium is limited to coordination number $4$ (no $d$-orbitals) and forms $[\\text{BeF}_4]^{2-}$, whereas aluminium can use $3d$ orbitals to reach coordination number $6$ and form $[\\text{AlF}_6]^{3-}$."
+  }
+]
