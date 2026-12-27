@@ -1,8 +1,14 @@
-import React from 'react'
+import React, { useEffect, useState } from 'react'
 import { Link, NavLink } from 'react-router-dom'
-import { MessageSquare, Search, Sun, Moon, Settings, Square } from 'lucide-react'
+import { MessageSquare, Search, Sun, Moon, Settings, Square, Star } from 'lucide-react'
 import { toggleOppositeTheme } from '@/features/appearance/theme'
 import { useMomentum } from '@/features/momentum/momentumContext.jsx'
+
+function formatStarCount(n) {
+  if (typeof n !== 'number' || !Number.isFinite(n) || n < 0) return ''
+  if (n >= 1000) return `${(n / 1000).toFixed(n >= 10000 ? 0 : 1)}k`
+  return String(n)
+}
 
 function formatSprintClock(ms) {
   const totalSec = Math.max(0, Math.ceil(ms / 1000))
@@ -54,6 +60,23 @@ export default function Header({
   const { state: momentumState, dispatch: momentumDispatch, sprintRemainingMs } = useMomentum()
   const sprintRunning = Boolean(momentumState?.sprint?.running && sprintRemainingMs > 0)
   const nextTheme = toggleOppositeTheme(resolvedTheme)
+  const [stars, setStars] = useState(null)
+
+  useEffect(() => {
+    let cancelled = false
+    fetch('https://api.github.com/repos/newtene/OpenLearn', {
+      headers: { Accept: 'application/vnd.github+json' },
+    })
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (cancelled || !data || typeof data.stargazers_count !== 'number') return
+        setStars(data.stargazers_count)
+      })
+      .catch(() => {})
+    return () => {
+      cancelled = true
+    }
+  }, [])
 
   return (
     <header className="sticky top-0 z-30 bg-panel border-b border-[var(--line)] no-print">
@@ -198,11 +221,16 @@ export default function Header({
             href="https://github.com/newtene/OpenLearn"
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="OpenLearn on GitHub"
-            title="OpenLearn on GitHub"
-            className="hidden sm:inline-flex items-center justify-center min-h-[44px] min-w-[44px] rounded-lg text-[var(--muted)] hover:text-[var(--text-strong)] hover:bg-[var(--hover)] transition-colors"
+            aria-label={stars !== null ? `Star OpenLearn on GitHub (${stars} stars)` : 'Star OpenLearn on GitHub'}
+            title="Star OpenLearn on GitHub"
+            className="hidden sm:inline-flex items-center gap-1.5 px-3 min-h-[36px] rounded-lg bg-inset hover:bg-hover border-0 text-xs font-medium text-[var(--text-secondary)] hover:text-[var(--text-strong)] transition-colors shrink-0"
           >
-            <GitHubIcon className="w-4 h-4" />
+            <GitHubIcon className="w-3.5 h-3.5 shrink-0" />
+            <span>OpenLearn</span>
+            <span className="inline-flex items-center gap-1 border-l border-line pl-2 ml-0.5 tabular-nums">
+              <Star className="w-3 h-3 shrink-0" aria-hidden="true" />
+              {stars !== null && <span>{formatStarCount(stars)}</span>}
+            </span>
           </a>
         </div>
       </div>
