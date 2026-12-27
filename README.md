@@ -14,9 +14,7 @@
   <a href="./CONTENT-LICENSE.md"><img src="https://img.shields.io/badge/content-CC%20BY--NC--SA%204.0-lightgrey" alt="Content License: CC BY-NC-SA 4.0" /></a>
 </p>
 
-<!-- Drop a screenshot at the root and uncomment:
 ![OpenLearn Preview](./preview.webp)
--->
 
 ## What's Inside
 
