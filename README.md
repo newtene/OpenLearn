@@ -1,9 +1,18 @@
-# OpenLearn
+<p align="center">
+  <img src="./public/favicon.svg" alt="OpenLearn logo" width="64" height="64" />
+</p>
 
-Open-source JEE *(and soon NEET)* revision notes, diagrams, MCQ quizzes, and flashcards — all local-first, no login required.
+<h1 align="center">OpenLearn</h1>
 
-![Code License: MIT](https://img.shields.io/badge/code-MIT-blue)
-![Content License: CC BY-NC-SA 4.0](https://img.shields.io/badge/content-CC%20BY--NC--SA%204.0-lightgrey)
+<p align="center">
+  Open-source JEE <em>(and soon NEET)</em> revision notes, diagrams, MCQ quizzes, and flashcards — all local-first, no login required.
+</p>
+
+<p align="center">
+  <a href="https://learn.newtcbt.in"><img src="https://img.shields.io/badge/live-learn.newtcbt.in-C95234" alt="Live: learn.newtcbt.in" /></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/code-MIT-blue" alt="Code License: MIT" /></a>
+  <a href="./CONTENT-LICENSE.md"><img src="https://img.shields.io/badge/content-CC%20BY--NC--SA%204.0-lightgrey" alt="Content License: CC BY-NC-SA 4.0" /></a>
+</p>
 
 <!-- Drop a screenshot at the root and uncomment:
 ![OpenLearn Preview](./preview.webp)
