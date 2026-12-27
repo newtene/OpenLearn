@@ -75,15 +75,15 @@ export const DAVE_OFFLINE_GUIDES = [
     ],
   },
   {
-    route: '/progress',
-    title: 'Progress and Mastery',
+    route: '/',
+    title: 'Progress, Mastery, and Achievements',
     summary:
-      'See overall syllabus mastery, subject and chapter breakdowns, weekly study rhythm, and Field Journal milestones.',
+      'See overall syllabus mastery, subject and chapter breakdowns, topics read heatmap, weekly rhythm, and Achievements right on Home.',
     keywords:
-      'progress mastery weekly rhythm subject chapter breakdown field journal milestones overall syllabus',
+      'progress mastery weekly rhythm subject chapter breakdown achievements field journal milestones overall syllabus',
     snippets: [
-      'Progress summarizes your overall syllabus mastery and breaks it down by subject and chapter.',
-      'The Field Journal records milestones based on real study actions like reading lessons and answering questions.',
+      'Home summarizes your overall syllabus mastery and breaks it down by subject and chapter.',
+      'Achievements record milestones based on real study actions like reading lessons and answering questions.',
     ],
   },
   {

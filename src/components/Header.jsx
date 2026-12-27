@@ -1,7 +1,15 @@
 import React from 'react'
 import { Link, NavLink } from 'react-router-dom'
-import { MessageSquare, Search, Sun, Moon, Settings } from 'lucide-react'
+import { MessageSquare, Search, Sun, Moon, Settings, Square } from 'lucide-react'
 import { toggleOppositeTheme } from '@/features/appearance/theme'
+import { useMomentum } from '@/features/momentum/momentumContext.jsx'
+
+function formatSprintClock(ms) {
+  const totalSec = Math.max(0, Math.ceil(ms / 1000))
+  const m = Math.floor(totalSec / 60)
+  const s = totalSec % 60
+  return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`
+}
 
 export function GitHubIcon({ className = '' }) {
   return (
@@ -21,7 +29,6 @@ const NAV_ITEMS = [
   { to: '/library', label: 'Library' },
   { to: '/flashcards', label: 'Cards' },
   { to: '/review', label: 'Review' },
-  { to: '/progress', label: 'Progress' },
   { to: '/rewards', label: 'Rewards' },
 ]
 
@@ -44,6 +51,8 @@ export default function Header({
     if (!showRewards && i.to === '/rewards') return false
     return true
   })
+  const { state: momentumState, dispatch: momentumDispatch, sprintRemainingMs } = useMomentum()
+  const sprintRunning = Boolean(momentumState?.sprint?.running && sprintRemainingMs > 0)
   const nextTheme = toggleOppositeTheme(resolvedTheme)
 
   return (
@@ -106,6 +115,32 @@ export default function Header({
         </div>
 
         <div className="flex items-center gap-1 sm:gap-1.5 shrink-0">
+          {sprintRunning && (
+            <div
+              role="timer"
+              aria-live="off"
+              aria-label="Active focus sprint timer"
+              className="inline-flex items-center gap-1.5 pl-3 pr-1.5 min-h-[36px] rounded-lg bg-inset border-0 shrink-0 mr-1"
+            >
+              <Link
+                to="/rewards"
+                className="font-mono text-xs sm:text-sm font-semibold text-[var(--text-strong)] tabular-nums hover:opacity-80 transition-opacity"
+                title="Open focus sprint"
+              >
+                {formatSprintClock(sprintRemainingMs)}
+              </Link>
+              <button
+                type="button"
+                onClick={() => momentumDispatch({ type: 'STOP_SPRINT' })}
+                aria-label="Stop focus sprint"
+                title="Stop focus sprint"
+                className="inline-flex items-center justify-center w-6 h-6 rounded-md text-[var(--muted)] hover:text-[var(--text-strong)] hover:bg-hover transition-colors cursor-pointer"
+              >
+                <Square className="w-3 h-3" aria-hidden="true" />
+              </button>
+            </div>
+          )}
+
           {showDave && onAskDave && (
             <button
               type="button"

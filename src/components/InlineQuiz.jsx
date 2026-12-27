@@ -13,9 +13,9 @@ import {
 import MathMarkdown from '@/components/MathMarkdown.jsx'
 
 const DIFFICULTY_STYLES = {
-  easy: 'text-[var(--success)]',
-  medium: 'text-[var(--warning)]',
-  hard: 'text-[var(--error)]',
+  easy: 'bg-emerald-600/80 text-white',
+  medium: 'bg-amber-600/80 text-white',
+  hard: 'bg-rose-600/80 text-white',
 }
 
 function QuizCard({ index, question, notesPath, savedAnswer, onSelect, onFigureClick, resetToken }) {
@@ -24,6 +24,7 @@ function QuizCard({ index, question, notesPath, savedAnswer, onSelect, onFigureC
   const isAnswered = Boolean(selectedId)
   const isCorrect = isAnswered && selectedId === question.answer
   const difficulty = String(question.difficulty || 'medium').toLowerCase()
+  const difficultyLabel = difficulty.charAt(0).toUpperCase() + difficulty.slice(1)
   const diffClass = DIFFICULTY_STYLES[difficulty] || DIFFICULTY_STYLES.medium
 
   useEffect(() => {
@@ -40,54 +41,52 @@ function QuizCard({ index, question, notesPath, savedAnswer, onSelect, onFigureC
     <article
       id={`quiz-q-${question.id}`}
       data-question-id={question.id}
-      className="py-6 scroll-mt-24 quiz-content"
+      className="py-7 scroll-mt-24 quiz-content"
     >
-      <div className="flex items-center justify-between gap-3 mb-3">
-        <span className="text-xs font-medium text-[var(--muted)]">
+      <div className="flex items-center justify-between gap-3 mb-3.5">
+        <span className="font-mono text-xs font-semibold text-[var(--muted)] tabular-nums">
           Question {index + 1}
         </span>
-        <div className="flex items-center gap-2">
-          <span className={`text-xs capitalize ${diffClass}`}>
-            {difficulty}
-          </span>
+        <div className="flex items-center gap-2.5">
           {isAnswered && (
             <span
-              className={`inline-flex items-center gap-1 text-xs font-medium ${
-                isCorrect
-                  ? 'text-[var(--success)]'
-                  : 'text-[var(--error)]'
+              className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-md border-0 text-[11px] font-medium text-white ${
+                isCorrect ? 'bg-emerald-600/85' : 'bg-rose-600/85'
               }`}
             >
               {isCorrect ? <Check className="w-3 h-3" aria-hidden="true" /> : <X className="w-3 h-3" aria-hidden="true" />}
               {isCorrect ? 'Correct' : 'Incorrect'}
             </span>
           )}
+          <span className={`px-2 py-0.5 rounded-md border-0 text-[11px] font-medium ${diffClass}`}>
+            {difficultyLabel}
+          </span>
         </div>
       </div>
 
-      <div className="text-[var(--text-strong)] text-[15px] leading-relaxed mb-4 [&_.katex-display]:my-2">
+      <div className="text-[var(--text-strong)] text-base sm:text-[17px] leading-relaxed mb-5 [&_.katex-display]:my-2.5">
         <MathMarkdown content={question.question} notesPath={notesPath} onFigureClick={onFigureClick} />
       </div>
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-3.5">
         {(question.options || []).map((opt) => {
           const isSelected = selectedId === opt.id
           const isRightOption = opt.id === question.answer
 
           let stateClass =
-            'border-line hover:border-[var(--line-strong)] hover:bg-hover text-[var(--text)] cursor-pointer'
-          let badgeClass = 'bg-[var(--hover)] text-[var(--text-strong)]'
+            'bg-panel hover:bg-hover border-0 text-[var(--text)] cursor-pointer'
+          let badgeClass = 'bg-inset border-0 text-[var(--text-strong)]'
 
           if (isAnswered) {
             if (isRightOption) {
-              stateClass = 'bg-[var(--success-soft)] border-[var(--success)] text-[var(--text-strong)] cursor-default'
-              badgeClass = 'bg-[var(--success)] text-[#082320]'
+              stateClass = 'bg-[var(--success-soft)] border-0 text-[var(--text-strong)] cursor-default'
+              badgeClass = 'bg-emerald-600 border-0 text-white'
             } else if (isSelected && !isRightOption) {
-              stateClass = 'bg-[var(--error-soft)] border-[var(--error)] text-[var(--text-strong)] cursor-default'
-              badgeClass = 'bg-[var(--error)] text-[#2a090e]'
+              stateClass = 'bg-[var(--error-soft)] border-0 text-[var(--text-strong)] cursor-default'
+              badgeClass = 'bg-rose-600 border-0 text-white'
             } else {
-              stateClass = 'border-line text-[var(--muted)] cursor-default opacity-70'
-              badgeClass = 'bg-[var(--hover)] text-[var(--muted)]'
+              stateClass = 'bg-panel border-0 text-[var(--muted)] cursor-default opacity-55'
+              badgeClass = 'bg-inset border-0 text-[var(--muted)]'
             }
           }
 
@@ -98,14 +97,14 @@ function QuizCard({ index, question, notesPath, savedAnswer, onSelect, onFigureC
               disabled={isAnswered}
               aria-pressed={isSelected}
               onClick={() => handleOptionClick(opt.id)}
-              className={`w-full text-left rounded-xl border px-3.5 py-2.5 min-h-[48px] transition-colors flex items-start gap-3 ${stateClass}`}
+              className={`w-full text-left rounded-2xl border-0 p-4 min-h-[54px] transition-colors flex items-start gap-3.5 ${stateClass}`}
             >
               <span
-                className={`shrink-0 w-6 h-6 rounded-md font-mono text-xs font-semibold flex items-center justify-center mt-0.5 ${badgeClass}`}
+                className={`shrink-0 w-7 h-7 rounded-lg font-mono text-xs font-bold flex items-center justify-center ${badgeClass}`}
               >
                 {opt.id}
               </span>
-              <span className="min-w-0 flex-1 text-sm leading-relaxed [&_.katex-display]:my-1 [&_p]:m-0">
+              <span className="min-w-0 flex-1 text-sm leading-relaxed [&_.katex-display]:my-1 [&_p]:m-0 pt-0.5">
                 <MathMarkdown content={opt.text} notesPath={notesPath} />
               </span>
             </button>
@@ -114,12 +113,12 @@ function QuizCard({ index, question, notesPath, savedAnswer, onSelect, onFigureC
       </div>
 
       {isAnswered && question.solution && (
-        <div className="mt-3">
+        <div className="mt-4">
           <button
             type="button"
             aria-expanded={showSolution}
             onClick={() => setShowSolution((prev) => !prev)}
-            className="inline-flex items-center gap-1.5 text-xs font-medium text-[var(--text-secondary)] hover:text-[var(--text-strong)] min-h-[36px] transition-colors underline underline-offset-4"
+            className="inline-flex items-center gap-1.5 text-xs font-medium text-[var(--muted)] hover:text-[var(--text-strong)] min-h-[32px] transition-colors underline decoration-[var(--line-strong)] hover:decoration-[var(--text-strong)] underline-offset-4"
           >
             {showSolution ? (
               <ChevronUp className="w-3.5 h-3.5" aria-hidden="true" />
@@ -129,7 +128,7 @@ function QuizCard({ index, question, notesPath, savedAnswer, onSelect, onFigureC
             {showSolution ? 'Hide solution' : 'Show solution'}
           </button>
           {showSolution && (
-            <div className="mt-2.5 text-sm text-[var(--text)] leading-relaxed [&_p]:my-1">
+            <div className="mt-3 pl-4 border-l-2 border-line text-sm text-[var(--text)] leading-relaxed [&_p]:my-1.5">
               <MathMarkdown content={question.solution} notesPath={notesPath} onFigureClick={onFigureClick} />
             </div>
           )}
@@ -240,16 +239,16 @@ export default function InlineQuiz({
         {announcement}
       </div>
 
-      <div className="flex flex-wrap items-center justify-between gap-4 mb-6">
-        <div>
-          <h2 className="text-xl font-semibold text-[var(--text-strong)] tracking-tight">
+      <div className="flex flex-wrap items-end justify-between gap-4 mb-4">
+        <div className="flex items-baseline gap-3">
+          <h2 className="text-2xl sm:text-3xl font-bold text-[var(--text-strong)] tracking-tight">
             Practice
           </h2>
-          <p className="text-sm text-[var(--muted)] mt-0.5 tabular-nums">
+          <span className="font-mono text-xs text-[var(--muted)] tabular-nums">
             {answeredCount === 0
-              ? `${questions.length} ${questions.length === 1 ? 'question' : 'questions'} to check understanding`
-              : `${answeredCount} of ${questions.length} answered, ${correctCount} correct`}
-          </p>
+              ? `${questions.length} ${questions.length === 1 ? 'question' : 'questions'}`
+              : `${answeredCount}/${questions.length} answered, ${correctCount} correct`}
+          </span>
         </div>
 
         <div className="flex flex-wrap items-center gap-2">
@@ -314,7 +313,7 @@ export default function InlineQuiz({
         </div>
       )}
 
-      <div className="divide-y divide-line border-y border-line">
+      <div className="divide-y divide-line">
         {questions.map((question, idx) => (
           <QuizCard
             key={question.id || idx}
@@ -330,15 +329,14 @@ export default function InlineQuiz({
       </div>
 
       {answeredCount > 0 && (
-        <div className="mt-6 flex flex-wrap items-center justify-between gap-4">
-          <div className="text-sm text-[var(--text)] tabular-nums">
-            <span className="font-medium text-[var(--text-strong)]">Summary:</span>{' '}
+        <div className="mt-6 pt-5 border-t border-line flex flex-wrap items-center justify-between gap-4">
+          <div className="font-mono text-xs sm:text-sm text-[var(--muted)] tabular-nums">
             {correctCount} correct, {incorrectCount} incorrect, {unansweredCount} unanswered
           </div>
           {showReviewLink && incorrectCount > 0 && (
             <Link
               to="/review"
-              className="inline-flex items-center gap-1.5 px-4 min-h-[40px] rounded-lg bg-[var(--text-strong)] text-[var(--canvas)] text-xs font-medium hover:opacity-90 transition-opacity"
+              className="inline-flex items-center px-4 min-h-[38px] rounded-xl bg-panel hover:bg-hover border-0 text-xs font-semibold text-[var(--text-strong)] transition-colors"
             >
               Review mistakes
             </Link>

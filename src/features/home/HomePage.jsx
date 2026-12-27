@@ -1,20 +1,191 @@
 import React, { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { ArrowRight, Check, Coins, Flame, RefreshCw, Search, X } from 'lucide-react'
+import { ArrowRight, Check, ChevronDown, ChevronRight, Coins, Flame, Play, RefreshCw, Search, Square } from 'lucide-react'
 import { useCatalog } from '@/features/content/contentContext.jsx'
 import { useStudy } from '@/features/store/studyContext.jsx'
 import { buildHomeModel } from '@/features/home/buildHomeModel.js'
 import { FEATURE_FLAGS } from '@/features/shared/flags.js'
-import { getLocalDay, msUntilNextLocalMidnight } from '@/features/shared/calendar.js'
-import { getOwn } from '@/features/store/schema.js'
+import { addCalendarDays, formatReadableDay, getLocalDay, msUntilNextLocalMidnight } from '@/features/shared/calendar.js'
+import { getOwn, hasOwn } from '@/features/store/schema.js'
 import { useMomentum } from '@/features/momentum/momentumContext.jsx'
 import {
   computeAllChapterMastery,
   computeChapterMastery,
   computeSubjectMastery,
 } from '@/features/momentum/chapterMastery.js'
-import { getRollCost } from '@/features/momentum/schema.js'
+import { DEFAULT_SPRINT_MINUTES, MAX_SPRINT_MINUTES, getRollCost, getSprintCoins } from '@/features/momentum/schema.js'
 import MasteryBar from '@/features/momentum/MasteryBar.jsx'
+
+const ACHIEVEMENTS = [
+  {
+    id: 'first-page',
+    title: 'First page',
+    requirement: 'Mark your first lesson read.',
+  },
+  {
+    id: 'back-on-track',
+    title: 'Back on track',
+    requirement: 'Answer a scheduled retry correctly.',
+  },
+  {
+    id: 'chapter-explorer',
+    title: 'Chapter explorer',
+    requirement: 'Mark every lesson in one chapter read.',
+    prefix: true,
+  },
+  {
+    id: 'across-the-syllabus',
+    title: 'Across the syllabus',
+    requirement: 'Read at least one lesson in Physics, Chemistry, and Mathematics.',
+  },
+  {
+    id: 'weekly-goal',
+    title: 'Weekly goal',
+    requirement: 'Meet your chosen weekly study day goal.',
+  },
+  {
+    id: 'chapter-mastered',
+    title: 'Chapter mastered',
+    requirement: 'Finish all lessons and MCQs in one chapter.',
+    momentumCheck: (ctx) => ctx.masteredCount > 0,
+  },
+  {
+    id: 'streak-7',
+    title: '7-day streak',
+    requirement: 'Study seven consecutive days.',
+    momentumCheck: (ctx) => ctx.bestStreak >= 7,
+  },
+  {
+    id: 'first-roll',
+    title: 'First break roll',
+    requirement: 'Spend coins on a break reward.',
+    momentumCheck: (ctx) => ctx.lifetimeRolls > 0,
+  },
+]
+
+function ReadHeatmap({ snapshot, todayKey }) {
+  const [hovered, setHovered] = useState(null)
+
+  const { cells, totalInWindow } = useMemo(() => {
+    const byDay = new Map()
+    const addRead = (dayKey, id) => {
+      if (!dayKey) return
+      let set = byDay.get(dayKey)
+      if (!set) {
+        set = new Set()
+        byDay.set(dayKey, set)
+      }
+      set.add(id)
+    }
+
+    const daysObj = snapshot?.days || {}
+    for (const dayKey of Object.keys(daysObj)) {
+      const readIds = daysObj[dayKey]?.readIds
+      if (Array.isArray(readIds)) {
+        for (const id of readIds) addRead(dayKey, id)
+      }
+    }
+
+    const readObj = snapshot?.read || {}
+    for (const id of Object.keys(readObj)) {
+      const ts = readObj[id]
+      if (typeof ts !== 'string') continue
+      const parsed = new Date(ts)
+      if (!Number.isNaN(parsed.getTime())) {
+        addRead(getLocalDay(parsed), id)
+      }
+    }
+
+    const weeks = 14
+    const totalDays = weeks * 7
+    const startDay = addCalendarDays(todayKey, -(totalDays - 1))
+    const list = []
+    let sum = 0
+    for (let i = 0; i < totalDays; i += 1) {
+      const key = addCalendarDays(startDay, i)
+      const count = byDay.get(key)?.size || 0
+      sum += count
+      list.push({ key, count })
+    }
+    return { cells: list, totalInWindow: sum }
+  }, [snapshot?.days, snapshot?.read, todayKey])
+
+  const getCellClass = (count) => {
+    if (count >= 4) return 'bg-emerald-500'
+    if (count === 3) return 'bg-emerald-500/75'
+    if (count === 2) return 'bg-emerald-500/50'
+    if (count === 1) return 'bg-emerald-500/25'
+    return 'bg-inset'
+  }
+
+  const showTooltip = (cell, el) => {
+    if (!el) return
+    const rect = el.getBoundingClientRect()
+    const x = Math.min(Math.max(rect.left + rect.width / 2, 92), window.innerWidth - 92)
+    const y = Math.max(rect.top - 8, 8)
+    setHovered({ cell, x, y })
+  }
+
+  return (
+    <section aria-label="Topics read activity" className="space-y-2.5">
+      <div className="flex items-baseline justify-between gap-2">
+        <h2 className="text-sm font-semibold text-[var(--text-strong)]">
+          Topics read
+        </h2>
+        <span className="font-mono text-[11px] text-[var(--muted)] tabular-nums">
+          {totalInWindow} in 14w
+        </span>
+      </div>
+
+      <div
+        className="grid grid-flow-col grid-rows-7 gap-[3px] w-full"
+        onMouseLeave={() => setHovered(null)}
+        aria-label={`${totalInWindow} lessons marked read in the last 14 weeks`}
+      >
+        {cells.map((cell) => (
+          <div
+            key={cell.key}
+            tabIndex={0}
+            aria-label={`${formatReadableDay(cell.key, todayKey)}: ${cell.count} ${cell.count === 1 ? 'lesson' : 'lessons'} read`}
+            onMouseEnter={(e) => showTooltip(cell, e.currentTarget)}
+            onFocus={(e) => showTooltip(cell, e.currentTarget)}
+            onBlur={() => setHovered(null)}
+            className={`aspect-square rounded-[3px] outline-none transition-transform duration-100 hover:scale-110 focus-visible:ring-1 focus-visible:ring-[var(--text-strong)] ${getCellClass(cell.count)}`}
+          />
+        ))}
+      </div>
+
+      <div className="flex items-center justify-end gap-1.5 text-[10px] text-[var(--muted)]">
+        <span>Less</span>
+        {[0, 1, 2, 3, 4].map((lvl) => (
+          <span
+            key={lvl}
+            aria-hidden="true"
+            className={`w-2.5 h-2.5 rounded-[2px] ${getCellClass(lvl)}`}
+          />
+        ))}
+        <span>More</span>
+      </div>
+
+      {hovered && (
+        <div
+          role="tooltip"
+          style={{ left: `${hovered.x}px`, top: `${hovered.y}px` }}
+          className="fixed -translate-x-1/2 -translate-y-full z-50 pointer-events-none rounded-lg bg-panel border-none px-2.5 py-1.5 shadow-[0_8px_24px_rgba(0,0,0,0.5)] whitespace-nowrap"
+        >
+          <div className="text-[11px] font-semibold text-[var(--text-strong)] tabular-nums">
+            {hovered.cell.count === 0
+              ? 'No lessons read'
+              : `${hovered.cell.count} ${hovered.cell.count === 1 ? 'lesson' : 'lessons'} read`}
+          </div>
+          <div className="text-[10px] text-[var(--muted)]">
+            {formatReadableDay(hovered.cell.key, todayKey)}
+          </div>
+        </div>
+      )}
+    </section>
+  )
+}
 
 export default function HomePage({
   onSearch,
@@ -22,9 +193,10 @@ export default function HomePage({
   Mascot = null,
 }) {
   const { catalog, loading, error, retry } = useCatalog()
-  const { snapshot, dispatch } = useStudy()
+  const { snapshot } = useStudy()
   const momentum = useMomentum()
   const [clockTick, setClockTick] = useState(() => Date.now())
+  const [expandedSubjects, setExpandedSubjects] = useState({})
 
   useEffect(() => {
     const onFocus = () => setClockTick(Date.now())
@@ -60,6 +232,22 @@ export default function HomePage({
   const dailyGoal = momentum.state.settings?.dailyGoal || 8
   const dailyPct = Math.min(100, Math.round((todayBucket.actions / dailyGoal) * 100))
   const canRoll = momentum.state.freeRolls > 0 || momentum.state.coins >= getRollCost(momentum.state)
+  const sprintMinutes = momentum.state.settings?.sprintMinutes || DEFAULT_SPRINT_MINUTES
+  const sprintCoins = getSprintCoins(sprintMinutes)
+  const sprintRunning = Boolean(momentum.state.sprint?.running)
+  const formatClock = (ms) => {
+    const totalSec = Math.max(0, Math.ceil(ms / 1000))
+    const m = Math.floor(totalSec / 60)
+    const s = totalSec % 60
+    return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`
+  }
+  const handleSprintToggle = () => {
+    if (sprintRunning) {
+      momentum.dispatch({ type: 'STOP_SPRINT' })
+    } else {
+      momentum.dispatch({ type: 'START_SPRINT', durationMin: sprintMinutes })
+    }
+  }
 
   const subjectMastery = useMemo(
     () => computeSubjectMastery(model.subjects, snapshot, todayKey),
@@ -79,6 +267,24 @@ export default function HomePage({
     () => computeAllChapterMastery(snapshot, catalog, todayKey),
     [snapshot, catalog, todayKey]
   )
+
+  const milestones = snapshot?.milestones || {}
+  const chapterStamps = useMemo(
+    () =>
+      Object.keys(milestones)
+        .filter((k) => k.startsWith('chapter-explorer:'))
+        .map((k) => {
+          const chKey = k.slice('chapter-explorer:'.length)
+          const ch = catalog?.getChapter?.(chKey)
+          return ch ? ch.chapter : chKey.split('::').pop()
+        }),
+    [milestones, catalog]
+  )
+  const achievementCtx = {
+    masteredCount: overallMastery.masteredCount,
+    bestStreak: momentum.state.streak?.best || 0,
+    lifetimeRolls: momentum.state.lifetimeRolls || 0,
+  }
 
   if (loading) {
     return (
@@ -307,186 +513,166 @@ export default function HomePage({
             )}
           </section>
 
-          {/* Single unified momentum strip — zero duplicate cards */}
-          {momentumEnabled && (
-            <section
-              aria-label="Daily momentum"
-              className="bg-panel border-none rounded-2xl px-5 py-4 flex flex-wrap items-center justify-between gap-x-8 gap-y-4"
-            >
-              {/* Daily goal */}
-              <div className="flex items-center gap-3 min-w-[170px] flex-1">
-                <div className="min-w-0 flex-1 space-y-1.5">
-                  <div className="flex items-center justify-between text-xs tabular-nums">
-                    <span className="font-medium text-[var(--text-strong)]">
-                      Today
-                    </span>
-                    <span className={todayBucket.goalClaimed ? 'text-[var(--success)] font-medium' : 'text-[var(--muted)]'}>
-                      {todayBucket.actions}/{dailyGoal}{todayBucket.goalClaimed ? ' · bonus earned' : ''}
-                    </span>
-                  </div>
-                  <div className="h-1.5 rounded-full bg-inset overflow-hidden">
-                    <div
-                      className={`h-full rounded-full transition-[width] duration-300 ease-out ${
-                        todayBucket.goalClaimed ? 'bg-[var(--success)]' : 'bg-[var(--accent)]'
-                      }`}
-                      style={{ width: `${dailyPct}%` }}
-                    />
-                  </div>
+          {/* Merged Progress & Subjects overview */}
+          <section aria-labelledby="home-progress-heading" className="bg-panel border-none rounded-2xl p-5 sm:p-6 space-y-5">
+            <div className="flex flex-wrap items-end justify-between gap-4">
+              <div className="space-y-1">
+                <h2 id="home-progress-heading" className="text-xs font-medium text-[var(--muted)]">
+                  Syllabus mastery
+                </h2>
+                <div className="flex items-baseline gap-3 tabular-nums">
+                  <span className="text-2xl sm:text-3xl font-bold text-[var(--text-strong)]">
+                    {overallMastery.overallPct}%
+                  </span>
+                  <span className="font-mono text-xs text-[var(--muted)]">
+                    {overallMastery.masteredCount}/{overallMastery.totalChapters} chapters mastered
+                  </span>
                 </div>
               </div>
-
-              {/* Streak */}
-              <div className="inline-flex items-center gap-2 text-sm tabular-nums shrink-0">
-                <Flame
-                  className={`w-4 h-4 ${(momentum.state.streak?.current || 0) > 0 ? 'text-[var(--warning)]' : 'text-[var(--muted)]'}`}
-                  aria-hidden="true"
-                />
-                <span className="font-semibold text-[var(--text-strong)]">
-                  {momentum.state.streak?.current || 0}d
-                </span>
-                <span className="text-xs text-[var(--muted)]">streak</span>
-              </div>
-
-              {/* Coins & direct Rewards link */}
-              <Link
-                to="/rewards"
-                className="inline-flex items-center gap-2 text-sm tabular-nums shrink-0 group"
-              >
-                <Coins className="w-4 h-4 text-[var(--warning)]" aria-hidden="true" />
-                <span className="font-semibold text-[var(--text-strong)]">
-                  {momentum.state.coins}
-                </span>
-                <span className={`text-xs font-medium transition-colors ${
-                  canRoll
-                    ? 'text-[var(--warning)] group-hover:underline underline-offset-4'
-                    : 'text-[var(--muted)] group-hover:text-[var(--text-strong)]'
-                }`}>
-                  {momentum.state.freeRolls > 0
-                    ? `${momentum.state.freeRolls} free roll`
-                    : canRoll
-                      ? 'Roll break'
-                      : 'coins'}
-                </span>
-              </Link>
-            </section>
-          )}
-
-          {/* Next up ledger */}
-          {(model.tasks.length > 0 || momentumEnabled) && (
-            <section aria-labelledby="home-today-heading" className="pt-1 space-y-2">
-              <h2 id="home-today-heading" className="text-sm font-semibold text-[var(--text-strong)]">
-                Next up
-              </h2>
-
-              <ul className="divide-y divide-line border-t border-b border-line">
-                {model.tasks.map((task) => (
-                  <li
-                    key={task.key}
-                    className="py-3.5 flex flex-wrap sm:flex-nowrap items-center justify-between gap-3"
-                  >
-                    <div className="min-w-0 flex-1">
-                      <span className="text-sm text-[var(--text)]">{task.label}</span>
-                      {momentumEnabled && task.href?.startsWith('/review') && (
-                        <span className="ml-2 text-xs font-medium text-[var(--success)]">
-                          +3 coins each
-                        </span>
-                      )}
-                    </div>
-                    <div className="flex items-center gap-2 shrink-0">
-                      <Link
-                        to={task.href}
-                        className="inline-flex items-center px-3.5 min-h-[34px] rounded-full bg-panel hover:bg-hover border-0 text-xs font-medium text-[var(--text-strong)] transition-colors"
-                      >
-                        {task.ctaLabel}
-                      </Link>
-                      <button
-                        type="button"
-                        onClick={() => dispatch({ type: 'HIDE_TASK_FOR_TODAY', taskKey: task.key })}
-                        aria-label={`Hide "${task.label}" for today`}
-                        title="Hide for today"
-                        className="p-2 min-h-[34px] min-w-[34px] flex items-center justify-center rounded-full text-[var(--muted)] hover:text-[var(--text-strong)] hover:bg-hover"
-                      >
-                        <X className="w-3.5 h-3.5" aria-hidden="true" />
-                      </button>
-                    </div>
-                  </li>
-                ))}
-
-                {momentumEnabled && (
-                  <li className="py-3.5 flex flex-wrap items-center justify-between gap-3">
-                    <div>
-                      <span className="text-sm text-[var(--text)]">
-                        All three subjects today
-                      </span>
-                      <span className="ml-2 text-xs text-[var(--muted)]">
-                        {todayBucket.triadClaimed ? 'earned' : '+4 coins'}
-                      </span>
-                    </div>
-                    <div className="flex items-center gap-4 text-xs font-medium">
-                      {['Physics', 'Chemistry', 'Mathematics'].map((sub) => {
-                        const done = todayBucket.subjects.includes(sub)
-                        return (
-                          <span
-                            key={sub}
-                            className={done ? 'text-[var(--success)] font-semibold' : 'text-[var(--muted)]'}
-                          >
-                            {done ? `✓ ${sub}` : sub}
-                          </span>
-                        )
-                      })}
-                    </div>
-                  </li>
-                )}
-              </ul>
-            </section>
-          )}
-
-          {/* Subjects mastery ledger */}
-          <section aria-labelledby="home-subjects-heading" className="pt-1 space-y-2">
-            <div className="flex items-center justify-between gap-3">
-              <h2 id="home-subjects-heading" className="text-sm font-semibold text-[var(--text-strong)]">
-                Subjects
-              </h2>
-              <span className="text-xs text-[var(--muted)] tabular-nums">
-                {overallMastery.masteredCount}/{overallMastery.totalChapters} mastered
-              </span>
             </div>
-            <div className="divide-y divide-line border-t border-b border-line">
-              {subjectMastery.map((sub) => (
-                <Link
-                  key={sub.subject}
-                  to={`/library?subject=${encodeURIComponent(sub.subject)}`}
-                  className="py-4 grid grid-cols-1 sm:grid-cols-[136px_1fr_110px_auto] items-center gap-2 sm:gap-4 hover:bg-hover/60 -mx-2 px-2 rounded-lg transition-colors"
-                >
-                  <span className="text-sm font-medium text-[var(--text-strong)]">
-                    {sub.subject}
-                  </span>
-                  <MasteryBar
-                    pct={sub.masteryPct}
-                    mastered={sub.masteredChapters === sub.chaptersTotal && sub.chaptersTotal > 0}
-                    reducedMotion={momentum.reducedMotion}
-                    heightClass="h-1.5"
-                    label={`${sub.subject} mastery`}
-                  />
-                  <span className="text-xs text-[var(--muted)] tabular-nums sm:text-right">
-                    {sub.masteryPct}% · {sub.lessonsRead}/{sub.lessonsTotal}
-                  </span>
-                  <span className="hidden sm:inline text-xs font-medium text-[var(--accent)]">
-                    Open
-                  </span>
-                </Link>
-              ))}
+
+            <MasteryBar
+              pct={overallMastery.overallPct}
+              mastered={overallMastery.totalChapters > 0 && overallMastery.masteredCount === overallMastery.totalChapters}
+              reducedMotion={momentum.reducedMotion}
+              heightClass="h-2"
+              label="Overall syllabus mastery"
+            />
+
+            <div className="divide-y divide-line border-t border-line pt-1">
+              {subjectMastery.map((sub) => {
+                const isOpen = Boolean(expandedSubjects[sub.subject])
+                const accText = sub.accuracy === null ? '—' : `${Math.round(sub.accuracy * 100)}%`
+                return (
+                  <div key={sub.subject}>
+                    <button
+                      type="button"
+                      onClick={() => setExpandedSubjects((prev) => ({ ...prev, [sub.subject]: !prev[sub.subject] }))}
+                      aria-expanded={isOpen}
+                      className="w-full py-3.5 flex flex-col sm:flex-row sm:items-center gap-2.5 sm:gap-4 hover:bg-hover/60 -mx-2 px-2 rounded-lg transition-colors text-left cursor-pointer"
+                    >
+                      <div className="flex items-center gap-2 sm:w-36 shrink-0">
+                        {isOpen ? (
+                          <ChevronDown className="w-4 h-4 text-[var(--muted)] shrink-0" aria-hidden="true" />
+                        ) : (
+                          <ChevronRight className="w-4 h-4 text-[var(--muted)] shrink-0" aria-hidden="true" />
+                        )}
+                        <span className="text-sm font-medium text-[var(--text-strong)]">
+                          {sub.subject}
+                        </span>
+                      </div>
+                      <div className="flex-1 min-w-0">
+                        <MasteryBar
+                          pct={sub.masteryPct}
+                          mastered={sub.chaptersTotal > 0 && sub.masteredChapters === sub.chaptersTotal}
+                          reducedMotion={momentum.reducedMotion}
+                          heightClass="h-1.5"
+                          label={`${sub.subject} mastery`}
+                        />
+                      </div>
+                      <div className="flex flex-wrap items-center gap-x-3.5 gap-y-1 font-mono text-[11px] text-[var(--muted)] tabular-nums shrink-0 sm:justify-end">
+                        <span className="font-semibold text-[var(--text-strong)]">{sub.masteryPct}%</span>
+                        <span>{sub.lessonsRead}/{sub.lessonsTotal}</span>
+                        <span>Acc {accText}</span>
+                        {sub.dueCount > 0 && (
+                          <span className="text-[var(--warning)] font-semibold">{sub.dueCount} due</span>
+                        )}
+                      </div>
+                    </button>
+
+                    {isOpen && (
+                      <div className="divide-y divide-line pb-2 pl-6 sm:pl-8">
+                        {sub.chapters.map((ch) => {
+                          const cm = computeChapterMastery(ch, snapshot, todayKey)
+                          return (
+                            <div
+                              key={ch.key}
+                              className="py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs"
+                            >
+                              <Link
+                                to={`/library?subject=${encodeURIComponent(ch.subject)}&chapter=${encodeURIComponent(ch.key)}`}
+                                className="font-medium text-[var(--text-strong)] hover:text-[var(--accent)] transition-colors"
+                              >
+                                {ch.chapter}
+                              </Link>
+                              <div className="flex flex-wrap items-center gap-x-3.5 gap-y-1 font-mono text-[11px] text-[var(--muted)] tabular-nums">
+                                <span className={cm.isMastered ? 'text-[var(--success)] font-semibold' : ''}>
+                                  {cm.isMastered ? 'Mastered' : `${cm.masteryPct}%`}
+                                </span>
+                                <span>{ch.lessonsRead}/{ch.lessonsTotal} read</span>
+                                <span>{ch.questionsAnswered}/{ch.questionsTotal} answered</span>
+                                {ch.dueCount > 0 && (
+                                  <Link to="/review" className="text-[var(--warning)] font-semibold hover:underline">
+                                    {ch.dueCount} due
+                                  </Link>
+                                )}
+                              </div>
+                            </div>
+                          )
+                        })}
+                      </div>
+                    )}
+                  </div>
+                )
+              })}
             </div>
           </section>
+
+          {/* Achievements */}
+          {FEATURE_FLAGS.rewards && (
+            <section id="achievements" aria-labelledby="achievements-heading" className="scroll-mt-24 space-y-3">
+              <h2 id="achievements-heading" className="text-sm font-semibold text-[var(--text-strong)]">
+                Achievements
+              </h2>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-3">
+                {ACHIEVEMENTS.map((entry) => {
+                  const earned = entry.momentumCheck
+                    ? entry.momentumCheck(achievementCtx)
+                    : entry.prefix
+                      ? chapterStamps.length > 0
+                      : hasOwn(milestones, entry.id)
+
+                  return (
+                    <article
+                      key={entry.id}
+                      className={`rounded-2xl border-none p-4 transition-colors ${
+                        earned ? 'bg-panel' : 'bg-inset'
+                      }`}
+                    >
+                      <div className="flex items-start justify-between gap-2 mb-1.5">
+                        <h3 className="text-sm font-medium text-[var(--text-strong)]">
+                          {entry.title}
+                        </h3>
+                        {earned && (
+                          <span className="inline-flex items-center text-[var(--success)] shrink-0">
+                            <Check className="w-3.5 h-3.5" aria-hidden="true" />
+                          </span>
+                        )}
+                      </div>
+                      <p className="text-xs text-[var(--muted)] leading-relaxed">{entry.requirement}</p>
+                      {entry.prefix && chapterStamps.length > 0 && (
+                        <p className="text-xs text-[var(--text)] mt-2 truncate">
+                          {chapterStamps.join(', ')}
+                        </p>
+                      )}
+                    </article>
+                  )
+                })}
+              </div>
+            </section>
+          )}
         </div>
 
         {/* Right Rail */}
-        <aside className="lg:border-l lg:border-line lg:pl-8 space-y-8">
+        <aside className="lg:border-l lg:border-line lg:pl-8 space-y-7">
           {showMascot && (
             <div className="hidden lg:block">
               <Mascot pose="home" size={76} />
             </div>
           )}
+
+          <ReadHeatmap snapshot={snapshot} todayKey={todayKey} />
 
           {FEATURE_FLAGS.weeklyGoals && WeekSummary && (
             <div>
@@ -529,6 +715,130 @@ export default function HomePage({
               Open all saved
             </Link>
           </div>
+
+          {momentumEnabled && (
+            <section
+              aria-label="Focus sprint"
+              className="bg-panel border-none rounded-2xl p-4 space-y-3"
+            >
+              <div className="flex items-center justify-between gap-2">
+                <h2 className="text-xs font-semibold text-[var(--text-strong)]">
+                  Focus sprint
+                </h2>
+                <span className="font-mono text-[11px] text-[var(--muted)] tabular-nums">
+                  {momentum.state.sprint?.completedCount || 0} done
+                </span>
+              </div>
+
+              <div className="flex items-center justify-between gap-3">
+                <div className="font-mono text-2xl font-bold text-[var(--text-strong)] tabular-nums">
+                  {sprintRunning
+                    ? formatClock(momentum.sprintRemainingMs)
+                    : `${String(sprintMinutes).padStart(2, '0')}:00`}
+                </div>
+
+                <button
+                  type="button"
+                  onClick={handleSprintToggle}
+                  className={`inline-flex items-center gap-1.5 px-3.5 min-h-[36px] rounded-xl border-0 text-xs font-bold transition-all cursor-pointer active:scale-[0.98] shrink-0 ${
+                    sprintRunning
+                      ? 'bg-inset hover:bg-hover text-[var(--text-strong)]'
+                      : 'bg-[var(--text-strong)] text-[var(--canvas)] hover:opacity-90'
+                  }`}
+                >
+                  {sprintRunning ? (
+                    <>
+                      <Square className="w-3 h-3" aria-hidden="true" />
+                      Stop
+                    </>
+                  ) : (
+                    <>
+                      <Play className="w-3 h-3" aria-hidden="true" />
+                      {sprintCoins > 0 ? `+${sprintCoins}` : 'Start'}
+                    </>
+                  )}
+                </button>
+              </div>
+
+              {!sprintRunning && (
+                <div className="flex items-center justify-between pt-2 border-t border-line">
+                  <span className="text-[11px] text-[var(--muted)]">Duration</span>
+                  <div className="inline-flex items-center gap-1.5">
+                    <input
+                      type="number"
+                      min={1}
+                      max={MAX_SPRINT_MINUTES}
+                      value={sprintMinutes}
+                      onChange={(e) => momentum.dispatch({ type: 'UPDATE_SETTINGS', settings: { sprintMinutes: e.target.value } })}
+                      aria-label="Focus sprint duration in minutes"
+                      className="w-16 bg-transparent border border-line focus:border-[var(--line-strong)] rounded-lg px-2 py-1 font-mono text-xs text-center text-[var(--text-strong)] outline-none"
+                    />
+                    <span className="text-[11px] text-[var(--muted)]">mins</span>
+                  </div>
+                </div>
+              )}
+            </section>
+          )}
+
+          {momentumEnabled && (
+            <section
+              aria-label="Daily momentum"
+              className="bg-panel border-none rounded-2xl p-4 space-y-3"
+            >
+              <div className="space-y-1.5">
+                <div className="flex items-center justify-between gap-2 text-xs tabular-nums">
+                  <span className="font-semibold text-[var(--text-strong)]">
+                    Today
+                  </span>
+                  <span className={todayBucket.goalClaimed ? 'text-[var(--success)] font-semibold' : 'font-mono text-[var(--muted)]'}>
+                    {todayBucket.actions}/{dailyGoal}{todayBucket.goalClaimed ? ' earned' : ''}
+                  </span>
+                </div>
+                <div className="h-1.5 rounded-full bg-inset overflow-hidden">
+                  <div
+                    className={`h-full rounded-full transition-[width] duration-300 ease-out ${
+                      todayBucket.goalClaimed ? 'bg-[var(--success)]' : 'bg-[var(--text-strong)]'
+                    }`}
+                    style={{ width: `${dailyPct}%` }}
+                  />
+                </div>
+              </div>
+
+              <div className="flex items-center justify-between gap-2 pt-2 border-t border-line text-xs tabular-nums">
+                <div className="inline-flex items-center gap-1.5">
+                  <Flame
+                    className={`w-3.5 h-3.5 ${(momentum.state.streak?.current || 0) > 0 ? 'text-[var(--warning)]' : 'text-[var(--muted)]'}`}
+                    aria-hidden="true"
+                  />
+                  <span className="font-semibold text-[var(--text-strong)]">
+                    {momentum.state.streak?.current || 0}d
+                  </span>
+                  <span className="text-[var(--muted)]">streak</span>
+                </div>
+
+                <Link
+                  to="/rewards"
+                  className="inline-flex items-center gap-1.5 group"
+                >
+                  <Coins className="w-3.5 h-3.5 text-[var(--warning)]" aria-hidden="true" />
+                  <span className="font-semibold text-[var(--text-strong)]">
+                    {momentum.state.coins}
+                  </span>
+                  <span className={`font-medium transition-colors ${
+                    canRoll
+                      ? 'text-[var(--warning)] group-hover:underline underline-offset-4'
+                      : 'text-[var(--muted)] group-hover:text-[var(--text-strong)]'
+                  }`}>
+                    {momentum.state.freeRolls > 0
+                      ? `${momentum.state.freeRolls} free`
+                      : canRoll
+                        ? 'Roll'
+                        : 'coins'}
+                  </span>
+                </Link>
+              </div>
+            </section>
+          )}
         </aside>
       </div>
     </main>

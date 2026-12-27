@@ -38,8 +38,8 @@ import LessonPulseBar from '@/features/momentum/LessonPulseBar.jsx'
 
 const FONT_SCALES = [90, 100, 115, 130]
 const MEASURES = [60, 72]
-const READING_OFFSET = 96
-const TOOL_BUTTON = 'items-center gap-1.5 px-3 min-h-10 rounded-lg text-xs font-medium transition-colors hover:bg-hover hover:text-[var(--text-strong)]'
+const READING_OFFSET = 136
+const TOOL_BUTTON = 'items-center gap-1.5 px-2.5 min-h-[34px] rounded-lg border-0 text-xs font-medium transition-colors hover:bg-hover hover:text-[var(--text-strong)] shrink-0'
 const TOOL_SECONDARY = `${TOOL_BUTTON} text-[var(--text-secondary)]`
 
 function decodeHash(hash) {
@@ -617,24 +617,9 @@ export default function LessonPage({
 
   return (
     <>
-      {/* Thin notes-only reading progress bar */}
-      <div
-        role="progressbar"
-        aria-label="Reading progress"
-        aria-valuemin={0}
-        aria-valuemax={100}
-        aria-valuenow={readProgress}
-        className="fixed top-16 left-0 right-0 h-[2px] z-[21] bg-transparent pointer-events-none no-print"
-      >
-        <div
-          className="h-full bg-[var(--accent)] transition-[width] duration-150"
-          style={{ width: `${readProgress}%` }}
-        />
-      </div>
-
-      <main className={`max-w-[1160px] mx-auto px-4 sm:px-6 pt-5 sm:pt-7 ${showSpeechBar ? 'pb-72 sm:pb-48' : 'pb-28 lg:pb-16'}`}>
-        {/* Top breadcrumb & actions */}
-        <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 pb-3 mb-7 border-b border-line no-print">
+      {/* Pinned lesson breadcrumb & actions toolbar */}
+      <div className="sticky top-16 z-20 bg-[var(--canvas)] border-b border-line no-print">
+        <div className="max-w-[1160px] mx-auto px-4 sm:px-6 min-h-[50px] py-2 flex items-center justify-between gap-3">
           <nav aria-label="Breadcrumb" className="flex items-center gap-1.5 text-xs text-[var(--muted)] min-w-0">
             <Link to="/library" className="hover:text-[var(--text-strong)] shrink-0">
               Library
@@ -642,17 +627,17 @@ export default function LessonPage({
             <span aria-hidden="true">/</span>
             <Link
               to={`/library?subject=${encodeURIComponent(lesson.subject)}`}
-              className="hover:text-[var(--text-strong)] shrink-0"
+              className="hover:text-[var(--text-strong)] shrink-0 hidden sm:inline"
             >
               {lesson.subject}
             </Link>
-            <span aria-hidden="true">/</span>
-            <Link to={chapterUrl} className="truncate text-[var(--text-secondary)] hover:text-[var(--text-strong)]">
+            <span aria-hidden="true" className="hidden sm:inline">/</span>
+            <Link to={chapterUrl} className="truncate text-[var(--text-strong)] font-medium hover:opacity-80 transition-opacity">
               {lesson.chapter}
             </Link>
           </nav>
 
-          <div className="flex flex-wrap items-center gap-1.5">
+          <div className="flex items-center gap-1 sm:gap-1.5 shrink-0">
             {FEATURE_FLAGS.flashcards && lessonDecks.length > 0 && (
               <Link
                 to={`/flashcards/${encodeURIComponent(lesson.id)}`}
@@ -661,7 +646,7 @@ export default function LessonPage({
               >
                 <Layers className="w-3.5 h-3.5" aria-hidden="true" />
                 <span className="hidden sm:inline">Cards</span>
-                <span className="font-mono text-[11px] tabular-nums opacity-80">
+                <span className="font-mono text-[11px] tabular-nums opacity-75">
                   {lessonFlashcardStats?.mastered > 0
                     ? `${lessonFlashcardStats.mastered}/${lessonFlashcardStats.totalCards}`
                     : lessonFlashcardStats?.totalCards}
@@ -696,7 +681,7 @@ export default function LessonPage({
                 <div
                   role="dialog"
                   aria-label="Reading display settings"
-                  className="absolute left-0 sm:left-auto sm:right-0 mt-2 w-60 rounded-xl bg-panel p-4 z-30 divide-y divide-line"
+                  className="absolute right-0 mt-2 w-60 rounded-xl bg-panel border-none p-4 z-30 divide-y divide-line shadow-2xl"
                 >
                   <div>
                     <div className="text-xs font-medium text-[var(--muted)] mb-2">Text size</div>
@@ -707,7 +692,7 @@ export default function LessonPage({
                           type="button"
                           onClick={() => dispatch({ type: 'SET_PREFERENCE', key: 'fontScale', value: s })}
                           aria-pressed={fontScale === s}
-                          className={`min-h-[34px] rounded text-xs font-medium ${
+                          className={`min-h-[34px] rounded-lg border-0 text-xs font-medium ${
                             fontScale === s
                               ? 'bg-[var(--text-strong)] text-[var(--canvas)]'
                               : 'text-[var(--text)] hover:bg-hover'
@@ -727,7 +712,7 @@ export default function LessonPage({
                           type="button"
                           onClick={() => dispatch({ type: 'SET_PREFERENCE', key: 'measure', value: m })}
                           aria-pressed={measure === m}
-                          className={`min-h-[34px] rounded text-xs font-medium ${
+                          className={`min-h-[34px] rounded-lg border-0 text-xs font-medium ${
                             measure === m
                               ? 'bg-[var(--text-strong)] text-[var(--canvas)]'
                               : 'text-[var(--text)] hover:bg-hover'
@@ -749,20 +734,21 @@ export default function LessonPage({
               className={`inline-flex ${TOOL_SECONDARY}`}
             >
               {isLessonSaved ? (
-                <BookmarkCheck className="w-3.5 h-3.5 text-[var(--accent)]" aria-hidden="true" />
+                <BookmarkCheck className="w-3.5 h-3.5 text-[var(--text-strong)]" aria-hidden="true" />
               ) : (
                 <Bookmark className="w-3.5 h-3.5" aria-hidden="true" />
               )}
-              <span>{isLessonSaved ? 'Saved' : 'Save'}</span>
+              <span className="hidden sm:inline">{isLessonSaved ? 'Saved' : 'Save'}</span>
             </button>
 
             <button
               type="button"
               onClick={handleToggleRead}
               aria-pressed={isRead}
-              className={`inline-flex ${isRead
-                ? `${TOOL_BUTTON} text-[var(--success)]`
-                : 'items-center gap-1.5 px-3 min-h-10 rounded-lg text-xs font-semibold bg-[var(--text-strong)] text-[var(--canvas)] hover:opacity-90'
+              className={`inline-flex items-center gap-1.5 px-3 min-h-[34px] rounded-lg border-0 text-xs font-semibold transition-all shrink-0 cursor-pointer active:scale-[0.98] ${
+                isRead
+                  ? 'bg-[var(--success-soft)] text-[var(--success)] hover:opacity-90'
+                  : 'bg-[var(--text-strong)] text-[var(--canvas)] hover:opacity-90'
               }`}
             >
               {isRead ? (
@@ -770,38 +756,65 @@ export default function LessonPage({
               ) : (
                 <Circle className="w-3.5 h-3.5" aria-hidden="true" />
               )}
-              {isRead ? 'Read' : 'Mark read'}
+              <span>{isRead ? 'Read' : 'Mark read'}</span>
             </button>
           </div>
         </div>
 
-        {/* Notices */}
-        {sectionMovedNotice && (
-          <div className="mb-4 border-b border-line pb-3 flex items-center justify-between gap-3 text-xs text-[var(--text)] no-print">
-            <span>Section moved. Showing the start of this lesson instead.</span>
-            <button
-              type="button"
-              onClick={() => setSectionMovedNotice(false)}
-              aria-label="Dismiss notice"
-              className="text-[var(--muted)] hover:text-[var(--text-strong)]"
-            >
-              <X className="w-3.5 h-3.5" aria-hidden="true" />
-            </button>
-          </div>
-        )}
+        {/* Thin notes-only reading progress bar docked on bottom edge */}
+        <div
+          role="progressbar"
+          aria-label="Reading progress"
+          aria-valuemin={0}
+          aria-valuemax={100}
+          aria-valuenow={readProgress}
+          className="absolute bottom-0 left-0 right-0 h-[2px] bg-transparent pointer-events-none"
+        >
+          <div
+            className="h-full bg-[var(--accent)] transition-[width] duration-150"
+            style={{ width: `${readProgress}%` }}
+          />
+        </div>
+      </div>
 
-        {undoReadState && (
-          <div className="mb-4 border-b border-line pb-3 flex items-center justify-between gap-3 text-xs text-[var(--text)] no-print">
-            <span>{undoReadState.previous ? 'Marked unread.' : 'Marked read.'}</span>
-            <button
-              type="button"
-              onClick={handleUndoRead}
-              className="font-medium text-[var(--accent)] underline underline-offset-2"
-            >
-              Undo
-            </button>
-          </div>
-        )}
+      {/* Fixed top-center toast for read/undo and section notices */}
+      {(undoReadState || sectionMovedNotice) && (
+        <div
+          role="status"
+          aria-live="polite"
+          className="fixed top-[7.75rem] left-1/2 -translate-x-1/2 z-40 flex flex-col items-center gap-2 max-w-[calc(100vw-2rem)] no-print pointer-events-none"
+        >
+          {undoReadState && (
+            <div className="pointer-events-auto rounded-xl bg-panel border-none px-4 py-2.5 flex items-center gap-4 text-xs sm:text-sm text-[var(--text-strong)] shadow-[0_12px_32px_rgba(0,0,0,0.45)] whitespace-nowrap">
+              <span>{undoReadState.previous ? 'Marked unread.' : 'Marked read.'}</span>
+              <button
+                type="button"
+                onClick={handleUndoRead}
+                className="font-semibold text-[var(--text-strong)] underline decoration-[var(--line-strong)] hover:decoration-[var(--text-strong)] underline-offset-4 cursor-pointer"
+              >
+                Undo
+              </button>
+            </div>
+          )}
+
+          {sectionMovedNotice && (
+            <div className="pointer-events-auto rounded-xl bg-panel border-none px-4 py-2.5 flex items-center gap-3 text-xs text-[var(--text)] shadow-[0_12px_32px_rgba(0,0,0,0.45)]">
+              <span>Section moved. Showing the start of this lesson instead.</span>
+              <button
+                type="button"
+                onClick={() => setSectionMovedNotice(false)}
+                aria-label="Dismiss notice"
+                className="text-[var(--muted)] hover:text-[var(--text-strong)] cursor-pointer"
+              >
+                <X className="w-3.5 h-3.5" aria-hidden="true" />
+              </button>
+            </div>
+          )}
+        </div>
+      )}
+
+      <main className={`max-w-[1160px] mx-auto px-4 sm:px-6 pt-6 sm:pt-8 ${showSpeechBar ? 'pb-72 sm:pb-48' : 'pb-28 lg:pb-16'}`}>
+        {/* Notices */}
 
         {resumeBanner && (
           <div className="mb-6 border-b border-line pb-4 flex flex-wrap items-center justify-between gap-3 text-sm no-print">
@@ -1006,76 +1019,92 @@ export default function LessonPage({
               />
             )}
 
-            {/* Chapter-scoped Prev / Next navigation */}
-            <div className="mt-10 pt-6 border-t border-[var(--line)] flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 no-print">
-              {nav.prev ? (
-                <Link
-                  to={`/learn/${encodeURIComponent(nav.prev.id)}`}
-                  className="flex-1 bg-panel hover:bg-hover rounded-xl px-4 py-3 transition-colors"
-                >
-                  <div className="inline-flex items-center gap-1 text-xs text-[var(--muted)] mb-0.5">
-                    <ArrowLeft className="w-3.5 h-3.5" aria-hidden="true" />
-                    Previous in chapter
-                  </div>
-                  <div className="text-sm font-medium text-[var(--text-strong)]">
-                    {nav.prev.title}
-                  </div>
-                </Link>
-              ) : (
-                <Link
-                  to={chapterUrl}
-                  className="flex-1 bg-panel hover:bg-hover rounded-xl px-4 py-3 transition-colors"
-                >
-                  <div className="inline-flex items-center gap-1 text-xs text-[var(--muted)] mb-0.5">
-                    <ArrowLeft className="w-3.5 h-3.5" aria-hidden="true" />
-                    Chapter overview
-                  </div>
-                  <div className="text-sm font-medium text-[var(--text-strong)]">
-                    {lesson.chapter}
-                  </div>
-                </Link>
-              )}
-
-              {nav.next ? (
-                <Link
-                  to={`/learn/${encodeURIComponent(nav.next.id)}`}
-                  className="lesson-next flex-1 rounded-xl px-4 py-3 transition-opacity hover:opacity-90 text-left sm:text-right"
-                >
-                  <div className="inline-flex items-center gap-1 text-xs text-[var(--muted)] mb-0.5">
-                    Next in chapter
-                    <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
-                  </div>
-                  <div className="text-sm font-medium text-[var(--text-strong)]">
-                    {nav.next.title}
-                  </div>
-                </Link>
-              ) : (
-                <div className="flex-1 px-4 py-3 text-left sm:text-right">
-                  <div className="text-xs text-[var(--muted)] mb-1">
-                    End of {lesson.chapter}
-                  </div>
-                  <div className="flex flex-wrap sm:justify-end gap-3 text-sm font-medium">
-                    <Link to={chapterUrl} className="text-[var(--accent)] hover:underline underline-offset-2">
-                      Chapter summary
-                    </Link>
-                    {nav.nextChapter?.firstLessonId && (
-                      <Link
-                        to={`/learn/${encodeURIComponent(nav.nextChapter.firstLessonId)}`}
-                        className="text-[var(--text-strong)] hover:text-[var(--accent)]"
-                      >
-                        Next: {nav.nextChapter.chapter}
-                      </Link>
-                    )}
-                  </div>
-                </div>
-              )}
+            {/* Bottom completion action closing the current lesson */}
+            <div className="mt-8 flex items-center justify-end gap-3 no-print">
+              <button
+                type="button"
+                onClick={handleToggleRead}
+                aria-pressed={isRead}
+                className={`inline-flex items-center justify-center px-6 min-h-[42px] rounded-xl border-0 text-sm font-bold transition-all shrink-0 cursor-pointer active:scale-[0.98] ${
+                  isRead
+                    ? 'bg-[var(--success-soft)] text-[var(--success)] hover:opacity-90'
+                    : 'bg-[var(--text-strong)] text-[var(--canvas)] hover:opacity-90'
+                }`}
+              >
+                {isRead ? 'Lesson done' : 'Mark lesson done'}
+              </button>
             </div>
+
+            {/* Chapter-scoped Prev / Next navigation */}
+            <div className="mt-8 pt-6 border-t border-[var(--line)] grid grid-cols-1 sm:grid-cols-2 gap-3 no-print">
+                {nav.prev ? (
+                  <Link
+                    to={`/learn/${encodeURIComponent(nav.prev.id)}`}
+                    className="bg-panel hover:bg-hover border-0 rounded-xl px-5 py-4 transition-colors min-w-0"
+                  >
+                    <div className="inline-flex items-center gap-1.5 text-xs text-[var(--muted)] mb-1">
+                      <ArrowLeft className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                      Previous in chapter
+                    </div>
+                    <div className="text-sm font-semibold text-[var(--text-strong)] truncate">
+                      {nav.prev.title}
+                    </div>
+                  </Link>
+                ) : (
+                  <Link
+                    to={chapterUrl}
+                    className="bg-panel hover:bg-hover border-0 rounded-xl px-5 py-4 transition-colors min-w-0"
+                  >
+                    <div className="inline-flex items-center gap-1.5 text-xs text-[var(--muted)] mb-1">
+                      <ArrowLeft className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                      Chapter overview
+                    </div>
+                    <div className="text-sm font-semibold text-[var(--text-strong)] truncate">
+                      {lesson.chapter}
+                    </div>
+                  </Link>
+                )}
+
+                {nav.next ? (
+                  <Link
+                    to={`/learn/${encodeURIComponent(nav.next.id)}`}
+                    className="bg-hover hover:opacity-90 border-0 rounded-xl px-5 py-4 transition-opacity text-left sm:text-right min-w-0"
+                  >
+                    <div className="inline-flex items-center gap-1.5 text-xs text-[var(--muted)] mb-1">
+                      Next in chapter
+                      <ArrowRight className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                    </div>
+                    <div className="text-sm font-semibold text-[var(--text-strong)] truncate">
+                      {nav.next.title}
+                    </div>
+                  </Link>
+                ) : (
+                  <div className="bg-panel border-0 rounded-xl px-5 py-4 text-left sm:text-right min-w-0">
+                    <div className="text-xs text-[var(--muted)] mb-1">
+                      End of {lesson.chapter}
+                    </div>
+                    <div className="flex flex-wrap sm:justify-end gap-3 text-sm font-semibold">
+                      <Link to={chapterUrl} className="text-[var(--text-strong)] hover:opacity-80 transition-opacity">
+                        Chapter summary
+                      </Link>
+                      {nav.nextChapter?.firstLessonId && (
+                        <Link
+                          to={`/learn/${encodeURIComponent(nav.nextChapter.firstLessonId)}`}
+                          className="text-[var(--text-strong)] hover:opacity-80 transition-opacity"
+                        >
+                          Next: {nav.nextChapter.chapter}
+                        </Link>
+                      )}
+                    </div>
+                  </div>
+                )}
+              </div>
           </div>
 
           {/* Sticky Desktop Outline */}
           {headings.length > 0 && (
             <aside
-              className="hidden lg:flex sticky top-24 max-h-[calc(100dvh-7.5rem)] no-print"
+              className="hidden lg:flex sticky top-[8.25rem] max-h-[calc(100dvh-9.5rem)] no-print"
               aria-label="Lesson outline"
             >
               <div className="flex w-full max-h-full flex-col overflow-hidden rounded-xl bg-panel">

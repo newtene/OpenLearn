@@ -24,7 +24,6 @@ const CatalogPage = lazy(() => import('@/pages/CatalogPage.jsx'))
 const LessonPage = lazy(() => import('@/pages/LessonPage.jsx'))
 const SavedPage = lazy(() => import('@/features/reader/SavedPage.jsx'))
 const ReviewPage = lazy(() => import('@/features/review/ReviewPage.jsx'))
-const ProgressPage = lazy(() => import('@/features/progress/ProgressPage.jsx'))
 const SettingsPage = lazy(() => import('@/features/settings/SettingsPage.jsx'))
 const RewardsPage = lazy(() => import('@/features/momentum/RewardsPage.jsx'))
 const SpeechPlayer = lazy(() => import('@/features/speech/SpeechPlayer.jsx'))
@@ -55,7 +54,6 @@ const ROUTE_TITLES = {
   '/library': 'Library — OpenLearn',
   '/flashcards': 'Flashcards — OpenLearn',
   '/review': 'Review — OpenLearn',
-  '/progress': 'Progress — OpenLearn',
   '/saved': 'Saved — OpenLearn',
   '/settings': 'Settings — OpenLearn',
   '/rewards': 'Rewards — OpenLearn',
@@ -238,7 +236,7 @@ function AppShell() {
               {FEATURE_FLAGS.review && (
                 <Route path="/review" element={<ReviewPage Mascot={Mascot} />} />
               )}
-              <Route path="/progress" element={<ProgressPage Mascot={Mascot} />} />
+              <Route path="/progress" element={<Navigate to="/" replace />} />
               {FEATURE_FLAGS.momentum && (
                 <Route path="/rewards" element={<RewardsPage />} />
               )}

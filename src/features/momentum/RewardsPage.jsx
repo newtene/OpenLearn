@@ -234,10 +234,10 @@ export default function RewardsPage() {
             Mastered chapters
           </h2>
           <Link
-            to="/progress"
+            to="/"
             className="text-xs font-medium text-[var(--accent)] hover:underline underline-offset-4"
           >
-            Full progress
+            Home
           </Link>
         </div>
 

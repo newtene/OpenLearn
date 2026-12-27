@@ -1,13 +1,12 @@
 import React from 'react'
 import { NavLink } from 'react-router-dom'
-import { Home, Library, Layers, RotateCcw, BarChart3, Gift } from 'lucide-react'
+import { Home, Library, Layers, RotateCcw, Gift } from 'lucide-react'
 
 const ITEMS = [
   { to: '/', label: 'Home', Icon: Home, end: true },
   { to: '/library', label: 'Library', Icon: Library },
   { to: '/flashcards', label: 'Cards', Icon: Layers },
   { to: '/review', label: 'Review', Icon: RotateCcw },
-  { to: '/progress', label: 'Progress', Icon: BarChart3 },
   { to: '/rewards', label: 'Rewards', Icon: Gift },
 ]
 

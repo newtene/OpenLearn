@@ -172,13 +172,13 @@ export default function ReviewPage({ Mascot = null }) {
 
     return (
       <main className="max-w-2xl mx-auto px-4 sm:px-6 py-10 pb-24 md:pb-12">
-        <div className="bg-[var(--panel)] border border-[var(--line)] rounded-xl p-6 sm:p-8">
-          <div className="flex items-start justify-between gap-4 mb-4">
+        <div className="bg-panel border-none rounded-2xl p-6 sm:p-8">
+          <div className="flex items-start justify-between gap-4 mb-5">
             <div>
-              <h1 className="text-2xl font-semibold text-[var(--text-strong)] tracking-tight">
+              <h1 className="text-2xl sm:text-3xl font-bold text-[var(--text-strong)] tracking-tight">
                 Session complete
               </h1>
-              <p className="text-sm text-[var(--muted)] mt-1 tabular-nums">
+              <p className="font-mono text-xs text-[var(--muted)] mt-1.5 tabular-nums">
                 {corrected} corrected, {incorrect} to revisit tomorrow
                 {skipped > 0 ? `, ${skipped} skipped` : ''}
               </p>
@@ -188,14 +188,14 @@ export default function ReviewPage({ Mascot = null }) {
             )}
           </div>
 
-          <ul className="divide-y divide-[var(--line)] border-t border-b border-[var(--line)] my-5">
+          <ul className="divide-y divide-line my-5">
             {session.results.map(({ item, status }, i) => (
-              <li key={`${item.lessonId}-${item.questionId}-${i}`} className="py-3 flex items-center justify-between gap-3">
+              <li key={`${item.lessonId}-${item.questionId}-${i}`} className="py-3.5 flex items-center justify-between gap-3">
                 <div className="min-w-0">
                   <div className="text-sm font-medium text-[var(--text-strong)] truncate">
                     {item.lesson?.title || item.lessonId}
                   </div>
-                  <div className="text-xs text-[var(--muted)]">
+                  <div className="text-xs text-[var(--muted)] mt-0.5">
                     {status === 'correct'
                       ? 'Advanced in review schedule'
                       : status === 'incorrect'
@@ -206,7 +206,7 @@ export default function ReviewPage({ Mascot = null }) {
                 {item.lesson && (
                   <Link
                     to={`/learn/${encodeURIComponent(item.lessonId)}`}
-                    className="text-xs font-medium text-[var(--accent)] hover:underline shrink-0"
+                    className="text-xs font-medium text-[var(--muted)] hover:text-[var(--text-strong)] underline decoration-[var(--line-strong)] underline-offset-4 shrink-0"
                   >
                     Open notes
                   </Link>
@@ -215,21 +215,17 @@ export default function ReviewPage({ Mascot = null }) {
             ))}
           </ul>
 
-          <p className="text-xs text-[var(--muted)] mb-5">
-            Review scheduling is a simple product default (+1, +3, +7 days), not a validated mastery estimate.
-          </p>
-
-          <div className="flex flex-wrap gap-3">
+          <div className="flex flex-wrap gap-2.5 pt-2">
             <Link
               to="/"
-              className="inline-flex items-center px-4 min-h-[44px] rounded-lg bg-[var(--accent)] text-[var(--on-accent)] text-sm font-medium"
+              className="inline-flex items-center px-6 min-h-[42px] rounded-xl bg-[var(--text-strong)] text-[var(--canvas)] border-0 text-sm font-bold hover:opacity-90 transition-opacity"
             >
               Back home
             </Link>
             <button
               type="button"
               onClick={() => setSession(null)}
-              className="inline-flex items-center px-4 min-h-[44px] rounded-lg border border-[var(--line-strong)] bg-[var(--inset)] text-sm font-medium text-[var(--text-strong)] hover:bg-[var(--hover)]"
+              className="inline-flex items-center px-5 min-h-[42px] rounded-xl bg-inset hover:bg-hover border-0 text-sm font-semibold text-[var(--text-strong)] transition-colors cursor-pointer"
             >
               Review overview
             </button>
@@ -245,46 +241,46 @@ export default function ReviewPage({ Mascot = null }) {
     const isCorrect = submitted && q && selectedOption === q.answer
 
     return (
-      <main className="max-w-3xl mx-auto px-4 sm:px-6 py-8 pb-24 md:pb-12">
+      <main className="max-w-3xl mx-auto px-4 sm:px-6 py-8 sm:py-10 pb-24 md:pb-12">
         <div className="sr-only" role="status" aria-live="polite">
           {announcement}
         </div>
 
-        <div className="flex items-center justify-between gap-4 mb-5">
-          <div>
-            <div className="text-xs text-[var(--muted)] tabular-nums">
+        <div className="flex items-start justify-between gap-4 pb-5 mb-8 border-b border-line">
+          <div className="min-w-0">
+            <div className="font-mono text-xs text-[var(--muted)] tabular-nums">
               Item {session.index + 1} of {session.items.length}
               {session.extraPractice ? ' (Extra practice)' : ''}
             </div>
-            <h1 className="text-base sm:text-lg font-semibold text-[var(--text-strong)]">
+            <h1 className="text-xl sm:text-2xl font-bold text-[var(--text-strong)] tracking-tight mt-1">
               {activeItem.lesson?.title || activeItem.lessonId}
             </h1>
           </div>
           <button
             type="button"
             onClick={() => setSession(null)}
-            className="text-xs font-medium text-[var(--muted)] hover:text-[var(--text-strong)] min-h-[40px] px-2"
+            className="text-xs font-medium text-[var(--muted)] hover:text-[var(--text-strong)] min-h-[36px] px-3 rounded-lg hover:bg-hover border-0 shrink-0 transition-colors cursor-pointer"
           >
             End session
           </button>
         </div>
 
         {currentQuiz.status === 'loading' && (
-          <div className="h-48 rounded-xl bg-[var(--panel)] border border-[var(--line)] animate-pulse" role="status" aria-label="Loading question" />
+          <div className="h-48 rounded-2xl bg-panel border-none animate-pulse" role="status" aria-label="Loading question" />
         )}
 
         {(currentQuiz.status === 'failed' || currentQuiz.status === 'unavailable') && (
-          <div className="bg-[var(--panel)] border border-[var(--line)] rounded-xl p-6 space-y-4">
+          <div className="bg-panel border-none rounded-2xl p-6 space-y-4">
             <div className="flex items-start gap-3">
               <AlertCircle className="w-5 h-5 text-[var(--warning)] shrink-0 mt-0.5" aria-hidden="true" />
               <p className="text-sm text-[var(--text)]">{currentQuiz.error}</p>
             </div>
-            <div className="flex flex-wrap gap-2">
+            <div className="flex flex-wrap gap-2.5">
               {currentQuiz.status === 'failed' && (
                 <button
                   type="button"
                   onClick={() => loadItemQuestion(activeItem)}
-                  className="inline-flex items-center gap-1.5 px-4 min-h-[44px] rounded-lg border border-[var(--line-strong)] bg-[var(--inset)] text-sm font-medium text-[var(--text-strong)]"
+                  className="inline-flex items-center gap-1.5 px-4 min-h-[42px] rounded-xl bg-inset hover:bg-hover border-0 text-sm font-semibold text-[var(--text-strong)] cursor-pointer"
                 >
                   <RefreshCw className="w-4 h-4" aria-hidden="true" />
                   Retry
@@ -293,7 +289,7 @@ export default function ReviewPage({ Mascot = null }) {
               <button
                 type="button"
                 onClick={handleSkip}
-                className="inline-flex items-center gap-1.5 px-4 min-h-[44px] rounded-lg bg-[var(--accent)] text-[var(--on-accent)] text-sm font-medium"
+                className="inline-flex items-center gap-1.5 px-5 min-h-[42px] rounded-xl bg-[var(--text-strong)] text-[var(--canvas)] border-0 text-sm font-bold hover:opacity-90 cursor-pointer"
               >
                 Skip item
                 <ArrowRight className="w-4 h-4" aria-hidden="true" />
@@ -303,17 +299,15 @@ export default function ReviewPage({ Mascot = null }) {
         )}
 
         {currentQuiz.status === 'ready' && q && (
-          <article className="bg-[var(--panel)] border border-[var(--line)] rounded-xl p-5 sm:p-6 quiz-content">
-            <div className="flex items-center justify-between gap-2 text-xs text-[var(--muted)] mb-3">
-              <span>
+          <article className="quiz-content">
+            <div className="flex items-center justify-between gap-2 text-xs text-[var(--muted)] mb-4">
+              <span className="font-mono">
                 {activeItem.lesson?.subject} / {activeItem.lesson?.chapter}
               </span>
               {submitted && (
                 <span
-                  className={`inline-flex items-center gap-1 font-medium px-2 py-0.5 rounded ${
-                    isCorrect
-                      ? 'text-[var(--success)] bg-[var(--success-soft)]'
-                      : 'text-[var(--error)] bg-[var(--error-soft)]'
+                  className={`inline-flex items-center gap-1 border-0 text-[11px] font-medium px-2.5 py-0.5 rounded-md text-white ${
+                    isCorrect ? 'bg-emerald-600/85' : 'bg-rose-600/85'
                   }`}
                 >
                   {isCorrect ? <Check className="w-3 h-3" aria-hidden="true" /> : <X className="w-3 h-3" aria-hidden="true" />}
@@ -322,28 +316,28 @@ export default function ReviewPage({ Mascot = null }) {
               )}
             </div>
 
-            <div className="text-[var(--text-strong)] text-[15px] leading-relaxed mb-5 [&_.katex-display]:my-2">
+            <div className="text-[var(--text-strong)] text-base sm:text-[18px] leading-relaxed mb-6 [&_.katex-display]:my-2.5">
               <MathMarkdown content={q.question} notesPath={activeItem.lesson?.notesPath || ''} />
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
               {(q.options || []).map((opt) => {
                 const isSelected = selectedOption === opt.id
                 const isRight = opt.id === q.answer
                 let stateClass =
-                  'bg-[var(--inset)] border-[var(--line)] hover:bg-[var(--hover)] text-[var(--text)] cursor-pointer'
-                let badgeClass = 'bg-[var(--hover)] text-[var(--text-strong)]'
+                  'bg-panel hover:bg-hover border-0 text-[var(--text)] cursor-pointer'
+                let badgeClass = 'bg-inset border-0 text-[var(--text-strong)]'
 
                 if (submitted) {
                   if (isRight) {
-                    stateClass = 'bg-[var(--success-soft)] border-[var(--success)] text-[var(--text-strong)]'
-                    badgeClass = 'bg-[var(--success)] text-[#082320]'
+                    stateClass = 'bg-[var(--success-soft)] border-0 text-[var(--text-strong)] cursor-default'
+                    badgeClass = 'bg-emerald-600 border-0 text-white'
                   } else if (isSelected && !isRight) {
-                    stateClass = 'bg-[var(--error-soft)] border-[var(--error)] text-[var(--text-strong)]'
-                    badgeClass = 'bg-[var(--error)] text-[#2a090e]'
+                    stateClass = 'bg-[var(--error-soft)] border-0 text-[var(--text-strong)] cursor-default'
+                    badgeClass = 'bg-rose-600 border-0 text-white'
                   } else {
-                    stateClass = 'bg-[var(--inset)] border-[var(--line)] text-[var(--muted)] opacity-70'
-                    badgeClass = 'bg-[var(--hover)] text-[var(--muted)]'
+                    stateClass = 'bg-panel border-0 text-[var(--muted)] cursor-default opacity-55'
+                    badgeClass = 'bg-inset border-0 text-[var(--muted)]'
                   }
                 }
 
@@ -353,12 +347,12 @@ export default function ReviewPage({ Mascot = null }) {
                     type="button"
                     disabled={submitted}
                     onClick={() => handleSubmit(opt.id)}
-                    className={`w-full text-left rounded-lg border px-3.5 py-2.5 min-h-[48px] transition-colors flex items-start gap-3 ${stateClass}`}
+                    className={`w-full text-left rounded-2xl border-0 p-4 min-h-[54px] transition-colors flex items-start gap-3.5 ${stateClass}`}
                   >
-                    <span className={`shrink-0 w-6 h-6 rounded text-xs font-semibold flex items-center justify-center mt-0.5 ${badgeClass}`}>
+                    <span className={`shrink-0 w-7 h-7 rounded-lg font-mono text-xs font-bold flex items-center justify-center ${badgeClass}`}>
                       {opt.id}
                     </span>
-                    <span className="min-w-0 flex-1 text-sm leading-relaxed [&_.katex-display]:my-1 [&_p]:m-0">
+                    <span className="min-w-0 flex-1 text-sm leading-relaxed [&_.katex-display]:my-1 [&_p]:m-0 pt-0.5">
                       <MathMarkdown content={opt.text} notesPath={activeItem.lesson?.notesPath || ''} />
                     </span>
                   </button>
@@ -367,19 +361,19 @@ export default function ReviewPage({ Mascot = null }) {
             </div>
 
             {submitted && q.solution && (
-              <div className="mt-5 pt-4 border-t border-[var(--line)]">
-                <div className="text-xs font-medium text-[var(--muted)] mb-2">Solution</div>
-                <div className="text-sm text-[var(--text)] leading-relaxed bg-[var(--inset)] border border-[var(--line)] rounded-lg px-4 py-3 [&_p]:my-1">
+              <div className="mt-7">
+                <div className="text-xs font-semibold text-[var(--muted)] mb-2.5">Solution</div>
+                <div className="pl-4 border-l-2 border-line text-sm sm:text-[15px] text-[var(--text)] leading-relaxed [&_p]:my-1.5">
                   <MathMarkdown content={q.solution} notesPath={activeItem.lesson?.notesPath || ''} />
                 </div>
               </div>
             )}
 
             {submitted && (
-              <div className="mt-5 flex flex-wrap items-center justify-between gap-3">
+              <div className="mt-8 pt-5 border-t border-line flex flex-wrap items-center justify-between gap-3">
                 <Link
                   to={`/learn/${encodeURIComponent(activeItem.lessonId)}`}
-                  className="inline-flex items-center gap-1.5 text-xs font-medium text-[var(--muted)] hover:text-[var(--text-strong)]"
+                  className="inline-flex items-center gap-1.5 text-xs font-medium text-[var(--muted)] hover:text-[var(--text-strong)] underline decoration-[var(--line-strong)] hover:decoration-[var(--text-strong)] underline-offset-4 transition-colors"
                 >
                   <BookOpen className="w-3.5 h-3.5" aria-hidden="true" />
                   Read source notes
@@ -387,7 +381,7 @@ export default function ReviewPage({ Mascot = null }) {
                 <button
                   type="button"
                   onClick={handleNext}
-                  className="inline-flex items-center gap-1.5 px-4 min-h-[44px] rounded-lg bg-[var(--accent)] text-[var(--on-accent)] text-sm font-medium"
+                  className="inline-flex items-center gap-2 px-6 min-h-[42px] rounded-xl bg-[var(--text-strong)] text-[var(--canvas)] border-0 text-sm font-bold hover:opacity-90 active:scale-[0.98] transition-all cursor-pointer"
                 >
                   {session.index + 1 < session.items.length ? 'Next question' : 'Finish session'}
                   <ArrowRight className="w-4 h-4" aria-hidden="true" />
@@ -405,7 +399,7 @@ export default function ReviewPage({ Mascot = null }) {
     <main className="max-w-[920px] mx-auto px-4 sm:px-6 py-8 sm:py-10 pb-24 md:pb-12">
       <div className="flex flex-wrap items-start justify-between gap-4 mb-6">
         <div>
-          <h1 className="text-2xl sm:text-3xl font-semibold text-[var(--text-strong)] tracking-tight">
+          <h1 className="text-2xl sm:text-3xl font-bold text-[var(--text-strong)] tracking-tight">
             Review
           </h1>
         </div>
@@ -418,7 +412,7 @@ export default function ReviewPage({ Mascot = null }) {
       <div
         role="group"
         aria-label="Filter review queue by subject"
-        className="inline-flex items-center bg-[var(--panel)] border border-[var(--line)] rounded-lg p-1 gap-0.5 mb-6"
+        className="inline-flex items-center bg-panel border-none rounded-xl p-1 gap-0.5 mb-6"
       >
         {['All', ...subjects].map((subject) => (
           <button
@@ -426,9 +420,9 @@ export default function ReviewPage({ Mascot = null }) {
             type="button"
             onClick={() => setSubjectFilter(subject)}
             aria-pressed={subjectFilter === subject}
-            className={`px-3 min-h-[36px] rounded-md text-xs font-medium transition-colors ${
+            className={`px-3.5 min-h-[36px] rounded-lg border-0 text-xs font-semibold transition-colors cursor-pointer ${
               subjectFilter === subject
-                ? 'bg-[var(--accent)] text-[var(--on-accent)]'
+                ? 'bg-[var(--text-strong)] text-[var(--canvas)]'
                 : 'text-[var(--muted)] hover:text-[var(--text-strong)]'
             }`}
           >
@@ -438,7 +432,7 @@ export default function ReviewPage({ Mascot = null }) {
       </div>
 
       {dueInfo.dueCount === 0 ? (
-        <div className="bg-[var(--panel)] border border-[var(--line)] rounded-xl p-8 sm:p-10 text-center">
+        <div className="bg-panel border-none rounded-2xl p-8 sm:p-10 text-center">
           <h2 className="text-lg font-semibold text-[var(--text-strong)] mb-1">
             No retries due right now
           </h2>
@@ -449,7 +443,7 @@ export default function ReviewPage({ Mascot = null }) {
           </p>
           <Link
             to="/library"
-            className="inline-flex items-center px-4 min-h-[44px] rounded-lg bg-[var(--accent)] text-[var(--on-accent)] text-sm font-medium"
+            className="inline-flex items-center px-6 min-h-[42px] rounded-xl bg-[var(--text-strong)] text-[var(--canvas)] border-0 text-sm font-bold hover:opacity-90 transition-opacity"
           >
             Browse Library
           </Link>
@@ -458,47 +452,46 @@ export default function ReviewPage({ Mascot = null }) {
         <div className="bg-panel border-none rounded-2xl p-6 sm:p-7">
           <div className="flex flex-wrap items-center justify-between gap-4 pb-5 border-b border-line">
             <div>
-              <div className="text-lg font-semibold text-[var(--text-strong)] tabular-nums">
+              <div className="text-lg font-bold text-[var(--text-strong)] tabular-nums">
                 {dueInfo.dueCount} {dueInfo.dueCount === 1 ? 'mistake' : 'mistakes'} ready to retry
               </div>
-              <p className="text-xs text-[var(--muted)] mt-0.5">
-                Ordered by oldest due date, then teaching order.
-                {FEATURE_FLAGS.momentum && momentum.state.enabled && (
-                  <span className="ml-2 font-medium text-[var(--success)]">+3 coins each</span>
-                )}
-              </p>
+              {FEATURE_FLAGS.momentum && momentum.state.enabled && (
+                <div className="font-mono text-xs text-[var(--muted)] mt-1">
+                  +3 coins each
+                </div>
+              )}
             </div>
             <button
               type="button"
               onClick={() => startSession(false)}
-              className="inline-flex items-center gap-2 px-5 min-h-[44px] rounded-full bg-[var(--text-strong)] text-[var(--canvas)] text-xs sm:text-sm font-semibold border-0 hover:opacity-90 transition-opacity"
+              className="inline-flex items-center px-6 min-h-[42px] rounded-xl bg-[var(--text-strong)] text-[var(--canvas)] text-xs sm:text-sm font-bold border-0 hover:opacity-90 transition-opacity cursor-pointer"
             >
               Start {Math.min(SESSION_LIMIT, dueInfo.dueCount)} item session
             </button>
           </div>
 
-          <ul className="divide-y divide-[var(--line)] mt-2">
+          <ul className="divide-y divide-line mt-2">
             {dueInfo.due.slice(0, 10).map((item) => (
               <li
                 key={`${item.lessonId}::${item.questionId}`}
-                className="py-3 flex items-center justify-between gap-3 text-sm"
+                className="py-3.5 flex items-center justify-between gap-3 text-sm"
               >
                 <div className="min-w-0">
                   <div className="font-medium text-[var(--text-strong)] truncate">
                     {item.lesson?.title || item.lessonId}
                   </div>
-                  <div className="text-xs text-[var(--muted)]">
+                  <div className="text-xs text-[var(--muted)] mt-0.5">
                     {item.lesson?.subject} / {item.lesson?.chapter} — Due {formatReadableDay(item.dueDay, todayKey)}
                   </div>
                 </div>
-                <span className="text-xs text-[var(--muted)] shrink-0 tabular-nums">
+                <span className="font-mono text-xs text-[var(--muted)] shrink-0 tabular-nums">
                   Stage {item.stage}
                 </span>
               </li>
             ))}
           </ul>
           {dueInfo.dueCount > 10 && (
-            <p className="text-xs text-[var(--muted)] pt-3 border-t border-[var(--line)]">
+            <p className="text-xs text-[var(--muted)] pt-3 border-t border-line">
               And {dueInfo.dueCount - 10} more due.
             </p>
           )}
