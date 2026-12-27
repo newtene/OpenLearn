@@ -343,7 +343,7 @@ Use Case (iii): \(f' = f\left(\frac{v + v_0}{v}\right)\).
 - **Source:** lesson-notes
 
 **Front:**
-A supersonic jet flies at Mach \(2.0$. What is the half-angle \(\theta$ of the conical shock-wave wavefront trailing behind it?
+A supersonic jet flies at Mach $2.0$. What is the half-angle $\theta$ of the conical shock-wave wavefront trailing behind it?
 
 **Hint:**
 Use \(\sin\theta = \frac{1}{\text{Mach No.}}\).

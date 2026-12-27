@@ -112,7 +112,7 @@ cardCount: 20
 - **Tags:** [hyperconjugation, carbocations, stability-order]
 - **Source:** lesson notes ("Stability of Carbocations")
 
-**Front:** What is the stability order of simple alkyl carbocations ($\text{CH}_3^+$, $\text{CH}_3\text{–CH}_2^+$, $(\text{CH}_3)_2\text{CH}^$, $(\text{CH}_3)_3\text{C}^+$) and what factor explains it?
+**Front:** What is the stability order of simple alkyl carbocations ($\text{CH}_3^+$, $\text{CH}_3\text{–CH}_2^+$, $(\text{CH}_3)_2\text{CH}^+$, $(\text{CH}_3)_3\text{C}^+$) and what factor explains it?
 **Hint:** Count the total number of $\alpha$-hydrogens for each carbocation.
 **Solution:**
 **Answer:**

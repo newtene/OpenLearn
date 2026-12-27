@@ -20,9 +20,9 @@ cardCount: 20
 
 **Solution:**
 **Answer:** Equivalent capacitance is the capacitance of a single capacitor that, when connected between terminals $A$ and $B$ in place of the network, draws the exact same charge $Q$ from a battery of voltage $V$ and stores the exact same total electrostatic energy $U$.
-$$\
+$$
 C_{eq} = \frac{Q}{V}
-\$$
+$$
 
 ---
 
@@ -38,9 +38,9 @@ C_{eq} = \frac{Q}{V}
 
 **Solution:**
 **Answer:** For $n$ capacitors connected in series, the reciprocal of the equivalent capacitance is the sum of the reciprocals of individual capacitances:
-$$\
+$$
 \frac{1}{C_{eq}} = \sum_{k=1}^{n} \frac{1}{C_k} = \frac{1}{C_1} + \frac{1}{C_2} + \dots + \frac{1}{C_n}
-\$$
+$$
 
 ---
 
@@ -56,9 +56,9 @@ $$\
 
 **Solution:**
 **Answer:** For $n$ capacitors connected in parallel, the equivalent capacitance is simply the direct algebraic sum of all individual capacitances:
-$$\
+$$
 C_{eq} = \sum_{k=1}^{n} C_k = C_1 + C_2 + \dots + C_n
-\$$
+$$
 
 ---
 
@@ -256,9 +256,9 @@ C_{eq} = \sum_{k=1}^{n} C_k = C_1 + C_2 + \dots + C_n
 **Answer:**
 1. The **infinite geometric series** formula is used.
 2. For a geometric progression with first term $a$ and common ratio $r$ ($|r| < 1$), the sum to infinity is:
-$$\
+$$
 S_{\infty} = \frac{a}{1 - r}
-\$$
+$$
 
 ---
 
@@ -329,9 +329,9 @@ S_{\infty} = \frac{a}{1 - r}
 **Answer:**
 1. In a parallel combination, every capacitor experiences the full battery voltage $V = 10\text{ V}$.
 2. Energy stored in the $3\text{ }\mu\text{F}$ capacitor:
-$$\
+$$
 U_{3\mu\text{F}} = \frac{1}{2} C V^2 = \frac{1}{2} \times (3\text{ }\mu\text{F}) \times (10\text{ V})^2 = 150\text{ }\mu\text{J}
-\$$
+$$
 
 ---
 

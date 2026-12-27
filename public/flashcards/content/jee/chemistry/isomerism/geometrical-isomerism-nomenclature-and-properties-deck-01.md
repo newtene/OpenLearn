@@ -154,7 +154,7 @@ cardCount: 20
 **Answer:**
 1. **Independent units:** An unsymmetrical polyene has $n$ double bonds, each capable of existing in 2 distinct configurations (*cis*/*trans* or *E*/*Z*).
 2. **Fundamental counting principle:** Because the ends are different, every configuration at bond 1 can combine with every configuration at bond 2 and so on.
-3. **Total formula:** $\text{Total G.I.} = 2 \times 2 \times \dots \times 2 \text{ ($n$ times)} = 2^n$.
+3. **Total formula:** $\text{Total G.I.} = 2 \times 2 \times \dots \times 2 \text{ (}n\text{ times)} = 2^n$.
 
 ## Card 12
 - **Type:** derivation

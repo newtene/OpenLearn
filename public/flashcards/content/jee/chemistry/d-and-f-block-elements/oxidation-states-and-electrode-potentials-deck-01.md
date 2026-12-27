@@ -133,7 +133,7 @@ As the oxidation number increases, the metal cation becomes smaller and more pol
 - **Source:** lesson notes Group 6 stability section
 
 **Front:** Write the balanced reduction half-reaction for acidic dichromate ($\text{Cr}_2\text{O}_7^{2-}$) and state its standard electrode potential $E^\circ$.
-**Hint:** Involves $14\text{ $\text{H}^+$}$ ions and $6$ electrons per dichromate ion.
+**Hint:** Involves $14\,\text{H}^+$ ions and $6$ electrons per dichromate ion.
 **Solution:**
 **Answer:**
 $$\text{Cr}_2\text{O}_7^{2-} + 14\text{H}^+ + 6e^- \rightarrow 2\text{Cr}^{3+} + 7\text{H}_2\text{O} \quad (E^\circ = +1.33\text{ V})$$

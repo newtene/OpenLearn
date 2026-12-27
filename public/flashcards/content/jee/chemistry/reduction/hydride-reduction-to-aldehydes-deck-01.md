@@ -196,9 +196,9 @@ cardCount: 20
 
 **Front:** What are the low-boiling or water-soluble leaving group byproducts generated alongside the aldehyde when reducing acyl chlorides versus esters with DIBAL-H?
 
-**Hint:** Think about what happens to the chlorine atom of $\text{RCOCl}$ and the alkoxy group ($\text{ $-\text{OR}'$}$) of $\text{RCOOR}'$ upon aqueous workup.
+**Hint:** Think about what happens to the chlorine atom of $\text{RCOCl}$ and the alkoxy group ($-\text{OR}'$) of $\text{RCOOR}'$ upon aqueous workup.
 
-**Solution:** **Answer:** For acyl chlorides, chloride ion ($\text{Cl}^-$) is displaced (yielding $\text{HCl}$ or chloride salts upon aqueous workup). For esters, the alkoxy leaving group ($\text{ $-\text{OR}'$}$) is released as an alcohol ($\text{R}'\text{OH}$).
+**Solution:** **Answer:** For acyl chlorides, chloride ion ($\text{Cl}^-$) is displaced (yielding $\text{HCl}$ or chloride salts upon aqueous workup). For esters, the alkoxy leaving group ($-\text{OR}'$) is released as an alcohol ($\text{R}'\text{OH}$).
 
 ## Card 17
 - **Type:** trap
@@ -235,7 +235,7 @@ cardCount: 20
 
 **Hint:** Look at the bulky alkyl groups attached to the aluminium atom.
 
-**Solution:** **Answer:** Bulky isobutyl groups ($\text{-\text{CH}_2\text{CH}(\text{CH}_3)_2}$) bridged around aluminium atoms. This steric bulk restricts approach and slows hydride transfer, allowing precise control in partial reductions.
+**Solution:** **Answer:** Bulky isobutyl groups ($-\text{CH}_2\text{CH}(\text{CH}_3)_2$) bridged around aluminium atoms. This steric bulk restricts approach and slows hydride transfer, allowing precise control in partial reductions.
 
 ## Card 20
 - **Type:** quiz

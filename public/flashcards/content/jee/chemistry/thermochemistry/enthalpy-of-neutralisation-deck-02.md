@@ -227,7 +227,7 @@ cardCount: 20
 **Solution:**
 **Answer:** 
 1. Reactants: $\text{HA(aq)} + \text{BOH(aq)}$.
-2. Intermediate step: Ionise $\text{HA}$ to $\text{H}^+ + \text{A}^-$ ($\Delta H_{\text{ion}}$) and $\text{BOH}$ to $\text{B}^^+ + \text{OH}^-$ ($\Delta H_{\text{ion}}$).
+2. Intermediate step: Ionise $\text{HA}$ to $\text{H}^+ + \text{A}^-$ ($\Delta H_{\text{ion}}$) and $\text{BOH}$ to $\text{B}^+ + \text{OH}^-$ ($\Delta H_{\text{ion}}$).
 3. Final step: $\text{H}^+ + \text{OH}^-$ react to form $\text{H}_2\text{O}$ ($\Delta_{\text{neut}} H$).
 
 ---

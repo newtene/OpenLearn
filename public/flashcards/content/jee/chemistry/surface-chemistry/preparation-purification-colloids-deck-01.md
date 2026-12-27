@@ -272,7 +272,7 @@ cardCount: 20
 
 **Solution:**
 **Answer:**
-1. **Reactants:** Reducing $0.01\text{ M potassium permanganate ($\text{KMnO}_4$)}$ with aqueous ammonia ($\text{NH}_3$).
+1. **Reactants:** Reducing $0.01\text{ M}$ potassium permanganate ($\text{KMnO}_4$) with aqueous ammonia ($\text{NH}_3$).
 2. **Reaction Type:** Oxidation-reduction where $\text{KMnO}_4$ is reduced to form colloidal hydrated $\text{MnO}_2$.
 3. **Stabilization:** Stabilised by adding a definite quantity of **gelatin** as a protective colloid.
 

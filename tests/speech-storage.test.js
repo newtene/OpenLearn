@@ -4,7 +4,7 @@ import assert from 'node:assert/strict'
 
 const { createPackStore, packCacheName, stagingCacheName } = await import('@/features/speech/packStore.js')
 const { makeClipKey } = await import('@/features/speech/audioCache.js')
-const { createPerfMetrics } = await import('@/features/speech/perfMetrics.js')
+const { createPerfMetrics } = await import('@/features/speech/speechTiming.js')
 
 function createMemoryCacheStorage() {
   const buckets = new Map()

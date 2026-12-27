@@ -289,7 +289,7 @@ cardCount: 20
 
 **Front:** At $0.1\text{ m}$ concentration, $\text{MgSO}_4$ has a significantly lower Van't Hoff factor ($1.21$) than $\text{NaCl}$ ($1.87$), even though both ideally dissociate into $2$ ions. Explain this difference.
 
-**Hint:** Look at the ionic charges of $\text{Mg}^{2+}$, $\text{SO}_4^{2-}$, $\text{Na}^$, and $\text{Cl}^-$.
+**Hint:** Look at the ionic charges of $\text{Mg}^{2+}$, $\text{SO}_4^{2-}$, $\text{Na}^+$, and $\text{Cl}^-$.
 
 **Solution:**
 **Answer:**

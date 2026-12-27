@@ -348,7 +348,7 @@ Can the sum of two positive acute angles be negative?
 - **Source:** lesson-notes-diagram
 
 **Front:**
-According to the principal value graphs of $\arctan(x)$ and $\arccot(x)$, what is the range of $\arctan(x)$?
+According to the principal value graphs of $\arctan(x)$ and $\operatorname{arccot}(x)$, what is the range of $\arctan(x)$?
 
 **Hint:**
 Recall the open interval bounds for arctan.

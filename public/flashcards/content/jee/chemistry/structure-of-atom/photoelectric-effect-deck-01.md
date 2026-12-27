@@ -236,7 +236,7 @@ cardCount: 20
 
 **Solution:**
 **Answer:**
-1. $\text{eV}$ is a unit of energy equivalent to $1.6 \times 10^{-19}\text{ Joules ($\text{kg m}^2\text{ s}^{-2}$)}$, whereas mass is in kilograms.
+1. $\text{eV}$ is a unit of energy equivalent to $1.6 \times 10^{-19}\text{ Joules (kg m}^2\text{ s}^{-2}\text{)}$, whereas mass is in kilograms.
 2. Direct substitution mixes units; $K.E._{\max}$ must first be converted to Joules before equating it to $\frac{1}{2}mv^2$ to obtain velocity in $\text{m s}^{-1}$.
 
 ---

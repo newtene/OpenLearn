@@ -223,7 +223,7 @@ $$
 | Grignard + Nitrile | $RMgX + R-C\equiv N \rightarrow R-C(=N-MgX)-R \xrightarrow{H_2O/H^+} RCOR + NH_3 + Mg(OH)X$ | $RMgX$, $R-CN$, $H_2O/H^+$ $\rightarrow$ Ketone |
 | Dialkylcadmium | $R'COCl + RCdR \rightarrow RCOR' + RCdCl$ | $R_2Cd$, $R'COCl$ $\rightarrow$ Ketone (stops cleanly) |
 | Friedel-Crafts Acylation (Benzene) | $C_6H_6 + RCOCl \xrightarrow{\text{Dry } AlCl_3} C_6H_5COR + HCl$ | $CH_3COCl$ $\rightarrow$ Acetophenone; $C_6H_5COCl$ or $COCl_2$ (excess $C_6H_6$) $\rightarrow$ Benzophenone |
-| Friedel-Crafts Acylation (Phenol) | $C_6H_5OH + CH_3COCl \xrightarrow{\text{Anhydrous } AlCl_3} o\text{- & } p\text{-}HOC_6H_4COCH_3$ | Phenol, $CH_3COCl$, Anhydrous $AlCl_3$ $\rightarrow$ *o*- & *p*-hydroxyacetophenone |
+| Friedel-Crafts Acylation (Phenol) | $C_6H_5OH + CH_3COCl \xrightarrow{\text{Anhydrous } AlCl_3} o\text{- \& } p\text{-}HOC_6H_4COCH_3$ | Phenol, $CH_3COCl$, Anhydrous $AlCl_3$ $\rightarrow$ *o*- & *p*-hydroxyacetophenone |
 | Dry Distillation (with Formate) | $(RCOO)_2Ca + (HCOO)_2Ca \xrightarrow{\Delta} RCHO\text{ (Major)} + HCHO + RCOR + 2CaCO_3$ | $(HCOO)_2Ca$ gives $RCHO$ as major product |
 | Dry Distillation (Two Carboxylates) | $(RCOO)_2Ca + (R'COO)_2Ca \xrightarrow{\Delta} 2RCOR' + RCOR + R'COR' + 2CaCO_3$ | Cross product $RCOR'$ is major ketone |
 

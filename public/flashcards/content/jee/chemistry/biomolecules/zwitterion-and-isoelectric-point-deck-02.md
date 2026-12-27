@@ -80,7 +80,7 @@ $$\text{pI} = \frac{\text{p}K_{a1} + \text{p}K_{a2}}{2}$$
 **Hint:** Start with dication ($+2$) and end with anion ($-1$).
 **Solution:**
 **Answer:**
-1. **Dication (net $+2$):** $\text{H}_3\text{N}^^+(\text{CH}_2)_4\text{CH}(\text{NH}_3^+)\text{CO}_2\text{H}$
+1. **Dication (net $+2$):** $\text{H}_3\text{N}^+(\text{CH}_2)_4\text{CH}(\text{NH}_3^+)\text{CO}_2\text{H}$
 2. **Cation (net $+1$):** $\text{H}_3\text{N}^+(\text{CH}_2)_4\text{CH}(\text{NH}_3^+)\text{COO}^-$
 3. **Neutral Zwitterion (net $0$):** $\text{H}_3\text{N}^+(\text{CH}_2)_4\text{CH}(\text{NH}_2)\text{COO}^-$
 4. **Anion (net $-1$):** $\text{H}_2\text{N}(\text{CH}_2)_4\text{CH}(\text{NH}_2)\text{COO}^-$

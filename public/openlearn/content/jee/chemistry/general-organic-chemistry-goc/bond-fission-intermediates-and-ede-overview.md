@@ -164,7 +164,7 @@ $$
    
 
 $$
-\text{NH}_3 + \text{H}^+_{(\text{aq})} \longrightarrow \text{NH}_4^+_{(\text{aq})}
+\text{NH}_3 + \text{H}^+_{(\text{aq})} \longrightarrow {\text{NH}_4}^+_{(\text{aq})}
 $$
 
 2. **(viii) $\text{CH}_4 + \text{H}^+_{(\text{aq})}$:**

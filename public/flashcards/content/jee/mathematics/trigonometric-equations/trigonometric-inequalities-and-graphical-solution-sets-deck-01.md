@@ -406,7 +406,7 @@ Group terms to factor into $\left(\sin x - \frac{1}{2}\right)\left(\cos x - \fra
 **Front:**
 *(Quiz Practice)* If $\cos x + \cos 2x + \cos 3x > 0$, which of the following represents the valid range for $\cos x$?
 (A) $\left(-1, -\frac{1}{\sqrt{2}}\right) \cup \left(-\frac{1}{2}, \frac{1}{\sqrt{2}}\right)$
-(B) $\left(-\frac{1}{\sqrt{2}}, -\frac{1}{2}\right) \cup \left(\frac{1}{\sqrt{2}}, 1\]$
+(B) $\left(-\frac{1}{\sqrt{2}}, -\frac{1}{2}\right) \cup \left(\frac{1}{\sqrt{2}}, 1\right]$
 (C) $\left(-\frac{1}{2}, \frac{1}{\sqrt{2}}\right)$
 (D) $\left(\frac{1}{\sqrt{2}}, 1\right]$
 

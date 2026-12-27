@@ -4,7 +4,7 @@
 
 Have you ever wondered how to find the remainder when $5^{99}$ is divided by $8$, or the last three digits of $17^{10}$, without a calculator? Or how to determine whether $(3\sqrt{3} + 5)^{2n+1}$ has an even or odd whole-number part for any positive integer $n$?
 
-These problems look intimidating at first because the numbers are astronomically large or involve messy square roots. However, the **Binomial Theorem** turns them into clean, predictable algebra. Think of it like sorting a pile of coins into large bundles of $\$100$ and a handful of loose change: if you only care about the remainder when dividing by $100$, every bundle of $\$100$ vanishes from the calculation, leaving only the loose change to inspect.
+These problems look intimidating at first because the numbers are astronomically large or involve messy square roots. However, the **Binomial Theorem** turns them into clean, predictable algebra. Think of it like sorting a pile of coins into large bundles of \$100 and a handful of loose change: if you only care about the remainder when dividing by $100$, every bundle of \$100 vanishes from the calculation, leaving only the loose change to inspect.
 
 **Prerequisites:**
 - Familiarity with the Binomial Theorem expansion for positive integral index $n \in \mathbb{N}$:

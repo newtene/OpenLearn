@@ -56,7 +56,7 @@ cardCount: 20
 
 **Solution:**
 **Answer:**
-1. During electrolysis, $\text{H}_2\text{O}$ and $\text{D}_2\text{O}$ dissociate into $\text{H}^+$/$\text{OH}^-$ and $\text{D}^+$$/\text{OD}^-$ ions.
+1. During electrolysis, $\text{H}_2\text{O}$ and $\text{D}_2\text{O}$ dissociate into $\text{H}^+$/$\text{OH}^-$ and $\text{D}^+$/$\text{OD}^-$ ions.
 2. Because deuterium ($\text{D}$) has roughly twice the mass of protium ($\text{H}$), $\text{D}^+$ and $\text{OD}^-$ ions are heavier and possess lower ionic mobility.
 3. $\text{H}^+$ and $\text{OH}^-$ migrate and discharge faster at the electrodes (evolving as $\text{H}_2$ and $\text{O}_2$), leaving $\text{D}^+$ and $\text{OD}^-$ behind to enrich the residual solution.
 

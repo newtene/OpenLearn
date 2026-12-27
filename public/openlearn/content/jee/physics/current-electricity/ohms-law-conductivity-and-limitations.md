@@ -207,7 +207,7 @@ $$
 J_1 < J_2
 $$
 
-3. **Compare drift velocities ($v_{d1}$ and $v_{d2$):**
+3. **Compare drift velocities ($v_{d1}$ and $v_{d2}$):**
    From $J = nev_d$, the drift speed is $v_d = \frac{J}{ne}$. Since the conductor is made of the same material, the free-electron density $n$ and electron charge $e$ are constant throughout. Because $J_1 < J_2$, it follows directly that:
 
 $$

@@ -74,7 +74,7 @@ cardCount: 20
 
 **Hint:** Consider what happens when you peel off one factor from the odd power to pair with $dx$.
 
-**Solution:** **Answer:** Peeling off one $\sin x$ factor pairs with $dx$ to give $-\dt$ (since $\cos x = t$), and converting the remaining $\sin^2 x = 1 - \cos^2 x = 1 - t^2$ leaves a polynomial in $t$, avoiding fractional exponents or complex expansions.
+**Solution:** **Answer:** Peeling off one $\sin x$ factor pairs with $dx$ to give $-dt$ (since $\cos x = t$), and converting the remaining $\sin^2 x = 1 - \cos^2 x = 1 - t^2$ leaves a polynomial in $t$, avoiding fractional exponents or complex expansions.
 
 ---
 

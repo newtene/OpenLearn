@@ -13,7 +13,7 @@ import {
   defaultAudioCache,
   makeClipKey,
 } from '@/features/speech/audioCache.js'
-import { createPerfMetrics } from '@/features/speech/perfMetrics.js'
+import { createPerfMetrics } from '@/features/speech/speechTiming.js'
 
 export const DEFAULT_KOKORO_VOICE = 'af_heart'
 

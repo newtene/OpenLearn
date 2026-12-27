@@ -325,5 +325,5 @@ cardCount: 20
 **Answer:** 
 1. Split at $x = 2$: $\int_{0}^{2} x^2\,dx + \int_{2}^{3} (3x - 4)\,dx$.
 2. First integral: $\left[\frac{x^3}{3}\right]_{0}^{2} = \frac{8}{3}$.
-3. Second integral: $\left[\frac{3x^2}{2} - 4x\right]_{2}^{3} = \left(\frac{27}{2} - 12\---(6 - 8)\right) = \frac{3}{2} + 2 = \frac{7}{2}$.
+3. Second integral: $\left[\frac{3x^2}{2} - 4x\right]_{2}^{3} = \left(\frac{27}{2} - 12 - (6 - 8)\right) = \frac{3}{2} + 2 = \frac{7}{2}$.
 4. Sum: $\frac{8}{3} + \frac{7}{2} = \frac{16 + 21}{6} = \frac{37}{6}$.

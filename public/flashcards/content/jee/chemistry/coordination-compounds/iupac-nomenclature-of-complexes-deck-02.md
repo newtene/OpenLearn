@@ -150,7 +150,7 @@ cardCount: 20
 **Solution:**
 **Answer:**
 1. Prefix the bridging ligand name with **`di-$\mu$`** (or `tri-$\mu$`) or repeat $\mu$ before each named ligand if they are mixed.
-2. Example: Two bridging chlorides are designated as **$\text{di-$\mu$-chlorido}$**.
+2. Example: Two bridging chlorides are designated as **$\text{di-}\mu\text{-chlorido}$**.
 
 ---
 

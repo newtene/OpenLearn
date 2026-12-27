@@ -2,7 +2,7 @@
 
 Why do two hydrogen atoms snap together to form $\text{H}_2$, while two helium atoms bounce apart? And why does ammonia ($\text{NH}_3$) react instantly with boron trifluoride ($\text{BF}_3$) even though both molecules already look complete on paper? The answer lies in how atoms share electrons either equally in a **covalent bond**, or one-sidedly in a **coordinate (dative) bond**.
 
-Think of electron sharing like two friends who each have $\$5$ and want to buy a $\$10$ textbook to study together. Neither can afford it alone, and neither wants to give their $\$5$ away permanently (which would be an ionic transfer). By pooling their money together, both get full access to the book. Now imagine a different scenario: one friend already has the full $\$10$ book (a lone pair of electrons), and a second friend has an empty backpack (a vacant orbital). If the first friend lets the second friend share the book, both benefit that is a coordinate bond.
+Think of electron sharing like two friends who each have \$5 and want to buy a \$10 textbook to study together. Neither can afford it alone, and neither wants to give their \$5 away permanently (which would be an ionic transfer). By pooling their money together, both get full access to the book. Now imagine a different scenario: one friend already has the full \$10 book (a lone pair of electrons), and a second friend has an empty backpack (a vacant orbital). If the first friend lets the second friend share the book, both benefit that is a coordinate bond.
 
 **Prerequisites:** Before starting this lesson, you should be comfortable with basic atomic structure (shells, subshells $s, p, d$, and electronic configurations), valence electrons, and the idea of electronegativity and the octet rule.
 

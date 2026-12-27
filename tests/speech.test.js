@@ -27,7 +27,7 @@ const {
 const {
   computeLookahead,
   createPerfMetrics,
-} = await import('@/features/speech/perfMetrics.js')
+} = await import('@/features/speech/speechTiming.js')
 const {
   buildGeminiTtsRequest,
   createGeminiTtsAdapter,

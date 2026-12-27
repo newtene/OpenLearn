@@ -247,7 +247,7 @@ cardCount: 20
 
 **Front:** Explain why mineral acids catalyze nucleophilic addition while strong bases supply the nucleophile directly.
 
-**Hint:** Think about whether the carbonyl needs prior electrophilic activation (weak $\text{Nu}$) or a high concentration of strong $\text{Nu}^^-$ (or $\text{Nu}^-$).
+**Hint:** Think about whether the carbonyl needs prior electrophilic activation (weak $\text{Nu}$) or a high concentration of strong $\text{Nu}^-$ (or $\text{Nu}^-$).
 
 **Solution:**
 **Answer:**

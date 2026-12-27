@@ -104,7 +104,7 @@ cardCount: 20
 - **Hint:** Compare $\text{CH}_3-\text{C}^+=\text{O}$ and $\text{CH}_3-\text{C}\equiv\text{O}^+$ in terms of valence shell completeness.
 - **Solution:** **Answer:** 
 1. In $\text{CH}_3-\text{C}^+=\text{O}$, the carbonyl carbon has only $3$ bonds ($6$ electrons, incomplete octet).
-2. In $\text{CH}_3-\text{C}\equiv\text{O}^^+$, carbon has $4$ bonds and oxygen has $3$ bonds plus $1$ lone pair (**complete octets on all atoms**).
+2. In $\text{CH}_3-\text{C}\equiv\text{O}^+$, carbon has $4$ bonds and oxygen has $3$ bonds plus $1$ lone pair (**complete octets on all atoms**).
 3. Having a complete valence shell lowers electrostatic and orbital energy far more than electronegativity preferences, making the octet-complete form $(\text{II})$ much more stable than $(\text{I})$.
 
 ## Card 9
@@ -155,7 +155,7 @@ cardCount: 20
 - **Solution:** **Answer:** 
 1. **Flaw:** Applying electronegativity rules before checking valence shell completeness.
 2. In $\text{CH}_3-\text{C}^+=\text{O}$, carbon possesses only $6$ electrons (incomplete octet).
-3. In $\text{CH}_3-\text{C}\equiv\text{O}^^+$, every atom has an octet. **Rule 1 (Complete Octet)** overrides electronegativity considerations, making the oxonium-like triple-bonded form more stable.
+3. In $\text{CH}_3-\text{C}\equiv\text{O}^+$, every atom has an octet. **Rule 1 (Complete Octet)** overrides electronegativity considerations, making the oxonium-like triple-bonded form more stable.
 
 ## Card 13
 - **Type:** diagram

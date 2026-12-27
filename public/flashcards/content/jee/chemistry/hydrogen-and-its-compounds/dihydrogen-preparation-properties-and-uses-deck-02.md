@@ -26,7 +26,7 @@ cardCount: 20
 
 **Front:** During the electrolysis of acidified aqueous solutions using platinum electrodes, at which electrode (cathode or anode) is dihydrogen gas liberated, and what is the half-reaction?
 **Hint:** Cathode is the site of reduction ($\text{H}^+$ gaining electrons).
-**Solution:** **Answer:** Dihydrogen is liberated at the cathode via reduction: $4\text{H}^^+ + 4e^- \longrightarrow 2\text{H}_2 \uparrow$.
+**Solution:** **Answer:** Dihydrogen is liberated at the cathode via reduction: $4\text{H}^+ + 4e^- \longrightarrow 2\text{H}_2 \uparrow$.
 
 ## Card 3
 - **Type:** formula

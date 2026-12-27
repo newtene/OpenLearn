@@ -90,7 +90,7 @@ cardCount: 20
 
 **Solution:**
 **Answer:**
-1. **Nucleophilic Attack:** The carbanionic alkyl group ($\text{R}^\delta^-$) from Grignard reagent acts as a nucleophile attacking the electrophilic carbonyl carbon ($\delta^+$), forming an $\text{MgX}$ alkoxide complex.
+1. **Nucleophilic Attack:** The carbanionic alkyl group ($\text{R}^{\delta-}$) from Grignard reagent acts as a nucleophile attacking the electrophilic carbonyl carbon ($\delta^+$), forming an $\text{MgX}$ alkoxide complex.
 2. **Hydrolysis:** Acidic hydrolysis ($\text{H}_3\text{O}^+$) protonates the alkoxide oxygen to yield an alcohol (1°, 2°, or 3° depending on starting carbonyl).
 
 ---
@@ -331,7 +331,7 @@ cardCount: 20
 
 **Solution:**
 **Answer:**
-1. **Trap explanation:** Grignard reagents ($\text{R}^\delta^-\text{MgX}^\delta^+$) are extremely strong bases as well as potent nucleophiles.
+1. **Trap explanation:** Grignard reagents ($\text{R}^{\delta-}\text{MgX}^{\delta+}$) are extremely strong bases as well as potent nucleophiles.
 2. Any active hydrogen ($\text{OH}$, $\text{NH}$, $\text{COOH}$) in the substrate will instantly undergo an acid-base proton transfer with the Grignard reagent, destroying it before nucleophilic addition to the carbonyl can occur.
 3. Therefore, such functional groups must be protected beforehand.
 

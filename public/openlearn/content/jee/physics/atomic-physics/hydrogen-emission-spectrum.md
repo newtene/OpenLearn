@@ -76,7 +76,7 @@ $$
 \frac{1}{\lambda} = R\left(\frac{1}{n_f^2} - \frac{1}{n_i^2}\right)
 $$
 
-*(Note: For hydrogen-like single-electron ions with atomic number $Z$, such as $\text{He}^+$ or $\text{Li}^{++}$, the energy levels scale as $E_n = -13.6\frac{Z^2}{n^2}\text{ eV}$, and the Rydberg formula includes a $Z^2$ factor: $\frac{1}{\lambda} = R Z^2 \left(\frac{1}{n_f^2} - \frac{1}{n_i^2}\right)$. A very handy constant for photon energy conversions is $hc \approx 12400\text{ eV\cdot\AA} = 1240\text{ eV\cdot nm}$.)*
+*(Note: For hydrogen-like single-electron ions with atomic number $Z$, such as $\text{He}^+$ or $\text{Li}^{++}$, the energy levels scale as $E_n = -13.6\frac{Z^2}{n^2}\text{ eV}$, and the Rydberg formula includes a $Z^2$ factor: $\frac{1}{\lambda} = R Z^2 \left(\frac{1}{n_f^2} - \frac{1}{n_i^2}\right)$. A very handy constant for photon energy conversions is $hc \approx 12400\text{ eV}\cdot\text{\AA} = 1240\text{ eV}\cdot\text{nm}$.)*
 
 ---
 
@@ -306,10 +306,10 @@ $$
 \Delta E = E_3 - E_1 = -13.6\text{ eV} - (-122.4\text{ eV}) = 8 \times 13.6\text{ eV} = 108.8\text{ eV}
 $$
 
-Using $hc = 1240\text{ eV\cdot nm}$:
+Using $hc = 1240\text{ eV}\cdot\text{nm}$:
 
 $$
-\lambda = \frac{hc}{E_3 - E_1} = \frac{1240\text{ eV\cdot nm}}{108.8\text{ eV}} \approx 11.4\text{ nm}
+\lambda = \frac{hc}{E_3 - E_1} = \frac{1240\text{ eV}\cdot\text{nm}}{108.8\text{ eV}} \approx 11.4\text{ nm}
 $$
 
 **(b) Number of emitted spectral lines:**
@@ -391,7 +391,7 @@ $$
 
 | Quantity | Formula | Meaning / Units / Notes |
 | :--- | :--- | :--- |
-| **Photon Energy** | $h\nu = \frac{hc}{\lambda} = E_i - E_f$ | $hc \approx 12400\text{ eV\cdot\AA} = 1240\text{ eV\cdot nm}$ |
+| **Photon Energy** | $h\nu = \frac{hc}{\lambda} = E_i - E_f$ | $hc \approx 12400\text{ eV}\cdot\text{\AA} = 1240\text{ eV}\cdot\text{nm}$ |
 | **Rydberg Formula (H)** | $\frac{1}{\lambda} = R\left(\frac{1}{n_f^2} - \frac{1}{n_i^2}\right)$ | $R = 1.097 \times 10^7\text{ m}^{-1}$; $n_i > n_f$ |
 | **Rydberg Formula (H-like)** | $\frac{1}{\lambda} = R Z^2 \left(\frac{1}{n_f^2} - \frac{1}{n_i^2}\right)$ | $Z$ = atomic number of single-electron ion |
 | **Orbit Energy** | $E_n = -\frac{Rhc}{n^2} = -13.6\frac{Z^2}{n^2}\text{ eV}$ | Negative sign indicates bound state |

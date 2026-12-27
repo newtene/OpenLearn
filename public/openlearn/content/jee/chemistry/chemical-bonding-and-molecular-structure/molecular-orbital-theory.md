@@ -130,7 +130,7 @@ $$
 
 ### $KK$ Closed-Shell Notation
 
-In second-row molecules, the core $\sigma_{1s}^2$ and $\sigma^*_{1s}^2$ molecular orbitals are completely filled and do not contribute to net bonding. They are collectively represented as **$KK$**, which stands for the closed K-shell structure. For example, $\text{N}_2$ ($14$ electrons) can be written as $KK (\sigma_{2s})^2 (\sigma^*_{2s})^2 (\pi_{2p_x})^2 (\pi_{2p_y})^2 (\sigma_{2p_z})^2$.
+In second-row molecules, the core $\sigma_{1s}^2$ and ${\sigma^*_{1s}}^2$ molecular orbitals are completely filled and do not contribute to net bonding. They are collectively represented as **$KK$**, which stands for the closed K-shell structure. For example, $\text{N}_2$ ($14$ electrons) can be written as $KK (\sigma_{2s})^2 (\sigma^*_{2s})^2 (\pi_{2p_x})^2 (\pi_{2p_y})^2 (\sigma_{2p_z})^2$.
 
 ```mermaid
 flowchart TD

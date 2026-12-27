@@ -286,4 +286,4 @@ This inequality explains why $d^{10}$ cations polarise anions much more effectiv
 **Solution:**
 **Answer:** **Answer:** **$\text{Cu}^+$ has a pseudo-inert gas configuration ($ns^2 p^6 d^{10}$) with higher $Z_{\text{eff}}$ than $\text{Na}^+$ ($ns^2 p^6$).** 
 1. Both cations have a $+1$ charge.
-2. Poor shielding by $d$-electrons in $\text{Cu}^+$ creates a higher effective nuclear charge and greater polarising power than $\text{Na}^^+$, increasing covalent character and lowering the melting point.
+2. Poor shielding by $d$-electrons in $\text{Cu}^+$ creates a higher effective nuclear charge and greater polarising power than $\text{Na}^+$, increasing covalent character and lowering the melting point.

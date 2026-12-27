@@ -266,7 +266,7 @@ cardCount: 20
 **Solution:**
 **Answer:**
 1. Monomer: **Vinyl chloride** ($\text{CH}_2=\text{CH Cl}$).
-2. Polymerization yields Polyvinyl chloride with repeating units of $\text{ (CH}_2\text{ CHCl)_}_n$.
+2. Polymerization yields Polyvinyl chloride with repeating units of $(\text{CH}_2-\text{CHCl})_n$.
 3. It is a linear thermoplastic homopolymer.
 
 ## Card 19

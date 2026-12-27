@@ -43,7 +43,7 @@ cardCount: 20
 **Solution:**
 **Answer:**
 1. Charge density is defined as the charge-to-size ratio of an ion.
-2. Down Group 1 from $\text{Li}^+$ to $\text{Cs}^^+$, ionic radius increases while charge remains constant ($+1$).
+2. Down Group 1 from $\text{Li}^+$ to $\text{Cs}^+$, ionic radius increases while charge remains constant ($+1$).
 3. Consequently, charge density decreases down the group.
 
 ## Card 4

@@ -147,7 +147,7 @@ cardCount: 20
 **Solution:**
 **Answer:**
 1. Stearic acid provides the hydrophobic fatty chain: $\text{CH}_3(\text{CH}_2)_{16}\text{COO}-$.
-2. Polyethyleneglycol provides the hydrophilic polyether chain: $-\(\text{CH}_2\text{CH}_2\text{O}\)_n\text{CH}_2\text{CH}_2\text{OH}$.
+2. Polyethyleneglycol provides the hydrophilic polyether chain: $-(\text{CH}_2\text{CH}_2\text{O})_n\text{CH}_2\text{CH}_2\text{OH}$.
 3. The formula is $\text{CH}_3(\text{CH}_2)_{16}\text{COO}(\text{CH}_2\text{CH}_2\text{O})_n\text{CH}_2\text{CH}_2\text{OH}$.
 
 ---

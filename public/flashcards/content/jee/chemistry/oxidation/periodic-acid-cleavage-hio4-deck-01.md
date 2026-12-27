@@ -356,7 +356,7 @@ cardCount: 20
 (C) 1 mol $\text{HIO}_4$; $2\,\text{CH}_3\text{CHO}$
 (D) 4 mol $\text{HIO}_4$; $4\,\text{HCHO}$
 
-**Hint:** Count the number of adjacent $-\text{OH}$ groups in a 4-carbon continuous polyol chain ($\text{HOCH}_2-\text{CHOH}-\text{CHOH}-\text{CH_2OH}$).
+**Hint:** Count the number of adjacent $-\text{OH}$ groups in a 4-carbon continuous polyol chain ($\text{HOCH}_2-\text{CHOH}-\text{CHOH}-\text{CH}_2\text{OH}$).
 
 **Solution:**
 **Answer:** **(A) 2 mol $\text{HIO}_4$; $2\,\text{HCHO} + 2\,\text{HCOOH}$**

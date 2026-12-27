@@ -353,4 +353,4 @@ cardCount: 20
 **Answer:** Work done on the gas is $W_{\text{on}} = \Delta U = 6232.5\text{ J}$.
 1. $\Delta U = n C_V \Delta T = 2 \times \left(\frac{5}{2} \times 8.31\right) \times (450 - 300)$.
 2. $\Delta U = 5 \times 8.31 \times 150 = 6232.5\text{ J}$.
-3. Work done *on* the gas equals $\Delta U$ in magnitude ($W_{\text{on}} = -\W_{\text{gas}} = \Delta U$).
+3. Work done *on* the gas equals $\Delta U$ in magnitude ($W_{\text{on}} = -W_{\text{gas}} = \Delta U$).

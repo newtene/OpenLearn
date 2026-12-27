@@ -163,8 +163,8 @@ cardCount: 20
 **Hint:** Both shift a $6s$ electron into the $5d$ subshell.
 **Solution:**
 **Answer:**
-1. $\text{Platinum ($\text{Pt}$, $Z = 78$)}$: $[\text{Xe}]\,4f^{14} 5d^9 6s^1$.
-2. $\text{Gold ($\text{Au}$, $Z = 79$)}$: $[\text{Xe}]\,4f^{14} 5d^{10} 6s^1$.
+1. Platinum ($\text{Pt}$, $Z = 78$): $[\text{Xe}]\,4f^{14} 5d^9 6s^1$.
+2. Gold ($\text{Au}$, $Z = 79$): $[\text{Xe}]\,4f^{14} 5d^{10} 6s^1$.
 3. Both exhibit anomalies similar to nickel and copper in earlier periods.
 
 ## Card 13

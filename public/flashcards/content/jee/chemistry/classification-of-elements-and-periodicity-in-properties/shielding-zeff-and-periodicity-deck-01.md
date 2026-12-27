@@ -238,7 +238,7 @@ Fewer electrons mean less inter-electronic repulsion and less shielding.
 
 **Solution:**
 **Answer:**
-1. Trend: $\text{N}^^+ > \text{N} > \text{N}^-$.
+1. Trend: $\text{N}^+ > \text{N} > \text{N}^-$.
 2. Explanation: Cation ($\text{N}^+$) has fewer electrons, reducing repulsion and shielding, which increases $Z_{\text{eff}}$. Anion ($\text{N}^-$) has extra electrons, increasing repulsion and shielding, which decreases $Z_{\text{eff}}$.
 
 ---

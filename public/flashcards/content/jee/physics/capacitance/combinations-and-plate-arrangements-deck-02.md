@@ -37,9 +37,9 @@ cardCount: 20
 
 **Solution:**
 **Answer:** The capacitance of a single adjacent gap is:
-$$\
+$$
 C = \frac{\varepsilon_0 A}{d}
-\$$
+$$
 
 ---
 
@@ -202,9 +202,9 @@ C = \frac{\varepsilon_0 A}{d}
 **Answer:**
 1. Electric field between the plates: $E = \frac{\sigma}{\varepsilon_0} = \frac{Q}{A \varepsilon_0}$.
 2. Potential difference across the gap of thickness $d$:
-$$\
+$$
 \Delta V = E d = \frac{Q d}{A \varepsilon_0}
-\$$
+$$
 
 ---
 
@@ -238,9 +238,9 @@ $$\
 **Solution:**
 **Answer:**
 When $(n-1)$ adjacent gaps are connected in parallel between two terminals, the equivalent capacitance is:
-$$\
+$$
 C_{eq} = \frac{(n-1) \varepsilon_0 A}{d}
-\$$
+$$
 
 ---
 

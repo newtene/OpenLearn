@@ -324,7 +324,7 @@ Consider the volume of the parallelepiped formed by $\vec{a}_2 - \vec{a}_1$, $\v
 **Answer:**
 1. The volume $V$ of the parallelepiped formed by vectors $\vec{a}_2 - \vec{a}_1$, $\partial_1$, and $\partial_2$ is given by $|(\vec{a}_2 - \vec{a}_1) \cdot (\vec{b}_1 \times \vec{b}_2)|$.
 2. The base area of this parallelepiped is $|\vec{b}_1 \times \vec{b}_2|$.
-3. Since $\text{Volume} = \text{Base Area} \times \text{Height ($d$)}$, height $d = \frac{\text{Volume}}{\text{Base Area}} = \frac{|(\vec{a}_2 - \vec{a}_1) \cdot (\vec{b}_1 \times \vec{b}_2)|}{|\vec{b}_1 \times \vec{b}_2|}$.
+3. Since $\text{Volume} = \text{Base Area} \times \text{Height (}d\text{)}$, height $d = \frac{\text{Volume}}{\text{Base Area}} = \frac{|(\vec{a}_2 - \vec{a}_1) \cdot (\vec{b}_1 \times \vec{b}_2)|}{|\vec{b}_1 \times \vec{b}_2|}$.
 
 ## Card 18
 - **Type:** trap

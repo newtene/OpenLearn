@@ -48,7 +48,7 @@ Count the number of independent variables involved in each type.
 Classify the equation $\frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} = 0$ as an ODE or a PDE and justify why.
 
 **Hint:**
-Examine the symbols used for differentiation ($\frac{d}$ vs $\frac{\partial}$) and the number of input variables.
+Examine the symbols used for differentiation ($d/dx$ vs $\partial/\partial x$) and the number of input variables.
 
 **Solution:**
 **Answer:** It is a Partial Differential Equation (PDE) because it contains partial derivatives ($\frac{\partial}{\partial x}, \frac{\partial}{\partial y}$) with respect to two independent variables ($x$ and $y$).

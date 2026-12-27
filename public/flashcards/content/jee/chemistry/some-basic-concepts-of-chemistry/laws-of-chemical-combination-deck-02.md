@@ -49,7 +49,7 @@ cardCount: 20
 **Hint:** It is the ratio of the density of the gas to the density of hydrogen gas.
 
 **Solution:**
-**Answer:** $	ext{Vapour Density} = rac{	ext{Density of gas}}{	ext{Density of }	ext{H}_2} \quad (	ext{constant } P, T)$
+**Answer:** $\text{Vapour Density} = \frac{\text{Density of gas}}{\text{Density of }\text{H}_2} \quad (\text{constant } P, T)$
 1. Compares gas density against reference hydrogen gas density.
 2. Dimensionless relative density ratio under same physical conditions.
 
@@ -59,7 +59,7 @@ cardCount: 20
 - **Tags:** gaseous-volumes, formula, stoichiometric-ratio
 - **Source:** notes-section-5
 
-**Front:** Write the volume ratio formula for a general gaseous reaction $a	ext{A}(g) + b	ext{B}(g) ightarrow c	ext{C}(g)$ at constant temperature and pressure.
+**Front:** Write the volume ratio formula for a general gaseous reaction $a\text{A}(g) + b\text{B}(g) ightarrow c\text{C}(g)$ at constant temperature and pressure.
 
 **Hint:** Use the stoichiometric coefficients from the balanced equation.
 
@@ -79,8 +79,8 @@ cardCount: 20
 **Hint:** Multiply vapour density by the molecular weight of hydrogen.
 
 **Solution:**
-**Answer:** $M = 2 	imes 	ext{Vapour Density}$
-1. Hydrogen molecule ($	ext{H}_2$) has molecular weight $2$.
+**Answer:** $M = 2 \times \text{Vapour Density}$
+1. Hydrogen molecule ($\text{H}_2$) has molecular weight $2$.
 2. Relative molecular mass equals twice the vapour density.
 
 ## Card 6
@@ -89,12 +89,12 @@ cardCount: 20
 - **Tags:** hydrogen-density, formula, stp
 - **Source:** notes-section-6-2
 
-**Front:** What is the standard density of hydrogen gas ($	ext{H}_2$) at $0^\circ	ext{C}$ and $1	ext{ atm}$ in $	ext{g/L}$?
+**Front:** What is the standard density of hydrogen gas ($\text{H}_2$) at $0^\circ\text{C}$ and $1\text{ atm}$ in $\text{g/L}$?
 
-**Hint:** Approximately $0.089	ext{ g/L}$ ($0.000089	ext{ g/cm}^3$).
+**Hint:** Approximately $0.089\text{ g/L}$ ($0.000089\text{ g/cm}^3$).
 
 **Solution:**
-**Answer:** $	ext{Density of }	ext{H}_2 pprox 0.089	ext{ g/L}$ (or $0.000089	ext{ g/cm}^3$) at $0^\circ	ext{C}$ and $1	ext{ atm}$.
+**Answer:** $\text{Density of }\text{H}_2 \approx 0.089\text{ g/L}$ (or $0.000089\text{ g/cm}^3$) at $0^\circ\text{C}$ and $1\text{ atm}$.
 1. Standard reference density for hydrogen gas.
 2. Used in laboratory vapour density calculations.
 
@@ -104,14 +104,14 @@ cardCount: 20
 - **Tags:** gram-molecular-volume, formula, stp
 - **Source:** notes-section-6-3
 
-**Front:** What volume is occupied by $1	ext{ gram-mole}$ (one molar mass in grams) of any ideal gas at $0^\circ	ext{C}$ and $1	ext{ atm}$?
+**Front:** What volume is occupied by $1\text{ gram-mole}$ (one molar mass in grams) of any ideal gas at $0^\circ\text{C}$ and $1\text{ atm}$?
 
-**Hint:** The standard molar volume at STP ($0^\circ	ext{C}, 1	ext{ atm}$).
+**Hint:** The standard molar volume at STP ($0^\circ\text{C}, 1\text{ atm}$).
 
 **Solution:**
-**Answer:** $	ext{Gram Molecular Volume} = 22.4	ext{ L}$ at $0^\circ	ext{C}$ and $1	ext{ atm}$.
-1. One mole of ideal gas occupies $22.4	ext{ L}$ at standard temperature and pressure ($0^\circ	ext{C}, 1	ext{ atm}$).
-2. (Note: At $273.15	ext{ K}$ and $1	ext{ bar}$, it is $22.7	ext{ L}$).
+**Answer:** $\text{Gram Molecular Volume} = 22.4\text{ L}$ at $0^\circ\text{C}$ and $1\text{ atm}$.
+1. One mole of ideal gas occupies $22.4\text{ L}$ at standard temperature and pressure ($0^\circ\text{C}, 1\text{ atm}$).
+2. (Note: At $273.15\text{ K}$ and $1\text{ bar}$, it is $22.7\text{ L}$).
 
 ## Card 8
 - **Type:** formula
@@ -124,7 +124,7 @@ cardCount: 20
 **Hint:** Define the integer multiplier $n$.
 
 **Solution:**
-**Answer:** $n = rac{	ext{Molecular mass}}{	ext{Empirical formula mass}}$, then $	ext{Molecular Formula} = (	ext{Empirical Formula})_n$
+**Answer:** $n = \frac{\text{Molecular mass}}{\text{Empirical formula mass}}$, then $\text{Molecular Formula} = (\text{Empirical Formula})_n$
 1. Calculate empirical formula mass from elemental percentages.
 2. Divide molecular mass (from vapour density or molar volume) by empirical mass to find integer $n$.
 
@@ -134,15 +134,15 @@ cardCount: 20
 - **Tags:** vapour-density, derivation, avogadro
 - **Source:** notes-section-6-2
 
-**Front:** Derive the relation $M = 2 	imes 	ext{V.D.}$ using Avogadro's hypothesis of equal molecules in equal volumes.
+**Front:** Derive the relation $M = 2 \times \text{V.D.}$ using Avogadro's hypothesis of equal molecules in equal volumes.
 
 **Hint:** Compare the mass of $V$ litres of gas with $V$ litres of hydrogen containing $N$ molecules.
 
 **Solution:**
 **Answer:**
-1. Let volume $V$ contain $N$ molecules of gas and $N$ molecules of $	ext{H}_2$ at same $T, P$.
-2. $	ext{V.D.} = rac{	ext{Mass of } V 	ext{ litres of gas}}{	ext{Mass of } V 	ext{ litres of }	ext{H}_2} = rac{	ext{Mass of } N 	ext{ molecules of gas}}{	ext{Mass of } N 	ext{ molecules of }	ext{H}_2} = rac{	ext{Mass of 1 molecule of gas}}{	ext{Mass of 1 molecule of }	ext{H}_2}$.
-3. Since molecular weight of $	ext{H}_2$ is $2$, $	ext{Mass of 1 molecule of gas} = 2 	imes 	ext{V.D.}$, so $M = 2 	imes 	ext{V.D.}$
+1. Let volume $V$ contain $N$ molecules of gas and $N$ molecules of $\text{H}_2$ at same $T, P$.
+2. $\text{V.D.} = \frac{\text{Mass of } V \text{ litres of gas}}{\text{Mass of } V \text{ litres of }\text{H}_2} = \frac{\text{Mass of } N \text{ molecules of gas}}{\text{Mass of } N \text{ molecules of }\text{H}_2} = \frac{\text{Mass of 1 molecule of gas}}{\text{Mass of 1 molecule of }\text{H}_2}$.
+3. Since molecular weight of $\text{H}_2$ is $2$, $\text{Mass of 1 molecule of gas} = 2 \times \text{V.D.}$, so $M = 2 \times \text{V.D.}$
 
 ## Card 10
 - **Type:** derivation
@@ -150,15 +150,15 @@ cardCount: 20
 - **Tags:** gaseous-volumes, derivation, stoichiometry
 - **Source:** notes-section-5
 
-**Front:** Outline how Avogadro's hypothesis explains why $1	ext{ volume}$ of $	ext{N}_2$ and $3	ext{ volumes}$ of $	ext{H}_2$ produce $2	ext{ volumes}$ of $	ext{NH}_3$.
+**Front:** Outline how Avogadro's hypothesis explains why $1\text{ volume}$ of $\text{N}_2$ and $3\text{ volumes}$ of $\text{H}_2$ produce $2\text{ volumes}$ of $\text{NH}_3$.
 
 **Hint:** Translate volume ratios to molecule ratios using Avogadro's law.
 
 **Solution:**
 **Answer:**
 1. Equal volumes contain equal numbers of molecules ($V \propto N$).
-2. Reaction: $	ext{N}_2(g) + 3	ext{H}_2(g) ightarrow 2	ext{NH}_3(g)$.
-3. $1	ext{ molecule}$ of $	ext{N}_2$ + $3	ext{ molecules}$ of $	ext{H}_2$ $ightarrow$ $2	ext{ molecules}$ of $	ext{NH}_3$, directly corresponding to $1 : 3 : 2$ volumes.
+2. Reaction: $\text{N}_2(g) + 3\text{H}_2(g) ightarrow 2\text{NH}_3(g)$.
+3. $1\text{ molecule}$ of $\text{N}_2$ + $3\text{ molecules}$ of $\text{H}_2$ $ightarrow$ $2\text{ molecules}$ of $\text{NH}_3$, directly corresponding to $1 : 3 : 2$ volumes.
 
 ## Card 11
 - **Type:** application
@@ -166,15 +166,15 @@ cardCount: 20
 - **Tags:** gaseous-volumes, application, numerical
 - **Source:** notes-section-5-example-4
 
-**Front:** If $40	ext{ mL}$ of hydrogen completely reacts with chlorine according to $	ext{H}_2(g) + 	ext{Cl}_2(g) ightarrow 2	ext{HCl}(g)$, what volumes of $	ext{Cl}_2$ and $	ext{HCl}$ are involved?
+**Front:** If $40\text{ mL}$ of hydrogen completely reacts with chlorine according to $\text{H}_2(g) + \text{Cl}_2(g) ightarrow 2\text{HCl}(g)$, what volumes of $\text{Cl}_2$ and $\text{HCl}$ are involved?
 
 **Hint:** Use the $1:1:2$ stoichiometric volume ratio.
 
 **Solution:**
-**Answer:** Required $	ext{Cl}_2 = 40	ext{ mL}$; Produced $	ext{HCl} = 80	ext{ mL}$.
-1. Stoichiometric volume ratio is $1	ext{ vol }	ext{H}_2 : 1	ext{ vol }	ext{Cl}_2 : 2	ext{ vol }	ext{HCl}$.
-2. For $40	ext{ mL}$ of $	ext{H}_2$, equal volume ($40	ext{ mL}$) of $	ext{Cl}_2$ is required.
-3. Produced $	ext{HCl} = 2 	imes 40 = 80	ext{ mL}$.
+**Answer:** Required $\text{Cl}_2 = 40\text{ mL}$; Produced $\text{HCl} = 80\text{ mL}$.
+1. Stoichiometric volume ratio is $1\text{ vol }\text{H}_2 : 1\text{ vol }\text{Cl}_2 : 2\text{ vol }\text{HCl}$.
+2. For $40\text{ mL}$ of $\text{H}_2$, equal volume ($40\text{ mL}$) of $\text{Cl}_2$ is required.
+3. Produced $\text{HCl} = 2 \times 40 = 80\text{ mL}$.
 
 ## Card 12
 - **Type:** application
@@ -182,14 +182,14 @@ cardCount: 20
 - **Tags:** gaseous-volumes, application, ammonia
 - **Source:** notes-quick-check-2
 
-**Front:** Using Gay-Lussac's law, how many litres of $	ext{H}_2(g)$ are required to react with $15	ext{ L}$ of $	ext{N}_2(g)$, and what volume of $	ext{NH}_3(g)$ is formed?
+**Front:** Using Gay-Lussac's law, how many litres of $\text{H}_2(g)$ are required to react with $15\text{ L}$ of $\text{N}_2(g)$, and what volume of $\text{NH}_3(g)$ is formed?
 
-**Hint:** Use the $1 : 3 : 2$ ratio for $	ext{N}_2 + 3	ext{H}_2 ightarrow 2	ext{NH}_3$.
+**Hint:** Use the $1 : 3 : 2$ ratio for $\text{N}_2 + 3\text{H}_2 ightarrow 2\text{NH}_3$.
 
 **Solution:**
-**Answer:** $45	ext{ L}$ of $	ext{H}_2$ required; $30	ext{ L}$ of $	ext{NH}_3$ produced.
-1. $	ext{H}_2$ required = $3 	imes 15	ext{ L} = 45	ext{ L}$.
-2. $	ext{NH}_3$ produced = $2 	imes 15	ext{ L} = 30	ext{ L}$.
+**Answer:** $45\text{ L}$ of $\text{H}_2$ required; $30\text{ L}$ of $\text{NH}_3$ produced.
+1. $\text{H}_2$ required = $3 \times 15\text{ L} = 45\text{ L}$.
+2. $\text{NH}_3$ produced = $2 \times 15\text{ L} = 30\text{ L}$.
 3. Maintains constant $T$ and $P$ volume proportions.
 
 ## Card 13
@@ -204,8 +204,8 @@ cardCount: 20
 
 **Solution:**
 **Answer:** Molecular weight = $146$.
-1. Formula: $M = 2 	imes 	ext{Vapour Density}$.
-2. $M = 2 	imes 73 = 146$.
+1. Formula: $M = 2 \times \text{Vapour Density}$.
+2. $M = 2 \times 73 = 146$.
 
 ## Card 14
 - **Type:** application
@@ -213,14 +213,14 @@ cardCount: 20
 - **Tags:** gram-molecular-volume, application, stp
 - **Source:** notes-section-6-3
 
-**Front:** What mass of $	ext{CO}_2$ gas ($M = 44	ext{ g/mol}$) is present in $11.2	ext{ L}$ of $	ext{CO}_2$ measured at $0^\circ	ext{C}$ and $1	ext{ atm}$?
+**Front:** What mass of $\text{CO}_2$ gas ($M = 44\text{ g/mol}$) is present in $11.2\text{ L}$ of $\text{CO}_2$ measured at $0^\circ\text{C}$ and $1\text{ atm}$?
 
-**Hint:** Use gram molecular volume ($22.4	ext{ L}$ per mole at $0^\circ	ext{C}, 1	ext{ atm}$).
+**Hint:** Use gram molecular volume ($22.4\text{ L}$ per mole at $0^\circ\text{C}, 1\text{ atm}$).
 
 **Solution:**
-**Answer:** Mass of $	ext{CO}_2 = 22.0	ext{ g}$.
-1. Number of moles = $rac{11.2	ext{ L}}{22.4	ext{ L/mol}} = 0.5	ext{ moles}$.
-2. Mass = moles $	imes$ molar mass = $0.5 	imes 44	ext{ g/mol} = 22.0	ext{ g}$.
+**Answer:** Mass of $\text{CO}_2 = 22.0\text{ g}$.
+1. Number of moles = $\frac{11.2\text{ L}}{22.4\text{ L/mol}} = 0.5\text{ moles}$.
+2. Mass = moles $\times$ molar mass = $0.5 \times 44\text{ g/mol} = 22.0\text{ g}$.
 
 ## Card 15
 - **Type:** comparison
@@ -228,14 +228,14 @@ cardCount: 20
 - **Tags:** berzelius, avogadro, comparison
 - **Source:** notes-section-6
 
-**Front:** Compare the treatment of diatomic molecules ($	ext{H}_2, 	ext{Cl}_2$) under Berzelius's atomic hypothesis versus Avogadro's molecular hypothesis.
+**Front:** Compare the treatment of diatomic molecules ($\text{H}_2, \text{Cl}_2$) under Berzelius's atomic hypothesis versus Avogadro's molecular hypothesis.
 
 **Hint:** Berzelius forces atoms to split, while Avogadro keeps molecules intact.
 
 **Solution:**
-**Answer:** Berzelius's hypothesis required splitting elemental atoms to explain $1	ext{ vol } 	ext{H}_2 + 1	ext{ vol } 	ext{Cl}_2 ightarrow 2	ext{ vol } 	ext{HCl}$, whereas Avogadro's hypothesis used discrete diatomic molecules without splitting atoms.
-1. Berzelius: equal volumes contain equal atoms $ightarrow$ fraction atoms in $	ext{HCl}$.
-2. Avogadro: equal volumes contain equal molecules ($	ext{H}_2 + 	ext{Cl}_2 ightarrow 2	ext{HCl}$) $ightarrow$ indivisible atoms conserved.
+**Answer:** Berzelius's hypothesis required splitting elemental atoms to explain $1\text{ vol } \text{H}_2 + 1\text{ vol } \text{Cl}_2 ightarrow 2\text{ vol } \text{HCl}$, whereas Avogadro's hypothesis used discrete diatomic molecules without splitting atoms.
+1. Berzelius: equal volumes contain equal atoms $ightarrow$ fraction atoms in $\text{HCl}$.
+2. Avogadro: equal volumes contain equal molecules ($\text{H}_2 + \text{Cl}_2 ightarrow 2\text{HCl}$) $ightarrow$ indivisible atoms conserved.
 
 ## Card 16
 - **Type:** comparison
@@ -274,14 +274,14 @@ cardCount: 20
 - **Source:** notes-section-5-asset
 - **Asset:** assets/law-of-combining-volumes.webp
 
-**Front:** According to the diagram illustrating Gay-Lussac's law for ammonia synthesis ($	ext{N}_2 + 3	ext{H}_2 ightarrow 2	ext{NH}_3$), what volume ratio of nitrogen, hydrogen, and ammonia is depicted?
+**Front:** According to the diagram illustrating Gay-Lussac's law for ammonia synthesis ($\text{N}_2 + 3\text{H}_2 ightarrow 2\text{NH}_3$), what volume ratio of nitrogen, hydrogen, and ammonia is depicted?
 
 **Hint:** Examine the stoichiometric volumes of reactants and products in the reaction.
 
 **Solution:**
-**Answer:** $1	ext{ volume}$ of nitrogen reacts with $3	ext{ volumes}$ of hydrogen to produce $2	ext{ volumes}$ of ammonia ($1 : 3 : 2$).
-1. Visualized as $1$ box of $	ext{N}_2$ and $3$ boxes of $	ext{H}_2$.
-2. Yields $2$ boxes of $	ext{NH}_3$ gas under constant $T$ and $P$.
+**Answer:** $1\text{ volume}$ of nitrogen reacts with $3\text{ volumes}$ of hydrogen to produce $2\text{ volumes}$ of ammonia ($1 : 3 : 2$).
+1. Visualized as $1$ box of $\text{N}_2$ and $3$ boxes of $\text{H}_2$.
+2. Yields $2$ boxes of $\text{NH}_3$ gas under constant $T$ and $P$.
 
 ## Card 19
 - **Type:** trap
@@ -289,14 +289,14 @@ cardCount: 20
 - **Tags:** berzelius, atomic-theory, trap
 - **Source:** notes-section-6-berzelius-flaw
 
-**Front:** Why did Berzelius's assumption that elemental gases are monatomic lead to an impossible chemical paradox in $	ext{H}_2 + 	ext{Cl}_2 ightarrow 2	ext{HCl}$?
+**Front:** Why did Berzelius's assumption that elemental gases are monatomic lead to an impossible chemical paradox in $\text{H}_2 + \text{Cl}_2 ightarrow 2\text{HCl}$?
 
-**Hint:** Think about atom indivisibility if $1	ext{ volume}$ yielded $2	ext{ volumes}$.
+**Hint:** Think about atom indivisibility if $1\text{ volume}$ yielded $2\text{ volumes}$.
 
 **Solution:**
-**Answer:** It implied that $1$ atom of hydrogen and $1$ atom of chlorine produced $2$ molecules of $	ext{HCl}$, forcing individual atoms to be split in half.
+**Answer:** It implied that $1$ atom of hydrogen and $1$ atom of chlorine produced $2$ molecules of $\text{HCl}$, forcing individual atoms to be split in half.
 1. Assuming monatomic elemental gases ($H$ and $Cl$) created a contradiction with Dalton's indivisible atom concept.
-2. Avogadro resolved this by proving elemental gases exist as diatomic molecules ($	ext{H}_2$ and $	ext{Cl}_2$).
+2. Avogadro resolved this by proving elemental gases exist as diatomic molecules ($\text{H}_2$ and $\text{Cl}_2$).
 
 ## Card 20
 - **Type:** quiz
@@ -310,6 +310,6 @@ cardCount: 20
 
 **Solution:**
 **Answer:** Molecular weight = $30$.
-1. Formula: $M = 2 	imes 	ext{Vapour Density}$.
-2. $M = 2 	imes 15 = 30$.
-3. Represents substances like ethane ($	ext{C}_2	ext{H}_6$).
+1. Formula: $M = 2 \times \text{Vapour Density}$.
+2. $M = 2 \times 15 = 30$.
+3. Represents substances like ethane ($\text{C}_2\text{H}_6$).

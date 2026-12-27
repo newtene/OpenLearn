@@ -195,7 +195,7 @@ cardCount: 20
 - **Solution:**
   **Answer:** 
   $$
-  \text{ClONO}_2(\text{g}) + \text{HCl}(\text{g}) \rightarrow \text{Cl_2}(\text{g}) + \text{HNO}_3(\text{g}) \quad \text{(vii)}
+  \text{ClONO}_2(\text{g}) + \text{HCl}(\text{g}) \rightarrow \text{Cl}_2(\text{g}) + \text{HNO}_3(\text{g}) \quad \text{(vii)}
   $$
   Molecular chlorine ($\text{Cl}_2$) accumulates during the polar winter waiting for sunlight.
 
