@@ -886,49 +886,108 @@ export default function LessonPage({
               </article>
             )}
 
-            {/* Flashcards CTA strip right before Practice */}
-            {FEATURE_FLAGS.flashcards && lessonDecks.length > 0 && !notesLoading && !notesError && (
-              <section
-                aria-label="Lesson flashcards"
-                className="mt-12 rounded-2xl bg-panel border border-line p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 no-print"
-              >
-                <div className="space-y-1 min-w-0">
-                  <div className="inline-flex items-center gap-1.5 text-xs font-medium text-[var(--accent)]">
-                    <Layers className="w-3.5 h-3.5" aria-hidden="true" />
-                    Active recall flashcards
-                  </div>
-                  <h2 className="text-base sm:text-lg font-semibold text-[var(--text-strong)] tracking-tight">
-                    Lock in this lesson with {lessonFlashcardStats?.totalCards || 20} cards
-                  </h2>
-                  <p className="text-xs text-[var(--muted)] tabular-nums">
-                    {lessonDecks.length} {lessonDecks.length === 1 ? 'deck' : 'decks'}
-                    {lessonFlashcardStats?.mastered > 0
-                      ? ` · ${lessonFlashcardStats.mastered}/${lessonFlashcardStats.totalCards} mastered`
-                      : ' · Flip, hint, and swipe with spaced repetition'}
-                  </p>
-                </div>
+            {/* Flashcards section right before Practice */}
+            {FEATURE_FLAGS.flashcards && lessonDecks.length > 0 && !notesLoading && !notesError && (() => {
+              const totalCards = lessonFlashcardStats?.totalCards || 20
+              const mastered = lessonFlashcardStats?.mastered || 0
+              const due = lessonFlashcardStats?.due || 0
+              const pct = lessonFlashcardStats?.pct || 0
+              const deckHref = `/flashcards/${encodeURIComponent(lesson.id)}${lessonDecks.length > 1 ? '?deck=all' : ''}`
+              return (
+                <div className="mt-14 pt-10 border-t border-line no-print">
+                <section
+                  aria-label="Lesson flashcards"
+                  className="group rounded-2xl bg-panel border-none overflow-hidden"
+                >
+                  <div className="grid grid-cols-1 md:grid-cols-[1fr_240px] gap-6 md:gap-8 p-6 sm:p-8 items-center">
+                    <div className="min-w-0 space-y-6">
+                      <div className="space-y-4">
+                        <h2 className="text-2xl sm:text-3xl font-bold text-[var(--text-strong)] tracking-tight leading-tight">
+                          Lock in this lesson by flashcards
+                        </h2>
 
-                <div className="flex flex-wrap items-center gap-2 shrink-0">
-                  {lessonDecks.length > 1 && lessonDecks.map((d) => (
+                        <div className="flex flex-wrap items-baseline gap-x-7 gap-y-2 tabular-nums">
+                          <div className="flex items-baseline gap-1.5">
+                            <span className="font-mono text-lg sm:text-xl font-bold text-[var(--text-strong)]">
+                              {totalCards}
+                            </span>
+                            <span className="text-xs text-[var(--muted)]">cards</span>
+                          </div>
+                          <div className="flex items-baseline gap-1.5">
+                            <span className="font-mono text-lg sm:text-xl font-bold text-[var(--text-strong)]">
+                              {mastered}
+                            </span>
+                            <span className="text-xs text-[var(--muted)]">mastered</span>
+                          </div>
+                          {due > 0 && (
+                            <div className="flex items-baseline gap-1.5">
+                              <span className="font-mono text-lg sm:text-xl font-bold text-[var(--text-strong)]">
+                                {due}
+                              </span>
+                              <span className="text-xs text-[var(--muted)]">due</span>
+                            </div>
+                          )}
+                          {lessonDecks.length > 1 && (
+                            <div className="flex items-baseline gap-1.5">
+                              <span className="font-mono text-lg sm:text-xl font-bold text-[var(--text-strong)]">
+                                {lessonDecks.length}
+                              </span>
+                              <span className="text-xs text-[var(--muted)]">decks</span>
+                            </div>
+                          )}
+                        </div>
+
+                        {pct > 0 && (
+                          <div className="h-1.5 max-w-xs rounded-full bg-inset overflow-hidden" aria-hidden="true">
+                            <div
+                              className="h-full rounded-full bg-[var(--text-strong)] transition-[width] duration-200 ease-out"
+                              style={{ width: `${Math.min(100, pct)}%` }}
+                            />
+                          </div>
+                        )}
+                      </div>
+
+                      <div className="flex flex-wrap items-center gap-2.5">
+                        <Link
+                          to={deckHref}
+                          className="inline-flex items-center justify-center px-7 min-h-[46px] rounded-xl bg-[var(--text-strong)] text-[var(--canvas)] border-0 text-sm font-bold hover:opacity-90 active:scale-[0.98] transition-all"
+                        >
+                          {lessonDecks.length > 1 ? 'Study all decks' : 'Open flashcards'}
+                        </Link>
+                        {lessonDecks.length > 1 && lessonDecks.map((d) => (
+                          <Link
+                            key={d.id}
+                            to={`/flashcards/${encodeURIComponent(lesson.id)}?deck=${d.n}`}
+                            className="inline-flex items-center px-4 min-h-[46px] rounded-xl bg-inset hover:bg-hover border-0 text-xs sm:text-sm font-semibold text-[var(--text-strong)] transition-colors"
+                            title={d.t}
+                          >
+                            Deck {d.n}
+                          </Link>
+                        ))}
+                      </div>
+                    </div>
+
                     <Link
-                      key={d.id}
-                      to={`/flashcards/${encodeURIComponent(lesson.id)}?deck=${d.n}`}
-                      className="inline-flex items-center px-3 min-h-[40px] rounded-full bg-inset border border-line hover:border-[var(--accent)] text-xs font-medium text-[var(--text-strong)] transition-colors"
-                      title={d.t}
+                      to={deckHref}
+                      aria-label={`Open ${totalCards} flashcards for ${lesson.title}`}
+                      className="hidden md:flex relative h-[156px] w-full items-center justify-center select-none focus:outline-none"
                     >
-                      Deck {d.n}
+                      <div className="absolute inset-x-4 top-3 bottom-3 rounded-xl bg-[var(--canvas)] rotate-[-7deg] transition-transform duration-200 ease-out group-hover:rotate-[-11deg] group-hover:-translate-x-2" />
+                      <div className="absolute inset-x-3 top-2 bottom-2 rounded-xl bg-inset rotate-[4deg] transition-transform duration-200 ease-out group-hover:rotate-[7deg] group-hover:translate-x-1.5" />
+                      <div className="relative w-full h-full rounded-xl bg-hover p-5 flex flex-col justify-between transition-transform duration-200 ease-out group-hover:-translate-y-1">
+                        <div className="font-mono text-[11px] font-semibold text-[var(--muted)] tabular-nums">
+                          01 / {String(totalCards).padStart(2, '0')}
+                        </div>
+                        <div className="text-sm font-semibold text-[var(--text-strong)] leading-snug line-clamp-3">
+                          {lesson.title}
+                        </div>
+                      </div>
                     </Link>
-                  ))}
-                  <Link
-                    to={`/flashcards/${encodeURIComponent(lesson.id)}${lessonDecks.length > 1 ? '?deck=all' : ''}`}
-                    className="inline-flex items-center gap-2 px-5 min-h-[42px] rounded-full bg-[var(--text-strong)] text-[var(--canvas)] text-xs sm:text-sm font-semibold hover:opacity-90 transition-opacity"
-                  >
-                    {lessonDecks.length > 1 ? 'Study all' : 'Open flashcards'}
-                    <ArrowRight className="w-4 h-4" aria-hidden="true" />
-                  </Link>
+                  </div>
+                </section>
                 </div>
-              </section>
-            )}
+              )
+            })()}
 
             {/* Quiz slot (independent of notes load status) */}
             {Quiz && (
