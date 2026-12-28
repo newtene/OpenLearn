@@ -82,20 +82,38 @@ export default function Header({
     <header className="sticky top-0 z-30 bg-panel border-b border-[var(--line)] no-print">
       <div className="max-w-[1160px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
         <div className="flex items-center gap-6 lg:gap-8 min-w-0">
-          <Link
-            to="/"
-            className="inline-flex items-center gap-2.5 text-[var(--text-strong)] font-semibold tracking-tight hover:opacity-85 transition-opacity shrink-0 min-h-[44px]"
-          >
-            <img
-              src="/favicon.svg"
-              alt=""
-              width="24"
-              height="24"
-              aria-hidden="true"
-              className="w-6 h-6 shrink-0"
-            />
-            <span className="text-[15px]">OpenLearn</span>
-          </Link>
+          <div className="inline-flex items-center gap-2.5 shrink-0 min-h-[44px]">
+            <Link
+              to="/"
+              aria-label="OpenLearn Home"
+              className="shrink-0 hover:opacity-85 transition-opacity"
+            >
+              <img
+                src="/favicon.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+                className="w-6 h-6 shrink-0"
+              />
+            </Link>
+            <span className="inline-flex items-baseline gap-1.5">
+              <Link
+                to="/"
+                className="text-[15px] font-semibold tracking-tight text-[var(--text-strong)] hover:opacity-85 transition-opacity"
+              >
+                OpenLearn
+              </Link>
+              <a
+                href="https://newtcbt.in?utm_source=openlearn&utm_medium=referral&utm_campaign=header"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hidden lg:inline text-[11px] font-medium text-[var(--muted)] hover:text-[var(--text-strong)] transition-colors whitespace-nowrap"
+              >
+                by NewtCBT
+              </a>
+            </span>
+          </div>
 
           <nav aria-label="Primary" className="hidden md:flex items-center gap-1">
             {items.map((item) => (

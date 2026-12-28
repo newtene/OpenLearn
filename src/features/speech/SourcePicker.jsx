@@ -33,10 +33,10 @@ function getSourceStatusLabel(opt, { activeSource, pendingSource, probe }) {
     return probe.voiceCount > 0 ? `${probe.voiceCount} voices` : 'No voices'
   }
   if (opt.id === 'gemini') {
-    return probe.installed ? 'Key saved' : 'Needs key'
+    return probe.installed ? 'Key saved' : 'Add key'
   }
   if (probe.installed) return 'Ready'
-  return probe.approxMb ? `Download · ~${probe.approxMb} MB` : 'Download'
+  return probe.approxMb ? `Download (~${probe.approxMb} MB)` : 'Download'
 }
 
 export default function SourcePicker({
@@ -58,10 +58,9 @@ export default function SourcePicker({
   const optionRefs = useRef([])
   const titleId = useId()
 
-  const showGemini = Boolean(probes.gemini?.installed) || activeSource === 'gemini' || preferredSource === 'gemini'
   const options = useMemo(
-    () => SOURCE_ORDER.filter((opt) => isSourceVisible(opt.id) && (opt.id !== 'gemini' || showGemini)),
-    [showGemini]
+    () => SOURCE_ORDER.filter((opt) => isSourceVisible(opt.id)),
+    []
   )
 
   const currentId = pendingSource || activeSource || preferredSource || 'auto'

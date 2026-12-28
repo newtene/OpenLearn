@@ -313,85 +313,10 @@ export default function HomePage({
     )
   }
 
-  // First-visit view: clean welcome, direct subject launch cards, whisper-clean 3-step loop
-  if (model.mode === 'first-visit') {
-    return (
-      <main className="max-w-[1040px] mx-auto px-4 sm:px-6 py-10 sm:py-14 pb-24 md:pb-14 space-y-10">
-        <div className="flex items-start justify-between gap-6">
-          <div className="max-w-2xl">
-            <h1 className="text-3xl sm:text-4xl font-semibold text-[var(--text-strong)] tracking-tight">
-              What are you studying today?
-            </h1>
-            <p className="text-sm sm:text-[15px] text-[var(--muted)] mt-2.5 leading-relaxed">
-              Structured JEE notes, formulas, diagrams, and MCQs — saved locally in your browser.
-            </p>
-          </div>
-          {showMascot && <Mascot pose="home" size={72} className="hidden sm:block shrink-0" />}
-        </div>
+  const totalSyllabusLessons = model.subjects.reduce((sum, s) => sum + (s.lessonsTotal || 0), 0)
+  const totalSyllabusQuestions = model.subjects.reduce((sum, s) => sum + (s.questionsTotal || 0), 0)
 
-        {onSearch && (
-          <button
-            type="button"
-            onClick={onSearch}
-            className="w-full max-w-2xl flex items-center gap-3 px-4 min-h-[50px] rounded-2xl bg-panel hover:bg-hover border-none text-sm text-[var(--muted)] text-left transition-colors cursor-pointer"
-          >
-            <Search className="w-4 h-4 shrink-0" aria-hidden="true" />
-            <span className="flex-1">Search chapters, topics, or formulas…</span>
-            <kbd className="hidden sm:inline text-xs px-2 py-0.5 rounded-md bg-inset text-[var(--muted)]">
-              /
-            </kbd>
-          </button>
-        )}
-
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-          {model.subjects.map((sub) => (
-            <Link
-              key={sub.subject}
-              to={`/library?subject=${encodeURIComponent(sub.subject)}`}
-              className="group bg-panel hover:bg-hover border-none rounded-2xl p-6 flex flex-col justify-between gap-6 transition-colors"
-            >
-              <div>
-                <div className="text-lg font-semibold text-[var(--text-strong)]">
-                  {sub.subject}
-                </div>
-                <div className="text-xs text-[var(--muted)] mt-1 tabular-nums">
-                  {sub.chapters.length} chapters · {sub.lessonsTotal} lessons
-                </div>
-              </div>
-              <span className="inline-flex items-center gap-1.5 text-sm font-medium text-[var(--accent)]">
-                Open {sub.subject}
-                <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
-              </span>
-            </Link>
-          ))}
-        </div>
-
-        {momentumEnabled && (
-          <div className="pt-5 border-t border-line grid grid-cols-1 sm:grid-cols-3 gap-6 text-xs text-[var(--muted)]">
-            <div>
-              <span className="block text-sm font-medium text-[var(--text-strong)] mb-1">
-                1. Read and mark topics done
-              </span>
-              Each topic and lesson advances real chapter mastery and earns coins.
-            </div>
-            <div>
-              <span className="block text-sm font-medium text-[var(--text-strong)] mb-1">
-                2. Solve MCQs and fix mistakes
-              </span>
-              Finish a chapter to earn a bonus and a free break roll.
-            </div>
-            <div>
-              <span className="block text-sm font-medium text-[var(--text-strong)] mb-1">
-                3. Spend 3 coins on breaks
-              </span>
-              Roll your custom reward deck anytime from Rewards.
-            </div>
-          </div>
-        )}
-      </main>
-    )
-  }
-
+  const isFirstVisit = model.mode === 'first-visit'
   const remainingLessons = heroChapter ? Math.max(0, heroChapter.lessonsTotal - heroChapter.lessonsRead) : 0
   const remainingMcqs = heroChapter ? Math.max(0, heroChapter.questionsTotal - heroChapter.questionsAnswered) : 0
 
@@ -400,12 +325,79 @@ export default function HomePage({
       <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_272px] gap-8 lg:gap-10 items-start">
         {/* Main Column */}
         <div className="min-w-0 space-y-6">
-          {/* Hero Continue Card — tied to REAL chapter mastery */}
+          {/* Hero Revise / Continue Card — tied to REAL chapter mastery */}
           <section
             aria-labelledby="home-primary-heading"
             className="bg-panel border-none rounded-2xl p-6 sm:p-7"
           >
-            {model.primary ? (
+            {isFirstVisit ? (
+              <>
+                <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
+                  <span className="text-xs font-medium text-[var(--muted)]">
+                    Physics, Chemistry, Mathematics
+                  </span>
+                  <span className="text-xs font-medium text-[var(--accent)]">
+                    Ready to start
+                  </span>
+                </div>
+
+                <h1
+                  id="home-primary-heading"
+                  tabIndex={-1}
+                  className="text-2xl sm:text-[28px] font-semibold text-[var(--text-strong)] tracking-tight leading-snug outline-none"
+                >
+                  Start revising
+                </h1>
+                <p className="text-sm text-[var(--muted)] mt-1.5">
+                  Pick a chapter below or jump into notes, flashcards, and MCQs.
+                </p>
+
+                <div className="flex flex-wrap items-center gap-3 mt-6">
+                  <Link
+                    to="/library"
+                    className="inline-flex items-center gap-2 px-6 min-h-[46px] rounded-full bg-[var(--text-strong)] text-[var(--canvas)] text-sm font-semibold border-0 hover:opacity-90 transition-opacity"
+                  >
+                    Revise a chapter
+                    <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                  </Link>
+                  {FEATURE_FLAGS.flashcards ? (
+                    <Link
+                      to="/flashcards"
+                      className="inline-flex items-center px-4 min-h-[46px] rounded-full bg-inset hover:bg-hover border-0 text-sm font-medium text-[var(--text)] transition-colors"
+                    >
+                      Flashcards
+                    </Link>
+                  ) : onSearch ? (
+                    <button
+                      type="button"
+                      onClick={onSearch}
+                      className="inline-flex items-center gap-2 px-4 min-h-[46px] rounded-full bg-inset hover:bg-hover border-0 text-sm font-medium text-[var(--text)] transition-colors cursor-pointer"
+                    >
+                      <Search className="w-4 h-4" aria-hidden="true" />
+                      Search topics
+                    </button>
+                  ) : null}
+                </div>
+
+                <div className="mt-6 pt-5 border-t border-line space-y-2">
+                  <div className="flex flex-wrap items-center justify-between gap-2 text-xs tabular-nums">
+                    <span className="font-medium text-[var(--text-strong)]">
+                      0% syllabus mastery
+                    </span>
+                    <span className="text-[var(--muted)]">
+                      {overallMastery.totalChapters} chapters, {totalSyllabusLessons} lessons, {totalSyllabusQuestions.toLocaleString()} MCQs
+                    </span>
+                  </div>
+                  <MasteryBar
+                    pct={0}
+                    mastered={false}
+                    reducedMotion={momentum.reducedMotion}
+                    heightClass="h-2"
+                    label="Syllabus mastery"
+                  />
+                </div>
+              </>
+            ) : model.primary ? (
               <>
                 <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
                   <span className="text-xs font-medium text-[var(--muted)]">

@@ -86,9 +86,13 @@
   - Every lesson includes inline MCQ practice. Your first answer locks and reveals the solution. You can jump to unanswered questions or reset that lesson's quiz.
   - Wrong answers automatically go into [Review](/review): due in **+1 day**, then **+3 days**, then **+7 days**, and retired after the fourth correct retry.
 - **Use Read aloud / change voice or speed:**
-  - Open a lesson and click **Listen** to open the narration bar.
-  - Go to [Settings](/settings) > **Read aloud** to pick a voice source (**Auto**, **System**, local neural voices like **Kokoro**, or optional **Gemini API** with your own key), change speaking speed, download or delete downloaded voice models, and choose how equations are read (**Natural**, **Detailed**, or **Skip**).
-  - If a local voice model isn't downloaded yet, the player lets you download it or switch to built-in System voices.
+  - Open a lesson and click **Listen**. If no voice is ready yet, a setup bar appears right under the top header where you can pick a source and voice before downloading: **Piper** (~60 MB+ per voice/quality pack), **Kitten** (~23 MB shared model, 8 voices), **Kokoro** (~92 MB shared model, 8 voices), **System** (built-in on-device OS voices), or **Gemini API** (uses the same Gemini API key as Ask Dave — click **Add Gemini API key** to open the side panel right inside the lesson).
+  - You can also manage voice source, speaking speed, downloads, deleting cached models, and equation reading (**Natural**, **Detailed**, or **Skip**) in [Settings](/settings) > **Read aloud**.
+  - **If System says "No local voices found in this browser":** OpenLearn only uses **on-device local system voices** (it ignores cloud/network browser voices). To fix or bypass it:
+    - **Linux:** most browsers have zero local voices installed by default — install `speech-dispatcher` and `espeak-ng`, then restart the browser (or just pick **Kitten**, **Piper**, **Kokoro**, or **Gemini API** instead, which sound much better).
+    - **Windows:** open Settings > Time & language > Speech and make sure an English voice pack is installed, then restart the browser.
+    - **macOS / iOS / Android:** download an English speech/TTS voice in system Accessibility / Text-to-Speech settings, then refresh the browser.
+    - On any OS, **Kitten** (~23 MB) is the smallest quick offline option if System voices are empty.
 - **Print notes cleanly:**
   - Use your browser's normal print option (`Ctrl/Cmd+P`) on a lesson page. Menus hide automatically and diagrams print in their original light colors.
 - **Use Rewards, coins, and focus sprints:**
@@ -119,7 +123,7 @@
   - Open the **Custom API Key** drawer from Dave's three-dot menu, the right-click menu, or [Settings](/settings) > **Ask Dave** > **Manage Gemini API key**.
   - You can get a free key from Google AI Studio (`https://aistudio.google.com/app/apikey`). The drawer includes step-by-step screenshots.
   - Your key stays saved only in your browser and connects straight to Google Gemini. Without a key, Dave automatically switches to **Offline search** (local help guides and lesson titles).
-  - Note: Dave's Gemini key is separate from the Read aloud Gemini voice key in [Settings](/settings) > **Read aloud**.
+  - Note: Dave and Read aloud Gemini TTS share the exact same Gemini API key — add it once in either place and both work.
 - **Modes, thinking level, and attachments:**
   - Switch between **Chat mode** (AI replies with a key) and **Offline search** (no key needed) from the menu in the message box.
   - Adjust thinking level (**Low**, **Medium**, **High**) in Chat mode for quick hints vs deeper step-by-step doubt solving.

@@ -250,6 +250,20 @@ export function VoiceEngineSettings() {
     setNotice(clean ? 'Gemini API key saved locally in this browser.' : 'Gemini API key removed.')
   }
 
+  useEffect(() => {
+    const syncKey = () => {
+      const next = getGeminiApiKey()
+      setGeminiKeyInput(next)
+      setHasSavedGeminiKey(Boolean(next))
+    }
+    window.addEventListener('apiKeyUpdated', syncKey)
+    window.addEventListener('storage', syncKey)
+    return () => {
+      window.removeEventListener('apiKeyUpdated', syncKey)
+      window.removeEventListener('storage', syncKey)
+    }
+  }, [])
+
   const handleClearGeminiKey = () => {
     clearGeminiApiKey()
     setGeminiKeyInput('')

@@ -4,7 +4,7 @@ import {
 } from '@/features/speech/audioCache.js'
 import { createAbortError, isAbortError } from '@/features/speech/generationQueue.js'
 
-export const GEMINI_API_KEY_STORAGE = 'newtlearn_gemini_api_key'
+export const GEMINI_API_KEY_STORAGE = 'newtlearn_custom_key'
 export const DEFAULT_GEMINI_MODEL = 'gemini-3.8-flash-tts'
 export const DEFAULT_GEMINI_VOICE = 'Kore'
 
@@ -46,6 +46,7 @@ export function setGeminiApiKey(rawKey) {
     } else {
       window.localStorage.setItem(GEMINI_API_KEY_STORAGE, clean)
     }
+    window.dispatchEvent(new Event('apiKeyUpdated'))
     return true
   } catch {
     return false

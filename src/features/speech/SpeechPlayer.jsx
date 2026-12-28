@@ -12,6 +12,9 @@ import {
   X,
   Loader2,
   AlertCircle,
+  Download,
+  Cloud,
+  Volume2,
 } from 'lucide-react'
 import { createEngineRegistry } from '@/features/speech/engineRegistry.js'
 import { createSpeechController } from '@/features/speech/speechController.js'
@@ -25,6 +28,10 @@ import {
   getPiperVoice,
   resolvePiperVoiceId,
 } from '@/features/speech/packs/piper.js'
+import { KITTEN_VOICES } from '@/features/speech/packs/kitten.js'
+import { KOKORO_VOICES } from '@/features/speech/kokoroAdapter.js'
+import { GEMINI_TTS_MODELS, GEMINI_VOICES } from '@/features/speech/geminiTtsAdapter.js'
+import CustomApiKeyDrawer from '@/components/CustomApiKeyDrawer.jsx'
 import { useStudy } from '@/features/store/studyContext.jsx'
 
 const RATES = [0.75, 1, 1.25, 1.5, 2]
@@ -54,7 +61,7 @@ export default function SpeechPlayer({
   kitten: kittenProp = null,
   registry: registryProp = null,
 }) {
-  const { snapshot, dispatch } = useStudy()
+  const { snapshot, resolvedTheme, dispatch } = useStudy()
   const prefs = snapshot?.preferences || {}
 
   const registry = useMemo(
@@ -112,6 +119,19 @@ export default function SpeechPlayer({
   })
   const [initializing, setInitializing] = useState(true)
   const [, setVoiceListTick] = useState(0)
+  const [apiKeyDrawerOpen, setApiKeyDrawerOpen] = useState(false)
+  const [setupSource, setSetupSource] = useState(() => {
+    const pref = prefs.speechEngine || 'piper'
+    return ['piper', 'kitten', 'kokoro', 'system', 'gemini'].includes(pref) ? pref : 'piper'
+  })
+  const [setupVoices, setSetupVoices] = useState(() => ({
+    system: prefs.voiceURI || '',
+    piper: prefs.piperVoice || 'en_US-amy-low',
+    kitten: prefs.kittenVoice || 'expr-voice-2-f',
+    kokoro: prefs.kokoroVoice || 'af_heart',
+    gemini: prefs.geminiVoice || 'Kore',
+  }))
+  const [setupGeminiModel, setSetupGeminiModel] = useState(() => prefs.geminiModel || 'gemini-3.8-flash-tts')
 
   const highlightChunk = useCallback((chunk, shouldFollow) => {
     if (activeElRef.current) {
@@ -217,6 +237,19 @@ export default function SpeechPlayer({
     }
     document.addEventListener('visibilitychange', onVisibility)
     return () => document.removeEventListener('visibilitychange', onVisibility)
+  }, [])
+
+  // Keep Gemini TTS availability synced whenever the shared API key drawer saves/clears a key
+  useEffect(() => {
+    const syncApiKey = () => {
+      controllerRef.current?.refreshProbes()
+    }
+    window.addEventListener('apiKeyUpdated', syncApiKey)
+    window.addEventListener('storage', syncApiKey)
+    return () => {
+      window.removeEventListener('apiKeyUpdated', syncApiKey)
+      window.removeEventListener('storage', syncApiKey)
+    }
   }, [])
 
   const queue = ctrlState.queue
@@ -333,14 +366,342 @@ export default function SpeechPlayer({
   const isBusy = ctrlState.transport === 'preparing' || Boolean(ctrlState.pendingSource)
   const isPlaying = ctrlState.transport === 'playing'
 
+  // First-time / no voice ready: show a clean source + voice picker right below the header
+  // instead of a dead grayed-out play button tucked behind the floating Dave button.
+  if (!activeEngine && !ctrlState.pendingSource) {
+    const setupSources = ['piper', 'kitten', 'kokoro', 'system', 'gemini']
+      .map((id) => {
+        const eng = registry.get(id)
+        if (!eng || eng.enabled === false) return null
+        return { id, engine: eng, probe: ctrlState.probes[id] }
+      })
+      .filter(Boolean)
+
+    const selectedEntry =
+      setupSources.find((s) => s.id === setupSource) || setupSources[0] || null
+    const selId = selectedEntry?.id || 'piper'
+    const selProbe = selectedEntry?.probe
+    const selEngine = selectedEntry?.engine
+    const systemVoices = registry.get('system')?.listVoices?.() || []
+    const currentPiper = getPiperVoice(setupVoices.piper)
+    const piperTiers = getPiperQualitiesForSpeaker(currentPiper.speaker)
+
+    const handleSetupStart = async () => {
+      if (!selectedEntry) return
+      if (selId === 'gemini') {
+        dispatch({ type: 'SET_PREFERENCE', key: 'geminiModel', value: setupGeminiModel })
+      }
+      const res = await controllerRef.current?.selectSource(selId, {
+        makeDefault: true,
+        voiceId: setupVoices[selId] || null,
+      })
+      if (res?.needsInstall) {
+        controllerRef.current?.confirmDownloadAndSwitch()
+      }
+    }
+
+    const selSizeMb =
+      selId === 'piper'
+        ? currentPiper.approxMb
+        : selProbe?.approxMb || 0
+
+    return (
+      <>
+      <div
+        role="region"
+        aria-label="Choose a listening source"
+        className="fixed top-16 left-0 right-0 z-30 bg-[var(--panel)] border-b border-[var(--line-strong)] px-4 py-4 no-print"
+      >
+        <div className="max-w-[1160px] mx-auto space-y-3">
+          <div className="flex items-start justify-between gap-3">
+            <div className="min-w-0">
+              <h2 className="text-sm font-semibold text-[var(--text-strong)] inline-flex items-center gap-2">
+                <Volume2 className="w-4 h-4 shrink-0" aria-hidden="true" />
+                Choose a voice to listen
+              </h2>
+              <p className="text-xs text-[var(--muted)] mt-0.5">
+                Pick a source and voice below. Offline packs download once to your browser.
+              </p>
+            </div>
+            {onClose && (
+              <button
+                type="button"
+                onClick={onClose}
+                aria-label="Close read aloud setup"
+                className="p-1.5 rounded-lg text-[var(--muted)] hover:text-[var(--text-strong)] hover:bg-[var(--hover)] shrink-0"
+              >
+                <X className="w-4 h-4" aria-hidden="true" />
+              </button>
+            )}
+          </div>
+
+          {ctrlState.error && (
+            <div
+              role="alert"
+              className="flex flex-wrap items-center gap-2 text-xs text-[var(--warning)]"
+            >
+              <AlertCircle className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+              <span>{ctrlState.error.message}</span>
+            </div>
+          )}
+
+          {/* Uniform source tabs */}
+          <div role="tablist" aria-label="Voice engines" className="flex flex-wrap items-center gap-2">
+            {setupSources.map(({ id, engine, probe }) => {
+              const isGemini = id === 'gemini'
+              const isSystem = id === 'system'
+              const isSelected = id === selId
+              const sizeTag =
+                id === 'piper'
+                  ? `~${currentPiper.approxMb} MB`
+                  : isSystem
+                    ? probe?.voiceCount > 0
+                      ? `${probe.voiceCount} voices`
+                      : 'No voices'
+                    : isGemini
+                      ? probe?.installed
+                        ? 'Key saved'
+                        : 'Add key'
+                      : probe?.installed
+                        ? 'Ready'
+                        : probe?.approxMb
+                          ? `~${probe.approxMb} MB`
+                          : ''
+
+              return (
+                <button
+                  key={id}
+                  type="button"
+                  role="tab"
+                  aria-selected={isSelected}
+                  onClick={() => setSetupSource(id)}
+                  className={`inline-flex items-center gap-1.5 px-3.5 min-h-[38px] rounded-xl text-xs font-medium border transition-colors ${
+                    isSelected
+                      ? 'bg-hover border-[var(--line-strong)] text-[var(--text-strong)]'
+                      : 'bg-inset border-transparent hover:bg-hover text-[var(--muted)] hover:text-[var(--text-strong)]'
+                  }`}
+                >
+                  {isGemini && <Cloud className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />}
+                  <span>{engine.label}</span>
+                  {sizeTag && (
+                    <span className="font-mono text-[11px] text-[var(--muted)]">
+                      {sizeTag}
+                    </span>
+                  )}
+                </button>
+              )
+            })}
+          </div>
+
+          {/* Voice selector + action for the selected source */}
+          {selectedEntry && (
+            <div className="flex flex-wrap items-center gap-2.5 pt-2 border-t border-line text-xs">
+              {selId === 'piper' && (
+                <>
+                  <label className="inline-flex items-center gap-1.5 text-[var(--muted)]">
+                    <span>Voice</span>
+                    <select
+                      aria-label="Piper voice"
+                      value={currentPiper.speaker}
+                      onChange={(e) =>
+                        setSetupVoices((prev) => ({
+                          ...prev,
+                          piper: resolvePiperVoiceId(e.target.value, currentPiper.quality),
+                        }))
+                      }
+                      className="h-9 rounded-lg border border-line bg-inset px-2.5 text-xs font-medium text-[var(--text-strong)]"
+                    >
+                      {PIPER_SPEAKERS.map((sp) => (
+                        <option key={sp.id} value={sp.id}>
+                          {sp.label} ({sp.accent === 'UK English' ? 'UK' : 'US'})
+                        </option>
+                      ))}
+                    </select>
+                  </label>
+                  <label className="inline-flex items-center gap-1.5 text-[var(--muted)]">
+                    <span>Quality</span>
+                    <select
+                      aria-label="Piper voice quality"
+                      value={currentPiper.quality}
+                      onChange={(e) =>
+                        setSetupVoices((prev) => ({
+                          ...prev,
+                          piper: resolvePiperVoiceId(currentPiper.speaker, e.target.value),
+                        }))
+                      }
+                      className="h-9 rounded-lg border border-line bg-inset px-2.5 text-xs font-medium text-[var(--text-strong)]"
+                    >
+                      {piperTiers.map((t) => (
+                        <option key={t.quality} value={t.quality}>
+                          {t.quality[0].toUpperCase() + t.quality.slice(1)} (~{t.approxMb} MB)
+                        </option>
+                      ))}
+                    </select>
+                  </label>
+                </>
+              )}
+
+              {selId === 'kitten' && (
+                <label className="inline-flex items-center gap-1.5 text-[var(--muted)]">
+                  <span>Voice</span>
+                  <select
+                    aria-label="Kitten voice"
+                    value={setupVoices.kitten}
+                    onChange={(e) =>
+                      setSetupVoices((prev) => ({ ...prev, kitten: e.target.value }))
+                    }
+                    className="h-9 rounded-lg border border-line bg-inset px-2.5 text-xs font-medium text-[var(--text-strong)]"
+                  >
+                    {KITTEN_VOICES.map((v) => (
+                      <option key={v.id} value={v.id}>
+                        {v.label}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+              )}
+
+              {selId === 'kokoro' && (
+                <label className="inline-flex items-center gap-1.5 text-[var(--muted)]">
+                  <span>Voice</span>
+                  <select
+                    aria-label="Kokoro voice"
+                    value={setupVoices.kokoro}
+                    onChange={(e) =>
+                      setSetupVoices((prev) => ({ ...prev, kokoro: e.target.value }))
+                    }
+                    className="h-9 rounded-lg border border-line bg-inset px-2.5 text-xs font-medium text-[var(--text-strong)]"
+                  >
+                    {KOKORO_VOICES.map((v) => (
+                      <option key={v.id} value={v.id}>
+                        {v.label} ({v.accent === 'UK English' ? 'UK' : 'US'})
+                      </option>
+                    ))}
+                  </select>
+                </label>
+              )}
+
+              {selId === 'system' && (
+                systemVoices.length > 0 ? (
+                  <label className="inline-flex items-center gap-1.5 text-[var(--muted)]">
+                    <span>Voice</span>
+                    <select
+                      aria-label="System voice"
+                      value={setupVoices.system}
+                      onChange={(e) =>
+                        setSetupVoices((prev) => ({ ...prev, system: e.target.value }))
+                      }
+                      className="h-9 rounded-lg border border-line bg-inset px-2.5 text-xs font-medium text-[var(--text-strong)] max-w-[240px]"
+                    >
+                      <option value="">Default local</option>
+                      {systemVoices.map((v) => (
+                        <option key={v.id} value={v.id}>
+                          {v.label}{v.lang ? ` (${v.lang})` : ''}
+                        </option>
+                      ))}
+                    </select>
+                  </label>
+                ) : (
+                  <span className="text-[var(--muted)]">
+                    No local voices found in this browser.
+                  </span>
+                )
+              )}
+
+              {selId === 'gemini' && (
+                selProbe?.installed ? (
+                  <>
+                    <label className="inline-flex items-center gap-1.5 text-[var(--muted)]">
+                      <span>Voice</span>
+                      <select
+                        aria-label="Gemini voice"
+                        value={setupVoices.gemini}
+                        onChange={(e) =>
+                          setSetupVoices((prev) => ({ ...prev, gemini: e.target.value }))
+                        }
+                        className="h-9 rounded-lg border border-line bg-inset px-2.5 text-xs font-medium text-[var(--text-strong)]"
+                      >
+                        {GEMINI_VOICES.map((v) => (
+                          <option key={v.id} value={v.id}>
+                            {v.label} ({v.style})
+                          </option>
+                        ))}
+                      </select>
+                    </label>
+                    <label className="inline-flex items-center gap-1.5 text-[var(--muted)]">
+                      <span>Model</span>
+                      <select
+                        aria-label="Gemini TTS model"
+                        value={setupGeminiModel}
+                        onChange={(e) => setSetupGeminiModel(e.target.value)}
+                        className="h-9 rounded-lg border border-line bg-inset px-2.5 text-xs font-medium text-[var(--text-strong)]"
+                      >
+                        {GEMINI_TTS_MODELS.map((m) => (
+                          <option key={m.id} value={m.id}>
+                            {m.label}
+                          </option>
+                        ))}
+                      </select>
+                    </label>
+                  </>
+                ) : (
+                  <span className="text-[var(--muted)]">
+                    Add your Gemini API key (shared with Ask Dave) to use cloud TTS.
+                  </span>
+                )
+              )}
+
+              {selId === 'gemini' && !selProbe?.installed ? (
+                <button
+                  type="button"
+                  onClick={() => setApiKeyDrawerOpen(true)}
+                  className="inline-flex items-center gap-1.5 px-4 min-h-[36px] rounded-xl bg-[var(--accent)] text-[var(--on-accent)] text-xs font-semibold hover:opacity-90 transition-opacity sm:ml-auto"
+                >
+                  <Cloud className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                  Add Gemini API key
+                </button>
+              ) : (selId === 'system' && systemVoices.length === 0) ? null : (
+                <button
+                  type="button"
+                  disabled={selProbe?.supported === false}
+                  onClick={handleSetupStart}
+                  className="inline-flex items-center gap-1.5 px-4 min-h-[36px] rounded-xl bg-[var(--accent)] text-[var(--on-accent)] text-xs font-semibold hover:opacity-90 disabled:opacity-45 disabled:cursor-not-allowed transition-opacity sm:ml-auto"
+                >
+                  {selId !== 'system' && selId !== 'gemini' && !selProbe?.installed && (
+                    <Download className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                  )}
+                  <span>
+                    {selProbe?.supported === false
+                      ? 'Unavailable'
+                      : selId === 'system' || selId === 'gemini' || (selId !== 'piper' && selProbe?.installed)
+                        ? `Use ${selEngine.label}`
+                        : `Download ${selEngine.label}${selSizeMb ? ` (~${selSizeMb} MB)` : ''}`}
+                  </span>
+                </button>
+              )}
+            </div>
+          )}
+        </div>
+      </div>
+      <CustomApiKeyDrawer
+        isOpen={apiKeyDrawerOpen}
+        onClose={() => setApiKeyDrawerOpen(false)}
+        isLightMode={resolvedTheme === 'light'}
+        onKeyUpdated={() => controllerRef.current?.refreshProbes()}
+      />
+      </>
+    )
+  }
+
   return (
+    <>
     <div
       role="region"
       ref={playerRef}
       aria-label="Read aloud player"
       className="fixed bottom-0 left-0 right-0 z-30 bg-[var(--panel)] border-t border-line px-4 py-3 pb-safe no-print"
     >
-      <div className="max-w-[1160px] mx-auto space-y-2.5">
+      <div className="max-w-[1160px] mx-auto sm:pr-20 space-y-2.5">
         {/* Timeline row: Play | 00:42 [scrubber] 08:30 | Skip | Stop | Close */}
         <div className="flex items-center gap-2.5 sm:gap-3">
           <button
@@ -432,6 +793,15 @@ export default function SpeechPlayer({
               <span>{ctrlState.error.message}</span>
             </span>
             <div className="flex items-center gap-2">
+              {ctrlState.error.sourceId === 'gemini' && (
+                <button
+                  type="button"
+                  onClick={() => setApiKeyDrawerOpen(true)}
+                  className="px-2.5 py-1 rounded bg-[var(--text-strong)] text-[var(--canvas)] font-medium"
+                >
+                  Add Gemini API key
+                </button>
+              )}
               <button
                 type="button"
                 onClick={() => controllerRef.current?.retry()}
@@ -612,5 +982,12 @@ export default function SpeechPlayer({
         </div>
       </div>
     </div>
+    <CustomApiKeyDrawer
+      isOpen={apiKeyDrawerOpen}
+      onClose={() => setApiKeyDrawerOpen(false)}
+      isLightMode={resolvedTheme === 'light'}
+      onKeyUpdated={() => controllerRef.current?.refreshProbes()}
+    />
+    </>
   )
 }

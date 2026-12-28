@@ -733,7 +733,7 @@ export function createSpeechController({
    * - Captures checkpoint, fences sessionId before stopping, enforces single heavy worker,
    *   and keeps reading position across all engine transitions.
    */
-  async function selectSource(requestedId, { makeDefault = false } = {}) {
+  async function selectSource(requestedId, { makeDefault = false, voiceId = null } = {}) {
     if (disposed) return { ok: false, reason: 'disposed' }
 
     const request = ++sourceRequest
@@ -790,6 +790,9 @@ export function createSpeechController({
     }
 
     // Probe target BEFORE pausing current audio
+    if (voiceId) {
+      state.voiceBySource[targetId] = voiceId
+    }
     const requestedVoiceId = state.voiceBySource[targetId]
     let probe
     try {

@@ -3,6 +3,7 @@ import { Link, useLocation, useNavigate, useParams } from 'react-router-dom'
 import {
   ArrowLeft,
   ArrowRight,
+  ArrowUpRight,
   Bookmark,
   BookmarkCheck,
   Check,
@@ -1018,6 +1019,30 @@ export default function LessonPage({
                 showReviewLink={FEATURE_FLAGS.review}
               />
             )}
+
+            {/* NewtCBT promo after practice questions */}
+            <aside
+              aria-label="Practice more questions on NewtCBT"
+              className="mt-10 rounded-2xl bg-panel border-none p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4 no-print"
+            >
+              <div className="min-w-0 space-y-1">
+                <h2 className="text-base sm:text-lg font-semibold text-[var(--text-strong)] tracking-tight">
+                  Want to practice more questions?
+                </h2>
+                <p className="text-sm text-[var(--muted)]">
+                  Generate custom CBT tests from 300K+ questions.
+                </p>
+              </div>
+              <a
+                href="https://newtcbt.in/cbt?utm_source=openlearn&utm_medium=referral&utm_campaign=practicemore"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-1.5 px-5 min-h-[44px] rounded-xl bg-[var(--text-strong)] text-[var(--canvas)] text-sm font-semibold border-0 hover:opacity-90 active:scale-[0.98] transition-all shrink-0"
+              >
+                Open NewtCBT
+                <ArrowUpRight className="w-4 h-4 shrink-0" aria-hidden="true" />
+              </a>
+            </aside>
 
             {/* Bottom completion action closing the current lesson */}
             <div className="mt-8 flex items-center justify-end gap-3 no-print">
