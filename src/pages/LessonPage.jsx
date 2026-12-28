@@ -13,6 +13,7 @@ import {
   HelpCircle,
   Layers,
   List,
+  Printer,
   RefreshCw,
   SlidersHorizontal,
   Volume2,
@@ -740,6 +741,17 @@ export default function LessonPage({
                 <Bookmark className="w-3.5 h-3.5" aria-hidden="true" />
               )}
               <span className="hidden sm:inline">{isLessonSaved ? 'Saved' : 'Save'}</span>
+            </button>
+
+            <button
+              type="button"
+              onClick={() => window.print()}
+              aria-label="Print lesson"
+              title="Print lesson"
+              className={`hidden sm:inline-flex ${TOOL_SECONDARY}`}
+            >
+              <Printer className="w-3.5 h-3.5" aria-hidden="true" />
+              <span className="sr-only">Print</span>
             </button>
 
             <button

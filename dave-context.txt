@@ -94,7 +94,7 @@
     - **macOS / iOS / Android:** download an English speech/TTS voice in system Accessibility / Text-to-Speech settings, then refresh the browser.
     - On any OS, **Kitten** (~23 MB) is the smallest quick offline option if System voices are empty.
 - **Print notes cleanly:**
-  - Use your browser's normal print option (`Ctrl/Cmd+P`) on a lesson page. Menus hide automatically and diagrams print in their original light colors.
+  - Click the **Print** icon button next to **Save** in the lesson toolbar (or press `Ctrl/Cmd+P`). Menus hide automatically and diagrams print in their original light colors.
 - **Use Rewards, coins, and focus sprints:**
   - Reading lessons, answering quizzes, reviewing mistakes, and mastering chapters earn Momentum coins.
   - Visit [Rewards](/rewards) to spend coins on break reward rolls (or use free chapter-mastery rolls) and run a focus sprint timer.

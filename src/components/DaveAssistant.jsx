@@ -885,7 +885,7 @@ export default function DaveAssistant() {
         <div
           role="status"
           data-no-dave-menu="true"
-          className={`fixed bottom-[84px] right-4 lg:bottom-5 lg:right-5 z-[215] flex items-center gap-2 rounded-xl border px-3.5 py-2 text-xs font-medium shadow-xl ${
+          className={`no-print fixed bottom-[84px] right-4 lg:bottom-5 lg:right-5 z-[215] flex items-center gap-2 rounded-xl border px-3.5 py-2 text-xs font-medium shadow-xl ${
             isLightMode
               ? 'bg-white text-zinc-800 border-zinc-200'
               : 'bg-[#1c1c1c] text-zinc-200 border-white/[0.08]'
@@ -916,7 +916,7 @@ export default function DaveAssistant() {
             aria-label="Dave accessibility menu"
             data-no-dave-menu="true"
             style={{ left: `${contextMenu.x}px`, top: `${contextMenu.y}px` }}
-            className={`fixed z-[220] w-52 rounded-[6px] border p-1 animate-in fade-in duration-150 ${
+            className={`no-print fixed z-[220] w-52 rounded-[6px] border p-1 animate-in fade-in duration-150 ${
               isLightMode
                 ? 'bg-white text-[#1f1f1f] border-[#e2e2e2] shadow-[0_8px_24px_rgba(0,0,0,0.10)]'
                 : 'bg-[#1c1c1c] text-[#e5e5e5] border-[#2a2a2a] shadow-[0_12px_32px_rgba(0,0,0,0.65)]'
@@ -1032,7 +1032,7 @@ export default function DaveAssistant() {
 
       {/* Full-viewport Rust World atmosphere on every page at Heavy (Level 3) */}
       {stormLevel >= 3 && (
-        <div className="pointer-events-none fixed inset-0 z-[175] overflow-hidden" aria-hidden="true">
+        <div className="no-print pointer-events-none fixed inset-0 z-[175] overflow-hidden" aria-hidden="true">
           <div
             className="absolute inset-0"
             style={{
@@ -1047,7 +1047,7 @@ export default function DaveAssistant() {
 
       {/* Bottom-right floating Emblem Dave trigger (hidden on /dave pages) */}
       {!isDaveRoute && (
-      <div className={`fixed z-[185] ${buttonPosClass}`}>
+      <div className={`no-print fixed z-[185] ${buttonPosClass}`}>
         <button
           type="button"
           data-dave-trigger="true"
@@ -1097,7 +1097,7 @@ export default function DaveAssistant() {
         <div
           aria-hidden="true"
           onClick={() => setIsOpen(false)}
-          className="fixed inset-0 z-[205] bg-black/65 transition-opacity duration-200 cursor-pointer"
+          className="no-print fixed inset-0 z-[205] bg-black/65 transition-opacity duration-200 cursor-pointer"
         />
       )}
 
@@ -1130,7 +1130,7 @@ export default function DaveAssistant() {
             setIsDraggingFiles(false);
             handleAttachFiles(Array.from(e.dataTransfer.files));
           }}
-          className={`fixed top-0 right-0 z-[210] flex h-[100dvh] w-full sm:w-[440px] md:w-[460px] max-w-full flex-col border-l transition-transform duration-200 ease-out animate-in slide-in-from-right ${
+          className={`no-print fixed top-0 right-0 z-[210] flex h-[100dvh] w-full sm:w-[440px] md:w-[460px] max-w-full flex-col border-l transition-transform duration-200 ease-out animate-in slide-in-from-right ${
             stormLevel >= 2 ? 'dave-panel-storm' : ''
           } ${
             isLightMode
